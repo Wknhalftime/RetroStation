@@ -182,6 +182,15 @@ class _Library:
         return self.held.get(credit.keys, ())
 
 
+@dataclass(frozen=True)
+class _Reading:
+    """One name's reading: the ports, what the library holds of its titles, the thresholds."""
+
+    sources: EvidenceSources
+    library: _Library
+    thresholds: LinkingThresholds
+
+
 def gather_evidence(
     name_id: UUID,
     original_name: str,
@@ -194,13 +203,11 @@ def gather_evidence(
     if sources.evidence.holds_manual_link(name_id):
         return NameEvidence(original_name, words, manual=True)
     played = sources.evidence.played_titles(name_id)
-    library = _library(sources.evidence, played, thresholds)
-    local = NameEvidence(
-        original_name, words, _local_candidates(original_name, words, sources, library, thresholds)
-    )
+    reading = _Reading(sources, _library(sources.evidence, played, thresholds), thresholds)
+    local = NameEvidence(original_name, words, _local_candidates(original_name, words, reading))
     if any(d.kind is LinkKind.LINK for d in decide(local, thresholds)):
         return local
-    return _with_musicbrainz(local, played, library, sources.cache, thresholds)
+    return _with_musicbrainz(local, played, reading)
 
 
 def _cut(title: PlayedTitle) -> bool:
@@ -229,17 +236,14 @@ def _library(
 
 
 def _local_candidates(
-    original_name: str,
-    words: tuple[str, ...],
-    sources: EvidenceSources,
-    library: _Library,
-    thresholds: LinkingThresholds,
+    original_name: str, words: tuple[str, ...], reading: _Reading
 ) -> tuple[Candidate, ...]:
     """Exact names, then the anchor's credits, then the shortlist; a credit found twice is
     kept as the first source found it."""
+    evidence, library, thresholds = reading.sources.evidence, reading.library, reading.thresholds
     every = frozenset(range(len(words)))
     found: dict[frozenset[str], Candidate] = {}
-    for performer in sources.evidence.performers_named(normalize_artist(original_name)):
+    for performer in evidence.performers_named(normalize_artist(original_name)):
         credit = Credit((performer,))
         exact = NameFit(explained=every, exact=True)
         found.setdefault(credit.keys, Candidate(credit, exact, library.titles_of(credit)))
@@ -247,7 +251,7 @@ def _local_candidates(
         fit = fit_name(words, credit, thresholds)
         if every and fit.explained == every and not fit.fuzzy:
             found.setdefault(credit.keys, Candidate(credit, fit, library.titles_of(credit)))
-    for performer in _shortlist(words, sources.evidence.catalog(), thresholds.shortlist):
+    for performer in _shortlist(words, evidence.catalog(), thresholds.shortlist):
         credit = Credit((performer,))
         titles = library.titles_of(credit)
         fit = fit_name(words, credit, thresholds)
@@ -266,44 +270,39 @@ def _shortlist(words: tuple[str, ...], catalog: Sequence[Performer], size: int) 
 
 
 def _with_musicbrainz(
-    local: NameEvidence,
-    played: Sequence[PlayedTitle],
-    library: _Library,
-    cache: MusicBrainzCacheRepository,
-    thresholds: LinkingThresholds,
+    local: NameEvidence, played: Sequence[PlayedTitle], reading: _Reading
 ) -> NameEvidence:
     """Cached name + title searches, most played first, until the reading is settled (D1)."""
+    thresholds = reading.thresholds
     read: list[TitleVotes] = []
     waiting = False
     for title in played:
-        acts = library.acts.get(title.normalized_title, _UNKNOWN)
+        acts = reading.library.acts.get(title.normalized_title, _UNKNOWN)
         search = name_title_search(local.name, title.title, thresholds.name_max_len)
         if acts.count >= thresholds.common_acts or search is None:
             continue
-        entry = cache.get(name_title_key(*search))
+        entry = reading.sources.cache.get(name_title_key(*search))
         if entry is None:
             waiting = True
             break
-        read.append(_votes(title.normalized_title, acts, entry, search[0], thresholds))
+        hits = _covering_hits(entry, search[0], thresholds)
+        read.append(TitleVotes(title.normalized_title, acts.count, acts.sole, hits))
         if _settled(read, thresholds):
             break
-    voted = _voted_candidates(local, read, library, thresholds)
+    voted = _voted_candidates(local, read, reading)
     return replace(
         local, candidates=local.candidates + voted, musicbrainz=tuple(read), waiting=waiting
     )
 
 
-def _votes(
-    title: str,
-    acts: TitleActs,
-    entry: MusicBrainzCache,
-    required: tuple[str, ...],
-    thresholds: LinkingThresholds,
-) -> TitleVotes:
-    """The entry's covering hits, counted per credit (D1); a title-only entry has none."""
+def _covering_hits(
+    entry: MusicBrainzCache, required: tuple[str, ...], thresholds: LinkingThresholds
+) -> tuple[tuple[Credit, int], ...]:
+    """The entry's covering hits, counted per credit, most first (D1); a title-only entry
+    has none."""
     data = entry.response_data
     if data.get("title_only") is True:
-        return TitleVotes(title, acts.count, acts.sole, ())
+        return ()
     needed = tuple(w for word in required for w in log_words(word))
     tally: dict[frozenset[str], tuple[Credit, int]] = {}
     recordings = data.get("recordings")
@@ -313,8 +312,7 @@ def _votes(
             continue
         credit, hits = tally.get(credits[0].keys, (credits[0], 0))
         tally[credit.keys] = (credit, hits + 1)
-    ranked = sorted(tally.values(), key=lambda pair: (-pair[1], sorted(pair[0].keys)))
-    return TitleVotes(title, acts.count, acts.sole, tuple(ranked))
+    return tuple(sorted(tally.values(), key=lambda pair: (-pair[1], sorted(pair[0].keys))))
 
 
 def _hit_credits(hit: object) -> tuple[Credit, Credit] | None:
@@ -356,18 +354,15 @@ def _settled(read: Sequence[TitleVotes], thresholds: LinkingThresholds) -> bool:
 
 
 def _voted_candidates(
-    local: NameEvidence,
-    read: Sequence[TitleVotes],
-    library: _Library,
-    thresholds: LinkingThresholds,
+    local: NameEvidence, read: Sequence[TitleVotes], reading: _Reading
 ) -> tuple[Candidate, ...]:
     """The credits the titles vote for join the candidates, with their C2 fit."""
     known = {c.credit.keys for c in local.candidates}
     added: dict[frozenset[str], Candidate] = {}
     for votes in read:
-        winner = title_vote(votes, thresholds)
+        winner = title_vote(votes, reading.thresholds)
         if winner is None or winner.keys in known or winner.keys in added:
             continue
-        fit = fit_name(local.words, winner, thresholds)
-        added[winner.keys] = Candidate(winner, fit, library.titles_of(winner))
+        fit = fit_name(local.words, winner, reading.thresholds)
+        added[winner.keys] = Candidate(winner, fit, reading.library.titles_of(winner))
     return tuple(added.values())
