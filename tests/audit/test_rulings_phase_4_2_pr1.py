@@ -6,8 +6,8 @@ the evidence sources (C2, C8, C24, C32), the thresholds built once (C25, C48) an
 with C12's gate. AUD-R036's check is now its one file, so its "check pending: 4.2" drops.
 AUD-R043's stays until PR 2 adds ``test_linker_gate.py``; AUD-R037's is 4.4's.
 
-Whether AUD-R095 or PR 2's AUD-R096 supersedes AUD-R043's "a sample of 200" in part (D3) is the
-lock request's first ask; that is the one case below that turns on it.
+AUD-R095 supersedes AUD-R043's "a sample of 200" in part, for the sweep-made count only (D3;
+Lance, 2026-11-29: "As recommended"). The sample stays 200 automatic links, AUD-R043's own unit.
 """
 
 from __future__ import annotations
@@ -59,7 +59,7 @@ def test_r095_settles_decide_the_sources_the_thresholds_and_the_harness() -> Non
 
 
 def test_r095_supersedes_r043_in_part_for_sweep_made_links() -> None:
-    """D3: a wrong sweep-made link counts toward the 5, beside the 200 (the first ask)."""
+    """D3: a wrong sweep-made link counts toward the 5, beside the 200 (Lance, 2026-11-29)."""
     [entry] = _ruling("AUD-R095")["supersedes"]
 
     assert entry.startswith("AUD-R043 (in part): 'on a sample of 200 automatic links: at most 5")

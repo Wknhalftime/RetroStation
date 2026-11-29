@@ -11,12 +11,12 @@ is one name of the review queue: its plays count toward coverage unless it is a 
 automatic link ``decide()`` makes on it is right, wrong or unlabelled by its ``labels``.
 
 S8's gate passes with at most 5 wrong links, none unlabelled, coverage of at least 70% of the
-queue's plays (C12), and a random sample of at least 200 names (AUD-R043's "on a sample of 200":
-the lock request's ask; counted in names, so a stricter threshold that drops links stays free).
-A sweep-made link marked wrong counts toward the 5 (D3). The report gives both numbers, the
-automatic links by source, and the wrong links with their sources (E4). A threshold change
-re-runs on the same fixtures (E5): no relabelling, unless a sampled name now links a performer
-nobody labelled.
+queue's plays (C12), and a random sample of at least 200 automatic links, AUD-R043's own unit
+(Lance, 2026-11-29). The sample is drawn by names until it holds 200 links. A sweep-made link
+joins beside the 200, and one marked wrong counts toward the 5 (D3, AUD-R095). The report gives
+both numbers, the automatic links by source, and the wrong links with their sources (E4). A
+threshold change re-runs on the same fixtures (E5). Labels are added only when a sampled name
+now links a performer nobody labelled, or when a stricter run leaves fewer than 200 links.
 """
 
 from __future__ import annotations
@@ -202,25 +202,37 @@ def test_gate(
     assert (report["gate"]["max_wrong"], report["gate"]["min_coverage"]) == (5, 0.70)
 
 
-def test_the_gate_needs_a_random_sample_of_200_names(
+def test_the_gate_needs_a_random_sample_of_200_links(
     harness: ModuleType, fixtures: Path, tmp_path: Path
 ) -> None:
-    """AUD-R043: "on a sample of 200" (the lock request's ask). With 199 sampled names the gate
-    can't pass, however right they are; a name in the sample counts whether or not it links."""
+    """AUD-R043's own unit: at least 200 judged random links (Lance, 2026-11-29). The sample is
+    drawn by names until it holds 200 automatic links: a sampled name that links nothing adds
+    none, and a sweep-made link joins beside the 200, not in them (D3). With 199 random links
+    the gate can't pass, however right they are."""
     sampled(fixtures, 199, wrong=0)
-    short = run(harness, fixtures, tmp_path / "short")
     write(fixtures, "random-199", plays=1, links=None, sample="random")
+    sampled(fixtures, 1, wrong=0, kind="sweep_made")
+    short = run(harness, fixtures, tmp_path / "short")
+    write(
+        fixtures,
+        "random-200",
+        plays=1,
+        links="mbid:random-200",
+        sample="random",
+        labels={"mbid:random-200": "right"},
+    )
     full = run(harness, fixtures, tmp_path / "full")
 
     assert (short["gate"]["passed"], full["gate"]["passed"]) == (False, True)
-    assert (full["gate"]["min_sample"], full["precision"]["sampled_links"]) == (200, 199)
+    assert (short["precision"]["sampled_links"], full["precision"]["sampled_links"]) == (200, 201)
+    assert full["gate"]["min_sample"] == 200
 
 
 def test_a_wrong_sweep_made_link_counts_toward_the_five(
     harness: ModuleType, fixtures: Path, tmp_path: Path
 ) -> None:
-    """D3 (counting is the cautious reading; the lock request's first ask names the ruling):
-    5 wrong in the random 200 and 1 wrong sweep-made link fail the gate."""
+    """D3 (counting is the cautious reading), carried by AUD-R095 (Lance, 2026-11-29): 5 wrong
+    in the random 200 and 1 wrong sweep-made link fail the gate."""
     sampled(fixtures, 200, wrong=5)
     sampled(fixtures, 3, wrong=1, kind="sweep_made")
     write(fixtures, "linked", plays=10_000_000, links="mbid:linked")
@@ -247,8 +259,9 @@ def test_the_wrong_links_are_listed_with_their_sources(
 def test_threshold_change(harness: ModuleType, fixtures: Path, tmp_path: Path) -> None:
     """E5: a new threshold re-runs on the frozen fixtures. A link that goes away needs no
     label; a sampled name that now links a performer nobody labelled is unlabelled, and the
-    gate can't pass until it is labelled. The sample is full (202 names) and every other link
-    is right, so the unlabelled link alone fails the looser run."""
+    gate can't pass until it is labelled. Both runs hold the full sample (201 random links in
+    the stricter, 202 in the looser) and every other link is right, so the unlabelled link alone
+    fails the looser run."""
     sampled(fixtures, 200, wrong=0)
     write(
         fixtures,
@@ -305,7 +318,7 @@ def test_a_bad_fixture_names_its_file_and_field(
 
 
 def test_main_exits_0_on_a_pass_and_1_on_a_fail(harness: ModuleType, tmp_path: Path) -> None:
-    """A passing run has the gate's sample: 200 sampled names, labelled right."""
+    """A passing run has the gate's sample: 200 random links, labelled right."""
     passing, failing = tmp_path / "pass", tmp_path / "fail"
     sampled(passing, 200, wrong=0)
     sampled(failing, 200, wrong=6)
