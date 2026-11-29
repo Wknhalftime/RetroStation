@@ -22,6 +22,8 @@ import re
 import string
 
 from backend.domain.performances import FEATURING_WORDS
+from backend.services.matching_utils import is_likely_truncated
+from backend.services.title_scoring import credit_stripped_title
 
 # Joiners that are words of their own; "BRANDY" and "WITHIN" hold one and split on none.
 _WORD_JOINERS = frozenset({"and", "with"}) | FEATURING_WORDS
@@ -62,6 +64,20 @@ def name_words(original_name: str, *, truncated: bool) -> tuple[str, ...]:
     if truncated:
         tokens = tokens[:-1]
     return tuple(word for word in map(_kept, tokens) if word is not None)
+
+
+def name_title_search(
+    original_name: str, original_title: str, max_len: int
+) -> tuple[tuple[str, ...], str] | None:
+    """A log name's name + title search for one of its titles: the words and the title phrase,
+    or None when the title leaves nothing to search. The title keeps MusicBrainz's spelling and
+    drops only the log's f/ credit. The fill plans by it and the linker reads by it (phase 4.2),
+    so both use one key."""
+    phrase = search_title(credit_stripped_title(original_title))
+    if not phrase:
+        return None
+    truncated = is_likely_truncated(original_name, max_len)
+    return name_words(original_name, truncated=truncated), phrase
 
 
 def has_joiner(name: str) -> bool:
