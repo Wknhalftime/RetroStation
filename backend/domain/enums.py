@@ -175,6 +175,25 @@ class FillEnd(StrEnum):
     TIME = "time"  # its 2 hours were up with work left, or would be after a pause (D11, D12, D19)
 
 
+class LinkKind(StrEnum):
+    """What evidence linking decides for one performer of a log name (phase 4.2 S1, C1)."""
+
+    LINK = "link"  # two independent signals agree, or the owned-song anchor (C67)
+    SUGGEST = "suggest"  # one signal
+    REVIEW = "review"  # candidates in conflict (M14, D1)
+    WAIT = "wait"  # nothing links and a needed search isn't cached (E1); no performer
+
+
+class LinkSignal(StrEnum):
+    """The evidence a link decision rests on (phase 4.2 S1); the harness counts links by it."""
+
+    ANCHOR = "anchor"  # the name covers every word and the library holds a played title (C67)
+    NAME = "name"  # the name explains a word (C2)
+    LIBRARY_TITLE = "library_title"  # a played title a present file of the credit holds
+    MUSICBRAINZ_TITLE = "musicbrainz_title"  # a cached name + title search votes for it (D1)
+    RARE_TITLE = "rare_title"  # a title one act holds locally (C8)
+
+
 class ArtistNameSource(StrEnum):
     """Where an artist's name came from (C43). A log spelling has none: it is refused."""
 

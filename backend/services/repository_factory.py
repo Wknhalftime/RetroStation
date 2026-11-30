@@ -3,6 +3,7 @@ from __future__ import annotations
 from collections.abc import Iterator
 from contextlib import contextmanager
 from dataclasses import dataclass
+from typing import Protocol
 
 import psycopg
 from psycopg.rows import DictRow
@@ -58,11 +59,18 @@ from backend.db.repositories.work_keep_apart import PgWorkKeepApartRepository
 from backend.db.repositories.work_merges import PgWorkMergeRepository
 from backend.db.repositories.works import PgWorkRepository
 from backend.db.sync_conn import commit_or_unavailable, connect_sync
+from backend.domain.linking import LinkingThresholds
+from backend.domain.matching import SongThresholds
 from backend.repositories.recording_index import RecordingIndexRepository
 from backend.services.artist_resolution_service import ArtistResolutionRepos
 from backend.services.credit_pick_service import CreditPickRepos
 from backend.services.identity_resolution_service import RecalcRepos, SongDecisionRepos
 from backend.services.m3u_generator_service import M3uRepos
+from backend.services.matching_constants import (
+    MB_AUTO_LINK_SCORE,
+    MB_SCORE_GAP,
+    SONG_MIN_PRESENTATION_SCORE,
+)
 from backend.services.merge_list_service import MergeListRepos
 from backend.services.missing_file_reconciliation_service import ReconciliationRepos
 from backend.services.song_match_service import SongMatchService
@@ -380,4 +388,41 @@ def credit_pick_repos(repos: RepositoryFactory) -> CreditPickRepos:
     PR 3, S9)."""
     return CreditPickRepos(
         credit_picks=repos.credit_picks, performances=repos.performances, matches=repos.matches
+    )
+
+
+# --- thresholds (phase 4.2 PR 1, S3; C25, C48; AUD-R022 D6, AUD-R095) -----------------------------
+
+
+class ThresholdSettings(Protocol):
+    """The two settings the thresholds read; the locked matching-run rigs' settings hold both."""
+
+    @property
+    def strong_match_threshold(self) -> int: ...
+
+    @property
+    def broadcast_name_max_len(self) -> int: ...
+
+
+@dataclass(frozen=True)
+class Thresholds:
+    """Evidence linking's values and song matching's, built once (C25, C48)."""
+
+    linking: LinkingThresholds
+    song: SongThresholds
+
+
+def build_thresholds(settings: ThresholdSettings) -> Thresholds:
+    """The one place either is built (C25). The linker keeps its module's defaults, with the
+    log's name width. Song matching's values come from where it reads them today (AUD-R022 D6):
+    its constants, and only the strong match from the settings, so an artist-tuned .env never
+    moves song matching (C48)."""
+    return Thresholds(
+        linking=LinkingThresholds(name_max_len=settings.broadcast_name_max_len),
+        song=SongThresholds(
+            auto_match=MB_AUTO_LINK_SCORE,
+            strong_match=settings.strong_match_threshold,
+            lead=MB_SCORE_GAP,
+            floor=SONG_MIN_PRESENTATION_SCORE,
+        ),
     )

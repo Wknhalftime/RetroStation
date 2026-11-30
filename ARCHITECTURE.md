@@ -1256,7 +1256,8 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   with no answer between end the batch FAILED (`MusicBrainzRefusingError`: a block or a query
   bug, not one bad item). Name + title searches drop the log's f/ credit from the title
   (`credit_stripped_title`) and keep the rest as logged. The words come from
-  `services/cache_fill_words` (`name_words`, `search_title`). The names re-check
+  `services/cache_fill_words` (`name_words`, `search_title`; `name_title_search` gives both, and
+  the linker reads the cache by it, so the fill and the linker share one key). The names re-check
   (`rematch_names_task`) rewinds as the re-check does, on its own task type, so the "changed"
   watermark never moves for it (S7, R6). Known gaps: a batch that dies loses the names its tier
   had filled, so they miss that re-check (Re-run Matching or 4.2 picks them up); and a crash's
@@ -1297,6 +1298,20 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   a recording a 404 or D15 left unlinked is asked through another release the next time the
   work list is planned (D16). The tier fills no names, so it queues no re-check. The merge list
   plans what the rows join on its next load; nothing merges until Lance's Apply.
+- **Evidence linking decides from gathered evidence, and a harness gates it** (phase 4.2 PR 1;
+  D1, D3; AUD-R095, which supersedes AUD-R043 in part). `domain/linking.decide(evidence,
+  thresholds)` is pure: each performer of a log name gets one decision (link, suggest, review,
+  wait), and a link needs two independent signals or the owned-song anchor (C1, C67).
+  `services/link_evidence.gather_evidence` builds the evidence from `LinkEvidenceRepository`
+  (the port; PR 2 adds its Pg adapter) and, only when the local sources link nothing, from the
+  MusicBrainz cache by the fill's key: hits are counted, no score is read (D1).
+  `repository_factory.build_thresholds` is the one place `LinkingThresholds` and
+  `SongThresholds` are built (C25), the song values unchanged (C48).
+  `poe link-harness` (`scripts/link_harness.py`) runs `decide()` on the frozen fixtures
+  (`services/link_fixtures`, `tests/fixtures/linking/`) and writes
+  `audit/link-harness/<date>.json`; its gate needs at most 5 wrong links in at least 200 random
+  ones, none unlabelled, and 70% of the queue's plays linked (C12). Nothing in the matching run
+  calls them yet: PR 2 wires the linker in.
 - **A MusicBrainz outage defers the artist stage's cut-off names, never fails its run** (AUD-R028,
   extended by AUD-R042; AUD-R090). Until the old stage retires (4.3), `DeferOnMusicBrainzOutage`
   wraps the MusicBrainz strategy inside the cut-off gate: a transient failure of a cut-off name's

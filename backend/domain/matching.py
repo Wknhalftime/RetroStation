@@ -86,6 +86,18 @@ SONG_UNDECIDED_STATUSES: tuple[MatchStatus, ...] = (
 
 
 @dataclass(frozen=True)
+class SongThresholds:
+    """Song matching's values (AUD-R022 D6, unchanged; phase 4.2 S3, C25, C48): a song
+    auto-matches at ``auto_match``, or at ``strong_match`` with a lead of ``lead`` over a real
+    competitor; under ``floor`` it is no answer. ``build_thresholds`` alone builds it."""
+
+    auto_match: int
+    strong_match: int
+    lead: int
+    floor: int
+
+
+@dataclass(frozen=True)
 class MatchPin:
     """One match's pin (3b S3, C72): the match, its line, and the file it pins."""
 

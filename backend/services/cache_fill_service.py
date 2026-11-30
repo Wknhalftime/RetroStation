@@ -54,9 +54,13 @@ from backend.repositories.artist_names import ArtistNameRepository
 from backend.repositories.cache_fill_work import CacheFillWorkRepository
 from backend.repositories.musicbrainz_cache import MusicBrainzCacheRepository
 from backend.services.cache_fill_constants import ALIASES_PER_CALL, REFUSALS_TO_FAIL, FillLimits
-from backend.services.cache_fill_words import has_joiner, name_words, search_title
+from backend.services.cache_fill_words import (
+    has_joiner,
+    name_title_search,
+    name_words,
+    search_title,
+)
 from backend.services.library_enrichment_service import performed_work_of
-from backend.services.matching_utils import is_likely_truncated
 from backend.services.mb_client import (
     MusicBrainzClientProtocol,
     aliases_key,
@@ -66,7 +70,7 @@ from backend.services.mb_client import (
 from backend.services.mb_types import MbAlias, MbRelease
 from backend.services.normalization import normalize_artist
 from backend.services.recording_search import is_transient_mb_failure
-from backend.services.title_scoring import broadcast_title_variants, credit_stripped_title
+from backend.services.title_scoring import broadcast_title_variants
 
 logger = structlog.get_logger()
 
@@ -322,11 +326,10 @@ def _name_title(tier: FillTier, searched: _Searched, max_len: int) -> NameTitleC
     """The log name's search, or None when the title leaves nothing to search. The title keeps
     MusicBrainz's spelling and drops only the log's f/ credit ("is also the form to search
     MusicBrainz with", ``broadcast_title_variants``)."""
-    phrase = search_title(credit_stripped_title(searched.title))
-    if not phrase:
+    search = name_title_search(searched.original_name, searched.title, max_len)
+    if search is None:
         return None
-    name = searched.original_name
-    words = name_words(name, truncated=is_likely_truncated(name, max_len))
+    words, phrase = search
     return NameTitleCall(tier, words, phrase, frozenset({searched.normalized_name}))
 
 
