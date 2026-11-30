@@ -1,0 +1,81 @@
+"""The staging stack's frontend can reach its API (artist model phase 4.2 PR 2, the staging port;
+readiness fix 4; 0b's S11).
+
+0b's locked ``test_staging.py`` still holds: two processes, S10's guards, the API on 8020. Beside
+those, the API's environment now carries ``CORS_ORIGINS``: the dev frontend's two origins and
+the staging frontend's (``http://localhost:5174``, ``http://127.0.0.1:5174``). The staging
+frontend runs outside ``staging.py``, which starts only its two processes, so ``up`` prints the
+command that starts it: ``npm run dev -- --port 5174`` with ``VITE_API_BASE`` at
+``http://127.0.0.1:8020``.
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+from typing import Any
+
+import pytest
+
+from tests.scripts.gate_world import load_tool
+
+COPY = "postgresql://retrostation:secret@localhost:5432/retrostation_bench_gate_feat_x"
+API = ["-m", "backend.run_server"]
+
+pytestmark = pytest.mark.usefixtures("process_env")
+
+
+class _Process:
+    def __init__(self, pid: int) -> None:
+        self.pid = pid
+
+
+@pytest.fixture(scope="module")
+def staging() -> Any:
+    return load_tool("staging")
+
+
+@pytest.fixture
+def started(monkeypatch: pytest.MonkeyPatch, staging: Any) -> list[dict[str, Any]]:
+    calls: list[dict[str, Any]] = []
+
+    def popen(args: Any, **kwargs: Any) -> _Process:
+        calls.append({"args": [str(a) for a in args], "env": dict(kwargs["env"])})
+        return _Process(42000 + len(calls))
+
+    monkeypatch.setattr(staging.subprocess, "Popen", popen)
+    return calls
+
+
+def _api(started: list[dict[str, Any]]) -> dict[str, Any]:
+    [api] = [
+        p for p in started if any(p["args"][i : i + len(API)] == API for i in range(len(p["args"])))
+    ]
+    return api
+
+
+def test_the_api_answers_the_staging_frontend(
+    staging: Any, started: list[dict[str, Any]], tmp_path: Path
+) -> None:
+    assert staging.main(["up", "--dsn", COPY, "--state", str(tmp_path / "staging.json")]) == 0
+
+    origins = [o.strip() for o in _api(started)["env"]["CORS_ORIGINS"].split(",")]
+    assert origins == [
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://localhost:5174",
+        "http://127.0.0.1:5174",
+    ]
+    assert len(started) == 2
+
+
+def test_up_says_how_to_start_the_staging_frontend(
+    staging: Any,
+    started: list[dict[str, Any]],
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    staging.main(["up", "--dsn", COPY, "--state", str(tmp_path / "staging.json")])
+
+    printed = capsys.readouterr().out
+    assert "VITE_API_BASE=http://127.0.0.1:8020" in printed
+    assert "npm run dev -- --port 5174" in printed

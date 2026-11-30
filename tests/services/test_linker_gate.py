@@ -1,0 +1,188 @@
+"""The linker's setting and its gate (artist model phase 4.2 PR 2, SPEC S5, E4; D5; design C12,
+C16; AUD-R043, AUD-R095, AUD-R096).
+
+``artist_linker`` is a ``user_settings`` key (R-a, no DDL): ``dry_run`` or ``linker``. With no
+row the linker only dry-runs (D5: the code default stays ``dry_run`` in 4.2; staging sets
+``linker`` by its row once the gate passes). Every save goes through ``save_setting``, the one
+write path of every setting (``PUT /api/v1/settings/{key}`` included), and its rule refuses
+``linker`` unless the newest harness report passes (S5, E4): the report ``poe link-harness``
+writes to ``audit/link-harness/<date>.json``, the newest by its date. No report, an unreadable
+one, or one whose gate failed all refuse the flip, so the linker stays dry-run and the feature
+doesn't merge. ``dry_run`` is always allowed; any other value is refused. A value the rule
+refused is never stored.
+
+The mode is read at each run by ``linker_mode``: a stored value it doesn't know reads as
+``dry_run``, the cautious one.
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+import pytest
+
+from backend.domain.enums import LinkerMode
+from backend.domain.linking import ARTIST_LINKER_SETTING
+from backend.domain.system import InvalidSettingError, SettingsError
+from backend.services import link_gate
+from backend.services.linker_service import linker_mode
+from backend.services.setting_rules import save_setting
+from tests.fakes.user_settings import FakeUserSettingRepository
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def report(folder: Path, day: str, *, passed: bool) -> None:
+    """A harness report as ``scripts/link_harness.py`` writes it, with only what the gate
+    reads filled in faithfully."""
+    doc: dict[str, Any] = {
+        "date": day,
+        "precision": {"sampled_links": 200, "wrong": 0 if passed else 6, "unlabelled": 0},
+        "coverage": {"linked_plays": 70, "queue_plays": 100, "share": 0.7},
+        "sources": {},
+        "wrong_links": [],
+        "named": {"passed": 11, "failed": []},
+        "gate": {
+            "passed": passed,
+            "max_wrong": 5,
+            "min_coverage": 0.7,
+            "min_sample": 200,
+            "random_links": 200,
+        },
+    }
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / f"{day}.json").write_text(json.dumps(doc), encoding="utf-8")
+
+
+@pytest.fixture
+def reports(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
+    """The folder the gate reads, empty, in place of ``audit/link-harness``."""
+    folder = tmp_path / "link-harness"
+    folder.mkdir()
+    monkeypatch.setattr(link_gate, "REPORTS", folder)
+    return folder
+
+
+def stored(settings: FakeUserSettingRepository) -> str | None:
+    found = settings.get(ARTIST_LINKER_SETTING)
+    return None if found is None else found.value
+
+
+def test_the_setting_is_artist_linker_and_the_reports_are_the_harness_s() -> None:
+    """R-a: a user_settings key. The gate reads the folder the harness writes to by default."""
+    assert ARTIST_LINKER_SETTING == "artist_linker"
+    assert link_gate.REPORTS == ROOT / "audit" / "link-harness"
+    assert {m.value for m in LinkerMode} == {"dry_run", "linker"}
+
+
+def test_the_default_stays_dry_run() -> None:
+    """D5: with no row, the linker only dry-runs; the old stage keeps linking (C16)."""
+    assert linker_mode(FakeUserSettingRepository()) is LinkerMode.DRY_RUN
+
+
+@pytest.mark.parametrize(
+    ("value", "mode"),
+    [
+        ("dry_run", LinkerMode.DRY_RUN),
+        ("linker", LinkerMode.LINKER),
+        ("LINKER", LinkerMode.DRY_RUN),
+        ("", LinkerMode.DRY_RUN),
+        ("yes", LinkerMode.DRY_RUN),
+    ],
+)
+def test_the_mode_is_read_from_the_row_and_a_strange_value_reads_dry_run(
+    value: str, mode: LinkerMode
+) -> None:
+    """A row the rule never let in (written before it, or by hand) can't flip the linker on."""
+    settings = FakeUserSettingRepository({ARTIST_LINKER_SETTING: value})
+
+    assert linker_mode(settings) is mode
+
+
+def test_refuses_flip(reports: Path) -> None:
+    """E4: the newest report fails the gate, so ``linker`` is refused with the settings error
+    naming the setting, and the stored value doesn't change: the linker stays dry-run."""
+    report(reports, "2026-12-01", passed=False)
+    settings = FakeUserSettingRepository({ARTIST_LINKER_SETTING: "dry_run"})
+
+    with pytest.raises(InvalidSettingError) as refused:
+        save_setting(settings, ARTIST_LINKER_SETTING, "linker")
+
+    assert isinstance(refused.value, SettingsError)
+    assert ARTIST_LINKER_SETTING in str(refused.value)
+    assert stored(settings) == "dry_run"
+
+
+def test_a_passing_report_lets_the_linker_on(reports: Path) -> None:
+    report(reports, "2026-12-01", passed=True)
+    settings = FakeUserSettingRepository()
+
+    saved = save_setting(settings, ARTIST_LINKER_SETTING, "linker")
+
+    assert (saved.key, saved.value) == (ARTIST_LINKER_SETTING, "linker")
+    assert linker_mode(settings) is LinkerMode.LINKER
+
+
+@pytest.mark.parametrize(
+    ("older", "newer", "allowed"),
+    [
+        pytest.param(True, False, False, id="an-older-pass-doesn't-count"),
+        pytest.param(False, True, True, id="a-newer-pass-does"),
+    ],
+)
+def test_the_newest_report_decides(reports: Path, older: bool, newer: bool, allowed: bool) -> None:
+    """Newest by the date in its name: a tuning run that fails after a pass closes the gate."""
+    report(reports, "2026-11-30", passed=older)
+    report(reports, "2026-12-02", passed=newer)
+    settings = FakeUserSettingRepository()
+
+    if allowed:
+        save_setting(settings, ARTIST_LINKER_SETTING, "linker")
+    else:
+        with pytest.raises(InvalidSettingError):
+            save_setting(settings, ARTIST_LINKER_SETTING, "linker")
+
+    assert stored(settings) == ("linker" if allowed else None)
+
+
+def test_no_report_refuses_the_flip(reports: Path) -> None:
+    settings = FakeUserSettingRepository()
+
+    with pytest.raises(InvalidSettingError):
+        save_setting(settings, ARTIST_LINKER_SETTING, "linker")
+
+    assert stored(settings) is None
+
+
+@pytest.mark.parametrize("text", ["not json", "{}", '{"gate": {}}', '{"gate": {"passed": "yes"}}'])
+def test_an_unreadable_newest_report_refuses_the_flip(reports: Path, text: str) -> None:
+    """The cautious reading: a report the gate can't read is no pass."""
+    report(reports, "2026-11-30", passed=True)
+    (reports / "2026-12-01.json").write_text(text, encoding="utf-8")
+    settings = FakeUserSettingRepository()
+
+    with pytest.raises(InvalidSettingError):
+        save_setting(settings, ARTIST_LINKER_SETTING, "linker")
+
+
+def test_dry_run_is_always_allowed(reports: Path) -> None:
+    """Turning the linker back to dry-run needs no report."""
+    settings = FakeUserSettingRepository({ARTIST_LINKER_SETTING: "linker"})
+
+    save_setting(settings, ARTIST_LINKER_SETTING, "dry_run")
+
+    assert stored(settings) == "dry_run"
+
+
+@pytest.mark.parametrize("value", ["", "Linker", "on", "true", " linker"])
+def test_any_other_value_is_refused(reports: Path, value: str) -> None:
+    report(reports, "2026-12-01", passed=True)
+    settings = FakeUserSettingRepository()
+
+    with pytest.raises(InvalidSettingError) as refused:
+        save_setting(settings, ARTIST_LINKER_SETTING, value)
+
+    assert ARTIST_LINKER_SETTING in str(refused.value)
+    assert stored(settings) is None
