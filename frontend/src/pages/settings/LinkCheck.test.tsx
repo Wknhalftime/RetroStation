@@ -140,9 +140,9 @@ describe("Link check", () => {
     await screen.findByText("PRINCE");
     fireEvent.click(screen.getByRole("button", { name: /done/i }));
     await waitFor(() =>
-      expect(
-        (screen.getByRole("button", { name: /done/i }) as HTMLButtonElement).disabled
-      ).toBe(true)
+      expect((screen.getByRole("button", { name: /done/i }) as HTMLButtonElement).disabled).toBe(
+        true
+      )
     );
   });
 

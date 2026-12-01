@@ -389,6 +389,11 @@ def test_the_linker_tables_cascade_from_their_log_name(seed: _Seed) -> None:
     name_id = seed.name("NAME")
     _three_rows(seed.conn, name_id)
 
+    seed.conn.execute(
+        """DELETE FROM play_events WHERE identity_id IN
+               (SELECT id FROM track_identities WHERE broadcast_artist_id = %s)""",
+        (name_id,),
+    )
     seed.conn.execute("DELETE FROM track_identities WHERE broadcast_artist_id = %s", (name_id,))
     seed.conn.execute("DELETE FROM broadcast_artists WHERE id = %s", (name_id,))
 
