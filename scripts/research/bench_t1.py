@@ -44,10 +44,11 @@ JEV_MODEL = "jev-1.14.0"
 ARM_MODELS = {
     "jev": JEV_MODEL,
     "haiku": "claude-haiku-5-5",
+    "haiku_medium": "claude-haiku-5-5",
     "sonnet": "claude-sonnet-5-5",
     "opus": "claude-opus-5-5",
 }
-ARM_EFFORT = {"haiku": "low", "sonnet": "low", "opus": "high"}
+ARM_EFFORT = {"haiku": "low", "haiku_medium": "medium", "sonnet": "low", "opus": "high"}
 WORDINGS = {
     "w1": "Does the code in `code` still have the problem described in `finding`?",
     "w2": "`finding` describes a defect an audit found. Is that defect present in `code`?",
@@ -336,7 +337,7 @@ def estimate_task_cost(arm: str, task: Task) -> float:
     tokens = task.chars // 4 + 400
     if arm == "jev":
         return tokens * rb.JEV_PER_MTOK_IN / rb.MTOK
-    out = {"haiku": 400, "sonnet": 600, "opus": 1500}[arm]
+    out = {"haiku": 400, "haiku_medium": 800, "sonnet": 600, "opus": 1500}[arm]
     usage = rb.Usage(tokens, 0, 0, 0, out)
     price = rb.price_for(ARM_MODELS[arm], usage)
     return rb.dollars(price, usage) if price else 0.0

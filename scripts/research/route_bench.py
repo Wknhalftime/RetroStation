@@ -532,7 +532,9 @@ def main(argv: list[str] | None = None) -> None:
     b = sub.add_parser("build", help="T1 tasks from the fix commits of ACTIVE-fixed findings")
     b.add_argument("--audit-dir", type=Path, default=Path("audit"))
     r = sub.add_parser("run", help="ask one arm the T1 tasks; stored answers are not re-asked")
-    r.add_argument("--arm", choices=["jev", "haiku", "sonnet", "opus"], required=True)
+    r.add_argument(
+        "--arm", choices=["jev", "haiku", "haiku_medium", "sonnet", "opus"], required=True
+    )
     r.add_argument("--wordings", default="w1,w2,w3")
     r.add_argument("--max-dollars", type=float, required=True)
     r.add_argument("--dry-run", action="store_true", help="count calls and cost, call nothing")

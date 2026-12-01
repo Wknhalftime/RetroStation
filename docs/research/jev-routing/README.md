@@ -11,7 +11,7 @@ Files in this folder:
 
 1. **Q1: What is JEV here?** I found no JEV codebase. "JEV" is TypeSafe's hosted decision model `jev-1.14.0`. Our one use of it was an RR-Charts second reader, dropped on 2026-11-05. I took the brief to mean: build a routing and decision layer around RetroStation's Claude Code development work, with JEV as one candidate tier. If you meant something else, §3–§4 change. §1 and the interfaces mostly don't.
 2. **Q2: API prices or a subscription?** All dollars below are API list-price equivalents. On a subscription the goal becomes rate-limit headroom, not dollars.
-3. **Q3: May the cut-down benchmark run?** Estimate: about $3.20, or $6.40 if Haiku fails and Sonnet has to be tried. I propose a $10 cap. This replaces the first plan's $88, because past sessions and published papers already answer most of it (§5.0). It sends diff hunks and ruling text to Anthropic and TypeSafe, and no prompts or answers of yours. Nothing has been sent so far.
+3. **Q3: answered: "Run it" (2026-12-01).** T1 ran for $0.87. Results are in §5.5: JEV works as a cheap first-pass filter for drift, and nothing cheap works as the judge. The original question follows. **Q3: May the cut-down benchmark run?** Estimate: about $3.20, or $6.40 if Haiku fails and Sonnet has to be tried. I propose a $10 cap. This replaces the first plan's $88, because past sessions and published papers already answer most of it (§5.0). It sends diff hunks and ruling text to Anthropic and TypeSafe, and no prompts or answers of yours. Nothing has been sent so far.
 
 ## Findings in brief
 
@@ -347,6 +347,55 @@ The session trial (H7) costs nothing beyond normal work: it may well save money.
 *Superseded first plan* (T1+T2+T3 on five arms each): about $88, cap $110. See J17.
 
 The JEV figures assume state is billed once per request.
+
+### 5.5 T1 results (run 2026-12-01, $0.87 in all)
+
+The task set is the 56 tasks described in §5.4: the code before and after each of 28 fixes, labelled by history.
+
+| Arm / wording | Accuracy | κ | Recall (95% CI) | Precision | "Unclear" | ECE | Accuracy at conf ≥ 0.9 (coverage) | p50 latency | $/task |
+|---|---|---|---|---|---|---|---|---|---|
+| JEV w1 | 0.73 | 0.47 | **0.96 (0.82–0.99)** | 0.68 | 2% | 0.10 | 0.93 (25%) | **119 ms** | **$0.00009** |
+| JEV w2 | 0.71 | 0.45 | 0.89 (0.73–0.96) | 0.69 | 4% | 0.15 | 1.00 (13%) | 118 ms | $0.00009 |
+| JEV w3 | 0.71 | 0.46 | 0.89 (0.73–0.96) | 0.71 | 5% | 0.16 | 1.00 (13%) | 116 ms | $0.00009 |
+| Haiku 5.5 low, w1–w3 | 0.46–0.55 | 0.22–0.35 | 0.25–0.46 | 0.91–1.00 | 38–39% | 0.19–0.24 | 1.00 (11–18%) | 1.2 s | $0.00034 |
+| Haiku 5.5 medium, w1–w3 | 0.61–0.70 | 0.41–0.52 | 0.46–0.64 | 0.93–1.00 | 27–32% | 0.08–0.14 | 0.82–1.00 (18–25%) | 1.5–2.2 s | $0.00043 |
+| Opus 5.5 high, w1 (43 harder tasks*) | 0.91 | 0.83 | 0.91 (0.73–0.98) | 0.95 | 7% | 0.11 | 1.00 (19%) | 3.0 s | $0.017 |
+
+\*Opus ran on every task a cheap arm got wrong, plus a 10% sample. Its set is harder than the full 56, so its row is not directly comparable to the others.
+
+**Hypotheses:**
+- **H1, JEV calibrated on our domain: failed.**
+  - ECE was 0.10–0.16, against a threshold of 0.05.
+  - Its firm answers (confidence ≥ 0.9) were right 93–100% of the time, but only 13–25% of answers were that firm.
+  - Its low-confidence answers (mean 0.3) were still right 53% of the time, so it is underconfident at the low end, as TypedBench found.
+  - J7 stands: JEV's confidence is a signal, not a gate.
+- **H2, a cheap tier matches Opus: failed** for every cheap arm. The best was JEV at 73%, against the 90% needed.
+- **H3, a cheap judge finds violations:**
+  - JEV w1 **passed**: 27 of 28 violations found, the 95% interval's lower bound 82%, precision 68%.
+  - JEV w2 and w3 **failed** narrowly: 25/28, lower bound 73%.
+  - Haiku failed at both effort levels. It answers "unclear" instead of committing, though it is nearly always right when it does commit.
+  - The pass rests on one wording and 28 positives, so it is promising, not settled.
+- **Wording sensitivity** was much smaller than TypedBench's 24 points: JEV moved 2 points, Haiku 9.
+- **Label quality is good.**
+  - Opus disagreed with history on 4 of 43 tasks.
+  - Three of those were "unclear": AUD-066 on both sides, and AUD-011 before. The code shown didn't contain enough to judge.
+  - One was a real disagreement: AUD-051 after, which Opus called "violates" at confidence 0.6.
+  - No API errors.
+
+**What this means for the design** (J24, J25):
+- JEV fits as a **recall-first filter**: wording w1, run on every hunk–ruling pair, at 0.12 s and $0.0001 a check.
+  - A JEV "conforms" is final. That missed 1 violation of 28 here.
+  - A JEV "violates" goes to Opus to confirm before Lance sees it.
+- Here JEV flagged 40 of 56 tasks, but half the tasks were violations by construction. In real diffs most code conforms. JEV cleared 54% of conforming tasks, so Opus would review roughly half the hunks instead of all of them, at a cost of about 4% of violations slipping through.
+- Haiku 5.5 is out as a drift judge at low and medium effort. Its "violates" answers are reliable (precision 0.93–1.00), so it could serve as a second opinion, but that wasn't tested as a pipeline.
+- No Sonnet arm was run. The plan ran Sonnet only if both cheap arms failed H3, and JEV w1 passed.
+
+**Still not shown:**
+- How it does on real drift: rulings in plain language, rather than audit findings with a proof line.
+- Results with more than 28 positives.
+- JEV 1.14 on wordings beyond these three.
+
+The artist-model drift audit's labelled findings are the next test set.
 
 ## 6. Minimal prototype spec
 
