@@ -9,6 +9,13 @@ Files in this folder:
 
 ## Questions for Lance first (full list in §7)
 
+**Answered 2026-12-01:**
+- Q1: JEV is the TypeSafe model (J2, ruled).
+- Q2: billing is prepaid credits with automatic refill, so dollars are real, and every model-calling part gets a hard cap (J27).
+- Q3: the benchmark ran (§5.5).
+
+The questions as first asked:
+
 1. **Q1: What is JEV here?** I found no JEV codebase. "JEV" is TypeSafe's hosted decision model `jev-1.14.0`. Our one use of it was an RR-Charts second reader, dropped on 2026-11-05. I took the brief to mean: build a routing and decision layer around RetroStation's Claude Code development work, with JEV as one candidate tier. If you meant something else, §3–§4 change. §1 and the interfaces mostly don't.
 2. **Q2: API prices or a subscription?** All dollars below are API list-price equivalents. On a subscription the goal becomes rate-limit headroom, not dollars.
 3. **Q3: answered: "Run it" (2026-12-01).** T1 ran for $0.87. Results are in §5.5: JEV works as a cheap first-pass filter for drift, and nothing cheap works as the judge. The original question follows. **Q3: May the cut-down benchmark run?** Estimate: about $3.20, or $6.40 if Haiku fails and Sonnet has to be tried. I propose a $10 cap. This replaces the first plan's $88, because past sessions and published papers already answer most of it (§5.0). It sends diff hunks and ruling text to Anthropic and TypeSafe, and no prompts or answers of yours. Nothing has been sent so far.
