@@ -321,7 +321,18 @@ Results go to the `runs` table in `route_bench.sqlite`, in the `BenchRow` shape 
 
 ### 5.4 Cost estimate (`route_bench.py estimate`, list prices of 2026-12-01)
 
-**Revised plan:** T1 only, with retrieved rulings (0 cached + 4k fresh tokens per task, 200 tasks).
+**As built** (`route_bench.py build`, 2026-12-01):
+- **The tasks.** Each of the 28 ACTIVE-fixed audit findings becomes one *pair* of tasks. Both carry the same finding text, with every sentence about the fix removed so the text doesn't give the answer away:
+  - the code its fix commit changed, as it was **before** the fix: history says "violates";
+  - the same code **after** the fix: history says "conforms".
+- **Total.** 56 tasks, 28 violating and 28 conforming. The majority baseline is 50%.
+- **Arms.** JEV and Haiku 5.5 run 3 wordings each (168 calls apiece). Opus 5.5 is the reference, asked only where a cheap arm disagreed with history, plus a 10% sample.
+- **Dry-run cost.** JEV $0.016, Haiku $0.071, Opus at most $2.18. Total under $2.30.
+- **The limits.**
+  - With 28 positives, recall of 26/28 has a 95% interval of 77–98%, so H3 can only pass at 28/28 or 27/28.
+  - The finding text often quotes the offending line. That makes "before" easier to spot than a real drift check would find it.
+
+**First plan, kept for reference:** T1 only, with retrieved rulings (0 cached + 4k fresh tokens per task, 200 tasks).
 
 | Arm | Runs | Cost |
 |---|---|---|

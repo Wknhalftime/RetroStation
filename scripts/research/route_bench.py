@@ -529,13 +529,42 @@ def main(argv: list[str] | None = None) -> None:
     e.add_argument("--tasks", type=int, default=200)
     e.add_argument("--prefix-tokens", type=int, default=25_000)
     e.add_argument("--fresh-tokens", type=int, default=3_000)
+    b = sub.add_parser("build", help="T1 tasks from the fix commits of ACTIVE-fixed findings")
+    b.add_argument("--audit-dir", type=Path, default=Path("audit"))
+    r = sub.add_parser("run", help="ask one arm the T1 tasks; stored answers are not re-asked")
+    r.add_argument("--arm", choices=["jev", "haiku", "sonnet", "opus"], required=True)
+    r.add_argument("--wordings", default="w1,w2,w3")
+    r.add_argument("--max-dollars", type=float, required=True)
+    r.add_argument("--dry-run", action="store_true", help="count calls and cost, call nothing")
+    r.add_argument("--sample", type=float, default=0.1, help="opus: share of agreed tasks too")
+    sub.add_parser("report", help="T1 accuracy, kappa, recall CI, calibration per arm")
     a = ap.parse_args(argv)
     a.db.parent.mkdir(parents=True, exist_ok=True)
-    con = sqlite3.connect(a.db)
+    con = sqlite3.connect(a.db, check_same_thread=False)  # run's workers write under a lock
     con.executescript(SCHEMA)
-    if a.cmd == "harvest":
-        result: dict[str, object] = dict(harvest(con, a.projects, a.prefix))
-        params: dict[str, object] = {"projects": str(a.projects), "prefix": a.prefix}
+    result: dict[str, object]
+    params: dict[str, object]
+    if a.cmd in ("build", "run", "report"):
+        import bench_t1
+
+        if a.cmd == "build":
+            result, params = bench_t1.build(con, a.audit_dir), {}
+        elif a.cmd == "run":
+            wordings = [w for w in a.wordings.split(",") if w]
+            if a.arm == "opus":
+                wordings = wordings[:1]  # the reference answers once per task
+            result = bench_t1.run(con, a.arm, wordings, a.max_dollars, a.dry_run, a.sample)
+            params = {
+                "arm": a.arm,
+                "wordings": wordings,
+                "max_dollars": a.max_dollars,
+                "dry_run": a.dry_run,
+            }
+        else:
+            result, params = bench_t1.report(con), {}
+    elif a.cmd == "harvest":
+        result = dict(harvest(con, a.projects, a.prefix))
+        params = {"projects": str(a.projects), "prefix": a.prefix}
     elif a.cmd == "profile":
         result, params = profile(con), {}
     else:
