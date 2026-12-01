@@ -358,11 +358,19 @@ The JEV figures assume state is billed once per request.
 
 ## 7. Open questions, ranked by how much each changes the design
 
-1. **Q1: What is JEV here?** See the top of this page.
-2. **Q2: API prices or a subscription?** See the top.
-3. **Q3: May the cut-down benchmark run, sending diff hunks and ruling text out, with a $10 cap?** See the top. Without TypeSafe the JEV arm drops out, and so does H1.
-4. **Q3b: Will you run the two-week session trial (H7)?** Routine sessions (merges, cleanup, status checks) would start on Sonnet 5.5. It changes how you work for two weeks, so it's your call.
-4. **Q4: May a drift finding ever block?** For example, a Stop hook that won't let the session end on an open flag. My default is flag only (J8).
-5. **Q5: May I test `PreToolUse` `updatedInput` on the Agent tool's `model`, in a throwaway session?** It decides whether subtask routing can be automatic or only advised.
-6. **Q6: Which implementation language?** TypeScript, as the interfaces are written, or Python, which matches the repo's hooks, CI and tooling. I'd pick Python, keeping `interfaces.ts` as the contract.
-7. **Q7: Should ledger records get a machine-checkable `checks` field?** It changes the ledger format, and the ledger is yours.
+Each question says why it is asked:
+- **[Unsure]:** I couldn't settle it from the evidence.
+- **[Gap]:** I found a conflict or loophole.
+- **[Your call]:** only you can decide.
+- **[Permission]:** the rules need your yes.
+
+None of these came from a loophole. Q6 and Q7 had sensible defaults, so I decided them (J23).
+
+1. **Q1 [Unsure]: What is JEV here?** The brief described a codebase that doesn't exist. See the top of this page.
+2. **Q2 [Unsure]: API prices or a subscription?** Only you know, and it decides whether the goal is dollars or rate limits.
+3. **Q3 [Permission]: May the cut-down benchmark run, sending diff hunks and ruling text out, with a $10 cap?** It spends money and sends your code to outside services. Without TypeSafe the JEV arm drops out, and so does H1.
+4. **Q3b [Your call]: Will you run the two-week session trial (H7)?** Routine sessions would start on Sonnet 5.5. It changes how you work.
+5. **Q4 [Your call]: May a drift finding ever block?** My default is flag only (J8), so you can leave it.
+6. **Q5 [Permission]: May I test `PreToolUse` `updatedInput` on the Agent tool's `model`, in a throwaway session?** It changes Claude Code settings. It isn't needed until subtask routing is built.
+7. ~~Q6: implementation language~~: decided, Python, with `interfaces.ts` as the contract (J23).
+8. ~~Q7: a `checks` field on ledger records~~: deferred until drift option 3 is built. The ledger is yours, so it will come back as a proposal then (J23).
