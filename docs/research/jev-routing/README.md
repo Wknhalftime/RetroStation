@@ -438,6 +438,38 @@ Fast answers were always built *as answered*. Drift came from what was added aro
 
 The report's 94 labelled lines become the next T1 set: real rulings in plain language, on real code.
 
+### 5.8 Second test: plain-language rules on the artist-model code (2026-12-01, $0.71)
+
+- **The set:** 75 tasks from the pilot audit's labels (`route_bench.py build --pilot …`), at `cb5d022c`.
+  - 5 drifts and 70 verified conformances, close to how often drift really turns up. The majority baseline is 93%.
+  - Each task is the agreed rule text plus the cited code, 20 lines either side.
+  - The audit's own notes were left out, because they give away the answer.
+
+| Arm | Drifts caught (95% CI) | False flags on conforming code | Cleared | "Unclear" | κ | p50 |
+|---|---|---|---|---|---|---|
+| JEV, rule wording r1 | **2 of 5** (0.12–0.77) | 5.7% | 77% | 16% | 0.11 | 109 ms |
+| JEV, finding wording w1 | 3 of 5 | 21% | 66% | 12% | 0.10 | 108 ms |
+| Opus 5.5 high, r1 | 3 of 5 | **0%** | 66% | 35% | 0.18 | 2.9 s |
+
+**Which drifts were caught:**
+- Both models caught the *textual* drifts: the stale `matches.work_id` text in `ARCHITECTURE.md` (D6), and "no credit" against the ruled "No credited artist" (D10).
+- **JEV missed all three behavioural drifts the audit flagged:** D1 (a released pick never re-offered), D2 (the version test) and D3 (the linker's stop rule).
+- Opus caught D2 and answered "unclear" on D1 and D3. Neither can be seen in a 40-line window: D1 spans two services and a migration, and D3 depends on what `decide()` returns.
+- Opus's 35% "unclear" rate says the same thing about the window: too little code to judge.
+
+**Verdict.** **H3 fails on real rules** for JEV, with recall 0.40. The T1 pass (§5.5) was inflated by finding text that quotes the offending line, as §5.4 warned. A per-hunk cheap filter catches wording drift, not behavioural drift. The pilot audit found the behavioural drift with agents reading the SPEC and several files at once.
+
+The cascade (JEV, then Opus on anything JEV doesn't clear) would send Opus 18 of 75 tasks, put no false flags in front of Lance, and catch only 2 of 5 drifts.
+
+**What the drift checker becomes** (J30, superseding J24):
+1. **Deterministic checks on every PR**, at no cost: the three J29 targets.
+   - Ledger or SPEC text that attributes a detail to Lance when he only gave permission. Compare quoted "Lance's words" with the session transcripts.
+   - A SPEC promise with no test that names it. D1 would have been caught.
+   - A docstring that claims "uses X's rule" while the code doesn't call X. D2 would have been caught.
+   - Rulings missing `supersedes`, and stale `check pending` entries.
+2. **An agent audit per phase or PR, on the plan.** This is the pilot's method, at no extra cost: readers with the SPEC and repo access, then verifiers who try to refute each finding. It found every flag in §5.7 at no cost to Lance's attention until the report.
+3. **JEV only as an optional wording check.** It is not on the path that catches the drift that matters.
+
 ## 6. Minimal prototype spec
 
 1. **Extend `route_bench.py`** with:

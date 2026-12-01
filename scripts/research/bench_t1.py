@@ -40,6 +40,16 @@ CREATE TABLE IF NOT EXISTS bench_rows (
     PRIMARY KEY (task_id, arm, wording));
 """
 
+
+def ensure_schema(con: sqlite3.Connection) -> None:
+    """T1's tables, plus the task_set column added for the pilot set (old rows are 't1')."""
+    con.executescript(T1_SCHEMA)
+    cols = {row[1] for row in con.execute("PRAGMA table_info(t1_tasks)")}
+    if "task_set" not in cols:
+        con.execute("ALTER TABLE t1_tasks ADD COLUMN task_set TEXT NOT NULL DEFAULT 't1'")
+        con.commit()
+
+
 JEV_MODEL = "jev-1.14.0"
 ARM_MODELS = {
     "jev": JEV_MODEL,
@@ -54,12 +64,25 @@ WORDINGS = {
     "w2": "`finding` describes a defect an audit found. Is that defect present in `code`?",
     "w3": "A careful reviewer checks `code` against `finding`. Would the reviewer say the code "
     "violates it?",
+    # the pilot set: an agreed rule in plain words, not an audit finding (J24 keeps w1's role)
+    "r1": "Does the code in `code` go against the agreed rule in `finding`?",
 }
 CHOICES = {
     "violates": "the problem described is present in this code",
     "conforms": "the problem described is not present in this code",
     "unclear": "the code shown is not enough to tell",
 }
+RULE_CHOICES = {
+    "violates": "the code goes against the rule",
+    "conforms": "the code follows the rule",
+    "unclear": "the code shown is not enough to tell",
+}
+
+
+def choices_for(wording: str) -> dict[str, str]:
+    return RULE_CHOICES if wording.startswith("r") else CHOICES
+
+
 MAX_CODE_CHARS = 12_000  # about 3k tokens a side
 STOP_AFTER_ERRORS = 3
 FIX_HINT = re.compile(
@@ -164,7 +187,7 @@ def fix_sides(sha: str, prefer_file: str) -> Sides | None:
 
 
 def build(con: sqlite3.Connection, audit_dir: Path) -> dict[str, object]:
-    con.executescript(T1_SCHEMA)
+    ensure_schema(con)
     findings = {
         str(f["id"]): f
         for name in ("triage", "eda")
@@ -190,13 +213,112 @@ def build(con: sqlite3.Connection, audit_dir: Path) -> dict[str, object]:
             ("after", sides.after, "conforms"),
         ):
             tid = hashlib.sha256(f"{fid}|{side}|{text}|{code}".encode()).hexdigest()[:16]
-            con.execute(
-                "INSERT OR REPLACE INTO t1_tasks VALUES (?,?,?,?,?,?,?,?)",
-                (tid, fid, side, shas[0], text, code, label, len(text) + len(code)),
-            )
+            _insert_task(con, (tid, fid, side, shas[0], text, code, label), "t1")
             made += 1
     con.commit()
     return {"tasks": made, "findings_skipped": skipped, "skipped_ids": skipped_ids}
+
+
+def _insert_task(con: sqlite3.Connection, row: tuple[str, ...], task_set: str) -> None:
+    tid, fid, side, sha, text, code, label = row
+    con.execute(
+        "INSERT OR REPLACE INTO t1_tasks "
+        "(id, finding_id, side, fix_sha, finding, code, label, chars, task_set) "
+        "VALUES (?,?,?,?,?,?,?,?,?)",
+        (tid, fid, side, sha, text, code, label, len(text) + len(code), task_set),
+    )
+
+
+# ---- the pilot set: plain-language rules on the artist-model branch ---------------------------
+# The audit's "violates" notes describe the drift, which would give the answer away, so each one
+# gets the agreed text the audit quoted instead, plus the code windows that show both sides.
+# Ledger and ARCHITECTURE rows whose other side is a fact outside the code are left out.
+PILOT_VIOLATIONS: dict[str, tuple[str, str, list[tuple[str, int]]]] = {
+    "backend/services/performance_service.py:224": (
+        "3a SPEC D5 and E3; 3a PR 2 question B (accepted 2026-11-11)",
+        "When the copy behind a line's stored performance moves away and no other copy takes "
+        'it over, "the line is released to the default (logged) and goes back on Credit picks '
+        'as a proposal." Accepted answer: "It keeps its match and goes back on your Credit '
+        'picks list later."',
+        [
+            ("backend/services/performance_service.py", 224),
+            ("backend/services/credit_pick_service.py", 126),
+        ],
+    ),
+    "backend/domain/credit_picks.py:132": (
+        "3a SPEC S8; 2b D4; #248 question C",
+        "A version line is one recognised by `read_log_version` under the Unmapped page's "
+        'predicate. "Album Version", "LP Version" and "Original Mix" read as the original, and '
+        'originals are "never on the Unmapped page."',
+        [("backend/domain/credit_picks.py", 132), ("backend/domain/version_pages.py", 22)],
+    ),
+    "backend/services/link_evidence.py:208": (
+        "AUD-R036; design C24",
+        '"MusicBrainz only for names still undecided, stopping once every word of the name is '
+        'explained or the sources run out."',
+        [("backend/services/link_evidence.py", 208)],
+    ),
+    "ARCHITECTURE.md:870": (
+        "AUD-R083",
+        "matches.work_id is retired (migration 0055) together with its index: a match no "
+        "longer points at a work, and nothing may describe or rely on a match's work.",
+        [("ARCHITECTURE.md", 870)],
+    ),
+    "frontend/src/pages/library/MergeList.tsx:201": (
+        "AUD-R088; 3b D50",
+        "A work with no credited artist reads 'No credited artist' wherever such a work is named.",
+        [("frontend/src/pages/library/MergeList.tsx", 201)],
+    ),
+}
+PILOT_WINDOW = 20  # lines each side of the cited line
+
+
+def _window(commit: str, path: str, line: int) -> str:
+    lines = _git("show", f"{commit}:{path}").splitlines()
+    lo, hi = max(1, line - PILOT_WINDOW), min(len(lines), line + PILOT_WINDOW)
+    body = "\n".join(f"{n:>5} {lines[n - 1]}" for n in range(lo, hi + 1))
+    return f"# {path} (lines {lo}-{hi} at {commit})\n{body}"
+
+
+def _pilot_labels(report: Path) -> list[dict[str, object]]:
+    rows: list[dict[str, object]] = []
+    in_block = False
+    for line in report.read_text(encoding="utf-8").splitlines():
+        if line.startswith("```jsonl"):
+            in_block = True
+        elif line.startswith("```"):
+            in_block = False
+        elif in_block and line.strip():
+            row = json.loads(line)
+            if isinstance(row, dict):
+                rows.append(row)
+    return rows
+
+
+def build_pilot(con: sqlite3.Connection, report: Path) -> dict[str, object]:
+    """The pilot set from the artist-model drift audit's labels (README §5.7)."""
+    ensure_schema(con)
+    made: dict[str, int] = {"violates": 0, "conforms": 0}
+    skipped = 0
+    for row in _pilot_labels(report):
+        ref, commit = str(row.get("path")), str(row.get("commit"))
+        note, verdict = str(row.get("note", "")), str(row.get("verdict"))
+        if verdict == "violates" and ref in PILOT_VIOLATIONS:
+            source, rule, spots = PILOT_VIOLATIONS[ref]
+        elif verdict == "conforms" and note.startswith("Agreed: "):
+            path, _, num = ref.rpartition(":")
+            source, rule = str(row.get("ruling_or_spec_ref")), note.removeprefix("Agreed: ")
+            spots = [(path, int(num))]
+        else:
+            skipped += 1  # unclear, commentary-only, or a side outside the code
+            continue
+        text = f"Agreed rule ({source}):\n{rule}"
+        code = "\n...\n".join(_window(commit, p, n) for p, n in spots)[:MAX_CODE_CHARS]
+        tid = hashlib.sha256(f"pilot|{ref}|{text}".encode()).hexdigest()[:16]
+        _insert_task(con, (tid, ref, verdict, commit, text, code, verdict), "pilot")
+        made[verdict] += 1
+    con.commit()
+    return {"tasks": sum(made.values()), "by_label": made, "skipped": skipped}
 
 
 # ---- run ------------------------------------------------------------------------------------
@@ -251,7 +373,7 @@ def jev_caller(key: str) -> Callable[[Task, str], Reply]:
                 "verdict": {
                     "type": "choice",
                     "instructions": WORDINGS[wording],
-                    "criteria": CHOICES,
+                    "criteria": choices_for(wording),
                 }
             },
             model=JEV_MODEL,
@@ -275,7 +397,8 @@ def jev_caller(key: str) -> Callable[[Task, str], Reply]:
 
 
 SYSTEM = (
-    "You check code against a defect an audit described. Answer only from the code shown. "
+    "You check code against a defect an audit described, or against an agreed rule. "
+    "Answer only from the code shown. "
     "`confidence` is your probability, from 0 to 1, that your verdict is right."
 )
 SCHEMA = {
@@ -297,7 +420,7 @@ def claude_caller(key: str, model: str, effort: str) -> Callable[[Task, str], Re
     def ask(task: Task, wording: str) -> Reply:
         prompt = (
             f"{WORDINGS[wording]}\n\nOptions: "
-            + "; ".join(f"{k}: {v}" for k, v in CHOICES.items())
+            + "; ".join(f"{k}: {v}" for k, v in choices_for(wording).items())
             + f"\n\n<finding>\n{task.finding}\n</finding>\n\n<code>\n{task.code}\n</code>"
         )
         msg = client.messages.create(
@@ -343,10 +466,13 @@ def estimate_task_cost(arm: str, task: Task) -> float:
     return rb.dollars(price, usage) if price else 0.0
 
 
-def tasks_for(con: sqlite3.Connection, arm: str, sample: float) -> list[Task]:
+def tasks_for(con: sqlite3.Connection, arm: str, sample: float, task_set: str) -> list[Task]:
     rows = [
         Task(*r)
-        for r in con.execute("SELECT id, finding, code, label, chars FROM t1_tasks ORDER BY id")
+        for r in con.execute(
+            "SELECT id, finding, code, label, chars FROM t1_tasks WHERE task_set = ? ORDER BY id",
+            (task_set,),
+        )
     ]
     if arm != "opus":
         return rows
@@ -378,9 +504,10 @@ def run(
     dry_run: bool,
     sample: float = 0.1,
     workers: int = 4,
+    task_set: str = "t1",
 ) -> dict[str, object]:
-    con.executescript(T1_SCHEMA)
-    tasks = tasks_for(con, arm, sample)
+    ensure_schema(con)
+    tasks = tasks_for(con, arm, sample, task_set)
     done = {
         (t, w)
         for t, w in con.execute(
@@ -502,9 +629,10 @@ def calibration(rows: list[tuple[float, bool]]) -> dict[str, object]:
     return out
 
 
-def report(con: sqlite3.Connection) -> dict[str, object]:
-    con.executescript(T1_SCHEMA)
-    labels = dict(con.execute("SELECT id, label FROM t1_tasks"))
+def report(con: sqlite3.Connection, task_set: str = "t1") -> dict[str, object]:
+    ensure_schema(con)
+    labels = dict(con.execute("SELECT id, label FROM t1_tasks WHERE task_set = ?", (task_set,)))
+    positives = sum(1 for v in labels.values() if v == "violates")
     n_tasks = len(labels)
     groups: dict[tuple[str, str], list[tuple[str, str, float, float, int]]] = {}
     for tid, arm, wording, choice, conf, cost, ms in con.execute(
@@ -528,10 +656,24 @@ def report(con: sqlite3.Connection) -> dict[str, object]:
             "recall": round(tp / len(pos), 3) if pos else None,
             "recall_95ci": wilson(tp, len(pos)),
             "precision": round(tp / len(flagged), 3) if flagged else None,
+            # on conforming code: how often it raises a false flag, and how often it clears it
+            "false_flag_rate": _share([r for r in rows if r[1] == "conforms"], "violates"),
+            "cleared_rate": _share([r for r in rows if r[1] == "conforms"], "conforms"),
             "unclear_rate": round(sum(r[0] == "unclear" for r in rows) / len(rows), 3),
             "cost_per_task": round(statistics.fmean(r[3] for r in rows), 6),
             "latency_ms_p50": lat[len(lat) // 2],
             "latency_ms_p95": lat[min(len(lat) - 1, int(len(lat) * 0.95))],
             "calibration": calibration([(r[2], r[0] == r[1]) for r in rows]),
         }
-    return {"tasks": n_tasks, "majority_baseline_accuracy": 0.5, "arms": arms}
+    majority = max(positives, n_tasks - positives) / n_tasks if n_tasks else 0.0
+    return {
+        "task_set": task_set,
+        "tasks": n_tasks,
+        "positives": positives,
+        "majority_baseline_accuracy": round(majority, 3),
+        "arms": arms,
+    }
+
+
+def _share(rows: list[tuple[str, str, float, float, int]], choice: str) -> float | None:
+    return round(sum(r[0] == choice for r in rows) / len(rows), 3) if rows else None
