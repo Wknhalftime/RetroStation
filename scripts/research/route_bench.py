@@ -45,6 +45,7 @@ class Price:
 
 PRICES: dict[str, Price] = {
     "claude-fable-5-2": Price(8, 10, 16, 0.20, 40),
+    # Fable 5.1 / 5: base, read and output from the page; cache writes INFERRED (1.25x / 2x base)
     "claude-fable-5-1": Price(10, 12.5, 20, 0.25, 50),
     "claude-fable-5": Price(10, 12.5, 20, 0.25, 50),
     "claude-opus-5-5": Price(4, 5, 8, 0.20, 20),
@@ -114,18 +115,22 @@ def _count(value: object) -> int:
     return value if isinstance(value, int) else 0
 
 
-def parse_usage(raw: dict[str, object]) -> Usage:
-    """Token counts from a transcript's usage block.
+def parse_usage(raw: dict[str, object], outer_model: str) -> dict[str, Usage]:
+    """Token counts from a transcript's usage block, per model that ran.
 
     Claude Code records the real counts under `iterations` and may leave the top-level counts at
-    zero, so iterations win when present. The cache-write split comes from `cache_creation`.
+    zero, so iterations win when present. An advisor iteration names its own model and is priced
+    as that model. The cache-write split comes from `cache_creation`.
     """
     iterations = raw.get("iterations")
     rows = iterations if isinstance(iterations, list) and iterations else [raw]
-    total = [0, 0, 0, 0, 0]
+    totals: dict[str, list[int]] = {}
     for row in rows:
         if not isinstance(row, dict):
             continue
+        model = row.get("model")
+        key = model if isinstance(model, str) and model else outer_model
+        total = totals.setdefault(key, [0, 0, 0, 0, 0])
         creation = row.get("cache_creation")
         w5 = w1 = 0
         if isinstance(creation, dict):
@@ -140,13 +145,19 @@ def parse_usage(raw: dict[str, object]) -> Usage:
             _count(row.get("cache_read_input_tokens")),
             _count(row.get("output_tokens")),
         )
-        total = [a + b for a, b in zip(total, counts, strict=True)]
-    return Usage(*total)
+        total[:] = [a + b for a, b in zip(total, counts, strict=True)]
+    return {model: Usage(*t) for model, t in totals.items()}
 
 
 def real_prompt_text(line: dict[str, object]) -> str | None:
-    """The text a person typed, or None for tool results, summaries and harness-injected turns."""
+    """The text a person typed, or None for tool results, summaries and harness-injected turns.
+
+    `turnOrigin` marks turns the app or another session sent (task_notification, sdk,
+    host_synthetic, auto_continuation); only "human", or no origin (older versions), counts.
+    """
     if line.get("type") != "user" or line.get("isMeta") or line.get("isCompactSummary"):
+        return None
+    if line.get("turnOrigin") not in (None, "human"):
         return None
     if line.get("isVisibleInTranscriptOnly") or line.get("isSidechain"):
         return None
@@ -244,27 +255,30 @@ def harvest_file(con: sqlite3.Connection, path: Path, project: str) -> tuple[int
         usage_raw = message.get("usage")
         if not isinstance(usage_raw, dict) or not message.get("id"):
             continue
-        u = parse_usage(usage_raw)
-        # one API message is split over several lines that repeat its usage: keep one row per id
-        con.execute(
-            """INSERT INTO messages VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)
-               ON CONFLICT(id) DO UPDATE SET output = max(output, excluded.output)""",
-            (
-                message["id"],
-                line.get("sessionId"),
-                project,
-                line.get("timestamp"),
-                message.get("model"),
-                line.get("effort"),
-                int(bool(line.get("isSidechain"))),
-                current_prompt,
-                u.input,
-                u.write_5m,
-                u.write_1h,
-                u.cache_read,
-                u.output,
-            ),
-        )
+        outer = str(message.get("model"))
+        for model, u in parse_usage(usage_raw, outer).items():
+            # one API message is split over several lines that repeat its usage: one row per id;
+            # an advisor's share gets its own row so it is priced as its own model
+            row_id = str(message["id"]) if model == outer else f"{message['id']}#{model}"
+            con.execute(
+                """INSERT INTO messages VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)
+                   ON CONFLICT(id) DO UPDATE SET output = max(output, excluded.output)""",
+                (
+                    row_id,
+                    line.get("sessionId"),
+                    project,
+                    line.get("timestamp"),
+                    model,
+                    line.get("effort"),
+                    int(bool(line.get("isSidechain"))),
+                    current_prompt,
+                    u.input,
+                    u.write_5m,
+                    u.write_1h,
+                    u.cache_read,
+                    u.output,
+                ),
+            )
         messages += 1
     return prompts, messages
 
@@ -460,6 +474,7 @@ def default_arms(prefix: int, fresh: int) -> list[Arm]:
         Arm("jev", "jev-1.14.0", prefix, fresh, 0),
         Arm("haiku", "claude-haiku-5-5", prefix, fresh, 300),
         Arm("sonnet", "claude-sonnet-5-5", prefix, fresh, 800),
+        Arm("opus-low-effort", "claude-opus-5-5", prefix, fresh, 400),
         Arm("opus-reference", "claude-opus-5-5", prefix, fresh, 1500),
     ]
 
@@ -475,7 +490,9 @@ def estimate(tasks: int, prefix: int, fresh: int) -> dict[str, object]:
         "dollars_by_arm": per_arm,
         "dollars_total": round(sum(per_arm.values()), 4),
         "note": "JEV state may be billed once per request or once per question; this "
-        "assumes once per request (unverified).",
+        "assumes once per request (unverified). JEV needs prefix + fresh <= 32k per question. "
+        "The cascade arm is simulated from the stored per-arm rows and costs nothing extra.",
+        "jev_fits_32k": prefix + fresh <= 32_000,
     }
 
 
