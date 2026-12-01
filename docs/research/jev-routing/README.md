@@ -417,6 +417,27 @@ Lance, 2026-12-01: "Money isn't the only thing I'm saving, time." On the $200/mo
 - **Re-check fast approvals (J22).** A rushed "yes" costs time later, when the work it led to has to be undone.
 - **Session routing (H7) only pays in speed.** Sonnet 5.5 is rated "Fast" against Opus 5.5's "Moderate", but every correction it causes costs Lance more than the seconds it saves. H7 is now scored on corrections and time-to-done per routine session, not dollars. With no limits being hit, it is low priority unless Opus feels slow.
 
+### 5.7 Pilot: artist-model drift audit (2026-12-01)
+
+The full report is [pilot/artist-model-drift-2026-12.md](pilot/artist-model-drift-2026-12.md). It was done by hand by six reviewers, with independent verifiers. I re-checked the three code findings at `cb5d022c`.
+
+- **What was built mostly matches what was agreed.** All 70 re-checked "conforms" citations held.
+- **Two code gaps, both in 3a Credit picks, neither live:**
+  - D1: a released pick is never offered again.
+  - D2: "(Album Version)" counts as a version.
+- **One design rule not built as written:** D3, the linker stops at the first link.
+- **The rest is paperwork.**
+- **Nothing from the artist model runs on dev.** All of it lands at the phase 7 cutover.
+
+**Where drift actually got in** (J29). This is the drift checker's target list:
+1. **Ruling text that claims Lance's approval** for details he OK'd only as a permission, or that the coordinator filled in after a fast "yes": D4 (4.1 caps) and D5 (3b mechanics).
+2. **A ruled behaviour that a later phase re-implements its own way:** D2.
+3. **A SPEC promise that no test pins:** D1 ("goes back on Credit picks").
+
+Fast answers were always built *as answered*. Drift came from what was added around them.
+
+The report's 94 labelled lines become the next T1 set: real rulings in plain language, on real code.
+
 ## 6. Minimal prototype spec
 
 1. **Extend `route_bench.py`** with:
