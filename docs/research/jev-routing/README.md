@@ -30,6 +30,7 @@ Files in this folder:
 - **JEV's real offer is calibrated probabilities, and those are unproven on text.** In RR-Charts, where Jev and our reader disagreed, Jev's firm answers were right only 53–68% of the time.
 - **The strongest model's past answers to your questions are already on record.** On 228 answered questions, Opus 5.5 marked an option "(Recommended)" with the full session in view, and you chose it 180 times (79%). On 22 questions you typed an answer of your own.
   - About one recommendation in five is overridden, so these decisions are genuinely yours. They stay with you (J18), and that part of the benchmark is dropped.
+  - **79% is agreement, not correctness** (J22). Lance takes the recommendation when he's in a hurry and corrects it later. Recommendations were taken in a median 38 s, and 41 of 194 within 15 s per question; the other answers took 67–82 s. Work that follows a fast approval is where drift can get in unnoticed, so it is the first place a drift check should look.
 
 ## 1. Current state, with file references
 
@@ -163,6 +164,16 @@ Sources: platform.claude.com/docs/en/about-claude/pricing and models/overview (d
   - Opus 5.5: 180 of 228 (79%). Opus 4.7: 9 of 19.
   - Overall: 194 of 255 questions that carried a recommendation (76%).
   - On 22 questions Lance typed his own answer.
+- **Time to answer, per question:**
+
+  | Answer | n | Median | Within 15 s |
+  |---|---|---|---|
+  | Took the recommendation | 194 | 38 s | 41 (21%) |
+  | Chose another listed option | 39 | 67 s | 6 (15%) |
+  | Typed own answer | 34 | 82 s | 0 |
+  | No recommendation offered | 30 | 42 s | 4 (13%) |
+
+  Lance says he sometimes takes the recommendation because he is in a hurry, and says no or asks for clarification later. So agreement measures his clicks, not whether the choice was right (J22).
 
 ### 2.6 Not measured
 
@@ -208,7 +219,8 @@ Sources: platform.claude.com/docs/en/about-claude/pricing and models/overview (d
   - "Does this backend change need an `ARCHITECTURE.md` update?" CLAUDE.md requires one in the same PR.
   - "Which rulings apply to this file?"
   - "Has Lance already ruled this?" Search the ledger and the decision logs before asking.
-- **Predict, don't decide:** pre-select the likely answer in `AskUserQuestion`, only if H5 beats the 72% first-option baseline. Lance still clicks.
+- **Re-check fast approvals (J22):** when a recommendation is taken within 15 s, tag the decision, and have the drift check compare the resulting work with the spec at the next PR. This catches a rushed "yes" before it piles up.
+- **Pilot target:** the artist-model work (`feat/artist-model`, week 4, design and phase SPECs in the main checkout's git-ignored `docs/superpowers/specs/`). Lance has said he no longer knows what it is doing. A read-only drift audit there is the first real use of the checker, and its findings become labelled T1 data.
 
 ## 4. Recommended design
 
@@ -250,7 +262,7 @@ flowchart LR
 Testing should cover only what neither source settles.
 
 **From our own history (free, already measured):**
-- **What the strong model says about Lance's questions.** Opus 5.5's past recommendations are on record, made with full session context, and they matched Lance 79% of the time (§2.5). A cheap model seeing less context would be benchmarked against a ceiling it can't reach, and auto-deciding would be wrong about one time in five. **T3 and H5 are dropped** (J18).
+- **What the strong model says about Lance's questions.** Opus 5.5's past recommendations are on record, made with full session context. Lance took them 79% of the time (§2.5), but some of those were rushed clicks, so the true agreement is lower and can't be read from the clicks (J22). Either way, auto-deciding would be wrong at least one time in five. **T3 and H5 are dropped** (J18).
 - **Which hunks broke a rule.** The 28 ACTIVE-fixed findings name their fix commits, and the audit and Lance already judged those. The positives in T1 need no model reference.
 - **Whether a mid-session switch pays.** It doesn't (§2.3, J15).
 
