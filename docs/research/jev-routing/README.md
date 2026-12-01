@@ -11,7 +11,7 @@ Files in this folder:
 
 1. **Q1: What is JEV here?** I found no JEV codebase. "JEV" is TypeSafe's hosted decision model `jev-1.14.0`. Our one use of it was an RR-Charts second reader, dropped on 2026-11-05. I took the brief to mean: build a routing and decision layer around RetroStation's Claude Code development work, with JEV as one candidate tier. If you meant something else, §3–§4 change. §1 and the interfaces mostly don't.
 2. **Q2: API prices or a subscription?** All dollars below are API list-price equivalents. On a subscription the goal becomes rate-limit headroom, not dollars.
-3. **Q3: May the benchmark run?** Estimate: about $88 at list prices. I propose a $110 cap. It sends diff hunks, ruling text, sampled past prompts and your past answers to Anthropic, and the same to TypeSafe for the JEV arm. Nothing has been sent so far.
+3. **Q3: May the cut-down benchmark run?** Estimate: about $3.20, or $6.40 if Haiku fails and Sonnet has to be tried. I propose a $10 cap. This replaces the first plan's $88, because past sessions and published papers already answer most of it (§5.0). It sends diff hunks and ruling text to Anthropic and TypeSafe, and no prompts or answers of yours. Nothing has been sent so far.
 
 ## Findings in brief
 
@@ -28,9 +28,8 @@ Files in this folder:
   - JEV is the cheapest when each check sends a small, unique context (retrieved rulings): $0.03 against $0.11 for 200 checks.
   - Haiku 5.5 is cheaper when a large stable context repeats, because JEV has no caching: $0.24 against $0.14.
 - **JEV's real offer is calibrated probabilities, and those are unproven on text.** In RR-Charts, where Jev and our reader disagreed, Jev's firm answers were right only 53–68% of the time.
-- **Your past `AskUserQuestion` answers are real ground truth**: 328 questions, and 297 answers parse to an option. One caution:
-  - 278 of the 328 put a "(Recommended)" option first, and you picked the first option in 72% of answered questions.
-  - So "a cheap model predicts your choice" must beat 72%, not 50%.
+- **The strongest model's past answers to your questions are already on record.** On 228 answered questions, Opus 5.5 marked an option "(Recommended)" with the full session in view, and you chose it 180 times (79%). On 22 questions you typed an answer of your own.
+  - About one recommendation in five is overridden, so these decisions are genuinely yours. They stay with you (J18), and that part of the benchmark is dropped.
 
 ## 1. Current state, with file references
 
@@ -160,11 +159,16 @@ Sources: platform.claude.com/docs/en/about-claude/pricing and models/overview (d
 - 297 answers parse to an option.
 - 278 questions put a "(Recommended)" option first. Lance picked the first option in 213 of 297 (72%), and 194 of those 213 were labelled "(Recommended)".
 - The headers are spread thin: the top one, "Scope", appears 9 times. A lookup table of past answers won't cover new questions.
+- **The asking model's recommendation against Lance's choice:**
+  - Opus 5.5: 180 of 228 (79%). Opus 4.7: 9 of 19.
+  - Overall: 194 of 255 questions that carried a recommendation (76%).
+  - On 22 questions Lance typed his own answer.
 
 ### 2.6 Not measured
 
-- Any model's quality on any task.
-- JEV latency, and whether JEV bills the state once per request or once per question.
+- Any model's quality on our tasks.
+- JEV latency on our inputs. Third-party figures for jev-1.13.0 are 0.36 s mean and 233 ms median (§5.0).
+- Whether JEV bills the state once per request or once per question.
 - Whether `updatedInput` rewrites the Agent tool's `model`.
 - Subagent spend by subagent type.
 - Lance's real bill.
@@ -241,6 +245,31 @@ flowchart LR
 
 ## 5. Evaluation plan
 
+### 5.0 What history and published benchmarks already answer
+
+Testing should cover only what neither source settles.
+
+**From our own history (free, already measured):**
+- **What the strong model says about Lance's questions.** Opus 5.5's past recommendations are on record, made with full session context, and they matched Lance 79% of the time (§2.5). A cheap model seeing less context would be benchmarked against a ceiling it can't reach, and auto-deciding would be wrong about one time in five. **T3 and H5 are dropped** (J18).
+- **Which hunks broke a rule.** The 28 ACTIVE-fixed findings name their fix commits, and the audit and Lance already judged those. The positives in T1 need no model reference.
+- **Whether a mid-session switch pays.** It doesn't (§2.3, J15).
+
+**From published work** (read 2026-12-01; the Jev papers cover jev-1.13.0, not the 1.14.0 we would use):
+- **Jev's calibration on generic text decisions** is studied:
+  - [arXiv 2609.37647](https://arxiv.org/abs/2609.37647) ran 37 datasets: pooled Choice ECE 0.028, with miscalibration "almost always overconfidence", selective prediction working, and $9.15 for 346k requests at 0.36 s mean.
+  - [TypedBench, arXiv 2610.11392](https://arxiv.org/abs/2610.11392) used policy-rule tasks and found it "systematically underconfident" and "wording-sensitive": the wording alone moved accuracy 24 points, and its probabilities can do worse than its top answer when errors have unequal costs. It stays accurate up to 30k-token states, with a 233 ms median.
+  - **What carries over:** Jev is roughly calibrated, the direction of error varies by task, and the prompt wording matters more than the model. So our test runs 3 wordings, and confidence stays a signal, never a gate (J7 stands).
+  - **What doesn't:** neither paper tested code, diffs, Claude baselines or jev-1.14.0.
+- **Routing in general:**
+  - [RouterBench](https://arxiv.org/abs/2403.12031) (2024, older models) found a 2–5x cost spread at similar quality on stateless tasks.
+  - [LLMRouterBench](https://arxiv.org/abs/2601.07206) (2026, 33 models) found many routers, including OpenRouter, don't beat simply using the best single model.
+  - Both test single calls with no cache, which is the opposite of our sessions. They support J12 (beat the single-model baseline first) and add nothing about session routing.
+- **Measuring judges:** [Reliability without Validity, arXiv 2606.19544](https://arxiv.org/abs/2606.19544) shows raw agreement overstates judge quality. **We report Cohen's κ** (chance-corrected), not raw agreement (J19). [CodeJudgeBench](https://arxiv.org/abs/2507.10535) judges whether code is correct, not whether it follows a project's rules, so it doesn't stand in for T1.
+
+**What is left to test:**
+1. Does a cheap tier (JEV or Haiku 5.5) judge *our* ruling conformance on *our* diffs? (T1, H2, H3, H1 on our domain)
+2. Does session-start routing (G) hold up? This is better tested as a live trial than simulated: routine sessions start on Sonnet 5.5 for two weeks, and we count corrections against Opus sessions, from the transcripts (J20). It costs nothing extra.
+
 ### 5.1 Hypotheses and thresholds (fixed before any run)
 
 | ID | Hypothesis | Pass | If it fails |
@@ -250,8 +279,9 @@ flowchart LR
 | H2 | A cheap tier plus escalation matches Opus on typed decisions for much less | Agreement ≥ 90% **and** ≥ 10 points above the majority-class baseline, cost ≤ 40% of all-Opus, escalation ≤ 30% | Use Opus at low effort (F) instead |
 | H3 | A cheap ruling judge finds violations | Recall ≥ 90% with the 95% interval's lower bound ≥ 80%, precision ≥ 50% on a balanced set | Drift stays deterministic plus Opus samples |
 | H4 | (measured) Prompts repeat enough to cache | ≥ 5% | **Failed: 1.31%.** No prompt cache (J9) |
-| H5 | A cheap model predicts Lance's choice | Top-1 accuracy ≥ 10 points above the always-first-option baseline (72% today), measured with "(Recommended)" stripped and options shuffled | No pre-selection |
-| H6 | Opus 5.5 at low effort matches Opus at high on typed decisions | Agreement ≥ 95% at ≤ 50% cost | A cascade must beat F to be built (J12) |
+| ~~H5~~ | ~~A cheap model predicts Lance's choice~~ | Dropped (J18): Opus's own past recommendations already match only 79% | Questions stay with Lance |
+| ~~H6~~ | ~~Opus at low effort matches Opus at high on typed decisions~~ | Dropped for typed decisions: they cost under $0.05 even on Opus, so the cascade-or-effort choice is worth cents. Effort routing (F) is tested in the session trial (J20) | |
+| H7 | Session-start routing: routine sessions on Sonnet 5.5 need no more corrections than routine sessions on Opus | Correction rate per session (Lance redirecting or undoing work, counted from transcripts) within 1.25x of Opus, over two weeks | Sessions stay on Opus. Use effort (F) only |
 
 ### 5.2 Benchmark sets, from real history
 
@@ -259,20 +289,17 @@ flowchart LR
   - Positives: the hunks a fix commit changed, taken from that commit's parent. The 28 ACTIVE-fixed findings name their fix commits; three checked so far exist.
   - That gives roughly 28 findings' worth of positives. Recall of 26/28 has a 95% Wilson interval of 77–98%, so 28 can't show ≥ 90%. I'll add seeded violations, such as a forbidden import or a removed guard, to reach about 100 positives.
   - Scored balanced against 100 random hunks from merged PRs, with the majority baseline reported.
-  - Reference: Opus 5.5 at high effort, with 10% spot-checked by Lance.
-- **T2, tier needed.** 200 sampled past prompts with their session outcome.
-  - Reference: Opus judging which tier would have sufficed, plus whether Lance had to correct the work.
-  - This is the weakest label, and I'll report it that way.
-- **T3, Lance's choice.** The 297 answered `AskUserQuestion` questions, each with a short context.
-  - Reference: **Lance's real answer**.
-  - Options are shuffled and the "(Recommended)" labels stripped.
+  - Reference: history for the positives (the fix commits). Opus 5.5 at high effort only where the cheap arms disagree with history, plus a 10% sample of negatives, with Lance spot-checking.
+  - Each cheap arm runs 3 prompt wordings, because TypedBench found wording moves Jev 24 points.
+- ~~**T2, tier needed**~~ is replaced by the live session trial H7. A model's guess at which tier "would have sufficed" is weaker evidence than real sessions run on that tier (J20).
+- ~~**T3, Lance's choice**~~ is dropped (J18).
 
 ### 5.3 Metrics per arm
 
-The arms are JEV, Haiku 5.5, Sonnet 5.5, Opus 5.5 at low effort, and the Opus 5.5 reference. The cascade is simulated from the stored rows, at no extra cost.
+The arms run in order: JEV and Haiku 5.5 first, Sonnet 5.5 only if both fail H3, and Opus only as a reference on disagreements. The cascade is simulated from the stored rows, at no extra cost.
 
 For each, measure:
-- agreement with the reference, and its margin over the baseline
+- Cohen's κ against the reference, and the margin over the majority baseline (raw agreement too, but not as the headline)
 - calibration (a reliability curve)
 - cost per task and per completed task
 - latency (p50 and p95)
@@ -282,15 +309,21 @@ Results go to the `runs` table in `route_bench.sqlite`, in the `BenchRow` shape 
 
 ### 5.4 Cost estimate (`route_bench.py estimate`, list prices of 2026-12-01)
 
-| Set | Tasks | Shape (cached + fresh tokens) | JEV | Haiku | Sonnet | Opus low | Opus ref | Total |
-|---|---|---|---|---|---|---|---|---|
-| T1 | 200 | 25k + 3k | $0.24 | $0.14 | $3.36 | $5.12 | $9.52 | $18.38 |
-| T1, retrieved rulings | 200 | 0 + 4k | $0.03 | $0.11 | $3.20 | $4.80 | $9.20 | $17.34 |
-| T2 | 200 | 20k + 6k | $0.22 | $0.19 | $4.45 | $7.30 | $11.70 | $23.85 |
-| T3 | 328 | 20k + 8k | $0.39 | $0.38 | $8.58 | $14.53 | $21.74 | $45.61 |
-| **All** (T1 at full shape) | | | | | | | | **about $88. Proposed cap: $110** |
+**Revised plan:** T1 only, with retrieved rulings (0 cached + 4k fresh tokens per task, 200 tasks).
 
-Every shape fits JEV's 32k-per-question limit. The JEV figures assume state is billed once per request.
+| Arm | Runs | Cost |
+|---|---|---|
+| JEV, 3 wordings | 600 | $0.10 |
+| Haiku 5.5, 3 wordings | 600 | $0.33 |
+| Opus 5.5 reference on about 60 disagreements and sampled negatives | 60 | $2.76 |
+| Sonnet 5.5, only if JEV and Haiku both fail H3 | 200 | ($3.20) |
+| **Total** | | **about $3.20, at most $6.40. Proposed cap: $10** |
+
+The session trial (H7) costs nothing beyond normal work: it may well save money.
+
+*Superseded first plan* (T1+T2+T3 on five arms each): about $88, cap $110. See J17.
+
+The JEV figures assume state is billed once per request.
 
 ## 6. Minimal prototype spec
 
@@ -315,7 +348,8 @@ Every shape fits JEV's 32k-per-question limit. The JEV figures assume state is b
 
 1. **Q1: What is JEV here?** See the top of this page.
 2. **Q2: API prices or a subscription?** See the top.
-3. **Q3: May the benchmark run, and send data out, with a $110 cap?** See the top. Without TypeSafe the JEV arm drops out, and so does H1.
+3. **Q3: May the cut-down benchmark run, sending diff hunks and ruling text out, with a $10 cap?** See the top. Without TypeSafe the JEV arm drops out, and so does H1.
+4. **Q3b: Will you run the two-week session trial (H7)?** Routine sessions (merges, cleanup, status checks) would start on Sonnet 5.5. It changes how you work for two weeks, so it's your call.
 4. **Q4: May a drift finding ever block?** For example, a Stop hook that won't let the session end on an open flag. My default is flag only (J8).
 5. **Q5: May I test `PreToolUse` `updatedInput` on the Agent tool's `model`, in a throwaway session?** It decides whether subtask routing can be automatic or only advised.
 6. **Q6: Which implementation language?** TypeScript, as the interfaces are written, or Python, which matches the repo's hooks, CI and tooling. I'd pick Python, keeping `interfaces.ts` as the contract.
