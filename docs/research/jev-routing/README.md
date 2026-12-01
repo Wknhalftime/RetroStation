@@ -11,7 +11,9 @@ Files in this folder:
 
 **Answered 2026-12-01:**
 - Q1: JEV is the TypeSafe model (J2, ruled).
-- Q2: billing is prepaid credits with automatic refill, so dollars are real, and every model-calling part gets a hard cap (J27).
+- Q2: Claude Code runs on the $200/month plan, so session tokens cost no extra money. Prepaid credits with automatic refill pay only for direct API calls, such as JEV and the benchmark, and those keep hard caps. **Lance's time comes first, then money** (J28):
+  - No usage-limit hit appears anywhere in eight months of RetroStation transcripts, so plan limits haven't cost time.
+  - The $8,120 in §2 is a list-price equivalent, not money spent.
 - Q3: the benchmark ran (§5.5).
 
 The questions as first asked:
@@ -403,6 +405,17 @@ The task set is the 56 tasks described in §5.4: the code before and after each 
 - JEV 1.14 on wordings beyond these three.
 
 The artist-model drift audit's labelled findings are the next test set.
+
+### 5.6 What saves Lance's time (J28)
+
+Lance, 2026-12-01: "Money isn't the only thing I'm saving, time." On the $200/month plan, the order is: his attention, then waiting time, then plan limits (none hit), then API-credit dollars.
+
+- **Catch drift early.** This is the biggest time saver. Reconstructing week-4 work ("I really don't know what it's doing") costs more of Lance's time than any model bill. The drift layer runs on every change:
+  - JEV takes 0.12 s, costs $0.0001 a check, and is paid from credits.
+  - Opus confirms each flag inside Claude Code, through a hook, an agent or `claude -p`. That runs on the plan, so it costs no extra money and waits on no one.
+- **Fewer, labelled questions (J23).** Lance spent roughly 4 hours over eight months answering 297 questions. That figure is per-question medians times counts, and leaves out the cost of switching context. Each question that has a sensible default is one fewer interruption.
+- **Re-check fast approvals (J22).** A rushed "yes" costs time later, when the work it led to has to be undone.
+- **Session routing (H7) only pays in speed.** Sonnet 5.5 is rated "Fast" against Opus 5.5's "Moderate", but every correction it causes costs Lance more than the seconds it saves. H7 is now scored on corrections and time-to-done per routine session, not dollars. With no limits being hit, it is low priority unless Opus feels slow.
 
 ## 6. Minimal prototype spec
 
