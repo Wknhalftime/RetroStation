@@ -8,7 +8,15 @@ from pathlib import Path
 
 import pytest
 
-from scripts.drift.cli import Inputs, Scope, changed_rulings, main, run_checks, touched_specs
+from scripts.drift.cli import (
+    Inputs,
+    Scope,
+    changed_rulings,
+    main,
+    rulings_in_change,
+    run_checks,
+    touched_specs,
+)
 from scripts.drift.findings import CheckKind, DriftFinding, Severity
 from scripts.drift.report import summary, write_findings
 from scripts.drift.specs import SpecDoc
@@ -33,6 +41,14 @@ def test_run_checks_runs_every_check() -> None:
         (CheckKind.UNTESTED_PROMISE, Severity.FLAG),
         (CheckKind.UNTESTED_PROMISE, Severity.INFO),
     }
+
+
+def test_a_ruling_is_in_the_change_when_the_change_touches_its_named_checks() -> None:
+    ledger = rulings(
+        ledger_line("AUD-R1", "X. Check: tests/test_a.py (1a)."),
+        ledger_line("AUD-R2", "Y. Check: tests/test_b.py (2a)."),
+    )
+    assert rulings_in_change(ledger, frozenset({"tests/test_b.py"})) == {"AUD-R2"}
 
 
 def test_changed_rulings_are_the_added_and_the_edited() -> None:
@@ -110,14 +126,22 @@ def repo(tmp_path: Path) -> Path:
     _git(root, "config", "user.email", "drift@example.invalid")
     _git(root, "config", "user.name", "drift")
     (root / "audit" / "rulings.jsonl").write_text(
-        ledger_line("AUD-R1", "Old. Check: tests/test_gone.py (1a).") + "\n", encoding="utf-8"
+        ledger_line("AUD-R1", "Old. Check: tests/test_gone.py (1a).")
+        + "\n"
+        + ledger_line("AUD-R2", "New. Check: tests/test_new.py (2a); check pending: 2a.")
+        + "\n",
+        encoding="utf-8",
     )
     (root / "backend" / "a.py").write_text("X = 1\n", encoding="utf-8")
     _git(root, "add", ".")
     _git(root, "commit", "-q", "-m", "base")
     _git(root, "checkout", "-q", "-b", "feature")
+    # The change adds a claim, and phase 2a's test without touching the ledger line.
     (root / "backend" / "a.py").write_text("# the caps Lance approved\nX = 2\n", encoding="utf-8")
-    _git(root, "commit", "-q", "-am", "change")
+    (root / "tests").mkdir()
+    (root / "tests" / "test_new.py").write_text("X = 1\n", encoding="utf-8")
+    _git(root, "add", ".")
+    _git(root, "commit", "-q", "-m", "change")
     return root
 
 
@@ -128,7 +152,10 @@ def test_main_reports_only_the_change_by_default(
     out = repo.parent / "findings.jsonl"
     assert main(["--ref", "feature", "--out", str(out)]) == 0
     written = [json.loads(line) for line in out.read_text(encoding="utf-8").splitlines()]
-    assert [(f["check"], f["path"]) for f in written] == [("attribution", "backend/a.py:1")]
+    assert [(f["check"], f["path"]) for f in written] == [
+        ("attribution", "backend/a.py:1"),
+        ("ledger_hygiene", "audit/rulings.jsonl:2"),
+    ]
     printed = capsys.readouterr().out
     assert "more outside this change" in printed
 
@@ -138,7 +165,31 @@ def test_main_lists_everything_with_all(repo: Path, monkeypatch: pytest.MonkeyPa
     out = repo.parent / "findings.jsonl"
     assert main(["--ref", "feature", "--all", "--out", str(out)]) == 0
     checks = {json.loads(line)["check"] for line in out.read_text(encoding="utf-8").splitlines()}
-    assert checks == {"attribution", "untested_promise"}
+    assert checks == {"attribution", "untested_promise", "ledger_hygiene"}
+
+
+def test_main_reads_the_working_tree_by_default(
+    repo: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.chdir(repo)
+    (repo / "backend" / "b.py").write_text("# Lance ruled the order.\n", encoding="utf-8")
+    out = repo.parent / "findings.jsonl"
+    assert main(["--out", str(out)]) == 0
+    paths = {json.loads(line)["path"] for line in out.read_text(encoding="utf-8").splitlines()}
+    assert {"backend/a.py:1", "backend/b.py:1"} <= paths
+
+
+def test_the_summary_lists_ledger_wide_info_as_one_line_of_ids() -> None:
+    infos = [
+        DriftFinding(
+            CheckKind.UNTESTED_PROMISE, Severity.INFO, f"audit/rulings.jsonl:{i}", f"R{i}", "x"
+        )
+        for i in (1, 2)
+    ]
+    spec_row = DriftFinding(CheckKind.UNTESTED_PROMISE, Severity.INFO, "s.md:3", None, "row")
+    text = summary([*infos, spec_row], heading="H", outside=0, out=None)
+    assert "2 rulings, naming no check: R1, R2" in text
+    assert "s.md:3" in text
 
 
 def test_main_exits_zero_when_it_cannot_run(

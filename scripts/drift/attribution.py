@@ -163,8 +163,9 @@ def ruling_claims(
                     Severity.FLAG,
                     at(LEDGER_PATH, ruling.line),
                     ruling.id,
-                    f"{ruling.id} cites ids its SPEC marks as the coordinator's reading, "
-                    f"and never says the coordinator decided them: {where}",
+                    f"{ruling.id} cites ids beside which its SPEC records the coordinator's "
+                    f"readings, and doesn't say which details are the coordinator's; check "
+                    f"which are Lance's: {where}",
                 )
             )
             continue

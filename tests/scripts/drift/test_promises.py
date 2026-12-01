@@ -97,7 +97,7 @@ def test_a_page_the_row_names_but_its_tests_never_mention_is_info() -> None:
     )
     (finding,) = spec_promises(specs, tree)
     assert finding.severity is Severity.INFO
-    assert "3a D5 names credit picks" in finding.summary
+    assert "3a D5: names credit picks" in finding.summary
     assert "tests/test_writers.py" in finding.summary
 
 

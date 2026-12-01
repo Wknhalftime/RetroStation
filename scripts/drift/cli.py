@@ -14,7 +14,7 @@ from pathlib import Path
 from .attribution import code_claims, coordinator_readings, ruling_claims
 from .findings import CheckKind, DriftFinding, Severity
 from .hygiene import missing_supersedes, stale_pending
-from .ledger import LEDGER_PATH, LedgerError, Ruling, parse_ledger
+from .ledger import LEDGER_PATH, LedgerError, Ruling, check_clause, parse_ledger
 from .promises import ruling_promises, spec_promises
 from .report import summary, write_findings
 from .reuse import claimed_reuse
@@ -97,10 +97,19 @@ def touched_specs(specs: Sequence[SpecDoc], changed: frozenset[str], tree: Tree)
     return frozenset(doc.name for doc in specs if doc.phase in cited)
 
 
+def rulings_in_change(rulings: Sequence[Ruling], changed: frozenset[str]) -> frozenset[str]:
+    """The rulings whose named checks the change adds, edits or removes: adding a phase's tests
+    can make its "check pending" stale without touching the ledger line."""
+    return frozenset(
+        r.id for r in rulings if any(c.path in changed for c in check_clause(r).checks)
+    )
+
+
 def _scope(repo: Path, base: str, ref: str | None, inputs: Inputs) -> Scope:
     paths = changed_paths(repo, base, ref)
     with GitTree(repo, base) as before:
-        rulings = changed_rulings(inputs.rulings, parse_ledger(before.read(LEDGER_PATH) or ""))
+        edited = changed_rulings(inputs.rulings, parse_ledger(before.read(LEDGER_PATH) or ""))
+    rulings = edited | rulings_in_change(inputs.rulings, paths)
     return Scope(paths, rulings, touched_specs(inputs.specs, paths, inputs.tree))
 
 

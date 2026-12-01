@@ -7,8 +7,15 @@ from collections.abc import Sequence
 from pathlib import Path
 
 from .findings import CheckKind, DriftFinding, Severity
+from .ledger import LEDGER_PATH
 
 _INFO_SHOWN = 8
+_LISTS = {
+    CheckKind.ATTRIBUTION: "crediting Lance (check the words are his)",
+    CheckKind.UNTESTED_PROMISE: "naming no check",
+    CheckKind.CLAIMED_REUSE: "with a reuse claim",
+    CheckKind.LEDGER_HYGIENE: "with a hygiene note",
+}
 
 
 def write_findings(findings: Sequence[DriftFinding], out: Path) -> None:
@@ -43,6 +50,13 @@ def summary(
         if not infos:
             continue
         lines += ["", f"INFO, {check} ({len(infos)})"]
+        # Ledger-wide lists (rulings crediting Lance, rulings naming no check) take one line
+        # of ids, so the rarer rows below them reach the console.
+        listed = [f for f in infos if (f.path or "").startswith(LEDGER_PATH) and f.ruling_id]
+        if listed:
+            ids = ", ".join(str(f.ruling_id) for f in listed)
+            lines.append(f"  {len(listed)} rulings, {_LISTS[check]}: {ids}")
+            infos = [f for f in infos if f not in listed]
         lines += [_line(f) for f in infos[:_INFO_SHOWN]]
         if len(infos) > _INFO_SHOWN:
             lines.append(f"  … and {len(infos) - _INFO_SHOWN} more in the findings file")

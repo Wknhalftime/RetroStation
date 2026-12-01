@@ -176,20 +176,21 @@ def _proof_exists(tree: Tree, path: str, test: str | None) -> bool:
 
 
 def spec_promises(specs: Iterable[SpecDoc], tree: Tree) -> list[DriftFinding]:
+    """SPEC rows pinned only in part first (the rarest and most specific), then each SPEC's
+    notes, then rows nothing pins."""
     index = _TestIndex(tree, test_paths(tree))
     index.load()
     pages = page_names(tree)
-    findings: list[DriftFinding] = []
+    partial: list[DriftFinding] = []
+    notes: list[DriftFinding] = []
+    unpinned: list[DriftFinding] = []
     for doc in specs:
         proofs = {r.id: _proved_by_tests(r.proved_by or "", tree) for r in doc.rows}
         present = any(_proof_exists(tree, p, None) for named in proofs.values() for p, _ in named)
         if not present and not index.cites_phase(doc.phase):
-            findings.append(
-                DriftFinding(
-                    CheckKind.UNTESTED_PROMISE,
-                    Severity.INFO,
-                    doc.name,
-                    None,
+            notes.append(
+                _spec_note(
+                    doc,
                     f"Phase {doc.phase}: no test in this tree proves or cites it, so its "
                     f"{len(doc.rows)} rows were not checked (not built here).",
                 )
@@ -199,42 +200,55 @@ def spec_promises(specs: Iterable[SpecDoc], tree: Tree) -> list[DriftFinding]:
         for row in doc.rows:
             lacking = [(p, t) for p, t in proofs[row.id] if not _proof_exists(tree, p, t)]
             missing += [f"{row.id} {p}::{t}" if t else f"{row.id} {p}" for p, t in lacking]
-            findings.extend(_row_findings(row, proofs[row.id], index, pages))
+            pinning = _pinning(row, proofs[row.id], index)
+            if pinning is None:
+                continue  # its proofs are all missing: listed once for the SPEC
+            if not pinning:
+                unpinned.append(_finding(row, f"no test pins it ({clip(row.text, 140)})"))
+                continue
+            gap = _page_gap(row, pinning, index, pages)
+            if gap is not None:
+                partial.append(gap)
         if missing:
-            findings.append(
-                DriftFinding(
-                    CheckKind.UNTESTED_PROMISE,
-                    Severity.INFO,
-                    doc.name,
-                    None,
+            notes.append(
+                _spec_note(
+                    doc,
                     f"Phase {doc.phase}: {len(missing)} Proved-by tests are not in this tree "
                     f"(not built yet, renamed or dropped): {clip('; '.join(missing), 300)}",
                 )
             )
-    return findings
+    return partial + notes + unpinned
 
 
-def _row_findings(
-    row: SpecRow, proofs: list[tuple[str, str | None]], index: _TestIndex, pages: list[str]
-) -> list[DriftFinding]:
-    where = at(row.spec, row.line)
-    label = f"{row.phase} {row.id}"
-    if row.proved_by is not None:
-        pinning = sorted({p for p, _ in proofs if p in index.cites})
-        if proofs and not pinning:
-            return []  # its proofs are all missing: listed once for the SPEC
-    else:
-        pinning = index.citing(row.phase, row.id)
-    if not pinning:
-        return [
-            DriftFinding(
-                CheckKind.UNTESTED_PROMISE,
-                Severity.INFO,
-                where,
-                None,
-                f"SPEC {label}: no test pins it ({clip(row.text, 140)})",
-            )
-        ]
+def _spec_note(doc: SpecDoc, summary: str) -> DriftFinding:
+    return DriftFinding(CheckKind.UNTESTED_PROMISE, Severity.INFO, doc.name, None, summary)
+
+
+def _finding(row: SpecRow, says: str) -> DriftFinding:
+    return DriftFinding(
+        CheckKind.UNTESTED_PROMISE,
+        Severity.INFO,
+        at(row.spec, row.line),
+        None,
+        f"SPEC {row.phase} {row.id}: {says}",
+    )
+
+
+def _pinning(
+    row: SpecRow, proofs: list[tuple[str, str | None]], index: _TestIndex
+) -> list[str] | None:
+    """The tests that pin *row*: its Proved-by files present, else the tests citing it. None
+    when it names proofs and none of them is in the tree."""
+    if row.proved_by is None:
+        return index.citing(row.phase, row.id)
+    present = sorted({p for p, _ in proofs if p in index.cites})
+    return None if proofs and not present else present
+
+
+def _page_gap(
+    row: SpecRow, pinning: list[str], index: _TestIndex, pages: list[str]
+) -> DriftFinding | None:
+    """A finding when *row* names a page that none of its pinning tests mention."""
     text = row.text.lower()
     unnamed = [
         page
@@ -242,15 +256,10 @@ def _row_findings(
         if re.search(rf"\b{re.escape(page)}\b", text)
         and not any(index.names(p, page) for p in pinning)
     ]
-    if unnamed:
-        return [
-            DriftFinding(
-                CheckKind.UNTESTED_PROMISE,
-                Severity.INFO,
-                where,
-                None,
-                f"SPEC {label} names {', '.join(unnamed)}, but no test pinning it does "
-                f"({', '.join(pinning[:3])}): {clip(row.text, 120)}",
-            )
-        ]
-    return []
+    if not unnamed:
+        return None
+    return _finding(
+        row,
+        f"names {', '.join(unnamed)}, but no test pinning it does "
+        f"({', '.join(pinning[:3])}): {clip(row.text, 120)}",
+    )
