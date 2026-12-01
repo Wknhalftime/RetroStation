@@ -18,8 +18,10 @@ without "bench" is refused before anything runs):
   rests on a source the linker doesn't read: the target's recordings, its artist entry, or a
   local file's tags (``recordings``, ``artist_entry``, ``file_tags``). A label with none, or
   resting only on the linker's own name + title hits, is refused, and the import writes
-  nothing. A link to a sweep-made artist is stored unsure, whatever the file says (S7). A second
-  import replaces Claude's labels. Once every row is labelled, Link check's first round opens.
+  nothing. A link whose target is a sweep-made artist (by D3's recompute, whatever the row's
+  source) is stored unsure, whatever the file says (S7). Once every row is labelled, Link
+  check's first round opens. Until then a second import replaces Claude's labels; after it, an
+  import is refused, so no re-import can take a row off the page it should be on.
 
 D3's recompute (``sweep_made``): an artist is sweep-made when the only present files carrying
 its MBID each hold several real MBIDs. A file holding it alone, a missing file, or a
@@ -263,18 +265,20 @@ def test_the_commands_refuse_a_database_that_isn_t_a_copy(
             tool.main(argv)
 
 
+def _seed_row(conn: Conn, source: str, target_key: str) -> UUID:
+    row = conn.execute(
+        """INSERT INTO link_check_sample
+               (broadcast_artist_id, log_name, decision, target_key, target_mbid,
+                target_name, evidence, source)
+           VALUES (%s, 'NAME', 'link', %s, NULL, 'T', %s, %s) RETURNING id""",
+        (_name(conn), target_key, Jsonb({"version": 1}), source),
+    ).fetchone()
+    assert row is not None
+    return UUID(str(row["id"]))
+
+
 def _seed_sample(conn: Conn, *sources: str) -> list[UUID]:
-    ids = []
-    for n, source in enumerate(sources):
-        row = conn.execute(
-            """INSERT INTO link_check_sample
-                   (broadcast_artist_id, log_name, decision, target_key, target_mbid,
-                    target_name, evidence, source)
-               VALUES (%s, 'NAME', 'link', %s, NULL, 'T', %s, %s) RETURNING id""",
-            (_name(conn), f"mbid:{n}", Jsonb({"version": 1}), source),
-        ).fetchone()
-        assert row is not None
-        ids.append(UUID(str(row["id"])))
+    ids = [_seed_row(conn, source, f"mbid:{n}") for n, source in enumerate(sources)]
     conn.commit()
     return ids
 
@@ -330,6 +334,27 @@ def test_a_link_to_a_sweep_made_artist_is_stored_unsure(
     assert _claude(conn)[swept][1] is False
 
 
+@pytest.mark.integration
+def test_a_drawn_link_to_a_sweep_made_artist_is_stored_unsure_and_stays_random(
+    tool: Any, bench: str, conn: Conn, tmp_path: Path, tool_env: None
+) -> None:
+    """S7, D3: what makes a label unsure is the target, by D3's recompute (``sweep_made``),
+    not the row's source. A drawn name's link to a sweep-made artist is stored unsure, so Link
+    check always shows it, and it stays random: it still counts toward the 200 (D8)."""
+    swept, partner = str(uuid4()), str(uuid4())
+    for mbid in (swept, partner):
+        _artist(conn, mbid)
+    _file(conn, [swept, partner])
+    drawn = _seed_row(conn, "random", f"mbid:{swept}")
+    conn.commit()
+    labels = _labels_file(tmp_path / "labels.json", [_label(drawn, sure=True)])
+
+    tool.main(["labels", "--dsn", bench, "--labels", str(labels)])
+
+    assert _claude(conn)[drawn][1] is False
+    assert [r["source"] for r in _sample_rows(conn)] == ["random"]
+
+
 @pytest.mark.parametrize(
     "basis",
     [[], ["name_title_hits"], ["hunch"], ["name_title_hits", "musicbrainz_search"]],
@@ -350,10 +375,11 @@ def test_a_label_resting_on_nothing_the_linker_doesn_t_read_is_refused(
 
 
 @pytest.mark.integration
-def test_a_second_import_replaces_claude_s_labels(
+def test_a_second_import_replaces_claude_s_labels_while_labelling(
     tool: Any, bench: str, conn: Conn, tmp_path: Path, tool_env: None
 ) -> None:
-    [sample_id] = _seed_sample(conn, "random")
+    """While a row is still unlabelled, round 1 isn't open, so a label can be redone."""
+    sample_id, _unlabelled = _seed_sample(conn, "random", "random")
     first = _labels_file(tmp_path / "1.json", [_label(sample_id)])
     second = _labels_file(tmp_path / "2.json", [_label(sample_id, label="wrong", sure=False)])
 
@@ -361,6 +387,23 @@ def test_a_second_import_replaces_claude_s_labels(
     tool.main(["labels", "--dsn", bench, "--labels", str(second)])
 
     assert _claude(conn) == {sample_id: ("wrong", False, ["artist_entry"])}
+
+
+@pytest.mark.integration
+def test_an_import_after_round_1_opened_is_refused(
+    tool: Any, bench: str, conn: Conn, tmp_path: Path, tool_env: None
+) -> None:
+    """Once round 1 is on the page, a re-import could change which rows it should show (an
+    unsure label made sure would be off Lance's page), so it's refused and writes nothing."""
+    [sample_id] = _seed_sample(conn, "random")
+    first = _labels_file(tmp_path / "1.json", [_label(sample_id, sure=False)])
+    second = _labels_file(tmp_path / "2.json", [_label(sample_id, sure=True)])
+    tool.main(["labels", "--dsn", bench, "--labels", str(first)])
+
+    with pytest.raises(SystemExit, match="open"):
+        tool.main(["labels", "--dsn", bench, "--labels", str(second)])
+
+    assert _claude(conn) == {sample_id: ("right", False, ["artist_entry"])}
 
 
 @pytest.mark.integration

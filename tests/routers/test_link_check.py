@@ -5,8 +5,9 @@ The sample (``link_check_sample``) holds the automatic links a linker dry run dr
 by names, until it holds 200, plus every automatic link to an artist 2a's sweep made (D3).
 Claude labels each one right or wrong, sure or unsure, from a source the linker doesn't read
 (D6), into ``link_check_labels``. Once every row is labelled, the first round opens
-(``open_first_round``, which Claude's label import calls): every unsure label, every link to a
-sweep-made artist whatever its label (D3), and 10 random sure ones.
+(``open_first_round``, which Claude's label import calls): every unsure label, every link whose
+target is a sweep-made artist (D3's recompute, whatever the row's source or label), and 10
+random sure ones.
 
 - ``GET /api/v1/link-check`` reads the page: its state (``empty`` with no sample, ``labelling``
   while Claude's labels are under way, ``open`` while a round waits for Done, ``finished``), the
@@ -64,16 +65,17 @@ class _Sample:
         label: str | None = "right",
         sure: bool = True,
         basis: Sequence[str] = ("artist_entry",),
+        mbid: str | None = None,
     ) -> UUID:
-        """One sampled automatic link of a fresh log name, with Claude's label (none for
-        None)."""
+        """One sampled automatic link of a fresh log name to *mbid* (a fresh one unless
+        given), with Claude's label (none for None)."""
         name = self.conn.execute(
             """INSERT INTO broadcast_artists (original_name, normalized_name, match_status)
                VALUES ('NAME', %s, 'needs_review') RETURNING id""",
             (f"name {uuid4().hex}",),
         ).fetchone()
         assert name is not None
-        mbid = str(uuid4())
+        mbid = mbid or str(uuid4())
         row = self.conn.execute(
             """INSERT INTO link_check_sample
                    (broadcast_artist_id, log_name, decision, target_key, target_mbid,
@@ -99,6 +101,22 @@ class _Sample:
 
     def links(self, n: int, **kwargs: Any) -> list[UUID]:
         return [self.link(**kwargs) for _ in range(n)]
+
+    def swept(self) -> str:
+        """An MBID 2a's sweep made an artist for, by D3's recompute: its one present file holds
+        it beside another real MBID."""
+        mbid, partner = str(uuid4()), str(uuid4())
+        for held in (mbid, partner):
+            self.conn.execute(
+                "INSERT INTO artists (id, name, sort_name, mbid) VALUES (%s, %s, %s, %s)",
+                (f"artist-{uuid4()}", held[:8], held[:8], held),
+            )
+        self.conn.execute(
+            """INSERT INTO library_files (file_path, file_status, artist_mbids, format)
+               VALUES (%s, 'present', %s, 'flac')""",
+            (f"D:/music/{uuid4()}.flac", [mbid, partner]),
+        )
+        return mbid
 
     def open(self) -> None:
         open_first_round(PgLinkCheckRepository(self.conn), _first)
@@ -180,6 +198,23 @@ def test_sweep_made_targets_always_shown(client: TestClient, sample: _Sample) ->
     assert {row["source"] for row in page["rows"] if UUID(row["id"]) in swept} == {"sweep_made"}
 
 
+def test_a_drawn_link_to_a_sweep_made_artist_is_always_shown(
+    client: TestClient, sample: _Sample
+) -> None:
+    """S7, D3: the target decides, by D3's recompute, not the row's source. A randomly drawn
+    name's link to a sweep-made artist is on round 1's page beside the 10 sure ones, even with
+    a sure label, and stays random."""
+    sample.links(15)
+    drawn = sample.link(mbid=sample.swept(), sure=True)
+    sample.open()
+
+    page = client.get(PAGE).json()
+
+    assert drawn in ids(page)
+    assert len(page["rows"]) == 11
+    assert {row["source"] for row in page["rows"] if UUID(row["id"]) == drawn} == {"random"}
+
+
 def test_fewer_than_10_sure_ones_are_all_shown(client: TestClient, sample: _Sample) -> None:
     every = set(sample.links(6)) | set(sample.links(1, sure=False))
     sample.open()
@@ -195,17 +230,17 @@ def test_each_row_carries_its_name_target_label_and_evidence(
 
     [row] = client.get(PAGE).json()["rows"]
 
-    assert row == {
+    expected = {
         "id": str(sample_id),
         "name": "NAME",
         "target_name": "Target",
-        "target_mbid": row["target_mbid"],
         "source": "random",
         "label": "right",
         "sure": False,
         "basis": ["recordings", "file_tags"],
         "evidence": {"version": 1, "tier": "evidence", "signals": ["anchor"]},
     }
+    assert {key: row.get(key) for key in expected} == expected
     assert row["target_mbid"]
 
 
@@ -287,6 +322,23 @@ def test_an_unmarked_wrong_sure_label_is_a_wrong_sure_label(
     after = done(client, first)
 
     assert (after["state"], after["round"]) == ("open", 2)
+
+
+def test_a_claude_wrong_row_kept_wrong_is_agreement(client: TestClient, sample: _Sample) -> None:
+    """D17: the page starts a row Claude labelled wrong ticked Wrong, so Done posts it among the
+    wrong ones; Lance's label is then wrong, the same as Claude's, which is no wrong sure label,
+    and the check is finished."""
+    sample.links(30)
+    claude_wrong = sample.link(label="wrong", sure=True)
+    open_first_round(PgLinkCheckRepository(sample.conn), _wrong_first)
+    sample.conn.commit()
+    first = client.get(PAGE).json()
+    assert {row["label"] for row in first["rows"] if UUID(row["id"]) == claude_wrong} == {"wrong"}
+
+    after = done(client, first, claude_wrong)
+
+    assert (after["state"], after["rows"]) == ("finished", [])
+    assert sample.lances()[claude_wrong] == "wrong"
 
 
 def test_done_is_idempotent(client: TestClient, sample: _Sample) -> None:

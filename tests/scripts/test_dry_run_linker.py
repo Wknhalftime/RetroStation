@@ -1,13 +1,14 @@
 """The gate's artist dry run follows the linker setting (artist model phase 4.2 PR 2, SPEC S9,
 S7; D5; readings R-c, R-h; 0b's S3, S5).
 
-``scripts/dry_run_matching.py --stage artist`` reads the copy's ``artist_linker`` row: at
-``linker`` it runs the linker through the same code as the task (``linker_service.plan_name``:
-gather the evidence, decide, plan the write), not today's engines. ``--linker`` runs it
-whatever the row says: the sample for Link check comes from that run (R-c), because the row
-can't say ``linker`` before the gate the sample feeds has passed. With no row, or ``dry_run``,
-the dry run is today's, entry for entry (0b's locked ``test_dry_run_matching.py`` stays as it
-is).
+``scripts/dry_run_matching.py --stage artist`` follows the copy's setting as the task does
+(``linker_mode``: the ``artist_linker`` row, and D16's gate at every run, the newest harness
+report passing at the run's thresholds). At ``linker`` it runs the linker through the same code
+as the task (``linker_service.plan_name``: gather the evidence, decide, plan the write), not
+today's engines. ``--linker`` runs it whatever the row and the reports say: the sample for Link
+check comes from that run (R-c), because the gate the sample feeds can't have passed yet. With
+no row, ``dry_run``, or a ``linker`` row the gate doesn't open, the dry run is today's, entry
+for entry (0b's locked ``test_dry_run_matching.py`` stays as it is).
 
 The linker's run covers its population (R-h): every undecided name (pending, in review or auto
 rejected), a name on the not-an-artist list with the list's answer, and no decided or manually
@@ -19,6 +20,8 @@ nothing: a search the cache doesn't hold is a ``wait``, never a call.
 
 from __future__ import annotations
 
+import json
+from dataclasses import asdict
 from pathlib import Path
 from typing import Any
 from uuid import UUID, uuid4
@@ -27,8 +30,10 @@ import psycopg
 import pytest
 from psycopg.rows import DictRow
 
-from backend.services import linker_service
+from backend.config import get_settings
+from backend.services import link_gate, linker_service
 from backend.services.normalization import normalize_artist
+from backend.services.repository_factory import build_thresholds
 from tests.scripts.gate_world import load_tool, read_json
 
 type Conn = psycopg.Connection[DictRow]
@@ -41,6 +46,26 @@ pytestmark = [pytest.mark.integration, pytest.mark.usefixtures("tool_env")]
 @pytest.fixture(scope="module")
 def dry_run() -> Any:
     return load_tool("dry_run_matching")
+
+
+@pytest.fixture(autouse=True)
+def reports(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
+    """The folder D16's gate reads, empty unless a case writes a passing report."""
+    folder = tmp_path / "link-harness"
+    folder.mkdir()
+    monkeypatch.setattr(link_gate, "REPORTS", folder)
+    return folder
+
+
+def _passing_report(folder: Path) -> None:
+    """A passing report at the thresholds the dry run builds, no named case failing."""
+    doc = {
+        "date": "2026-12-01",
+        "thresholds": asdict(build_thresholds(get_settings()).linking),
+        "named": {"passed": 11, "failed": []},
+        "gate": {"passed": True},
+    }
+    (folder / "2026-12-01.json").write_text(json.dumps(doc), encoding="utf-8")
 
 
 def _artist(conn: Conn, name: str, mbid: str | None = None) -> str:
@@ -112,11 +137,15 @@ def _stage(doc: dict[str, Any]) -> dict[str, Any]:
     return stage
 
 
-def test_the_setting_at_linker_runs_the_linker(dry_run: Any, bench: str, conn: Conn) -> None:
-    """S9: through the task's code; the entry is what its write would be."""
+def test_the_setting_at_linker_runs_the_linker(
+    dry_run: Any, bench: str, conn: Conn, reports: Path
+) -> None:
+    """S9: with the gate open, through the task's code; the entry is what its write would
+    be."""
     name_id, prince = _prince(conn)
     _setting(conn, "linker")
     conn.commit()
+    _passing_report(reports)
 
     entry = _stage(dry_run.run(bench, "artist"))[str(name_id)]
 
@@ -139,7 +168,7 @@ def test_the_setting_at_linker_runs_the_linker(dry_run: Any, bench: str, conn: C
 def test_the_linker_flag_runs_it_whatever_the_row_says(
     dry_run: Any, bench: str, conn: Conn, tmp_path: Path
 ) -> None:
-    """R-c: the sample's run; the row can't say linker before the gate passes."""
+    """R-c: the sample's run, with no row and no report: the gate can't pass before it."""
     name_id, _ = _prince(conn)
     out = tmp_path / "artist.json"
 
@@ -150,11 +179,12 @@ def test_the_linker_flag_runs_it_whatever_the_row_says(
     assert [d["kind"] for d in entry["decisions"]] == ["link"]
 
 
-@pytest.mark.parametrize("row", [None, "dry_run"])
+@pytest.mark.parametrize("row", [None, "dry_run", "linker"])
 def test_no_row_or_dry_run_keeps_today_s_dry_run(
     dry_run: Any, bench: str, conn: Conn, row: str | None
 ) -> None:
-    """D5: today's engines decide, and the entry has today's keys and nothing more."""
+    """D5, D16: today's engines decide, and the entry has today's keys and nothing more. A
+    ``linker`` row counts only while the gate is open, and here no report passes."""
     name_id, prince = _prince(conn)
     if row is not None:
         _setting(conn, row)

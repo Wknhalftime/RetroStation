@@ -78,11 +78,13 @@ def test_up_says_how_to_start_the_staging_frontend(
     tmp_path: Path,
     capsys: pytest.CaptureFixture[str],
 ) -> None:
+    """The words, not one shell's syntax: Lance runs PowerShell
+    (``$env:VITE_API_BASE="..."``)."""
     staging.main(["up", "--dsn", COPY, "--state", str(tmp_path / "staging.json")])
 
     printed = capsys.readouterr().out
-    assert "VITE_API_BASE=http://127.0.0.1:8020" in printed
-    assert "npm run dev -- --port 5174" in printed
+    for words in ("VITE_API_BASE", "http://127.0.0.1:8020", "npm run dev -- --port 5174"):
+        assert words in printed, words
 
 
 def test_only_the_base_names_the_dev_api() -> None:

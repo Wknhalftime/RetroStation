@@ -1,37 +1,44 @@
-"""The linker in the artist stage (artist model phase 4.2 PR 2, SPEC S4, S5, E1; D2, D5; design
-C1, C7, C16, C18, C19, C24, C30, C36, M6, M9, M14; 4.1's R10; readings R-a, R-b, R-d, R-g, R-i).
+"""The linker in the artist stage (artist model phase 4.2 PR 2, SPEC S4, S5, E1; D2, D5, D12,
+D14, D15, D16; design C1, C7, C16, C18, C19, C24, C30, C36, M6, M9, M14; 4.1's R10; readings
+R-a, R-b, R-d, R-g, R-i).
 
 ``match_artists_for_playlist`` keeps its shape. Its ``ArtistMatchingRepos`` gains one optional
 field, ``linker`` (``LinkerInputs``: the evidence port, the MusicBrainz cache, the decisions
 store, the settings, the artist names, the thresholds and the run). None is today's stage alone;
-the task always passes it. The ``artist_linker`` setting (``linker_mode``) then picks:
+the task always passes it. ``linker_mode`` then picks, from the ``artist_linker`` setting and
+the gate checked at every run (D16: the newest harness report passes at these thresholds, with
+no named case failing):
 
-- **dry_run** (the default, D5): the linker decides every pending name first, reading only, and
-  records its decisions in ``linker_decisions`` (S5, R-b); then today's stage runs exactly as
-  before and does all the writing (C16). The linker links nothing.
+- **dry_run** (the default, D5, and a stored ``linker`` while the gate fails): the linker
+  decides every pending name first, reading only, and records its decisions in
+  ``linker_decisions`` (S5, R-b); then today's stage runs exactly as before and does all the
+  writing (C16). The linker links nothing. An error in it fails the stage (D15), before today's
+  stage has written anything.
 - **linker**: the linker runs instead of today's stage. For each pending name, except a listed
   one (C7), it gathers the evidence (PR 1's ``gather_evidence``, from the cache only: no
   MusicBrainz call), decides (``decide``), records the decisions, and writes them through
   ``LogNameLinkService`` with evidence v1 (C30, R-d): a link is an active link, a suggestion or
-  a review a suggested one (M14: the conflict is in the evidence), each ``MatchTier.EVIDENCE``,
-  and the name's status comes from its links (C36). Every pending name is considered, cut off
-  or not (M6). A name whose needed search isn't cached gets ``WAITING_FOR_MUSICBRAINZ`` and
-  nothing else: no link, no suggestion, no cascade (E1). A name with no candidate at all gets
-  ``NO_CANDIDATES``, with no cascade either: ``DEFERRED_RETRY`` is the old stage's. Today's
-  hold-backs hold: a rejected pair (C19), a placeholder (C7), a name listed mid-run, 2a's D7
-  and a manual link (C18) are never overwritten.
+  a review a suggested one (M14, D12: the conflict is in the evidence), each
+  ``MatchTier.EVIDENCE``, and the name's status comes from its links (C36). Every pending name
+  is considered, cut off or not (M6). A name whose needed search isn't cached gets
+  ``WAITING_FOR_MUSICBRAINZ``, with no detail (D14's words show), and nothing else: no link, no
+  suggestion, no cascade (E1). A name with no candidate at all gets ``NO_CANDIDATES``, with no
+  cascade either: ``DEFERRED_RETRY`` is the old stage's. Today's hold-backs hold: a rejected
+  pair (C19), a placeholder (C7), a name listed mid-run, 2a's D7 and a manual link (C18) are
+  never overwritten.
 
 Evidence v1 holds the inputs ``decide()`` used (C30): the thresholds, the target, the name's
 coverage and leftovers, each title with where it was found, its count of acts and whether it
-counted (and, for a cached search, the target's covering hits and its lead), the credit, and
-the name's other decisions. ``tier`` and ``score`` stay at its top level, where the queue reads
-them (R-d). An artist the linker makes from a MusicBrainz credit takes the credit's name and
-its cached ``artist-aliases:`` names (R-i), in linker mode only.
+counted (and, for a cached search, the target's covering hits, the runner-up credit and the
+lead), the credit, and the name's other decisions. ``tier`` and ``score`` stay at its top
+level, where the queue reads them (R-d). An artist the linker makes from a MusicBrainz credit
+takes the credit's name and its cached ``artist-aliases:`` names (R-i), in linker mode only.
 """
 
 from __future__ import annotations
 
 import ast
+import json
 from collections.abc import Iterator
 from dataclasses import asdict
 from datetime import UTC, datetime, timedelta
@@ -59,7 +66,8 @@ from backend.domain.enums import (
 )
 from backend.domain.linking import ARTIST_LINKER_SETTING, LinkingThresholds, Performer
 from backend.domain.matching import LogNameLink
-from backend.domain.system import MusicBrainzCache, UserSetting
+from backend.domain.system import MusicBrainzCache, StorageUnavailableError, UserSetting
+from backend.services import link_gate
 from backend.services.artist_matching_service import (
     ArtistMatchingRepos,
     match_artists_for_playlist,
@@ -219,10 +227,21 @@ class _World:
         mb_client: FakeMbClient | None = None,
         progress: _Ticks | None = None,
         run_id: str | None = None,
+        with_linker: bool = True,
     ) -> None:
+        """One artist stage; ``with_linker=False`` is today's stage alone (no ``linker``)."""
         if mode is not None:
             self.settings.upsert(UserSetting(key=ARTIST_LINKER_SETTING, value=mode))
         kwargs: dict[str, Any] = {} if progress is None else {"progress": progress}
+        linker = LinkerInputs(
+            evidence=self.evidence,
+            cache=self.cache,
+            decisions=self.decisions,
+            settings=self.settings,
+            aliases=self.aliases,
+            thresholds=T,
+            run_id=run_id,
+        )
         match_artists_for_playlist(
             playlist_id=self.playlist_id,
             repos=ArtistMatchingRepos(
@@ -233,15 +252,7 @@ class _World:
                 rules_repo=FakeMappingRuleRepository(),
                 link_repo=self.links,
                 placeholders=self.placeholders,
-                linker=LinkerInputs(
-                    evidence=self.evidence,
-                    cache=self.cache,
-                    decisions=self.decisions,
-                    settings=self.settings,
-                    aliases=self.aliases,
-                    thresholds=T,
-                    run_id=run_id,
-                ),
+                linker=linker if with_linker else None,
             ),
             mb_client=mb_client or FakeMbClient(),
             **kwargs,
@@ -267,6 +278,28 @@ class _World:
 
     def decided(self, name_id: UUID) -> set[tuple[LinkKind, str | None]]:
         return {(row.kind, row.target_key) for row in self.decisions.for_name(name_id)}
+
+
+def _harness_report(folder: Path, *, passed: bool) -> None:
+    """The newest harness report, made at T with no named case failing (D16)."""
+    doc = {
+        "date": "2026-12-01",
+        "thresholds": asdict(T),
+        "named": {"passed": 11, "failed": []},
+        "gate": {"passed": passed},
+    }
+    (folder / "2026-12-01.json").write_text(json.dumps(doc), encoding="utf-8")
+
+
+@pytest.fixture(autouse=True)
+def passing_gate(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
+    """D16: a stored ``linker`` runs the linker only while the newest report passes at the
+    run's thresholds; here it does, unless a case writes a failing one."""
+    folder = tmp_path / "link-harness"
+    folder.mkdir()
+    _harness_report(folder, passed=True)
+    monkeypatch.setattr(link_gate, "REPORTS", folder)
+    return folder
 
 
 @pytest.fixture
@@ -354,8 +387,9 @@ def test_a_link_writes_active_links_with_evidence_v1(world: _World) -> None:
 
 
 def test_a_musicbrainz_link_records_its_votes(world: _World) -> None:
-    """D1, C30: each cached title is in the evidence with the target's covering hits and its
-    lead over the runner-up credit; no score is read."""
+    """D1, C30: each cached title is in the evidence with the target's covering hits, the
+    runner-up credit (its key and name, or null when no other credit covers) and the lead over
+    it, so Link check can show a tribute act that came second; no score is read."""
     name_id = _creedence(world)
 
     world.run("linker")
@@ -372,6 +406,7 @@ def test_a_musicbrainz_link_records_its_votes(world: _World) -> None:
             "counted": True,
             "rare": False,
             "hits": 2,
+            "runner_up": {"key": f"mbid:{REVIVED}", "name": "Creedence Clearwater Revived"},
             "lead": 1,
         }
         for title in ("proud mary", "fortunate son")
@@ -455,15 +490,43 @@ def test_conflicting_candidates_go_to_review_as_suggestions(world: _World) -> No
 def test_waits_for_cache(world: _World) -> None:
     """E1: nothing local links, and the title the decision needs isn't cached: the name waits
     with WAITING_FOR_MUSICBRAINZ, and no cascade touches its song. 4.1's next tier fills the
-    search, and its names re-check runs the name again."""
+    search, and its names re-check runs the name again (the next case). It's written with no
+    detail, so the Resolution Center says D14's words ("Waiting for MusicBrainz")."""
     name_id = world.pending("BLUE OYSTER CULT", "Burnin' for You")
 
     world.run("linker")
 
     assert world.state(name_id) == WAITING
+    name = world.names.get_by_id(name_id)
+    assert name is not None and name.reason_detail is None
     assert world.links_of(name_id) == {}
     assert world.song_state(name_id) == PENDING_SONG
     assert world.decided(name_id) == {(LinkKind.WAIT, None)}
+
+
+def test_a_waiting_name_is_decided_once_its_search_is_filled_and_it_is_rewound(
+    world: _World,
+) -> None:
+    """E1's re-check. The task's start-of-run reset revives only DEFERRED_RETRY names, so
+    nothing brings a waiting name back by itself. A re-check's rewind does: 4.1's names re-check
+    (``rematch_names_task``) after the fill tier that cached its searches, or Re-run Matching.
+    Each rewinds every undecided name in scope to pending, and the next run decides it."""
+    boc = "0a000000-0000-4000-8000-0000000000f1"
+    name_id = world.pending("BLUE OYSTER CULT", "Burnin' for You", "Godzilla")
+    world.run("linker")
+    assert world.state(name_id) == WAITING
+
+    for title in ("Burnin' for You", "Godzilla"):
+        world.searched("BLUE OYSTER CULT", title, (boc, "Blue Öyster Cult"))
+    world.names.rewind_undecided([normalize_artist("BLUE OYSTER CULT")])
+    world.run("linker")
+
+    made = world.catalog.get_by_mbid(boc)
+    assert made is not None
+    assert world.states_of(name_id) == {made.id: LogNameLinkState.ACTIVE}
+    assert world.state(name_id) == MATCHED
+    titles: Any = world.links_of(name_id)[made.id].evidence["titles"]  # no other credit covers
+    assert [(t["runner_up"], t["lead"]) for t in titles] == [(None, 1), (None, 1)]
 
 
 def test_a_waiting_name_writes_none_of_its_suggestions(world: _World) -> None:
@@ -505,17 +568,21 @@ def test_every_pending_name_reads_the_cache_not_only_cut_off_ones(world: _World)
 
 def test_the_linker_never_calls_musicbrainz(world: _World) -> None:
     """C24, S4: the linker reads the cache only and writes none of it; the MusicBrainz client
-    the stage holds is never asked."""
+    the stage holds is never asked, not even for a name that fills the log's 30-character field,
+    the one kind today's stage searches live."""
     _creedence(world)
     name_id = world.pending("BLUE OYSTER CULT", "Burnin' for You")
+    cut_off = world.pending("WANDERING PRAIRIE SKYLINE WAND", "Prairie Song")
     client = FakeMbClient()
     held = dict(world.cache._data)
 
     world.run("linker", mb_client=client)
 
+    assert len("WANDERING PRAIRIE SKYLINE WAND") == T.name_max_len
     assert client.calls == []
     assert (world.cache.writes, world.cache._data) == (0, held)
     assert world.state(name_id) == WAITING
+    assert world.state(cut_off) == WAITING
 
 
 # --- today's hold-backs ---------------------------------------------------------------------------
@@ -717,18 +784,95 @@ def test_the_old_stage_writes_only_in_dry_run(
     assert world.decided(name_id) == {(LinkKind.SUGGEST, f"mbid:{PRINCE}")}
 
 
+def test_a_stored_linker_dry_runs_while_the_gate_fails(world: _World, passing_gate: Path) -> None:
+    """D16: the gate is checked at every run. With the newest report failing, a stored
+    ``linker`` reads dry_run: today's stage links PRINCE by its exact name, and the linker only
+    records its suggestion."""
+    _harness_report(passing_gate, passed=False)
+    prince, _ = world.act("Prince", PRINCE)
+    name_id = world.pending("PRINCE")
+
+    world.run("linker")
+
+    [link] = world.links_of(name_id).values()
+    assert (link.artist_id, link.evidence["tier"]) == (prince.id, MatchTier.NORMALIZATION.value)
+    assert world.state(name_id) == MATCHED
+    assert world.decided(name_id) == {(LinkKind.SUGGEST, f"mbid:{PRINCE}")}
+
+
+class _Broken(FakeLinkEvidenceRepository):
+    """An evidence port that loses its connection on its first read."""
+
+    def holds_manual_link(self, broadcast_artist_id: UUID) -> bool:
+        raise StorageUnavailableError("the connection went away")
+
+
+def test_a_failure_in_the_dry_run_fails_the_stage(world: _World) -> None:
+    """D15 (Lance, 2026-12-01: "As recommended"): the dry run's error fails the stage, as any
+    stage error does, with no catch-all. It comes first (R-b), so today's stage has written
+    nothing: the name stays pending with no link and no decision, for the next run."""
+    world.evidence = _Broken()
+    world.act("Prince", PRINCE)
+    name_id = world.pending("PRINCE")
+
+    with pytest.raises(StorageUnavailableError):
+        world.run(None)
+
+    assert world.state(name_id) == (MatchStatus.PENDING, None)
+    assert world.links_of(name_id) == {}
+    assert world.decisions.rows == []
+
+
+_SPELLINGS = ("PRINCE", "ZQXV", "BLUE OYSTER CULT")
+
+
+def _three_names(world: _World) -> list[UUID]:
+    """PRINCE (an exact name of one artist), ZQXV and BLUE OYSTER CULT (nothing to go on)."""
+    world.act("Prince", PRINCE)
+    return [world.pending(spelling) for spelling in _SPELLINGS]
+
+
+def _artist_name(world: _World, artist_id: str) -> str:
+    artist = world.catalog.get_by_id(artist_id)
+    assert artist is not None
+    return artist.name
+
+
+def _outcome(world: _World, names: list[UUID]) -> list[Any]:
+    """Each name's status, links (artist name, state, tier) and song status."""
+    found = []
+    for name_id in names:
+        links = sorted(
+            (_artist_name(world, a), link.state, link.evidence.get("tier"))
+            for a, link in world.links_of(name_id).items()
+        )
+        found.append((world.state(name_id), links, world.song_state(name_id)))
+    return found
+
+
 @pytest.mark.parametrize("mode", [None, "linker"])
 def test_progress_ticks_once_per_pending_name(world: _World, mode: str | None) -> None:
     """The matching run's progress (spec 2026-10-17): one tick per pending name, in either
-    mode; the dry run adds none of its own."""
-    world.act("Prince", PRINCE)
-    prince_id, *_ = [world.pending(s) for s in ("PRINCE", "ZQXV", "BLUE OYSTER CULT")]
+    mode; the dry run adds none of its own. In dry-run mode every name ends exactly as today's
+    stage alone leaves it (S5, C16): PRINCE linked by its exact name, ZQXV and BLUE OYSTER
+    CULT deferred with their songs; in linker mode those two get NO_CANDIDATES and keep their
+    songs as they were."""
+    names = _three_names(world)
     ticks = _Ticks()
 
     world.run(mode, progress=ticks)
 
     assert ticks.count == 3
-    assert world.decided(prince_id) == {(LinkKind.SUGGEST, f"mbid:{PRINCE}")}
+    assert world.decided(names[0]) == {(LinkKind.SUGGEST, f"mbid:{PRINCE}")}
+    if mode is None:
+        today = _World()
+        today_names = _three_names(today)
+        today.run(None, with_linker=False)
+        assert _outcome(world, names) == _outcome(today, today_names)
+        assert world.state(names[1]) == (MatchStatus.NEEDS_REVIEW, ReasonCode.DEFERRED_RETRY)
+    else:
+        assert [world.state(n) for n in names[1:]] == [NOTHING, NOTHING]
+        assert [world.song_state(n) for n in names[1:]] == [PENDING_SONG, PENDING_SONG]
 
 
 def test_the_decisions_carry_the_run(world: _World) -> None:

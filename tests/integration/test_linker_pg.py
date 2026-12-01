@@ -21,7 +21,10 @@ deleting a log name (or the tests' TRUNCATE) takes its rows with it.
 
 from __future__ import annotations
 
+import json
 from collections.abc import Iterator
+from dataclasses import asdict
+from pathlib import Path
 from typing import Any
 from unittest.mock import MagicMock
 from uuid import UUID, uuid4
@@ -46,6 +49,7 @@ from backend.db.repositories.matches import PgMatchRepository
 from backend.db.repositories.musicbrainz_cache import PgMusicBrainzCacheRepository
 from backend.db.repositories.user_settings import PgUserSettingRepository
 from backend.domain.linking import LinkingThresholds, PlayedTitle
+from backend.services import link_gate
 from backend.services.artist_matching_service import (
     ArtistMatchingRepos,
     match_artists_for_playlist,
@@ -53,6 +57,7 @@ from backend.services.artist_matching_service import (
 from backend.services.linker_service import LinkerInputs
 from backend.services.log_name_link_service import LogNameLinkService
 from backend.services.normalization import normalize_artist
+from backend.services.repository_factory import build_thresholds
 from tests.fakes.mb_client import FakeMbClient
 
 type Conn = psycopg.Connection[DictRow]
@@ -60,7 +65,27 @@ type Conn = psycopg.Connection[DictRow]
 pytestmark = pytest.mark.integration
 
 PRINCE = "0a000000-0000-4000-8000-0000000000b1"
-T = LinkingThresholds(title_lead=1, common_acts=3, shortlist=10, near_miss=0.85, name_max_len=30)
+
+
+def _current() -> LinkingThresholds:
+    """The thresholds the task builds (``build_thresholds``), which the gate compares (D16)."""
+    return build_thresholds(get_settings()).linking
+
+
+@pytest.fixture(autouse=True)
+def passing_gate(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """D16: a stored ``linker`` runs the linker only while the newest harness report passes at
+    the run's thresholds, with no named case failing; here it does."""
+    folder = tmp_path / "link-harness"
+    folder.mkdir()
+    doc = {
+        "date": "2026-12-01",
+        "thresholds": asdict(_current()),
+        "named": {"passed": 11, "failed": []},
+        "gate": {"passed": True},
+    }
+    (folder / "2026-12-01.json").write_text(json.dumps(doc), encoding="utf-8")
+    monkeypatch.setattr(link_gate, "REPORTS", folder)
 
 
 @pytest.fixture
@@ -302,7 +327,7 @@ def test_user_wins(seed: _Seed, migrated_db: str) -> None:
                     decisions=PgLinkerDecisionRepository(conn),
                     settings=PgUserSettingRepository(conn),
                     aliases=PgArtistNameRepository(conn),
-                    thresholds=T,
+                    thresholds=_current(),
                 ),
             ),
             mb_client=FakeMbClient(),

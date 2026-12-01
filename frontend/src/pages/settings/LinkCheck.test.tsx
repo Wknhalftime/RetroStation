@@ -2,10 +2,13 @@
 // Phase 4.2 PR 2, SPEC S7 (design C23; D3): Settings -> Link check, Lance's one page over the
 // labelled sample. It reads GET /api/v1/link-check and shows its state: loading, an error,
 // empty (no sample yet), labelling in progress (Claude's labels, "n of m"), a round open, or
-// finished. An open round lists each row with its log name, its target, Claude's label (sure or
-// unsure) and its evidence; Lance ticks "Wrong" on the wrong ones only and presses Done, which
-// posts the round and the ticked rows' ids alone, and shows the page the answer gives (10 more
-// rows, the rest of the sample, or finished). While Done is on its way the button is disabled.
+// finished. An open round lists each row with its log name, its target, Claude's verdict (right
+// or wrong, sure or unsure) and its evidence; Lance ticks "Wrong" on the wrong ones only and
+// presses Done, which posts the round and the ticked rows' ids alone, and shows the page the
+// answer gives (10 more rows, the rest of the sample, or finished). While Done is on its way the
+// button is disabled. D17 (Lance, 2026-12-01: "As recommended"): every row shows Claude's
+// verdict, and a row Claude labelled wrong starts ticked Wrong, so leaving it alone keeps it
+// wrong. D14: the Settings card "Link check" opens /settings/link-check.
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
@@ -29,14 +32,14 @@ function wrapper({ children }: { children: ReactNode }) {
   );
 }
 
-function row(id: string, name: string, target: string, sure = true) {
+function row(id: string, name: string, target: string, sure = true, label = "right") {
   return {
     id,
     name,
     target_name: target,
     target_mbid: `mbid-${id}`,
     source: "random",
-    label: "right",
+    label,
     sure,
     basis: ["artist_entry"],
     evidence: { version: 1, tier: "evidence", decision: "link", signals: ["anchor"] },
@@ -50,6 +53,26 @@ const OPEN = {
   labelled: 205,
   rows: [row("r1", "PRINCE", "Prince"), row("r2", "KAI", "Kai", false)],
 };
+
+// PRINCE, which Claude labelled right, and HEALTH, which Claude labelled wrong (unsure).
+const WITH_WRONG = {
+  ...OPEN,
+  rows: [row("r1", "PRINCE", "Prince"), row("r3", "HEALTH", "Health", false, "wrong")],
+};
+
+function wrongBox(name: RegExp): HTMLInputElement {
+  return within(screen.getByRole("row", { name })).getByRole("checkbox", {
+    name: /wrong/i,
+  }) as HTMLInputElement;
+}
+
+async function postedWrong(): Promise<unknown> {
+  await waitFor(() =>
+    expect(fetchMock.mock.calls.some(([, options]) => options?.method === "POST")).toBe(true)
+  );
+  const posted = fetchMock.mock.calls.find(([, options]) => options?.method === "POST");
+  return JSON.parse(String(posted?.[1]?.body)).wrong;
+}
 
 function serve(...pages: unknown[]) {
   const answers = [...pages];
@@ -144,6 +167,37 @@ describe("Link check", () => {
         true
       )
     );
+  });
+
+  it("shows Claude's verdict on every row (D17)", async () => {
+    serve(WITH_WRONG);
+    render(<LinkCheck />, { wrapper });
+    const prince = await screen.findByRole("row", { name: /PRINCE/ });
+    expect(within(prince).getByText(/claude.*right/i)).toBeTruthy();
+    const health = screen.getByRole("row", { name: /HEALTH/ });
+    expect(within(health).getByText(/claude.*wrong/i)).toBeTruthy();
+  });
+
+  it("starts a row Claude labelled wrong ticked Wrong, so leaving it posts it wrong (D17)", async () => {
+    serve(WITH_WRONG, { ...WITH_WRONG, state: "finished", rows: [] });
+    render(<LinkCheck />, { wrapper });
+    await screen.findByText("HEALTH");
+    expect(wrongBox(/HEALTH/).checked).toBe(true);
+    expect(wrongBox(/PRINCE/).checked).toBe(false);
+
+    fireEvent.click(screen.getByRole("button", { name: /done/i }));
+
+    expect(await postedWrong()).toEqual(["r3"]);
+  });
+
+  it("unticking a row Claude labelled wrong posts it right (D17)", async () => {
+    serve(WITH_WRONG, { ...WITH_WRONG, state: "finished", rows: [] });
+    render(<LinkCheck />, { wrapper });
+    await screen.findByText("HEALTH");
+    fireEvent.click(wrongBox(/HEALTH/));
+    fireEvent.click(screen.getByRole("button", { name: /done/i }));
+
+    expect(await postedWrong()).toEqual([]);
   });
 
   it("says when the check is finished", async () => {

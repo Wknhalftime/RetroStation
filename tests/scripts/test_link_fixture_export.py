@@ -1,5 +1,5 @@
 """The harness's fixtures, exported from the copy (artist model phase 4.2 PR 2, SPEC S6, S7, E5;
-D3, D10; design C7, C12, C23, C51; readings H-a, H-e; the lock request's ask 1).
+D3, D10, D11; design C7, C12, C23, C51; readings H-a, H-e).
 
 ``scripts/link_fixture_export.py --dsn <copy> --out <folder>`` writes one fixture per name the
 linker reads (R-h: every undecided name, and a listed one as a placeholder, C7), in the format
@@ -10,7 +10,8 @@ alone). A sampled name goes under ``sample/``, every other under ``queue/``. A l
 Lance's when he gave one, else Claude's; a link nobody labelled has none, so the harness counts
 it unlabelled.
 
-Ask 1 (recommended, not ruled): gathering stops early and reads MusicBrainz only when the local
+D11 (Lance, 2026-12-01: "As recommended"; it supersedes D10's E5 note, "export at the loosest
+``common_acts``"): gathering stops early and reads MusicBrainz only when the local
 evidence links nothing, so a fixture is ``decide()``'s exact input only at the thresholds it
 was gathered at. Each fixture records them (``gathered``), and the harness refuses a run at any
 others, naming the file; tuning is a re-export on the kept copy (cache-only, no calls). A
@@ -295,7 +296,7 @@ def test_the_export_refuses_a_database_that_isn_t_a_copy(
     assert not (tmp_path / "out").exists()
 
 
-# --- ask 1: the thresholds a fixture was gathered at ---------------------------------------------
+# --- D11: the thresholds a fixture was gathered at -----------------------------------------------
 
 
 def test_the_export_records_the_thresholds_it_gathered_at(

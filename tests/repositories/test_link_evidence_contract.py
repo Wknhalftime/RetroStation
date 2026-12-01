@@ -1,5 +1,5 @@
 """The linker's evidence port: the locked fake against PostgreSQL (artist model phase 4.2 PR 2,
-SPEC S2; design C8, C32, C43, C67, M33; R-k).
+SPEC S2; D13; design C8, C32, C43, C67, M33; R-k).
 
 ``PgLinkEvidenceRepository`` reads what the linker's local sources need, and commits nothing:
 
@@ -13,8 +13,10 @@ SPEC S2; design C8, C32, C43, C67, M33; R-k).
 - **Merge (M33):** an artist merged into another reads as the root its chain of merges ends at,
   in credits, in exact names and in C8's count; the catalog leaves merged artists out;
 - **exact names (C43):** an artist's own normalized name, or one of its ``artist_names``;
-- **C8's count (R-k's one read):** distinct acts per title, each performer of a present file's
-  credit once, and each act a log name playing the title is actively linked to once;
+- **C8's count (R-k's one read, for the linker; D13, Lance, 2026-12-01):** distinct acts per
+  title, by the performance credits' keys and through Merge, each performer of a present file's
+  credit once, and each act a log name playing the title is actively linked to once. 4.1's fill
+  keeps its own SQL;
 - **a title the log cut short** is asked as a prefix and matches every present library title it
   starts, by ``starts_with()``, so ``%``, ``_`` and a backslash are only themselves;
 - a manual link is an active link of origin manual.
