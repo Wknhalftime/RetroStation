@@ -317,10 +317,14 @@ def test_user_wins(seed: _Seed, migrated_db: str) -> None:
 
 def test_a_name_that_is_not_pending_is_never_written(seed: _Seed, task: MagicMock) -> None:
     """D2: the linker takes the stage's pending names only, so a name in review that no rewind
-    sent back to pending keeps its status, links nothing and gets no decision."""
+    sent back to pending keeps its status, links nothing and gets no decision; the pending
+    name beside it is linked."""
     prince = seed.artist("Prince", PRINCE)
     seed.file("Purple Rain", prince)
     name_id = seed.name("PRINCE", "Purple Rain", status="needs_review")
+    madonna = seed.artist("Madonna", "0a000000-0000-4000-8000-0000000000b3")
+    seed.file("Vogue", madonna)
+    pending = seed.name("MADONNA", "Vogue")
     seed.setting("linker")
 
     _run_task(seed)
@@ -328,6 +332,7 @@ def test_a_name_that_is_not_pending_is_never_written(seed: _Seed, task: MagicMoc
     assert seed.status(name_id) == ("needs_review", None)
     assert seed.links(name_id) == []
     assert seed.decisions(name_id) == []
+    assert [link["evidence"]["tier"] for link in seed.links(pending)] == ["evidence"]
 
 
 def test_a_name_waits_for_its_search_on_postgres(seed: _Seed, task: MagicMock) -> None:

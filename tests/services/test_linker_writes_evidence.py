@@ -546,6 +546,7 @@ def test_a_rejected_pair_is_held_back(world: _World) -> None:
 
     world.run("linker")
 
+    assert world.decided(name_id) == {(LinkKind.LINK, f"mbid:{PRINCE}")}
     assert world.states_of(name_id) == {prince.id: LogNameLinkState.REJECTED}
     assert world.state(name_id) == (MatchStatus.NEEDS_REVIEW, ReasonCode.LINK_REJECTED)
 
@@ -559,6 +560,7 @@ def test_a_placeholder_artist_is_never_linked(world: _World) -> None:
 
     world.run("linker")
 
+    assert (LinkKind.LINK, f"mbid:{VARIOUS_ARTISTS}") in world.decided(name_id)
     assert world.links_of(name_id) == {}
     assert world.state(name_id) == NOTHING
 
@@ -612,13 +614,15 @@ def test_an_automatic_link_on_a_rejected_name_is_a_suggestion(world: _World) -> 
         local.id: LogNameLinkState.REJECTED,
         prince.id: LogNameLinkState.SUGGESTED,
     }
+    assert world.links_of(name_id)[prince.id].evidence["tier"] == "evidence"
     assert world.state(name_id) == SUGGESTED
 
 
 def test_a_manual_name_is_left_alone(world: _World) -> None:
     """C18, E3: a name holding a manual link gets no decision; its link stays, and its status
-    is the links' (manual_matched)."""
+    is the links' (manual_matched). Today's stage would suggest the second Prince (C35)."""
     name_id, prince = _prince_anchored(world)
+    world.act("Prince", "0a000000-0000-4000-8000-0000000000b9")
     world.evidence.link_manual(name_id)
     manual = LogNameLink(
         broadcast_artist_id=name_id,
@@ -645,8 +649,9 @@ def test_a_manual_name_is_left_alone(world: _World) -> None:
 
 def test_a_listed_name_is_not_read(world: _World) -> None:
     """C7, 1c S6: a name on the not-an-artist list gets today's answer (NO_CANDIDATES), and
-    the linker records no decision for it."""
+    the linker records no decision for it; it decides the run's other name as ever."""
     name_id, _ = _prince_anchored(world)
+    other = world.pending("BLUE OYSTER CULT", "Burnin' for You")
     world.placeholders.add("prince", PlaceholderSource.CURATOR)
 
     world.run("linker")
@@ -654,6 +659,7 @@ def test_a_listed_name_is_not_read(world: _World) -> None:
     assert world.links_of(name_id) == {}
     assert world.state(name_id) == NOTHING
     assert world.decided(name_id) == set()
+    assert world.decided(other) == {(LinkKind.WAIT, None)}
 
 
 # --- S5: the dry run ------------------------------------------------------------------------------
@@ -698,7 +704,8 @@ def test_the_old_stage_writes_only_in_dry_run(
     expected: tuple[MatchStatus, ReasonCode | None],
     tier: MatchTier,
 ) -> None:
-    """S4, D5: an exact name of one artist; today's stage links it, the linker suggests it."""
+    """S4, D5: an exact name of one artist; today's stage links it, the linker suggests it.
+    The linker decides it in every mode."""
     world.act("Prince", PRINCE)
     name_id = world.pending("PRINCE")
 
@@ -707,6 +714,7 @@ def test_the_old_stage_writes_only_in_dry_run(
     [link] = world.links_of(name_id).values()
     assert link.evidence["tier"] == tier.value
     assert world.state(name_id) == expected
+    assert world.decided(name_id) == {(LinkKind.SUGGEST, f"mbid:{PRINCE}")}
 
 
 @pytest.mark.parametrize("mode", [None, "linker"])
@@ -714,13 +722,13 @@ def test_progress_ticks_once_per_pending_name(world: _World, mode: str | None) -
     """The matching run's progress (spec 2026-10-17): one tick per pending name, in either
     mode; the dry run adds none of its own."""
     world.act("Prince", PRINCE)
-    for spelling in ("PRINCE", "ZQXV", "BLUE OYSTER CULT"):
-        world.pending(spelling)
+    prince_id, *_ = [world.pending(s) for s in ("PRINCE", "ZQXV", "BLUE OYSTER CULT")]
     ticks = _Ticks()
 
     world.run(mode, progress=ticks)
 
     assert ticks.count == 3
+    assert world.decided(prince_id) == {(LinkKind.SUGGEST, f"mbid:{PRINCE}")}
 
 
 def test_the_decisions_carry_the_run(world: _World) -> None:
