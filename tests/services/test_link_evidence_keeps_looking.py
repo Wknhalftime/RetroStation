@@ -1,5 +1,5 @@
-"""The sources keep looking (artist model phase 4.2 PR 2b, SPEC D18, S2; design C24, C10, M9,
-M14; AUD-R036, AUD-R095 (2) and (4); D1, E1).
+"""The sources keep looking (artist model phase 4.2 PR 2b, SPEC D18, D19, D20, S2; design C24,
+C10, M9, M14; AUD-R036, AUD-R095 (2) and (4); D1, E1).
 
 D18 (Lance, 2026-12-01: "Keep looking"): the cached MusicBrainz searches are read for a name
 until every word of it is explained or the sources run out, not only when the local evidence
@@ -7,17 +7,17 @@ links nothing (C24, AUD-R036). A word is explained when it pairs with a local ca
 performers who explain a word (C6) all link (M9: acts explaining different words all link). A
 word only a suggestion, a review or nothing explains is read for. Once read, the cache follows D1
 as before: most played first, common titles skipped, until two titles agree or one rare one
-does. A missing entry stops the read and marks the evidence waiting, and a name that links
-nothing then waits (E1).
+does. A missing entry stops the read and marks the evidence waiting: a name that links nothing
+then waits (E1), and a local link is made now (D20, Lance 2026-12-02: "As recommended").
 
 What stays as it was: a name whose local links explain every word reads no MusicBrainz, a name
 nothing local links reads it as before, and the cache is only read, never written.
 
 A name + title hit votes only when its credit covers every word the search required (D1), so a
 credit the cache finds shares the words A explains: a duet's, or another act's own name.
-``decide()`` is unchanged: unless that credit's performers who explain a word are A's own, it's
-A's rival (AUD-R095 (2), M14), so both go to review, and a near-miss name still adds no second
-artist (C10).
+``decide()`` is unchanged (D19, Lance 2026-12-02: "As recommended"): unless that credit's
+performers who explain a word are A's own, it's A's rival (AUD-R095 (2), M14), so both go to
+review, and a near-miss name still adds no second artist (C10).
 """
 
 from __future__ import annotations
@@ -197,9 +197,9 @@ def test_the_cache_is_read_for_a_word_the_local_links_leave() -> None:
 
 
 def test_the_duet_the_cache_finds_and_the_local_act_go_to_review() -> None:
-    """AUD-R095 (2), M14: the duet is another credit than Aerosmith's own, and it shares the
-    word AEROSMITH with a title voting for it, so both go to review. YUNGBLUD reaches review as a
-    suggestion (D12) instead of being missed; Aerosmith's link becomes a review."""
+    """D19, AUD-R095 (2), M14: the duet is another credit than Aerosmith's own, and it shares
+    the word AEROSMITH with a title voting for it, so both go to review. YUNGBLUD reaches review
+    as a suggestion (D12) instead of being missed; Aerosmith's link becomes a review."""
     _, sources, name, _ = _the_duet_in_the_cache()
 
     found = gather_evidence(name, AEROSMITH_YUNGBLUD, sources, T)
@@ -271,9 +271,9 @@ def test_the_read_for_the_word_stops_once_settled() -> None:
 
 
 def test_a_missing_entry_stops_the_read_and_holds_no_local_link() -> None:
-    """E1, L11: the read for YUNGBLUD meets an entry the cache doesn't hold yet, so it stops and
-    the evidence is marked waiting. ``decide()`` waits only when nothing links, so Aerosmith's
-    local link is made and nothing waits."""
+    """E1, L11, D20: the read for YUNGBLUD meets an entry the cache doesn't hold yet, so it stops
+    and the evidence is marked waiting. ``decide()`` waits only when nothing links, so
+    Aerosmith's local link is made now and nothing waits."""
     evidence, cache, sources = world()
     _aerosmith_local(evidence)
     name = played(evidence, "One", "Two")
@@ -289,7 +289,7 @@ def test_a_missing_entry_stops_the_read_and_holds_no_local_link() -> None:
 def test_a_near_miss_link_reads_on_and_adds_no_second_artist() -> None:
     """C10: Lynyrd Skynyrd links locally as a near miss (SKYNNYRD) and leaves KID ROCK, so the
     cache is read. The duet it finds is another credit sharing the near-miss words, so both go to
-    review (M14): a fuzzy name never links a second artist. The read settles on "free bird"
+    review (M14, D19): a fuzzy name never links a second artist. The read settles on "free bird"
     alone because its one local act, Lynyrd Skynyrd, is a member of the duet's credit (PR 1's
     reading of D1, as in the first case)."""
     evidence, cache, sources = world()
