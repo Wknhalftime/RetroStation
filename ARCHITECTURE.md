@@ -100,10 +100,11 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   "Artist identity" below) and no performance crediting it (3b D19, AUD-R078: the act still
   performs a copy of the merged work). AUD-R035's "may be deleted only when" still holds; this is one more
   condition, so no ruling changes.
-- A split or reassign that empties a work (3b PR 4, D7, D16, D31) first points each match still
-  on it at its file's work and deletes its file-less recordings, as before; then the one
-  deletion rule (`delete_if_empty`, "The merge list" below) decides. A work an override, entry
-  or match on the work still names stays, losing only a master left on another work's file.
+- A split or reassign that empties a work (3b PR 4, D7, D16) first deletes its file-less
+  recordings, as before; then the one deletion rule (`delete_if_empty`, "The merge list" below)
+  decides. A work an override, entry or match targeting it still names stays, losing only a
+  master left on another work's file. D31's first step, pointing each match still on the work
+  at its file's work, went with `matches.work_id` in 3b PR 5b (AUD-R083).
 - The read routes (the work detail and its versions) call `services/work_page_service.py` on
   the async connection, and their SQL is in `db/repositories/work_page.py` (3b PR 5a, "The work
   page" below), so the router holds none (AUD-R010 had left it there; AUD-R074 replaced it for
@@ -452,10 +453,11 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   artist on either side of an edge, and 0049's foreign keys don't cascade. Nothing refuses a merge
   into an unnamed stub, which the page never offers; the group then leaves the list until
   enrichment names the stub.
-- **Rollback (D4):** there is no script from 0047 on. The index can't go back while two artists
-  share a name, and the code before 2a fails on every scan without it (`ON CONFLICT
+- **Rollback (D4):** 0047, 0048 and 0049 have no script. The index can't go back while two
+  artists share a name, and the code before 2a fails on every scan without it (`ON CONFLICT
   (normalized_name)` has no unique index), so the older scripts can't run past it. The rollback
-  is the dump (phase 7 S5).
+  is the dump (phase 7 S5). The later phases' scripts, `rollback_0050` to `rollback_0056`, undo
+  only those migrations, so none reaches back past 0050; 0057 and 0058 have none.
 - The checks are `tests/integration/test_artist_name_index_pg.py`,
   `tests/integration/test_artist_merge_pg.py`,
   `tests/test_artist_merge_writers.py`,
@@ -727,9 +729,10 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
 - **Proposals (`tasks/credit_pick_tasks.py`, S8, C57 as D4 amends it).** After the build's
   marker, a re-runnable task (`credit_pick_proposals`) writes one `credit_pick_proposals` row
   per matched line whose credit answers with a non-default performance: `credit` (Apply's
-  list), `version_line` (a version `read_log_version` recognises) or `tie` (both for a per-line
-  pick, C65). A re-run keeps decided rows, keeps an undecided row only while its answer is
-  unchanged, and gives a changed answer a new row (C64). It changes nothing that plays.
+  list), `version_line` (a version as the Unmapped page reads one, `reads_as_version`: not
+  title words or the original, 2b S10) or `tie` (both for a per-line pick, C65). A re-run keeps
+  decided rows, keeps an undecided row only while its answer is unchanged, and gives a changed
+  answer a new row (C64). It changes nothing that plays.
 - **Deciding (`services/credit_pick_service.py`, S5, S9, M28).** Apply stores the `credit` rows
   Lance saw minus his skips and records the skips; a version-line pick (one candidate, or none)
   is stored at once; `scripts/apply_credit_picks.py` does Apply on a gate copy. All three store
@@ -867,7 +870,7 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
     whose works a work MBID joins says "MusicBrainz links these works".
 - **One deletion rule (C53, D7, D30).** `WorkRepository.delete_if_empty` and
   `kept_empty_works` read one map of references:
-  - a recording, a match on the work (`matches.work_id`), a match whose target is the work;
+  - a recording, a match whose target is the work (since 3b PR 5b a match has no work, AUD-R083);
   - a format override, a version entry;
   - a performance of the work that a match stores.
 
@@ -1385,7 +1388,7 @@ expression in backticks (write `\|` for a pipe); use a pattern where a bare name
 | `part_split_service` `split_part_works` `plan_part_splits` `split_misplaced_parts` `PartSplitRepos` `PartSplitPlan` | none: grouping compares part numbers (`title_part_number`) | 0c | #212 | AUD-R048 | none |
 | `case_duplicate_service` `repair_case_duplicates` `plan_case_duplicate_repairs` `apply_case_duplicate_repair` `CaseDuplicateRepair` | none: the scan recognises a case-only rename | 0c | #212 | AUD-R049 | none |
 | `settle_misplaced_masters` `repair_misplaced_masters` | none: every move settles the work a file leaves (`move_file_to_work`) | 0c | #212 | AUD-R050 | none |
-| `realign_match_works` `repair_match_works` | none: moves and grouping take a file's matches along (`matches.move_to_work`) | 0c | #212 | AUD-R051 | none |
+| `realign_match_works` `repair_match_works` | none: a line's work is its file's work, so a move takes no match along (AUD-R083) | 0c | #212 | AUD-R051 | none |
 | `works\.merge_into\b` `work_repo\.merge_into\b` `WorkRepository\.merge_into\b` `def merge_into\(self, target_id\b` | the Library's merge route; from 3b, one merge service (C58). `library_files.merge_into` stays | 0c | #212 | AUD-R052 | none |
 | `_merge_recordings\b` | none: went with the works merge | 0c | #212 | AUD-R053 | none |
 | `list_local_footprints` `WorkFootprint` | none | 0c | #212 | AUD-R054 | none |

@@ -6,8 +6,9 @@ C68 300, C18 60, confirmations 500 (empty until 4.4, which sizes it), work links
 before the tail by D13: D5's 2,810 releases, about 52 minutes) and tail 4,100 (about 75
 minutes); the alias step is uncapped (43 requests at D5's count). A batch makes at most 100 calls
 and starts none after 110 s, so it stays near 2 minutes even when calls fail slowly (R9); 5
-transient failures in a row end the run. They live here, not in settings: they are the budget
-Lance approved, not something to tune per machine.
+transient failures in a row end the run. They live here, not in settings: they are the run's
+budget (the 4.1 SPEC's caps: the coordinator's reading of D5's count, from the builder's
+proposal), not something to tune per machine.
 
 PR 2b's request budget (D9, D10, D11; AUD-R093): each call makes one request (``attempts``), the
 fill waits ``pause_seconds`` after a refusal before its next request, and a run hands on no batch
@@ -61,7 +62,7 @@ FILL_LIMITS = FillLimits(
 REFUSALS_TO_FAIL = 20
 """Permanent errors (a 4xx other than 429) in a row, with no answer between, that end the batch
 FAILED (the review of PR 2): one is an item skipped for the run (M5), twenty a block or a query
-bug. Not in FillLimits: the budget Lance approved is the caps and the batch."""
+bug. Not in FillLimits: the run's budget is the caps and the batch."""
 
 ALIASES_PER_CALL = 100
 """MBIDs in one alias search: MusicBrainz caps a search's results at 100 (D3)."""

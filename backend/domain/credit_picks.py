@@ -3,9 +3,10 @@ D9; design C57, C64, C65, M27; AUD-R039, AUD-R076).
 
 Pure rules only. A matched line whose log credit ``choose_performance`` answers with a
 non-default performance gets one proposal: ``credit`` (applied as it is), ``version_line`` (a
-line naming a version ``read_log_version`` recognises) or ``tie`` (two or more tied), the last
-two for a per-line pick. A proposal is stale once its line's best match changed or what it would
-store is gone, on another work or now the default; a stale row is never applied (C64).
+line naming a version as the Unmapped page reads one: not title words or the original, S8 and 2b
+S10) or ``tie`` (two or more tied), the last two for a per-line pick. A proposal is stale once
+its line's best match changed or what it would store is gone, on another work or now the
+default; a stale row is never applied (C64).
 """
 
 from __future__ import annotations
@@ -15,13 +16,13 @@ from dataclasses import dataclass
 from enum import StrEnum
 from uuid import UUID
 
-from backend.domain.enums import VersionType
 from backend.domain.log_version_reader import read_log_version
 from backend.domain.performances import (
     CreditedPerformance,
     PerformanceReason,
     choose_performance,
 )
+from backend.domain.version_pages import reads_as_version
 
 
 class CreditPickError(Exception):
@@ -128,8 +129,9 @@ class LineNow:
 
 
 def names_a_version(version_text: str | None) -> bool:
-    """Whether the line's version text reads as a version (2b's Unmapped page predicate)."""
-    return version_text is not None and read_log_version(version_text) != VersionType.UNKNOWN
+    """Whether the line's version text reads as a version: the Unmapped page's own predicate
+    (``reads_as_version``), so neither title words nor the original are one (S8, 2b S10)."""
+    return version_text is not None and reads_as_version(read_log_version(version_text))
 
 
 def propose(
