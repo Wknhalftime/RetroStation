@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import { NO_CREDITED_ARTIST } from "@/components/domain/works/credits";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Spinner } from "@/components/ui/Spinner";
 import {
@@ -94,7 +95,7 @@ function KeptWork({ work }: { work: KeptApart["first"] }) {
       <Link to={`/library/works/${work.work_id}`} className="text-indigo-700 hover:underline">
         {work.title}
       </Link>{" "}
-      ({work.artists.join(", ") || "No credited artist"})
+      ({work.artists.join(", ") || NO_CREDITED_ARTIST})
     </>
   );
 }
@@ -198,7 +199,8 @@ function Group({
       <ul className="mb-2 text-sm">
         {group.works.map((w) => (
           <li key={w.work_id}>
-            {w.title} — {w.artists.join(", ") || "no credit"} · {w.plays.toLocaleString()} plays
+            {w.title} — {w.artists.join(", ") || NO_CREDITED_ARTIST} · {w.plays.toLocaleString()}{" "}
+            plays
             {w.work_id === group.target_id && (
               <span className="ml-2 rounded-full bg-indigo-100 px-2 py-0.5 text-xs text-indigo-800">
                 Kept
