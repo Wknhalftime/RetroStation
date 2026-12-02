@@ -1,5 +1,5 @@
-"""The linker's evidence sources (artist model phase 4.2 PR 1, SPEC S2, E1; D1; design C2, C8,
-C24, C32, C43, C67, M33; 4.1's E5 and R-j; AUD-R095).
+"""The linker's evidence sources (artist model phase 4.2 PR 1 and PR 2b, SPEC S2, E1, D18, D20;
+D1; design C2, C6, C8, C24, C32, C43, C67, M9, M33; 4.1's E5 and R-j; AUD-R036, AUD-R095).
 
 ``gather_evidence`` collects one log name's ``NameEvidence`` for ``decide``. Local sources come
 first (C24):
@@ -13,12 +13,16 @@ first (C24):
 A candidate's library titles are those of present files credited to exactly its credit, among
 the played titles that count: the library is asked only for a title C8 counts 1 to
 ``common_acts - 1`` acts for, since a count of 0 means no present file holds it and a common
-title never counts or anchors (C8, C67). Only
-when that evidence links nothing is MusicBrainz read, from the cache alone and by the key the
-4.1 fill writes: titles most played first, common ones skipped (C8), until two titles vote for
-one credit or one rare title does (D1). A hit votes when its credit covers every word the search
-required; hits are counted and no score is read. A missing entry makes the name wait and stops
-the reading (E1); a title-only entry (4.1's E5) votes for nobody.
+title never counts or anchors (C8, C67).
+
+MusicBrainz is read while a word of the name is left that the local links don't explain (D18,
+AUD-R036): a word is explained when a candidate pairs with it whose performers who explain a word
+(C6) all link (M9). It is read from the cache alone and by the key the 4.1 fill writes: titles
+most played first, common ones skipped (C8), until two titles vote for one credit or one rare
+title does (D1). A hit votes when its credit covers every word the search required; hits are
+counted and no score is read. A missing entry stops the reading and marks the evidence waiting
+(E1): a name that links nothing then waits, and a local link is made now (D20). A title-only
+entry (4.1's E5) votes for nobody.
 """
 
 from __future__ import annotations
@@ -197,17 +201,34 @@ def gather_evidence(
     sources: EvidenceSources,
     thresholds: LinkingThresholds,
 ) -> NameEvidence:
-    """One log name's evidence: the local sources, then the cache only when they link nothing
-    (C24). A name holding a manual link is read no further (C18)."""
+    """One log name's evidence: the local sources, then the cache while a word is left that the
+    local links don't explain (C24, D18). A name holding a manual link is read no further
+    (C18)."""
     words = log_words(original_name)
     if sources.evidence.holds_manual_link(name_id):
         return NameEvidence(original_name, words, manual=True)
     played = sources.evidence.played_titles(name_id)
     reading = _Reading(sources, _library(sources.evidence, played, thresholds), thresholds)
     local = NameEvidence(original_name, words, _local_candidates(original_name, words, reading))
-    if any(d.kind is LinkKind.LINK for d in decide(local, thresholds)):
+    if _links_explain_every_word(local, thresholds):
         return local
     return _with_musicbrainz(local, played, reading)
+
+
+def _links_explain_every_word(local: NameEvidence, thresholds: LinkingThresholds) -> bool:
+    """D18: something links, and every word pairs with a candidate whose performers who explain
+    a word (C6) all link (M9). A word only a suggestion, a review or nothing explains is left."""
+    linked = {
+        d.performer.key
+        for d in decide(local, thresholds)
+        if d.kind is LinkKind.LINK and d.performer is not None
+    }
+    explained: set[int] = set()
+    for candidate in local.candidates:
+        explaining = candidate.credit.keys - candidate.fit.bystanders
+        if explaining and explaining <= linked:
+            explained |= candidate.fit.explained
+    return bool(linked) and explained >= set(range(len(local.words)))
 
 
 def _cut(title: PlayedTitle) -> bool:
