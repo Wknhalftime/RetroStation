@@ -10,9 +10,9 @@ proposes, to ``credit_pick_proposals``:
 
 - ``credit``: the answer is a non-default performance (reason ``credit`` or ``shared_artist``)
   and the line names no version -- the performance, with it as the only candidate;
-- ``version_line``: the same answer for a line whose version text ``read_log_version``
-  recognises (2b's Unmapped page handles its version) -- no performance, the best non-default
-  performances as candidates, for Lance's per-line pick (C65);
+- ``version_line``: the same answer for a line whose version text reads as a version on 2b's
+  Unmapped page (not title words or the original; that page handles its version) -- no
+  performance, the best non-default performances as candidates, for Lance's per-line pick (C65);
 - ``tie``: two or more non-default performances tie (S6) -- no performance, the tied ones as
   candidates, listed with the version lines.
 

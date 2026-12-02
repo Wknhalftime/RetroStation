@@ -6,8 +6,9 @@ release lookup through ``lookup_release_for_links`` for each performance whose r
 known work link, a ``recording-work:{rid}`` row for every track, and the merge list's planner
 reading those rows beside ``recording:`` rows. Each lookup is a fill call under AUD-R093's budget.
 It supersedes two rulings in part, quoting each one's own words: AUD-R080's work-MBID join (a
-cached recording lookup's link, now also a fetched one, R1) and AUD-R091's tier order (D13). Both
-stay ACTIVE.
+cached recording lookup's link, now also a fetched one, R1) and AUD-R091's tier order (D13). The
+drift fix (2026-12-02, the drift audit's D7) adds AUD-R032's and AUD-R079's work-link merge, which
+D1 had already overridden. All four stay ACTIVE.
 """
 
 from __future__ import annotations
@@ -64,7 +65,7 @@ def test_r092_quotes_what_it_supersedes() -> None:
 
     assert all(entries)
     quoted = {m["id"]: m["words"] for m in entries if m is not None}
-    assert set(quoted) == {"AUD-R080", "AUD-R091"}
+    assert set(quoted) == {"AUD-R032", "AUD-R079", "AUD-R080", "AUD-R091"}
     for ruling_id, words in quoted.items():
         assert words in _ruling(ruling_id)["ruling"], ruling_id
     assert "cached recording lookup" in quoted["AUD-R080"]
