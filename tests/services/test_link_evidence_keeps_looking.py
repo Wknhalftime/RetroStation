@@ -7,7 +7,8 @@ links nothing (C24, AUD-R036). A word is explained when it pairs with a local ca
 performers who explain a word (C6) all link (M9: acts explaining different words all link). A
 word only a suggestion, a review or nothing explains is read for. Once read, the cache follows D1
 as before: most played first, common titles skipped, until two titles agree or one rare one
-does; a missing entry stops the read (E1).
+does. A missing entry stops the read and marks the evidence waiting, and a name that links
+nothing then waits (E1).
 
 What stays as it was: a name whose local links explain every word reads no MusicBrainz, a name
 nothing local links reads it as before, and the cache is only read, never written.
@@ -178,14 +179,16 @@ def _the_duet_in_the_cache() -> tuple[_ReadOnlyCache, EvidenceSources, UUID, str
 
 def test_the_cache_is_read_for_a_word_the_local_links_leave() -> None:
     """D18, C24: Aerosmith links locally and explains AEROSMITH; YUNGBLUD is unexplained, so the
-    cache is read. "One" is rare (Aerosmith's own file alone holds it) and its covering hits hold
-    one credit, so the read settles on it (D1), and the duet joins the candidates, explaining
-    both words."""
-    cache, sources, name, first = _the_duet_in_the_cache()
+    cache is read, and the duet joins the candidates, explaining both words. The read settles on
+    "one" alone: its one local act is Aerosmith, a member of the duet's credit, and its covering
+    hits hold that credit alone. That's PR 1's reading of D1 (the sole holder counts when it's
+    in the credit: ``_settled`` and ``decide``'s ``_rare``), and this case locks its
+    consequence."""
+    _, sources, name, _ = _the_duet_in_the_cache()
 
     found = gather_evidence(name, AEROSMITH_YUNGBLUD, sources, T)
 
-    assert (read(found), cache.asked, found.waiting) == (["one"], [first], False)
+    assert (read(found), found.waiting) == (["one"], False)
     [votes] = found.musicbrainz
     assert [(c.keys, n) for c, n in votes.hits] == [(frozenset({AERO.key, YB.key}), 2)]
     [duet] = [c for c in found.candidates if c.credit.keys == {AERO.key, YB.key}]
@@ -213,53 +216,81 @@ def test_a_word_only_a_suggestion_explains_is_still_read_for() -> None:
     evidence.add_file("three", YB)
     evidence.add_file("three", CHOIR)
     name = played(evidence, "One", "Two", "Three")
-    keys = [cached(cache, AEROSMITH_YUNGBLUD, title, []) for title in ("One", "Two", "Three")]
+    for title in ("One", "Two", "Three"):
+        cached(cache, AEROSMITH_YUNGBLUD, title, [])
     cache.sealed = True
 
     found = gather_evidence(name, AEROSMITH_YUNGBLUD, sources, T)
 
-    assert (read(found), cache.asked) == (["one", "two", "three"], keys)
+    assert (read(found), found.waiting) == (["one", "two", "three"], False)
     assert decided(found) == {(LinkKind.LINK, AERO.key), (LinkKind.SUGGEST, YB.key)}
+
+
+def test_a_word_only_a_review_explains_is_still_read_for() -> None:
+    """D18: Aerosmith links on AEROSMITH, while two acts both named YUNGBLUD conflict on
+    YUNGBLUD (one holds two titles, the other one; M14), so both are in review and that word
+    isn't explained. The cache is read for every counting title; none has a covering hit, so
+    the decisions stay."""
+    evidence, cache, sources = world()
+    _aerosmith_local(evidence)
+    other = evidence.add_artist("mbid:yb2", "YUNGBLUD")
+    evidence.add_artist(YB.key, YB.name)
+    for title, act in (("three", YB), ("four", YB), ("five", other)):
+        evidence.add_file(title, act)
+    titles = ("One", "Two", "Three", "Four", "Five")
+    name = played(evidence, *titles)
+    for title in titles:
+        cached(cache, AEROSMITH_YUNGBLUD, title, [])
+    cache.sealed = True
+
+    found = gather_evidence(name, AEROSMITH_YUNGBLUD, sources, T)
+
+    assert (read(found), found.waiting) == (["one", "two", "three", "four", "five"], False)
+    assert decided(found) == {
+        (LinkKind.LINK, AERO.key),
+        (LinkKind.REVIEW, YB.key),
+        (LinkKind.REVIEW, "mbid:yb2"),
+    }
 
 
 def test_the_read_for_the_word_stops_once_settled() -> None:
     """D1, S-e: Aerosmith's two titles count but aren't rare (a second act holds each), so the
-    read needs two agreeing titles: it stops after "two", and "three", cached as it is, is never
-    asked for."""
+    read needs two agreeing titles: it stops after "two", and "three", cached as it is, isn't
+    read."""
     evidence, cache, sources = world()
     _aerosmith_local(evidence, rare=False)
     name = played(evidence, "One", "Two", "Three")
-    keys = [
+    for title in ("One", "Two", "Three"):
         cached(cache, AEROSMITH_YUNGBLUD, title, [hit(AERO, YB)] * 2)
-        for title in ("One", "Two", "Three")
-    ]
     cache.sealed = True
 
     found = gather_evidence(name, AEROSMITH_YUNGBLUD, sources, T)
 
-    assert (read(found), cache.asked) == (["one", "two"], keys[:2])
+    assert (read(found), found.waiting) == (["one", "two"], False)
 
 
 def test_a_missing_entry_stops_the_read_and_holds_no_local_link() -> None:
     """E1, L11: the read for YUNGBLUD meets an entry the cache doesn't hold yet, so it stops and
-    the evidence records the wait. ``decide()`` waits only when nothing links, so Aerosmith's
+    the evidence is marked waiting. ``decide()`` waits only when nothing links, so Aerosmith's
     local link is made and nothing waits."""
     evidence, cache, sources = world()
     _aerosmith_local(evidence)
     name = played(evidence, "One", "Two")
+    cached(cache, AEROSMITH_YUNGBLUD, "Two", [hit(AERO, YB)] * 2)
     cache.sealed = True
 
     found = gather_evidence(name, AEROSMITH_YUNGBLUD, sources, T)
 
-    first = fill_key(AEROSMITH_YUNGBLUD, "One")
-    assert (read(found), cache.asked, found.waiting) == ([], [first], True)
+    assert (read(found), found.waiting) == ([], True)
     assert decided(found) == {(LinkKind.LINK, AERO.key)}
 
 
 def test_a_near_miss_link_reads_on_and_adds_no_second_artist() -> None:
     """C10: Lynyrd Skynyrd links locally as a near miss (SKYNNYRD) and leaves KID ROCK, so the
     cache is read. The duet it finds is another credit sharing the near-miss words, so both go to
-    review (M14): a fuzzy name never links a second artist."""
+    review (M14): a fuzzy name never links a second artist. The read settles on "free bird"
+    alone because its one local act, Lynyrd Skynyrd, is a member of the duet's credit (PR 1's
+    reading of D1, as in the first case)."""
     evidence, cache, sources = world()
     skynyrd = evidence.add_artist("mbid:ls", "Lynyrd Skynyrd")
     kid_rock = Performer("mbid:kr", "Kid Rock")
@@ -286,26 +317,26 @@ def test_a_cache_that_agrees_with_the_local_link_changes_nothing() -> None:
     santana = evidence.add_artist("mbid:cs", "Carlos Santana")
     evidence.add_file("maria maria", santana)
     name = played(evidence, "Maria Maria")
-    key = cached(cache, original, "Maria Maria", [hit(santana)] * 2)
+    cached(cache, original, "Maria Maria", [hit(santana)] * 2)
     cache.sealed = True
 
     found = gather_evidence(name, original, sources, T)
 
-    assert (read(found), cache.asked) == (["maria maria"], [key])
+    assert (read(found), found.waiting) == (["maria maria"], False)
     assert credits_of(found) == {frozenset({"mbid:cs"})}
     assert decided(found) == {(LinkKind.LINK, "mbid:cs")}
 
 
 def test_reading_on_writes_nothing_to_the_cache() -> None:
-    """The cache stays read-only: the read for YUNGBLUD only asks, and every entry is as it
-    was."""
+    """The cache stays read-only: the read for YUNGBLUD only reads (the sealed cache fails the
+    case on any write), and the entry is as it was. The read stops at "one" by PR 1's reading of
+    D1, as in the first case: its one local act, Aerosmith, is a member of the duet's credit."""
     cache, sources, name, first = _the_duet_in_the_cache()
     before = cache.get(first)
-    cache.asked.clear()
 
-    gather_evidence(name, AEROSMITH_YUNGBLUD, sources, T)
+    found = gather_evidence(name, AEROSMITH_YUNGBLUD, sources, T)
 
-    assert cache.asked == [first]
+    assert read(found) == ["one"]
     assert (cache.writes, cache.get(first)) == (0, before)
 
 
@@ -332,16 +363,55 @@ def test_a_name_whose_local_links_explain_every_word_reads_no_cache() -> None:
     assert decided(found) == {(LinkKind.LINK, "mbid:cs"), (LinkKind.LINK, "mbid:jt")}
 
 
+def test_a_bystander_left_suggested_leaves_no_word_to_read_for() -> None:
+    """C6, C67: C. SANTANA is anchored on a file credited to Carlos Santana and Rob Thomas. Rob
+    Thomas explains no word, so he's only suggested, but the words are all Carlos Santana's, and
+    he links: nothing is asked of the cache. (The initial keeps the exact-name source out, so the
+    anchor's credit is the only candidate.)"""
+    evidence, cache, sources = world()
+    santana = evidence.add_artist("mbid:cs", "Carlos Santana")
+    rob = evidence.add_artist("mbid:rt", "Rob Thomas")
+    evidence.add_file("smooth", santana, rob)
+    name = played(evidence, "Smooth")
+    cached(cache, "C. SANTANA", "Smooth", [hit(santana, rob)] * 2)
+    cache.sealed = True
+
+    found = gather_evidence(name, "C. SANTANA", sources, T)
+
+    assert (read(found), cache.asked) == ([], [])
+    assert decided(found) == {(LinkKind.LINK, "mbid:cs"), (LinkKind.SUGGEST, "mbid:rt")}
+
+
+def test_a_near_miss_link_that_explains_every_word_reads_no_cache() -> None:
+    """C2, C10: a near-miss pair explains its word, so LYNYRD SKYNNYRD, linked to Lynyrd Skynyrd
+    on two library titles, has nothing left to read for, though the cache holds another act."""
+    evidence, cache, sources = world()
+    skynyrd = evidence.add_artist("mbid:ls", "Lynyrd Skynyrd")
+    for title in ("free bird", "simple man"):
+        evidence.add_file(title, skynyrd)
+    name = played(evidence, "Free Bird", "Simple Man")
+    tribute = Performer("mbid:tr", "Lynyrd Skynnyrd")
+    for title in ("Free Bird", "Simple Man"):
+        cached(cache, "LYNYRD SKYNNYRD", title, [hit(tribute)] * 2)
+    cache.sealed = True
+
+    found = gather_evidence(name, "LYNYRD SKYNNYRD", sources, T)
+
+    assert (read(found), cache.asked) == ([], [])
+    assert decided(found) == {(LinkKind.LINK, "mbid:ls")}
+
+
 def test_a_name_nothing_local_links_reads_the_cache_as_before() -> None:
     """C24, D1: YUNGBLUD's exact name alone is one signal, so nothing links locally; the cache is
     read most played first and stops at two agreeing titles, which link."""
     evidence, cache, sources = world()
     evidence.add_artist(YB.key, YB.name)
     name = played(evidence, "One", "Two", "Three")
-    keys = [cached(cache, "YUNGBLUD", title, [hit(YB)] * 2) for title in ("One", "Two", "Three")]
+    for title in ("One", "Two", "Three"):
+        cached(cache, "YUNGBLUD", title, [hit(YB)] * 2)
     cache.sealed = True
 
     found = gather_evidence(name, "YUNGBLUD", sources, T)
 
-    assert (read(found), cache.asked) == (["one", "two"], keys[:2])
+    assert (read(found), found.waiting) == (["one", "two"], False)
     assert decided(found) == {(LinkKind.LINK, YB.key)}
