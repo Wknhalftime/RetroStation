@@ -13,10 +13,11 @@ nothing then waits (E1).
 What stays as it was: a name whose local links explain every word reads no MusicBrainz, a name
 nothing local links reads it as before, and the cache is only read, never written.
 
-A name + title hit votes only when its credit covers every word the search required (D1), so the
-cache finds B of "A / B" through a credit holding both. ``decide()`` is unchanged: that credit is
-another act than A's own (AUD-R095 (2), M14), so both go to review, and a near-miss name still
-adds no second artist (C10).
+A name + title hit votes only when its credit covers every word the search required (D1), so a
+credit the cache finds shares the words A explains: a duet's, or another act's own name.
+``decide()`` is unchanged: unless that credit's performers who explain a word are A's own, it's
+A's rival (AUD-R095 (2), M14), so both go to review, and a near-miss name still adds no second
+artist (C10).
 """
 
 from __future__ import annotations
