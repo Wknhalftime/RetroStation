@@ -146,7 +146,7 @@ describe("Link check", () => {
   });
 
   it("shows the next round the answer gives", async () => {
-    const next = { ...OPEN, round: 2, rows: [row("r9", "HEALTH", "HEALTH")] };
+    const next = { ...OPEN, round: 2, rows: [row("r9", "HEALTH", "Health")] };
     serve(OPEN, next);
     render(<LinkCheck />, { wrapper });
     await screen.findByText("PRINCE");
