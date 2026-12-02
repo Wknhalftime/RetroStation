@@ -7,8 +7,8 @@ D8; the drift-fix PR, Lance 2026-12-02: "As recommended").
   name, so AUD-R092 supersedes them in part beside AUD-R080 and AUD-R091.
 - D8: 0b merged (#210), so AUD-R044's check has only phase 7 pending.
 - D4: AUD-R091's caps are the coordinator's reading of D5's count, and its rationale says so.
-- D5: AUD-R089's rationale says who decided what: Lance D40 and D55 to D58, the coordinator the
-  scope check's mechanics.
+- D5: AUD-R089's rationale says who decided what: Lance D40 and D55 to D58, and Q8 when he
+  confirmed it (2026-12-02); the coordinator the scope check's other mechanics.
 - D2: AUD-R076's version line is the Unmapped page's predicate.
 
 Each "(in part)" entry quotes the superseded ruling's own words, still in it, and every ruling
@@ -65,7 +65,7 @@ def test_d6_the_match_quotes_name_the_work_moves_and_the_deletion_rule() -> None
     words = [w for ruling_id, w in _quoted("AUD-R083") if ruling_id == "AUD-R080"]
 
     assert any(w.startswith("split and reassign first point a match") for w in words)
-    assert any("work-target match" in w for w in words)
+    assert any("recording, match, work-target match" in w for w in words)
 
 
 def test_d7_r092_supersedes_the_work_link_merge_in_part() -> None:
@@ -88,22 +88,54 @@ def test_d4_r091_says_who_set_the_caps() -> None:
 
     assert "the coordinator's reading of D5" in rationale
     assert "builder's proposal" in rationale
+    assert "D5's read-only count (2026-11-21) set the caps" not in rationale
 
 
 def test_d5_r089_says_who_decided_what() -> None:
+    """Lance ruled D40 and D55 to D58 and confirmed Q8 (2026-12-02); the coordinator took the
+    scope check's other mechanics, Q3, Q4, Q6, Q7 and Q11, as recommended."""
     rationale = _ruling("AUD-R089")["rationale"]
+    coordinator = rationale.index("The coordinator took")
+    lance_q8 = rationale.index("Lance confirmed Q8")
 
-    for words in ("D40", "D55", "D56", "D57", "D58", "Every pair", "Merge goes through"):
-        assert words in rationale, words
-    for words in ("coordinator", "Undo deletes the pair", "204", "re-points", "refuses"):
-        assert words in rationale, words
+    lance_ruled = ("D40", "D55", "D56", "D57", "D58")
+    answers = (
+        '"Add it, own PR"',
+        '"Every pair"',
+        '"Notice, never applied"',
+        '"Merge goes through"',
+        '"Yes, keep the link"',
+    )
+    for words in (*lance_ruled, *answers):
+        assert rationale.index(words) < coordinator, words
+    mechanics = (
+        "Undo deletes the pair",
+        "204",
+        "re-points",
+        "refuses",
+        "while the work left exists",
+        'COLLATE "C"',
+        "(Q3)",
+        "(Q4)",
+        "(Q6)",
+        "(Q7)",
+        "(Q11)",
+    )
+    for words in mechanics:
+        assert coordinator < rationale.index(words) < lance_q8, words
+    for words in ("the writer sets the note", "no input box", "2026-12-02", '"As recommended"'):
+        assert words in rationale[lance_q8:], words
+    for question in ("Q7", "Q8", "Q11"):
+        assert rationale.count(question) == 1, question
 
 
 def test_d2_r076_reads_a_version_as_the_unmapped_page_does() -> None:
     ruling = _ruling("AUD-R076")["ruling"]
+    rationale = _ruling("AUD-R076")["rationale"]
 
     assert "the Unmapped page's predicate" in ruling
     assert "a line naming a version read_log_version recognises" not in ruling
+    assert '"D2 go ahead with fix"' in rationale
 
 
 @pytest.mark.parametrize(

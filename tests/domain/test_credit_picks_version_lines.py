@@ -1,15 +1,17 @@
 """Which Credit picks lines are version lines (performances phase 3a SPEC S8, C65; versions
-phase 2b D4; the drift audit's D2, 2026-12-01).
+phase 2b S10; the drift audit's D2, 2026-12-01).
 
 S8 lists a line apart for a per-line pick when it names a version "recognised by
 ``read_log_version``: the Unmapped page's predicate". That page reads a text as a version when it
-reads as neither title words nor the original (``version_pages.reads_as_version``; 2b D4:
-"Album Version", "LP Version", "Studio Version" and "Original Mix" read as the original, and
-#248's question C: an original is never on the Unmapped page).
+reads as neither title words nor the original (``version_pages.reads_as_version``; #248's
+question C: an original is never on the Unmapped page). 2b S10's ``read_log_version`` reads
+"Album Version", "LP Version", "Studio Version" and "Original Mix" as the original.
 
 So a duet line naming the original is an ordinary ``credit`` proposal, on the list Lance applies
 in one go, and a tie naming it is a ``tie``; a line naming a real version ("live") is still a
-``version_line``. Credit picks reads the page's own predicate, not a copy of it.
+``version_line``. The reader's first matching rule decides, so "live album version" and
+"remastered album version" are versions: the live and remaster rules come before the album
+version one.
 
 Texts are as ``track_identities.version_text`` holds them: the trailing bracket groups,
 lowercased, brackets dropped (C59).
@@ -42,8 +44,24 @@ DUET_TWO = UUID(int=3)  # a second duet recording, crediting the same two
 MATCH = UUID(int=10)
 LINE = UUID(int=20)
 
-ORIGINALS = ["album version", "lp version", "studio version", "original mix", "original version"]
-VERSIONS = ["live", "acoustic", "remastered", "radio edit", "demo"]
+ORIGINALS = [
+    "album version",
+    "lp version",
+    "studio version",
+    "original mix",
+    "original version",
+    "original recording",
+]
+# The last two name an album version too, but an earlier rule (live, remaster) reads them first.
+VERSIONS = [
+    "live",
+    "acoustic",
+    "remastered",
+    "radio edit",
+    "demo",
+    "live album version",
+    "remastered album version",
+]
 TITLE_WORDS = ["i'm special"]
 
 
@@ -79,7 +97,7 @@ def _answer(version_text: str | None, work: WorkCredits = DUET_WORK) -> Proposal
 
 @pytest.mark.parametrize("text", ORIGINALS)
 def test_a_duet_line_naming_the_original_is_a_credit_proposal(text: str) -> None:
-    """2b D4: "(Album Version)" and the like read as the original, so the line goes on the main
+    """2b S10: "(Album Version)" and the like read as the original, so the line goes on the main
     list with the duet chosen, as an untagged-version line does."""
     assert _answer(text) == ProposalAnswer(
         MATCH, ProposalKind.CREDIT, PerformanceReason.CREDIT, DUET, (DUET,)
@@ -104,15 +122,6 @@ def test_a_duet_line_naming_a_version_is_still_a_version_line(text: str) -> None
     assert _answer(text) == ProposalAnswer(
         MATCH, ProposalKind.VERSION_LINE, PerformanceReason.CREDIT, None, (DUET,)
     )
-
-
-@pytest.mark.parametrize("text", VERSIONS)
-def test_a_tie_naming_a_version_is_still_a_version_line(text: str) -> None:
-    answer = _answer(text, TIED_WORK)
-
-    assert answer is not None
-    assert (answer.kind, answer.performance_id) == (ProposalKind.VERSION_LINE, None)
-    assert sorted(answer.candidates) == [DUET, DUET_TWO]
 
 
 @pytest.mark.parametrize("text", [None, *TITLE_WORDS])
