@@ -4,11 +4,12 @@ C24, C32, C43, C46, C67, M33; 4.1's E5 and R-j; AUD-R095).
 Local sources first (C24): the owned-song anchor (C67), exact names through ``artist_names`` and
 Merge (C43, M33), and close names, scored word by word (C2) over a shortlist of
 ``thresholds.shortlist`` (C32), each holding one of the name's played titles in the library.
-Only a name the local evidence doesn't link reads MusicBrainz, and only from the cache, by the
-key the 4.1 fill writes: its titles most played first, skipping the common ones (C8), until two
-titles vote for one credit or one rare title does (D1). A needed entry the cache doesn't hold
-makes the name wait (E1). A title-only entry (a name of initials, 4.1's E5) is never a name
-signal.
+MusicBrainz is read while a word of the name is left unexplained by the local links (D18), and
+only from the cache, by the key the 4.1 fill writes: its titles most played first, skipping the
+common ones (C8), until two titles vote for one credit or one rare title does (D1). A needed
+entry the cache doesn't hold stops the reading and marks the evidence waiting; a name that links
+nothing then waits (E1), and a local link is made now: D20 (Lance, 2026-12-02, "As recommended").
+A title-only entry (a name of initials, 4.1's E5) is never a name signal.
 
 C2 compares words in any order, drops the joining words and "the", "a", "an", never splits a
 name into artists, lets a word be the start of a longer one ("O." → Olivia, "BR" → Brothers,
@@ -437,9 +438,11 @@ def test_a_title_cut_short_matches_the_start_of_a_library_title() -> None:
     }
 
 
-def test_a_local_link_that_leaves_a_word_unexplained_reads_no_musicbrainz() -> None:
-    """C24, S-g (my reading): ARCHITECTS UK links Architects on two library titles; "UK" stays
-    unexplained, and the cache isn't read for it (4.4's add-only pass finds a second artist)."""
+def test_a_local_link_that_leaves_a_word_unexplained_reads_musicbrainz() -> None:
+    """C24, D18 (Lance, 2026-12-01: "Keep looking"): ARCHITECTS UK links Architects locally on
+    two library titles, but "UK" stays unexplained, so the cache is read for it. Both titles
+    vote for Architects UK, another act sharing the word ARCHITECTS, so both go to review
+    (M14, AUD-R095 (2)), as D19 rules (Lance, 2026-12-02, "As recommended")."""
     evidence, cache, sources = world()
     architects = evidence.add_artist("mbid:ar", "Architects")
     for title in ("animals", "doomsday"):
@@ -450,9 +453,10 @@ def test_a_local_link_that_leaves_a_word_unexplained_reads_no_musicbrainz() -> N
 
     found = gather_evidence(name, "ARCHITECTS UK", sources, T)
 
-    assert found.musicbrainz == ()
+    assert [v.title for v in found.musicbrainz] == ["animals", "doomsday"]
     assert {(d.kind, d.performer and d.performer.key) for d in decide(found, T)} == {
-        (LinkKind.LINK, "mbid:ar")
+        (LinkKind.REVIEW, "mbid:ar"),
+        (LinkKind.REVIEW, "mbid:uk"),
     }
 
 
@@ -475,7 +479,7 @@ def test_a_title_only_entry_is_never_a_name_signal() -> None:
 
 
 def test_musicbrainz_is_not_read_when_the_local_sources_link() -> None:
-    """C24: MusicBrainz only for a name still undecided."""
+    """C24, D18: a local link that explains every word of the name reads no MusicBrainz."""
     evidence, cache, sources = world()
     act = evidence.add_artist("mbid:a", "Act A")
     evidence.add_file("one", act)

@@ -8,16 +8,16 @@ performers who explain a word (C6) all link (M9: acts explaining different words
 word only a suggestion, a review or nothing explains is read for. Once read, the cache follows D1
 as before: most played first, common titles skipped, until two titles agree or one rare one
 does. A missing entry stops the read and marks the evidence waiting: a name that links nothing
-then waits (E1), and a local link is made now (D20, Lance 2026-12-02: "As recommended").
+then waits (E1), and a local link is made now: D20 (Lance, 2026-12-02, "As recommended").
 
 What stays as it was: a name whose local links explain every word reads no MusicBrainz, a name
 nothing local links reads it as before, and the cache is only read, never written.
 
 A name + title hit votes only when its credit covers every word the search required (D1), so a
 credit the cache finds shares the words A explains: a duet's, or another act's own name.
-``decide()`` is unchanged (D19, Lance 2026-12-02: "As recommended"): unless that credit's
-performers who explain a word are A's own, it's A's rival (AUD-R095 (2), M14), so both go to
-review, and a near-miss name still adds no second artist (C10).
+``decide()`` is unchanged, as D19 rules (Lance, 2026-12-02, "As recommended"): unless that
+credit's performers who explain a word are A's own, it's A's rival (AUD-R095 (2), M14), so both
+go to review, and a near-miss name still adds no second artist (C10).
 """
 
 from __future__ import annotations
@@ -197,9 +197,10 @@ def test_the_cache_is_read_for_a_word_the_local_links_leave() -> None:
 
 
 def test_the_duet_the_cache_finds_and_the_local_act_go_to_review() -> None:
-    """D19, AUD-R095 (2), M14: the duet is another credit than Aerosmith's own, and it shares
-    the word AEROSMITH with a title voting for it, so both go to review. YUNGBLUD reaches review
-    as a suggestion (D12) instead of being missed; Aerosmith's link becomes a review."""
+    """D19 (Lance, 2026-12-02, "As recommended"), AUD-R095 (2), M14: the duet is another credit
+    than Aerosmith's own, and it shares the word AEROSMITH with a title voting for it, so both go
+    to review. YUNGBLUD reaches review as a suggestion (D12) instead of being missed; Aerosmith's
+    link becomes a review."""
     _, sources, name, _ = _the_duet_in_the_cache()
 
     found = gather_evidence(name, AEROSMITH_YUNGBLUD, sources, T)
@@ -271,9 +272,9 @@ def test_the_read_for_the_word_stops_once_settled() -> None:
 
 
 def test_a_missing_entry_stops_the_read_and_holds_no_local_link() -> None:
-    """E1, L11, D20: the read for YUNGBLUD meets an entry the cache doesn't hold yet, so it stops
-    and the evidence is marked waiting. ``decide()`` waits only when nothing links, so
-    Aerosmith's local link is made now and nothing waits."""
+    """E1, L11, D20 (Lance, 2026-12-02, "As recommended"): the read for YUNGBLUD meets an entry
+    the cache doesn't hold yet, so it stops and the evidence is marked waiting. ``decide()``
+    waits only when nothing links, so Aerosmith's local link is made now and nothing waits."""
     evidence, cache, sources = world()
     _aerosmith_local(evidence)
     name = played(evidence, "One", "Two")
