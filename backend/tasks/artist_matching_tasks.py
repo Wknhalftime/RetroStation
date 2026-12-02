@@ -5,15 +5,19 @@ from uuid import UUID
 import structlog
 
 from backend.config import get_settings
+from backend.db.repositories.artist_names import PgArtistNameRepository
 from backend.db.repositories.artists import PgArtistRepository
 from backend.db.repositories.broadcast_artists import PgBroadcastArtistRepository
 from backend.db.repositories.broadcast_track_identities import PgBroadcastTrackIdentityRepository
+from backend.db.repositories.link_evidence import PgLinkEvidenceRepository
+from backend.db.repositories.linker_decisions import PgLinkerDecisionRepository
 from backend.db.repositories.log_name_links import PgLogNameLinkRepository
 from backend.db.repositories.log_name_placeholders import PgLogNamePlaceholderRepository
 from backend.db.repositories.mapping_rules import PgMappingRuleRepository
 from backend.db.repositories.matches import PgMatchRepository
 from backend.db.repositories.musicbrainz_cache import PgMusicBrainzCacheRepository
 from backend.db.repositories.system_logs import PgSystemLogRepository
+from backend.db.repositories.user_settings import PgUserSettingRepository
 from backend.db.sync_conn import connect_sync
 from backend.domain.enums import LogCategory, MatchStatus, ReasonCode, TaskType
 from backend.services.artist_matching_service import (
@@ -22,7 +26,9 @@ from backend.services.artist_matching_service import (
     listed_names,
     match_artists_for_playlist,
 )
+from backend.services.linker_service import LinkerInputs
 from backend.services.mb_client import MusicBrainzApiClient
+from backend.services.repository_factory import build_thresholds
 from backend.tasks import _matching_run
 from backend.tasks._enqueue_chain import enqueue_or_log
 from backend.tasks._error_boundary import task_failure_telemetry
@@ -93,6 +99,17 @@ def artist_matching_task(playlist_id: str, run_id: str | None = None) -> None:
                     identities_reset=identities_reset,
                 )
 
+                # Evidence linking (phase 4.2 S4, S5): its ports read inside the stage, so the
+                # task itself reads nothing new on this connection (R-a).
+                linker = LinkerInputs(
+                    evidence=PgLinkEvidenceRepository(conn),
+                    cache=PgMusicBrainzCacheRepository(conn),
+                    decisions=PgLinkerDecisionRepository(conn),
+                    settings=PgUserSettingRepository(conn),
+                    aliases=PgArtistNameRepository(conn),
+                    thresholds=build_thresholds(settings).linking,
+                    run_id=run_id,
+                )
                 repos = ArtistMatchingRepos(
                     broadcast_artist_repo=broadcast_artist_repo,
                     track_identity_repo=track_identity_repo,
@@ -101,6 +118,7 @@ def artist_matching_task(playlist_id: str, run_id: str | None = None) -> None:
                     rules_repo=PgMappingRuleRepository(conn),
                     link_repo=PgLogNameLinkRepository(conn),
                     placeholders=placeholders,
+                    linker=linker,
                 )
                 thresholds = ArtistMatchThresholds(
                     strong_match_threshold=settings.strong_match_threshold,

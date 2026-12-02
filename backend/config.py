@@ -2,10 +2,10 @@ import re
 from functools import lru_cache
 from ipaddress import IPv4Address, IPv6Address
 from pathlib import Path
-from typing import Literal, Self
+from typing import Annotated, Literal, Self
 
 from pydantic import field_validator, model_validator
-from pydantic_settings import BaseSettings, SettingsConfigDict
+from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
 
 _BACKSLASH_DIGIT = re.compile(r"\\\d")
 # A Windows path whose separators honcho read as escapes: D:\x\y.exe arrives as D:xy.exe.
@@ -70,8 +70,21 @@ class Settings(BaseSettings):
     # Physical cores kept for listener sessions (R18): sessions run there at above-normal
     # priority and the harness keeps off them; D91's listener limit is 4 a core. 0: none.
     stream_reserved_cores: int = 2
+    # The frontend origins the API answers (CORS): the dev frontend's by default. A
+    # comma-separated CORS_ORIGINS adds staging's (phase 4.2 PR 2, the staging port).
+    cors_origins: Annotated[list[str], NoDecode] = [
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+    ]
 
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
+
+    @field_validator("cors_origins", mode="before")
+    @classmethod
+    def _cors_origins_list(cls, value: object) -> object:
+        if isinstance(value, str):
+            return [origin.strip() for origin in value.split(",") if origin.strip()]
+        return value
 
     @field_validator("server_port")
     @classmethod

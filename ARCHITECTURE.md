@@ -1302,19 +1302,57 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   work list is planned (D16). The tier fills no names, so it queues no re-check. The merge list
   plans what the rows join on its next load; nothing merges until Lance's Apply.
 - **Evidence linking decides from gathered evidence, and a harness gates it** (phase 4.2 PR 1;
-  D1, D3; AUD-R095, which supersedes AUD-R043 in part). `domain/linking.decide(evidence,
+  D1, D3; AUD-R095, which supersedes AUD-R043 in part, and AUD-R096, which supersedes AUD-R095
+  in part). `domain/linking.decide(evidence,
   thresholds)` is pure: each performer of a log name gets one decision (link, suggest, review,
   wait), and a link needs two independent signals or the owned-song anchor (C1, C67).
   `services/link_evidence.gather_evidence` builds the evidence from `LinkEvidenceRepository`
-  (the port; PR 2 adds its Pg adapter) and, only when the local sources link nothing, from the
-  MusicBrainz cache by the fill's key: hits are counted, no score is read (D1).
+  (the port; its Pg adapter reads 3a's performance credits, keyed `mbid:`/`artist:` and
+  resolved through Merge, and counts C8's acts from the same keys, D13) and, only when the
+  local sources link nothing, from the MusicBrainz cache by the fill's key: hits are counted,
+  no score is read (D1).
   `repository_factory.build_thresholds` is the one place `LinkingThresholds` and
   `SongThresholds` are built (C25), the song values unchanged (C48).
   `poe link-harness` (`scripts/link_harness.py`) runs `decide()` on the frozen fixtures
   (`services/link_fixtures`, `tests/fixtures/linking/`) and writes
-  `audit/link-harness/<date>.json`; its gate needs at most 5 wrong links in at least 200 random
-  ones, none unlabelled, and 70% of the queue's plays linked (C12). Nothing in the matching run
-  calls them yet: PR 2 wires the linker in.
+  `audit/link-harness/<date>.json`, which records the thresholds it ran at; its gate needs at
+  most 5 wrong links in at least 200 random ones, none unlabelled, and 70% of the queue's plays
+  linked (C12). An exported fixture records the thresholds it was gathered at, and the harness
+  refuses a run at any others: a threshold change is a re-export on the kept staging copy (PR
+  2's D11).
+- **The linker in the artist stage, behind a gate** (phase 4.2 PR 2; S4, S5, S7, S9; D2, D5,
+  D12, D14-D17; AUD-R096). `artist_matching_task` passes `ArtistMatchingRepos.linker`
+  (`services/linker_service.LinkerInputs`), and `linker_mode` reads the `artist_linker` user
+  setting at every run: `linker` counts only while the newest harness report passed, at the
+  run's thresholds, with no named case failing (`services/link_gate`, D16); anything else is
+  `dry_run`, the default (D5). Saving `linker` is refused on the same gate (`setting_rules`).
+  - **dry_run:** the linker decides every pending name first, reading only, and records each
+    decision in `linker_decisions` (migration 0059) with its evidence v1; then today's stage
+    runs and writes as before (C16). An error in the linker fails the stage, as any stage
+    error does (D15).
+  - **linker:** it runs instead of today's stage. `plan_name` (shared with the gate's dry run)
+    gathers, decides and plans through `LogNameLinkService.plan_answer`; the stage writes
+    through `write_plan`'s guarded status write (AUD-R018, D2), so a name the curator decided
+    meanwhile keeps the decision. A link is an active link and a suggestion or review a
+    suggested one (D12), each `MatchTier.EVIDENCE` with evidence v1 (C30: the thresholds, the
+    target, the coverage, each title with where it was found, its acts, whether it counted,
+    and a cached search's hits, runner-up and lead; `tier` and `score` stay at the top level
+    for the queue). Status comes from the links (C36). A name whose search isn't cached gets
+    `WAITING_FOR_MUSICBRAINZ` and nothing else, no detail and no cascade (E1, D14); a re-check's
+    rewind runs it again. A rejected pair is held back (`LINK_REJECTED`); placeholders, 2a's D7
+    and manual pairs hold as in today's stage. An artist made from a MusicBrainz credit takes
+    its cached aliases (R-i).
+  - **Link check** (`GET /api/v1/link-check`, `POST .../done`, Settings → Link check; D3, D6,
+    D17, C23): `scripts/link_check_sample.py draw` samples a `dry_run_matching.py --stage
+    artist --linker` run into `link_check_sample` (random names until 200 automatic links, plus
+    every link to an artist 2a's sweep made, by D3's recompute); `labels` writes Claude's
+    labels into `link_check_labels`, each resting on a source the linker doesn't read. Round 1
+    shows every unsure label and sweep-made link and 10 random sure ones, each with Claude's
+    verdict, a Claude-wrong row ticked Wrong; one wrong sure label adds 10 more once, a second
+    the rest. `scripts/link_fixture_export.py` writes the fixtures from the copy.
+  - **The staging port:** the frontend's API is `VITE_API_BASE` (`frontend/src/api/base.ts`,
+    default 8010), and the API's CORS origins are `CORS_ORIGINS` (`Settings.cors_origins`);
+    `staging.py` adds the staging frontend's (5174).
 - **A MusicBrainz outage defers the artist stage's cut-off names, never fails its run** (AUD-R028,
   extended by AUD-R042; AUD-R090). Until the old stage retires (4.3), `DeferOnMusicBrainzOutage`
   wraps the MusicBrainz strategy inside the cut-off gate: a transient failure of a cut-off name's

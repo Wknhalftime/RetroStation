@@ -21,6 +21,7 @@ class MatchTier(StrEnum):
     MUSICBRAINZ_API = "musicbrainz_api"
     MANUAL = "manual"
     UNCLASSIFIED = "unclassified"
+    EVIDENCE = "evidence"  # evidence linking's link or suggestion (phase 4.2 S4)
 
 
 class TargetType(StrEnum):
@@ -194,6 +195,34 @@ class LinkSignal(StrEnum):
     RARE_TITLE = "rare_title"  # a title one act holds locally (C8)
 
 
+class LinkerMode(StrEnum):
+    """What the linker does in the artist stage (phase 4.2 S4, S5; D5, D16)."""
+
+    DRY_RUN = "dry_run"  # decide and record only; today's stage writes (the default)
+    LINKER = "linker"  # decide and write, in place of today's stage, while the gate passes
+
+
+class LinkCheckSource(StrEnum):
+    """Why a link is in Link check's sample (phase 4.2 S7; D3, D8)."""
+
+    RANDOM = "random"  # a name drawn at random, toward the 200
+    SWEEP_MADE = "sweep_made"  # a link to an artist 2a's sweep made, beside the 200
+
+
+class LinkLabel(StrEnum):
+    """A label's verdict on a sampled link (phase 4.2 S7)."""
+
+    RIGHT = "right"
+    WRONG = "wrong"
+
+
+class LabelledBy(StrEnum):
+    """Who labelled a sampled link (phase 4.2 S7; D6, C23)."""
+
+    CLAUDE = "claude"
+    LANCE = "lance"
+
+
 class ArtistNameSource(StrEnum):
     """Where an artist's name came from (C43). A log spelling has none: it is refused."""
 
@@ -289,6 +318,10 @@ class ReasonCode(StrEnum):
     LINK_SUGGESTED = "LINK_SUGGESTED"
     # A matched name lost its last link and has no suggestion (phase 1c S1, S3).
     LINK_REMOVED = "LINK_REMOVED"
+    # Evidence linking needs a name + title search the cache doesn't hold yet (phase 4.2 E1):
+    # nothing is written but the status, no cascade; 4.1's next tier fills it, and a re-check
+    # runs the name again.
+    WAITING_FOR_MUSICBRAINZ = "WAITING_FOR_MUSICBRAINZ"
 
 
 class CascadeAction(StrEnum):

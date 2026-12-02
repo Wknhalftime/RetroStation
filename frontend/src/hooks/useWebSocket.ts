@@ -2,8 +2,9 @@ import { useEffect, useRef, useCallback } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useProgressStore } from "@/store/progressStore";
 import type { TaskInfo } from "@/lib/schemas/tasks";
+import { API_BASE, wsUrl } from "@/api/base";
 
-const WS_URL = "ws://127.0.0.1:8010/ws?token=dev-token";
+const WS_URL = wsUrl(API_BASE);
 const BACKOFF_MIN_MS = 1000;
 const BACKOFF_MAX_MS = 30000;
 const JITTER_FACTOR = 0.2;

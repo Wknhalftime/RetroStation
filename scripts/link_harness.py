@@ -15,8 +15,11 @@ link_fixtures``) under ``--fixtures`` and every folder below it, and writes a da
   at least 200 random links, AUD-R043's own unit (Lance, 2026-11-29): the sample is drawn by
   names until it holds 200 automatic links.
 
-A threshold change re-runs on the same fixtures (E5); labels are added only for a link nobody
-labelled, or when a stricter run leaves fewer than 200 random links.
+A threshold change re-runs on the same fixtures (E5) only when they record no thresholds: an
+exported fixture records the thresholds it was gathered at, and a run at any others is refused
+(PR 2's D11, AUD-R096): re-export on the kept staging copy, which keeps the labels. Labels are
+added only for a link nobody labelled, or when a stricter run leaves fewer than 200 random
+links. The report records the thresholds it ran at, which the linker's gate compares (D16).
 
 Usage: ``uv run poe link-harness [--fixtures DIR] [--out DIR] [--date YYYY-MM-DD]``.
 """
@@ -28,7 +31,7 @@ import json
 import sys
 from collections import Counter
 from collections.abc import Sequence
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -36,7 +39,7 @@ from typing import Any
 from backend.config import get_settings
 from backend.domain.enums import LinkKind
 from backend.domain.linking import Decision, LinkingThresholds, Performer, decide
-from backend.services.link_fixtures import LinkFixture, load_fixtures
+from backend.services.link_fixtures import LinkFixture, LinkFixtureError, load_fixtures
 from backend.services.repository_factory import build_thresholds
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -77,9 +80,17 @@ class _Precision:
 
 
 def run(fixtures: Path, out: Path, thresholds: LinkingThresholds, today: date) -> dict[str, Any]:
-    """Score every fixture, write the dated report, and return it."""
-    scored = [_Scored(f, decide(f.evidence, thresholds)) for f in load_fixtures(fixtures)]
-    report = _report(scored, today)
+    """Score every fixture, write the dated report, and return it. A fixture gathered at other
+    thresholds is refused before anything runs or is written (PR 2's D11)."""
+    loaded = load_fixtures(fixtures)
+    for fixture in loaded:
+        if fixture.gathered is not None and fixture.gathered != thresholds:
+            raise LinkFixtureError(
+                f"{fixture.path.name}: gathered at {asdict(fixture.gathered)}, not at"
+                f" {asdict(thresholds)}; re-export the fixtures at these thresholds"
+            )
+    scored = [_Scored(f, decide(f.evidence, thresholds)) for f in loaded]
+    report = {"thresholds": asdict(thresholds), **_report(scored, today)}
     out.mkdir(parents=True, exist_ok=True)
     text = json.dumps(report, indent=2, ensure_ascii=False) + "\n"
     (out / f"{today.isoformat()}.json").write_text(text, encoding="utf-8")

@@ -496,10 +496,11 @@ async def lifespan(app: FastAPI) -> AsyncGenerator[None]:
 
 app = FastAPI(title="RetroStation", lifespan=lifespan)
 
-# CORS: allow the Vite dev server to talk to the API
+# CORS: the frontends that may talk to the API, the Vite dev server's by default and staging's
+# when CORS_ORIGINS says so (phase 4.2 PR 2, the staging port).
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=get_settings().cors_origins,
     allow_methods=["*"],
     allow_headers=["*"],
 )

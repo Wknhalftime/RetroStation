@@ -8,24 +8,29 @@ One JSON file per log name, holding its ``decide()`` input and what the harness 
   2a's sweep made, judged beside the 200, D3);
 - ``labels``: performer key to ``"right"`` or ``"wrong"``, for the sample's automatic links;
 - ``evidence``: the ``NameEvidence`` fields, candidates and MusicBrainz votes as plain JSON;
-- ``expected`` (a named case only, C51): its decisions, each ``kind`` and ``performer``.
+- ``expected`` (a named case only, C51): its decisions, each ``kind`` and ``performer``;
+- ``gathered`` (an exported one, PR 2's D11): the ``LinkingThresholds`` it was gathered at. The
+  harness refuses to run it at any others; a fixture with none (a named case, or one written by
+  hand) runs at any.
 
 A fixture is checked on load: a missing or mistyped field raises ``LinkFixtureError`` naming
-the file and the field.
+the file and the field. ``fixture_doc`` writes the format back (PR 2's export).
 """
 
 from __future__ import annotations
 
 import json
 from collections.abc import Mapping
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass, fields
 from pathlib import Path
+from typing import Any
 
 from backend.domain.enums import LinkKind
 from backend.domain.linking import (
     Candidate,
     Credit,
     LibraryTitle,
+    LinkingThresholds,
     NameEvidence,
     NameFit,
     Performer,
@@ -50,6 +55,7 @@ class LinkFixture:
     labels: Mapping[str, str]
     evidence: NameEvidence
     expected: frozenset[tuple[LinkKind, str | None]] | None  # a named case's decisions (C51)
+    gathered: LinkingThresholds | None = None  # the thresholds an export gathered it at (D11)
 
 
 @dataclass(frozen=True)
@@ -118,7 +124,22 @@ def load_fixture(path: Path) -> LinkFixture:
         labels=_labels(raw, where),
         evidence=_evidence(_get(raw, "evidence", dict, where), name, where.at("evidence")),
         expected=_expected(raw, where),
+        gathered=_gathered(raw, where),
     )
+
+
+def _gathered(raw: object, where: _Field) -> LinkingThresholds | None:
+    if not isinstance(raw, dict) or raw.get("gathered") is None:
+        return None
+    record = _get(raw, "gathered", dict, where)
+    values: dict[str, Any] = {}
+    for item in fields(LinkingThresholds):
+        kind = float if item.name == "near_miss" else int
+        found = record.get(item.name)
+        if isinstance(found, int) and not isinstance(found, bool) and kind is float:
+            found = float(found)
+        values[item.name] = _checked(found, kind, where.at("gathered").at(item.name))
+    return LinkingThresholds(**values)
 
 
 def _labels(raw: object, where: _Field) -> dict[str, str]:
@@ -199,3 +220,70 @@ def _votes(raw: object, where: _Field) -> TitleVotes:
             for h, field in _each(raw, "hits", where)
         ),
     )
+
+
+# --- writing (PR 2's export) ----------------------------------------------------------------------
+
+
+def _credit_json(credit: Credit) -> dict[str, Any]:
+    return {"performers": [{"key": p.key, "name": p.name} for p in credit.performers]}
+
+
+def evidence_json(evidence: NameEvidence) -> dict[str, Any]:
+    """*evidence* in the fixture's format; ``load_fixture`` reads it back equal."""
+    return {
+        "words": list(evidence.words),
+        "manual": evidence.manual,
+        "waiting": evidence.waiting,
+        "candidates": [
+            {
+                **_credit_json(c.credit),
+                "fit": {
+                    "explained": sorted(c.fit.explained),
+                    "exact": c.fit.exact,
+                    "fuzzy": c.fit.fuzzy,
+                    "leftovers": list(c.fit.leftovers),
+                    "bystanders": sorted(c.fit.bystanders),
+                },
+                "library_titles": [{"title": t.title, "acts": t.acts} for t in c.library_titles],
+            }
+            for c in evidence.candidates
+        ],
+        "musicbrainz": [
+            {
+                "title": v.title,
+                "acts": v.acts,
+                "holder": v.holder,
+                "hits": [{**_credit_json(credit), "hits": n} for credit, n in v.hits],
+            }
+            for v in evidence.musicbrainz
+        ],
+    }
+
+
+@dataclass(frozen=True)
+class FixtureRecord:
+    """What an exported fixture holds besides its evidence."""
+
+    name_id: str
+    name: str
+    plays: int
+    placeholder: bool
+    sample: str | None
+    labels: Mapping[str, str]
+
+
+def fixture_doc(
+    record: FixtureRecord, evidence: NameEvidence, gathered: LinkingThresholds
+) -> dict[str, Any]:
+    """One exported fixture: *record*, *evidence* and the thresholds it was gathered at (D11)."""
+    return {
+        "id": record.name_id,
+        "name": record.name,
+        "plays": record.plays,
+        "placeholder": record.placeholder,
+        "sample": record.sample,
+        "labels": dict(record.labels),
+        "gathered": asdict(gathered),
+        "evidence": evidence_json(evidence),
+    }
