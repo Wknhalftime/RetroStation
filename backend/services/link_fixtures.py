@@ -55,7 +55,8 @@ class LinkFixture:
     labels: Mapping[str, str]
     evidence: NameEvidence
     expected: frozenset[tuple[LinkKind, str | None]] | None  # a named case's decisions (C51)
-    gathered: LinkingThresholds | None = None  # the thresholds an export gathered it at (D11)
+    # the thresholds an export gathered it at, field by field (D11)
+    gathered: Mapping[str, int | float] | None = None
 
 
 @dataclass(frozen=True)
@@ -128,18 +129,20 @@ def load_fixture(path: Path) -> LinkFixture:
     )
 
 
-def _gathered(raw: object, where: _Field) -> LinkingThresholds | None:
+def _gathered(raw: object, where: _Field) -> Mapping[str, int | float] | None:
+    """The recorded thresholds, field by field, as ``asdict`` gives them. Kept as a mapping:
+    only ``build_thresholds`` constructs ``LinkingThresholds`` (S3)."""
     if not isinstance(raw, dict) or raw.get("gathered") is None:
         return None
     record = _get(raw, "gathered", dict, where)
-    values: dict[str, Any] = {}
+    values: dict[str, int | float] = {}
     for item in fields(LinkingThresholds):
-        kind = float if item.name == "near_miss" else int
+        kind: type[int] | type[float] = float if item.name == "near_miss" else int
         found = record.get(item.name)
         if isinstance(found, int) and not isinstance(found, bool) and kind is float:
             found = float(found)
         values[item.name] = _checked(found, kind, where.at("gathered").at(item.name))
-    return LinkingThresholds(**values)
+    return values
 
 
 def _labels(raw: object, where: _Field) -> dict[str, str]:

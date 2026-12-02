@@ -1324,10 +1324,12 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   D12, D14-D17; AUD-R096). `artist_matching_task` passes `ArtistMatchingRepos.linker`
   (`services/linker_service.LinkerInputs`), and `linker_mode` reads the `artist_linker` user
   setting at every run: `linker` counts only while the newest harness report passed, at the
-  run's thresholds, with no named case failing (`services/link_gate`, D16); anything else is
-  `dry_run`, the default (D5). Saving `linker` is refused on the same gate (`setting_rules`).
-  - **dry_run:** the linker decides every pending name first, reading only, and records each
-    decision in `linker_decisions` (migration 0059) with its evidence v1; then today's stage
+  run's thresholds, with the named cases run and none failing (`services/link_gate`, D16);
+  anything else is `dry_run`, the default (D5). Saving `linker` is refused on the same gate
+  (`setting_rules`).
+  - **dry_run:** the linker decides every pending name but a listed one (C7, as in linker
+    mode) first, reading only, and records each decision in `linker_decisions` (migration
+    0059) with its evidence v1; then today's stage
     runs and writes as before (C16). An error in the linker fails the stage, as any stage
     error does (D15).
   - **linker:** it runs instead of today's stage. `plan_name` (shared with the gate's dry run)
@@ -1339,9 +1341,12 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
     and a cached search's hits, runner-up and lead; `tier` and `score` stay at the top level
     for the queue). Status comes from the links (C36). A name whose search isn't cached gets
     `WAITING_FOR_MUSICBRAINZ` and nothing else, no detail and no cascade (E1, D14); a re-check's
-    rewind runs it again. A rejected pair is held back (`LINK_REJECTED`); placeholders, 2a's D7
-    and manual pairs hold as in today's stage. An artist made from a MusicBrainz credit takes
-    its cached aliases (R-i).
+    rewind runs it again. A placeholder and then a rejected pair are taken out of the links
+    and the suggestions alike, in today's stage's order, and the status is worked out from
+    what is left (`NO_CANDIDATES` or `LINK_REJECTED` when nothing is); 2a's D7 and manual pairs
+    hold as in today's stage. C8's active links are read once a run, so the linker decides as
+    its dry run did (R-k). An artist made from a MusicBrainz credit takes its cached aliases
+    (R-i).
   - **Link check** (`GET /api/v1/link-check`, `POST .../done`, Settings → Link check; D3, D6,
     D17, C23): `scripts/link_check_sample.py draw` samples a `dry_run_matching.py --stage
     artist --linker` run into `link_check_sample` (random names until 200 automatic links, plus

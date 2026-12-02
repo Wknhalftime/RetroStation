@@ -8,7 +8,9 @@ placeholder, C7), in the format ``backend/services/link_fixtures`` reads: its na
 its sample and labels (Lance's over Claude's; none for a link nobody labelled), the
 ``decide()`` input the task would gather (``gather_evidence``, from the cache alone, as the
 dry run reads it), and the thresholds it was gathered at (D11), at which alone the harness will
-run it. A sampled name goes under ``sample/``, every other under ``queue/``. It only reads: one
+run it. A sampled name goes under ``sample/``, every other under ``queue/``; a re-export
+replaces both folders. A sampled name no longer undecided on the copy is refused before
+anything is written, since its label would never reach the gate. It only reads the copy: one
 REPEATABLE READ, READ ONLY transaction (0b's ``snapshot_read``).
 """
 
@@ -18,7 +20,7 @@ import argparse
 import json
 import re
 import sys
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from pathlib import Path
 from typing import Any
 
@@ -89,10 +91,12 @@ def export(conn: Conn, out: Path) -> int:
         samples[name_id] = row["source"]
         if row["label"] is not None:
             labels.setdefault(name_id, {})[row["target_key"]] = row["label"]
+    _refuse_a_decided_sample(samples, {str(n.id) for n in names})
     thresholds = build_thresholds(get_settings()).linking
     sources = EvidenceSources(
         evidence=PgLinkEvidenceRepository(conn), cache=ReadOnlyMusicBrainzCache(conn)
     )
+    files: list[tuple[Path, str]] = []
     for name in names:
         name_id = str(name.id)
         evidence = gather_evidence(name.id, name.original_name, sources, thresholds)
@@ -105,11 +109,33 @@ def export(conn: Conn, out: Path) -> int:
             labels=labels.get(name_id, {}),
         )
         folder = out / ("sample" if record.sample is not None else "queue")
-        folder.mkdir(parents=True, exist_ok=True)
         doc = fixture_doc(record, evidence, thresholds)
         text = json.dumps(doc, indent=1, ensure_ascii=False) + "\n"
-        (folder / f"{_slug(name.original_name, name_id)}.json").write_text(text, encoding="utf-8")
-    return len(names)
+        files.append((folder / f"{_slug(name.original_name, name_id)}.json", text))
+    _write(out, files)
+    return len(files)
+
+
+def _refuse_a_decided_sample(samples: Mapping[str, str], undecided: set[str]) -> None:
+    """Every sampled name must reach the fixtures, or its label never reaches the gate: a
+    wrong sweep-made link would go uncounted, or the random links fall short of 200."""
+    missing = sorted(set(samples) - undecided)
+    if missing:
+        raise SystemExit(
+            f"{len(missing)} sampled name(s) are no longer undecided on this copy, so their"
+            f" labels would not reach the harness: {', '.join(missing[:10])}"
+        )
+
+
+def _write(out: Path, files: Sequence[tuple[Path, str]]) -> None:
+    """A re-export replaces sample/ and queue/, so a name decided since leaves no stale file;
+    anything else under *out* is left alone."""
+    for sub in ("sample", "queue"):
+        for old in (out / sub).glob("*.json"):
+            old.unlink()
+    for path, text in files:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
 
 
 def main(argv: Sequence[str] | None = None) -> int:

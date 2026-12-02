@@ -62,7 +62,7 @@ from backend.services.log_name_link_service import (
     MatcherAnswer,
 )
 from backend.services.matching_constants import MIN_PRESENTATION_SCORE
-from backend.services.matching_reasons import format_link_rejected
+from backend.services.matching_reasons import format_link_rejected, format_placeholder_refused
 from backend.services.mb_client import aliases_key
 from backend.services.mb_types import MbArtistResult
 from backend.services.normalization import normalize_artist
@@ -189,23 +189,60 @@ def _answer(
 def _hold_back_rejected(
     name: BroadcastArtist, answer: MatcherAnswer, links: LogNameLinkService
 ) -> MatcherAnswer:
-    """C19, 1b S4: a link to a pair the curator rejected isn't written; when no link is left
-    the name waits in review with LINK_REJECTED, as today's stage holds one back."""
-    active = ([answer.link] if answer.link is not None else []) + list(answer.links)
-    if not active:
+    """C7 then C19 (1c S5, 1b S4), in today's stage's order (``hold_back_refused_link``): a
+    target that names a special-purpose artist, then one whose pair the curator rejected, is
+    taken out of the links and the suggestions alike, and the status is worked out again from
+    what is left. When nothing is left the name waits in review with the reason the first
+    refused target gives: NO_CANDIDATES for a placeholder, LINK_REJECTED for a rejected pair."""
+    if not _targets(answer):
         return answer
-    rejected = links.rejected_in(name.id, answer)
-    kept = [t for t in active if t.target not in rejected]
-    if len(kept) == len(active):
+    placeholders = links.placeholders_in(answer)
+    left = _without_targets(answer, set(placeholders))
+    if placeholders and not _targets(left):
+        return MatcherAnswer(
+            NameState(
+                MatchStatus.NEEDS_REVIEW,
+                ReasonCode.NO_CANDIDATES,
+                format_placeholder_refused(next(iter(placeholders.values()))),
+            )
+        )
+    rejected = links.rejected_in(name.id, left)
+    kept = _without_targets(left, set(rejected))
+    if not placeholders and not rejected:
         return answer
-    if kept:
-        return MatcherAnswer(answer.proposed, kept[0], answer.suggestions, tuple(kept[1:]))
-    first = rejected[active[0].target]
+    if kept.link is not None:
+        return kept
+    if kept.suggestions:
+        return MatcherAnswer(
+            NameState(MatchStatus.NEEDS_REVIEW, ReasonCode.LINK_SUGGESTED),
+            suggestions=kept.suggestions,
+        )
+    first = rejected[_targets(left)[0].target]
     return MatcherAnswer(
         NameState(
             MatchStatus.NEEDS_REVIEW, ReasonCode.LINK_REJECTED, format_link_rejected(first.name)
-        ),
-        suggestions=answer.suggestions,
+        )
+    )
+
+
+def _targets(answer: MatcherAnswer) -> list[LinkTarget]:
+    """Every target *answer* names: its links first, then its suggestions."""
+    active = [answer.link] if answer.link is not None else []
+    return active + list(answer.links) + list(answer.suggestions)
+
+
+def _without_targets(answer: MatcherAnswer, refused: set[str]) -> MatcherAnswer:
+    """*answer* without the targets in *refused*, its proposal kept."""
+    active = [
+        t
+        for t in ([answer.link] if answer.link is not None else []) + list(answer.links)
+        if t.target not in refused
+    ]
+    return MatcherAnswer(
+        answer.proposed,
+        active[0] if active else None,
+        tuple(t for t in answer.suggestions if t.target not in refused),
+        tuple(active[1:]),
     )
 
 

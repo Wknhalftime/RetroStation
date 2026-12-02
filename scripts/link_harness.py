@@ -83,11 +83,12 @@ def run(fixtures: Path, out: Path, thresholds: LinkingThresholds, today: date) -
     """Score every fixture, write the dated report, and return it. A fixture gathered at other
     thresholds is refused before anything runs or is written (PR 2's D11)."""
     loaded = load_fixtures(fixtures)
+    wanted = asdict(thresholds)
     for fixture in loaded:
-        if fixture.gathered is not None and fixture.gathered != thresholds:
+        if fixture.gathered is not None and dict(fixture.gathered) != wanted:
             raise LinkFixtureError(
-                f"{fixture.path.name}: gathered at {asdict(fixture.gathered)}, not at"
-                f" {asdict(thresholds)}; re-export the fixtures at these thresholds"
+                f"{fixture.path.name}: gathered at {dict(fixture.gathered)}, not at"
+                f" {wanted}; re-export the fixtures at these thresholds"
             )
     scored = [_Scored(f, decide(f.evidence, thresholds)) for f in loaded]
     report = {"thresholds": asdict(thresholds), **_report(scored, today)}

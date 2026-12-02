@@ -99,6 +99,11 @@ def _draw(conn: psycopg.Connection[Any], dry_run: Path, seed: int) -> int:
         raise SystemExit("a sample is already drawn on this copy: it is drawn once")
     doc = json.loads(dry_run.read_text(encoding="utf-8"))
     entries = doc["sections"]["artist-stage"]
+    if any("decisions" not in entry for entry in entries.values()):
+        raise SystemExit(
+            f"{dry_run.name} is not a linker run: draw from"
+            " `dry_run_matching.py --stage artist --linker` (R-c)"
+        )
     links = draw(entries, repo.sweep_made(), SAMPLE_SIZE, seed)
     repo.add_sample(links)
     conn.commit()

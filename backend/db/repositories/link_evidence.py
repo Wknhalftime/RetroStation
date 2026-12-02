@@ -10,9 +10,11 @@ C32, C43, C67, M33; R-k).
 - **C8's count (D13):** distinct acts per title, from the same credit keys, plus the root of
   each active link of a log name playing the title. 4.1's fill keeps its own SQL.
 - **A cut title** is matched by ``starts_with()``, so LIKE's wildcards never apply.
-- A missing file, a placeholder (``SPECIAL_PURPOSE_MBIDS``) and an unnamed stub hold nothing.
+- A missing file, a placeholder (``SPECIAL_PURPOSE_MBIDS``) and an unnamed stub hold nothing:
+  a credit to an unnamed stub reads by its credited name.
 
-The catalog is read once per adapter, so once per run (C32). The adapter commits nothing.
+The catalog, and the active links C8 counts, are read once per adapter, so once per run (C32,
+R-k). The adapter commits nothing.
 """
 
 from __future__ import annotations
@@ -70,7 +72,7 @@ matched AS (
 )
 SELECT m.wanted, m.file_id, pc.position,
        CASE WHEN ra.id IS NULL THEN 'mbid:' || lower(pc.mbid) ELSE {_ARTIST_KEY} END AS key,
-       coalesce(ra.name, pc.credited_name, pc.mbid) AS name
+       coalesce(nullif(ra.name, ra.mbid), pc.credited_name, pc.mbid) AS name
   FROM matched m
   JOIN performance_credits pc ON pc.performance_id = m.performance_id
   LEFT JOIN artists held ON pc.artist_id IS NULL AND held.mbid = pc.mbid
@@ -88,6 +90,7 @@ SELECT DISTINCT w.title AS wanted, {_ARTIST_KEY} AS key
   JOIN track_identities ti ON ti.normalized_title = w.title
   JOIN log_name_links l
     ON l.broadcast_artist_id = ti.broadcast_artist_id AND l.state = 'active'
+   AND l.id = ANY(%(linked)s::uuid[])
   LEFT JOIN merge_roots mr ON mr.artist_id = l.artist_id
   JOIN artists ra ON ra.id = coalesce(mr.primary_id, l.artist_id)
  WHERE NOT (coalesce(ra.mbid, '') = ANY(%(special)s))
@@ -118,6 +121,8 @@ SELECT {_ARTIST_KEY} AS key, ra.name
  ORDER BY key
 """
 
+_ACTIVE_LINKS = "SELECT id FROM log_name_links WHERE state = 'active'"
+
 _MANUAL = """
 SELECT EXISTS (
     SELECT 1 FROM log_name_links
@@ -131,6 +136,15 @@ class PgLinkEvidenceRepository(LinkEvidenceRepository):
     def __init__(self, conn: psycopg.Connection[Any]) -> None:
         self._conn = conn
         self._catalog: list[Performer] | None = None
+        self._linked: list[UUID] | None = None
+
+    def _active_links(self) -> list[UUID]:
+        """The active links C8 counts, read once per adapter (R-k): a link the linker writes
+        later in the run never changes a later name's count, so linker mode decides as the dry
+        run did, whatever order the names come in."""
+        if self._linked is None:
+            self._linked = [r["id"] for r in self._conn.execute(_ACTIVE_LINKS).fetchall()]
+        return self._linked
 
     def played_titles(self, broadcast_artist_id: UUID) -> list[PlayedTitle]:
         rows = self._conn.execute(_PLAYED, {"id": broadcast_artist_id}).fetchall()
@@ -182,7 +196,10 @@ class PgLinkEvidenceRepository(LinkEvidenceRepository):
         acts: dict[str, set[str]] = {title: set() for title in wanted}
         for title, credits in self._file_credits(normalized_titles, prefixes).items():
             acts[title] |= {p.key for credit in credits for p in credit.performers}
-        rows = self._conn.execute(_LINKED_ACTS, {"titles": wanted, "special": _SPECIAL}).fetchall()
+        rows = self._conn.execute(
+            _LINKED_ACTS,
+            {"titles": wanted, "special": _SPECIAL, "linked": self._active_links()},
+        ).fetchall()
         for r in rows:
             acts[str(r["wanted"])].add(str(r["key"]))
         return {

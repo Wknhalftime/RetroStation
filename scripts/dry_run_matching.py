@@ -299,12 +299,35 @@ class _NoDecisions(LinkerDecisionRepository):
         return []
 
 
-def _linker_inputs(conn: Conn) -> LinkerInputs:
+class _CountedCache(ReadOnlyMusicBrainzCache):
+    """The dry run's cache, counting the linker's reads: a miss is a search that waits."""
+
+    def __init__(self, conn: Conn) -> None:
+        super().__init__(conn)
+        self.hits = 0
+        self.misses = 0
+
+    def get(self, cache_key: str) -> MusicBrainzCache | None:
+        found = super().get(cache_key)
+        if found is None:
+            self.misses += 1
+        else:
+            self.hits += 1
+        return found
+
+    def get_many(self, cache_keys: Sequence[str]) -> dict[str, MusicBrainzCache]:
+        found = super().get_many(cache_keys)
+        self.hits += len(found)
+        self.misses += len(set(cache_keys)) - len(found)
+        return found
+
+
+def _linker_inputs(conn: Conn, cache: ReadOnlyMusicBrainzCache) -> LinkerInputs:
     """The task's linker ports on the dry run's connection, reading the cache as the dry run
     does (expired rows too) and recording nothing."""
     return LinkerInputs(
         evidence=PgLinkEvidenceRepository(conn),
-        cache=ReadOnlyMusicBrainzCache(conn),
+        cache=cache,
         decisions=_NoDecisions(),
         settings=PgUserSettingRepository(conn),
         aliases=PgArtistNameRepository(conn),
@@ -337,7 +360,8 @@ def linker_stage(conn: Conn, hook: Hook) -> dict[str, Any]:
         ).fetchall()
     ]
     hook("names", conn)
-    inputs = _linker_inputs(conn)
+    cache = _CountedCache(conn)
+    inputs = _linker_inputs(conn, cache)
     catalog_repo = PgArtistRepository(conn)
     links = LogNameLinkService(PgLogNameLinkRepository(conn), catalog_repo)
     listed = listed_names(names, PgLogNamePlaceholderRepository(conn))
@@ -369,7 +393,7 @@ def linker_stage(conn: Conn, hook: Hook) -> dict[str, Any]:
             ],
         }
     hook("decided", conn)
-    return {"artist-stage": stage, "artist-cache": {"hits": 0, "misses": 0}}
+    return {"artist-stage": stage, "artist-cache": {"hits": cache.hits, "misses": cache.misses}}
 
 
 def _follows_linker(conn: Conn) -> bool:

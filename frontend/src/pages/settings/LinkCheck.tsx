@@ -14,6 +14,44 @@ function signals(row: LinkCheckRow): string {
   return Array.isArray(found) ? found.map(String).join(", ") : "";
 }
 
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+// Which act the link names: its disambiguation (evidence v1's target) and its MBID.
+function targetDetail(row: LinkCheckRow): string {
+  const target = row.evidence["target"];
+  const disambiguation =
+    isRecord(target) && typeof target["disambiguation"] === "string"
+      ? target["disambiguation"]
+      : "";
+  return [disambiguation && `(${disambiguation})`, row.target_mbid ?? ""]
+    .filter(Boolean)
+    .join(" ");
+}
+
+interface TitleLine {
+  key: string;
+  text: string;
+}
+
+// The titles the link rests on (evidence v1, C30): where each was found, its acts, and
+// whether it was rare or left uncounted.
+function titleLines(row: LinkCheckRow): TitleLine[] {
+  const titles = row.evidence["titles"];
+  if (!Array.isArray(titles)) return [];
+  return titles.filter(isRecord).map((entry, index) => {
+    const title = typeof entry["title"] === "string" ? entry["title"] : "?";
+    const notes = [
+      typeof entry["found"] === "string" ? entry["found"] : null,
+      typeof entry["acts"] === "number" ? `${entry["acts"]} acts` : null,
+      entry["rare"] === true ? "rare" : null,
+      entry["counted"] === false ? "not counted" : null,
+    ].filter((note): note is string => note !== null);
+    return { key: `${index}-${title}`, text: `“${title}” (${notes.join(", ")})` };
+  });
+}
+
 function Round({ page }: { page: LinkCheckPage }) {
   const done = useLinkCheckDone();
   const [wrong, setWrong] = useState<Set<string>>(
@@ -55,14 +93,31 @@ function Round({ page }: { page: LinkCheckPage }) {
                   {row.source === "sweep_made" && (
                     <span className="ml-2 text-xs text-amber-600">made by the sweep</span>
                   )}
+                  {targetDetail(row) && (
+                    <span className="block text-xs text-gray-400">{targetDetail(row)}</span>
+                  )}
                 </td>
                 <td className="px-4 py-2.5 text-gray-700">
                   <span>Claude: {row.label ?? "no label"}</span>
                   {row.sure === false && (
                     <span className="ml-2 text-xs text-amber-600">unsure</span>
                   )}
+                  {row.basis.length > 0 && (
+                    <span className="block text-xs text-gray-400">
+                      Read: {row.basis.join(", ")}
+                    </span>
+                  )}
                 </td>
-                <td className="px-4 py-2.5 text-xs text-gray-500">{signals(row)}</td>
+                <td className="px-4 py-2.5 text-xs text-gray-500">
+                  <span>{signals(row)}</span>
+                  {titleLines(row).length > 0 && (
+                    <ul className="mt-1 space-y-0.5">
+                      {titleLines(row).map((line) => (
+                        <li key={line.key}>{line.text}</li>
+                      ))}
+                    </ul>
+                  )}
+                </td>
                 <td className="px-4 py-2.5">
                   <label className="inline-flex items-center gap-1 text-xs text-gray-700">
                     <input
