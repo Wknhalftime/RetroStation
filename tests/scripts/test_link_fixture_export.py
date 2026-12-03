@@ -11,8 +11,8 @@ Lance's when he gave one, else Claude's; a link nobody labelled has none, so the
 it unlabelled.
 
 D11 (Lance, 2026-12-01: "As recommended"; it supersedes D10's E5 note, "export at the loosest
-``common_acts``"): gathering stops early and reads MusicBrainz only when the local
-evidence links nothing, so a fixture is ``decide()``'s exact input only at the thresholds it
+``common_acts``"): gathering reads the MusicBrainz cache until every word of the name is explained
+or the sources run out (D18), so a fixture is ``decide()``'s exact input only at the thresholds it
 was gathered at. Each fixture records them (``gathered``), and the harness refuses a run at any
 others, naming the file; tuning is a re-export on the kept copy (cache-only, no calls). A
 fixture with no record (a named case, or one written by hand) is never refused.
