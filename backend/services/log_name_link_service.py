@@ -18,7 +18,7 @@ not-an-artist list is never linked by hand.
 from __future__ import annotations
 
 import math
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
 from datetime import datetime
 from uuid import UUID
@@ -70,22 +70,27 @@ def _tier1_order(link: LogNameLink) -> tuple[bool, int, datetime, str]:
 @dataclass(frozen=True)
 class LinkTarget:
     """An artist a matcher answer names: its target (an MBID or an ``artists.id``), the tier and
-    the score, and the MusicBrainz hit the catalog takes first (the MusicBrainz tier only)."""
+    the score, and the MusicBrainz hit the catalog takes first (the MusicBrainz tier only).
+    ``evidence`` is the link's evidence v1 when the linker wrote it (phase 4.2 S4, R-d); None is
+    v0, the tier and the score."""
 
     target: str
     tier: MatchTier
     score: float
     mb_candidate: MbArtistResult | None = None
+    evidence: Mapping[str, object] | None = None
 
 
 @dataclass(frozen=True)
 class MatcherAnswer:
     """What the artist matcher answers for one pending name (phase 1c S4): the status it names,
-    the artist it links (95+ or an exact name with one artist), or its suggestions."""
+    the artist it links (95+ or an exact name with one artist), or its suggestions. ``links``
+    are further artists it links (the linker's several performers, phase 4.2, M9)."""
 
     proposed: NameState
     link: LinkTarget | None = None
     suggestions: tuple[LinkTarget, ...] = ()
+    links: tuple[LinkTarget, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -98,8 +103,16 @@ class AnswerPlan:
 
 
 def _wanted(answer: MatcherAnswer) -> list[tuple[LinkTarget, LogNameLinkState]]:
-    wanted = [(answer.link, LogNameLinkState.ACTIVE)] if answer.link is not None else []
+    active = ([answer.link] if answer.link is not None else []) + list(answer.links)
+    wanted = [(target, LogNameLinkState.ACTIVE) for target in active]
     return wanted + [(target, LogNameLinkState.SUGGESTED) for target in answer.suggestions]
+
+
+def _target_evidence(target: LinkTarget) -> dict[str, object]:
+    """The evidence a link of *target* holds: its v1 when the linker gave one, else v0."""
+    if target.evidence is not None:
+        return dict(target.evidence)
+    return _evidence(target.tier, target.score)
 
 
 def _suggested(links: dict[str, LogNameLink]) -> int:
@@ -274,7 +287,7 @@ class LogNameLinkService:
                 state=state,
                 origin=LogNameLinkOrigin.AUTOMATIC,
                 strength=_strength(target.score),
-                evidence=_evidence(target.tier, target.score),
+                evidence=_target_evidence(target),
             )
             writes.append((target, state))
         state_after = status_from_links(_PENDING, after.values(), proposed)
@@ -313,7 +326,11 @@ class LogNameLinkService:
                 if target.mb_candidate is not None:
                     self._upsert_musicbrainz_artist(target.mb_candidate)
                 self.link_automatically(
-                    broadcast_artist_id, target.target, target.tier, target.score
+                    broadcast_artist_id,
+                    target.target,
+                    target.tier,
+                    target.score,
+                    evidence=target.evidence,
                 )
             else:
                 if target.mb_candidate is not None:
@@ -357,7 +374,7 @@ class LogNameLinkService:
             link.artist_id == artist.id for link in self._links.list_by_name(broadcast_artist_id)
         ):
             return
-        evidence = _evidence(target.tier, target.score)
+        evidence = _target_evidence(target)
         if target.mb_candidate is not None:
             evidence["target_name"] = target.mb_candidate["name"]
             evidence["target_disambiguation"] = target.mb_candidate.get("disambiguation")
@@ -374,9 +391,16 @@ class LogNameLinkService:
         )
 
     def link_automatically(
-        self, broadcast_artist_id: UUID, target: str, tier: MatchTier, score: float
+        self,
+        broadcast_artist_id: UUID,
+        target: str,
+        tier: MatchTier,
+        score: float,
+        *,
+        evidence: Mapping[str, object] | None = None,
     ) -> None:
-        """The artist matcher's link to the artist *target* names (SPEC 1a S6).
+        """The artist matcher's link to the artist *target* names (SPEC 1a S6), with *evidence*
+        (the linker's v1, phase 4.2 S4), else v0's tier and score.
 
         A pair the curator rejected stays rejected (C19), a manual link is never replaced by an
         automatic one (C18), and a special-purpose artist is never linked, nor its stub made
@@ -393,10 +417,10 @@ class LogNameLinkService:
             held.state == LogNameLinkState.REJECTED or held.origin == LogNameLinkOrigin.MANUAL
         ):
             return
-        evidence = _evidence(tier, score)
+        stored = dict(evidence) if evidence is not None else _evidence(tier, score)
         if held is not None and "legacy" in held.evidence:
             # Keep the copied row (C50): phase 1c's demotion reads it.
-            evidence["legacy"] = held.evidence["legacy"]
+            stored["legacy"] = held.evidence["legacy"]
         self._links.upsert_link(
             LogNameLink(
                 broadcast_artist_id=broadcast_artist_id,
@@ -405,7 +429,7 @@ class LogNameLinkService:
                 state=LogNameLinkState.ACTIVE,
                 origin=LogNameLinkOrigin.AUTOMATIC,
                 strength=_strength(score),
-                evidence=evidence,
+                evidence=stored,
             )
         )
 

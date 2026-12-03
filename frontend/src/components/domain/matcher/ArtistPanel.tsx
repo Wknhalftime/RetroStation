@@ -26,6 +26,8 @@ const ARTIST_REASON_LABELS: Record<string, string> = {
   LINK_REJECTED: "The matcher found an artist you rejected for this name",
   LINK_SUGGESTED: "Suggested artists below: accept one, or search",
   LINK_REMOVED: "Its link was removed: pick an artist",
+  // Phase 4.2 E1, D14: the linker needs a search the cache doesn't hold yet.
+  WAITING_FOR_MUSICBRAINZ: "Waiting for MusicBrainz",
 };
 
 function songs(n: number): string {
@@ -151,8 +153,7 @@ export function ArtistPanel({
   // parent rarely surfaces through the broadened queue CTE with pending or
   // needs_review children. If that ever changes, extend isResolved.
   const isResolved =
-    artist.match_status === "auto_matched" ||
-    artist.match_status === "manual_matched";
+    artist.match_status === "auto_matched" || artist.match_status === "manual_matched";
   // Unmatch is offered for any finalized state (matched OR rejected): it puts the artist
   // back in review, and with it every song that is not manual or matched to a same-name file.
   const isFinalized = FINALIZED_ARTIST_STATUSES.has(artist.match_status);
@@ -237,9 +238,7 @@ export function ArtistPanel({
       {!isResolved &&
         (candidates.length > 0 ? (
           <div className="mb-4 space-y-2">
-            <p className="text-xs font-medium uppercase tracking-wide text-gray-400">
-              Candidates
-            </p>
+            <p className="text-xs font-medium uppercase tracking-wide text-gray-400">Candidates</p>
             {candidates.map((candidate) => (
               <div
                 key={candidate.artist_id}
@@ -306,9 +305,9 @@ export function ArtistPanel({
             {artist.original_name} is not an artist?
           </p>
           <p className="mt-1 text-sm text-gray-700">
-            It leaves the queue and the missing-matches report, and its links are removed (a
-            pair you rejected stays rejected). No run matches it or its songs. You can undo it
-            for five seconds, and later through Show placeholders.
+            It leaves the queue and the missing-matches report, and its links are removed (a pair
+            you rejected stays rejected). No run matches it or its songs. You can undo it for five
+            seconds, and later through Show placeholders.
           </p>
           <div className="mt-3 flex gap-2">
             <button

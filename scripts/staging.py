@@ -8,8 +8,9 @@ Both processes carry S10's guards: ``DATABASE_URL`` the copy (a bench database, 
 starts), ``STREAM_ENABLED=false`` and their own Huey file (``PYTEST_XDIST_WORKER=gate``). The API
 listens on port 8020, beside the dev stack's 8010; the worker runs no periodic tasks. ``up``
 records their process ids in the state file; ``down`` stops exactly those processes, and their
-children. The frontend's API address is fixed at 8010 today, so the pages reach this API only
-once that is configurable (a follow-up before 4.2's Link check).
+children. The API also answers the staging frontend (``CORS_ORIGINS``, phase 4.2 PR 2), which
+runs outside this tool on port 5174 with ``VITE_API_BASE`` at this API; ``up`` prints how to
+start it.
 """
 
 from __future__ import annotations
@@ -26,6 +27,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gate_common  # noqa: E402
 
 API_PORT = 8020
+FRONTEND_PORT = 5174
+# The dev frontend's origins (the API's default) and the staging frontend's.
+CORS_ORIGINS = ",".join(
+    f"http://{host}:{port}" for port in (5173, FRONTEND_PORT) for host in ("localhost", "127.0.0.1")
+)
 DEFAULT_STATE = gate_common.ROOT / "audit" / "snapshots" / "staging.json"
 API = ["-m", "backend.run_server"]
 # No periodic tasks: the watcher would scan the real library and enrich through MusicBrainz
@@ -50,7 +56,9 @@ def up(dsn: str, state: Path) -> None:
     env = _guarded_env(dsn)
     root = gate_common.ROOT
     api = subprocess.Popen(
-        [sys.executable, *API], cwd=root, env={**env, "SERVER_PORT": str(API_PORT)}
+        [sys.executable, *API],
+        cwd=root,
+        env={**env, "SERVER_PORT": str(API_PORT), "CORS_ORIGINS": CORS_ORIGINS},
     )
     worker = subprocess.Popen([sys.executable, *WORKER], cwd=root, env=env)
     state.parent.mkdir(parents=True, exist_ok=True)
@@ -61,6 +69,10 @@ def up(dsn: str, state: Path) -> None:
     print(
         f"staging up on {name}: API http://127.0.0.1:{API_PORT} (pid {api.pid}), "
         f"worker pid {worker.pid}"
+    )
+    print(
+        "staging frontend, from frontend/ (PowerShell): "
+        f'$env:VITE_API_BASE="http://127.0.0.1:{API_PORT}"; npm run dev -- --port {FRONTEND_PORT}'
     )
 
 

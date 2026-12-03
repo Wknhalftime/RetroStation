@@ -11,7 +11,7 @@ from rapidfuzz import fuzz
 
 from backend.domain.broadcast import BroadcastArtist
 from backend.domain.catalog import Artist
-from backend.domain.enums import MatchStatus, MatchTier, ReasonCode, TargetType
+from backend.domain.enums import LinkerMode, MatchStatus, MatchTier, ReasonCode, TargetType
 from backend.domain.log_name_status import NameState
 from backend.domain.matching import MappingRule
 from backend.repositories.artist_catalog import ArtistCatalogRepository
@@ -21,6 +21,7 @@ from backend.repositories.log_name_links import LogNameLinkRepository
 from backend.repositories.log_name_placeholders import LogNamePlaceholderRepository
 from backend.repositories.mapping_rules import MappingRuleRepository
 from backend.repositories.matches import MatchRepository
+from backend.services.linker_service import LinkerInputs, linker_mode, plan_name, write_aliases
 from backend.services.log_name_link_service import (
     NO_LINK_STORE,
     AnswerPlan,
@@ -793,6 +794,9 @@ class ArtistMatchingRepos:
     # is listed; the task and the dry run always pass it
     # (tests/services/test_placeholder_list_wiring.py).
     placeholders: LogNamePlaceholderRepository | None = None
+    # Evidence linking (phase 4.2 S4, S5; R-a): its ports, thresholds and run. None: today's
+    # stage alone; the task always passes it (tests/services/test_linker_writes_evidence.py).
+    linker: LinkerInputs | None = None
 
 
 def listed_names(
@@ -911,8 +915,18 @@ def match_artists_for_playlist(
 
     A name on the not-an-artist list (phase 1c S6, E3) runs through no engine, so no
     MusicBrainz search is made for it: it gets ``listed_name_result``, and no cascade.
+
+    Evidence linking (phase 4.2 S4, S5; D5, D15, D16), when ``repos.linker`` is given: in
+    ``linker`` mode it runs instead of all of the above (``_run_linker``); in ``dry_run`` mode it
+    first decides every name, reading only, and records its decisions (R-b); an error there
+    fails the stage before anything is written (D15).
     """
     pending = repos.broadcast_artist_repo.get_pending_for_playlist(playlist_id)
+    if repos.linker is not None:
+        if linker_mode(repos.linker.settings, repos.linker.thresholds) is LinkerMode.LINKER:
+            _run_linker(pending, repos, repos.linker, progress)
+            return
+        _dry_run_linker(pending, repos, repos.linker)
     inputs = ArtistEngineInputs(repos=repos, mb_client=mb_client, thresholds=thresholds)
     local_engine = build_local_artist_engine(inputs)
 
@@ -986,6 +1000,45 @@ def match_artists_for_playlist(
             ),
             duplicate_mbid_ratio=None,
         )
+
+
+def _dry_run_linker(
+    pending: list[BroadcastArtist], repos: ArtistMatchingRepos, linker: LinkerInputs
+) -> None:
+    """S5, R-b: the linker decides every pending name but a listed one, reading only, and
+    records its decisions; it writes no link and no status, and ticks no progress."""
+    links = LogNameLinkService(repos.link_repo or NO_LINK_STORE, repos.artist_repo)
+    listed = listed_names(pending, repos.placeholders)
+    for name in pending:
+        if name.normalized_name not in listed:
+            linker.decisions.record(plan_name(name, linker, links, repos.artist_repo).rows)
+
+
+def _run_linker(
+    pending: list[BroadcastArtist],
+    repos: ArtistMatchingRepos,
+    linker: LinkerInputs,
+    progress: MatchingProgress,
+) -> None:
+    """S4: the linker in place of today's stage. Each pending name is decided and written
+    through the link service's guarded write (AUD-R018, D2), with no cascade; a listed name
+    gets the list's answer, read again before a link is written (1c S6)."""
+    links = LogNameLinkService(
+        repos.link_repo or NO_LINK_STORE, repos.artist_repo, repos.broadcast_artist_repo
+    )
+    listed = listed_names(pending, repos.placeholders)
+    for name in ticking(pending, progress):
+        if name.normalized_name in listed:
+            plan = links.plan_answer(name.id, matcher_answer(listed_name_result()))
+            _persist_artist_result(name, plan, links)
+            continue
+        planned = plan_name(name, linker, links, repos.artist_repo)
+        linker.decisions.record(planned.rows)
+        plan, made = planned.plan, planned.made
+        if plan.writes and listed_names([name], repos.placeholders):
+            plan, made = links.plan_answer(name.id, matcher_answer(listed_name_result())), ()
+        if _persist_artist_result(name, plan, links):
+            write_aliases(made, linker, repos.artist_repo)
 
 
 def _cascade_auto_rejected(

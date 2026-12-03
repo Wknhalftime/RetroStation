@@ -44,12 +44,14 @@ if __name__ == "__main__":
     gate_common.guard_from_argv(sys.argv[1:])  # S10: before the backend imports below
 
 from backend.config import get_settings  # noqa: E402
+from backend.db.repositories.artist_names import PgArtistNameRepository  # noqa: E402
 from backend.db.repositories.artists import PgArtistRepository  # noqa: E402
 from backend.db.repositories.broadcast_artists import PgBroadcastArtistRepository  # noqa: E402
 from backend.db.repositories.broadcast_track_identities import (  # noqa: E402
     PgBroadcastTrackIdentityRepository,
 )
 from backend.db.repositories.library_files import PgLibraryFileRepository  # noqa: E402
+from backend.db.repositories.link_evidence import PgLinkEvidenceRepository  # noqa: E402
 from backend.db.repositories.log_name_links import PgLogNameLinkRepository  # noqa: E402
 from backend.db.repositories.log_name_placeholders import (  # noqa: E402
     PgLogNamePlaceholderRepository,
@@ -57,9 +59,15 @@ from backend.db.repositories.log_name_placeholders import (  # noqa: E402
 from backend.db.repositories.mapping_rules import PgMappingRuleRepository  # noqa: E402
 from backend.db.repositories.matches import PgMatchRepository  # noqa: E402
 from backend.db.repositories.musicbrainz_cache import PgMusicBrainzCacheRepository  # noqa: E402
-from backend.domain.enums import MatchStatus  # noqa: E402
+from backend.db.repositories.user_settings import PgUserSettingRepository  # noqa: E402
+from backend.domain.enums import (
+    LinkerMode,  # noqa: E402
+    MatchStatus,  # noqa: E402
+)
+from backend.domain.linking import LinkerDecisionRow  # noqa: E402
 from backend.domain.matching import MusicBrainzUnavailableError  # noqa: E402
 from backend.domain.system import MusicBrainzCache  # noqa: E402
+from backend.repositories.linker_decisions import LinkerDecisionRepository  # noqa: E402
 from backend.repositories.musicbrainz_cache import MusicBrainzCacheRepository  # noqa: E402
 from backend.services.artist_matching_service import (  # noqa: E402
     ArtistEngineInputs,
@@ -83,9 +91,15 @@ from backend.services.identity_matching_service import (  # noqa: E402
     load_exclusions,
     resolve_one_line,
 )
+from backend.services.linker_service import (  # noqa: E402
+    LinkerInputs,
+    linker_mode,
+    plan_name,
+)
 from backend.services.log_name_link_service import LogNameLinkService  # noqa: E402
 from backend.services.mb_client import MusicBrainzApiClient  # noqa: E402
 from backend.services.recording_search import RecordingSearch  # noqa: E402
+from backend.services.repository_factory import build_thresholds  # noqa: E402
 from backend.services.title_scoring import v11_title_score  # noqa: E402
 
 TOOL = "dry_run_matching"
@@ -266,6 +280,128 @@ def artist_stage(conn: Conn, client: MusicBrainzApiClient, hook: Hook) -> dict[s
     return {"artist-stage": stage, "artist-cache": _cache_counts(client)}
 
 
+# --- the linker's artist stage (phase 4.2 S9; R-c, R-h) ------------------------------------------
+
+_UNDECIDED = (
+    MatchStatus.PENDING.value,
+    MatchStatus.NEEDS_REVIEW.value,
+    MatchStatus.AUTO_REJECTED.value,
+)
+
+
+class _NoDecisions(LinkerDecisionRepository):
+    """A dry run records nothing: its transaction is READ ONLY."""
+
+    def record(self, rows: Sequence[LinkerDecisionRow]) -> None:
+        return None
+
+    def for_name(self, broadcast_artist_id: Any) -> list[LinkerDecisionRow]:
+        return []
+
+
+class _CountedCache(ReadOnlyMusicBrainzCache):
+    """The dry run's cache, counting the linker's reads: a miss is a search that waits."""
+
+    def __init__(self, conn: Conn) -> None:
+        super().__init__(conn)
+        self.hits = 0
+        self.misses = 0
+
+    def get(self, cache_key: str) -> MusicBrainzCache | None:
+        found = super().get(cache_key)
+        if found is None:
+            self.misses += 1
+        else:
+            self.hits += 1
+        return found
+
+    def get_many(self, cache_keys: Sequence[str]) -> dict[str, MusicBrainzCache]:
+        found = super().get_many(cache_keys)
+        self.hits += len(found)
+        self.misses += len(set(cache_keys)) - len(found)
+        return found
+
+
+def _linker_inputs(conn: Conn, cache: ReadOnlyMusicBrainzCache) -> LinkerInputs:
+    """The task's linker ports on the dry run's connection, reading the cache as the dry run
+    does (expired rows too) and recording nothing."""
+    return LinkerInputs(
+        evidence=PgLinkEvidenceRepository(conn),
+        cache=cache,
+        decisions=_NoDecisions(),
+        settings=PgUserSettingRepository(conn),
+        aliases=PgArtistNameRepository(conn),
+        thresholds=build_thresholds(get_settings()).linking,
+    )
+
+
+def _first_target(
+    writes: Sequence[Any], catalog: tuple[Mapping[str, Any], Mapping[str, Any]]
+) -> dict[str, Any] | None:
+    active = [target for target, state in writes if state.value == "active"]
+    if not active:
+        return None
+    by_id, by_mbid = catalog
+    found = by_id.get(active[0].target) or by_mbid.get(active[0].target)
+    if found:
+        return {"artist_id": found["id"], "mbid": found["mbid"]}
+    return {"artist_id": None, "mbid": active[0].target}
+
+
+def linker_stage(conn: Conn, hook: Hook) -> dict[str, Any]:
+    """The linker's population through the task's own ``plan_name`` (S9): each undecided name
+    as the task would write it, and a listed one with the list's answer."""
+    names_repo = PgBroadcastArtistRepository(conn)
+    names = [
+        names_repo._row_to_model(row)
+        for row in conn.execute(
+            "SELECT * FROM broadcast_artists WHERE match_status = ANY(%s) ORDER BY id",
+            (list(_UNDECIDED),),
+        ).fetchall()
+    ]
+    hook("names", conn)
+    cache = _CountedCache(conn)
+    inputs = _linker_inputs(conn, cache)
+    catalog_repo = PgArtistRepository(conn)
+    links = LogNameLinkService(PgLogNameLinkRepository(conn), catalog_repo)
+    listed = listed_names(names, PgLogNamePlaceholderRepository(conn))
+    catalog = _catalog(conn)
+    stage: dict[str, Any] = {}
+    for name in names:
+        if name.normalized_name in listed:
+            entry = _artist_entry(name.original_name, listed_name_result(), catalog)
+            stage[str(name.id)] = {**entry, "tier": "evidence", "decisions": []}
+            continue
+        planned = plan_name(name, inputs, links, catalog_repo)
+        state = planned.plan.state
+        target = _first_target(planned.plan.writes, catalog)
+        stage[str(name.id)] = {
+            "name": name.original_name,
+            "status": state.status.value,
+            "tier": "evidence",
+            "target": target,
+            "score": 100.0 if target is not None else None,
+            "reason": None if state.reason_code is None else state.reason_code.value,
+            "decisions": [
+                {
+                    "kind": row.kind.value,
+                    "key": row.target_key,
+                    "name": row.target_name,
+                    "evidence": dict(row.evidence),
+                }
+                for row in planned.rows
+            ],
+        }
+    hook("decided", conn)
+    return {"artist-stage": stage, "artist-cache": {"hits": cache.hits, "misses": cache.misses}}
+
+
+def _follows_linker(conn: Conn) -> bool:
+    """D5, D16: the copy's ``artist_linker`` row, while the gate passes at today's thresholds."""
+    thresholds = build_thresholds(get_settings()).linking
+    return linker_mode(PgUserSettingRepository(conn), thresholds) is LinkerMode.LINKER
+
+
 # --- identity stage (S4) -------------------------------------------------------------------------
 
 
@@ -341,16 +477,22 @@ def _no_hook(_step: str, _conn: Conn) -> None:
     return None
 
 
-def run(dsn: str, stage: str, hook: Hook | None = None) -> dict[str, Any]:
+def run(
+    dsn: str, stage: str, hook: Hook | None = None, *, linker: bool | None = None
+) -> dict[str, Any]:
     """One stage's dry run on *dsn*: the recorders' document (``header``, ``sections``).
 
     *hook* is called with the run's own connection after each step, the first after the
-    run's first read (the header's), which fixes the snapshot every section reads.
+    run's first read (the header's), which fixes the snapshot every section reads. The artist
+    stage is the linker's when *linker* is True (``--linker``, R-c), or, with None, when the
+    copy's setting says so (S9, D16).
     """
     step = hook or _no_hook
     with gate_common.snapshot_read(dsn) as conn, gate_common.quiet_logging():
         head = gate_common.header(TOOL, FORMAT_VERSION, conn, stage=stage)
         step("header", conn)
+        if stage == "artist" and (linker or (linker is None and _follows_linker(conn))):
+            return {"header": head, "sections": linker_stage(conn, step)}
         with CacheOnlyMusicBrainzClient(ReadOnlyMusicBrainzCache(conn)) as client:
             sections = _STAGE_RUNS[stage](conn, client, step)
     return {"header": head, "sections": sections}
@@ -361,6 +503,11 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument("--dsn", help="the gate copy (a bench database)")
     parser.add_argument("--stage", choices=STAGES)
     parser.add_argument("--out", type=Path, help="the dry run's file to write")
+    parser.add_argument(
+        "--linker",
+        action="store_true",
+        help="the artist stage through evidence linking, whatever the setting (phase 4.2 R-c)",
+    )
     gate_common.add_compare_arguments(parser)
     return parser
 
@@ -372,9 +519,11 @@ def main(argv: Sequence[str] | None = None) -> int:
         return gate_common.run_compare(args, COMPARE)
     if not args.dsn or not args.stage or args.out is None:
         parser.error("--dsn, --stage and --out are required (or --compare)")
+    if args.linker and args.stage != "artist":
+        parser.error("--linker runs the artist stage only")
     gate_common.point_at(args.dsn)
     started = time.perf_counter()
-    doc = run(args.dsn, args.stage)
+    doc = run(args.dsn, args.stage, linker=True if args.linker else None)
     gate_common.write_doc(args.out, doc)
     decided = doc["sections"][f"{args.stage}-stage"]
     cache = doc["sections"][f"{args.stage}-cache"]

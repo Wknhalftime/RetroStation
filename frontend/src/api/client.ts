@@ -1,4 +1,6 @@
-export const API_BASE = "http://127.0.0.1:8010";
+import { API_BASE } from "@/api/base";
+
+export { API_BASE };
 const TOKEN = "dev-token";
 
 // ---------------------------------------------------------------------------

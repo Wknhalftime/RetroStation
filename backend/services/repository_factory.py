@@ -29,6 +29,7 @@ from backend.db.repositories.library_files import PgLibraryFileRepository
 from backend.db.repositories.library_folders import PgLibraryFolderRepository
 from backend.db.repositories.library_quarantine import PgLibraryQuarantineRepository
 from backend.db.repositories.library_suggestions import PgLibrarySuggestionRepository
+from backend.db.repositories.link_check import PgLinkCheckRepository
 from backend.db.repositories.log_name_links import PgLogNameLinkRepository
 from backend.db.repositories.log_name_placeholders import PgLogNamePlaceholderRepository
 from backend.db.repositories.mapping_rules import PgMappingRuleRepository
@@ -247,6 +248,7 @@ class RepositoryFactory:
         self.work_keep_apart = PgWorkKeepApartRepository(conn)
         self.mb_cache_listing = PgMusicBrainzCacheListing(conn)
         self.cache_fill_work = PgCacheFillWorkRepository(conn)
+        self.link_check = PgLinkCheckRepository(conn)
         self.library_folders = self.library.folders
         self.library_quarantine = self.library.quarantine
         self.format_overrides = self.library.format_overrides

@@ -71,6 +71,7 @@ def test_r036_check_is_no_longer_pending() -> None:
     assert _ruling("AUD-R036")["ruling"].endswith("Check: tests/domain/test_decide.py (4.2).")
 
 
-def test_r043_waits_for_pr2_and_r037_for_4_4() -> None:
-    assert _ruling("AUD-R043")["ruling"].endswith("; check pending: 4.2.")
+def test_r043_is_checked_by_pr2_and_r037_waits_for_4_4() -> None:
+    """PR 2 adds tests/services/test_linker_gate.py, so AUD-R043's marker drops (AUD-R096)."""
+    assert not _ruling("AUD-R043")["ruling"].endswith("; check pending: 4.2.")
     assert _ruling("AUD-R037")["ruling"].endswith("; check pending: 4.4.")

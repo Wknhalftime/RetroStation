@@ -26,9 +26,14 @@ AUD-R095).
 
 from __future__ import annotations
 
+from collections.abc import Mapping
 from dataclasses import dataclass, field, replace
+from uuid import UUID
 
 from backend.domain.enums import LinkKind, LinkSignal
+
+# The user setting that picks what the linker does in the artist stage (phase 4.2 S5, R-a).
+ARTIST_LINKER_SETTING = "artist_linker"
 
 
 @dataclass(frozen=True)
@@ -133,6 +138,19 @@ class LinkingThresholds:
     shortlist: int = 10  # C32: catalog names scored word by word per log name
     near_miss: float = 0.85  # C2: the similarity a near-miss word pair needs
     name_max_len: int = 30  # the log's name field: a name filling it may be cut off
+
+
+@dataclass(frozen=True)
+class LinkerDecisionRow:
+    """One decision of one linker run, as ``linker_decisions`` holds it (phase 4.2 S5): the
+    performer it names (none for a wait) and its evidence v1."""
+
+    broadcast_artist_id: UUID
+    run_id: str | None
+    kind: LinkKind
+    target_key: str | None
+    target_name: str | None
+    evidence: Mapping[str, object]
 
 
 _STRENGTH = {LinkKind.LINK: 3, LinkKind.REVIEW: 2, LinkKind.SUGGEST: 1}

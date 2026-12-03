@@ -5,6 +5,7 @@ from fastapi import APIRouter
 from backend.routers import (
     ingestion,
     library,
+    link_check,
     matching,
     playlists,
     settings,
@@ -26,3 +27,4 @@ router.include_router(settings.router, prefix="/settings", tags=["settings"])
 router.include_router(tasks.router, prefix="/tasks", tags=["tasks"])
 router.include_router(system_logs.router, prefix="/system-logs", tags=["system-logs"])
 router.include_router(streaming_settings.router, prefix="/streaming", tags=["streaming-settings"])
+router.include_router(link_check.router, prefix="/link-check", tags=["link-check"])
