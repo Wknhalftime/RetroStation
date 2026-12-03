@@ -1308,9 +1308,12 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   wait), and a link needs two independent signals or the owned-song anchor (C1, C67).
   `services/link_evidence.gather_evidence` builds the evidence from `LinkEvidenceRepository`
   (the port; its Pg adapter reads 3a's performance credits, keyed `mbid:`/`artist:` and
-  resolved through Merge, and counts C8's acts from the same keys, D13) and, only when the
-  local sources link nothing, from the MusicBrainz cache by the fill's key: hits are counted,
-  no score is read (D1).
+  resolved through Merge, and counts C8's acts from the same keys, D13) and, while a word of
+  the name is left that the local links don't explain, from the MusicBrainz cache by the fill's
+  key: hits are counted, no score is read (D1; PR 2b, D18, AUD-R036). A word is explained when
+  a candidate pairs with it whose performers who explain a word all link (C6, M9). A local link
+  that leaves a word can meet the credit the cache finds for it as a rival, and then both go to
+  review (D19, AUD-R095 (2)); a missing entry leaves a local link made (D20).
   `repository_factory.build_thresholds` is the one place `LinkingThresholds` and
   `SongThresholds` are built (C25), the song values unchanged (C48).
   `poe link-harness` (`scripts/link_harness.py`) runs `decide()` on the frozen fixtures
