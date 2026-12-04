@@ -29,7 +29,10 @@ step before the first live run.
   The run ends by the app's own limits (its 120 minutes, 5 refusals in a row); the driver has no
   timer of its own. The real client: the app's User-Agent and the machine-wide clock.
 - **The re-checks (D24):** each ``rematch_names_task`` hand-off is counted and, given ``--out``,
-  its names saved; none runs. The rematch is its own later step, on Lance's OK.
+  its names saved; none runs. The rematch is its own later step, on Lance's OK. The file is
+  written however the run ends, a Ctrl-C or a failed batch too, but a run hands a tier's names
+  off only as it leaves the tier: a killed run's file lacks the names of the tier it was in,
+  which stay in its run state.
 - **The tail's ledger (D23):** read from the copy's fill rows: each run's largest tail count,
   summed, and one more for a run that didn't end completed (killed, its last count from before
   the call in flight). A batch that failed kept no counts, so it adds its calls so far and the one
@@ -659,18 +662,17 @@ def _print_batch(number: int, progress: Mapping[str, Any]) -> None:
 
 
 def _drive(
-    limits: FillLimits, guard: RequestGuard, zeroed: frozenset[FillTier]
-) -> tuple[_Capture, str | None]:
-    """The run: the start task, then each batch it queues, in turn. Returns what it handed on and
-    why it stopped short, if it did."""
+    limits: FillLimits, guard: RequestGuard, zeroed: frozenset[FillTier], capture: _Capture
+) -> str | None:
+    """The run: the start task, then each batch it queues, in turn, its hand-offs into *capture*.
+    Returns why it stopped short, if it did."""
     from backend.tasks import cache_fill_tasks
 
-    capture = _Capture()
     with _in_process(limits, zeroed, capture), guard.installed():
         try:
             cache_fill_tasks.mb_cache_fill_task.call_local()
             if not capture.batches:
-                return capture, "did not start: the start task queued no batch (a run in progress?)"
+                return "did not start: the start task queued no batch (a run in progress?)"
             done = 0
             while capture.batches:
                 task = capture.batches.pop(0)
@@ -678,13 +680,13 @@ def _drive(
                 done += 1
                 _print_batch(done, capture.progress)
         except (FillDriverError, MusicBrainzRefusingError) as stop:
-            return capture, f"stopped: {stop}"
+            return f"stopped: {stop}"
         except KeyboardInterrupt:
             print(
                 "interrupted: the batch's row stays RUNNING; the next run names it (mark it failed)"
             )
             raise
-    return capture, None
+    return None
 
 
 def _save_rechecks(path: Path, capture: _Capture) -> None:
@@ -695,6 +697,17 @@ def _save_rechecks(path: Path, capture: _Capture) -> None:
         "names": names,
     }
     gate_common.write_doc(path, doc)
+
+
+def _hand_over(guard: RequestGuard, capture: _Capture, out: Path | None) -> None:
+    """What the run let out and handed on, *out* written with the re-checks' names: after every
+    run, a killed or failed one too."""
+    let_through = ", ".join(f"{n:,} {kind}" for kind, n in sorted(guard.passed.items()))
+    print(f"the guard let through: {let_through or 'nothing'}")
+    print(f"re-checks: {len(capture.rechecks):,} hand-offs, counted and not run (D24)")
+    if out is not None:
+        _save_rechecks(out, capture)
+        print(f"re-checks' names saved to {out}")
 
 
 def _fill(bare: str, args: argparse.Namespace) -> int:
@@ -719,13 +732,11 @@ def _fill(bare: str, args: argparse.Namespace) -> int:
         guard, zeroed = RequestGuard(SMOKE_KINDS), frozenset(FillTier)
     print(f"{'live run' if args.live else 'smoke'} on {gate_common.dbname_of(bare)}")
     _print_limits(limits)
-    capture, stopped = _drive(limits, guard, zeroed)
-    let_through = ", ".join(f"{n:,} {kind}" for kind, n in sorted(guard.passed.items()))
-    print(f"the guard let through: {let_through or 'nothing'}")
-    print(f"re-checks: {len(capture.rechecks):,} hand-offs, counted and not run (D24)")
-    if args.out is not None:
-        _save_rechecks(args.out, capture)
-        print(f"re-checks' names saved to {args.out}")
+    capture = _Capture()
+    try:
+        stopped = _drive(limits, guard, zeroed, capture)
+    finally:
+        _hand_over(guard, capture, args.out)
     if stopped is not None:
         print(stopped)
     print_report(read_report(bare), gate_common.dbname_of(bare))

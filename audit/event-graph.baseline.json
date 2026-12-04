@@ -436,7 +436,7 @@
       "guarded": false,
       "kind": "INLINE",
       "lines": [
-        677
+        679
       ],
       "message_class": null,
       "producer": "scripts.gate_fill:_drive"
@@ -448,7 +448,7 @@
       "guarded": false,
       "kind": "INLINE",
       "lines": [
-        671
+        673
       ],
       "message_class": null,
       "producer": "scripts.gate_fill:_drive"
@@ -507,14 +507,14 @@
       "class": "inventory",
       "code": "EV02",
       "file": "scripts/gate_fill.py",
-      "line": 677,
+      "line": 679,
       "subject": "scripts.gate_fill:_drive -> mb_cache_fill_batch_task"
     },
     {
       "class": "inventory",
       "code": "EV02",
       "file": "scripts/gate_fill.py",
-      "line": 671,
+      "line": 673,
       "subject": "scripts.gate_fill:_drive -> mb_cache_fill_task"
     },
     {
@@ -1145,7 +1145,7 @@
       "class": "metric",
       "code": "EV10",
       "file": "scripts/gate_fill.py",
-      "line": 661,
+      "line": 664,
       "subject": "scripts.gate_fill:_drive",
       "value": {
         "tasks": 2
@@ -1277,7 +1277,7 @@
       {
         "file": "scripts/gate_fill.py",
         "layer": "script",
-        "line": 661,
+        "line": 664,
         "qualname": "scripts.gate_fill:_drive"
       }
     ],
