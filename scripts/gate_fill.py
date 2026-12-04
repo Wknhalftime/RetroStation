@@ -529,7 +529,7 @@ def print_report(report: Report, copy: str) -> None:
     added = ", ".join(f"{prefix} {n:,}" for prefix, n in report.cache_added.items()) or "none"
     print(f"mb_cache rows written since the run started, by key prefix: {added}")
     bound = report.uncounted_batches
-    note = f" ({bound:,} failed batches counted at their bound)" if bound else ""
+    note = f" (failed batches counted at their bound: {bound:,})" if bound else ""
     print(
         f"the tail (D23): {report.tail_used:,} of {D4_TAIL_TOTAL:,} calls used on this copy,"
         f" {report.tail_left:,} left{note}"
