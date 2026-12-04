@@ -1169,7 +1169,9 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
     (a RUNNING `mb_cache_fill` row, or a batch in Huey's queue), else queues
     `mb_cache_fill_batch_task` at priority −10 → the next batch while capped work remains, and
     `rematch_names_task(names)` per tier the run leaves with names filled →
-    `artist_matching_task` per playlist with pending work → `identity_matching_task`
+    `artist_matching_task` per playlist with pending work → `identity_matching_task`. On a
+    bench copy `scripts/gate_fill.py` (phase 4.2) runs the two tasks in process instead
+    (`call_local`), the next batch and every re-check captured, so nothing reaches a queue
   - the gate (`uv run poe gate --base <worktree>`, phase 0b; never the dev stack):
     `gate.py clone` copies the dev DB into the branch's `retrostation_bench_gate_<branch>_<hash>`;
     from the base tree, `migrate` and the four recorders (`airplay_snapshot.py`,
@@ -1190,6 +1192,13 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
     `planned_work`); and the MusicBrainz recordings whose next enrichment upsert would retype
     them into a version slot their work already holds, or that two of them are headed for
     (`uq_recordings_work_version`), which fails that upsert.
+    `gate_fill.py --dsn <copy>` (phase 4.2; 4.2 SPEC D4, D23–D25) drives the cache fill on a
+    named copy: `--report` only reads; `--smoke` writes one fill row and asks nothing;
+    `--live --payoff N --tail N`, each run on Lance's OK, is the one gate tool that asks
+    MusicBrainz. Its transport guard lets out only the name + title recording search and the
+    `arid:` alias search; C68, C18, confirmations and work links are held at 0; the tail is
+    held to 4,100 calls on the copy across runs (its ledger is the copy's fill rows); and the
+    re-checks are counted, never run (`--out` saves their names).
 - **Hand-offs:** every task-to-task hand-off goes through `tasks/_enqueue_chain.enqueue_or_log`
   (AUD-R012 (1), AUD-R014). The watcher poll also passes `on_failure` to release its staged
   folders, so a failed hand-off is retried on the next poll.
