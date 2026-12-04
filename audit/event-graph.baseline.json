@@ -5,23 +5,23 @@
     "class.QUERY": 0,
     "edge.ENQUEUE": 21,
     "edge.ENQUEUE_DEFERRED": 0,
-    "edge.INLINE": 3,
+    "edge.INLINE": 5,
     "edge.POLL": 0,
     "edge.PUBLISH": 0,
     "edge.SUBSCRIBE": 0,
     "node.periodic": 6,
-    "node.producer": 20,
+    "node.producer": 21,
     "node.task": 24,
     "rule.EV01": 0,
-    "rule.EV02": 3,
+    "rule.EV02": 5,
     "rule.EV03": 0,
     "rule.EV04": 1,
     "rule.EV05": 0,
-    "rule.EV06": 9,
+    "rule.EV06": 8,
     "rule.EV07": 1,
     "rule.EV08": 30,
     "rule.EV09": 1,
-    "rule.EV10": 20,
+    "rule.EV10": 21,
     "unresolved_dispatch": 1
   },
   "edges": [
@@ -120,7 +120,7 @@
       "guarded": true,
       "kind": "ENQUEUE",
       "lines": [
-        138
+        156
       ],
       "message_class": "COMMAND",
       "producer": "backend.tasks.artist_matching_tasks:artist_matching_task"
@@ -137,7 +137,7 @@
       "guarded": true,
       "kind": "ENQUEUE",
       "lines": [
-        128
+        150
       ],
       "message_class": "COMMAND",
       "producer": "backend.tasks.cache_fill_tasks:mb_cache_fill_batch_task"
@@ -154,7 +154,7 @@
       "guarded": true,
       "kind": "ENQUEUE",
       "lines": [
-        119
+        141
       ],
       "message_class": "COMMAND",
       "producer": "backend.tasks.cache_fill_tasks:mb_cache_fill_batch_task"
@@ -171,7 +171,7 @@
       "guarded": true,
       "kind": "ENQUEUE",
       "lines": [
-        67
+        77
       ],
       "message_class": "COMMAND",
       "producer": "backend.tasks.cache_fill_tasks:mb_cache_fill_task"
@@ -423,6 +423,35 @@
       ],
       "message_class": null,
       "producer": "scripts.bench_enrich:cmd_run"
+    },
+    {
+      "args": [
+        {
+          "annotation": "str",
+          "name": "run"
+        }
+      ],
+      "consumer": "mb_cache_fill_batch_task",
+      "file": "scripts/gate_fill.py",
+      "guarded": false,
+      "kind": "INLINE",
+      "lines": [
+        677
+      ],
+      "message_class": null,
+      "producer": "scripts.gate_fill:_drive"
+    },
+    {
+      "args": [],
+      "consumer": "mb_cache_fill_task",
+      "file": "scripts/gate_fill.py",
+      "guarded": false,
+      "kind": "INLINE",
+      "lines": [
+        671
+      ],
+      "message_class": null,
+      "producer": "scripts.gate_fill:_drive"
     }
   ],
   "header": {
@@ -476,9 +505,23 @@
     },
     {
       "class": "inventory",
+      "code": "EV02",
+      "file": "scripts/gate_fill.py",
+      "line": 677,
+      "subject": "scripts.gate_fill:_drive -> mb_cache_fill_batch_task"
+    },
+    {
+      "class": "inventory",
+      "code": "EV02",
+      "file": "scripts/gate_fill.py",
+      "line": 671,
+      "subject": "scripts.gate_fill:_drive -> mb_cache_fill_task"
+    },
+    {
+      "class": "inventory",
       "code": "EV04",
       "file": "backend/tasks/cache_fill_tasks.py",
-      "line": 92,
+      "line": 104,
       "subject": "mb_cache_fill_batch_task -> mb_cache_fill_batch_task"
     },
     {
@@ -498,15 +541,6 @@
       "line": 142,
       "referenced_in_unresolved_dispatch": false,
       "subject": "backend.tasks.artist_identity_tasks:artist_identity_sweep_task"
-    },
-    {
-      "class": "inventory",
-      "code": "EV06",
-      "detail": "no_producer",
-      "file": "backend/tasks/cache_fill_tasks.py",
-      "line": 53,
-      "referenced_in_unresolved_dispatch": false,
-      "subject": "backend.tasks.cache_fill_tasks:mb_cache_fill_task"
     },
     {
       "class": "inventory",
@@ -607,21 +641,21 @@
       "class": "metric",
       "code": "EV08",
       "file": "backend/tasks/artist_matching_tasks.py",
-      "line": 35,
+      "line": 41,
       "subject": "backend.tasks.artist_matching_tasks:artist_matching_task",
       "value": {
-        "body_lines": 114,
-        "service_calls": 2
+        "body_lines": 126,
+        "service_calls": 3
       }
     },
     {
       "class": "metric",
       "code": "EV08",
       "file": "backend/tasks/cache_fill_tasks.py",
-      "line": 92,
+      "line": 104,
       "subject": "backend.tasks.cache_fill_tasks:mb_cache_fill_batch_task",
       "value": {
-        "body_lines": 44,
+        "body_lines": 54,
         "service_calls": 0
       }
     },
@@ -629,10 +663,10 @@
       "class": "metric",
       "code": "EV08",
       "file": "backend/tasks/cache_fill_tasks.py",
-      "line": 53,
+      "line": 62,
       "subject": "backend.tasks.cache_fill_tasks:mb_cache_fill_task",
       "value": {
-        "body_lines": 21,
+        "body_lines": 24,
         "service_calls": 0
       }
     },
@@ -951,7 +985,7 @@
       "class": "metric",
       "code": "EV10",
       "file": "backend/tasks/artist_matching_tasks.py",
-      "line": 35,
+      "line": 41,
       "subject": "backend.tasks.artist_matching_tasks:artist_matching_task",
       "value": {
         "tasks": 1
@@ -961,7 +995,7 @@
       "class": "metric",
       "code": "EV10",
       "file": "backend/tasks/cache_fill_tasks.py",
-      "line": 92,
+      "line": 104,
       "subject": "backend.tasks.cache_fill_tasks:mb_cache_fill_batch_task",
       "value": {
         "tasks": 2
@@ -971,7 +1005,7 @@
       "class": "metric",
       "code": "EV10",
       "file": "backend/tasks/cache_fill_tasks.py",
-      "line": 53,
+      "line": 62,
       "subject": "backend.tasks.cache_fill_tasks:mb_cache_fill_task",
       "value": {
         "tasks": 1
@@ -1106,6 +1140,16 @@
       "value": {
         "tasks": 1
       }
+    },
+    {
+      "class": "metric",
+      "code": "EV10",
+      "file": "scripts/gate_fill.py",
+      "line": 661,
+      "subject": "scripts.gate_fill:_drive",
+      "value": {
+        "tasks": 2
+      }
     }
   ],
   "nodes": {
@@ -1137,19 +1181,19 @@
       {
         "file": "backend/tasks/artist_matching_tasks.py",
         "layer": "task",
-        "line": 35,
+        "line": 41,
         "qualname": "backend.tasks.artist_matching_tasks:artist_matching_task"
       },
       {
         "file": "backend/tasks/cache_fill_tasks.py",
         "layer": "task",
-        "line": 92,
+        "line": 104,
         "qualname": "backend.tasks.cache_fill_tasks:mb_cache_fill_batch_task"
       },
       {
         "file": "backend/tasks/cache_fill_tasks.py",
         "layer": "task",
-        "line": 53,
+        "line": 62,
         "qualname": "backend.tasks.cache_fill_tasks:mb_cache_fill_task"
       },
       {
@@ -1229,6 +1273,12 @@
         "layer": "script",
         "line": 469,
         "qualname": "scripts.bench_enrich:cmd_run"
+      },
+      {
+        "file": "scripts/gate_fill.py",
+        "layer": "script",
+        "line": 661,
+        "qualname": "scripts.gate_fill:_drive"
       }
     ],
     "tasks": [
@@ -1275,12 +1325,12 @@
         "schedule": null
       },
       {
-        "body_lines": 114,
+        "body_lines": 126,
         "envelope": "task_failure_telemetry",
         "file": "backend/tasks/artist_matching_tasks.py",
         "instance": "backend.tasks.huey_app:huey",
         "kind": "task",
-        "line": 35,
+        "line": 41,
         "module": "backend.tasks.artist_matching_tasks",
         "name": "artist_matching_task",
         "params": [
@@ -1298,12 +1348,12 @@
         "schedule": null
       },
       {
-        "body_lines": 44,
+        "body_lines": 54,
         "envelope": "task_run",
         "file": "backend/tasks/cache_fill_tasks.py",
         "instance": "backend.tasks.huey_app:huey",
         "kind": "task",
-        "line": 92,
+        "line": 104,
         "module": "backend.tasks.cache_fill_tasks",
         "name": "mb_cache_fill_batch_task",
         "params": [
@@ -1317,12 +1367,12 @@
         "schedule": null
       },
       {
-        "body_lines": 21,
+        "body_lines": 24,
         "envelope": "none",
         "file": "backend/tasks/cache_fill_tasks.py",
         "instance": "backend.tasks.huey_app:huey",
         "kind": "task",
-        "line": 53,
+        "line": 62,
         "module": "backend.tasks.cache_fill_tasks",
         "name": "mb_cache_fill_task",
         "params": [],
