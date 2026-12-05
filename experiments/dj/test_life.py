@@ -10,7 +10,7 @@ from pathlib import Path
 import pytest
 import writer
 from life import Life, big_days, lately, living, now, past, read_life
-from variety import Said, Slot, plan
+from variety import Brief, Said, Slot, plan
 
 SAMPLE = """# Someone: a life
 
@@ -227,3 +227,39 @@ def test_a_day_that_names_its_weekday_or_holiday_is_dated_on_it() -> None:
             assert name not in words or entry.on.weekday() == number, entry.text
         assert "thanksgiving" not in words or thanksgiving(entry.on), entry.text
         assert "halloween" not in words or (entry.on.month, entry.on.day) == (10, 31), entry.text
+
+
+def test_what_he_remembers_is_rotated_day_by_day_but_yesterday_leads(tmp_path: Path) -> None:
+    text = "Born: 1975-03-18\n\n- 2004-11-20: A.\n- 2004-11-22: B.\n- 2004-12-04: Fresh.\n"
+    life = sample(tmp_path, text)
+    mornings = [lately(life, date(2004, 12, d)) for d in (5, 8, 9)]
+    assert mornings[0][0].endswith("Fresh.")
+    assert mornings[1][0] != mornings[2][0], "not the same old thing two days running"
+    assert all(len(lines) == 3 for lines in mornings)
+
+
+def test_an_own_life_break_with_nothing_new_makes_up_no_event() -> None:
+    brief = plan([Slot(0, 45)], BEFORE_OWN_LIFE, LIVED)[0]
+    assert (brief.kind, brief.own_life) == ("own_life", "Rex")
+    assert "nothing new has happened" in brief.what
+    told = plan([Slot(0, 45, moments=MOMENTS)], BEFORE_OWN_LIFE, LIVED)[0]
+    assert "nothing new" not in told.what
+    plain_dj = profile_of({"name": "Someone", "own_life": "A dog, Rex", "details": ["Rex"]})
+    assert "nothing new" not in plan([Slot(0, 45)], BEFORE_OWN_LIFE, plain_dj)[0].what
+
+
+@pytest.mark.parametrize(
+    ("kind", "life_now", "memories"),
+    [("bring_in", False, False), ("story", True, False), ("own_life", True, True)],
+)
+def test_his_life_only_travels_with_a_break_that_may_use_it(
+    kind: str, life_now: bool, memories: bool
+) -> None:
+    profile = writer.load_profile(REAL_STATION, date(2004, 12, 5))
+    song = writer.Upcoming(0, "e0", "16:14", "Sevendust", "Enemy", 30.0)
+    brief = Brief(0, kind, "what", 30, "Razor", say_name=False, say_slogan=False)
+    text = writer.request_text(profile, date(2004, 12, 5), [song], [], {0: brief})
+    persona = json.loads(text.split("Station: ")[1].splitlines()[0])["persona"]
+    assert ("your_life_now" in persona) is life_now
+    assert ("big_days_behind_you" in persona) is memories
+    assert "your_life_now" in profile["persona"], "the profile itself is not cut down"

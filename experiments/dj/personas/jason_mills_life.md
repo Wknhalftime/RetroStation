@@ -6,8 +6,9 @@ before that morning. All of it is made up: no real concerts, venues, game result
 See him on one day: `uv run --no-sync python experiments/dj/life.py 2003-12-04`
 
 Editing: every line starting with a dash is an entry.
-A chapter is `date to date [Name]: text` or `date on [Name]: text`; `[Name]` only for somebody in
-his life. A day is `date: text`, or `date big: text` for one he still remembers years on.
+A chapter is `date to date [word]: text` or `date on [word]: text`. `[word]` is who or what it is
+about and must appear in the text; tagged things are rested between mentions. A day is
+`date: text`, or `date big: text` for one he still remembers years on.
 Never write a line that gives away what comes after it.
 
 Born: 1975-03-18
@@ -20,17 +21,17 @@ Born Kringle: 2016-01-20
 
 ### Work
 
-- 2001-07-29 to 2004-12-31: On air at Razor, still new enough to show up early and check the levels twice.
-- 2004-12-31 to 2014-12-31: Settled in at Razor: you know which chair squeaks and where the decent coffee is hidden.
-- 2014-12-31 on: The old guy at Razor, with reading glasses by the board that you deny owning.
+- 2001-07-29 to 2004-12-31: On air at Razor, and still new enough to come in early.
+- 2004-12-31 to 2014-12-31: Settled in at Razor.
+- 2014-12-31 on: One of the old hands at Razor now.
 
 ### Home and wheels
 
-- 2001-07-29 to 2004-06-05: You rent the top half of a duplex on the east side of Green Bay; the stairs are loud.
-- 2004-06-05 to 2006-09-30: You rent a little house with a fenced yard, mostly for the dog's sake.
-- 2006-09-30 on: You own a small house with a garage full of old amps and a snowblower that starts on the third pull.
-- 2001-07-29 to 2011-05-07: You drive an old blue pickup with a tape deck that eats one tape in ten.
-- 2011-05-07 on: You drive a newer used pickup and still reach for the tape deck that isn't there.
+- 2001-07-29 to 2004-06-05 [duplex]: You rent the top half of a duplex on the east side of Green Bay; the stairs are loud.
+- 2004-06-05 to 2006-09-30 [house]: You rent a little house with a fenced yard, mostly for the dog's sake.
+- 2006-09-30 on [house]: You own a small house with a garage full of old amps and a snowblower that starts on the third pull.
+- 2001-07-29 to 2011-05-07 [pickup]: You drive an old blue pickup with a tape deck that eats one tape in ten.
+- 2011-05-07 on [pickup]: You drive a newer used pickup and still reach for the tape deck that isn't there.
 
 ### Family and friends
 
@@ -70,7 +71,7 @@ Born Kringle: 2016-01-20
 
 - 2000-05-20 to 2008-12-31 [Brisket]: Brisket, your dog, a big chocolate lab mix who owns the couch and has no shame.
 - 2008-12-31 to 2013-10-18 [Brisket]: Brisket, your dog, is going gray in the face and takes the stairs one at a time.
-- 2013-10-18 to 2016-04-09: No dog since Brisket. The leash is still on the hook by the door.
+- 2013-10-18 to 2016-04-09 [Brisket]: No dog since Brisket. The leash is still on the hook by the door.
 - 2016-04-09 to 2018-12-31 [Kringle]: Kringle, your dog, a wiry shelter pup Maddie picked, chews anything left on the floor.
 - 2018-12-31 on [Kringle]: Kringle, your dog, a wiry mutt who barks at the snowblower and sleeps on your shoes.
 
@@ -90,6 +91,9 @@ Born Kringle: 2016-01-20
 - 2001-08-18: Brisket ate the foam off your good headphones.
 - 2001-10-13: Dutch's band played to a bar that was mostly there for the pool table.
 - 2001-11-22: Thanksgiving in Shawano. Mom asked if radio pays; you asked for more potatoes.
+- 2001-12-08: Hung one string of lights in the duplex window and called it decorating.
+- 2001-12-15: Dutch borrowed twenty bucks and paid you back in drumsticks.
+- 2001-12-22: Took Brisket Christmas shopping; he shopped mostly in the trash.
 - 2001-12-26: Dad handed you jumper cables, a day late for Christmas, with a look at the truck.
 
 ### 2002
@@ -102,6 +106,10 @@ Born Kringle: 2016-01-20
 - 2002-11-28: Thanksgiving: Kris was on shift, so you saved her a plate and ate half of it on the drive.
 - 2002-11-30: Helped Jen move a couch that did not fit through any door in the world.
 - 2002-12-02: The truck heater quit and you drove home with a blanket over your legs.
+- 2002-12-08: Kris fell asleep on your couch in her scrubs and Brisket stood guard.
+- 2002-12-14: Wrapped a present for Kris that looks wrapped by a raccoon.
+- 2002-12-21: Drove up to help Dad with a plow blade; he let you hold things.
+- 2002-12-28: Kris had the night off and you were both asleep before the movie ended.
 
 ### 2003
 
@@ -110,6 +118,10 @@ Born Kringle: 2016-01-20
 - 2003-11-15: Carried Dutch's drums into a bar and out again, which was your ticket in.
 - 2003-11-27: Thanksgiving, the first time you brought Kris to Mom and Dad's. Dad said eleven words to her, a family record.
 - 2003-12-02: The truck would not start; Kris jumped it in her scrubs and did not say a word, which was worse.
+- 2003-12-07: Kris hid your oldest hoodie and will not say where.
+- 2003-12-13: Helped Jen paint her kitchen and wore most of it home.
+- 2003-12-20: Dutch's band played a holiday party where nobody knew a single song.
+- 2003-12-27: Brisket opened a present under the tree before anybody was up.
 
 ### 2004
 
@@ -122,10 +134,15 @@ Born Kringle: 2016-01-20
 - 2004-12-01: Ate cereal over the sink while Kris was on a run of nights.
 - 2004-12-03: Friday fish fry with Kris; she took your perch and called it a tax.
 - 2004-12-04: Bought Brisket a green and gold bandana for game days.
+- 2004-12-11: Kris made you wash the bandana; Brisket waited by the machine.
+- 2004-12-18: Dutch showed up with half a drum kit and left it in your spare room.
+- 2004-12-24: Burned the cookies Kris left you in charge of.
+- 2004-12-29: Walked Brisket so far that he sat down and refused the steps.
 
 ### 2005 to 2009
 
 - 2005-04-09: Jen talked you into a charity run; you walked most of it and kept the shirt.
+- 2005-06-18: Found where the good coffee is hidden at work and told nobody.
 - 2005-09-17: Stood too close to the speakers with Dutch and heard a ringing all the next morning.
 - 2005-12-25 big: Asked Kris to marry you with the ring box tied to Brisket's collar. He nearly ate it. She said yes.
 - 2006-06-17 big: Married Kris. Dad wore a tie and talked for almost a full minute.
@@ -157,6 +174,7 @@ Born Kringle: 2016-01-20
 
 ### 2015 to 2019
 
+- 2015-03-14: Bought reading glasses and told Kris they were for show.
 - 2015-06-13: Found dog drawings taped all over the fridge in Maddie's hand.
 - 2015-11-07: Raked the whole yard so Maddie could ruin the pile.
 - 2016-04-09 big: Maddie picked a wiry pup at the shelter and named him Kringle. You were not consulted.
@@ -179,6 +197,10 @@ Born Kringle: 2016-01-20
 - 2023-12-01: Friday fish fry, and Maddie came along, which does not happen much.
 - 2023-12-02: Kringle pulled the tree over before it had a single light on it.
 - 2023-12-03: Hung lights on the house while Dad supervised from a lawn chair in his coat.
+- 2023-12-09: Maddie asked for new bass strings and a ride, in that order.
+- 2023-12-16: Kris put you in charge of wrapping and took the job back in ten minutes.
+- 2023-12-23: Owen cleaned out the fridge while explaining your own phone to you.
+- 2023-12-30: Walked Kringle at night so he could bark at every inflatable on the block.
 
 ### 2024 to 2026
 

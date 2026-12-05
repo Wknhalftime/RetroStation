@@ -259,6 +259,20 @@ def _searches(briefs: Mapping[int, Brief]) -> bool:
     return any(brief.kind in variety.NEWS for brief in briefs.values())
 
 
+def _persona_for(persona: Mapping[str, Any], briefs: Mapping[int, Brief]) -> dict[str, Any]:
+    """The persona as sent: their life goes only with a break that may use it.
+
+    A writer tends to use what it is given, so sent every time it would be all over the air.
+    """
+    kinds = {brief.kind for brief in briefs.values()}
+    hidden = set()
+    if not kinds & {"story", "own_life"}:
+        hidden.add("your_life_now")
+    if "own_life" not in kinds:
+        hidden.add("big_days_behind_you")
+    return {key: value for key, value in persona.items() if key not in hidden}
+
+
 def request_text(
     profile: dict[str, Any],
     day: date,
@@ -283,6 +297,7 @@ def request_text(
         else "There is no search this time: state nothing as fact beyond what is written here."
     )
     station = {key: value for key, value in profile.items() if key != "lately"}
+    station["persona"] = _persona_for(profile["persona"], briefs)
     return (
         f"Station: {json.dumps(station)}\n"
         f"The day being replayed: {day:%A %d %B %Y}.\n"

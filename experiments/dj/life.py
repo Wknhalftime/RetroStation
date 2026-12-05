@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Any
 
 LATELY_DAYS = 21
+FRESH_DAYS = 2  # this recent, it is what is on his mind first
 
 _BORN = re.compile(r"Born(?: (?P<name>\w+))?: (?P<on>\d{4}-\d{2}-\d{2})")
 _CHAPTER = re.compile(
@@ -125,9 +126,17 @@ def _how_long_ago(days: int) -> str:
 
 
 def lately(life: Life, day: date) -> list[str]:
-    """What happened in the last few weeks, newest first, each saying how long ago."""
+    """What happened in the last few weeks, each saying how long ago: fresh ones first.
+
+    Every replayed day starts its breaks afresh, so the older ones are turned round by
+    the date; otherwise one of them would be told first for three weeks running.
+    """
     recent = [d for d in reversed(life.days) if 0 < (day - d.on).days <= LATELY_DAYS]
-    return [f"{_how_long_ago((day - d.on).days)}: {d.text}" for d in recent]
+    fresh = [d for d in recent if (day - d.on).days <= FRESH_DAYS]
+    older = recent[len(fresh) :]
+    turn = day.toordinal() % len(older) if older else 0
+    told = [*fresh, *older[turn:], *older[:turn]]
+    return [f"{_how_long_ago((day - d.on).days)}: {d.text}" for d in told]
 
 
 def living(persona: Mapping[str, Any], life: Life, day: date) -> dict[str, Any]:

@@ -22,6 +22,12 @@ NAME_AFTER = 4  # breaks before he says who he is again
 SLOGAN_AFTER = 3
 REST_FOR = 3  # breaks a persona detail, tic or time of day stays out after use
 
+# An own-life break about somebody, when the life by date has nothing recent to hand it.
+STANDING = (
+    "A passing word about this one from your own life: nothing new has happened, so say "
+    "only how it stands, then the song."
+)
+
 _DAY_PART = re.compile(
     r"\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|this)"
     r" (?:morning|afternoon|evening)\b"
@@ -268,10 +274,11 @@ def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> B
     own_life = life if kind.name == "own_life" else None
     rested -= _named(own_life, details)
     promos = sum(said.kind == "promo" for said in history)
+    standing = kind.name == "own_life" and not moment and persona.get("your_life_now")
     return Brief(
         index=slot.index,
         kind=kind.name,
-        what=kind.what,
+        what=STANDING if standing else kind.what,
         max_words=min(kind.words or slot.room_words, slot.room_words),
         show=slot.shows[promos % len(slot.shows)] if kind.name == "promo" else None,
         end_with=profile["full_name"] if full else profile["name"],
