@@ -4,13 +4,15 @@ One file per DJ; a station profile names it in `persona`. The whole file goes to
 every request.
 
 Keep it short: only what can change how a break sounds. A writer tends to use what it is given,
-so spare detail turns up on air.
+so spare detail turns up on air. For the same reason, name no detail outside `loves`,
+`cannot_stand`, `own_life` and `details`.
 
 | field | what it is for |
 |---|---|
-| `talks` | how he sounds; matters most |
+| `being_himself` | how he sees the world and treats people; his faults |
+| `reading` | what he looks for in a song, a bit of news or something heavy |
+| `communicating` | how he sounds and how he says what he thinks |
 | `loves`, `cannot_stand` | the sides he takes, the same every day |
-| `flaw` | one active fault; what makes him a person |
 | `own_life` | one small detail, for rare use |
 | `never` | lines he does not cross |
 | `details` | words for persona details; the program rests each for a few breaks after use |

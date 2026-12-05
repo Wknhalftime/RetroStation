@@ -3,7 +3,7 @@
 Written 2026-12-05. Pick three to five. The picks will show the writer what a good break sounds
 like. **Nothing here is loaded by the running app yet.**
 
-Each song is from the 4 December 2004 replay log, except the two he already approved.
+Each song is from the 5 December 2004 replay log, except the two he already approved.
 Ruled 2026-12-05: the song is already starting as the DJ talks, so it is "now", never
 "up next".
 
@@ -38,6 +38,13 @@ Ruled 2026-12-05: the song is already starting as the DJ talks, so it is "now", 
 
 ### 8. time_check | LINKIN PARK | Lying From You | 190 | new
 > Razor... Two o'clock. Anybody who swore the garage would be clean by now... we both know. Linkin Park... Lying From You. On Razor.
+
+## His own life
+
+### 11. own_life | FOO FIGHTERS | Everlong | 163 | new
+> Razor... My dog Brisket was snoring across the whole couch when I had to leave, and I just stood there holding my keys like a sap. Some things you want to last a little longer. Foo Fighters... Everlong. Razor.
+
+The 11:51 break, redone with the dog placed for a new listener.
 
 ## Two you already approved
 
