@@ -113,3 +113,10 @@ def test_a_search_is_allowed_only_for_a_story(monkeypatch: pytest.MonkeyPatch) -
     assert asked[0][1] is True
     assert [tool["name"] for tool in writer.tools_for(False)] == ["submit_breaks"]
     assert [tool["name"] for tool in writer.tools_for(True)] == ["web_search", "submit_breaks"]
+
+
+def test_calling_the_song_next_is_sent_back(monkeypatch: pytest.MonkeyPatch) -> None:
+    later = "Razor. Sevendust next, Enemy, on Razor."
+    (kept, _), asked = run(monkeypatch, [a_break(0, later)], [a_break(0)])
+    assert kept[0].line == GOOD
+    assert "already playing" in asked[1][0]

@@ -356,7 +356,11 @@ def write_checked(
             found = problems(item, songs, briefs, station, used)
             if item.song_index in kept:
                 found.append("already has a break")
-            misses = [] if found else variety.off_brief(item.line, briefs[item.song_index])
+            misses = []
+            if not found:
+                song = songs[item.song_index]
+                names = (song.artist, _spoken_title(song.title))
+                misses = variety.off_brief(item.line, briefs[item.song_index], names)
             print(f"song {item.song_index}: {item.line}\n  {'; '.join(found + misses) or 'passes'}")
             if misses and attempt == 0:
                 off_brief[item.song_index] = item

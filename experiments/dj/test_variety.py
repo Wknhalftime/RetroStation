@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import pytest
 from variety import Said, Slot, heard, off_brief, pick_songs, plan
 
 PROFILE = {
@@ -149,3 +150,27 @@ def test_a_line_much_longer_than_the_brief_is_off_it() -> None:
     brief = plan([slot(0, 90)], [Said(kind="story", full_name_at_end=True)], PROFILE)[0]
     assert off_brief("um " * 33 + "Razor.", brief) == []
     assert off_brief("um " * 40 + "Razor.", brief)
+
+
+ZERO = ("SMASHING PUMPKINS", "Zero")
+
+
+@pytest.mark.parametrize(
+    "middle",
+    [
+        "Smashing Pumpkins next... Zero.",
+        "Up next, Smashing Pumpkins, Zero.",
+        "Next up is the Smashing Pumpkins, Zero.",
+        "Coming up, Smashing Pumpkins, Zero.",
+        "Here is Smashing Pumpkins... Zero, up next.",
+    ],
+)
+def test_the_song_being_talked_over_is_never_next(middle: str) -> None:
+    brief = plan([slot(0)], [Said(full_name_at_end=True)], PROFILE)[0]
+    assert off_brief(f"Razor... {middle} On Razor.", brief, ZERO)
+
+
+def test_next_may_still_be_about_something_else() -> None:
+    brief = plan([slot(0)], [Said(full_name_at_end=True)], PROFILE)[0]
+    line = "Razor... All Request is up next. Now, Smashing Pumpkins, Zero. On Razor."
+    assert off_brief(line, brief, ZERO) == []

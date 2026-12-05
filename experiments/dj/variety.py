@@ -176,15 +176,31 @@ def plan(
     return briefs
 
 
-def off_brief(line: str, brief: Brief) -> list[str]:
-    """Where a line misses what code can judge exactly: its ending and its length."""
+def off_brief(line: str, brief: Brief, names: Sequence[str] = ()) -> list[str]:
+    """Where a line misses what code can judge exactly: its ending, length and "next".
+
+    ``names`` are the artist and title of the song being talked over.
+    """
     text = plain(line)
     found = []
+    if _said_as_later(text, names):
+        found.append("calls this song next: it is already playing, so it is now")
     if not text.endswith(plain(brief.end_with)):
         found.append(f"does not end with {brief.end_with!r}")
     if (count := len(text.split())) > brief.max_words + SLACK:
         found.append(f"longer than the brief: {count} words for {brief.max_words}")
     return found
+
+
+def _said_as_later(text: str, names: Sequence[str]) -> bool:
+    """Whether plain ``text`` speaks of one of ``names`` as still to come."""
+    for name in names:
+        said = f"(?:the )?{re.escape(plain(name).removeprefix('the '))}"
+        before = rf"\b(?:next up|next|coming up)(?: is| its| heres)? {said}\b"
+        after = rf"\b{said}(?: is| its)?(?: coming up| up)? next\b|\b{said} coming up\b"
+        if re.search(f"{before}|{after}", text):
+            return True
+    return False
 
 
 def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> Brief:
