@@ -73,6 +73,9 @@ class Settings(BaseSettings):
     # EXPERIMENTAL DJ (branch experiment/dj): talk the voice tracks found in
     # <stream_work_dir>/dj over song intros. Off by default.
     dj_voice_tracks: bool = False
+    # EXPERIMENTAL: also write and voice breaks as stations are tuned in (DJ_PREP). Needs
+    # dj_voice_tracks, and spends on the Claude and ElevenLabs keys. Off by default.
+    dj_prep: bool = False
 
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
 

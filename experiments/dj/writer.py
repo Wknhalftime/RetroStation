@@ -275,15 +275,29 @@ def main() -> None:
     if all(song.event_id in saved for song in songs):
         print("already prepared; nothing sent")
         return
+    if "--dry-run" in sys.argv:
+        print(request_text(profile, day, songs, list(saved.values())))
+        return
+    prepare(profile, station_id, day, songs, saved)
+
+
+def prepare(
+    profile: dict[str, Any],
+    station_id: str,
+    day: date,
+    songs: list[Upcoming],
+    saved: Mapping[str, SavedBreak],
+) -> None:
+    """Write at most one break for ``songs`` and save every one of them as prepared."""
     system = (HERE / "rulebook.md").read_text("utf-8")
     text = request_text(profile, day, songs, list(saved.values()))
-    if "--dry-run" in sys.argv:
-        print(text)
-        return
     by_index = {song.index: song for song in songs}
     used = {bit for b in saved.values() for bit in b.invented}
     try:
-        kept_break, settled = write_checked(system, text, by_index, profile["name"], used)
+        if all(song.window_s is None for song in songs):
+            kept_break, settled = None, True  # nothing to talk over: ask nobody
+        else:
+            kept_break, settled = write_checked(system, text, by_index, profile["name"], used)
     except ValidationError as bad:
         raise SystemExit(f"the writer's answer did not fit the form: {bad}") from bad
     if not settled:

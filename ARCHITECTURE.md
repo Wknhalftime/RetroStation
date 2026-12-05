@@ -151,6 +151,11 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
 - A song with a voice track that ends before its vocals is sent with a `dj_voice` annotation.
   A liner due right before it does not play; the count runs on, so it plays at the next gap.
   Never on a landing.
+- With `DJ_PREP=true` as well (it spends on outside keys), each newly assigned song hands the
+  songs from the second one after it to `StreamPorts.show_prep`, off the loop and without
+  waiting. `SubprocessShowPrep` (`services/streaming/dj_prep.py`) runs
+  `experiments/dj/prep_now.py`, one at a time; it is not a Huey job and uses no status
+  columns. Its saved prep is `experiments/dj/out/prep.db`; its log `stream_work_dir/dj/prep.log`.
 - `session.liq` resolves the voice in the fetch worker, pushes it on its own `voice` queue 1.5 s
   before the outgoing song hands over (or at the song's start), and ducks the music under it.
 

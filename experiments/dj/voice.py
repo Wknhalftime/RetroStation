@@ -15,7 +15,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
-from collections.abc import Callable
+from collections.abc import Callable, Mapping
 from dataclasses import replace
 from datetime import date
 from pathlib import Path
@@ -60,14 +60,17 @@ def place(
     assert item.line is not None and item.vocals_at_s is not None
     folder.mkdir(parents=True, exist_ok=True)
     wav = folder / f"{item.event_id}.wav"
-    trimmed_voice(say(item.line), wav)
-    spare_s = (item.vocals_at_s - cue_in_s) - (duration(wav) - LEAD_S)
-    print(f"voice {duration(wav):.1f}s, {spare_s:.1f}s to spare before the singing")
+    # The player takes a track as soon as the .wav is there, so it arrives last and whole.
+    draft = folder / f"{item.event_id}.draft.wav"
+    trimmed_voice(say(item.line), draft)
+    spare_s = (item.vocals_at_s - cue_in_s) - (duration(draft) - LEAD_S)
+    print(f"voice {duration(draft):.1f}s, {spare_s:.1f}s to spare before the singing")
     if spare_s < CLEAR_S:
-        wav.unlink()
+        draft.unlink()
         return None
     about = json.dumps({"vocals_at_s": item.vocals_at_s})
     wav.with_suffix(".json").write_text(about, "utf-8")
+    os.replace(draft, wav)
     return str(wav)
 
 
@@ -78,10 +81,15 @@ def main() -> None:
     day = date.fromisoformat(re.search(r"\d{4}-\d{2}-\d{2}", day_file.name)[0])  # type: ignore[index]
     station_id = rows[0]["station_id"]
     cue_in = {r["event_id"]: r["cues"][0] / 1000 for r in rows if r["cues"]}
-    for item in day_breaks(STORE, station_id, day.isoformat()).values():
-        if item.line is None:
+    voice_day(station_id, day.isoformat(), cue_in, root)
+
+
+def voice_day(station_id: str, day: str, cue_in: Mapping[str, float], root: Path) -> None:
+    """Voice what is saved for the plays in ``cue_in`` (event id to seconds)."""
+    for item in day_breaks(STORE, station_id, day).values():
+        if item.line is None or item.event_id not in cue_in:
             continue
-        if item.voice_file and Path(item.voice_file).is_file():
+        if (root / station_id / f"{item.event_id}.wav").is_file():
             print(f"{item.event_id}: already voiced")
             continue
         placed = place(item, cue_in[item.event_id], root / station_id, speak)

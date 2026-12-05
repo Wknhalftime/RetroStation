@@ -91,6 +91,7 @@ from backend.services.streaming.cue_reread import (
     CueRereads,
     Unread,
 )
+from backend.services.streaming.dj_prep import ShowPrep
 from backend.services.streaming.errors import (
     InvalidStreamSettingError,
     SessionTokenError,
@@ -153,6 +154,8 @@ _SUBSCRIPTIONS_PER_SLOT = 2
 """Now-playing subscriptions allowed per listener slot, app-wide (D78b with D42)."""
 _PLACEMENT_WAIT_S = 5.0
 """How long seq 0 waits for placement: below Liquidsoap's 10 s ``http.get`` timeout."""
+PREP_AHEAD = 8
+"""EXPERIMENTAL: how many songs ahead the DJ's prep is shown."""
 _LINER_READ_FAILURES = (StreamReadError, InvalidLinerValueError, InvalidStreamValueError)
 """What a failed liner read may raise and still play the song (D88; review M2: a stored row
 the domain rejects)."""
@@ -194,6 +197,8 @@ class StreamPorts:
     cue_reports: NoCueReports = field(default_factory=IgnoredReports)
     voice_tracks: VoiceTracks | None = None
     """EXPERIMENTAL DJ: ``None`` (the default) talks over nothing."""
+    show_prep: ShowPrep | None = None
+    """EXPERIMENTAL DJ: told the songs coming up; ``None`` (the default) prepares none."""
     """Where a song sent without cues is reported (D79); ``IgnoredReports`` in the D2 rigs."""
     shuffle: Shuffle = random.shuffle
     """Shuffles a session's liner ids in place (plan note 11); tests inject a fixed order."""
@@ -443,6 +448,26 @@ def _following(load_day: DayLoader, after: ItemRef, timing: StreamTiming) -> Ass
     return Assigned(ref, _item_at(load_day, ref), 0)
 
 
+def _tell_prep(
+    prep: ShowPrep, station_id: UUID, load_day: DayLoader, after: ItemRef, timing: StreamTiming
+) -> None:
+    """The songs from the second one after ``after`` (the next may already be on its way to
+    the engine), handed to the DJ's prep."""
+    songs: list[ScheduleItem] = []
+    ref = after
+    try:
+        for _ in range(PREP_AHEAD + 1):
+            following = _following(load_day, ref, timing)
+            ref = following.ref
+            songs.append(following.item)
+    except EndOfScheduleError:
+        pass  # the schedule ends here; prepare what there is
+    except StreamReadError as failed:
+        logger.warning("dj_prep_read_failed", error=str(failed))
+        return
+    prep.coming(station_id, songs[1:])
+
+
 # ---- pure helpers ---------------------------------------------------------------------------
 
 
@@ -580,6 +605,7 @@ class StreamService:
         self._config = config
         self._elapsed = _elapsed_clock(ports)
         self._sessions: dict[str, StreamSession] = {}
+        self._look_aheads: set[asyncio.Task[None]] = set()
         self._feed = ListenerFeed(self._elapsed, ports.sleep)
         self._no_cues = NoCueMemory(config.no_cue_memory)
         reread_repos = ports.repos if ports.cue_reread_repos is None else ports.cue_reread_repos
@@ -1080,7 +1106,21 @@ class StreamService:
         session.assigned[call.seq] = assigned
         if isinstance(assigned, Assigned):
             self._notice(call, assigned)
+            self._look_ahead(session, assigned)
         return payload
+
+    def _look_ahead(self, session: StreamSession, song: Assigned) -> None:
+        """EXPERIMENTAL: tell the DJ what follows ``song``, without making the item wait."""
+        prep, station_id = self._ports.show_prep, session.station_id
+        if prep is None or station_id is None:
+            return
+        task = asyncio.create_task(
+            asyncio.to_thread(
+                _tell_prep, prep, station_id, session.load_day, song.ref, self._config.timing
+            )
+        )
+        self._look_aheads.add(task)
+        task.add_done_callback(self._look_aheads.discard)
 
     def _notice(self, call: ItemCall, assigned: Assigned) -> None:
         """Log an item sent without its cues: none stored (D78, reported to the cue owner,

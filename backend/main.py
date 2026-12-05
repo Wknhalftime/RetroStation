@@ -59,6 +59,7 @@ from backend.routers import listen, radio, radio_pages, stream_internal
 from backend.routers.v1 import router as v1_router
 from backend.services.streaming.bookmarks import BookmarkStore
 from backend.services.streaming.cue_reports import CueReporter, NoCueReports
+from backend.services.streaming.dj_prep import ShowPrep, SubprocessShowPrep
 from backend.services.streaming.liners import liner_folder
 from backend.services.streaming.resource_meter import (
     MeterPorts,
@@ -208,6 +209,16 @@ def _cue_reread_repos(database_url: str) -> ReposFactory:
     )
 
 
+def _show_prep(settings: Settings) -> ShowPrep | None:
+    """EXPERIMENTAL DJ: the prep run at tune-in, only when both switches are on."""
+    if not (settings.dj_prep and settings.dj_voice_tracks):
+        return None
+    repo = Path(__file__).resolve().parents[1]
+    program = str(repo / "experiments" / "dj" / "prep_now.py")
+    command = ["uv", "run", "--no-sync", "--with", "anthropic", "python", program]
+    return SubprocessShowPrep(command, settings.stream_work_dir / "dj", repo)
+
+
 def build_stream_ports(settings: Settings, start_engine: EngineStarter) -> StreamPorts:
     """What the stream service is wired to: PostgreSQL, the engine start, two clocks and the
     no-cue cue reports port.
@@ -228,6 +239,7 @@ def build_stream_ports(settings: Settings, start_engine: EngineStarter) -> Strea
         voice_tracks=(
             FolderVoiceTracks(settings.stream_work_dir / "dj") if settings.dj_voice_tracks else None
         ),
+        show_prep=_show_prep(settings),
     )
 
 
