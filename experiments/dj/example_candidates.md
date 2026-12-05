@@ -67,3 +67,5 @@ had to sign off.
 - `writer.problems` wants the artist as the log spells it, so "3 Doors Down" passes and
   "Three Doors Down" is sent back, although the rulebook asks for numbers spelled out.
 - Whether examples help is unproven until a paid stretch, which needs Lance's OK.
+- An example naming a dog or a person belongs to certain years (`personas/jason_mills_life.md`):
+  Brisket is not alive for a break written for 2023. Take the name out, or pick another.

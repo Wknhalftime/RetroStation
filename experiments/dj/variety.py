@@ -82,6 +82,7 @@ class Slot:
     before: tuple[str, str] | None = None  # artist and title heard just before it
     notes: tuple[str, ...] = ()  # what the station log says about it
     shows: tuple[str, ...] = ()  # the station's shows due soon, as said on air
+    moments: tuple[str, ...] = ()  # what happened in the DJ's life lately, newest first
 
 
 @dataclass(frozen=True)
@@ -192,7 +193,7 @@ def plan(
                 full_name_at_end=brief.end_with == profile["full_name"],
                 gave_name=brief.say_name,
                 gave_slogan=brief.say_slogan,
-                used=frozenset({brief.own_life} if brief.own_life else ()),
+                used=_named(brief.own_life, profile["persona"].get("details", [])),
             )
         )
     return briefs
@@ -245,9 +246,13 @@ def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> B
     persona = profile["persona"]
     details = list(persona.get("details", []))
     # Only what is part of his own life can be a moment from it; a team he follows is not.
-    mine = [d for d in details if d.lower() in persona.get("own_life", "").lower()]
+    own = " ".join([persona.get("own_life", ""), *persona.get("your_life_now", [])]).lower()
+    mine = [d for d in details if d.lower() in own]
     recent = frozenset[str]().union(*(said.used for said in history[-REST_FOR:]))
-    life = _own_life(mine, recent, history)
+    # Something that just happened comes first, a new one each time; then somebody in his life.
+    told = sum(said.kind == "own_life" for said in history)
+    moment = slot.moments[told] if told < len(slot.moments) else None
+    life = moment or _own_life(mine, recent, history)
     kind = _kind(slot, history, life)
     full = not any(said.full_name_at_end for said in history[-FULL_AFTER:])
     say_name = not any(said.gave_name for said in history[-NAME_AFTER:])
@@ -261,7 +266,7 @@ def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> B
     if kind.name != "story":
         rested.update(details)
     own_life = life if kind.name == "own_life" else None
-    rested.discard(own_life or "")
+    rested -= _named(own_life, details)
     promos = sum(said.kind == "promo" for said in history)
     return Brief(
         index=slot.index,
@@ -278,6 +283,11 @@ def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> B
         leave_out=tuple(sorted(rested)),
         never_says=tuple(persona.get("never_says", [])),
     )
+
+
+def _named(text: str | None, details: Sequence[str]) -> frozenset[str]:
+    """The details spoken of in ``text``."""
+    return frozenset(d for d in details if text and re.search(rf"\b{re.escape(d)}\b", text))
 
 
 def _own_life(

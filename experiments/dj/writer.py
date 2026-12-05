@@ -4,7 +4,8 @@ Usage:
   uv run --with anthropic python experiments/dj/writer.py DAY_JSON FIRST_INDEX [--dry-run]
 DAY_JSON comes from pull.py. The standing instructions are rulebook.md and the station's
 profile is station_<CALL>.json. The program picks which songs get a break and what kind
-(variety.py) and looks up what the station's log says about them (log_facts.py). The key is
+(variety.py) and looks up what the station's log says about them (log_facts.py). A DJ with a
+personas/<name>_life.md is given only what had happened by that day (life.py). The key is
 read from RETRODJ_ANTHROPIC_API_KEY (environment or Windows user variable) and from nowhere
 else. --dry-run prints the request and sends nothing.
 """
@@ -24,6 +25,7 @@ from pathlib import Path
 from typing import Any
 
 import variety
+from life import lately, living, read_life
 from log_facts import notes_for, shows_for
 from prep_store import SavedBreak, day_breaks, save
 from pydantic import BaseModel, ValidationError
@@ -72,11 +74,21 @@ class Upcoming:
     """Artist and title heard just before it, when known."""
 
 
-def load_profile(path: Path) -> dict[str, Any]:
-    """A station profile, with its DJ's personality filled in from personas/."""
+def load_profile(path: Path, day: date) -> dict[str, Any]:
+    """A station profile, with its DJ from personas/ as ``day`` finds them.
+
+    ``lately`` (what just happened in their life) is for the program to hand out one at a
+    time; the request leaves it out of what the writer reads.
+    """
     profile: dict[str, Any] = json.loads(path.read_text("utf-8"))
-    persona = HERE / "personas" / f"{profile['persona']}.json"
-    profile["persona"] = json.loads(persona.read_text("utf-8"))
+    name = profile["persona"]
+    persona = json.loads((HERE / "personas" / f"{name}.json").read_text("utf-8"))
+    life_file = HERE / "personas" / f"{name}_life.md"
+    if life_file.exists():
+        life = read_life(life_file)
+        persona = living(persona, life, day)
+        profile["lately"] = lately(life, day)
+    profile["persona"] = persona
     return profile
 
 
@@ -235,6 +247,7 @@ def brief_songs(
             slot,
             notes=notes.get(by_index[slot.index].event_id, ()),
             shows=shows.get(by_index[slot.index].event_id, ()),
+            moments=tuple(profile.get("lately", ())),
         )
         for slot in picked
     ]
@@ -269,8 +282,9 @@ def request_text(
         if _searches(briefs)
         else "There is no search this time: state nothing as fact beyond what is written here."
     )
+    station = {key: value for key, value in profile.items() if key != "lately"}
     return (
-        f"Station: {json.dumps(profile)}\n"
+        f"Station: {json.dumps(station)}\n"
         f"The day being replayed: {day:%A %d %B %Y}.\n"
         "Already said today, newest last. Say it differently from these (opening on the "
         "station name and ending as the brief says are meant to repeat): "
@@ -400,7 +414,7 @@ def main() -> None:
     day_file, first = Path(args[0]), int(args[1])
     rows = with_before(json.loads(day_file.read_text("utf-8")))
     day = date.fromisoformat(re.search(r"\d{4}-\d{2}-\d{2}", day_file.name)[0])  # type: ignore[index]
-    profile = load_profile(HERE / "station_WZOR.json")
+    profile = load_profile(HERE / "station_WZOR.json", day)
     station_id = rows[0]["station_id"]
     saved = day_breaks(STORE, station_id, day.isoformat())
     songs = upcoming(rows, first)

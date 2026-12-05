@@ -6,6 +6,7 @@ import io
 import json
 import re
 import urllib.request
+from datetime import date
 from typing import Any
 
 import pytest
@@ -149,7 +150,7 @@ def test_when_two_timings_disagree_the_earlier_one_is_trusted(
 
 
 def test_jason_is_never_asked_for_a_word_he_never_says() -> None:
-    profile = writer.load_profile(writer.HERE / "station_WZOR.json")
+    profile = writer.load_profile(writer.HERE / "station_WZOR.json", date(2004, 12, 5))
     never = plan([Slot(0, 60)], [], profile)[0].never_says
     rulebook = (writer.HERE / "rulebook.md").read_text("utf-8")
     asked_of_him = plain(" ".join([rulebook, *(kind.what for kind in KINDS)]))

@@ -21,10 +21,10 @@ import writer
 from prep_store import SavedBreak, day_breaks
 
 
-def profile_for(station_id: str) -> dict[str, Any] | None:
+def profile_for(station_id: str, day: date) -> dict[str, Any] | None:
     for path in sorted(writer.HERE.glob("station_*.json")):
         if json.loads(path.read_text("utf-8")).get("station_id") == station_id:
-            return writer.load_profile(path)
+            return writer.load_profile(path, day)
     return None
 
 
@@ -54,10 +54,12 @@ def stretch(
 def main() -> None:
     request = json.loads(Path(sys.argv[1]).read_text("utf-8"))
     station_id, songs = request["station_id"], request["songs"]
-    profile = profile_for(station_id)
-    if profile is None or not songs:
+    if not songs:
         return
     day = date.fromisoformat(songs[0]["logged_at"][:10])
+    profile = profile_for(station_id, day)
+    if profile is None:
+        return
     saved = day_breaks(writer.STORE, station_id, day.isoformat())
     rows, quiet = stretch(songs, saved)
     if rows:
