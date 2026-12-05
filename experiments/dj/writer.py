@@ -29,7 +29,8 @@ STORE = HERE / "out" / "prep.db"
 KEY_NAME = "RETRODJ_ANTHROPIC_API_KEY"
 MODEL = "claude-opus-5-5"
 LOOK_AHEAD = 4
-QUIET_AFTER_A_BREAK = 2
+QUIET_AFTER_A_BREAK = 1
+BREAKS_PER_STRETCH = 2
 WORDS_PER_SECOND = 2.3  # measured: a break with pauses ran 2.4
 LEAD_S = 1.5
 CLEAR_S = 0.3
@@ -188,9 +189,10 @@ def request_text(
         f"The day being replayed: {day:%A %d %B %Y}. Search for what was news on or before it.\n"
         f"Said earlier this day: {json.dumps(said)}\n"
         f"Coming up: {json.dumps(coming)}\n"
-        "A song with no max_words cannot be talked before. Write at most one break for these "
-        f"songs (none if there is nothing good), leaving {QUIET_AFTER_A_BREAK} songs quiet "
-        "after the last one. Then call submit_breaks."
+        "A song with no max_words cannot be talked before. Write up to "
+        f"{BREAKS_PER_STRETCH} breaks for these songs, leaving at least "
+        f"{QUIET_AFTER_A_BREAK} song quiet between them: at most one story, the rest short "
+        "fill-ins. Then call submit_breaks once with all of them."
     )
 
 
@@ -248,27 +250,39 @@ def write_checked(
     songs: Mapping[int, Upcoming],
     station: str,
     used: set[str],
-) -> tuple[Break | None, bool]:
-    """The break to keep, and whether the answer settles these songs (kept, or chose quiet).
+) -> tuple[dict[int, Break], bool]:
+    """The breaks to keep by song index, and whether the answer settles these songs.
 
-    A rejected break goes back to the writer once, with the reasons.
+    Rejected breaks go back to the writer once, with the reasons. After that what passed is
+    kept; nothing is settled only when breaks were written and none passed.
     """
     asked = text
+    kept: dict[int, Break] = {}
     for _ in range(2):
-        written = ask(system, asked).breaks[:1]
+        written = ask(system, asked).breaks
         if not written:
-            return None, True
-        item = written[0]
-        found = problems(item, songs, station, used)
-        print(f"song {item.song_index}: {item.line}\n  {'; '.join(found) or 'passes'}")
-        if not found:
-            return item, True
+            return kept, True
+        rejected = []
+        for item in written:
+            found = problems(item, songs, station, used)
+            if any(abs(item.song_index - other) <= QUIET_AFTER_A_BREAK for other in kept):
+                found.append("too close to another break")
+            if len(kept) >= BREAKS_PER_STRETCH:
+                found.append("one break too many")
+            print(f"song {item.song_index}: {item.line}\n  {'; '.join(found) or 'passes'}")
+            if found:
+                rejected.append(f"({'; '.join(found)}) {item.model_dump_json()}")
+            else:
+                kept[item.song_index] = item
+        if not rejected:
+            return kept, True
         asked = (
-            f"{text}\n\nYour last try was rejected ({'; '.join(found)}): "
-            f"{item.model_dump_json()}\nFix that and call submit_breaks. Its sources are "
-            "already checked, so search again only for something new."
+            f"{text}\n\nThese are already accepted, do not send them again: "
+            f"{[item.model_dump_json() for item in kept.values()]}\nThese were rejected: "
+            f"{rejected}\nFix them and call submit_breaks. Their sources are already checked, "
+            "so search again only for something new."
         )
-    return None, False
+    return kept, bool(kept)
 
 
 def main() -> None:
@@ -296,21 +310,21 @@ def prepare(
     songs: list[Upcoming],
     saved: Mapping[str, SavedBreak],
 ) -> None:
-    """Write at most one break for ``songs`` and save every one of them as prepared."""
+    """Write the breaks for ``songs`` and save every one of them as prepared."""
     system = (HERE / "rulebook.md").read_text("utf-8")
     text = request_text(profile, day, songs, list(saved.values()))
     by_index = {song.index: song for song in songs}
     used = {bit for b in saved.values() for bit in b.invented}
     try:
         if all(song.window_s is None for song in songs):
-            kept_break, settled = None, True  # nothing to talk over: ask nobody
+            breaks, settled = {}, True  # nothing to talk over: ask nobody
         else:
-            kept_break, settled = write_checked(system, text, by_index, profile["name"], used)
+            breaks, settled = write_checked(system, text, by_index, profile["name"], used)
     except ValidationError as bad:
         raise SystemExit(f"the writer's answer did not fit the form: {bad}") from bad
     if not settled:
         return  # nothing saved, so the next run tries again
-    accepted = {by_index[kept_break.song_index].event_id: kept_break} if kept_break else {}
+    accepted = {by_index[index].event_id: item for index, item in breaks.items()}
     for song in songs:
         if song.event_id in saved:
             continue

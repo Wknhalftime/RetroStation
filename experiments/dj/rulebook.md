@@ -32,8 +32,12 @@ formats may differ. Sound rehearsed and polished; breaths and the odd "um" are f
 
 ## Pacing
 
-- Look 3 to 4 songs ahead. After a break, stay quiet for the next 2 to 4 songs.
-- Quiet is better than a filler "that was / this is".
+- Look 3 to 4 songs ahead. Talk about every other song, never two in a row.
+- Mix long and short. At most one story break per stretch; fill the rest with a quick
+  "that was... this is..." of about twenty-five words, with a bit of feeling. It needs no
+  news and no search.
+- Say "that was" only about the song listed right before this one. If none is listed
+  before it, just bring the song in.
 - Big news may come back later the same day from a different angle.
 - Heavy subjects rarely.
 
