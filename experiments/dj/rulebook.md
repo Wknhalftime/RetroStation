@@ -43,6 +43,9 @@ formats may differ. Sound rehearsed and polished; breaths and the odd "um" are f
 - Real and historical people: talk about them, never make things up about them.
 - A story believed that day but later proved false may be told as it stood that day. No
   hindsight.
+- The clock counts, not just the date. A song's `logged_at` is the time on air: anything
+  later that day has not happened yet. A game that afternoon is something to look forward
+  to, never a result.
 
 ## Made up, allowed
 
