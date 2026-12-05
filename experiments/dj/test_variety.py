@@ -157,7 +157,76 @@ def test_what_a_line_used_is_read_back() -> None:
         gave_name=True,
         gave_slogan=True,
         used=frozenset({"Brisket", "man", "sunday morning"}),
+        delivery="[relaxed]",
+        start="the",
     )
+
+
+def deliveries_over(count: int, **extra: object) -> list[tuple[str, str]]:
+    """The kind and delivery tag of ``count`` breaks, one request at a time."""
+    history: list[Said] = []
+    chosen = []
+    for _ in range(count):
+        brief = plan([slot(0, **extra)], history, PROFILE)[0]
+        assert brief.delivery
+        chosen.append((brief.kind, brief.delivery.tag))
+        history.append(Said(kind=brief.kind, delivery=brief.delivery.tag))
+    return chosen
+
+
+def test_no_two_breaks_in_a_row_are_hit_the_same_way() -> None:
+    tags = [tag for _, tag in deliveries_over(24, before=BEFORE)]
+    assert tags[0] == "[relaxed, conversational]"
+    assert all(a != b for a, b in zip(tags, tags[1:], strict=False))
+    assert {"[excited]", "[warm]", "[amused]"} <= set(tags)
+
+
+def test_excitement_is_rare_and_never_for_a_story() -> None:
+    chosen = deliveries_over(40, before=BEFORE)
+    loud = [kind for kind, tag in chosen if tag == "[excited]"]
+    assert 0 < len(loud) <= 12
+    assert "story" not in loud
+
+
+def test_the_writer_is_told_how_to_hit_the_top_of_the_break() -> None:
+    brief = plan([slot(0)], [], PROFILE)[0]
+    assert brief.delivery
+    assert brief.as_request()["delivery"] == {
+        "tag": brief.delivery.tag,
+        "how": brief.delivery.how,
+    }
+
+
+def test_two_breaks_asked_for_together_are_hit_differently() -> None:
+    first, second = plan([slot(0), slot(2)], [], PROFILE).values()
+    assert first.delivery != second.delivery
+
+
+@pytest.mark.parametrize(
+    ("line", "start"),
+    [
+        ("[excited] Razor! Here's Jet.", "heres"),
+        ("Razor... [warm] you awake? Here's Jet.", "you"),
+        ("Razor.", None),
+    ],
+)
+def test_the_first_word_after_the_station_name_is_remembered(line: str, start: str | None) -> None:
+    assert heard(line, "bring_in", PROFILE).start == start
+
+
+def test_a_break_may_not_start_like_one_of_the_last_two() -> None:
+    history = [Said(start="man"), Said(start="heres"), Said(start="you", full_name_at_end=True)]
+    brief = plan([slot(0)], history, PROFILE)[0]
+    assert brief.as_request()["do_not_start_with"] == ["heres", "you"]
+    assert off_brief("Razor... here's Jet. On Razor.", brief)
+    assert off_brief("Razor... man, it's cold. Jet. On Razor.", brief) == []
+
+
+def test_leading_with_the_song_itself_is_not_a_rut() -> None:
+    brief = plan([slot(0)], [Said(start="sevendust", full_name_at_end=True)], PROFILE)[0]
+    line = "Razor... Sevendust, Enemy. On Razor."
+    assert off_brief(line, brief, ("SEVENDUST", "Enemy")) == []
+    assert off_brief(line, brief, ("JET", "Cold Hard Bitch"))
 
 
 def test_a_line_must_end_the_way_the_brief_says() -> None:

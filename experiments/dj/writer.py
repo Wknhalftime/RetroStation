@@ -301,8 +301,8 @@ def request_text(
     return (
         f"Station: {json.dumps(station)}\n"
         f"The day being replayed: {day:%A %d %B %Y}.\n"
-        "Already said today, newest last. Say it differently from these (opening on the "
-        "station name and ending as the brief says are meant to repeat): "
+        "Already said today, newest last. Say it differently from these, the start included "
+        "(only the station name itself and the ending the brief gives are meant to repeat): "
         f"{json.dumps([b.line for b in said[-SAID_LINES:]])}\n"
         "Made up already, never use again: "
         f"{json.dumps(sorted({bit for b in said for bit in b.invented}))}\n"

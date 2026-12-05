@@ -21,11 +21,13 @@ FULL_AFTER = 2  # breaks ending on the bare station name before the frequency co
 NAME_AFTER = 4  # breaks before he says who he is again
 SLOGAN_AFTER = 3
 REST_FOR = 3  # breaks a persona detail, tic or time of day stays out after use
+START_REST = 2  # breaks before the same word may follow the station name again
 
 # An own-life break about somebody, when the life by date has nothing recent to hand it.
 STANDING = (
-    "A passing word about this one from your own life: nothing new has happened, so say "
-    "only how it stands, then the song."
+    "As for this one, nothing new has happened. If how things stand is a real way into the "
+    "listener's day or this song, use it that way; if not, leave your life out and just bring "
+    "the song in."
 )
 
 _DAY_PART = re.compile(
@@ -34,6 +36,23 @@ _DAY_PART = re.compile(
 )
 # A full stop, "?" or "!" ends a sentence; "..." is only a pause.
 _SENTENCE_END = re.compile(r"(?<!\.)[.!?](?=\s|$)")
+
+
+@dataclass(frozen=True)
+class Delivery:
+    """How the top of a break is hit: the voice's delivery tag and what he means by it."""
+
+    tag: str
+    how: str
+
+
+DELIVERIES = (
+    Delivery("[relaxed, conversational]", "Easy and unhurried, your usual."),
+    Delivery("[amused]", "A grin in it, as if something just struck you funny."),
+    Delivery("[warm]", "Close and friendly, to the one person listening."),
+    Delivery("[excited]", "Hit the station name hard, like the song got you out of your chair."),
+)
+NEVER_LOUD = ("story",)  # the news it finds may be heavy
 
 
 @dataclass(frozen=True)
@@ -74,7 +93,13 @@ KINDS = (
     ),
     Kind("bring_in", "Just bring the song in with one feeling. No back-sell, no news.", 30, 15),
     Kind("listener", "A made-up caller from a nearby town, with some wit, then the song.", 55, 40),
-    Kind("own_life", "One small moment from your own life, tied to the song.", 45, 25),
+    Kind(
+        "own_life",
+        "Something from your own life, only as a way to get at the listener's day or this song: "
+        "that is the point, so say the connection. Then the song.",
+        45,
+        25,
+    ),
     Kind("time_check", "The time, loosely, how this part of the day feels, then the song.", 30, 15),
 )
 
@@ -100,6 +125,8 @@ class Said:
     gave_name: bool = False
     gave_slogan: bool = False
     used: frozenset[str] = frozenset()
+    delivery: str | None = None  # the tag the line opened with
+    start: str | None = None  # the first word after the station name
 
 
 @dataclass(frozen=True)
@@ -117,6 +144,9 @@ class Brief:
     show: str | None = None
     leave_out: tuple[str, ...] = ()
     never_says: tuple[str, ...] = ()  # the writer reads these in the persona; here to check
+    delivery: Delivery | None = None
+    taken_starts: tuple[str, ...] = ()  # words that followed the station name just lately
+    station: str = ""
 
     def as_request(self) -> dict[str, Any]:
         """The brief as the writer reads it."""
@@ -128,6 +158,10 @@ class Brief:
             "say_your_name": self.say_name,
             "say_the_slogan": self.say_slogan,
         }
+        if self.delivery:
+            asked["delivery"] = {"tag": self.delivery.tag, "how": self.delivery.how}
+        if self.taken_starts:
+            asked["do_not_start_with"] = list(self.taken_starts)
         if self.that_was:
             asked["that_was"] = {"artist": self.that_was[0], "title": self.that_was[1]}
         if self.own_life:
@@ -175,13 +209,22 @@ def heard(line: str, kind: str | None, profile: Mapping[str, Any]) -> Said:
     }
     used.update(_DAY_PART.findall(text))
     slogan = plain(profile.get("slogan") or "")
+    tag = re.match(r"\s*(\[[^\]]*\])", line)
     return Said(
         kind=kind,
         full_name_at_end=text.endswith(plain(profile["full_name"])),
         gave_name=persona["name"].split()[0].lower() in words,
         gave_slogan=bool(slogan) and slogan in text,
         used=frozenset(used),
+        delivery=tag[1] if tag else None,
+        start=_start(line, profile["name"]),
     )
+
+
+def _start(line: str, station: str) -> str | None:
+    """The first word he says after the station name."""
+    words = plain(line).removeprefix(plain(station)).split()
+    return words[0] if words else None
 
 
 def plan(
@@ -200,6 +243,7 @@ def plan(
                 gave_name=brief.say_name,
                 gave_slogan=brief.say_slogan,
                 used=_named(brief.own_life, profile["persona"].get("details", [])),
+                delivery=brief.delivery.tag if brief.delivery else None,
             )
         )
     return briefs
@@ -216,6 +260,10 @@ def off_brief(line: str, brief: Brief, names: Sequence[str] = ()) -> list[str]:
         found.append(f"uses words he never says: {', '.join(said)}")
     if _said_as_later(line, names):
         found.append("calls this song next: it is already playing, so it is now")
+    start = _start(line, brief.station)
+    leading_with_the_song = start in {word for name in names for word in plain(name).split()[:1]}
+    if start in brief.taken_starts and not leading_with_the_song:
+        found.append(f"starts like a recent break: {start!r} right after the station name")
     if not text.endswith(plain(brief.end_with)):
         found.append(f"does not end with {brief.end_with!r}")
     if (count := len(text.split())) > brief.max_words + SLACK:
@@ -289,7 +337,16 @@ def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> B
         log_notes=slot.notes if kind.name == "spins" else (),
         leave_out=tuple(sorted(rested)),
         never_says=tuple(persona.get("never_says", [])),
+        delivery=_delivery(kind, history),
+        taken_starts=tuple(said.start for said in history[-START_REST:] if said.start),
+        station=profile["name"],
     )
+
+
+def _delivery(kind: Kind, history: Sequence[Said]) -> Delivery:
+    """The delivery unused longest that suits this kind of break."""
+    able = [d for d in DELIVERIES if not (kind.name in NEVER_LOUD and d.tag == "[excited]")]
+    return min(able, key=lambda d: _last(history, lambda said: said.delivery == d.tag))
 
 
 def _named(text: str | None, details: Sequence[str]) -> frozenset[str]:
