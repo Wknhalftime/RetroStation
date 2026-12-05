@@ -231,6 +231,35 @@ def ask(system: str, text: str) -> Breaks:
     raise SystemExit("the writer did not finish")
 
 
+def write_checked(
+    system: str,
+    text: str,
+    songs: Mapping[int, Upcoming],
+    station: str,
+    used: set[str],
+) -> tuple[Break | None, bool]:
+    """The break to keep, and whether the answer settles these songs (kept, or chose quiet).
+
+    A rejected break goes back to the writer once, with the reasons.
+    """
+    asked = text
+    for _ in range(2):
+        written = ask(system, asked).breaks[:1]
+        if not written:
+            return None, True
+        item = written[0]
+        found = problems(item, songs, station, used)
+        print(f"song {item.song_index}: {item.line}\n  {'; '.join(found) or 'passes'}")
+        if not found:
+            return item, True
+        asked = (
+            f"{text}\n\nYour last try was rejected ({'; '.join(found)}): "
+            f"{item.model_dump_json()}\nFix that and call submit_breaks. Its sources are "
+            "already checked, so search again only for something new."
+        )
+    return None, False
+
+
 def main() -> None:
     args = [a for a in sys.argv[1:] if a != "--dry-run"]
     day_file, first = Path(args[0]), int(args[1])
@@ -248,21 +277,15 @@ def main() -> None:
     if "--dry-run" in sys.argv:
         print(text)
         return
-    try:
-        written = ask(system, text)
-    except ValidationError as bad:
-        raise SystemExit(f"the writer's answer did not fit the form: {bad}") from bad
-
     by_index = {song.index: song for song in songs}
     used = {bit for b in saved.values() for bit in b.invented}
-    accepted: dict[str, Break] = {}
-    for item in written.breaks[:1]:
-        found = problems(item, by_index, profile["name"], used)
-        print(f"song {item.song_index}: {item.line}\n  {'; '.join(found) or 'passes'}")
-        if not found:
-            accepted[by_index[item.song_index].event_id] = item
-    if written.breaks and not accepted:
+    try:
+        kept_break, settled = write_checked(system, text, by_index, profile["name"], used)
+    except ValidationError as bad:
+        raise SystemExit(f"the writer's answer did not fit the form: {bad}") from bad
+    if not settled:
         return  # nothing saved, so the next run tries again
+    accepted = {by_index[kept_break.song_index].event_id: kept_break} if kept_break else {}
     for song in songs:
         if song.event_id in saved:
             continue
