@@ -1,0 +1,13 @@
+{
+  "call_letters": "WZOR",
+  "name": "Razor",
+  "full_name": "Razor ninety-four seven",
+  "slogan": "The Cutting Edge of Rock",
+  "city": "Green Bay, Wisconsin",
+  "format": "Rock",
+  "home_team": "Green Bay Packers",
+  "nearby_towns": [
+    "De Pere", "Appleton", "Menasha", "Neenah", "Kaukauna", "Little Chute", "Oshkosh",
+    "Fond du Lac", "Sheboygan", "Seymour", "Shawano", "Kimberly"
+  ]
+}

@@ -46,6 +46,8 @@ def main() -> None:
         plays.append(
             {
                 "i": index,
+                "event_id": str(item.event_id),
+                "station_id": str(station["id"]),
                 "at": item.logged_at.strftime("%H:%M"),
                 "artist": item.artist,
                 "title": item.title,
