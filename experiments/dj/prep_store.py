@@ -26,6 +26,7 @@ create table if not exists breaks (
     invented text not null,
     memory text not null,
     created_at text not null default (datetime('now')),
+    kind text,
     primary key (station_id, event_id)
 )
 """
@@ -47,6 +48,8 @@ class SavedBreak:
     """What was made up (callers, studio bits), so it is not used twice."""
     memory: tuple[str, ...] = ()
     """What the DJ must stick to for the rest of the day (picks, promises)."""
+    kind: str | None = None
+    """Which kind of break it was, so the next ones differ."""
 
 
 @contextmanager
@@ -56,13 +59,16 @@ def _open(path: Path) -> Iterator[sqlite3.Connection]:
     try:
         with conn:
             conn.execute(_SCHEMA)
+            columns = {row[1] for row in conn.execute("pragma table_info(breaks)")}
+            if "kind" not in columns:  # a file saved before breaks had kinds
+                conn.execute("alter table breaks add column kind text")
             yield conn
     finally:
         conn.close()
 
 
 def save(path: Path, item: SavedBreak) -> None:
-    """Store ``item``, replacing what was saved for the same play."""
+    """Store ``item``, replacing what was saved for the same play but keeping its place."""
     row = (
         item.station_id,
         item.event_id,
@@ -73,11 +79,16 @@ def save(path: Path, item: SavedBreak) -> None:
         json.dumps(item.sources),
         json.dumps(item.invented),
         json.dumps(item.memory),
+        item.kind,
     )
     with _open(path) as conn:
         conn.execute(
-            "insert or replace into breaks (station_id, event_id, day, line, voice_file,"
-            " vocals_at_s, sources, invented, memory) values (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            "insert into breaks (station_id, event_id, day, line, voice_file, vocals_at_s,"
+            " sources, invented, memory, kind) values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)"
+            " on conflict (station_id, event_id) do update set day = excluded.day,"
+            " line = excluded.line, voice_file = excluded.voice_file,"
+            " vocals_at_s = excluded.vocals_at_s, sources = excluded.sources,"
+            " invented = excluded.invented, memory = excluded.memory, kind = excluded.kind",
             row,
         )
 
@@ -86,7 +97,7 @@ def day_breaks(path: Path, station_id: str, day: str) -> dict[str, SavedBreak]:
     """Everything saved for one station's day, by event id, in the order it was prepared."""
     with _open(path) as conn:
         rows = conn.execute(
-            "select event_id, line, voice_file, vocals_at_s, sources, invented, memory"
+            "select event_id, line, voice_file, vocals_at_s, sources, invented, memory, kind"
             " from breaks where station_id = ? and day = ? order by rowid",
             (station_id, day),
         ).fetchall()
@@ -101,6 +112,7 @@ def day_breaks(path: Path, station_id: str, day: str) -> dict[str, SavedBreak]:
             tuple(json.loads(sources)),
             tuple(json.loads(invented)),
             tuple(json.loads(memory)),
+            kind,
         )
-        for event_id, line, voice_file, vocals_at_s, sources, invented, memory in rows
+        for event_id, line, voice_file, vocals_at_s, sources, invented, memory, kind in rows
     }

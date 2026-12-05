@@ -156,6 +156,9 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   waiting. `SubprocessShowPrep` (`services/streaming/dj_prep.py`) runs
   `experiments/dj/prep_now.py`, one at a time; it is not a Huey job and uses no status
   columns. Its saved prep is `experiments/dj/out/prep.db`; its log `stream_work_dir/dj/prep.log`.
+- The prep program also reads the database itself, read-only, outside the repository ports
+  (`experiments/dj/log_facts.py`): the station's own plays of a song before the moment on air.
+  A failed read means no log notes, never no break.
 - `session.liq` resolves the voice in the fetch worker, pushes it on its own `voice` queue 1.5 s
   before the outgoing song hands over (or at the song's start), and ducks the music under it.
 

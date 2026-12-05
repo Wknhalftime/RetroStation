@@ -8,5 +8,7 @@
   "cannot_stand": "The Bears, cheerfully",
   "flaw": "Calls it early and gets too sure; owns up when he is wrong",
   "own_life": "A dog named Brisket",
-  "never": ["Politics or religion", "Claiming he knows a real person or band"]
+  "never": ["Politics or religion", "Claiming he knows a real person or band"],
+  "details": ["Brisket", "Packers", "Bears"],
+  "tics": ["man"]
 }

@@ -1,0 +1,144 @@
+"""The program's choice of songs, kind of break, sign-off and what to rest."""
+
+from __future__ import annotations
+
+from variety import Said, Slot, heard, off_brief, pick_songs, plan
+
+PROFILE = {
+    "name": "Razor",
+    "full_name": "Razor ninety-four seven",
+    "slogan": "The Cutting Edge of Rock",
+    "persona": {
+        "name": "Jason Mills",
+        "details": ["Brisket", "Packers", "Bears"],
+        "tics": ["man"],
+    },
+}
+BEFORE = ("Jet", "Cold Hard Bitch")
+
+
+def slot(index: int, room: int | None = 60, **extra: object) -> Slot:
+    return Slot(index, room, **extra)  # type: ignore[arg-type]
+
+
+def kinds_over(history: list[Said], count: int, **extra: object) -> list[str]:
+    """The kinds chosen for ``count`` breaks, one request at a time."""
+    chosen = []
+    for _ in range(count):
+        brief = plan([slot(0, **extra)], history, PROFILE)[0]
+        chosen.append(brief.kind)
+        history = [*history, Said(kind=brief.kind)]
+    return chosen
+
+
+def test_every_other_song_gets_a_break_up_to_the_limit() -> None:
+    slots = [slot(n) for n in range(6)]
+    assert [s.index for s in pick_songs(slots, gap=1, count=2)] == [0, 2]
+
+
+def test_a_song_with_no_room_is_passed_over() -> None:
+    slots = [slot(0, None), slot(1, 8), slot(2), slot(3), slot(4)]
+    assert [s.index for s in pick_songs(slots, gap=1, count=2)] == [2, 4]
+
+
+def test_a_day_starts_with_a_story_when_there_is_room() -> None:
+    assert plan([slot(0)], [], PROFILE)[0].kind == "story"
+
+
+def test_a_short_intro_never_gets_a_story_or_a_caller() -> None:
+    assert not {"story", "listener"} & set(kinds_over([], 8, room=30))
+
+
+def test_stories_are_three_other_breaks_apart() -> None:
+    chosen = kinds_over([], 9)
+    assert [n for n, kind in enumerate(chosen) if kind == "story"] == [0, 4, 8]
+
+
+def test_the_other_kinds_take_turns() -> None:
+    chosen = kinds_over([Said(kind="story")], 3, before=BEFORE, notes=("worn out",))
+    assert chosen == ["back_sell", "spins", "bring_in"]
+    assert len(set(kinds_over([], 12, before=BEFORE, notes=("worn out",)))) == 7
+
+
+def test_a_back_sell_needs_the_song_before_and_spins_need_notes() -> None:
+    assert not {"back_sell", "spins"} & set(kinds_over([], 8))
+
+
+def test_the_brief_carries_what_its_kind_needs() -> None:
+    history = [Said(kind="story")]
+    brief = plan([slot(0, before=BEFORE, notes=("worn out",))], history, PROFILE)[0]
+    assert (brief.kind, brief.that_was, brief.log_notes) == ("back_sell", BEFORE, ())
+    history.append(Said(kind="back_sell"))
+    brief = plan([slot(0, before=BEFORE, notes=("worn out",))], history, PROFILE)[0]
+    assert (brief.kind, brief.that_was, brief.log_notes) == ("spins", None, ("worn out",))
+
+
+def test_a_short_kind_has_a_short_limit_and_a_story_gets_the_room() -> None:
+    assert plan([slot(0, 90)], [], PROFILE)[0].max_words == 90
+    assert plan([slot(0, 90)], [Said(kind="story")], PROFILE)[0].max_words == 30
+
+
+def test_two_breaks_asked_for_together_still_differ() -> None:
+    first, second = plan([slot(0), slot(2)], [], PROFILE).values()
+    assert first.kind != second.kind
+    assert (first.end_with, second.end_with) == ("Razor ninety-four seven", "Razor")
+    assert (first.say_name, second.say_name) == (True, False)
+    assert (first.say_slogan, second.say_slogan) == (False, True)
+
+
+def test_the_frequency_comes_round_every_third_break() -> None:
+    history: list[Said] = []
+    ends = []
+    for _ in range(7):
+        brief = plan([slot(0)], history, PROFILE)[0]
+        full = brief.end_with == PROFILE["full_name"]
+        ends.append(full)
+        history.append(Said(kind=brief.kind, full_name_at_end=full))
+    assert ends == [True, False, False, True, False, False, True]
+
+
+def test_what_was_just_said_is_rested() -> None:
+    history = [Said(kind="story", used=frozenset({"man", "sunday morning"}))]
+    brief = plan([slot(0)], history, PROFILE)[0]
+    assert {"man", "sunday morning", "Brisket", "Packers", "Bears"} <= set(brief.leave_out)
+
+
+def test_a_rest_ends_after_three_breaks() -> None:
+    history = [Said(used=frozenset({"man"})), Said(), Said(), Said()]
+    assert "man" not in plan([slot(0)], history, PROFILE)[0].leave_out
+
+
+def test_own_life_takes_a_detail_not_used_lately() -> None:
+    history = [Said(kind=kind) for kind in ("story", "bring_in", "listener")]
+    history.append(Said(kind="time_check", used=frozenset({"Brisket"})))
+    brief = plan([slot(0, 45)], history, PROFILE)[0]
+    assert (brief.kind, brief.own_life) == ("own_life", "Packers")
+    assert "Packers" not in brief.leave_out
+    assert {"Brisket", "Bears"} <= set(brief.leave_out)
+
+
+def test_what_a_line_used_is_read_back() -> None:
+    line = (
+        "[relaxed] Razor, The Cutting Edge of Rock... Jason Mills with ya on a Sunday morning, "
+        "man. Brisket's up. Here's Jet, Cold Hard Bitch... on Razor ninety-four seven."
+    )
+    assert heard(line, "story", PROFILE) == Said(
+        kind="story",
+        full_name_at_end=True,
+        gave_name=True,
+        gave_slogan=True,
+        used=frozenset({"Brisket", "man", "sunday morning"}),
+    )
+
+
+def test_a_line_must_end_the_way_the_brief_says() -> None:
+    brief = plan([slot(0)], [Said(full_name_at_end=True)], PROFILE)[0]
+    assert brief.end_with == "Razor"
+    assert off_brief("Razor... here's Jet. On Razor.", brief) == []
+    assert off_brief("Razor... here's Jet. Razor ninety-four seven.", brief)
+
+
+def test_a_line_much_longer_than_the_brief_is_off_it() -> None:
+    brief = plan([slot(0, 90)], [Said(kind="story", full_name_at_end=True)], PROFILE)[0]
+    assert off_brief("um " * 33 + "Razor.", brief) == []
+    assert off_brief("um " * 40 + "Razor.", brief)

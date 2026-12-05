@@ -13,3 +13,5 @@ so spare detail turns up on air.
 | `flaw` | one active fault; what makes him a person |
 | `own_life` | one small detail, for rare use |
 | `never` | lines he does not cross |
+| `details` | words for persona details; the program rests each for a few breaks after use |
+| `tics` | favourite words, rested the same way |

@@ -1,0 +1,106 @@
+"""The writer's checks and its one retry, with a stand-in for Claude."""
+
+from __future__ import annotations
+
+from typing import Any
+
+import pytest
+import writer
+from variety import Brief
+
+SONGS = {n: writer.Upcoming(n, f"e{n}", "16:14", "Sevendust", "Enemy", 18.0) for n in range(4)}
+GOOD = "Razor. Here's Sevendust, Enemy, on Razor."
+TOO_LONG = GOOD + " um" * 60  # runs into the singing
+OFF_BRIEF = "Razor. Here's Sevendust, Enemy, on Razor ninety-four seven."
+
+
+def brief(index: int, kind: str = "bring_in") -> Brief:
+    return Brief(index, kind, "what", 30, "Razor", say_name=False, say_slogan=False)
+
+
+BRIEFS = {0: brief(0), 2: brief(2)}
+
+
+def a_break(index: int, line: str = GOOD) -> writer.Break:
+    return writer.Break(song_index=index, line=line, sources=[], invented=[], memory=[])
+
+
+def run(
+    monkeypatch: pytest.MonkeyPatch,
+    *answers: list[writer.Break],
+    briefs: dict[int, Brief] = BRIEFS,
+) -> tuple[Any, list[tuple[str, bool]]]:
+    asked: list[tuple[str, bool]] = []
+    queue = list(answers)
+
+    def fake(system: str, text: str, search: bool) -> writer.Breaks:
+        asked.append((text, search))
+        return writer.Breaks(breaks=queue.pop(0))
+
+    monkeypatch.setattr(writer, "ask", fake)
+    return writer.write_checked("s", "REQUEST", SONGS, briefs, "Razor", set()), asked
+
+
+def test_good_breaks_are_kept_after_one_request(monkeypatch: pytest.MonkeyPatch) -> None:
+    (kept, settled), asked = run(monkeypatch, [a_break(0), a_break(2)])
+    assert list(kept) == [0, 2]
+    assert settled
+    assert len(asked) == 1
+
+
+def test_a_break_for_a_song_without_a_brief_goes_back(monkeypatch: pytest.MonkeyPatch) -> None:
+    (kept, settled), asked = run(monkeypatch, [a_break(0), a_break(1)], [])
+    assert list(kept) == [0]
+    assert settled
+    assert "no brief" in asked[1][0]
+
+
+def test_a_rejected_break_can_be_fixed(monkeypatch: pytest.MonkeyPatch) -> None:
+    (kept, settled), _ = run(monkeypatch, [a_break(0, TOO_LONG)], [a_break(0)])
+    assert list(kept) == [0]
+    assert settled
+
+
+def test_what_passed_is_kept_when_another_fails_twice(monkeypatch: pytest.MonkeyPatch) -> None:
+    answers = ([a_break(0), a_break(2, TOO_LONG)], [a_break(2, TOO_LONG)])
+    (kept, settled), _ = run(monkeypatch, *answers)
+    assert list(kept) == [0]
+    assert settled
+
+
+def test_nothing_is_settled_when_none_passes(monkeypatch: pytest.MonkeyPatch) -> None:
+    (kept, settled), _ = run(monkeypatch, [a_break(0, TOO_LONG)], [a_break(0, TOO_LONG)])
+    assert not kept
+    assert not settled
+
+
+def test_saying_nothing_settles_the_songs(monkeypatch: pytest.MonkeyPatch) -> None:
+    (kept, settled), _ = run(monkeypatch, [])
+    assert not kept
+    assert settled
+
+
+def test_a_break_off_its_brief_is_asked_for_again(monkeypatch: pytest.MonkeyPatch) -> None:
+    (kept, settled), asked = run(monkeypatch, [a_break(0, OFF_BRIEF)], [a_break(0)])
+    assert kept[0].line == GOOD
+    assert settled
+    assert "does not end with" in asked[1][0]
+
+
+@pytest.mark.parametrize("second", [[a_break(0, OFF_BRIEF)], [], [a_break(0, TOO_LONG)]])
+def test_being_off_the_brief_never_costs_the_break(
+    monkeypatch: pytest.MonkeyPatch, second: list[writer.Break]
+) -> None:
+    (kept, settled), asked = run(monkeypatch, [a_break(0, OFF_BRIEF)], second)
+    assert kept[0].line == OFF_BRIEF
+    assert settled
+    assert len(asked) == 2
+
+
+def test_a_search_is_allowed_only_for_a_story(monkeypatch: pytest.MonkeyPatch) -> None:
+    _, asked = run(monkeypatch, [a_break(0)])
+    assert asked[0][1] is False
+    _, asked = run(monkeypatch, [a_break(0)], briefs={0: brief(0, "story")})
+    assert asked[0][1] is True
+    assert [tool["name"] for tool in writer.tools_for(False)] == ["submit_breaks"]
+    assert [tool["name"] for tool in writer.tools_for(True)] == ["web_search", "submit_breaks"]

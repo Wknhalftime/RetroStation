@@ -45,7 +45,7 @@ def stretch(
             break
     rows = [
         {**song, "i": n, "at": f"{datetime.fromisoformat(song['logged_at']):%H:%M}"}
-        for n, song in enumerate(songs[ready:])
+        for n, song in enumerate(writer.with_before(songs)[ready:])
         if song["event_id"] not in saved
     ]
     return rows, quiet

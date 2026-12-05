@@ -1,0 +1,255 @@
+"""What each break should be, chosen by the program: songs, kind, sign-off and what to rest.
+
+Everything is worked out from the breaks already saved, so the same day picks the same way.
+The writer gets the result as a brief for each song and only has to say it well.
+"""
+
+from __future__ import annotations
+
+import re
+from collections.abc import Callable, Mapping, Sequence
+from dataclasses import dataclass
+from typing import Any
+
+MIN_ROOM = 15
+"""Fewer words than this before the singing and a song gets no break."""
+SLACK = 5
+"""Words over a brief's limit that are let through."""
+STORY_AFTER = 3  # other breaks between two stories
+FULL_AFTER = 2  # breaks ending on the bare station name before the frequency comes round
+NAME_AFTER = 4  # breaks before he says who he is again
+SLOGAN_AFTER = 3
+REST_FOR = 3  # breaks a persona detail, tic or time of day stays out after use
+
+_DAY_PART = re.compile(
+    r"\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|this)"
+    r" (?:morning|afternoon|evening)\b"
+)
+
+
+@dataclass(frozen=True)
+class Kind:
+    name: str
+    what: str
+    words: int | None  # None: as many as fit
+    needs_room: int
+
+
+KINDS = (
+    Kind(
+        "story",
+        "News or talk that was new that day: one detail, how it felt, then a segue into the song.",
+        None,
+        50,
+    ),
+    Kind("back_sell", "Say what that was, one feeling about it, then bring in this one.", 35, 15),
+    Kind(
+        "spins",
+        "React to what the station log says about this song, as your own memory of the week.",
+        35,
+        15,
+    ),
+    Kind("bring_in", "Just bring the song in with one feeling. No back-sell, no news.", 30, 15),
+    Kind("listener", "A made-up caller from a nearby town, with some wit, then the song.", 55, 40),
+    Kind("own_life", "One small moment from your own life, tied to the song.", 45, 25),
+    Kind("time_check", "The time, loosely, how this part of the day feels, then the song.", 30, 15),
+)
+
+
+@dataclass(frozen=True)
+class Slot:
+    """A song a break could go before."""
+
+    index: int
+    room_words: int | None  # words that fit before the singing; None: cannot be talked before
+    before: tuple[str, str] | None = None  # artist and title heard just before it
+    notes: tuple[str, ...] = ()  # what the station log says about it
+
+
+@dataclass(frozen=True)
+class Said:
+    """What one break already used."""
+
+    kind: str | None = None
+    full_name_at_end: bool = False
+    gave_name: bool = False
+    gave_slogan: bool = False
+    used: frozenset[str] = frozenset()
+
+
+@dataclass(frozen=True)
+class Brief:
+    index: int
+    kind: str
+    what: str
+    max_words: int
+    end_with: str
+    say_name: bool
+    say_slogan: bool
+    that_was: tuple[str, str] | None = None
+    own_life: str | None = None
+    log_notes: tuple[str, ...] = ()
+    leave_out: tuple[str, ...] = ()
+
+    def as_request(self) -> dict[str, Any]:
+        """The brief as the writer reads it."""
+        asked: dict[str, Any] = {
+            "kind": self.kind,
+            "what": self.what,
+            "max_words": self.max_words,
+            "end_with": self.end_with,
+            "say_your_name": self.say_name,
+            "say_the_slogan": self.say_slogan,
+        }
+        if self.that_was:
+            asked["that_was"] = {"artist": self.that_was[0], "title": self.that_was[1]}
+        if self.own_life:
+            asked["your_own_life"] = self.own_life
+        if self.log_notes:
+            asked["from_the_station_log"] = list(self.log_notes)
+        if self.leave_out:
+            asked["leave_out"] = list(self.leave_out)
+        return asked
+
+
+def plain(text: str) -> str:
+    """Words only, lower case, without delivery tags."""
+    text = re.sub(r"\[[^\]]*\]", "", text).lower().replace("'", "")
+    return " ".join(re.sub(r"[^a-z0-9 ]", " ", text).split())
+
+
+def pick_songs(slots: Sequence[Slot], gap: int, count: int) -> list[Slot]:
+    """Up to ``count`` songs with room to talk, at least ``gap`` songs apart."""
+    picked: list[Slot] = []
+    last: int | None = None
+    for position, slot in enumerate(slots):
+        if len(picked) == count:
+            break
+        if slot.room_words is None or slot.room_words < MIN_ROOM:
+            continue
+        if last is not None and position - last <= gap:
+            continue
+        picked.append(slot)
+        last = position
+    return picked
+
+
+def heard(line: str, kind: str | None, profile: Mapping[str, Any]) -> Said:
+    """What a saved line used, read back from its words."""
+    text = plain(line)
+    words = set(text.split())
+    persona = profile["persona"]
+    used = {
+        item
+        for item in [*persona.get("details", []), *persona.get("tics", [])]
+        if words & {item.lower(), f"{item.lower()}s"}
+    }
+    used.update(_DAY_PART.findall(text))
+    slogan = plain(profile.get("slogan") or "")
+    return Said(
+        kind=kind,
+        full_name_at_end=text.endswith(plain(profile["full_name"])),
+        gave_name=persona["name"].split()[0].lower() in words,
+        gave_slogan=bool(slogan) and slogan in text,
+        used=frozenset(used),
+    )
+
+
+def plan(
+    slots: Sequence[Slot], history: Sequence[Said], profile: Mapping[str, Any]
+) -> dict[int, Brief]:
+    """A brief for each slot, each one chosen as if the ones before it had aired."""
+    so_far = list(history)
+    briefs = {}
+    for slot in slots:
+        brief = _brief(slot, so_far, profile)
+        briefs[slot.index] = brief
+        so_far.append(
+            Said(
+                kind=brief.kind,
+                full_name_at_end=brief.end_with == profile["full_name"],
+                gave_name=brief.say_name,
+                gave_slogan=brief.say_slogan,
+                used=frozenset({brief.own_life} if brief.own_life else ()),
+            )
+        )
+    return briefs
+
+
+def off_brief(line: str, brief: Brief) -> list[str]:
+    """Where a line misses what code can judge exactly: its ending and its length."""
+    text = plain(line)
+    found = []
+    if not text.endswith(plain(brief.end_with)):
+        found.append(f"does not end with {brief.end_with!r}")
+    if (count := len(text.split())) > brief.max_words + SLACK:
+        found.append(f"longer than the brief: {count} words for {brief.max_words}")
+    return found
+
+
+def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> Brief:
+    assert slot.room_words is not None
+    persona = profile["persona"]
+    details = list(persona.get("details", []))
+    recent = frozenset[str]().union(*(said.used for said in history[-REST_FOR:]))
+    life = _own_life(details, recent, history)
+    kind = _kind(slot, history, life)
+    full = not any(said.full_name_at_end for said in history[-FULL_AFTER:])
+    say_name = not any(said.gave_name for said in history[-NAME_AFTER:])
+    say_slogan = (
+        bool(profile.get("slogan"))
+        and not say_name
+        and not any(said.gave_slogan for said in history[-SLOGAN_AFTER:])
+    )
+    # Most breaks use no persona detail; a story may, if it has not just been used.
+    rested = set(recent)
+    if kind.name != "story":
+        rested.update(details)
+    own_life = life if kind.name == "own_life" else None
+    rested.discard(own_life or "")
+    return Brief(
+        index=slot.index,
+        kind=kind.name,
+        what=kind.what,
+        max_words=min(kind.words or slot.room_words, slot.room_words),
+        end_with=profile["full_name"] if full else profile["name"],
+        say_name=say_name,
+        say_slogan=say_slogan,
+        that_was=slot.before if kind.name == "back_sell" else None,
+        own_life=own_life,
+        log_notes=slot.notes if kind.name == "spins" else (),
+        leave_out=tuple(sorted(rested)),
+    )
+
+
+def _own_life(
+    details: Sequence[str], recent: frozenset[str], history: Sequence[Said]
+) -> str | None:
+    """The detail unused longest, or ``None`` if all were used lately."""
+    free = [item for item in details if item not in recent]
+    return min(free, key=lambda item: _last(history, lambda said: item in said.used), default=None)
+
+
+def _kind(slot: Slot, history: Sequence[Said], life: str | None) -> Kind:
+    """A story when one is due, otherwise the kind unused longest."""
+    assert slot.room_words is not None
+    missing = {
+        "back_sell": slot.before is None,
+        "spins": not slot.notes,
+        "own_life": life is None,
+    }
+    able = [
+        kind
+        for kind in KINDS
+        if slot.room_words >= kind.needs_room and not missing.get(kind.name, False)
+    ]
+    story_due = not any(said.kind == "story" for said in history[-STORY_AFTER:])
+    if story_due and able[0].name == "story":
+        return able[0]
+    others = [kind for kind in able if kind.name != "story"]
+    return min(others, key=lambda kind: _last(history, lambda said: said.kind == kind.name))
+
+
+def _last(history: Sequence[Said], matches: Callable[[Said], bool]) -> int:
+    """Where in ``history`` the last match is; -1 if there is none."""
+    return next((n for n in range(len(history) - 1, -1, -1) if matches(history[n])), -1)

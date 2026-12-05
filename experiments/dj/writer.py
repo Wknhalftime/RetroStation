@@ -3,8 +3,10 @@
 Usage:
   uv run --with anthropic python experiments/dj/writer.py DAY_JSON FIRST_INDEX [--dry-run]
 DAY_JSON comes from pull.py. The standing instructions are rulebook.md and the station's
-profile is station_<CALL>.json. The key is read from RETRODJ_ANTHROPIC_API_KEY (environment or
-Windows user variable) and from nowhere else. --dry-run prints the request and sends nothing.
+profile is station_<CALL>.json. The program picks which songs get a break and what kind
+(variety.py) and looks up what the station's log says about them (log_facts.py). The key is
+read from RETRODJ_ANTHROPIC_API_KEY (environment or Windows user variable) and from nowhere
+else. --dry-run prints the request and sends nothing.
 """
 
 from __future__ import annotations
@@ -15,14 +17,17 @@ import re
 import sys
 import urllib.parse
 import urllib.request
-from collections.abc import Mapping
-from dataclasses import dataclass
-from datetime import date
+from collections.abc import Mapping, Sequence
+from dataclasses import dataclass, replace
+from datetime import date, datetime, time
 from pathlib import Path
 from typing import Any
 
+import variety
+from log_facts import notes_for
 from prep_store import SavedBreak, day_breaks, save
 from pydantic import BaseModel, ValidationError
+from variety import Brief, Slot, plain
 
 HERE = Path(__file__).parent
 STORE = HERE / "out" / "prep.db"
@@ -34,6 +39,9 @@ BREAKS_PER_STRETCH = 2
 WORDS_PER_SECOND = 2.3  # measured: a break with pauses ran 2.4
 LEAD_S = 1.5
 CLEAR_S = 0.3
+SAID_LINES = 6  # earlier breaks shown so their wording is not used again
+
+log_notes = notes_for  # the station log; replaced by the tests
 
 
 class Break(BaseModel):
@@ -59,6 +67,8 @@ class Upcoming:
     title: str
     window_s: float | None
     cue_in_s: float = 0.0
+    before: tuple[str, str] | None = None
+    """Artist and title heard just before it, when known."""
 
 
 def load_profile(path: Path) -> dict[str, Any]:
@@ -106,26 +116,28 @@ def max_words(window_s: float) -> int:
     return int((window_s + LEAD_S - CLEAR_S) * WORDS_PER_SECOND)
 
 
-def _plain(text: str) -> str:
-    return " ".join(re.sub(r"[^a-z0-9 ]", " ", text.lower().replace("'", "")).split())
-
-
 def _spoken_title(title: str) -> str:
     """The title as said on air: without "(...)" or a featured-artist tail."""
     return re.split(r"\(| f/", title)[0].strip()
 
 
-def problems(item: Break, songs: Mapping[int, Upcoming], station: str, used: set[str]) -> list[str]:
+def problems(
+    item: Break,
+    songs: Mapping[int, Upcoming],
+    briefs: Mapping[int, Brief],
+    station: str,
+    used: set[str],
+) -> list[str]:
     """Why a break must not go on air; empty when it may. Facts themselves are not checked."""
     song = songs.get(item.song_index)
-    if song is None or song.window_s is None:
-        return ["not a song the DJ may talk before"]
+    if item.song_index not in briefs or song is None or song.window_s is None:
+        return ["no brief for this song"]
     found = []
-    line = _plain(re.sub(r"\[[^\]]*\]", "", item.line))
-    if not line.startswith(_plain(station)):
+    line = plain(item.line)
+    if not line.startswith(plain(station)):
         found.append("does not open with the station name")
     for what in (song.artist, _spoken_title(song.title)):
-        if _plain(what).removeprefix("the ") not in line:
+        if plain(what).removeprefix("the ") not in line:
             found.append(f"does not say {what!r}")
     if len(line.split()) > max_words(song.window_s):
         found.append(f"too long: {len(line.split())} words in {song.window_s:.0f}s")
@@ -156,6 +168,17 @@ def vocal_start_s(artist: str, title: str, length_s: float) -> float | None:
     return sorted(starts)[len(starts) // 2] if starts else None
 
 
+def with_before(rows: Sequence[Mapping[str, Any]]) -> list[dict[str, Any]]:
+    """Each row with the artist and title heard before it; only rows with a file are heard."""
+    marked: list[dict[str, Any]] = []
+    last: tuple[str, str] | None = None
+    for row in rows:
+        marked.append({**row, "before": last})
+        if row["path"]:
+            last = (row["artist"], row["title"])
+    return marked
+
+
 def upcoming(day: list[dict[str, Any]], first: int) -> list[Upcoming]:
     songs = []
     for row in [r for r in day[first:] if r["path"] and r["cues"]][:LOOK_AHEAD]:
@@ -164,35 +187,89 @@ def upcoming(day: list[dict[str, Any]], first: int) -> list[Upcoming]:
         window = None if vocals is None else vocals - cue_in_s
         songs.append(
             Upcoming(
-                row["i"], row["event_id"], row["at"], row["artist"], row["title"], window, cue_in_s
+                row["i"],
+                row["event_id"],
+                row["at"],
+                row["artist"],
+                row["title"],
+                window,
+                cue_in_s,
+                row.get("before"),
             )
         )
     return songs
 
 
+def brief_songs(
+    profile: dict[str, Any],
+    station_id: str,
+    day: date,
+    songs: list[Upcoming],
+    saved: Mapping[str, SavedBreak],
+) -> dict[int, Brief]:
+    """Which of ``songs`` get a break and what each is to be, by song index."""
+    history = [variety.heard(b.line, b.kind, profile) for b in saved.values() if b.line]
+    slots = [
+        Slot(
+            song.index,
+            None if song.window_s is None or song.event_id in saved else max_words(song.window_s),
+            song.before,
+        )
+        for song in songs
+    ]
+    picked = variety.pick_songs(slots, QUIET_AFTER_A_BREAK, BREAKS_PER_STRETCH)
+    by_index = {song.index: song for song in songs}
+    on_air = {
+        by_index[slot.index].event_id: datetime.combine(
+            day, time.fromisoformat(by_index[slot.index].at)
+        )
+        for slot in picked
+    }
+    notes = log_notes(station_id, on_air) if on_air else {}
+    picked = [replace(s, notes=notes.get(by_index[s.index].event_id, ())) for s in picked]
+    return variety.plan(picked, history, profile)
+
+
+def _searches(briefs: Mapping[int, Brief]) -> bool:
+    """Only a story needs the news."""
+    return any(brief.kind == "story" for brief in briefs.values())
+
+
 def request_text(
-    profile: dict[str, Any], day: date, songs: list[Upcoming], saved: list[SavedBreak]
+    profile: dict[str, Any],
+    day: date,
+    songs: list[Upcoming],
+    saved: list[SavedBreak],
+    briefs: Mapping[int, Brief],
 ) -> str:
-    said = [{"line": b.line, "invented": b.invented, "memory": b.memory} for b in saved if b.line]
+    said = [b for b in saved if b.line]
     coming = [
         {
             "song_index": s.index,
             "logged_at": s.at,
             "artist": s.artist,
             "title": s.title,
-            "max_words": None if s.window_s is None else max_words(s.window_s),
+            "brief": briefs[s.index].as_request() if s.index in briefs else None,
         }
         for s in songs
     ]
+    search = (
+        f"Search only for the story, for what was news on or before {day:%d %B %Y}."
+        if _searches(briefs)
+        else "There is no search this time: state nothing as fact beyond what is written here."
+    )
     return (
         f"Station: {json.dumps(profile)}\n"
-        f"The day being replayed: {day:%A %d %B %Y}. Search for what was news on or before it.\n"
-        f"Said earlier this day: {json.dumps(said)}\n"
+        f"The day being replayed: {day:%A %d %B %Y}.\n"
+        "Already said today, newest last. Do not reuse their wording, openings or endings: "
+        f"{json.dumps([b.line for b in said[-SAID_LINES:]])}\n"
+        "Made up already, never use again: "
+        f"{json.dumps(sorted({bit for b in said for bit in b.invented}))}\n"
+        f"Promises and picks to keep: {json.dumps([m for b in said for m in b.memory])}\n"
         f"Coming up: {json.dumps(coming)}\n"
-        "A song with no max_words cannot be talked before. Write up to "
-        f"{BREAKS_PER_STRETCH} breaks for these songs, leaving at least "
-        f"{QUIET_AFTER_A_BREAK} song quiet between them: at most one story, the rest short "
-        "fill-ins. Then call submit_breaks once with all of them."
+        "Write one break for each song that has a brief, as the brief says; leave one out only "
+        "if you have nothing true to say. A song with a null brief gets none. "
+        f"{search} Then call submit_breaks once."
     )
 
 
@@ -211,8 +288,13 @@ def api_key() -> str:
     return str(key)
 
 
-def ask(system: str, text: str) -> Breaks:
-    """One request, searching the web as it needs, ending in a submit_breaks call."""
+def tools_for(search: bool) -> list[dict[str, Any]]:
+    web = {"type": "web_search_20260209", "name": "web_search", "max_uses": 5}
+    return [web, SUBMIT] if search else [SUBMIT]
+
+
+def ask(system: str, text: str, search: bool) -> Breaks:
+    """One request, searching the web if allowed, ending in a submit_breaks call."""
     import anthropic
 
     client = anthropic.Anthropic(api_key=api_key())
@@ -223,10 +305,7 @@ def ask(system: str, text: str) -> Breaks:
             max_tokens=16000,
             system=system,
             output_config={"effort": "medium"},
-            tools=[
-                {"type": "web_search_20260209", "name": "web_search", "max_uses": 5},
-                SUBMIT,
-            ],
+            tools=tools_for(search),
             messages=messages,
             betas=["server-side-fallback-2026-07-01"],
             fallbacks="default",
@@ -248,47 +327,54 @@ def write_checked(
     system: str,
     text: str,
     songs: Mapping[int, Upcoming],
+    briefs: Mapping[int, Brief],
     station: str,
     used: set[str],
 ) -> tuple[dict[int, Break], bool]:
     """The breaks to keep by song index, and whether the answer settles these songs.
 
-    Rejected breaks go back to the writer once, with the reasons. After that what passed is
-    kept; nothing is settled only when breaks were written and none passed.
+    Rejected breaks go back to the writer once, with the reasons. A break that may air but is
+    off its brief goes back too, and is still used if nothing better comes. Nothing is settled
+    only when breaks were written and none may air.
     """
+    search = _searches(briefs)
     asked = text
     kept: dict[int, Break] = {}
-    for _ in range(2):
-        written = ask(system, asked).breaks
+    off_brief: dict[int, Break] = {}
+    for attempt in range(2):
+        written = ask(system, asked, search).breaks
         if not written:
-            return kept, True
+            return {**off_brief, **kept}, True
         rejected = []
         for item in written:
-            found = problems(item, songs, station, used)
-            if any(abs(item.song_index - other) <= QUIET_AFTER_A_BREAK for other in kept):
-                found.append("too close to another break")
-            if len(kept) >= BREAKS_PER_STRETCH:
-                found.append("one break too many")
-            print(f"song {item.song_index}: {item.line}\n  {'; '.join(found) or 'passes'}")
-            if found:
-                rejected.append(f"({'; '.join(found)}) {item.model_dump_json()}")
+            found = problems(item, songs, briefs, station, used)
+            if item.song_index in kept:
+                found.append("already has a break")
+            misses = [] if found else variety.off_brief(item.line, briefs[item.song_index])
+            print(f"song {item.song_index}: {item.line}\n  {'; '.join(found + misses) or 'passes'}")
+            if misses and attempt == 0:
+                off_brief[item.song_index] = item
+            if found or (misses and attempt == 0):
+                rejected.append(f"({'; '.join(found + misses)}) {item.model_dump_json()}")
             else:
                 kept[item.song_index] = item
         if not rejected:
-            return kept, True
+            return {**off_brief, **kept}, True
         asked = (
             f"{text}\n\nThese are already accepted, do not send them again: "
-            f"{[item.model_dump_json() for item in kept.values()]}\nThese were rejected: "
-            f"{rejected}\nFix them and call submit_breaks. Their sources are already checked, "
-            "so search again only for something new."
+            f"{[item.model_dump_json() for item in kept.values()]}\nThese need fixing: "
+            f"{rejected}\nFix them and call submit_breaks."
         )
-    return kept, bool(kept)
+        if search:
+            asked += " Their sources are already checked, so search again only for something new."
+    usable = {**off_brief, **kept}
+    return usable, bool(usable)
 
 
 def main() -> None:
     args = [a for a in sys.argv[1:] if a != "--dry-run"]
     day_file, first = Path(args[0]), int(args[1])
-    rows = json.loads(day_file.read_text("utf-8"))
+    rows = with_before(json.loads(day_file.read_text("utf-8")))
     day = date.fromisoformat(re.search(r"\d{4}-\d{2}-\d{2}", day_file.name)[0])  # type: ignore[index]
     profile = load_profile(HERE / "station_WZOR.json")
     station_id = rows[0]["station_id"]
@@ -298,7 +384,8 @@ def main() -> None:
         print("already prepared; nothing sent")
         return
     if "--dry-run" in sys.argv:
-        print(request_text(profile, day, songs, list(saved.values())))
+        briefs = brief_songs(profile, station_id, day, songs, saved)
+        print(request_text(profile, day, songs, list(saved.values()), briefs))
         return
     prepare(profile, station_id, day, songs, saved)
 
@@ -312,34 +399,35 @@ def prepare(
 ) -> None:
     """Write the breaks for ``songs`` and save every one of them as prepared."""
     system = (HERE / "rulebook.md").read_text("utf-8")
-    text = request_text(profile, day, songs, list(saved.values()))
+    briefs = brief_songs(profile, station_id, day, songs, saved)
     by_index = {song.index: song for song in songs}
     used = {bit for b in saved.values() for bit in b.invented}
-    try:
-        if all(song.window_s is None for song in songs):
-            breaks, settled = {}, True  # nothing to talk over: ask nobody
-        else:
-            breaks, settled = write_checked(system, text, by_index, profile["name"], used)
-    except ValidationError as bad:
-        raise SystemExit(f"the writer's answer did not fit the form: {bad}") from bad
+    breaks: dict[int, Break] = {}
+    settled = True  # no brief, nothing to talk over: ask nobody
+    if briefs:
+        text = request_text(profile, day, songs, list(saved.values()), briefs)
+        try:
+            breaks, settled = write_checked(system, text, by_index, briefs, profile["name"], used)
+        except ValidationError as bad:
+            raise SystemExit(f"the writer's answer did not fit the form: {bad}") from bad
     if not settled:
         return  # nothing saved, so the next run tries again
-    accepted = {by_index[index].event_id: item for index, item in breaks.items()}
+    accepted = {by_index[index].event_id: index for index in breaks}
     for song in songs:
         if song.event_id in saved:
             continue
-        said = accepted.get(song.event_id)
         kept = SavedBreak(station_id, song.event_id, day.isoformat())
-        if said:
-            kept = SavedBreak(
-                station_id,
-                song.event_id,
-                day.isoformat(),
+        if song.event_id in accepted:
+            index = accepted[song.event_id]
+            said = breaks[index]
+            kept = replace(
+                kept,
                 line=said.line,
                 vocals_at_s=None if song.window_s is None else song.window_s + song.cue_in_s,
                 sources=tuple(said.sources),
                 invented=tuple(said.invented),
                 memory=tuple(said.memory),
+                kind=briefs[index].kind,
             )
         save(STORE, kept)
 
