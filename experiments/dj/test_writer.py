@@ -4,12 +4,13 @@ from __future__ import annotations
 
 import io
 import json
+import re
 import urllib.request
 from typing import Any
 
 import pytest
 import writer
-from variety import Brief
+from variety import KINDS, Brief, Slot, plain, plan
 
 SONGS = {n: writer.Upcoming(n, f"e{n}", "16:14", "Sevendust", "Enemy", 18.0) for n in range(4)}
 GOOD = "Razor. Here's Sevendust, Enemy, on Razor."
@@ -145,3 +146,12 @@ def test_when_two_timings_disagree_the_earlier_one_is_trusted(
     reply = json.dumps(hits).encode()
     monkeypatch.setattr(urllib.request, "urlopen", lambda *a, **k: io.BytesIO(reply))
     assert writer.vocal_start_s("A", "T", 200) == 8.0
+
+
+def test_jason_is_never_asked_for_a_word_he_never_says() -> None:
+    profile = writer.load_profile(writer.HERE / "station_WZOR.json")
+    never = plan([Slot(0, 60)], [], profile)[0].never_says
+    rulebook = (writer.HERE / "rulebook.md").read_text("utf-8")
+    asked_of_him = plain(" ".join([rulebook, *(kind.what for kind in KINDS)]))
+    assert never
+    assert [word for word in never if re.search(f" {word} ", f" {asked_of_him} ")] == []

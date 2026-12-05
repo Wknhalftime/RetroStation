@@ -109,6 +109,7 @@ class Brief:
     log_notes: tuple[str, ...] = ()
     show: str | None = None
     leave_out: tuple[str, ...] = ()
+    never_says: tuple[str, ...] = ()  # the writer reads these in the persona; here to check
 
     def as_request(self) -> dict[str, Any]:
         """The brief as the writer reads it."""
@@ -198,12 +199,14 @@ def plan(
 
 
 def off_brief(line: str, brief: Brief, names: Sequence[str] = ()) -> list[str]:
-    """Where a line misses what code can judge exactly: its ending, length and "next".
+    """Where a line misses what code can judge exactly: its ending, length, words and "next".
 
     ``names`` are the artist and title of the song being talked over.
     """
     text = plain(line)
     found = []
+    if said := _never_said(text, brief, names):
+        found.append(f"uses words he never says: {', '.join(said)}")
     if _said_as_later(line, names):
         found.append("calls this song next: it is already playing, so it is now")
     if not text.endswith(plain(brief.end_with)):
@@ -211,6 +214,15 @@ def off_brief(line: str, brief: Brief, names: Sequence[str] = ()) -> list[str]:
     if (count := len(text.split())) > brief.max_words + SLACK:
         found.append(f"longer than the brief: {count} words for {brief.max_words}")
     return found
+
+
+def _never_said(text: str, brief: Brief, names: Sequence[str]) -> list[str]:
+    """The brief's ``never_says`` words used outside an artist, title or show name."""
+    given = [plain(name).removeprefix("the ") for name in [*names, *(brief.that_was or ())]]
+    given.append(plain(brief.show or ""))
+    for name in sorted(filter(None, given), key=len, reverse=True):  # longest first
+        text = re.sub(rf"\b{name}\b", " ", text)
+    return [word for word in brief.never_says if re.search(rf"\b{plain(word)}\b", text)]
 
 
 def _said_as_later(line: str, names: Sequence[str]) -> bool:
@@ -264,6 +276,7 @@ def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> B
         own_life=own_life,
         log_notes=slot.notes if kind.name == "spins" else (),
         leave_out=tuple(sorted(rested)),
+        never_says=tuple(persona.get("never_says", [])),
     )
 
 

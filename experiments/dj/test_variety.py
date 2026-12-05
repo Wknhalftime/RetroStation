@@ -204,6 +204,36 @@ def test_next_may_still_be_about_something_else(middle: str) -> None:
     assert off_brief(f"Razor... {middle} On Razor.", brief, ZERO) == []
 
 
+PICKY = {**PROFILE, "persona": {**PROFILE["persona"], "never_says": ["epic", "awesome"]}}  # type: ignore[dict-item]
+
+
+@pytest.mark.parametrize("middle", ["Man, that was epic.", "AWESOME... here it is."])
+def test_a_word_he_never_says_is_off_the_brief(middle: str) -> None:
+    brief = plan([slot(0)], [Said(full_name_at_end=True)], PICKY)[0]
+    [found] = off_brief(f"Razor... {middle} On Razor.", brief)
+    assert "epic" in found or "awesome" in found
+
+
+def test_only_the_whole_word_counts() -> None:
+    brief = plan([slot(0)], [Said(full_name_at_end=True)], PICKY)[0]
+    assert off_brief("Razor... right at the epicenter. On Razor.", brief) == []
+
+
+def test_a_name_may_hold_a_word_he_never_says() -> None:
+    history = [Said(kind="story", full_name_at_end=True)]
+    brief = plan([slot(0, before=("Faith No More", "Epic"))], history, PICKY)[0]
+    line = "Razor... That was Faith No More, Epic. Now the Awesome Snakes, Epic Fail. On Razor."
+    assert brief.that_was
+    assert off_brief(line, brief, ("THE AWESOME SNAKES", "Epic Fail")) == []
+
+
+def test_a_show_name_may_hold_a_word_he_never_says() -> None:
+    history = [Said(kind=kind, full_name_at_end=True) for kind in ("story", "back_sell", "story")]
+    brief = plan([slot(0, shows=("Awesome Hour, tonight at nine",))], history, PICKY)[0]
+    assert brief.show
+    assert off_brief("Razor... Awesome Hour, tonight at nine. On Razor.", brief) == []
+
+
 def test_a_title_that_comes_out_empty_is_not_looked_for() -> None:
     brief = plan([slot(0)], [Said(full_name_at_end=True)], PROFILE)[0]
     line = "Razor... Packers next week. Here's Three Days Grace. On Razor."

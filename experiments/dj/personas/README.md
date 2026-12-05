@@ -9,9 +9,13 @@ so spare detail turns up on air. For the same reason, name no detail outside `lo
 
 | field | what it is for |
 |---|---|
-| `being_himself` | how he sees the world and treats people; his faults |
+| `worldview` | the one idea the rest hangs on |
+| `values` | which of two things wins, so he lands on the same side every day |
+| `being_himself` | how he treats people; his faults |
 | `reading` | what he looks for in a song, a bit of news or something heavy |
 | `communicating` | how he sounds and how he says what he thinks |
+| `words` | how he picks his words |
+| `never_says` | words that are not him; the program sends a break using one back once |
 | `loves`, `cannot_stand` | the sides he takes, the same every day |
 | `own_life` | one small detail, for rare use |
 | `never` | lines he does not cross |
