@@ -10,6 +10,7 @@ PROFILE = {
     "slogan": "The Cutting Edge of Rock",
     "persona": {
         "name": "Jason Mills",
+        "own_life": "A dog named Brisket",
         "details": ["Brisket", "Packers", "Bears"],
         "tics": ["man"],
     },
@@ -49,14 +50,15 @@ def test_a_short_intro_never_gets_a_story_or_a_caller() -> None:
     assert not {"story", "listener"} & set(kinds_over([], 8, room=30))
 
 
-def test_stories_are_three_other_breaks_apart() -> None:
-    chosen = kinds_over([], 9)
-    assert [n for n, kind in enumerate(chosen) if kind == "story"] == [0, 4, 8]
+def test_a_story_is_at_most_every_other_break() -> None:
+    chosen = kinds_over([], 6)
+    assert [n for n, kind in enumerate(chosen) if kind == "story"] == [0, 2, 4]
 
 
 def test_the_other_kinds_take_turns() -> None:
-    chosen = kinds_over([Said(kind="story")], 3, before=BEFORE, notes=("worn out",))
-    assert chosen == ["back_sell", "spins", "bring_in"]
+    chosen = kinds_over([Said(kind="story")], 6, before=BEFORE, notes=("worn out",))
+    others = [kind for kind in chosen if kind != "story"]
+    assert others == ["back_sell", "spins", "bring_in"]
     assert len(set(kinds_over([], 12, before=BEFORE, notes=("worn out",)))) == 7
 
 
@@ -68,7 +70,7 @@ def test_the_brief_carries_what_its_kind_needs() -> None:
     history = [Said(kind="story")]
     brief = plan([slot(0, before=BEFORE, notes=("worn out",))], history, PROFILE)[0]
     assert (brief.kind, brief.that_was, brief.log_notes) == ("back_sell", BEFORE, ())
-    history.append(Said(kind="back_sell"))
+    history += [Said(kind="back_sell"), Said(kind="story")]
     brief = plan([slot(0, before=BEFORE, notes=("worn out",))], history, PROFILE)[0]
     assert (brief.kind, brief.that_was, brief.log_notes) == ("spins", None, ("worn out",))
 
@@ -108,13 +110,18 @@ def test_a_rest_ends_after_three_breaks() -> None:
     assert "man" not in plan([slot(0)], history, PROFILE)[0].leave_out
 
 
-def test_own_life_takes_a_detail_not_used_lately() -> None:
+def test_own_life_is_only_ever_about_his_own_life() -> None:
+    history = [Said(kind=kind) for kind in ("story", "bring_in", "listener", "time_check")]
+    brief = plan([slot(0, 45)], history, PROFILE)[0]
+    assert (brief.kind, brief.own_life) == ("own_life", "Brisket")
+    assert "Brisket" not in brief.leave_out
+    assert {"Packers", "Bears"} <= set(brief.leave_out)
+
+
+def test_no_own_life_break_while_that_detail_rests() -> None:
     history = [Said(kind=kind) for kind in ("story", "bring_in", "listener")]
     history.append(Said(kind="time_check", used=frozenset({"Brisket"})))
-    brief = plan([slot(0, 45)], history, PROFILE)[0]
-    assert (brief.kind, brief.own_life) == ("own_life", "Packers")
-    assert "Packers" not in brief.leave_out
-    assert {"Brisket", "Bears"} <= set(brief.leave_out)
+    assert plan([slot(0, 45)], history, PROFILE)[0].kind != "own_life"
 
 
 def test_what_a_line_used_is_read_back() -> None:

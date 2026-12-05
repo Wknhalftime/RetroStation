@@ -15,7 +15,7 @@ MIN_ROOM = 15
 """Fewer words than this before the singing and a song gets no break."""
 SLACK = 5
 """Words over a brief's limit that are let through."""
-STORY_AFTER = 3  # other breaks between two stories
+STORY_AFTER = 1  # other breaks between two stories: at most every other break
 FULL_AFTER = 2  # breaks ending on the bare station name before the frequency comes round
 NAME_AFTER = 4  # breaks before he says who he is again
 SLOGAN_AFTER = 3
@@ -191,8 +191,10 @@ def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> B
     assert slot.room_words is not None
     persona = profile["persona"]
     details = list(persona.get("details", []))
+    # Only what is part of his own life can be a moment from it; a team he follows is not.
+    mine = [d for d in details if d.lower() in persona.get("own_life", "").lower()]
     recent = frozenset[str]().union(*(said.used for said in history[-REST_FOR:]))
-    life = _own_life(details, recent, history)
+    life = _own_life(mine, recent, history)
     kind = _kind(slot, history, life)
     full = not any(said.full_name_at_end for said in history[-FULL_AFTER:])
     say_name = not any(said.gave_name for said in history[-NAME_AFTER:])

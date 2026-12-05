@@ -48,8 +48,17 @@ def test_good_breaks_are_kept_after_one_request(monkeypatch: pytest.MonkeyPatch)
     assert len(asked) == 1
 
 
-def test_a_break_for_a_song_without_a_brief_goes_back(monkeypatch: pytest.MonkeyPatch) -> None:
-    (kept, settled), asked = run(monkeypatch, [a_break(0), a_break(1)], [])
+def test_a_break_for_a_song_without_a_brief_is_dropped_without_asking_again(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    (kept, settled), asked = run(monkeypatch, [a_break(0), a_break(1)])
+    assert list(kept) == [0]
+    assert settled
+    assert len(asked) == 1
+
+
+def test_an_answer_with_only_unbriefed_songs_goes_back(monkeypatch: pytest.MonkeyPatch) -> None:
+    (kept, settled), asked = run(monkeypatch, [a_break(1)], [a_break(0)])
     assert list(kept) == [0]
     assert settled
     assert "no brief" in asked[1][0]

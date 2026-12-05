@@ -261,7 +261,8 @@ def request_text(
     return (
         f"Station: {json.dumps(profile)}\n"
         f"The day being replayed: {day:%A %d %B %Y}.\n"
-        "Already said today, newest last. Do not reuse their wording, openings or endings: "
+        "Already said today, newest last. Say it differently from these (opening on the "
+        "station name and ending as the brief says are meant to repeat): "
         f"{json.dumps([b.line for b in said[-SAID_LINES:]])}\n"
         "Made up already, never use again: "
         f"{json.dumps(sorted({bit for b in said for bit in b.invented}))}\n"
@@ -345,8 +346,13 @@ def write_checked(
         written = ask(system, asked, search).breaks
         if not written:
             return {**off_brief, **kept}, True
-        rejected = []
+        rejected: list[str] = []
+        unasked: list[Break] = []
         for item in written:
+            if item.song_index not in briefs:
+                print(f"song {item.song_index}: dropped, it has no brief")
+                unasked.append(item)
+                continue
             found = problems(item, songs, briefs, station, used)
             if item.song_index in kept:
                 found.append("already has a break")
@@ -358,6 +364,9 @@ def write_checked(
                 rejected.append(f"({'; '.join(found + misses)}) {item.model_dump_json()}")
             else:
                 kept[item.song_index] = item
+        # Extra breaks are not worth a paid retry, unless they are all there was.
+        if unasked and not (rejected or kept or off_brief):
+            rejected = [f"(no brief for this song) {item.model_dump_json()}" for item in unasked]
         if not rejected:
             return {**off_brief, **kept}, True
         asked = (
