@@ -24,7 +24,7 @@ from pathlib import Path
 from typing import Any
 
 import variety
-from log_facts import notes_for
+from log_facts import notes_for, shows_for
 from prep_store import SavedBreak, day_breaks, save
 from pydantic import BaseModel, ValidationError
 from variety import Brief, Slot, plain
@@ -42,6 +42,7 @@ CLEAR_S = 0.3
 SAID_LINES = 6  # earlier breaks shown so their wording is not used again
 
 log_notes = notes_for  # the station log; replaced by the tests
+log_shows = shows_for
 
 
 class Break(BaseModel):
@@ -228,13 +229,21 @@ def brief_songs(
         for slot in picked
     }
     notes = log_notes(station_id, on_air) if on_air else {}
-    picked = [replace(s, notes=notes.get(by_index[s.index].event_id, ())) for s in picked]
+    shows = log_shows(station_id, on_air) if on_air else {}
+    picked = [
+        replace(
+            slot,
+            notes=notes.get(by_index[slot.index].event_id, ()),
+            shows=shows.get(by_index[slot.index].event_id, ()),
+        )
+        for slot in picked
+    ]
     return variety.plan(picked, history, profile)
 
 
 def _searches(briefs: Mapping[int, Brief]) -> bool:
-    """Only a story needs the news."""
-    return any(brief.kind == "story" for brief in briefs.values())
+    """Only a story or an odd bit of news needs looking up."""
+    return any(brief.kind in variety.NEWS for brief in briefs.values())
 
 
 def request_text(
@@ -256,7 +265,7 @@ def request_text(
         for s in songs
     ]
     search = (
-        f"Search only for the story, for what was news on or before {day:%d %B %Y}."
+        f"Search only for the story or odd news, for what was news on or before {day:%d %B %Y}."
         if _searches(briefs)
         else "There is no search this time: state nothing as fact beyond what is written here."
     )

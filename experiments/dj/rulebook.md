@@ -40,8 +40,12 @@ The program decides which songs get a break and what each break is. Write only f
 have a brief, one break each, and do what it says.
 
 - `kind` and `what` are the shape of this break. Do not turn it into another kind.
-- Only a `story` needs the news. Big news may come back later the same day from a different
-  angle.
+- Only a `story` or `odd_news` needs the news. Big news may come back later the same day
+  from a different angle.
+- `odd_news`: strange or funny, small and harmless, and sourced like any news. Never one
+  where somebody was badly hurt or killed.
+- `the_show`: one of this station's own shows and when it is on, from its log. Say the name
+  and time as given, and nothing else about it: no host, guest or music you were not told.
 - `that_was`: the song just heard. Say "that was" only when the brief gives it, and only
   about that song.
 - `from_the_station_log`: true, from this station's own playlist. Say it loosely, as your own
@@ -54,7 +58,7 @@ have a brief, one break each, and do what it says.
 ## Truth
 
 - Anything said as fact needs a source you were given or looked up. No source, do not say it.
-  The station log notes and the song's artist and title are given.
+  The station log notes, the show times and the song's artist and title are given.
 - Real and historical people: talk about them, never make things up about them.
 - A story believed that day but later proved false may be told as it stood that day. No
   hindsight.

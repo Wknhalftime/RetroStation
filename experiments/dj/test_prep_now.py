@@ -63,12 +63,18 @@ class Station:
         monkeypatch.setattr(voice, "STORE", tmp / "prep.db")
         monkeypatch.setattr(writer, "ask", self._ask)
         monkeypatch.setattr(writer, "log_notes", self._log_notes)
+        self.shows_looked_up: list[dict[str, datetime]] = []
+        monkeypatch.setattr(writer, "log_shows", self._log_shows)
         monkeypatch.setattr(writer, "vocal_start_s", lambda artist, title, length: 40.0)
         monkeypatch.setattr(voice, "speak", lambda line: sample)
 
     def _log_notes(self, station_id: str, songs: dict[str, datetime]) -> dict[str, tuple[str, ...]]:
         self.looked_up.append(dict(songs))
         return {event_id: ("in heavy rotation here this week",) for event_id in songs}
+
+    def _log_shows(self, station_id: str, songs: dict[str, datetime]) -> dict[str, tuple[str, ...]]:
+        self.shows_looked_up.append(dict(songs))
+        return {event_id: ("Local Edge, tonight at seven",) for event_id in songs}
 
     def coming_up(self, request: int) -> list[dict[str, Any]]:
         coming = self.asked[request].split("Coming up: ")[1].splitlines()[0]
@@ -153,6 +159,7 @@ def test_the_log_is_asked_about_the_chosen_songs_at_their_air_time(
 ) -> None:
     station = Station(tmp_path, monkeypatch)
     station.tune_in(0)
+    assert station.shows_looked_up == station.looked_up
     assert station.looked_up == [
         {
             station.songs[n]["event_id"]: datetime.fromisoformat(station.songs[n]["logged_at"])

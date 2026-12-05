@@ -51,16 +51,37 @@ def test_a_short_intro_never_gets_a_story_or_a_caller() -> None:
     assert not {"story", "listener"} & set(kinds_over([], 8, room=30))
 
 
-def test_a_story_is_at_most_every_other_break() -> None:
+def test_news_is_every_other_break_a_story_then_something_odd() -> None:
     chosen = kinds_over([], 6)
-    assert [n for n, kind in enumerate(chosen) if kind == "story"] == [0, 2, 4]
+    news = {n: kind for n, kind in enumerate(chosen) if kind in ("story", "odd_news")}
+    assert news == {0: "story", 2: "odd_news", 4: "story"}
 
 
 def test_the_other_kinds_take_turns() -> None:
     chosen = kinds_over([Said(kind="story")], 6, before=BEFORE, notes=("worn out",))
-    others = [kind for kind in chosen if kind != "story"]
+    others = [kind for kind in chosen if kind not in ("story", "odd_news")]
     assert others == ["back_sell", "spins", "bring_in"]
-    assert len(set(kinds_over([], 12, before=BEFORE, notes=("worn out",)))) == 7
+    assert len(set(kinds_over([], 12, before=BEFORE, notes=("worn out",)))) == 8
+
+
+SHOWS = ("Local Edge, tonight at seven", "Over The Edge, tonight at eight")
+
+
+def test_a_station_show_is_only_plugged_when_one_is_coming() -> None:
+    assert "promo" not in kinds_over([], 16)
+    assert "promo" in kinds_over([], 16, shows=SHOWS)
+
+
+def test_promos_take_the_coming_shows_in_turn() -> None:
+    history = [Said(kind="story"), Said(kind="back_sell"), Said(kind="story")]
+    first = plan([slot(0, shows=SHOWS)], history, PROFILE)[0]
+    history += [Said(kind="promo"), Said(kind="story")]
+    history += [Said(kind=kind) for kind in ("bring_in", "listener", "time_check", "own_life")]
+    history += [Said(kind="story")]
+    second = plan([slot(0, shows=SHOWS)], history, PROFILE)[0]
+    assert (first.kind, first.show) == ("promo", SHOWS[0])
+    assert (second.kind, second.show) == ("promo", SHOWS[1])
+    assert first.as_request()["the_show"] == SHOWS[0]
 
 
 def test_a_back_sell_needs_the_song_before_and_spins_need_notes() -> None:

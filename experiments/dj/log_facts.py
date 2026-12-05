@@ -7,7 +7,8 @@ Notes are in words, never figures. A lookup that fails means no notes, never no 
 
 from __future__ import annotations
 
-from collections.abc import Iterable, Mapping
+from collections import defaultdict
+from collections.abc import Callable, Iterable, Mapping
 from dataclasses import dataclass
 from datetime import date, datetime, time, timedelta
 
@@ -23,6 +24,22 @@ AWAY_FOR_DAYS = 30
 SOLID_DAYS_OF_60 = 54
 """Fewer logged days than this in the last sixty and the log is too gappy to say "new" or
 "not for a while"."""
+SHOW_WEEKS = 5
+"""A show counts as running if it aired in its slot twice in this many weeks."""
+_HOURS = [
+    "twelve",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten",
+    "eleven",
+]
 
 _PLAYS = r"""
 with me as (
@@ -39,6 +56,18 @@ join track_identities t on t.broadcast_artist_id = me.artist
 join play_events pe on pe.identity_id = t.id
 join playlists pl on pl.id = pe.playlist_id
 where pl.station_id = %(station)s
+"""
+
+_SHOWS = """
+select t.original_title, pe.played_at at time zone 'UTC'
+from play_events pe
+join playlists pl on pl.id = pe.playlist_id
+join track_identities t on t.id = pe.identity_id
+join broadcast_artists a on a.id = t.broadcast_artist_id
+where pl.station_id = %(station)s
+  and a.original_name = 'SPECIAL PROGRAMMING'
+  and (pe.played_at at time zone 'UTC') >= %(since)s
+  and (pe.played_at at time zone 'UTC') < %(now)s
 """
 
 _FIRST_DAY = """
@@ -110,19 +139,72 @@ def describe(spins: Spins, now: datetime, log: Coverage) -> tuple[str, ...]:
     return tuple(notes)
 
 
+def shows_ahead(aired: Iterable[tuple[str, datetime]], now: datetime) -> tuple[str, ...]:
+    """The station's shows due today or tomorrow, soonest first, as said on air.
+
+    Worked out only from airings before ``now``: the weekly slots the station already knew.
+    """
+    slots: dict[tuple[str, int, time], set[date]] = defaultdict(set)
+    since = now - timedelta(weeks=SHOW_WEEKS)
+    for title, at in aired:
+        if since <= at < now and "public affairs" not in title.lower():
+            start = _half_hour(at)
+            slots[title, start.weekday(), start.time()].add(start.date())
+    due: dict[str, datetime] = {}
+    for (title, weekday, at_time), dates in slots.items():
+        for days in (0, 1):
+            start = datetime.combine(now.date() + timedelta(days=days), at_time)
+            if len(dates) > 1 and start.weekday() == weekday and start > now:
+                due[title] = min(start, due.get(title, start))
+    soonest = sorted(due.items(), key=lambda item: item[1])
+    return tuple(f"{title}, {_when(start, now)}" for title, start in soonest)
+
+
+def _half_hour(at: datetime) -> datetime:
+    """The nearest half hour: a show logged at 19:56 starts at eight."""
+    minutes = round((at.hour * 60 + at.minute) / 30) * 30
+    return datetime.combine(at.date(), time.min) + timedelta(minutes=minutes)
+
+
+def _when(start: datetime, now: datetime) -> str:
+    part = "morning" if start.hour < 12 else "afternoon" if start.hour < 18 else "night"
+    if start.date() != now.date():
+        day = f"tomorrow {part}"
+    else:
+        day = "tonight" if part == "night" else f"this {part}"
+    hour = _HOURS[start.hour % 12]
+    return f"{day} at {'half past ' if start.minute else ''}{hour}"
+
+
 def notes_for(station_id: str, songs: Mapping[str, datetime]) -> dict[str, tuple[str, ...]]:
     """Notes by event id for songs going on air at the given station times."""
+    return _from_log(songs, lambda conn, event, now: _notes(conn, station_id, event, now))
+
+
+def shows_for(station_id: str, songs: Mapping[str, datetime]) -> dict[str, tuple[str, ...]]:
+    """The shows worth plugging by event id, at the time each song goes on air."""
+    return _from_log(songs, lambda conn, _, now: _shows(conn, station_id, now))
+
+
+def _shows(conn: psycopg.Connection, station_id: str, now: datetime) -> tuple[str, ...]:
+    since = now - timedelta(weeks=SHOW_WEEKS)
+    values = {"station": station_id, "since": since, "now": now}
+    return shows_ahead([(row[0], row[1]) for row in conn.execute(_SHOWS, values)], now)
+
+
+def _from_log(
+    songs: Mapping[str, datetime],
+    look: Callable[[psycopg.Connection, str, datetime], tuple[str, ...]],
+) -> dict[str, tuple[str, ...]]:
     if not songs:
         return {}
     url = Settings().database_url.replace("postgresql+psycopg", "postgresql")
     try:
         with psycopg.connect(url, connect_timeout=5, options="-c statement_timeout=15000") as conn:
             conn.read_only = True
-            return {
-                event_id: _notes(conn, station_id, event_id, now) for event_id, now in songs.items()
-            }
+            return {event_id: look(conn, event_id, now) for event_id, now in songs.items()}
     except psycopg.Error as failed:
-        print(f"no log notes: {type(failed).__name__}")
+        print(f"nothing from the log: {type(failed).__name__}")
         return {}
 
 

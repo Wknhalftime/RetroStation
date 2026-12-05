@@ -5,9 +5,9 @@ from __future__ import annotations
 import re
 from datetime import date, datetime, timedelta
 
-from log_facts import Coverage, Spins, describe, summarise
+from log_facts import Coverage, Spins, describe, shows_ahead, summarise
 
-NOW = datetime(2004, 12, 5, 10, 29)
+NOW = datetime(2004, 12, 5, 10, 29)  # a Sunday
 FULL = Coverage(first_day=date(2001, 8, 1), days_logged_of_last_60=60)
 
 
@@ -80,3 +80,43 @@ def test_a_song_never_played_here_claims_nothing() -> None:
 def test_notes_never_carry_a_figure() -> None:
     for played in (every(hours=3, count=47), every(hours=7, count=22), [ago(days=12)]):
         assert not re.search(r"\d", notes(played))
+
+
+def aired(title: str, *days: str, at: str = "19:02") -> list[tuple[str, datetime]]:
+    return [(title, datetime.fromisoformat(f"{day} {at}")) for day in days]
+
+
+def test_a_weekly_show_is_named_with_when_it_is_next_on() -> None:
+    log = aired("Local Edge", "2004-11-21", "2004-11-28")
+    assert shows_ahead(log, NOW) == ("Local Edge, tonight at seven",)
+
+
+def test_one_airing_is_not_a_show_to_promise() -> None:
+    twice_that_night = aired("Metal Show", "2004-11-28") + aired("Metal Show", "2004-11-28")
+    assert shows_ahead(twice_that_night, NOW) == ()
+
+
+def test_a_show_that_has_stopped_is_not_promised() -> None:
+    assert shows_ahead(aired("Metal Show", "2004-10-17", "2004-10-24"), NOW) == ()
+
+
+def test_nothing_logged_after_this_moment_is_known() -> None:
+    assert shows_ahead(aired("Local Edge", "2004-12-05", "2004-12-12"), NOW) == ()
+
+
+def test_the_soonest_comes_first_and_half_past_is_said() -> None:
+    log = aired("Rockline", "2004-11-22", "2004-11-29", at="22:30")
+    log += aired("Over The Edge", "2004-11-21", "2004-11-28", at="19:56")
+    assert shows_ahead(log, NOW) == (
+        "Over The Edge, tonight at eight",
+        "Rockline, tomorrow night at half past ten",
+    )
+
+
+def test_a_show_days_away_is_left_for_later() -> None:
+    assert shows_ahead(aired("Local Edge", "2004-11-24", "2004-12-01"), NOW) == ()
+
+
+def test_the_public_affairs_slot_is_not_plugged() -> None:
+    log = aired("Public Affairs Program", "2004-11-21", "2004-11-28", at="17:00")
+    assert shows_ahead(log, NOW) == ()

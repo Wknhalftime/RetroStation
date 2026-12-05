@@ -15,7 +15,8 @@ MIN_ROOM = 15
 """Fewer words than this before the singing and a song gets no break."""
 SLACK = 5
 """Words over a brief's limit that are let through."""
-STORY_AFTER = 1  # other breaks between two stories: at most every other break
+STORY_AFTER = 1  # other breaks between two bits of news: at most every other break
+NEWS = ("story", "odd_news")  # these take turns, and are the only ones that search
 FULL_AFTER = 2  # breaks ending on the bare station name before the frequency comes round
 NAME_AFTER = 4  # breaks before he says who he is again
 SLOGAN_AFTER = 3
@@ -44,7 +45,21 @@ KINDS = (
         None,
         50,
     ),
+    Kind(
+        "odd_news",
+        "Something small and strange that really happened that day or just before: tell it "
+        "like you can hardly believe it, then bring in the song.",
+        None,
+        50,
+    ),
     Kind("back_sell", "Say what that was, one feeling about it, then bring in this one.", 35, 15),
+    Kind(
+        "promo",
+        "Plug the station show you are given: when it is on and why to stick around, then "
+        "the song.",
+        40,
+        25,
+    ),
     Kind(
         "spins",
         "React to what the station log says about this song, as your own memory of the week.",
@@ -66,6 +81,7 @@ class Slot:
     room_words: int | None  # words that fit before the singing; None: cannot be talked before
     before: tuple[str, str] | None = None  # artist and title heard just before it
     notes: tuple[str, ...] = ()  # what the station log says about it
+    shows: tuple[str, ...] = ()  # the station's shows due soon, as said on air
 
 
 @dataclass(frozen=True)
@@ -91,6 +107,7 @@ class Brief:
     that_was: tuple[str, str] | None = None
     own_life: str | None = None
     log_notes: tuple[str, ...] = ()
+    show: str | None = None
     leave_out: tuple[str, ...] = ()
 
     def as_request(self) -> dict[str, Any]:
@@ -107,6 +124,8 @@ class Brief:
             asked["that_was"] = {"artist": self.that_was[0], "title": self.that_was[1]}
         if self.own_life:
             asked["your_own_life"] = self.own_life
+        if self.show:
+            asked["the_show"] = self.show
         if self.log_notes:
             asked["from_the_station_log"] = list(self.log_notes)
         if self.leave_out:
@@ -231,11 +250,13 @@ def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> B
         rested.update(details)
     own_life = life if kind.name == "own_life" else None
     rested.discard(own_life or "")
+    promos = sum(said.kind == "promo" for said in history)
     return Brief(
         index=slot.index,
         kind=kind.name,
         what=kind.what,
         max_words=min(kind.words or slot.room_words, slot.room_words),
+        show=slot.shows[promos % len(slot.shows)] if kind.name == "promo" else None,
         end_with=profile["full_name"] if full else profile["name"],
         say_name=say_name,
         say_slogan=say_slogan,
@@ -255,23 +276,23 @@ def _own_life(
 
 
 def _kind(slot: Slot, history: Sequence[Said], life: str | None) -> Kind:
-    """A story when one is due, otherwise the kind unused longest."""
+    """News when it is due, otherwise anything else; of those, the kind unused longest."""
     assert slot.room_words is not None
     missing = {
         "back_sell": slot.before is None,
         "spins": not slot.notes,
         "own_life": life is None,
+        "promo": not slot.shows,
     }
     able = [
         kind
         for kind in KINDS
         if slot.room_words >= kind.needs_room and not missing.get(kind.name, False)
     ]
-    story_due = not any(said.kind == "story" for said in history[-STORY_AFTER:])
-    if story_due and able[0].name == "story":
-        return able[0]
-    others = [kind for kind in able if kind.name != "story"]
-    return min(others, key=lambda kind: _last(history, lambda said: said.kind == kind.name))
+    news = [kind for kind in able if kind.name in NEWS]
+    due = not any(said.kind in NEWS for said in history[-STORY_AFTER:])
+    pool = news if news and due else [kind for kind in able if kind.name not in NEWS]
+    return min(pool, key=lambda kind: _last(history, lambda said: said.kind == kind.name))
 
 
 def _last(history: Sequence[Said], matches: Callable[[Said], bool]) -> int:

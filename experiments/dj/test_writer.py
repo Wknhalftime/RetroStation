@@ -114,6 +114,8 @@ def test_a_search_is_allowed_only_for_a_story(monkeypatch: pytest.MonkeyPatch) -
     assert asked[0][1] is False
     _, asked = run(monkeypatch, [a_break(0)], briefs={0: brief(0, "story")})
     assert asked[0][1] is True
+    _, asked = run(monkeypatch, [a_break(0)], briefs={0: brief(0, "odd_news")})
+    assert asked[0][1] is True
     assert [tool["name"] for tool in writer.tools_for(False)] == ["submit_breaks"]
     assert [tool["name"] for tool in writer.tools_for(True)] == ["web_search", "submit_breaks"]
 
