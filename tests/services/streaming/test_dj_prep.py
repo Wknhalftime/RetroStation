@@ -53,6 +53,8 @@ def test_the_prep_program_gets_the_request_and_only_one_runs_at_a_time(tmp_path:
         asked = json.loads((tmp_path / "dj" / "prep_request.json").read_text("utf-8"))
         assert asked["station_id"] == str(STATION)
         assert asked["songs"][0]["event_id"] == str(item.event_id)
+        assert item.file is not None and item.file.duration_ms
+        assert asked["songs"][0]["duration_ms"] == item.file.duration_ms
         assert Path(asked["voice_root"]).is_absolute()
     finally:
         assert started is not None

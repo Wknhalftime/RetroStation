@@ -78,5 +78,6 @@ def _song(item: ScheduleItem) -> dict[str, object]:
         "artist": item.artist,
         "title": item.title,
         "path": None if file is None else file.path,
+        "duration_ms": None if file is None else file.duration_ms,
         "cues": None if cues is None else [cues.cue_in_ms, cues.cue_out_ms],
     }

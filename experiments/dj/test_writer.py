@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import io
+import json
+import urllib.request
 from typing import Any
 
 import pytest
@@ -120,3 +123,23 @@ def test_calling_the_song_next_is_sent_back(monkeypatch: pytest.MonkeyPatch) -> 
     (kept, _), asked = run(monkeypatch, [a_break(0, later)], [a_break(0)])
     assert kept[0].line == GOOD
     assert "already playing" in asked[1][0]
+
+
+def test_lyric_timings_are_matched_to_the_files_real_length(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    asked: list[float] = []
+    monkeypatch.setattr(writer, "vocal_start_s", lambda artist, title, length: asked.append(length))
+    row = {"i": 0, "event_id": "e", "at": "11:51", "artist": "A", "title": "T", "path": "p"}
+    row |= {"cues": [0, 244700], "duration_ms": 250160}
+    writer.upcoming([row, {**row, "duration_ms": None}], 0)
+    assert asked == [250.16, 244.7]
+
+
+def test_when_two_timings_disagree_the_earlier_one_is_trusted(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    hits = [{"duration": 200, "syncedLyrics": f"[00:{at}.00] la"} for at in ("18", "08")]
+    reply = json.dumps(hits).encode()
+    monkeypatch.setattr(urllib.request, "urlopen", lambda *a, **k: io.BytesIO(reply))
+    assert writer.vocal_start_s("A", "T", 200) == 8.0

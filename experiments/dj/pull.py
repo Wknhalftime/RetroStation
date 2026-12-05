@@ -52,6 +52,7 @@ def main() -> None:
                 "artist": item.artist,
                 "title": item.title,
                 "path": file.path if file else None,
+                "duration_ms": file.duration_ms if file else None,
                 "ending": str(file.ending) if file and file.ending else None,
                 "cues": points,
             }

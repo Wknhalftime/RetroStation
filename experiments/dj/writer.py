@@ -164,8 +164,8 @@ def vocal_start_s(artist: str, title: str, length_s: float) -> float | None:
             stamp = re.search(r"\[(\d+):(\d+\.\d+)\]\s*[^\s♪]", hit["syncedLyrics"])
             if stamp:
                 starts.append(int(stamp[1]) * 60 + float(stamp[2]))
-    # The median ignores the odd badly timed upload.
-    return sorted(starts)[len(starts) // 2] if starts else None
+    # The median ignores the odd badly timed upload; between two, trust the earlier one.
+    return sorted(starts)[(len(starts) - 1) // 2] if starts else None
 
 
 def with_before(rows: Sequence[Mapping[str, Any]]) -> list[dict[str, Any]]:
@@ -183,7 +183,9 @@ def upcoming(day: list[dict[str, Any]], first: int) -> list[Upcoming]:
     songs = []
     for row in [r for r in day[first:] if r["path"] and r["cues"]][:LOOK_AHEAD]:
         cue_in_s, cue_out_s = row["cues"][0] / 1000, row["cues"][1] / 1000
-        vocals = vocal_start_s(row["artist"], row["title"], cue_out_s)
+        # Uploads are matched by the whole file's length, which the cue-out point is not.
+        length_s = row["duration_ms"] / 1000 if row.get("duration_ms") else cue_out_s
+        vocals = vocal_start_s(row["artist"], row["title"], length_s)
         window = None if vocals is None else vocals - cue_in_s
         songs.append(
             Upcoming(
