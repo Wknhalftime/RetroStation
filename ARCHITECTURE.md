@@ -144,6 +144,16 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   so it can pass the total within a run (capped; resets next run).
 - The checks are the liner PG integration tests (`tests/integration/*liner*`).
 
+## DJ voice tracks (EXPERIMENTAL, branch `experiment/dj`)
+
+- Off unless `DJ_VOICE_TRACKS=true`; then `StreamPorts.voice_tracks` reads
+  `stream_work_dir/dj/<station_id>/<event_id>.wav` + `.json` (`services/streaming/voice_tracks.py`).
+- A song with a voice track that ends before its vocals is sent with a `dj_voice` annotation.
+  A liner due right before it does not play; the count runs on, so it plays at the next gap.
+  Never on a landing.
+- `session.liq` resolves the voice in the fetch worker, pushes it on its own `voice` queue 1.5 s
+  before the outgoing song hands over (or at the song's start), and ducks the music under it.
+
 ## Liners on air: a third kind of stream item, timeless
 
 - `StreamService.item` hands out three kinds of item: a song (`Assigned`), the sign-off

@@ -75,6 +75,7 @@ from backend.services.streaming.service import (
     StreamServiceConfig,
 )
 from backend.services.streaming.sign_off import sign_off_folder
+from backend.services.streaming.voice_tracks import FolderVoiceTracks
 from backend.services.streaming.watchdog import run_freeze_watchdog
 from backend.tasks.stream_cue_tasks import request_cue_analysis
 from backend.websocket import (
@@ -224,6 +225,9 @@ def build_stream_ports(settings: Settings, start_engine: EngineStarter) -> Strea
         cue_reread_repos=_cue_reread_repos(settings.database_url),
         sleep=asyncio.sleep,
         cue_reports=CueReporter(request_cue_analysis),
+        voice_tracks=(
+            FolderVoiceTracks(settings.stream_work_dir / "dj") if settings.dj_voice_tracks else None
+        ),
     )
 
 

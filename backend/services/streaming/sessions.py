@@ -56,6 +56,8 @@ class Assigned:
     ref: ItemRef
     item: ScheduleItem
     offset_ms: int
+    voice: str | None = None
+    """EXPERIMENTAL: the DJ voice track the engine talks over this song's intro."""
 
 
 @dataclass(frozen=True)

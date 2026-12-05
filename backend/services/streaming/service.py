@@ -131,6 +131,7 @@ from backend.services.streaming.sessions import (
     songs_since_liner,
 )
 from backend.services.streaming.sign_off import SIGN_OFF_KEY, stored_sign_off
+from backend.services.streaming.voice_tracks import VoiceTracks
 from backend.services.streaming.watchdog import PlayingSpan, freeze_deadline
 
 __all__ = [
@@ -191,6 +192,8 @@ class StreamPorts:
     """Waits on the loop's monotonic clock (D47); the 1 s now-playing delay uses it. Tests
     inject a gate."""
     cue_reports: NoCueReports = field(default_factory=IgnoredReports)
+    voice_tracks: VoiceTracks | None = None
+    """EXPERIMENTAL DJ: ``None`` (the default) talks over nothing."""
     """Where a song sent without cues is reported (D79); ``IgnoredReports`` in the D2 rigs."""
     shuffle: Shuffle = random.shuffle
     """Shuffles a session's liner ids in place (plan note 11); tests inject a fixed order."""
@@ -452,7 +455,10 @@ def _payload(
         return final_payload(seq, assigned)
     if isinstance(assigned, LinerSlot):
         return liner_payload(seq, assigned)
-    return landing_payload(seq, assigned.item, assigned.offset_ms, timing)
+    payload = landing_payload(seq, assigned.item, assigned.offset_ms, timing)
+    if assigned.voice is None:
+        return payload
+    return replace(payload, annotations={**payload.annotations, "dj_voice": assigned.voice})
 
 
 def _flagged(assigned: Assigned | FinalClip | LinerSlot) -> dict[str, str | None]:
@@ -878,7 +884,8 @@ class StreamService:
             _landing_assigned, session.load_day, self._placed(call, session)
         )
         session = self._authorised(call)
-        return self._assign(call, session, self._before_liner_if_due(session, call.seq, landing))
+        landing = await self._before_liner_unless_voiced(session, call.seq, landing)
+        return self._assign(call, self._authorised(call), landing)
 
     async def _after_landing(self, call: ItemCall, session: StreamSession) -> ItemPayload:
         """A later seq (plan note 8): the walk to the next song comes first, so the end of the
@@ -903,13 +910,43 @@ class StreamService:
             if final is None:
                 raise
             return final
-        if isinstance(previous, Assigned):  # the slot before was a song, never a liner
+        voice = await self._voice_for(session, following)
+        session = self._authorised(call)
+        # A voice track takes the liner's turn; the count runs on, so it plays next time.
+        if voice is None and isinstance(previous, Assigned):  # never a liner after a liner
             liner = await self._liner_after(call, session, previous, following)
             if liner is not None:
                 return liner  # the song walked to is walked again for the next seq
         following = await self._with_stored_cues(following)  # D85; never seq 0 (D86c)
         session = self._authorised(call)
-        return self._assign(call, session, self._before_liner_if_due(session, call.seq, following))
+        following = await self._before_liner_unless_voiced(session, call.seq, following)
+        if voice is not None:
+            following = replace(following, voice=voice)
+        return self._assign(call, self._authorised(call), following)
+
+    async def _voice_for(self, session: StreamSession, song: Assigned) -> str | None:
+        """EXPERIMENTAL: the DJ's voice track over ``song``'s intro, if there is one. Only a
+        song played from its top has one, and none without the voice-track port."""
+        tracks, station_id = self._ports.voice_tracks, session.station_id
+        if tracks is None or station_id is None or song.offset_ms != 0:
+            return None
+        return await asyncio.to_thread(tracks.for_song, station_id, song.item)
+
+    async def _before_liner_unless_voiced(
+        self, session: StreamSession, seq: int, song: Assigned
+    ) -> Assigned:
+        """``_before_liner_if_due``, except that a voice track over the song after ``song``
+        takes the liner's turn, so ``song`` keeps its normal ending."""
+        quick = self._before_liner_if_due(session, seq, song)
+        if quick is song or self._ports.voice_tracks is None:
+            return quick
+        try:
+            following = await asyncio.to_thread(
+                _following, session.load_day, song.ref, self._config.timing
+            )
+        except EndOfScheduleError:
+            return quick
+        return song if await self._voice_for(session, following) else quick
 
     def _before_liner_if_due(self, session: StreamSession, seq: int, song: Assigned) -> Assigned:
         """``song`` with a long tail's quick fade (EOM ending rules: 1 s, not 2 s) when the

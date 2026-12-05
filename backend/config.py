@@ -70,6 +70,9 @@ class Settings(BaseSettings):
     # Physical cores kept for listener sessions (R18): sessions run there at above-normal
     # priority and the harness keeps off them; D91's listener limit is 4 a core. 0: none.
     stream_reserved_cores: int = 2
+    # EXPERIMENTAL DJ (branch experiment/dj): talk the voice tracks found in
+    # <stream_work_dir>/dj over song intros. Off by default.
+    dj_voice_tracks: bool = False
 
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
 
