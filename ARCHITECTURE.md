@@ -1198,7 +1198,10 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
     MusicBrainz. Its transport guard lets out only the name + title recording search and the
     `arid:` alias search; C68, C18, confirmations and work links are held at 0; the tail is
     held to 4,100 calls on the copy across runs (its ledger is the copy's fill rows); and the
-    re-checks are counted, never run (`--out` saves their names).
+    re-checks are counted, never run (`--out` saves their names). Each request the guard lets
+    out gets its outcome (its status code or the exception's class; a non-2xx one's
+    Retry-After and body excerpt), counted in a live run's output and, given `--outcomes`, a
+    new file, written to it as JSON Lines as each request ends.
 - **Hand-offs:** every task-to-task hand-off goes through `tasks/_enqueue_chain.enqueue_or_log`
   (AUD-R012 (1), AUD-R014). The watcher poll also passes `on_failure` to release its staged
   folders, so a failed hand-off is retried on the next poll.
