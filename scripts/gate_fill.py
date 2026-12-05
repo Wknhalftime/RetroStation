@@ -4,6 +4,7 @@
     uv run python scripts/gate_fill.py --dsn <copy> --report
     uv run python scripts/gate_fill.py --dsn <copy> --smoke
     uv run python scripts/gate_fill.py --dsn <copy> --live --payoff N --tail N [--out <file>]
+        [--outcomes <file>]
 
 ``--live`` makes REAL MusicBrainz calls: each run on Lance's own OK only. ``--report`` alone reads
 the copy and writes nothing. ``--smoke`` writes one fill row and makes no request: the zero-call
@@ -24,6 +25,16 @@ step before the first live run.
   counts what it lets through. C68's search has the payoff's shape, so the guard can't see it:
   each batch's plan is checked before its first call, and its counts after its last; a zeroed
   tier's call stops the run either way.
+- **The outcomes:** the fill counts a 429 or 5xx, a timeout, a network error and a dropped
+  connection alike as a failed call, so the guard keeps each request's own outcome: when it went
+  out (UTC), its kind, and its status code, or the class and first 200 characters of what the
+  transport raised (a body that fails partway keeps its status too); a non-2xx one also holds its
+  Retry-After and its body's first 200 characters. The guard reads each body before the client
+  does and hands the same bytes on, so the fill reads every response as before, and anything
+  raised goes on unchanged. A live run prints them counted, by status code then exception class,
+  and the Retry-After values seen, right after what the guard let through. Given ``--outcomes``,
+  it writes them to that file as JSON Lines, each as its request ends, so a killed run keeps the
+  ones before. The file must be new: one that exists is refused before the run connects.
 - **In process:** ``mb_cache_fill_task``, then each batch it queues, through ``call_local``,
   inside ``gate.stubbed_hand_offs`` with Huey's ``enqueue`` captured, so nothing reaches a queue.
   The run ends by the app's own limits (its 120 minutes, 5 refusals in a row); the driver has no
@@ -53,16 +64,17 @@ step before the first live run.
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from collections import Counter
-from collections.abc import Collection, Iterable, Iterator, Mapping, Sequence
+from collections.abc import Callable, Collection, Iterable, Iterator, Mapping, Sequence
 from contextlib import ExitStack, contextmanager
-from dataclasses import dataclass, field, replace
+from dataclasses import asdict, dataclass, field, replace
 from datetime import UTC, datetime
 from pathlib import Path
-from types import MappingProxyType
-from typing import Any, NoReturn, Protocol
+from types import MappingProxyType, TracebackType
+from typing import Any, NoReturn, Protocol, TextIO
 from unittest import mock
 
 import httpx
@@ -180,13 +192,116 @@ def _kind_of(request: httpx.Request) -> str | None:
     return kind if shape.fullmatch(queries[0]) else None
 
 
+EXCERPT = 200
+"""An outcome keeps this many characters of an exception's message or a non-2xx body."""
+
+
+@dataclass(frozen=True)
+class Outcome:
+    """How one request the guard let through ended: its status code, or what the transport
+    raised (with the status too when a body failed partway); a non-2xx one with its Retry-After
+    and its body's first characters."""
+
+    at: str  # when it went out, UTC ISO 8601
+    kind: str
+    status: int | None = None
+    error: str | None = None  # the exception's class name
+    message: str | None = None
+    retry_after: str | None = None
+    body: str | None = None
+
+    def record(self) -> dict[str, Any]:
+        """The outcome as one JSON object: every field, null where it doesn't apply."""
+        return asdict(self)
+
+
+def _utc_now() -> datetime:
+    return datetime.now(UTC)
+
+
+def _read_through(response: httpx.Response) -> bytes | None:
+    """*response*'s body as the transport sent it, the stream given back and replaced by the
+    same bytes, so the client reads it as before; None for a stream a sync client can't read."""
+    stream = response.stream
+    if not isinstance(stream, httpx.SyncByteStream):
+        return None
+    try:
+        raw = b"".join(stream)
+    finally:
+        stream.close()
+    response.stream = httpx.ByteStream(raw)
+    return raw
+
+
+def _text_of(response: httpx.Response, raw: bytes) -> str:
+    """*raw* as *response*'s text, its content encoding undone; as UTF-8 when that fails."""
+    try:
+        return httpx.Response(response.status_code, headers=response.headers, content=raw).text
+    except httpx.DecodingError:
+        return raw.decode("utf-8", "replace")
+
+
+@dataclass
+class _InFlight:
+    """One request let through, from when it goes out until it ends: its outcome kept however it
+    ends. Anything raised goes on unchanged."""
+
+    at: str
+    kind: str
+    keep: Callable[[Outcome], None]
+    status: int | None = None
+    retry_after: str | None = None
+    body: str | None = None
+
+    def __enter__(self) -> _InFlight:
+        return self
+
+    def __exit__(
+        self,
+        exc_type: type[BaseException] | None,
+        exc: BaseException | None,
+        traceback: TracebackType | None,
+    ) -> None:
+        self.keep(
+            Outcome(
+                at=self.at,
+                kind=self.kind,
+                status=self.status,
+                error=None if exc is None else type(exc).__name__,
+                message=None if exc is None else str(exc)[:EXCERPT],
+                retry_after=self.retry_after,
+                body=self.body,
+            )
+        )
+
+    def heard(self, response: httpx.Response) -> None:
+        """The answer's status, then its body read through; a non-2xx one's Retry-After and
+        text kept."""
+        self.status = response.status_code
+        if not response.is_success:
+            self.retry_after = response.headers.get("Retry-After")
+        raw = _read_through(response)
+        if raw is not None and not response.is_success:
+            self.body = _text_of(response, raw)[:EXCERPT]
+
+
 @dataclass
 class RequestGuard:
-    """Lets through only *kinds* of request, counting each; anything else raises
-    ``OtherRequestError`` before it leaves."""
+    """Lets through only *kinds* of request, counting each and keeping its outcome (written to
+    *log* too, when given, a JSON line each); anything else raises ``OtherRequestError`` before
+    it leaves."""
 
     kinds: frozenset[str]
     passed: Counter[str] = field(default_factory=Counter)
+    outcomes: list[Outcome] = field(default_factory=list)
+    log: TextIO | None = None
+    now: Callable[[], datetime] = field(default=_utc_now)
+
+    def keep(self, outcome: Outcome) -> None:
+        self.outcomes.append(outcome)
+        if self.log is not None:
+            self.log.write(json.dumps(outcome.record()) + "\n")
+            self.log.flush()
 
     def check(self, request: httpx.Request) -> str:
         kind = _kind_of(request)
@@ -200,12 +315,16 @@ class RequestGuard:
     @contextmanager
     def installed(self) -> Iterator[RequestGuard]:
         """The guard on the transport every sync client sends through, so each hop of a redirect
-        is checked too; an async request is refused outright (the fill makes none)."""
+        is checked too, and each one let through gets its outcome; an async request is refused
+        outright (the fill makes none)."""
         send = httpx.HTTPTransport.handle_request
 
         def guarded(transport: httpx.HTTPTransport, request: httpx.Request) -> httpx.Response:
-            self.check(request)
-            return send(transport, request)
+            kind = self.check(request)
+            with _InFlight(self.now().isoformat(), kind, self.keep) as flight:
+                response = send(transport, request)
+                flight.heard(response)
+            return response
 
         async def refused(_transport: httpx.AsyncHTTPTransport, request: httpx.Request) -> NoReturn:
             raise OtherRequestError(f"the guard refused an async {request.method} {request.url}")
@@ -215,6 +334,57 @@ class RequestGuard:
             mock.patch.object(httpx.AsyncHTTPTransport, "handle_async_request", refused),
         ):
             yield self
+
+
+# --- the outcomes -------------------------------------------------------------------------------
+
+
+def _counted_under(outcome: Outcome) -> tuple[int, int, str]:
+    """Where *outcome* is counted, as a sort key ending in its label: a status code by number,
+    then an exception's class (a body that failed partway counts under its exception)."""
+    if outcome.error is not None:
+        return 1, 0, outcome.error
+    return 0, outcome.status or 0, str(outcome.status)
+
+
+def outcomes_line(outcomes: Iterable[Outcome]) -> str:
+    counts = Counter(_counted_under(outcome) for outcome in outcomes)
+    shown = ", ".join(f"{label} × {n:,}" for (_, _, label), n in sorted(counts.items()))
+    return f"outcomes: {shown or 'none'}"
+
+
+def _seconds_first(value: str) -> tuple[bool, int, str]:
+    """A Retry-After's sort key: seconds by number, then any other value (a date) as text."""
+    seconds = value.isascii() and value.isdecimal()
+    return not seconds, int(value) if seconds else 0, value
+
+
+def retry_after_line(outcomes: Iterable[Outcome]) -> str:
+    seen = Counter(outcome.retry_after for outcome in outcomes if outcome.retry_after is not None)
+    shown = ", ".join(f"{value} × {seen[value]:,}" for value in sorted(seen, key=_seconds_first))
+    return f"Retry-After seen: {shown or 'none'}"
+
+
+def _exists(path: Path) -> str:
+    return f"--outcomes {path} already exists: a run's outcomes go in a new file"
+
+
+def open_outcomes(path: Path) -> TextIO:
+    """*path*, made for a run's outcomes: one that exists is refused, so no run's records are
+    written over."""
+    try:
+        return path.open("x", encoding="utf-8", newline="\n")
+    except FileExistsError:
+        raise SystemExit(_exists(path)) from None
+
+
+@contextmanager
+def _outcomes_log(path: Path | None) -> Iterator[TextIO | None]:
+    if path is None:
+        yield None
+        return
+    with open_outcomes(path) as log:
+        yield log
 
 
 # --- zero checks --------------------------------------------------------------------------------
@@ -699,11 +869,14 @@ def _save_rechecks(path: Path, capture: _Capture) -> None:
     gate_common.write_doc(path, doc)
 
 
-def _hand_over(guard: RequestGuard, capture: _Capture, out: Path | None) -> None:
-    """What the run let out and handed on, *out* written with the re-checks' names: after every
-    run, a killed or failed one too."""
+def _hand_over(guard: RequestGuard, capture: _Capture, out: Path | None, *, live: bool) -> None:
+    """What the run let out, how a live run's requests ended, and what it handed on, *out*
+    written with the re-checks' names: after every run, a killed or failed one too."""
     let_through = ", ".join(f"{n:,} {kind}" for kind, n in sorted(guard.passed.items()))
     print(f"the guard let through: {let_through or 'nothing'}")
+    if live:
+        print(outcomes_line(guard.outcomes))
+        print(retry_after_line(guard.outcomes))
     print(f"re-checks: {len(capture.rechecks):,} hand-offs, counted and not run (D24)")
     if out is not None:
         _save_rechecks(out, capture)
@@ -726,17 +899,19 @@ def _fill(bare: str, args: argparse.Namespace) -> int:
                 f" of {D4_TAIL_TOTAL:,} calls used on this copy, {left:,} left"
             )
         limits = fill_limits(FILL_LIMITS, payoff=args.payoff, tail=args.tail)
-        guard, zeroed = RequestGuard(LIVE_KINDS), ZEROED
+        kinds, zeroed = LIVE_KINDS, ZEROED
     else:
         limits = smoke_limits(FILL_LIMITS)
-        guard, zeroed = RequestGuard(SMOKE_KINDS), frozenset(FillTier)
+        kinds, zeroed = SMOKE_KINDS, frozenset(FillTier)
     print(f"{'live run' if args.live else 'smoke'} on {gate_common.dbname_of(bare)}")
     _print_limits(limits)
     capture = _Capture()
-    try:
-        stopped = _drive(limits, guard, zeroed, capture)
-    finally:
-        _hand_over(guard, capture, args.out)
+    with _outcomes_log(args.outcomes) as log:
+        guard = RequestGuard(kinds, log=log)
+        try:
+            stopped = _drive(limits, guard, zeroed, capture)
+        finally:
+            _hand_over(guard, capture, args.out, live=args.live)
     if stopped is not None:
         print(stopped)
     print_report(read_report(bare), gate_common.dbname_of(bare))
@@ -755,6 +930,9 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument("--payoff", type=int, help="a live run's payoff cap")
     parser.add_argument("--tail", type=int, help="a live run's tail cap")
     parser.add_argument("--out", type=Path, help="a live run's re-checks' names (JSON)")
+    parser.add_argument(
+        "--outcomes", type=Path, help="a live run's request outcomes (JSON Lines, a new file)"
+    )
     return parser
 
 
@@ -766,13 +944,16 @@ def _refuse_cap(flag: str, cap: int, ceiling: int, what: str) -> None:
 
 
 def _refuse_mode(args: argparse.Namespace) -> None:
-    """One mode; caps with a live run only, and both of them, within D4's ceilings."""
+    """One mode; caps with a live run only, and both of them, within D4's ceilings; an outcomes
+    file with a live run only, and a new one."""
     modes = [flag for flag in ("--live", "--smoke", "--report") if getattr(args, flag[2:])]
     if len(modes) != 1:
         given = f", not {' and '.join(modes)}" if modes else " (no call without --live)"
         raise SystemExit(f"name one of --live, --smoke or --report{given}")
     extras = [
-        flag for flag in ("--payoff", "--tail", "--out") if getattr(args, flag[2:]) is not None
+        flag
+        for flag in ("--payoff", "--tail", "--out", "--outcomes")
+        if getattr(args, flag[2:]) is not None
     ]
     if not args.live:
         if extras:
@@ -782,6 +963,8 @@ def _refuse_mode(args: argparse.Namespace) -> None:
         raise SystemExit("a live run names its caps: --payoff and --tail")
     _refuse_cap("--payoff", args.payoff, PAYOFF_CEILING, "D4's payoff cap for a run")
     _refuse_cap("--tail", args.tail, D4_TAIL_TOTAL, "D4's tail in all (D23)")
+    if args.outcomes is not None and args.outcomes.exists():
+        raise SystemExit(_exists(args.outcomes))
 
 
 def main(argv: Sequence[str] | None = None) -> int:
