@@ -30,7 +30,7 @@ KEY_NAME = "RETRODJ_ANTHROPIC_API_KEY"
 MODEL = "claude-opus-5-5"
 LOOK_AHEAD = 4
 QUIET_AFTER_A_BREAK = 2
-WORDS_PER_SECOND = 2.7
+WORDS_PER_SECOND = 2.3  # measured: a break with pauses ran 2.4
 LEAD_S = 1.5
 CLEAR_S = 0.3
 
@@ -57,6 +57,7 @@ class Upcoming:
     artist: str
     title: str
     window_s: float | None
+    cue_in_s: float = 0.0
 
 
 def _strings() -> dict[str, Any]:
@@ -153,7 +154,9 @@ def upcoming(day: list[dict[str, Any]], first: int) -> list[Upcoming]:
         vocals = vocal_start_s(row["artist"], row["title"], cue_out_s)
         window = None if vocals is None else vocals - cue_in_s
         songs.append(
-            Upcoming(row["i"], row["event_id"], row["at"], row["artist"], row["title"], window)
+            Upcoming(
+                row["i"], row["event_id"], row["at"], row["artist"], row["title"], window, cue_in_s
+            )
         )
     return songs
 
@@ -297,7 +300,7 @@ def main() -> None:
                 song.event_id,
                 day.isoformat(),
                 line=said.line,
-                vocals_at_s=song.window_s,
+                vocals_at_s=None if song.window_s is None else song.window_s + song.cue_in_s,
                 sources=tuple(said.sources),
                 invented=tuple(said.invented),
                 memory=tuple(said.memory),
