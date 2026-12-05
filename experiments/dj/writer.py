@@ -60,6 +60,14 @@ class Upcoming:
     cue_in_s: float = 0.0
 
 
+def load_profile(path: Path) -> dict[str, Any]:
+    """A station profile, with its DJ's personality filled in from personas/."""
+    profile: dict[str, Any] = json.loads(path.read_text("utf-8"))
+    persona = HERE / "personas" / f"{profile['persona']}.json"
+    profile["persona"] = json.loads(persona.read_text("utf-8"))
+    return profile
+
+
 def _strings() -> dict[str, Any]:
     return {"type": "array", "items": {"type": "string"}}
 
@@ -268,7 +276,7 @@ def main() -> None:
     day_file, first = Path(args[0]), int(args[1])
     rows = json.loads(day_file.read_text("utf-8"))
     day = date.fromisoformat(re.search(r"\d{4}-\d{2}-\d{2}", day_file.name)[0])  # type: ignore[index]
-    profile = json.loads((HERE / "station_WZOR.json").read_text("utf-8"))
+    profile = load_profile(HERE / "station_WZOR.json")
     station_id = rows[0]["station_id"]
     saved = day_breaks(STORE, station_id, day.isoformat())
     songs = upcoming(rows, first)

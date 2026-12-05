@@ -23,9 +23,8 @@ from prep_store import SavedBreak, day_breaks
 
 def profile_for(station_id: str) -> dict[str, Any] | None:
     for path in sorted(writer.HERE.glob("station_*.json")):
-        profile: dict[str, Any] = json.loads(path.read_text("utf-8"))
-        if profile.get("station_id") == station_id:
-            return profile
+        if json.loads(path.read_text("utf-8")).get("station_id") == station_id:
+            return writer.load_profile(path)
     return None
 
 
