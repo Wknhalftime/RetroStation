@@ -25,6 +25,8 @@ _DAY_PART = re.compile(
     r"\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|this)"
     r" (?:morning|afternoon|evening)\b"
 )
+# A full stop, "?" or "!" ends a sentence; "..." is only a pause.
+_SENTENCE_END = re.compile(r"(?<!\.)[.!?](?=\s|$)")
 
 
 @dataclass(frozen=True)
@@ -183,7 +185,7 @@ def off_brief(line: str, brief: Brief, names: Sequence[str] = ()) -> list[str]:
     """
     text = plain(line)
     found = []
-    if _said_as_later(text, names):
+    if _said_as_later(line, names):
         found.append("calls this song next: it is already playing, so it is now")
     if not text.endswith(plain(brief.end_with)):
         found.append(f"does not end with {brief.end_with!r}")
@@ -192,13 +194,17 @@ def off_brief(line: str, brief: Brief, names: Sequence[str] = ()) -> list[str]:
     return found
 
 
-def _said_as_later(text: str, names: Sequence[str]) -> bool:
-    """Whether plain ``text`` speaks of one of ``names`` as still to come."""
+def _said_as_later(line: str, names: Sequence[str]) -> bool:
+    """Whether a sentence of ``line`` speaks of one of ``names`` as still to come."""
+    sentences = [plain(part) for part in _SENTENCE_END.split(line.replace("…", "..."))]
     for name in names:
-        said = f"(?:the )?{re.escape(plain(name).removeprefix('the '))}"
+        bare = plain(name).removeprefix("the ")
+        if not bare:
+            continue
+        said = f"(?:the )?{re.escape(bare)}"
         before = rf"\b(?:next up|next|coming up)(?: is| its| heres)? {said}\b"
         after = rf"\b{said}(?: is| its)?(?: coming up| up)? next\b|\b{said} coming up\b"
-        if re.search(f"{before}|{after}", text):
+        if any(re.search(f"{before}|{after}", sentence) for sentence in sentences):
             return True
     return False
 

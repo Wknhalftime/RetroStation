@@ -170,7 +170,20 @@ def test_the_song_being_talked_over_is_never_next(middle: str) -> None:
     assert off_brief(f"Razor... {middle} On Razor.", brief, ZERO)
 
 
-def test_next_may_still_be_about_something_else() -> None:
+@pytest.mark.parametrize(
+    "middle",
+    [
+        "All Request is up next. Now, Smashing Pumpkins, Zero.",
+        "The All Request Show's next. Smashing Pumpkins, Zero.",
+        "Guess what's up next? Smashing Pumpkins... Zero.",
+    ],
+)
+def test_next_may_still_be_about_something_else(middle: str) -> None:
     brief = plan([slot(0)], [Said(full_name_at_end=True)], PROFILE)[0]
-    line = "Razor... All Request is up next. Now, Smashing Pumpkins, Zero. On Razor."
-    assert off_brief(line, brief, ZERO) == []
+    assert off_brief(f"Razor... {middle} On Razor.", brief, ZERO) == []
+
+
+def test_a_title_that_comes_out_empty_is_not_looked_for() -> None:
+    brief = plan([slot(0)], [Said(full_name_at_end=True)], PROFILE)[0]
+    line = "Razor... Packers next week. Here's Three Days Grace. On Razor."
+    assert off_brief(line, brief, ("THREE DAYS GRACE", "")) == []
