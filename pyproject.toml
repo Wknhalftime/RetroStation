@@ -68,7 +68,9 @@ testpaths = ["tests"]
 asyncio_mode = "auto"
 # pytest-randomly is installed for the audit but kept opt-in (`poe tests` passes
 # -p randomly), so everyday runs and CI keep file order until that is ruled on.
-addopts = "-n logical -p no:randomly"
+# --dist loadgroup: like load balancing, but tests marked xdist_group share one worker
+# (tests/conftest.py pins the whole-database gate tests that way). Ignored with -n 0.
+addopts = "-n logical --dist loadgroup -p no:randomly"
 # Per-test hang ceiling. Catches deadlocks (e.g. a runaway TRUNCATE blocked on
 # a leaked ACCESS EXCLUSIVE lock) before they consume the whole CI job. Use
 # @pytest.mark.timeout(N) on individual tests that legitimately need longer.
