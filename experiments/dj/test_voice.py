@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pytest
 import voice
-from prep_store import SavedBreak, save
+from prep_store import SavedBreak, day_breaks, save
 
 
 def spoken(folder: Path, seconds: float) -> Path:
@@ -47,6 +47,22 @@ def test_a_break_waits_for_the_song_only_when_there_is_room(
 
     assert placed is not None
     assert start_of(folder, "e") == starts_after_s
+
+
+def test_a_break_that_had_to_lead_in_is_saved_as_leading_in(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    store = tmp_path / "prep.db"
+    monkeypatch.setattr(voice, "STORE", store)
+    monkeypatch.setattr(voice, "speak", lambda line: spoken(tmp_path, 4.0))
+    day = "2004-12-05"
+    save(store, SavedBreak("s", "waits", day, line="Razor.", vocals_at_s=20.0, late_s=2.5))
+    save(store, SavedBreak("s", "tight", day, line="Razor.", vocals_at_s=6.0, late_s=2.5))
+
+    voice.voice_day("s", day, {"waits": 0.0, "tight": 0.0}, tmp_path / "dj")
+
+    saved = day_breaks(store, "s", day)
+    assert (saved["waits"].late_s, saved["tight"].late_s) == (2.5, 0.0)
 
 
 def test_each_break_starts_as_it_was_planned_to(

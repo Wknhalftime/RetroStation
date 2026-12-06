@@ -305,20 +305,18 @@ def _said_as_later(line: str, names: Sequence[str]) -> bool:
     return False
 
 
-def _waits_for_song(slot: Slot, history: Sequence[Said]) -> bool:
-    """Whether this break starts after its song has hit: when it fits, and none did just now."""
+def _waits_for_song(slot: Slot, kind: Kind, history: Sequence[Said]) -> bool:
+    """Whether this break starts after its song has hit: when its kind still fits the room left
+    and none waited just now. A turn that does not suit passes on to the next break."""
     return (
         bool(history)
-        and (slot.late_words or 0) >= MIN_ROOM
+        and (slot.late_words or 0) >= max(MIN_ROOM, kind.needs_room)
         and not any(said.late for said in history[-LATE_AFTER:])
     )
 
 
 def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> Brief:
     assert slot.room_words is not None
-    late = _waits_for_song(slot, history)
-    if late:  # the room it has is what is left once it has waited
-        slot = replace(slot, room_words=slot.late_words)
     persona = profile["persona"]
     details = list(persona.get("details", []))
     # Only what is part of his own life can be a moment from it; a team he follows is not.
@@ -330,6 +328,9 @@ def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> B
     moment = slot.moments[told] if told < len(slot.moments) else None
     life = moment or _own_life(mine, recent, history)
     kind = _kind(slot, history, life)
+    late = _waits_for_song(slot, kind, history)
+    if late:  # the room it has is what is left once it has waited
+        slot = replace(slot, room_words=slot.late_words)
     full = not any(said.full_name_at_end for said in history[-FULL_AFTER:])
     say_name = not any(said.gave_name for said in history[-NAME_AFTER:])
     say_slogan = (

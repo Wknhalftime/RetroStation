@@ -235,7 +235,7 @@ def test_a_break_may_not_start_like_one_of_the_last_two() -> None:
     assert off_brief("Razor... man, it's cold. Jet. On Razor.", brief) == []
 
 
-def late_slot(room: int = 60, late: int | None = 40) -> Slot:
+def late_slot(room: int = 90, late: int | None = 60) -> Slot:
     """A song with room for a break to lead in, and ``late`` words if it waited for the song."""
     return Slot(0, room, late_words=late)
 
@@ -263,6 +263,12 @@ def test_a_song_without_room_to_wait_leads_in_and_the_turn_passes_on() -> None:
     assert late_after([Said()], late=10) == 0.0
     assert plan([late_slot(room=90, late=10)], [Said(kind="story")], PROFILE)[0].max_words > 10
     assert late_after([Said(), Said()]) == LATE_S
+
+
+def test_a_due_story_is_not_traded_for_a_late_start() -> None:
+    brief = plan([late_slot(room=90, late=30)], [Said(kind="bring_in")], PROFILE)[0]
+    assert (brief.kind, brief.late_s) == ("story", 0.0)
+    assert brief.max_words > 30
 
 
 def test_whether_a_line_waited_for_its_song_is_read_back() -> None:

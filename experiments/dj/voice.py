@@ -16,7 +16,7 @@ import sys
 import urllib.error
 import urllib.request
 from collections.abc import Callable, Mapping
-from dataclasses import replace
+from dataclasses import dataclass, replace
 from datetime import date
 from pathlib import Path
 
@@ -53,12 +53,20 @@ def speak(line: str) -> Path:
     return mp3
 
 
+@dataclass(frozen=True)
+class Placed:
+    """Where a voiced break went: its file, and how far into its song it starts."""
+
+    path: str
+    after_s: float
+
+
 def place(
     item: SavedBreak,
     cue_in_s: float,
     folder: Path,
     say: Callable[[str], Path],
-) -> str | None:
+) -> Placed | None:
     """Put one break's voice track in ``folder``; ``None`` if it runs into the singing.
 
     The break starts ``item.late_s`` into its song if it was planned to; spoken longer than
@@ -82,7 +90,7 @@ def place(
     about = json.dumps({"vocals_at_s": item.vocals_at_s, "after_s": after_s})
     wav.with_suffix(".json").write_text(about, "utf-8")
     os.replace(draft, wav)
-    return str(wav)
+    return Placed(str(wav), after_s)
 
 
 def main() -> None:
@@ -108,8 +116,9 @@ def voice_day(station_id: str, day: str, cue_in: Mapping[str, float], root: Path
         if placed is None:
             print(f"{item.event_id}: TOO LONG as spoken, left out")
             continue
-        save(STORE, replace(item, voice_file=placed))
-        print(f"{item.event_id}: {placed}")
+        # What was done is what is saved: a break that had to lead in must not count as late.
+        save(STORE, replace(item, voice_file=placed.path, late_s=placed.after_s))
+        print(f"{item.event_id}: {placed.path}")
 
 
 if __name__ == "__main__":
