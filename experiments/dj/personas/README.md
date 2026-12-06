@@ -9,6 +9,7 @@ so spare detail turns up on air. For the same reason, name no detail outside `lo
 
 | field | what it is for |
 |---|---|
+| `name` | what he is called; the one field every personality needs |
 | `worldview` | the one idea the rest hangs on |
 | `values` | which of two things wins, so he lands on the same side every day |
 | `being_himself` | how he treats people; his faults |

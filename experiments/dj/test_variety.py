@@ -47,6 +47,15 @@ def test_a_day_starts_with_a_story_when_there_is_room() -> None:
     assert plan([slot(0)], [], PROFILE)[0].kind == "story"
 
 
+def test_a_personality_with_only_a_name_still_gets_every_break_planned() -> None:
+    """A new personality made on the DJ tab starts as a name and nothing else."""
+    bare = {**PROFILE, "persona": {"name": "Ada Vance"}}
+    briefs = plan([slot(n) for n in range(10)], [], bare)
+    assert len(briefs) == 10
+    assert all(brief.never_says == () for brief in briefs.values())
+    assert heard("Razor. Here's Jet.", "bring_in", bare).gave_name is False
+
+
 def test_a_short_intro_never_gets_a_story_or_a_caller() -> None:
     assert not {"story", "listener"} & set(kinds_over([], 8, room=30))
 

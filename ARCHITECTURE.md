@@ -164,6 +164,22 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   before the outgoing song hands over (or at the song's start), and ducks the music under it.
   A voice that waits is held past the song's start and pushed from the bell handler once a
   one-shot timer rings; the music ducks only when it is pushed.
+- The DJ desk (the station dashboard's DJ tab) is file-backed: no table, no migration. A
+  personality is `experiments/dj/personas/<slug>.json` plus an optional `<slug>_life.md`; who is
+  on air is the `persona` field of `experiments/dj/station_*.json`; the per-station on/off is
+  `stream_work_dir/dj/dj_state.json`. `services/streaming/dj_personalities.py` (store and
+  profiles), `dj_switch.py`, `dj_life.py` (validates a life with `experiments/dj/life.py`) and
+  `dj_desk.py` (the use-cases the routes call); the dataclasses and errors are `domain/dj.py`.
+- Routes (`routers/dj.py`, `/api/v1`, token required): `GET /stations/{id}/dj`,
+  `PUT /stations/{id}/dj/switch`, `PUT /stations/{id}/dj/on-air`, `POST /dj/personalities`,
+  `GET|PUT|DELETE /dj/personalities/{slug}`, `PUT /dj/personalities/{slug}/life`; the list is part
+  of the tab's read. A delete moves the files to `personas/_trash` and refuses the personality
+  that is on air.
+- Off means no new prep (`SwitchedShowPrep`) and no voice track played (`SwitchedVoiceTracks`),
+  both wired in `main.py`; songs and liners go on. An edit reaches songs not yet prepared, because
+  each prep run loads the files fresh; saved breaks stay as they were.
+- The front end's API address is `VITE_API_BASE` when set (default `http://127.0.0.1:8010`), so a
+  copy of the app run from this branch (CORS allows 5174) talks to the branch app on 8020.
 
 ## Liners on air: a third kind of stream item, timeless
 

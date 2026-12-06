@@ -3,6 +3,7 @@ from __future__ import annotations
 from fastapi import APIRouter
 
 from backend.routers import (
+    dj,
     ingestion,
     library,
     matching,
@@ -18,6 +19,7 @@ from backend.routers import (
 router = APIRouter(prefix="/api/v1")
 router.include_router(stations.router, prefix="/stations", tags=["stations"])
 router.include_router(station_liners.router, prefix="/stations", tags=["station-liners"])
+router.include_router(dj.router, tags=["dj"])
 router.include_router(ingestion.router, prefix="/ingestion", tags=["ingestion"])
 router.include_router(library.router, prefix="/library", tags=["library"])
 router.include_router(playlists.router, prefix="/playlists", tags=["playlists"])
