@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import contextlib
+import fnmatch
 import os
 import warnings
 from collections.abc import Generator
@@ -10,19 +11,106 @@ import psycopg
 import pytest
 from psycopg import sql as pg_sql
 
-_TRUNCATE_SQL = """
-    TRUNCATE play_events, track_identities, broadcast_artists,
-             playlists, broadcast_days, stations,
-             matches, mapping_rules,
-             artists, works, recordings,
-             library_files, library_quarantine,
-             song_masters, format_overrides,
-             mb_cache, progress_tracking, user_settings,
-             system_logs,
-             library_folder_staged_hashes, library_folders,
-             stream_cues, library_suggestions, artist_names, artist_merges
-    CASCADE
+# Tables emptied before every DB test. Tables that reference any of these by foreign key are
+# emptied too, as TRUNCATE ... CASCADE used to do (e.g. station_identity_plays, station_liners).
+_RESET_TABLES: tuple[str, ...] = (
+    "play_events", "track_identities", "broadcast_artists",
+    "playlists", "broadcast_days", "stations",
+    "matches", "mapping_rules",
+    "artists", "works", "recordings",
+    "library_files", "library_quarantine",
+    "song_masters", "format_overrides",
+    "mb_cache", "progress_tracking", "user_settings",
+    "system_logs",
+    "library_folder_staged_hashes", "library_folders",
+    "stream_cues", "library_suggestions", "artist_names", "artist_merges",
+)  # fmt: skip
+
+# (child, parent, blocks): blocks is true for NO ACTION / RESTRICT keys, the only ones that
+# refuse a parent delete. CASCADE / SET NULL / SET DEFAULT keys let the parent go first.
+_FOREIGN_KEYS_SQL = """
+    SELECT child.relname, parent.relname, k.confdeltype IN ('a', 'r')
+    FROM pg_constraint k
+    JOIN pg_class child ON child.oid = k.conrelid
+    JOIN pg_class parent ON parent.oid = k.confrelid
+    JOIN pg_namespace ns ON ns.oid = child.relnamespace
+    WHERE k.contype = 'f' AND ns.nspname = 'public'
 """
+
+
+def _reset_order(roots: tuple[str, ...], keys: list[tuple[str, str, bool]]) -> list[str]:
+    """Return *roots* plus every table referencing them, in an order DELETE can empty them.
+
+    *keys* are (child, parent, blocks) foreign keys. Every referencing table joins the set,
+    as TRUNCATE ... CASCADE would empty it. A blocking key puts its child before its parent;
+    a CASCADE or SET NULL key imposes no order, which is what lets a cycle such as
+    library_files <-> performances (SET NULL one way) be emptied at all.
+    """
+    referenced_by: dict[str, set[str]] = {}
+    blocked_by: dict[str, set[str]] = {}
+    for child, parent, blocks in keys:
+        if child == parent:
+            continue  # one DELETE empties the table; a NO ACTION self-key checks at its end
+        referenced_by.setdefault(parent, set()).add(child)
+        if blocks:
+            blocked_by.setdefault(parent, set()).add(child)
+    tables = set(roots)
+    pending = list(roots)
+    while pending:
+        for child in referenced_by.get(pending.pop(), set()):
+            if child not in tables:
+                tables.add(child)
+                pending.append(child)
+    order: list[str] = []
+    left = set(tables)
+    while left:
+        ready = sorted(t for t in left if not (blocked_by.get(t, set()) & left))
+        if not ready:
+            raise RuntimeError(f"blocking foreign-key cycle among {sorted(left)}; cannot reset")
+        order += ready
+        left -= set(ready)
+    return order
+
+
+def _reset_statement(conn: psycopg.Connection[Any]) -> pg_sql.Composed:
+    """Build the per-test reset: one DELETE per table, in one round trip.
+
+    DELETE rather than TRUNCATE: on the dev machine a TRUNCATE of these tables takes about
+    850 ms even when they are empty (it swaps every table's and index's files), against about
+    1 ms for DELETE on the near-empty tables a test leaves behind (measured 2026-12-06).
+    Row-level DELETE fires the station_identity_plays triggers, which only subtract; that
+    table is itself emptied because it references stations.
+    """
+    keys = [(str(c), str(p), bool(b)) for c, p, b in conn.execute(_FOREIGN_KEYS_SQL).fetchall()]
+    return pg_sql.SQL("; ").join(
+        pg_sql.SQL("DELETE FROM {}").format(pg_sql.Identifier(table))
+        for table in _reset_order(_RESET_TABLES, keys)
+    )
+
+
+# Test files that create and DROP whole databases (the gate tool's clone tests). A DROP DATABASE
+# waits for a server-wide checkpoint, which under a 16-worker run outlasts the 60 s default
+# timeout, and pytest-timeout then kills the worker ("node down: Not properly terminated").
+# These tests share one xdist worker (`--dist loadgroup` in pyproject), so only one drop runs at
+# a time while the rest of the suite stays parallel, and get a longer ceiling. Matched by path
+# so the locked test files need no edit.
+_ONE_WORKER_DB_FILES: tuple[str, ...] = ("tests/scripts/test_gate.py",)
+_ONE_WORKER_GROUP = "whole-database"
+_ONE_WORKER_TIMEOUT_S = 900
+
+
+@pytest.hookimpl(tryfirst=True)  # before xdist reads xdist_group marks into the node ids
+def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item]) -> None:
+    """Pin the whole-database test files to one xdist worker with a longer timeout."""
+    for item in items:
+        if not item.path.is_relative_to(config.rootpath):
+            continue
+        relative = item.path.relative_to(config.rootpath).as_posix()
+        if any(fnmatch.fnmatch(relative, pattern) for pattern in _ONE_WORKER_DB_FILES):
+            item.add_marker(pytest.mark.xdist_group(_ONE_WORKER_GROUP))
+            if item.get_closest_marker("timeout") is None:
+                item.add_marker(pytest.mark.timeout(_ONE_WORKER_TIMEOUT_S))
+
 
 TEST_DATABASE_URL = os.environ.get(
     "DATABASE_URL",
@@ -54,7 +142,7 @@ _TEST_DB_SETTINGS: tuple[tuple[str, str], ...] = (
     # Safety: bound runaway queries. Top legitimate test query is ~4s (CSV E2E);
     # 15s leaves 3.75x headroom. Anything longer is a hang worth surfacing.
     ("statement_timeout", "15s"),
-    # Safety: cap lock waits. TRUNCATE CASCADE is ~250 ms under no contention;
+    # Safety: cap lock waits. The per-test reset is ~1 ms under no contention;
     # 5s means any real lock contention (e.g. a leaked ACCESS EXCLUSIVE from
     # another worker) surfaces as a test failure instead of a job-wide hang.
     ("lock_timeout", "5s"),
@@ -233,7 +321,7 @@ def _db_session_conn(
     Each xdist worker owns its own DB (db_url fixture), so one connection per
     worker. Reusing amortizes ~45 ms psycopg handshake across ~120 tests.
     Autocommit means no wrapping transaction — safe to share across tests for
-    TRUNCATE statements. Do NOT open transactions on this connection.
+    the reset statement. Do NOT open transactions on this connection.
     """
     holder = _SessionConnHolder(_migrated_db_url)
     try:
@@ -242,17 +330,24 @@ def _db_session_conn(
         holder.close()
 
 
+@pytest.fixture(scope="session")
+def _reset_sql(_db_session_conn: _SessionConnHolder) -> pg_sql.Composed:
+    """The per-test reset statement, built once per worker from the migrated schema."""
+    return _reset_statement(_db_session_conn.conn)
+
+
 @pytest.fixture
 def migrated_db(
     _migrated_db_url: str,
     _db_session_conn: _SessionConnHolder,
+    _reset_sql: pg_sql.Composed,
 ) -> str:
-    """Per-test fixture: truncates all tables then returns the DB URL."""
+    """Per-test fixture: empties the reset tables then returns the DB URL."""
     try:
-        _db_session_conn.conn.execute(_TRUNCATE_SQL)
+        _db_session_conn.conn.execute(_reset_sql)
     except psycopg.OperationalError:
         # Session conn dropped (idle timeout etc.); invalidate and reconnect so
         # later tests don't keep paying the exception+reconnect path.
         _db_session_conn.reconnect()
-        _db_session_conn.conn.execute(_TRUNCATE_SQL)
+        _db_session_conn.conn.execute(_reset_sql)
     return _migrated_db_url
