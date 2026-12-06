@@ -1240,9 +1240,12 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   `MusicBrainzApiClient._fetch`, which waits its turn on `services/mb_clock.py`'s file lock (1.1 s
   cadence, `%TEMP%/retrostation-musicbrainz.clock`). The clock spaces the stamps, not the
   arrivals: a request leaves after the lock is released, so two can reach MusicBrainz under 1 s
-  apart; any 3 s holds (AUD-R104, `docs/tla/MBPacing.tla`). Artist lookups and library
-  enrichment's recording search are batched 100 per request; the recordings phase's
-  `lookup_recording` stays one call per recording because only it carries work relations.
+  apart; any 3 s holds (AUD-R104, `docs/tla/MBPacing.tla`). One caller paces slower: the cache
+  fill's view takes its turns under `mb_clock.paced` (1.5 s, AUD-R097), a context-local pace, so
+  its turn waits 1.5 s from the last request by any process while every other caller's waits
+  1.1 s, and `WaitTurn` keeps no arguments. Artist lookups and library enrichment's recording
+  search are batched 100 per request; the recordings phase's `lookup_recording` stays one call
+  per recording because only it carries work relations.
 - **The MusicBrainz cache is logged** (C42; AUD-R042, AUD-R090). 0057 made `mb_cache` LOGGED
   again (0020 had made it UNLOGGED, and a crash emptied the dev cache on 2026-11-06 and again on
   2026-11-11), because from phase 4.2 on matching reads only the cache. Reads filter on
@@ -1297,7 +1300,14 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   with work left. A cut-off as the time runs out ends `cut_off` (D8's words say more). Known
   gap: a batch that fails (a crash, or `MusicBrainzRefusingError`) writes a FAILED row without
   the run's report; the refusal's error text carries the run's requests and failed calls, a
-  crash's carries nothing.
+  crash's carries nothing. The fill's pace (phase 4.1 D21; AUD-R097, amending AUD-R093 (2)): a
+  fill request goes out no sooner than `pace_seconds` (1.5 s) after the last MusicBrainz request
+  by any process, through the same view, `with_attempts(attempts, cadence_s=pace_seconds)`, read
+  from the run's limits as each batch starts; everyone else keeps the clock's 1.1 s. The pace
+  adds no wait of its own after a refusal (the 10 s pause and the cut-off stand), and its time
+  counts in the batch's 110 s and the run's 120 minutes. It is on trial: the gate's fill driver
+  (`scripts/gate_fill.py --alternate-pace`, 4.2 D27) alternates 1.1 s and 1.5 s by batch and
+  reports, a line a pace, the refusals right after an answer.
 - **The cache fill's work links** (phase 4.1 PR 3; S5, D1, D13, D15, D16; AUD-R092). A
   `work_links` tier, capped at 3,000 calls a run, comes between confirmations and the tail. Its
   work list (`CacheFillWorkRepository.unlinked_recordings`) is each recording of a performance

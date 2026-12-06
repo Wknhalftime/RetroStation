@@ -4,7 +4,7 @@
     uv run python scripts/gate_fill.py --dsn <copy> --report
     uv run python scripts/gate_fill.py --dsn <copy> --smoke
     uv run python scripts/gate_fill.py --dsn <copy> --live --payoff N --tail N [--out <file>]
-        [--outcomes <file>]
+        [--outcomes <file>] [--alternate-pace]
 
 ``--live`` makes REAL MusicBrainz calls: each run on Lance's own OK only. ``--report`` alone reads
 the copy and writes nothing. ``--smoke`` writes one fill row and makes no request: the zero-call
@@ -17,8 +17,14 @@ step before the first live run.
 - **D4's limits:** FILL_LIMITS through ``dataclasses.replace``: C68, C18, confirmations (empty
   until 4.4) and work links at 0, payoff and the tail at the run's ``--payoff`` and ``--tail``,
   aliases uncapped, the batch rules as they are (100 calls or 110 s a batch, cut-off 5, one
-  attempt, a 10 s pause, 120 minutes a run: D10, D11). The app's caps are per run, so each run
-  names its own: payoff at most 2,600, the tail at most what is left of its 4,100 in all (D23).
+  attempt, a 10 s pause, a 1.5 s pace, 120 minutes a run: D10, D11, 4.1 D21). The app's caps are
+  per run, so each run names its own: payoff at most 2,600, the tail at most what is left of its
+  4,100 in all (D23).
+- **The pace (4.1 D21, D22; 4.2 D27):** a live run's batches take their turns on the
+  machine-wide clock at FILL_LIMITS' pace, 1.5 s. Given ``--alternate-pace`` (a live run only),
+  they alternate 1.1 s and 1.5 s, batch by batch, the first at 1.1 s, every other rule as D4 sets
+  it: the read of whether 1.5 s is refused less right after an answer. Each batch runs on
+  FILL_LIMITS with its pace put in, and each outcome records it.
 - **The guard (D25):** only a name + title recording search (payoff and the tail) and an
   ``arid:`` artist alias search, on https://musicbrainz.org and as the client builds them, may go
   out. Anything else raises before it leaves, a redirect's next hop included, and the guard
@@ -28,13 +34,16 @@ step before the first live run.
 - **The outcomes:** the fill counts a 429 or 5xx, a timeout, a network error and a dropped
   connection alike as a failed call, so the guard keeps each request's own outcome: when it went
   out (UTC), its kind, and its status code, or the class and first 200 characters of what the
-  transport raised (a body that fails partway keeps its status too); a non-2xx one also holds its
-  Retry-After and its body's first 200 characters. The guard reads each body before the client
-  does and hands the same bytes on, so the fill reads every response as before, and anything
-  raised goes on unchanged. A live run prints them counted, by status code then exception class,
-  and the Retry-After values seen, right after what the guard let through. Given ``--outcomes``,
-  it writes them to that file as JSON Lines, each as its request ends, so a killed run keeps the
-  ones before. The file must be new: one that exists is refused before the run connects.
+  transport raised (a body that fails partway keeps its status too), and its batch's pace; a
+  non-2xx one also holds its Retry-After and its body's first 200 characters. The guard reads
+  each body before the client does and hands the same bytes on, so the fill reads every response
+  as before, and anything raised goes on unchanged. A live run prints them counted, by status
+  code then exception class, and the Retry-After values seen, right after what the guard let
+  through; then a line a pace: its requests answered, refused and skipped, those right after an
+  answer and how many of them were refused, and D14's two lines, numbers only. Given
+  ``--outcomes``, it writes them to that file as JSON Lines, each as its request ends, so a
+  killed run keeps the ones before. The file must be new: one that exists is refused before the
+  run connects.
 - **In process:** ``mb_cache_fill_task``, then each batch it queues, through ``call_local``,
   inside ``gate.stubbed_hand_offs`` with Huey's ``enqueue`` captured, so nothing reaches a queue.
   The run ends by the app's own limits (its 120 minutes, 5 refusals in a row); the driver has no
@@ -58,7 +67,7 @@ step before the first live run.
   look; a release lookup's 404 is an answer, a search's 404 is skipped); the last row's status,
   detail, cut-off, failed calls and warning; the mb_cache rows written since the run started, by
   key prefix; the tail's ledger; each tier's work left, in keys and requests, and at most how
-  long that is at the 1.1 s clock.
+  long that is at the 1.1 s clock (a run at the fill's 1.5 s pace takes up to 36% longer).
 """
 
 from __future__ import annotations
@@ -120,6 +129,10 @@ REQUESTS_PER_ANSWER = 1.6
 REFUSED_SHARE = 0.40
 """D14's lines (the 4.1 SPEC's D10): over either, D10's pause needs a look."""
 
+ALTERNATING_PACES = (1.1, 1.5)
+"""4.2 D27: ``--alternate-pace``'s paces, in turn, batch by batch: the first batch at the old 1.1 s
+(the clock's), the next at 4.1 D21's 1.5 s, and so on."""
+
 FILL = TaskType.MB_CACHE_FILL.value
 BATCH_TASK = "mb_cache_fill_batch_task"
 
@@ -171,6 +184,14 @@ def smoke_limits(base: FillLimits) -> FillLimits:
     return replace(base, caps=MappingProxyType(dict.fromkeys(FillTier, 0)))
 
 
+def batch_pace(limits: FillLimits, number: int, *, alternate: bool) -> float:
+    """The pace batch *number* (from 1) takes its turns at: *limits*' own, or, alternating,
+    ``ALTERNATING_PACES`` in turn from the first."""
+    if not alternate:
+        return limits.pace_seconds
+    return ALTERNATING_PACES[(number - 1) % len(ALTERNATING_PACES)]
+
+
 # --- the guard (D25) ----------------------------------------------------------------------------
 
 
@@ -200,7 +221,7 @@ EXCERPT = 200
 class Outcome:
     """How one request the guard let through ended: its status code, or what the transport
     raised (with the status too when a body failed partway); a non-2xx one with its Retry-After
-    and its body's first characters."""
+    and its body's first characters; and the pace its batch took its turns at."""
 
     at: str  # when it went out, UTC ISO 8601
     kind: str
@@ -209,6 +230,7 @@ class Outcome:
     message: str | None = None
     retry_after: str | None = None
     body: str | None = None
+    pace: float | None = None  # its batch's pace, in seconds (4.2 D27); None when not given
 
     def record(self) -> dict[str, Any]:
         """The outcome as one JSON object: every field, null where it doesn't apply."""
@@ -249,6 +271,7 @@ class _InFlight:
     at: str
     kind: str
     keep: Callable[[Outcome], None]
+    pace: float | None = None
     status: int | None = None
     retry_after: str | None = None
     body: str | None = None
@@ -271,6 +294,7 @@ class _InFlight:
                 message=None if exc is None else str(exc)[:EXCERPT],
                 retry_after=self.retry_after,
                 body=self.body,
+                pace=self.pace,
             )
         )
 
@@ -288,14 +312,16 @@ class _InFlight:
 @dataclass
 class RequestGuard:
     """Lets through only *kinds* of request, counting each and keeping its outcome (written to
-    *log* too, when given, a JSON line each); anything else raises ``OtherRequestError`` before
-    it leaves."""
+    *log* too, when given, a JSON line each), stamped with *pace*, the pace of the batch in
+    flight (the driver sets it before each batch); anything else raises ``OtherRequestError``
+    before it leaves."""
 
     kinds: frozenset[str]
     passed: Counter[str] = field(default_factory=Counter)
     outcomes: list[Outcome] = field(default_factory=list)
     log: TextIO | None = None
     now: Callable[[], datetime] = field(default=_utc_now)
+    pace: float | None = None
 
     def keep(self, outcome: Outcome) -> None:
         self.outcomes.append(outcome)
@@ -321,7 +347,7 @@ class RequestGuard:
 
         def guarded(transport: httpx.HTTPTransport, request: httpx.Request) -> httpx.Response:
             kind = self.check(request)
-            with _InFlight(self.now().isoformat(), kind, self.keep) as flight:
+            with _InFlight(self.now().isoformat(), kind, self.keep, self.pace) as flight:
                 response = send(transport, request)
                 flight.heard(response)
             return response
@@ -363,6 +389,90 @@ def retry_after_line(outcomes: Iterable[Outcome]) -> str:
     seen = Counter(outcome.retry_after for outcome in outcomes if outcome.retry_after is not None)
     shown = ", ".join(f"{value} × {seen[value]:,}" for value in sorted(seen, key=_seconds_first))
     return f"Retry-After seen: {shown or 'none'}"
+
+
+# --- the outcomes by pace (4.2 D27) -------------------------------------------------------------
+
+_ANSWERED, _REFUSED, _SKIPPED = "answered", "refused", "skipped"
+
+
+def _ended(outcome: Outcome) -> str:
+    """How the fill counts *outcome*: refused (a 429 or 5xx, or anything raised, a body that
+    failed partway included), answered (a 2xx), or skipped (a search's 404, a redirect's hop)."""
+    status = outcome.status or 0
+    if outcome.error is not None or status == 429 or status >= 500:
+        return _REFUSED
+    return _ANSWERED if 200 <= status < 300 else _SKIPPED
+
+
+@dataclass(frozen=True)
+class PaceLine:
+    """One pace's requests, how they ended, and those made right after an answer."""
+
+    requests: int
+    answered: int
+    refused: int
+    skipped: int
+    after_answer: int  # the request before it in the run, at either pace, was answered
+    after_answer_refused: int
+
+    @property
+    def d14(self) -> D14Line:
+        return d14(requests=self.requests, refused=self.refused, skipped=self.skipped)
+
+
+def pace_lines(outcomes: Iterable[Outcome]) -> dict[float, PaceLine]:
+    """Each pace's sums, lowest pace first, from a run's outcomes in the order they went out. A
+    request is right after an answer when the one before it in the run was answered, whatever
+    its pace; an outcome with no pace counts as the one before, in no line."""
+    counts: dict[float, Counter[str]] = {}
+    before: str | None = None
+    for outcome in outcomes:
+        ended = _ended(outcome)
+        if outcome.pace is not None:
+            sums = counts.setdefault(outcome.pace, Counter())
+            sums[ended] += 1
+            if before == _ANSWERED:
+                sums["after_answer"] += 1
+                if ended == _REFUSED:
+                    sums["after_answer_refused"] += 1
+        before = ended
+    return {
+        pace: PaceLine(
+            requests=sums[_ANSWERED] + sums[_REFUSED] + sums[_SKIPPED],
+            answered=sums[_ANSWERED],
+            refused=sums[_REFUSED],
+            skipped=sums[_SKIPPED],
+            after_answer=sums["after_answer"],
+            after_answer_refused=sums["after_answer_refused"],
+        )
+        for pace, sums in sorted(counts.items())
+    }
+
+
+def _share(part: int, whole: int) -> str:
+    return f" ({part / whole:.0%})" if whole else ""
+
+
+def _pace_line(pace: float, line: PaceLine) -> str:
+    d14_line = line.d14
+    per = d14_line.per_answer
+    per_answer = "no answer" if per is None else f"{per:.2f} requests an answer"
+    return (
+        f"pace {pace:g} s: {line.requests:,} request{'' if line.requests == 1 else 's'},"
+        f" {line.answered:,} answered, {line.refused:,} refused, {line.skipped:,} skipped;"
+        f" right after an answer: {line.after_answer:,}, of them refused"
+        f" {line.after_answer_refused:,}{_share(line.after_answer_refused, line.after_answer)};"
+        f" D14: {per_answer} (line {REQUESTS_PER_ANSWER}),"
+        f" {d14_line.refused_share:.0%} refused (line {REFUSED_SHARE:.0%})"
+    )
+
+
+def pace_report(outcomes: Iterable[Outcome]) -> list[str]:
+    """A line a pace, numbers only: the coordinator reads them, and Lance decides whether 1.5 s
+    stays (4.1 D21, D22)."""
+    lines = pace_lines(outcomes)
+    return [_pace_line(pace, line) for pace, line in lines.items()] or ["by pace: none"]
 
 
 def _exists(path: Path) -> str:
@@ -722,15 +832,18 @@ def _print_live_work(report: Report) -> None:
     )
 
 
-def _print_limits(limits: FillLimits) -> None:
+def limits_line(limits: FillLimits, *, alternate: bool) -> str:
+    """The run's caps and batch rules, its pace named, or the alternation (4.2 D27)."""
     caps = ", ".join(
         f"{tier.value} {'uncapped' if limits.cap(tier) is None else f'{limits.cap(tier):,}'}"
         for tier in FillTier
     )
-    print(
+    paces = " / ".join(f"{pace:g} s" for pace in ALTERNATING_PACES)
+    pace = f"alternating {paces} by batch" if alternate else f"a {limits.pace_seconds:g} s pace"
+    return (
         f"caps: {caps}; a batch {limits.batch_calls} calls or {limits.batch_seconds:.0f} s,"
         f" cut-off {limits.cutoff}, {limits.attempts} attempt, a {limits.pause_seconds:.0f} s"
-        f" pause, {limits.run_minutes:.0f} minutes a run"
+        f" pause, {pace}, {limits.run_minutes:.0f} minutes a run"
     )
 
 
@@ -832,10 +945,15 @@ def _print_batch(number: int, progress: Mapping[str, Any]) -> None:
 
 
 def _drive(
-    limits: FillLimits, guard: RequestGuard, zeroed: frozenset[FillTier], capture: _Capture
+    limits: FillLimits,
+    guard: RequestGuard,
+    zeroed: frozenset[FillTier],
+    capture: _Capture,
+    *,
+    alternate: bool,
 ) -> str | None:
-    """The run: the start task, then each batch it queues, in turn, its hand-offs into *capture*.
-    Returns why it stopped short, if it did."""
+    """The run: the start task, then each batch it queues, in turn, at its pace (*limits*' own,
+    or alternating), its hand-offs into *capture*. Returns why it stopped short, if it did."""
     from backend.tasks import cache_fill_tasks
 
     with _in_process(limits, zeroed, capture), guard.installed():
@@ -846,7 +964,11 @@ def _drive(
             done = 0
             while capture.batches:
                 task = capture.batches.pop(0)
-                cache_fill_tasks.mb_cache_fill_batch_task.call_local(*task.args, **task.kwargs)
+                pace = batch_pace(limits, done + 1, alternate=alternate)
+                guard.pace = pace
+                paced = replace(limits, pace_seconds=pace)
+                with mock.patch.object(cache_fill_tasks, "FILL_LIMITS", paced):
+                    cache_fill_tasks.mb_cache_fill_batch_task.call_local(*task.args, **task.kwargs)
                 done += 1
                 _print_batch(done, capture.progress)
         except (FillDriverError, MusicBrainzRefusingError) as stop:
@@ -877,6 +999,8 @@ def _hand_over(guard: RequestGuard, capture: _Capture, out: Path | None, *, live
     if live:
         print(outcomes_line(guard.outcomes))
         print(retry_after_line(guard.outcomes))
+        for line in pace_report(guard.outcomes):
+            print(line)
     print(f"re-checks: {len(capture.rechecks):,} hand-offs, counted and not run (D24)")
     if out is not None:
         _save_rechecks(out, capture)
@@ -904,12 +1028,13 @@ def _fill(bare: str, args: argparse.Namespace) -> int:
         limits = smoke_limits(FILL_LIMITS)
         kinds, zeroed = SMOKE_KINDS, frozenset(FillTier)
     print(f"{'live run' if args.live else 'smoke'} on {gate_common.dbname_of(bare)}")
-    _print_limits(limits)
+    alternate = bool(args.alternate_pace)
+    print(limits_line(limits, alternate=alternate))
     capture = _Capture()
     with _outcomes_log(args.outcomes) as log:
         guard = RequestGuard(kinds, log=log)
         try:
-            stopped = _drive(limits, guard, zeroed, capture)
+            stopped = _drive(limits, guard, zeroed, capture, alternate=alternate)
         finally:
             _hand_over(guard, capture, args.out, live=args.live)
     if stopped is not None:
@@ -933,6 +1058,11 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--outcomes", type=Path, help="a live run's request outcomes (JSON Lines, a new file)"
     )
+    parser.add_argument(
+        "--alternate-pace",
+        action="store_true",
+        help="a live run's batches alternate the pace, 1.1 s then 1.5 s (4.2 D27)",
+    )
     return parser
 
 
@@ -945,7 +1075,7 @@ def _refuse_cap(flag: str, cap: int, ceiling: int, what: str) -> None:
 
 def _refuse_mode(args: argparse.Namespace) -> None:
     """One mode; caps with a live run only, and both of them, within D4's ceilings; an outcomes
-    file with a live run only, and a new one."""
+    file and the alternation with a live run only, the file a new one."""
     modes = [flag for flag in ("--live", "--smoke", "--report") if getattr(args, flag[2:])]
     if len(modes) != 1:
         given = f", not {' and '.join(modes)}" if modes else " (no call without --live)"
@@ -955,6 +1085,8 @@ def _refuse_mode(args: argparse.Namespace) -> None:
         for flag in ("--payoff", "--tail", "--out", "--outcomes")
         if getattr(args, flag[2:]) is not None
     ]
+    if args.alternate_pace:
+        extras.append("--alternate-pace")
     if not args.live:
         if extras:
             raise SystemExit(f"{' and '.join(extras)} go with --live only")

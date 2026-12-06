@@ -14,6 +14,12 @@ PR 2b's request budget (D9, D10, D11; AUD-R093): each call makes one request (``
 fill waits ``pause_seconds`` after a refusal before its next request, and a run hands on no batch
 once ``run_minutes`` have passed since it started. Their defaults are D10's and D11's values, so
 FillLimits built with D5's fields alone is still FILL_LIMITS.
+
+D21's pace (AUD-R097, amending AUD-R093 (2)): a fill request goes out no sooner than
+``pace_seconds`` (1.5 s) after the last MusicBrainz request by any process, on the machine-wide
+clock, while every other caller keeps the clock's 1.1 s. It defaults to 1.5 too. The time it adds
+counts inside the batch's 110 s and the run's 120 minutes, so the minute figures above, worked at
+1.1 s, stretch by up to 36% at 1.5 s (on a clean day; less when MusicBrainz refuses).
 """
 
 from __future__ import annotations
@@ -37,6 +43,7 @@ class FillLimits:
     attempts: int = 1  # requests a call may make (D10: one; the client alone makes 3)
     pause_seconds: float = 10.0  # the wait after a refusal before the next request (D10)
     run_minutes: float = 120.0  # no batch is handed on after this, since the run started (D11)
+    pace_seconds: float = 1.5  # the fill's turns on the machine-wide clock (D21, AUD-R097)
 
     def cap(self, tier: FillTier) -> int | None:
         """The tier's cap for a run, or None when it has none."""
