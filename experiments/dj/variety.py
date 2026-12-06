@@ -22,9 +22,8 @@ NAME_AFTER = 4  # breaks before he says who he is again
 SLOGAN_AFTER = 3
 REST_FOR = 3  # breaks a persona detail, tic or time of day stays out after use
 START_REST = 2  # breaks before the same word may follow the station name again
-LATE_S = 2.5
-"""How far into its song a break starts when it waits for the song to hit."""
-LATE_AFTER = 2  # breaks that lead in between two that wait for their song
+LATE_S = 3.0
+"""How far into its song a break starts: the song gets a bar or two, loosely, then he talks."""
 
 # An own-life break about somebody, when the life by date has nothing recent to hand it.
 STANDING = (
@@ -133,7 +132,6 @@ class Said:
     used: frozenset[str] = frozenset()
     delivery: str | None = None  # the tag the line opened with
     start: str | None = None  # the first word after the station name
-    late: bool = False  # it waited for its song to start
 
 
 @dataclass(frozen=True)
@@ -205,8 +203,8 @@ def pick_songs(slots: Sequence[Slot], gap: int, count: int) -> list[Slot]:
     return picked
 
 
-def heard(line: str, kind: str | None, profile: Mapping[str, Any], late: bool = False) -> Said:
-    """What a saved line used, read back from its words; ``late`` is how it was placed."""
+def heard(line: str, kind: str | None, profile: Mapping[str, Any]) -> Said:
+    """What a saved line used, read back from its words."""
     text = plain(line)
     words = set(text.split())
     persona = profile["persona"]
@@ -226,7 +224,6 @@ def heard(line: str, kind: str | None, profile: Mapping[str, Any], late: bool = 
         used=frozenset(used),
         delivery=tag[1] if tag else None,
         start=_start(line, profile["name"]),
-        late=late,
     )
 
 
@@ -253,7 +250,6 @@ def plan(
                 gave_slogan=brief.say_slogan,
                 used=_named(brief.own_life, profile["persona"].get("details", [])),
                 delivery=brief.delivery.tag if brief.delivery else None,
-                late=brief.late_s > 0,
             )
         )
     return briefs
@@ -306,13 +302,9 @@ def _said_as_later(line: str, names: Sequence[str]) -> bool:
 
 
 def _waits_for_song(slot: Slot, kind: Kind, history: Sequence[Said]) -> bool:
-    """Whether this break starts after its song has hit: when its kind still fits the room left
-    and none waited just now. A turn that does not suit passes on to the next break."""
-    return (
-        bool(history)
-        and (slot.late_words or 0) >= max(MIN_ROOM, kind.needs_room)
-        and not any(said.late for said in history[-LATE_AFTER:])
-    )
+    """Whether this break lets its song roll first: every one but the first of the day, when its
+    kind still fits the room left once it has waited. Otherwise it leads the song in."""
+    return bool(history) and (slot.late_words or 0) >= max(MIN_ROOM, kind.needs_room)
 
 
 def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> Brief:

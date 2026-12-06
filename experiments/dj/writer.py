@@ -240,9 +240,7 @@ def brief_songs(
     saved: Mapping[str, SavedBreak],
 ) -> dict[int, Brief]:
     """Which of ``songs`` get a break and what each is to be, by song index."""
-    history = [
-        variety.heard(b.line, b.kind, profile, late=b.late_s > 0) for b in saved.values() if b.line
-    ]
+    history = [variety.heard(b.line, b.kind, profile) for b in saved.values() if b.line]
     slots = [_slot(song, song.event_id in saved) for song in songs]
     picked = variety.pick_songs(slots, QUIET_AFTER_A_BREAK, BREAKS_PER_STRETCH)
     by_index = {song.index: song for song in songs}

@@ -172,10 +172,10 @@ def test_a_break_that_waits_for_its_song_is_budgeted_for_less_room(
 
     briefs = writer.brief_songs(profile, "s", day, songs, saved)
 
-    assert [brief.late_s for brief in briefs.values()] == [variety.LATE_S, 0.0]
+    assert [brief.late_s for brief in briefs.values()] == [variety.LATE_S, variety.LATE_S]
     assert briefs[0].max_words == writer.max_words_late(30.0) < writer.max_words(30.0)
 
 
 def test_the_room_left_after_waiting_for_the_song() -> None:
-    assert writer.max_words_late(18.0) == 34
+    assert writer.max_words_late(18.0) == 33  # 3 s of music first, 0.3 s clear of the singing
     assert writer.max_words_late(2.0) < 0

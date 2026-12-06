@@ -250,30 +250,22 @@ def test_the_second_break_waits_for_its_song_and_is_budgeted_for_the_room_left()
     assert brief.max_words == 25  # leading in, the same break would have had 30
 
 
-def test_a_late_break_is_one_in_three() -> None:
-    assert late_after([]) == 0.0
-    assert late_after([Said()]) == LATE_S
-    assert late_after([Said(), Said(late=True)]) == 0.0
-    assert late_after([Said(), Said(late=True), Said()]) == 0.0
-    assert late_after([Said(), Said(late=True), Said(), Said()]) == LATE_S
+def test_the_music_rolls_first_on_every_break_but_the_first_of_the_day() -> None:
+    slots = [Slot(n, 90, late_words=60) for n in range(6)]
+    briefs = plan(slots, [], PROFILE)
+    assert [brief.late_s for brief in briefs.values()] == [0.0, *[LATE_S] * 5]
 
 
-def test_a_song_without_room_to_wait_leads_in_and_the_turn_passes_on() -> None:
+def test_a_song_without_room_to_wait_leads_in_as_usual() -> None:
     assert late_after([Said()], late=None) == 0.0
     assert late_after([Said()], late=10) == 0.0
     assert plan([late_slot(room=90, late=10)], [Said(kind="story")], PROFILE)[0].max_words > 10
-    assert late_after([Said(), Said()]) == LATE_S
 
 
 def test_a_due_story_is_not_traded_for_a_late_start() -> None:
     brief = plan([late_slot(room=90, late=30)], [Said(kind="bring_in")], PROFILE)[0]
     assert (brief.kind, brief.late_s) == ("story", 0.0)
     assert brief.max_words > 30
-
-
-def test_whether_a_line_waited_for_its_song_is_read_back() -> None:
-    assert heard("Razor.", "bring_in", PROFILE, late=True).late
-    assert not heard("Razor.", "bring_in", PROFILE).late
 
 
 def test_leading_with_the_song_itself_is_not_a_rut() -> None:
