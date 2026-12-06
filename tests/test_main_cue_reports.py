@@ -45,7 +45,10 @@ async def test_no_cue_reports_reach_the_cue_consumers_queue(
 ) -> None:
     queued: list[Task] = []
     monkeypatch.setattr(cue_huey, "enqueue", queued.append)
-    ports = build_stream_ports(SimpleNamespace(database_url="postgresql://unused"), no_engine)
+    settings = SimpleNamespace(
+        database_url="postgresql://unused", dj_voice_tracks=False, dj_prep=False
+    )
+    ports = build_stream_ports(settings, no_engine)
     file_id = uuid4()
     ports.cue_reports.report(file_id)
     await ports.cue_reports.drained()
