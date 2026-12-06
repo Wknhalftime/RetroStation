@@ -173,7 +173,9 @@ def _batch(database_url: str, ttl_days: int, state: FillRun, shown: _Shown) -> B
         plan = plan_run(sources, state, limits)
         with MusicBrainzApiClient(PgMusicBrainzCacheRepository(conn), ttl_days=ttl_days) as client:
             # D10: one request a call; the client's own 3 tries stay for every other caller.
-            fill_client = client.with_attempts(limits.attempts)
+            # D21 (AUD-R097): its turns on the machine-wide clock at the fill's pace, 1.5 s,
+            # while every other caller keeps the clock's 1.1 s.
+            fill_client = client.with_attempts(limits.attempts, cadence_s=limits.pace_seconds)
             ports = BatchPorts(
                 client=fill_client,
                 commit=lambda: commit_or_unavailable(conn),
