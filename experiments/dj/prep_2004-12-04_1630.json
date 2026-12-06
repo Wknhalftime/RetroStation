@@ -1,0 +1,100 @@
+{
+  "station": "Razor 94.7 (WZOR)",
+  "replay": "2004-12-04, from the 16:30 play",
+  "log_index": [
+    222,
+    226
+  ],
+  "breaks": [
+    {
+      "song": 223,
+      "title": "Boulevard of Broken Dreams",
+      "vocals_at_s": 11.7,
+      "line": "Razor! Snow this morning, then rain. Forty six for a high. Here's Green Day, new off American Idiot. Boulevard of Broken Dreams, on Razor ninety four seven.",
+      "sources": [
+        "Weather: UWGB phenology log, Green Bay (observer log, from the handoff)",
+        "Single released 2004-11-29: https://en.wikipedia.org/wiki/Boulevard_of_Broken_Dreams_(Green_Day_song)"
+      ],
+      "phrases": [
+        [
+          "Razor!",
+          0.35
+        ],
+        [
+          "<breath>",
+          0.08
+        ],
+        [
+          "Snow this morning,",
+          0.25
+        ],
+        [
+          "then rain.",
+          0.3
+        ],
+        [
+          "Forty six for a high.",
+          0.45
+        ],
+        [
+          "Here's Green Day, new off American Idiot.",
+          0.25
+        ],
+        [
+          "Boulevard of Broken Dreams,",
+          0.05
+        ],
+        [
+          "on Razor ninety four seven.",
+          0
+        ]
+      ],
+      "eleven_line": "[relaxed, conversational] Razor. That snow this morning kinda turned to rain on us, huh? Got up to forty-six. Here's Green Day, new off American Idiot... Boulevard of Broken Dreams, on Razor ninety-four seven."
+    },
+    {
+      "song": 226,
+      "title": "Vitamin R (Leading Us Along)",
+      "vocals_at_s": 8.4,
+      "line": "Razor! The cutting edge of rock. Chevelle, out the same day as American Idiot. Vitamin R, on Razor ninety four seven.",
+      "sources": [
+        "Album out 2004-09-21: library file tag and https://blabbermouth.net/news/chevelle-new-album-track-listing-revealed (announced date)",
+        "American Idiot out 2004-09-21: https://en.wikipedia.org/wiki/American_Idiot"
+      ],
+      "phrases": [
+        [
+          "Razor!",
+          0.3
+        ],
+        [
+          "The cutting edge of rock.",
+          0.4
+        ],
+        [
+          "<breath>",
+          0.05
+        ],
+        [
+          "Chevelle,",
+          0.2
+        ],
+        [
+          "out the same day as American Idiot.",
+          0.35
+        ],
+        [
+          "Vitamin R,",
+          0.05
+        ],
+        [
+          "on Razor ninety four seven.",
+          0
+        ]
+      ],
+      "eleven_line": "[relaxed, conversational] Razor, the cutting edge of rock. Chevelle put this record out the same day as American Idiot... Vitamin R, on Razor ninety-four seven."
+    }
+  ],
+  "held_back": [
+    "Green Day's Grammy nominations: announced 2004-12-07, after the replay date"
+  ],
+  "delivery": "Laid-back, personable rock jock; a bit of edge; excitement only sparingly."
+}

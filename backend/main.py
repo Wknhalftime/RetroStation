@@ -59,6 +59,9 @@ from backend.routers import listen, radio, radio_pages, stream_internal
 from backend.routers.v1 import router as v1_router
 from backend.services.streaming.bookmarks import BookmarkStore
 from backend.services.streaming.cue_reports import CueReporter, NoCueReports
+from backend.services.streaming.dj_desk import dj_switch
+from backend.services.streaming.dj_prep import ShowPrep, SubprocessShowPrep
+from backend.services.streaming.dj_switch import SwitchedShowPrep, SwitchedVoiceTracks
 from backend.services.streaming.liners import liner_folder
 from backend.services.streaming.resource_meter import (
     MeterPorts,
@@ -75,6 +78,7 @@ from backend.services.streaming.service import (
     StreamServiceConfig,
 )
 from backend.services.streaming.sign_off import sign_off_folder
+from backend.services.streaming.voice_tracks import FolderVoiceTracks, VoiceTracks
 from backend.services.streaming.watchdog import run_freeze_watchdog
 from backend.tasks.stream_cue_tasks import request_cue_analysis
 from backend.websocket import (
@@ -207,6 +211,25 @@ def _cue_reread_repos(database_url: str) -> ReposFactory:
     )
 
 
+def _show_prep(settings: Settings) -> ShowPrep | None:
+    """EXPERIMENTAL DJ: the prep run at tune-in, only when both switches are on."""
+    if not (settings.dj_prep and settings.dj_voice_tracks):
+        return None
+    repo = Path(__file__).resolve().parents[1]
+    program = str(repo / "experiments" / "dj" / "prep_now.py")
+    command = ["uv", "run", "--no-sync", "--with", "anthropic", "python", program]
+    prep = SubprocessShowPrep(command, settings.stream_work_dir / "dj", repo)
+    return SwitchedShowPrep(prep, dj_switch(settings.stream_work_dir))
+
+
+def _voice_tracks(settings: Settings) -> VoiceTracks | None:
+    """EXPERIMENTAL DJ: the voice tracks on disk, played only for stations whose DJ is on."""
+    if not settings.dj_voice_tracks:
+        return None
+    folder = FolderVoiceTracks(settings.stream_work_dir / "dj")
+    return SwitchedVoiceTracks(folder, dj_switch(settings.stream_work_dir))
+
+
 def build_stream_ports(settings: Settings, start_engine: EngineStarter) -> StreamPorts:
     """What the stream service is wired to: PostgreSQL, the engine start, two clocks and the
     no-cue cue reports port.
@@ -224,6 +247,8 @@ def build_stream_ports(settings: Settings, start_engine: EngineStarter) -> Strea
         cue_reread_repos=_cue_reread_repos(settings.database_url),
         sleep=asyncio.sleep,
         cue_reports=CueReporter(request_cue_analysis),
+        voice_tracks=_voice_tracks(settings),
+        show_prep=_show_prep(settings),
     )
 
 
@@ -496,10 +521,16 @@ async def lifespan(app: FastAPI) -> AsyncGenerator[None]:
 
 app = FastAPI(title="RetroStation", lifespan=lifespan)
 
-# CORS: allow the Vite dev server to talk to the API
+# CORS: allow the Vite dev server to talk to the API (5174 is a second copy of the front end,
+# run from another branch against this API)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://localhost:5174",
+        "http://127.0.0.1:5174",
+    ],
     allow_methods=["*"],
     allow_headers=["*"],
 )

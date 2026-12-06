@@ -144,6 +144,43 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   so it can pass the total within a run (capped; resets next run).
 - The checks are the liner PG integration tests (`tests/integration/*liner*`).
 
+## DJ voice tracks (EXPERIMENTAL, branch `experiment/dj`)
+
+- Off unless `DJ_VOICE_TRACKS=true`; then `StreamPorts.voice_tracks` reads
+  `stream_work_dir/dj/<station_id>/<event_id>.wav` + `.json` (`services/streaming/voice_tracks.py`).
+- A song with a voice track that ends before its vocals is sent with a `dj_voice` annotation,
+  plus `dj_voice_after` when the `.json` says the voice waits that many seconds into the song.
+  A liner due right before it does not play; the count runs on, so it plays at the next gap.
+  Never on a landing.
+- With `DJ_PREP=true` as well (it spends on outside keys), each newly assigned song hands the
+  songs from the second one after it to `StreamPorts.show_prep`, off the loop and without
+  waiting. `SubprocessShowPrep` (`services/streaming/dj_prep.py`) runs
+  `experiments/dj/prep_now.py`, one at a time; it is not a Huey job and uses no status
+  columns. Its saved prep is `experiments/dj/out/prep.db`; its log `stream_work_dir/dj/prep.log`.
+- The prep program also reads the database itself, read-only, outside the repository ports
+  (`experiments/dj/log_facts.py`): the station's own plays of a song, and its own programme
+  entries, before the moment on air. A failed read means no log notes, never no break.
+- `session.liq` resolves the voice in the fetch worker, pushes it on its own `voice` queue 1.5 s
+  before the outgoing song hands over (or at the song's start), and ducks the music under it.
+  A voice that waits is held past the song's start and pushed from the bell handler once a
+  one-shot timer rings; the music ducks only when it is pushed.
+- The DJ desk (the station dashboard's DJ tab) is file-backed: no table, no migration. A
+  personality is `experiments/dj/personas/<slug>.json` plus an optional `<slug>_life.md`; who is
+  on air is the `persona` field of `experiments/dj/station_*.json`; the per-station on/off is
+  `stream_work_dir/dj/dj_state.json`. `services/streaming/dj_personalities.py` (store and
+  profiles), `dj_switch.py`, `dj_life.py` (validates a life with `experiments/dj/life.py`) and
+  `dj_desk.py` (the use-cases the routes call); the dataclasses and errors are `domain/dj.py`.
+- Routes (`routers/dj.py`, `/api/v1`, token required): `GET /stations/{id}/dj`,
+  `PUT /stations/{id}/dj/switch`, `PUT /stations/{id}/dj/on-air`, `POST /dj/personalities`,
+  `GET|PUT|DELETE /dj/personalities/{slug}`, `PUT /dj/personalities/{slug}/life`; the list is part
+  of the tab's read. A delete moves the files to `personas/_trash` and refuses the personality
+  that is on air.
+- Off means no new prep (`SwitchedShowPrep`) and no voice track played (`SwitchedVoiceTracks`),
+  both wired in `main.py`; songs and liners go on. An edit reaches songs not yet prepared, because
+  each prep run loads the files fresh; saved breaks stay as they were.
+- The front end's API address is `VITE_API_BASE` when set (default `http://127.0.0.1:8010`), so a
+  copy of the app run from this branch (CORS allows 5174) talks to the branch app on 8020.
+
 ## Liners on air: a third kind of stream item, timeless
 
 - `StreamService.item` hands out three kinds of item: a song (`Assigned`), the sign-off

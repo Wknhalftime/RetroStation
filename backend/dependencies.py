@@ -29,6 +29,7 @@ from backend.services.mb_client import MusicBrainzApiClient, MusicBrainzClientPr
 from backend.services.missing_file_reconciliation_service import ReconciliationRepos
 from backend.services.repository_factory import RepositoryFactory, reconciliation_repos
 from backend.services.streaming.cue_editor import CueEditorPorts, ReadPeaks
+from backend.services.streaming.dj_desk import DjDesk, build_desk, dj_program_folder
 from backend.services.streaming.liner_cues import LinerCuePorts
 from backend.services.streaming.liners import LinerPorts, liner_folder
 from backend.services.streaming.service import StreamService
@@ -226,6 +227,14 @@ def _liner_commit(repos: RepositoryFactory) -> Callable[[], None]:
             raise LinerStorageError(f"the liner could not be saved: {lost}") from lost
 
     return commit
+
+
+def get_dj_desk() -> DjDesk:
+    """EXPERIMENTAL DJ desk: the DJ program's files and the switch under ``STREAM_WORK_DIR``;
+    ``enabled`` says whether this server runs a DJ at all (``DJ_VOICE_TRACKS`` and ``DJ_PREP``)."""
+    settings = get_settings()
+    enabled = settings.dj_voice_tracks and settings.dj_prep
+    return build_desk(dj_program_folder(), settings.stream_work_dir, enabled)
 
 
 def get_liner_ports(repos: SyncRepos) -> LinerPorts:

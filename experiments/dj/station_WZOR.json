@@ -1,0 +1,15 @@
+{
+  "call_letters": "WZOR",
+  "station_id": "f9b9082a-7d76-4589-a396-3cdebfc99a63",
+  "name": "Razor",
+  "full_name": "Razor ninety-four seven",
+  "slogan": "The Cutting Edge of Rock",
+  "city": "Green Bay, Wisconsin",
+  "format": "Rock",
+  "home_team": "Green Bay Packers",
+  "persona": "jason_mills",
+  "nearby_towns": [
+    "De Pere", "Appleton", "Menasha", "Neenah", "Kaukauna", "Little Chute", "Oshkosh",
+    "Fond du Lac", "Sheboygan", "Seymour", "Shawano", "Kimberly"
+  ]
+}

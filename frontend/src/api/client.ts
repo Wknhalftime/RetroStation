@@ -1,4 +1,13 @@
-export const API_BASE = "http://127.0.0.1:8010";
+const DEFAULT_API_BASE = "http://127.0.0.1:8010";
+
+/** The API's address: `VITE_API_BASE` when set (a copy of the app run beside another stack),
+ * otherwise the usual dev API. */
+export function resolveApiBase(configured: string | undefined): string {
+  const address = configured?.trim().replace(/\/+$/, "");
+  return address ? address : DEFAULT_API_BASE;
+}
+
+export const API_BASE = resolveApiBase(import.meta.env.VITE_API_BASE);
 const TOKEN = "dev-token";
 
 // ---------------------------------------------------------------------------

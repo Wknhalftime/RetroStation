@@ -17,13 +17,14 @@ import { Spinner } from "@/components/ui/Spinner";
 import { StationForm } from "@/components/domain/stations/StationForm";
 import { MissingMatchesReport } from "@/components/domain/stations/MissingMatchesReport";
 import { LinersTab } from "@/components/domain/stations/LinersTab";
+import { DjTab } from "@/components/domain/stations/DjTab";
 import { useStation, useUpdateStation } from "@/api/stations";
 import { useUploadPlaylist, useUploadPlaylists } from "@/api/ingestion";
 import { usePlaylists } from "@/api/playlists";
 import { formatDate } from "@/lib/utils";
 import type { StationUpdate } from "@/lib/schemas/stations";
 
-const DASHBOARD_TABS = ["overview", "missing-matches", "liners"] as const;
+const DASHBOARD_TABS = ["overview", "missing-matches", "liners", "dj"] as const;
 type DashboardTab = (typeof DASHBOARD_TABS)[number];
 
 /** The tab named by `?tab=`, or Overview when it names none. */
@@ -281,7 +282,13 @@ export function StationDashboard() {
         >
           Liners
         </button>
+        <button type="button" className={tabClass("dj")} onClick={() => setActiveTab("dj")}>
+          DJ
+        </button>
       </div>
+
+      {/* DJ tab panel (experimental, branch experiment/dj) */}
+      {activeTab === "dj" && station_id && <DjTab stationId={station_id} />}
 
       {/* Liners tab panel */}
       {activeTab === "liners" && station_id && <LinersTab stationId={station_id} />}
