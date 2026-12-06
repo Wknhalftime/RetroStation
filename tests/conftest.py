@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import contextlib
+import fnmatch
 import os
 import warnings
 from collections.abc import Generator
@@ -85,6 +86,30 @@ def _reset_statement(conn: psycopg.Connection[Any]) -> pg_sql.Composed:
         pg_sql.SQL("DELETE FROM {}").format(pg_sql.Identifier(table))
         for table in _reset_order(_RESET_TABLES, keys)
     )
+
+
+# Test files that create and DROP whole databases (the gate tool's clone tests). A DROP DATABASE
+# waits for a server-wide checkpoint, which under a 16-worker run outlasts the 60 s default
+# timeout, and pytest-timeout then kills the worker ("node down: Not properly terminated").
+# These tests share one xdist worker (`--dist loadgroup` in pyproject), so only one drop runs at
+# a time while the rest of the suite stays parallel, and get a longer ceiling. Matched by path
+# so the locked test files need no edit.
+_ONE_WORKER_DB_FILES: tuple[str, ...] = ("tests/scripts/test_gate.py",)
+_ONE_WORKER_GROUP = "whole-database"
+_ONE_WORKER_TIMEOUT_S = 900
+
+
+@pytest.hookimpl(tryfirst=True)  # before xdist reads xdist_group marks into the node ids
+def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item]) -> None:
+    """Pin the whole-database test files to one xdist worker with a longer timeout."""
+    for item in items:
+        if not item.path.is_relative_to(config.rootpath):
+            continue
+        relative = item.path.relative_to(config.rootpath).as_posix()
+        if any(fnmatch.fnmatch(relative, pattern) for pattern in _ONE_WORKER_DB_FILES):
+            item.add_marker(pytest.mark.xdist_group(_ONE_WORKER_GROUP))
+            if item.get_closest_marker("timeout") is None:
+                item.add_marker(pytest.mark.timeout(_ONE_WORKER_TIMEOUT_S))
 
 
 TEST_DATABASE_URL = os.environ.get(
