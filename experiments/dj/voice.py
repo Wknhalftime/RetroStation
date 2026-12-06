@@ -21,12 +21,14 @@ from datetime import date
 from pathlib import Path
 
 from prep_store import SavedBreak, day_breaks, save
-from render import CLEAR_S, LEAD_S, duration, trimmed_voice
+from render import CLEAR_S, duration, trimmed_voice, voice_ends_s
 from say_eleven import setting
 
 OUT = Path(__file__).parent / "out"
 STORE = OUT / "prep.db"
 TAKES = OUT / "voices" / "prep"
+LATE_S = 2.5  # how far into its song a late break begins
+LATE_EVERY = 3  # one break in this many waits for its song, the day's second one first
 
 
 def speak(line: str) -> Path:
@@ -54,21 +56,31 @@ def speak(line: str) -> Path:
 
 
 def place(
-    item: SavedBreak, cue_in_s: float, folder: Path, say: Callable[[str], Path]
+    item: SavedBreak,
+    cue_in_s: float,
+    folder: Path,
+    say: Callable[[str], Path],
+    late_s: float = 0.0,
 ) -> str | None:
-    """Put one break's voice track in ``folder``; ``None`` if it runs into the singing."""
+    """Put one break's voice track in ``folder``; ``None`` if it runs into the singing.
+
+    ``late_s`` asks for it that far into the song; without room for that it leads in as usual.
+    """
     assert item.line is not None and item.vocals_at_s is not None
     folder.mkdir(parents=True, exist_ok=True)
     wav = folder / f"{item.event_id}.wav"
     # The player takes a track as soon as the .wav is there, so it arrives last and whole.
     draft = folder / f"{item.event_id}.draft.wav"
     trimmed_voice(say(item.line), draft)
-    spare_s = (item.vocals_at_s - cue_in_s) - (duration(draft) - LEAD_S)
-    print(f"voice {duration(draft):.1f}s, {spare_s:.1f}s to spare before the singing")
+    window_s, length_s = item.vocals_at_s - cue_in_s, duration(draft)
+    after_s = late_s if window_s - voice_ends_s(length_s, late_s) >= CLEAR_S else 0.0
+    spare_s = window_s - voice_ends_s(length_s, after_s)
+    starts = f"{after_s:.1f}s into the song" if after_s else "ahead of the song"
+    print(f"voice {length_s:.1f}s {starts}, {spare_s:.1f}s to spare before the singing")
     if spare_s < CLEAR_S:
         draft.unlink()
         return None
-    about = json.dumps({"vocals_at_s": item.vocals_at_s})
+    about = json.dumps({"vocals_at_s": item.vocals_at_s, "after_s": after_s})
     wav.with_suffix(".json").write_text(about, "utf-8")
     os.replace(draft, wav)
     return str(wav)
@@ -86,13 +98,15 @@ def main() -> None:
 
 def voice_day(station_id: str, day: str, cue_in: Mapping[str, float], root: Path) -> None:
     """Voice what is saved for the plays in ``cue_in`` (event id to seconds)."""
-    for item in day_breaks(STORE, station_id, day).values():
-        if item.line is None or item.event_id not in cue_in:
+    breaks = [item for item in day_breaks(STORE, station_id, day).values() if item.line]
+    for turn, item in enumerate(breaks):
+        if item.event_id not in cue_in:
             continue
         if (root / station_id / f"{item.event_id}.wav").is_file():
             print(f"{item.event_id}: already voiced")
             continue
-        placed = place(item, cue_in[item.event_id], root / station_id, speak)
+        late_s = LATE_S if turn % LATE_EVERY == 1 else 0.0
+        placed = place(item, cue_in[item.event_id], root / station_id, speak, late_s)
         if placed is None:
             print(f"{item.event_id}: TOO LONG as spoken, left out")
             continue

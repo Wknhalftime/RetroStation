@@ -89,8 +89,12 @@ sfx = request.queue(id="sfx")
 # ---- EXPERIMENTAL DJ voice tracks: a queue of their own, laid over the music ----
 voice = request.queue(id="voice")
 voice_lead_s = 1.5  # FolderVoiceTracks.LEAD_S
-# (item_seq, resolved voice request), written only by the one fetch in flight.
+# (item_seq, resolved voice request, seconds into its song), written by the one fetch in
+# flight; 0 seconds is the usual lead-in.
 voice_ready = ref([])
+# (due time, item_seq, request): voices waiting for their song to be under way. Streaming
+# thread only; a one-shot timer rings the bell when one falls due.
+voice_due = ref([])
 
 # ---- fetch worker: GET /items/<seq>; the same seq always returns the same item ----
 # Outcomes: "item" (resolved), "skip" (unplayable, reported failed), "end" (410),
@@ -126,7 +130,11 @@ def fetch_item(seq) =
         if
           request.resolve(content_type=voice, v)
         then
-          voice_ready := [...voice_ready(), ("#{seq}", v)]
+          after =
+            float_of_string(
+              default=0., list.assoc(default="", "dj_voice_after", item.annotations)
+            )
+          voice_ready := [...voice_ready(), ("#{seq}", v, after)]
         else
           note("VOICE_UNAVAILABLE", "seq=#{seq}")
         end
@@ -364,9 +372,37 @@ def fail_push_that_never_started() =
   end
 end
 
+# EXPERIMENTAL DJ: say the voices that were waiting for their song and have fallen due.
+def say_due_voices() =
+  now = time()
+  list.iter(
+    fun (entry) ->
+      begin
+        let (due, seq, v) = entry
+        if
+          now >= due
+        then
+          voice.push(v)
+          note("VOICE", "seq=#{seq} why=late")
+        end
+      end,
+    voice_due()
+  )
+  voice_due :=
+    list.filter(
+      fun (entry) ->
+        begin
+          let (due, _, _) = entry
+          now < due
+        end,
+      voice_due()
+    )
+end
+
 # The streaming thread's one decision point, run from every synchronous callback that
 # may change what should happen next.
 def settle() =
+  say_due_voices()
   absorb_fetch_result()
   boot_unless_intro_plays()
   fail_push_that_never_started()
@@ -400,19 +436,57 @@ def track_span(q, name, m) =
   end
 end
 
-# Push item_seq's voice track, once; nothing when it has none.
+# Push item_seq's leading voice track, once; nothing when it has none. A voice that waits
+# for its song is left for say_later.
 def say(seq, why) =
   list.iter(
-    fun (pair) ->
-      if
-        fst(pair) == seq
-      then
-        voice.push(snd(pair))
-        note("VOICE", "seq=#{seq} why=#{why}")
+    fun (entry) ->
+      begin
+        let (n, v, after) = entry
+        if
+          n == seq and after <= 0.
+        then
+          voice.push(v)
+          note("VOICE", "seq=#{seq} why=#{why}")
+        end
       end,
     voice_ready()
   )
-  voice_ready := list.filter(fun (pair) -> fst(pair) != seq, voice_ready())
+  voice_ready :=
+    list.filter(
+      fun (entry) ->
+        begin
+          let (n, _, after) = entry
+          n != seq or after > 0.
+        end,
+      voice_ready()
+    )
+end
+
+# item_seq's song has just started: time its waiting voice, if it has one.
+def say_later(seq) =
+  list.iter(
+    fun (entry) ->
+      begin
+        let (n, v, after) = entry
+        if
+          n == seq and after > 0.
+        then
+          voice_due := [...voice_due(), (time() + after, seq, v)]
+          thread.run(delay=after + 0.02, ring)
+        end
+      end,
+    voice_ready()
+  )
+  voice_ready :=
+    list.filter(
+      fun (entry) ->
+        begin
+          let (n, _, after) = entry
+          n != seq or after <= 0.
+        end,
+      voice_ready()
+    )
 end
 
 def wire(q, name, free_at) =
@@ -437,6 +511,7 @@ def wire(q, name, free_at) =
     end
     note("STARTED", "deck=#{name} seq=#{seq}")
     say(seq, "start")  # only if the lead-in below did not already
+    say_later(seq)
     if
       seq == ""
     then

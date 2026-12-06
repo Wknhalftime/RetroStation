@@ -19,6 +19,11 @@ RAMP_S = 0.4
 CLEAR_S = 0.3  # voice must end this long before the vocals
 
 
+def voice_ends_s(length_s: float, after_s: float) -> float:
+    """How far into its song a break ends. ``after_s`` 0 is the usual lead-in."""
+    return after_s + length_s if after_s > 0 else length_s - LEAD_S
+
+
 def run(args: list[str]) -> str:
     done = subprocess.run(args, capture_output=True, text=True, encoding="utf-8", check=False)
     if done.returncode != 0:

@@ -56,7 +56,9 @@ def main() -> None:
     for spoken in prep["breaks"]:
         item = items[spoken["song"]]
         trimmed_voice(takes / f"break_{spoken['song']}.wav", folder / f"{item.event_id}.wav")
-        about = json.dumps({"vocals_at_s": spoken["vocals_at_s"]})
+        about = json.dumps(
+            {"vocals_at_s": spoken["vocals_at_s"], "after_s": spoken.get("after_s", 0.0)}
+        )
         (folder / f"{item.event_id}.json").write_text(about, "utf-8")
 
     first, last = prep["log_index"]
@@ -69,7 +71,7 @@ def main() -> None:
         annotations = dict(payload.annotations)
         voice = tracks.for_song(station["id"], item) if served else None
         if voice:
-            annotations["dj_voice"] = voice
+            annotations.update(voice.annotations())
         print(f"{item.title}: {'VOICE' if voice else 'no voice'}", flush=True)
         served.append({"path": payload.path, "annotations": annotations})
 

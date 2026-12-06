@@ -22,6 +22,7 @@ from backend.domain.streaming import DayLoader, ItemRef, Landing, ScheduleItem
 from backend.playout.liquidsoap_process import RunningEngine
 from backend.services.streaming.bookmarks import BookmarkKey
 from backend.services.streaming.payload import FinalClip
+from backend.services.streaming.voice_tracks import VoiceTrack
 
 __all__ = [
     "Assigned",
@@ -56,7 +57,7 @@ class Assigned:
     ref: ItemRef
     item: ScheduleItem
     offset_ms: int
-    voice: str | None = None
+    voice: VoiceTrack | None = None
     """EXPERIMENTAL: the DJ voice track the engine talks over this song's intro."""
 
 

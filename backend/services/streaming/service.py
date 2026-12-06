@@ -132,7 +132,7 @@ from backend.services.streaming.sessions import (
     songs_since_liner,
 )
 from backend.services.streaming.sign_off import SIGN_OFF_KEY, stored_sign_off
-from backend.services.streaming.voice_tracks import VoiceTracks
+from backend.services.streaming.voice_tracks import VoiceTrack, VoiceTracks
 from backend.services.streaming.watchdog import PlayingSpan, freeze_deadline
 
 __all__ = [
@@ -483,7 +483,7 @@ def _payload(
     payload = landing_payload(seq, assigned.item, assigned.offset_ms, timing)
     if assigned.voice is None:
         return payload
-    return replace(payload, annotations={**payload.annotations, "dj_voice": assigned.voice})
+    return replace(payload, annotations={**payload.annotations, **assigned.voice.annotations()})
 
 
 def _flagged(assigned: Assigned | FinalClip | LinerSlot) -> dict[str, str | None]:
@@ -950,7 +950,7 @@ class StreamService:
             following = replace(following, voice=voice)
         return self._assign(call, self._authorised(call), following)
 
-    async def _voice_for(self, session: StreamSession, song: Assigned) -> str | None:
+    async def _voice_for(self, session: StreamSession, song: Assigned) -> VoiceTrack | None:
         """EXPERIMENTAL: the DJ's voice track over ``song``'s intro, if there is one. Only a
         song played from its top has one, and none without the voice-track port."""
         tracks, station_id = self._ports.voice_tracks, session.station_id

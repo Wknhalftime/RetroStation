@@ -148,7 +148,8 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
 
 - Off unless `DJ_VOICE_TRACKS=true`; then `StreamPorts.voice_tracks` reads
   `stream_work_dir/dj/<station_id>/<event_id>.wav` + `.json` (`services/streaming/voice_tracks.py`).
-- A song with a voice track that ends before its vocals is sent with a `dj_voice` annotation.
+- A song with a voice track that ends before its vocals is sent with a `dj_voice` annotation,
+  plus `dj_voice_after` when the `.json` says the voice waits that many seconds into the song.
   A liner due right before it does not play; the count runs on, so it plays at the next gap.
   Never on a landing.
 - With `DJ_PREP=true` as well (it spends on outside keys), each newly assigned song hands the
@@ -161,6 +162,8 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   entries, before the moment on air. A failed read means no log notes, never no break.
 - `session.liq` resolves the voice in the fetch worker, pushes it on its own `voice` queue 1.5 s
   before the outgoing song hands over (or at the song's start), and ducks the music under it.
+  A voice that waits is held past the song's start and pushed from the bell handler once a
+  one-shot timer rings; the music ducks only when it is pushed.
 
 ## Liners on air: a third kind of stream item, timeless
 
