@@ -58,6 +58,16 @@ def _lucene_escape(value: str) -> str:
     return "".join(("\\" + ch) if ch in _LUCENE_SPECIALS else ch for ch in value)
 
 
+def _turn_at_pace(turn: WaitTurn, seconds: float) -> WaitTurn:
+    """*turn*, taken at a pace of *seconds* on the machine-wide clock (AUD-R097)."""
+
+    def turn_at_pace() -> None:
+        with mb_clock.paced(seconds):
+            turn()
+
+    return turn_at_pace
+
+
 def _is_transient_mb_error(exc: BaseException) -> bool:
     """Return True for HTTP errors that are transient and worth retrying (429, 5xx)."""
     return isinstance(exc, httpx.HTTPStatusError) and (
@@ -330,17 +340,25 @@ class MusicBrainzApiClient:
     def __enter__(self) -> MusicBrainzApiClient:
         return self
 
-    def with_attempts(self, attempts: int) -> MusicBrainzApiClient:
+    def with_attempts(
+        self, attempts: int, *, cadence_s: float | None = None
+    ) -> MusicBrainzApiClient:
         """A view of this client whose calls stop after *attempts* tries (phase 4.1 PR 2b, D10).
 
         The view shares this client's cache, HTTP client and clock (AUD-R102's one door), and
         leaves this client as it was: ``_fetch``'s own decorator keeps its 3 tries for every
         other caller. The view's counters start from 0. Closing the client closes the view.
+
+        Given *cadence_s*, the view takes its turns on the clock at that pace instead of the
+        clock's 1.1 s (the cache fill's 1.5 s, AUD-R097); this client and every other caller keep
+        1.1 s. One view carries both: ``_fetch`` is bound to the view, so views don't chain.
         """
         view = copy.copy(self)
         decorated: Any = type(self)._fetch  # tenacity's wrapper; retry_with copies its policy
         fetch = decorated.retry_with(stop=stop_after_attempt(attempts))
         view._fetch = functools.partial(fetch, view)  # type: ignore[method-assign]
+        if cadence_s is not None:
+            view._wait_turn = _turn_at_pace(self._wait_turn, cadence_s)
         view.cache_hits = 0
         view.live_fetches = 0
         view.requests_sent = 0
