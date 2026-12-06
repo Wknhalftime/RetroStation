@@ -27,8 +27,6 @@ from say_eleven import setting
 OUT = Path(__file__).parent / "out"
 STORE = OUT / "prep.db"
 TAKES = OUT / "voices" / "prep"
-LATE_S = 2.5  # how far into its song a late break begins
-LATE_EVERY = 3  # one break in this many waits for its song, the day's second one first
 
 
 def speak(line: str) -> Path:
@@ -60,11 +58,11 @@ def place(
     cue_in_s: float,
     folder: Path,
     say: Callable[[str], Path],
-    late_s: float = 0.0,
 ) -> str | None:
     """Put one break's voice track in ``folder``; ``None`` if it runs into the singing.
 
-    ``late_s`` asks for it that far into the song; without room for that it leads in as usual.
+    The break starts ``item.late_s`` into its song if it was planned to; spoken longer than
+    written, with no room for that, it leads in as usual.
     """
     assert item.line is not None and item.vocals_at_s is not None
     folder.mkdir(parents=True, exist_ok=True)
@@ -73,6 +71,7 @@ def place(
     draft = folder / f"{item.event_id}.draft.wav"
     trimmed_voice(say(item.line), draft)
     window_s, length_s = item.vocals_at_s - cue_in_s, duration(draft)
+    late_s = item.late_s
     after_s = late_s if window_s - voice_ends_s(length_s, late_s) >= CLEAR_S else 0.0
     spare_s = window_s - voice_ends_s(length_s, after_s)
     starts = f"{after_s:.1f}s into the song" if after_s else "ahead of the song"
@@ -99,14 +98,13 @@ def main() -> None:
 def voice_day(station_id: str, day: str, cue_in: Mapping[str, float], root: Path) -> None:
     """Voice what is saved for the plays in ``cue_in`` (event id to seconds)."""
     breaks = [item for item in day_breaks(STORE, station_id, day).values() if item.line]
-    for turn, item in enumerate(breaks):
+    for item in breaks:
         if item.event_id not in cue_in:
             continue
         if (root / station_id / f"{item.event_id}.wav").is_file():
             print(f"{item.event_id}: already voiced")
             continue
-        late_s = LATE_S if turn % LATE_EVERY == 1 else 0.0
-        placed = place(item, cue_in[item.event_id], root / station_id, speak, late_s)
+        placed = place(item, cue_in[item.event_id], root / station_id, speak)
         if placed is None:
             print(f"{item.event_id}: TOO LONG as spoken, left out")
             continue

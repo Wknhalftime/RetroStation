@@ -129,6 +129,11 @@ def max_words(window_s: float) -> int:
     return int((window_s + LEAD_S - CLEAR_S) * WORDS_PER_SECOND)
 
 
+def max_words_late(window_s: float) -> int:
+    """What fits if the break starts ``variety.LATE_S`` into the song instead."""
+    return int((window_s - variety.LATE_S - CLEAR_S) * WORDS_PER_SECOND)
+
+
 def _spoken_title(title: str) -> str:
     """The title as said on air: without "(...)" or a featured-artist tail."""
     return re.split(r"\(| f/", title)[0].strip()
@@ -215,6 +220,18 @@ def upcoming(day: list[dict[str, Any]], first: int) -> list[Upcoming]:
     return songs
 
 
+def _slot(song: Upcoming, has_break: bool) -> Slot:
+    """What the program knows of a song's room: leading in, and if the break waits for it."""
+    if song.window_s is None or has_break:
+        return Slot(song.index, None, song.before)
+    return Slot(
+        song.index,
+        max_words(song.window_s),
+        song.before,
+        late_words=max_words_late(song.window_s),
+    )
+
+
 def brief_songs(
     profile: dict[str, Any],
     station_id: str,
@@ -223,15 +240,10 @@ def brief_songs(
     saved: Mapping[str, SavedBreak],
 ) -> dict[int, Brief]:
     """Which of ``songs`` get a break and what each is to be, by song index."""
-    history = [variety.heard(b.line, b.kind, profile) for b in saved.values() if b.line]
-    slots = [
-        Slot(
-            song.index,
-            None if song.window_s is None or song.event_id in saved else max_words(song.window_s),
-            song.before,
-        )
-        for song in songs
+    history = [
+        variety.heard(b.line, b.kind, profile, late=b.late_s > 0) for b in saved.values() if b.line
     ]
+    slots = [_slot(song, song.event_id in saved) for song in songs]
     picked = variety.pick_songs(slots, QUIET_AFTER_A_BREAK, BREAKS_PER_STRETCH)
     by_index = {song.index: song for song in songs}
     on_air = {
@@ -481,6 +493,7 @@ def prepare(
                 invented=tuple(said.invented),
                 memory=tuple(said.memory),
                 kind=briefs[index].kind,
+                late_s=briefs[index].late_s,
             )
         save(STORE, kept)
 

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import re
 from collections.abc import Callable, Mapping, Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Any
 
 MIN_ROOM = 15
@@ -22,6 +22,9 @@ NAME_AFTER = 4  # breaks before he says who he is again
 SLOGAN_AFTER = 3
 REST_FOR = 3  # breaks a persona detail, tic or time of day stays out after use
 START_REST = 2  # breaks before the same word may follow the station name again
+LATE_S = 2.5
+"""How far into its song a break starts when it waits for the song to hit."""
+LATE_AFTER = 2  # breaks that lead in between two that wait for their song
 
 # An own-life break about somebody, when the life by date has nothing recent to hand it.
 STANDING = (
@@ -52,7 +55,9 @@ DELIVERIES = (
     Delivery("[warm]", "Close and friendly, to the one person listening."),
     Delivery("[excited]", "Hit the station name hard, like the song got you out of your chair."),
 )
-NEVER_LOUD = ("story",)  # the news it finds may be heavy
+# The usual comes every other break, the others take the breaks between. A story's news may be
+# heavy, so it is never grinned at or shouted.
+NOT_FOR_NEWS = ("[amused]", "[excited]")
 
 
 @dataclass(frozen=True)
@@ -114,6 +119,7 @@ class Slot:
     notes: tuple[str, ...] = ()  # what the station log says about it
     shows: tuple[str, ...] = ()  # the station's shows due soon, as said on air
     moments: tuple[str, ...] = ()  # what happened in the DJ's life lately, newest first
+    late_words: int | None = None  # words that fit if the break waits ``LATE_S`` for the song
 
 
 @dataclass(frozen=True)
@@ -127,6 +133,7 @@ class Said:
     used: frozenset[str] = frozenset()
     delivery: str | None = None  # the tag the line opened with
     start: str | None = None  # the first word after the station name
+    late: bool = False  # it waited for its song to start
 
 
 @dataclass(frozen=True)
@@ -147,6 +154,7 @@ class Brief:
     delivery: Delivery | None = None
     taken_starts: tuple[str, ...] = ()  # words that followed the station name just lately
     station: str = ""
+    late_s: float = 0.0  # how far into its song it starts; 0 leads the song in
 
     def as_request(self) -> dict[str, Any]:
         """The brief as the writer reads it."""
@@ -197,8 +205,8 @@ def pick_songs(slots: Sequence[Slot], gap: int, count: int) -> list[Slot]:
     return picked
 
 
-def heard(line: str, kind: str | None, profile: Mapping[str, Any]) -> Said:
-    """What a saved line used, read back from its words."""
+def heard(line: str, kind: str | None, profile: Mapping[str, Any], late: bool = False) -> Said:
+    """What a saved line used, read back from its words; ``late`` is how it was placed."""
     text = plain(line)
     words = set(text.split())
     persona = profile["persona"]
@@ -218,6 +226,7 @@ def heard(line: str, kind: str | None, profile: Mapping[str, Any]) -> Said:
         used=frozenset(used),
         delivery=tag[1] if tag else None,
         start=_start(line, profile["name"]),
+        late=late,
     )
 
 
@@ -244,6 +253,7 @@ def plan(
                 gave_slogan=brief.say_slogan,
                 used=_named(brief.own_life, profile["persona"].get("details", [])),
                 delivery=brief.delivery.tag if brief.delivery else None,
+                late=brief.late_s > 0,
             )
         )
     return briefs
@@ -295,8 +305,20 @@ def _said_as_later(line: str, names: Sequence[str]) -> bool:
     return False
 
 
+def _waits_for_song(slot: Slot, history: Sequence[Said]) -> bool:
+    """Whether this break starts after its song has hit: when it fits, and none did just now."""
+    return (
+        bool(history)
+        and (slot.late_words or 0) >= MIN_ROOM
+        and not any(said.late for said in history[-LATE_AFTER:])
+    )
+
+
 def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> Brief:
     assert slot.room_words is not None
+    late = _waits_for_song(slot, history)
+    if late:  # the room it has is what is left once it has waited
+        slot = replace(slot, room_words=slot.late_words)
     persona = profile["persona"]
     details = list(persona.get("details", []))
     # Only what is part of his own life can be a moment from it; a team he follows is not.
@@ -340,12 +362,16 @@ def _brief(slot: Slot, history: Sequence[Said], profile: Mapping[str, Any]) -> B
         delivery=_delivery(kind, history),
         taken_starts=tuple(said.start for said in history[-START_REST:] if said.start),
         station=profile["name"],
+        late_s=LATE_S if late else 0.0,
     )
 
 
 def _delivery(kind: Kind, history: Sequence[Said]) -> Delivery:
-    """The delivery unused longest that suits this kind of break."""
-    able = [d for d in DELIVERIES if not (kind.name in NEVER_LOUD and d.tag == "[excited]")]
+    """The usual after any other, otherwise the one unused longest that suits this break."""
+    usual, *others = DELIVERIES
+    if not history or history[-1].delivery != usual.tag:
+        return usual
+    able = [d for d in others if not (kind.name == "story" and d.tag in NOT_FOR_NEWS)]
     return min(able, key=lambda d: _last(history, lambda said: said.delivery == d.tag))
 
 

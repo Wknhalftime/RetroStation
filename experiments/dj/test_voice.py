@@ -40,27 +40,28 @@ def start_of(folder: Path, event_id: str) -> float:
 def test_a_break_waits_for_the_song_only_when_there_is_room(
     tmp_path: Path, vocals_at_s: float, late_s: float, starts_after_s: float
 ) -> None:
-    item = SavedBreak("s", "e", "2004-12-05", line="Razor.", vocals_at_s=vocals_at_s)
+    item = SavedBreak("s", "e", "2004-12-05", line="Razor.", vocals_at_s=vocals_at_s, late_s=late_s)
     folder = tmp_path / "out"
 
-    placed = voice.place(item, 0.0, folder, lambda line: spoken(tmp_path, 4.0), late_s)
+    placed = voice.place(item, 0.0, folder, lambda line: spoken(tmp_path, 4.0))
 
     assert placed is not None
     assert start_of(folder, "e") == starts_after_s
 
 
-def test_every_third_break_of_a_day_waits_for_its_song(
+def test_each_break_starts_as_it_was_planned_to(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     store = tmp_path / "prep.db"
     monkeypatch.setattr(voice, "STORE", store)
     monkeypatch.setattr(voice, "speak", lambda line: spoken(tmp_path, 1.0))
-    save(store, SavedBreak("s", "quiet", "2004-12-05"))  # left quiet: takes no turn
-    for n in range(5):
-        save(store, SavedBreak("s", f"e{n}", "2004-12-05", line="Razor.", vocals_at_s=30.0))
-    cue_in = {f"e{n}": 0.0 for n in range(5)}
+    save(store, SavedBreak("s", "quiet", "2004-12-05"))  # left quiet: nothing to voice
+    for n, late_s in enumerate([0.0, 2.5, 0.0, 2.5]):
+        day = "2004-12-05"
+        save(store, SavedBreak("s", f"e{n}", day, line="Razor.", vocals_at_s=30.0, late_s=late_s))
+    cue_in = {f"e{n}": 0.0 for n in range(4)}
 
     voice.voice_day("s", "2004-12-05", cue_in, tmp_path / "dj")
 
-    starts = [start_of(tmp_path / "dj" / "s", f"e{n}") for n in range(5)]
-    assert starts == [0.0, voice.LATE_S, 0.0, 0.0, voice.LATE_S]
+    starts = [start_of(tmp_path / "dj" / "s", f"e{n}") for n in range(4)]
+    assert starts == [0.0, 2.5, 0.0, 2.5]

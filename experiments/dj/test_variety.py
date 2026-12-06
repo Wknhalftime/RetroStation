@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import pytest
-from variety import Said, Slot, heard, off_brief, pick_songs, plan
+from variety import LATE_S, Said, Slot, heard, off_brief, pick_songs, plan
 
 PROFILE = {
     "name": "Razor",
@@ -174,18 +174,31 @@ def deliveries_over(count: int, **extra: object) -> list[tuple[str, str]]:
     return chosen
 
 
-def test_no_two_breaks_in_a_row_are_hit_the_same_way() -> None:
+USUAL = "[relaxed, conversational]"
+
+
+def test_the_usual_delivery_is_every_other_break_and_never_twice_running() -> None:
     tags = [tag for _, tag in deliveries_over(24, before=BEFORE)]
-    assert tags[0] == "[relaxed, conversational]"
+    assert tags[::2] == [USUAL] * 12
     assert all(a != b for a, b in zip(tags, tags[1:], strict=False))
     assert {"[excited]", "[warm]", "[amused]"} <= set(tags)
 
 
-def test_excitement_is_rare_and_never_for_a_story() -> None:
-    chosen = deliveries_over(40, before=BEFORE)
-    loud = [kind for kind, tag in chosen if tag == "[excited]"]
-    assert 0 < len(loud) <= 12
-    assert "story" not in loud
+def test_excitement_is_rare() -> None:
+    tags = [tag for _, tag in deliveries_over(60, before=BEFORE)]
+    assert 0 < tags.count("[excited]") <= 10
+
+
+def test_a_news_story_is_never_shouted_or_grinned_at() -> None:
+    after_the_usual = [Said(kind="bring_in", delivery=USUAL)]
+    brief = plan([slot(0)], after_the_usual, PROFILE)[0]
+    assert (brief.kind, brief.delivery.tag if brief.delivery else None) == ("story", "[warm]")
+
+
+def test_a_break_after_a_change_up_goes_back_to_the_usual() -> None:
+    brief = plan([slot(0)], [Said(kind="story", delivery="[excited]")], PROFILE)[0]
+    assert brief.delivery
+    assert brief.delivery.tag == USUAL
 
 
 def test_the_writer_is_told_how_to_hit_the_top_of_the_break() -> None:
@@ -220,6 +233,41 @@ def test_a_break_may_not_start_like_one_of_the_last_two() -> None:
     assert brief.as_request()["do_not_start_with"] == ["heres", "you"]
     assert off_brief("Razor... here's Jet. On Razor.", brief)
     assert off_brief("Razor... man, it's cold. Jet. On Razor.", brief) == []
+
+
+def late_slot(room: int = 60, late: int | None = 40) -> Slot:
+    """A song with room for a break to lead in, and ``late`` words if it waited for the song."""
+    return Slot(0, room, late_words=late)
+
+
+def late_after(history: list[Said], **slot_args: int | None) -> float:
+    return plan([late_slot(**slot_args)], history, PROFILE)[0].late_s
+
+
+def test_the_second_break_waits_for_its_song_and_is_budgeted_for_the_room_left() -> None:
+    brief = plan([late_slot(room=90, late=25)], [Said(kind="story")], PROFILE)[0]
+    assert brief.late_s == LATE_S
+    assert brief.max_words == 25  # leading in, the same break would have had 30
+
+
+def test_a_late_break_is_one_in_three() -> None:
+    assert late_after([]) == 0.0
+    assert late_after([Said()]) == LATE_S
+    assert late_after([Said(), Said(late=True)]) == 0.0
+    assert late_after([Said(), Said(late=True), Said()]) == 0.0
+    assert late_after([Said(), Said(late=True), Said(), Said()]) == LATE_S
+
+
+def test_a_song_without_room_to_wait_leads_in_and_the_turn_passes_on() -> None:
+    assert late_after([Said()], late=None) == 0.0
+    assert late_after([Said()], late=10) == 0.0
+    assert plan([late_slot(room=90, late=10)], [Said(kind="story")], PROFILE)[0].max_words > 10
+    assert late_after([Said(), Said()]) == LATE_S
+
+
+def test_whether_a_line_waited_for_its_song_is_read_back() -> None:
+    assert heard("Razor.", "bring_in", PROFILE, late=True).late
+    assert not heard("Razor.", "bring_in", PROFILE).late
 
 
 def test_leading_with_the_song_itself_is_not_a_rut() -> None:

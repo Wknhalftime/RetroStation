@@ -10,7 +10,9 @@ from datetime import date
 from typing import Any
 
 import pytest
+import variety
 import writer
+from prep_store import SavedBreak
 from variety import KINDS, Brief, Slot, plain, plan
 
 SONGS = {n: writer.Upcoming(n, f"e{n}", "16:14", "Sevendust", "Enemy", 18.0) for n in range(4)}
@@ -156,3 +158,24 @@ def test_jason_is_never_asked_for_a_word_he_never_says() -> None:
     asked_of_him = plain(" ".join([rulebook, *(kind.what for kind in KINDS)]))
     assert never
     assert [word for word in never if re.search(f" {word} ", f" {asked_of_him} ")] == []
+
+
+def test_a_break_that_waits_for_its_song_is_budgeted_for_less_room(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setattr(writer, "log_notes", lambda station, songs: {})
+    monkeypatch.setattr(writer, "log_shows", lambda station, songs: {})
+    day = date(2004, 12, 5)
+    profile = writer.load_profile(writer.HERE / "station_WZOR.json", day)
+    saved = {"x": SavedBreak("s", "x", day.isoformat(), line="Razor. Jet.", kind="bring_in")}
+    songs = [writer.Upcoming(n, f"e{n}", "16:14", "Sevendust", "Enemy", 30.0) for n in range(4)]
+
+    briefs = writer.brief_songs(profile, "s", day, songs, saved)
+
+    assert [brief.late_s for brief in briefs.values()] == [variety.LATE_S, 0.0]
+    assert briefs[0].max_words == writer.max_words_late(30.0) < writer.max_words(30.0)
+
+
+def test_the_room_left_after_waiting_for_the_song() -> None:
+    assert writer.max_words_late(18.0) == 34
+    assert writer.max_words_late(2.0) < 0
