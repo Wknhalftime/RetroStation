@@ -1197,8 +1197,12 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
     `--live --payoff N --tail N`, each run on Lance's OK, is the one gate tool that asks
     MusicBrainz. Its transport guard lets out only the name + title recording search and the
     `arid:` alias search; C68, C18, confirmations and work links are held at 0; the tail is
-    held to 4,100 calls on the copy across runs (its ledger is the copy's fill rows); and the
-    re-checks are counted, never run (`--out` saves their names). Each request the guard lets
+    held to 4,100 on the copy across runs, counted as its cap counts it (4.1 D23: a call of 1
+    or 2 requests counts 1, a call of 3 counts 3; its ledger is the copy's fill rows, and the
+    report prints the tail's requests beside it); and the re-checks are counted, never run
+    (`--out` saves their names). `--alternate-agent` (4.2 D29) alternates the client's
+    User-Agent with the old one by batch, crossed with `--alternate-retry`'s tries when both
+    are given; each outcome records the tag it sent. Each request the guard lets
     out gets its outcome (its status code or the exception's class; a non-2xx one's
     Retry-After and body excerpt), counted in a live run's output and, given `--outcomes`, a
     new file, written to it as JSON Lines as each request ends.
@@ -1240,10 +1244,11 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   `MusicBrainzApiClient._fetch`, which waits its turn on `services/mb_clock.py`'s file lock (1.1 s
   cadence, `%TEMP%/retrostation-musicbrainz.clock`). The clock spaces the stamps, not the
   arrivals: a request leaves after the lock is released, so two can reach MusicBrainz under 1 s
-  apart; any 3 s holds (AUD-R104, `docs/tla/MBPacing.tla`). One caller paces slower: the cache
-  fill's view takes its turns under `mb_clock.paced` (1.5 s, AUD-R097), a context-local pace, so
-  its turn waits 1.5 s from the last request by any process while every other caller's waits
-  1.1 s, and `WaitTurn` keeps no arguments. Artist lookups and library enrichment's recording
+  apart; any 3 s holds (AUD-R104, `docs/tla/MBPacing.tla`). One caller may pace differently: the
+  cache fill's view takes its turns under `mb_clock.paced` (its `pace_seconds`, AUD-R097; 1.5 s
+  failed its read and is back at 1.1 s, 4.1 D23), a context-local pace, so its turn waits that
+  pace from the last request by any process while every other caller's waits 1.1 s, and
+  `WaitTurn` keeps no arguments. Artist lookups and library enrichment's recording
   search are batched 100 per request; the recordings phase's `lookup_recording` stays one call
   per recording because only it carries work relations.
 - **The MusicBrainz cache is logged** (C42; AUD-R042, AUD-R090). 0057 made `mb_cache` LOGGED
@@ -1301,13 +1306,24 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   gap: a batch that fails (a crash, or `MusicBrainzRefusingError`) writes a FAILED row without
   the run's report; the refusal's error text carries the run's requests and failed calls, a
   crash's carries nothing. The fill's pace (phase 4.1 D21; AUD-R097, amending AUD-R093 (2)): a
-  fill request goes out no sooner than `pace_seconds` (1.5 s) after the last MusicBrainz request
-  by any process, through the same view, `with_attempts(attempts, cadence_s=pace_seconds)`, read
-  from the run's limits as each batch starts; everyone else keeps the clock's 1.1 s. The pace
-  adds no wait of its own after a refusal (the 10 s pause and the cut-off stand), and its time
-  counts in the batch's 110 s and the run's 120 minutes. It is on trial: the gate's fill driver
-  (`scripts/gate_fill.py --alternate-pace`, 4.2 D27) alternates 1.1 s and 1.5 s by batch and
-  reports, a line a pace, the refusals right after an answer.
+  fill request goes out no sooner than `pace_seconds` after the last MusicBrainz request by any
+  process, through the same view, `with_attempts(attempts, cadence_s=pace_seconds)`, read from
+  the run's limits as each batch starts. The pace adds no wait of its own after a refusal (the
+  10 s pause and the cut-off stand), and its time counts in the batch's 110 s and the run's 120
+  minutes. D21 tried 1.5 s; the gate's fill driver (`scripts/gate_fill.py --alternate-pace`,
+  4.2 D27) alternated 1.1 s and 1.5 s by batch, and run 5 refused 1.5 s more right after an
+  answer, so `pace_seconds` is back at the clock's 1.1 s (4.1 D23). The client's own retry is on
+  trial against D10's one try (4.1 D23): `--alternate-retry` (4.2 D28) alternates one try and
+  `with_attempts(3)` (`_fetch`'s policy: 2 s, then 2 s, on a 429 or 5xx only) by batch, both at
+  1.1 s, and reports each side's answers a minute (the keep rule) and the refused share right
+  after a refusal. Under 3 tries D10's 10 s follows only a call whose tries all failed, the
+  cut-off counts failed calls, and tenacity's waits count in the batch's 110 s. Against the
+  caps a call of 1 or 2 requests counts 1 and a call of 3 counts 3, answered on its third try or
+  refused all three times (4.1 D23: "Retries don't count", then "Count 3-try songs";
+  `cache_fill.cap_count`): each run's row holds each tier's count (`counted`) beside its
+  requests (`requested`), `FillRun.used(tier)` reads the count for every tier, and a tier whose
+  count reaches its cap stops mid-batch, the call that reaches it made whole (2 past at most).
+  The client's User-Agent names the project's public repo as its contact (4.1 D24, AUD-R099).
 - **The cache fill's work links** (phase 4.1 PR 3; S5, D1, D13, D15, D16; AUD-R092). A
   `work_links` tier, capped at 3,000 calls a run, comes between confirmations and the tail. Its
   work list (`CacheFillWorkRepository.unlinked_recordings`) is each recording of a performance

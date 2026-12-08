@@ -1,14 +1,17 @@
 """The fill driver's pace (``scripts/gate_fill.py``; 4.2 D27, 4.1 D21, D22), with no database.
 ``test_gate_fill_pace_pg.py`` is its half through live runs on the bench database.
 
-4.1 D21 paces the fill at 1.5 s; D22 and 4.2 D27 measure it by alternating 1.1 s and 1.5 s batch
-by batch in the first tail run, read by the refusals right after an answer on each side.
+4.1 D21 paced the fill at 1.5 s; D22 and 4.2 D27 measured it by alternating 1.1 s and 1.5 s
+batch by batch in the first tail run, read by the refusals right after an answer on each side.
+Run 5's read failed 1.5 s, so 4.1 D23 put the fill back at the clock's 1.1 s; the alternation
+stays in the driver.
 
 - **P1, the alternation:** ``--alternate-pace`` makes a live run's batches alternate the fill's
   pace, 1.1 s first, then 1.5 s, and so on, every other rule as D4 sets it. Without it every
-  batch runs at ``FILL_LIMITS``' own pace (1.5 s).
-- **P2, each outcome's pace:** the guard stamps each request's outcome with its batch's pace, an
-  eighth field of the record (``pace``, null when the guard has none).
+  batch runs at ``FILL_LIMITS``' own pace (1.1 s, 4.1 D23).
+- **P2, each outcome's pace:** the guard stamps each request's outcome with its batch's pace,
+  the record's eighth field (``pace``, null when the guard has none; 4.2 D28's tries and D29's
+  tag follow it).
 - **P3, the sums by pace:** each pace's requests, answered, refused and skipped, as the fill
   counts them (answered: a 2xx with nothing raised; refused: a 429 or 5xx, or anything raised,
   a body that failed partway included; skipped: the rest, a search's 404 or a redirect's hop);
@@ -72,14 +75,14 @@ def test_alternating_batches_switch_the_pace_every_batch_from_11_s(gate_fill: Mo
 
 
 def test_without_the_option_every_batch_runs_the_limits_pace(gate_fill: ModuleType) -> None:
-    assert [gate_fill.batch_pace(FILL_LIMITS, n, alternate=False) for n in (1, 2, 3)] == [1.5] * 3
+    assert [gate_fill.batch_pace(FILL_LIMITS, n, alternate=False) for n in (1, 2, 3)] == [1.1] * 3
     slower = replace(FILL_LIMITS, pace_seconds=2.0)
     assert gate_fill.batch_pace(slower, 2, alternate=False) == 2.0
 
 
 def test_the_live_and_smoke_limits_keep_the_fills_pace(gate_fill: ModuleType) -> None:
-    assert gate_fill.fill_limits(FILL_LIMITS, payoff=10, tail=10).pace_seconds == 1.5
-    assert gate_fill.smoke_limits(FILL_LIMITS).pace_seconds == 1.5
+    assert gate_fill.fill_limits(FILL_LIMITS, payoff=10, tail=10).pace_seconds == 1.1
+    assert gate_fill.smoke_limits(FILL_LIMITS).pace_seconds == 1.1
 
 
 # --- P2: each outcome's pace --------------------------------------------------------------------
@@ -125,7 +128,7 @@ def test_the_guard_stamps_each_outcome_with_its_batchs_pace(
 def test_a_guard_given_no_pace_records_none(gate_fill: ModuleType) -> None:
     assert gate_fill.RequestGuard(gate_fill.LIVE_KINDS).pace is None
     assert outcome(gate_fill, None, 200).record()["pace"] is None
-    assert list(outcome(gate_fill, 1.5, 200).record())[-1] == "pace"
+    assert list(outcome(gate_fill, 1.5, 200).record())[7] == "pace"  # the eighth
 
 
 # --- P3: the sums by pace -----------------------------------------------------------------------
@@ -229,7 +232,7 @@ def test_the_caps_line_names_the_pace(gate_fill: ModuleType) -> None:
     limits = gate_fill.fill_limits(FILL_LIMITS, payoff=10, tail=10)
 
     assert gate_fill.limits_line(limits, alternate=False) == (
-        f"{CAPS}, a 1.5 s pace, 120 minutes a run"
+        f"{CAPS}, a 1.1 s pace, 120 minutes a run"
     )
 
 

@@ -4,7 +4,7 @@
     uv run python scripts/gate_fill.py --dsn <copy> --report
     uv run python scripts/gate_fill.py --dsn <copy> --smoke
     uv run python scripts/gate_fill.py --dsn <copy> --live --payoff N --tail N [--out <file>]
-        [--outcomes <file>] [--alternate-pace]
+        [--outcomes <file>] [--alternate-pace | [--alternate-retry] [--alternate-agent]]
 
 ``--live`` makes REAL MusicBrainz calls: each run on Lance's own OK only. ``--report`` alone reads
 the copy and writes nothing. ``--smoke`` writes one fill row and makes no request: the zero-call
@@ -17,14 +17,26 @@ step before the first live run.
 - **D4's limits:** FILL_LIMITS through ``dataclasses.replace``: C68, C18, confirmations (empty
   until 4.4) and work links at 0, payoff and the tail at the run's ``--payoff`` and ``--tail``,
   aliases uncapped, the batch rules as they are (100 calls or 110 s a batch, cut-off 5, one
-  attempt, a 10 s pause, a 1.5 s pace, 120 minutes a run: D10, D11, 4.1 D21). The app's caps are
-  per run, so each run names its own: payoff at most 2,600, the tail at most what is left of its
-  4,100 in all (D23).
-- **The pace (4.1 D21, D22; 4.2 D27):** a live run's batches take their turns on the
-  machine-wide clock at FILL_LIMITS' pace, 1.5 s. Given ``--alternate-pace`` (a live run only),
-  they alternate 1.1 s and 1.5 s, batch by batch, the first at 1.1 s, every other rule as D4 sets
-  it: the read of whether 1.5 s is refused less right after an answer. Each batch runs on
-  FILL_LIMITS with its pace put in, and each outcome records it.
+  attempt, a 10 s pause, a 1.1 s pace, 120 minutes a run: D10, D11, 4.1 D21, D23). The app's caps
+  are per run, so each run names its own: payoff at most 2,600, the tail at most what is left of
+  its 4,100 in all (D23).
+- **The pace (4.1 D21, D22, D23; 4.2 D27):** a live run's batches take their turns on the
+  machine-wide clock at FILL_LIMITS' pace, back at the clock's 1.1 s (4.1 D23: run 5's read
+  refused 1.5 s more right after an answer). Given ``--alternate-pace`` (a live run only), they
+  alternate 1.1 s and 1.5 s, batch by batch, the first at 1.1 s, every other rule as D4 sets it.
+  Each batch runs on FILL_LIMITS with its pace put in, and each outcome records it.
+- **The retry (4.1 D23; 4.2 D28):** given ``--alternate-retry`` (a live run only, never with
+  ``--alternate-pace``), the batches alternate a call's tries: D10's one, then the client's own 3
+  (``with_attempts(3)``, ``_fetch``'s tenacity policy: 2 s, then 2 s, on a 429 or a 5xx only),
+  the first batch one try, both at 1.1 s, every other rule as D4 sets it. D10's 10 s still follows
+  a call whose tries all failed, and the cut-off counts failed calls. Each batch runs on
+  FILL_LIMITS with its tries put in, and each outcome records them.
+- **The tag (4.1 D24; 4.2 D29):** the client sends its fixed User-Agent, the project's public repo
+  as its contact. Given ``--alternate-agent`` (a live run only, with ``--alternate-retry`` or
+  without, never with ``--alternate-pace``), the batches alternate it with the old tag, whose
+  contact is in this file alone, the first batch new; with the tries alternated too, the batches
+  cycle (1 try, new), (3 tries, new), (1 try, old), (3 tries, old). Each batch's client is built
+  with its tag put in, and each outcome records the tag its request went out with.
 - **The guard (D25):** only a name + title recording search (payoff and the tail) and an
   ``arid:`` artist alias search, on https://musicbrainz.org and as the client builds them, may go
   out. Anything else raises before it leaves, a redirect's next hop included, and the guard
@@ -34,40 +46,53 @@ step before the first live run.
 - **The outcomes:** the fill counts a 429 or 5xx, a timeout, a network error and a dropped
   connection alike as a failed call, so the guard keeps each request's own outcome: when it went
   out (UTC), its kind, and its status code, or the class and first 200 characters of what the
-  transport raised (a body that fails partway keeps its status too), and its batch's pace; a
-  non-2xx one also holds its Retry-After and its body's first 200 characters. The guard reads
-  each body before the client does and hands the same bytes on, so the fill reads every response
-  as before, and anything raised goes on unchanged. A live run prints them counted, by status
-  code then exception class, and the Retry-After values seen, right after what the guard let
-  through; then a line a pace: its requests answered, refused and skipped, those right after an
-  answer and how many of them were refused, and D14's two lines, numbers only. Given
+  transport raised (a body that fails partway keeps its status too), and its batch's pace and
+  tries, and the tag it went out with; a non-2xx one also holds its Retry-After and its body's
+  first 200 characters. The guard reads each body before the client does and hands the same
+  bytes on, so the fill reads every response as before, and anything raised goes on unchanged.
+  A live run prints them counted, by status code then exception class, and the Retry-After
+  values seen, right after what the guard let through; then a line a pace: its requests
+  answered, refused and skipped, those right after an answer and how many of them were refused,
+  and D14's two lines, numbers only. Under
+  ``--alternate-retry`` the tries lines follow: answers a minute a side (4.1 D23's keep rule),
+  then a line a side: its requests, answered, refused and skipped, its calls and failed calls and
+  its batch minutes (from the batch rows), answers a minute, and the refused share of the request
+  right after a refusal (1 try: the next key's, after the 10 s; 3 tries: the same key's next
+  try, after 2 s), numbers only. Under ``--alternate-agent`` the tag lines follow: the two tags,
+  then a tag's requests, answered, refused and skipped, and those right after an answer and how
+  many of them were refused, then the same a pair when the tries alternate too. Given
   ``--outcomes``, it writes them to that file as JSON Lines, each as its request ends, so a
   killed run keeps the ones before. The file must be new: one that exists is refused before the
   run connects.
 - **In process:** ``mb_cache_fill_task``, then each batch it queues, through ``call_local``,
   inside ``gate.stubbed_hand_offs`` with Huey's ``enqueue`` captured, so nothing reaches a queue.
   The run ends by the app's own limits (its 120 minutes, 5 refusals in a row); the driver has no
-  timer of its own. The real client: the app's User-Agent and the machine-wide clock.
+  timer of its own. The real client: the app's User-Agent (or the batch's tag) and the
+  machine-wide clock.
 - **The re-checks (D24):** each ``rematch_names_task`` hand-off is counted and, given ``--out``,
   its names saved; none runs. The rematch is its own later step, on Lance's OK. The file is
   written however the run ends, a Ctrl-C or a failed batch too, but a run hands a tier's names
   off only as it leaves the tier: a killed run's file lacks the names of the tier it was in,
   which stay in its run state.
 - **The tail's ledger (D23):** read from the copy's fill rows: each run's largest tail count,
-  summed, and one more for a run that didn't end completed (killed, its last count from before
-  the call in flight). A batch that failed kept no counts, so it adds its calls so far and the one
-  in flight, a batch's calls at most (a whole batch when it kept nothing). It can only overcount.
-  It lives on the copy: re-cloning the copy resets it.
+  summed, as the tail's cap counts it (4.1 D23: a call of 1 or 2 requests counts 1, a call of 3
+  counts 3; a row from before D23 holds no count, so its calls count, one request each), and the
+  most a call can count more for a run that didn't end completed (killed, its last count from
+  before the call in flight): 3 since D23, 1 before. A batch that failed kept no counts, so it
+  adds its calls so far and the one in flight, a batch's calls at most (a whole batch when it
+  kept nothing), counted 1 each: under 3 tries its calls can count 3, so only there can the
+  ledger undercount; elsewhere it can only overcount. It lives on the copy: re-cloning the copy
+  resets it. Beside it the report names the tail's requests, each run's largest the same way.
 - **A run in progress** is not started. A Ctrl-C leaves its batch's row RUNNING, and nothing
   sweeps the copy, so the refusal names the row and the safe recovery: mark it failed. Its counts
-  stay in the ledger, with one more for the call it killed; a DELETE would drop them, and marking
-  it completed would drop that one.
+  stay in the ledger, with the most a call can count for the call it killed; a DELETE would drop
+  them, and marking it completed would drop that call's.
 - **The report** (after each run, and alone): per tier calls, refused, skipped, requests and
   answered from cache; D14's lines (over 1.6 requests an answer, or over 40% refused, needs a
   look; a release lookup's 404 is an answer, a search's 404 is skipped); the last row's status,
   detail, cut-off, failed calls and warning; the mb_cache rows written since the run started, by
   key prefix; the tail's ledger; each tier's work left, in keys and requests, and at most how
-  long that is at the 1.1 s clock (a run at the fill's 1.5 s pace takes up to 36% longer).
+  long that is at the 1.1 s clock (the fill's pace).
 """
 
 from __future__ import annotations
@@ -98,19 +123,25 @@ if __name__ == "__main__":
 import gate  # noqa: E402
 
 from backend.config import get_settings  # noqa: E402
-from backend.domain.cache_fill import FillRun, MusicBrainzRefusingError  # noqa: E402
+from backend.domain.cache_fill import (  # noqa: E402
+    FillRun,
+    MusicBrainzRefusingError,
+    cap_count,
+)
 from backend.domain.enums import FillTier, TaskStatus, TaskType  # noqa: E402
 from backend.services import cache_fill_service as fill_service  # noqa: E402
+from backend.services import mb_client  # noqa: E402
 from backend.services.cache_fill_constants import FILL_LIMITS, FillLimits  # noqa: E402
-from backend.services.mb_client import _LUCENE_SPECIALS  # noqa: E402
+from backend.services.mb_client import _LUCENE_SPECIALS, _USER_AGENT  # noqa: E402
 from backend.services.mb_clock import CADENCE_S  # noqa: E402
 from backend.services.repository_factory import RepositoryFactory  # noqa: E402
 
 type Conn = psycopg.Connection[Any]
 
 D4_TAIL_TOTAL = 4_100
-"""D4, D23: the tail's searches on the copy across every fill run ("4,100 in all"), then aliases.
-A different ruling is a change to this line alone."""
+"""D4, D23: the tail's searches on the copy across every fill run ("4,100 in all"), then aliases,
+each counted as the tail's cap counts it (4.1 D23: 1, or 3 for a call that took 3 tries). A
+different ruling is a change to this line alone."""
 
 PAYOFF_CEILING = 2_600
 """D4: payoff's cap for one run (about 2,232 to fill)."""
@@ -132,6 +163,29 @@ REFUSED_SHARE = 0.40
 ALTERNATING_PACES = (1.1, 1.5)
 """4.2 D27: ``--alternate-pace``'s paces, in turn, batch by batch: the first batch at the old 1.1 s
 (the clock's), the next at 4.1 D21's 1.5 s, and so on."""
+
+ALTERNATING_ATTEMPTS = (1, 3)
+"""4.2 D28: ``--alternate-retry``'s tries a call, in turn, batch by batch: the first batch D10's
+one, the next the client's own 3 (``with_attempts(3)``, ``_fetch``'s policy), and so on."""
+
+MOST_TRIES = cap_count(max(FILL_LIMITS.attempts, *ALTERNATING_ATTEMPTS))
+"""The most a call this driver makes can count against the tail (4.1 D23): its most tries, as
+``cap_count`` counts them. The tail's ledger adds it for the call a killed run was in."""
+
+OLD_AGENT = "RetroStation/0.1.0 (https://github.com/retrostation)"
+"""4.1 D24: the client's tag before D24, which ``--alternate-agent``'s old batches send again. Its
+contact is in this file alone: no backend file holds it."""
+
+AGENTS = MappingProxyType({"new": _USER_AGENT, "old": OLD_AGENT})
+"""The tags a run may send, by name: the client's own (4.1 D24's) and the old one."""
+
+ALTERNATING_AGENTS = ("new", "old")
+"""4.2 D29: ``--alternate-agent``'s tags, in turn, batch by batch, new first; with
+``--alternate-retry`` too, each tag holds for one batch of each side's tries, so the batches cycle
+(1 try, new), (3 tries, new), (1 try, old), (3 tries, old) and each pair runs equally often."""
+
+ALTERNATIONS = ("--alternate-pace", "--alternate-retry", "--alternate-agent")
+"""What a live run's batches may alternate: the pace alone, or the tries, the tag or both."""
 
 FILL = TaskType.MB_CACHE_FILL.value
 BATCH_TASK = "mb_cache_fill_batch_task"
@@ -192,6 +246,23 @@ def batch_pace(limits: FillLimits, number: int, *, alternate: bool) -> float:
     return ALTERNATING_PACES[(number - 1) % len(ALTERNATING_PACES)]
 
 
+def batch_attempts(limits: FillLimits, number: int, *, alternate: bool) -> int:
+    """The tries a call of batch *number* (from 1) makes: *limits*' own, or, alternating,
+    ``ALTERNATING_ATTEMPTS`` in turn from the first."""
+    if not alternate:
+        return limits.attempts
+    return ALTERNATING_ATTEMPTS[(number - 1) % len(ALTERNATING_ATTEMPTS)]
+
+
+def batch_agent(number: int, *, alternate: bool, crossed: bool) -> str:
+    """The tag batch *number* (from 1) sends: the new one, or, alternating, ``ALTERNATING_AGENTS``
+    in turn from the first, each for one batch of each side's tries when *crossed* with them."""
+    if not alternate:
+        return ALTERNATING_AGENTS[0]
+    turn = (number - 1) // len(ALTERNATING_ATTEMPTS) if crossed else number - 1
+    return ALTERNATING_AGENTS[turn % len(ALTERNATING_AGENTS)]
+
+
 # --- the guard (D25) ----------------------------------------------------------------------------
 
 
@@ -213,6 +284,12 @@ def _kind_of(request: httpx.Request) -> str | None:
     return kind if shape.fullmatch(queries[0]) else None
 
 
+def _tag_of(request: httpx.Request) -> str | None:
+    """The tag *request* goes out with: "new" or "old" (4.1 D24), or None for neither."""
+    sent = request.headers.get("User-Agent")
+    return next((tag for tag, agent in AGENTS.items() if agent == sent), None)
+
+
 EXCERPT = 200
 """An outcome keeps this many characters of an exception's message or a non-2xx body."""
 
@@ -221,7 +298,9 @@ EXCERPT = 200
 class Outcome:
     """How one request the guard let through ended: its status code, or what the transport
     raised (with the status too when a body failed partway); a non-2xx one with its Retry-After
-    and its body's first characters; and the pace its batch took its turns at."""
+    and its body's first characters; the pace its batch took its turns at and the tries its
+    batch's calls made; and the tag it went out with. Runs 1-5's records, without the last one to
+    three, read with None there."""
 
     at: str  # when it went out, UTC ISO 8601
     kind: str
@@ -231,6 +310,8 @@ class Outcome:
     retry_after: str | None = None
     body: str | None = None
     pace: float | None = None  # its batch's pace, in seconds (4.2 D27); None when not given
+    attempts: int | None = None  # its batch's tries a call (4.2 D28); None when not given
+    agent: str | None = None  # "new" or "old" (4.2 D29), read from it; None for neither
 
     def record(self) -> dict[str, Any]:
         """The outcome as one JSON object: every field, null where it doesn't apply."""
@@ -272,6 +353,8 @@ class _InFlight:
     kind: str
     keep: Callable[[Outcome], None]
     pace: float | None = None
+    attempts: int | None = None
+    agent: str | None = None
     status: int | None = None
     retry_after: str | None = None
     body: str | None = None
@@ -295,6 +378,8 @@ class _InFlight:
                 retry_after=self.retry_after,
                 body=self.body,
                 pace=self.pace,
+                attempts=self.attempts,
+                agent=self.agent,
             )
         )
 
@@ -312,9 +397,9 @@ class _InFlight:
 @dataclass
 class RequestGuard:
     """Lets through only *kinds* of request, counting each and keeping its outcome (written to
-    *log* too, when given, a JSON line each), stamped with *pace*, the pace of the batch in
-    flight (the driver sets it before each batch); anything else raises ``OtherRequestError``
-    before it leaves."""
+    *log* too, when given, a JSON line each), stamped with *pace* and *attempts*, the pace and
+    the tries of the batch in flight (the driver sets them before each batch), and with the tag
+    read from the request; anything else raises ``OtherRequestError`` before it leaves."""
 
     kinds: frozenset[str]
     passed: Counter[str] = field(default_factory=Counter)
@@ -322,6 +407,7 @@ class RequestGuard:
     log: TextIO | None = None
     now: Callable[[], datetime] = field(default=_utc_now)
     pace: float | None = None
+    attempts: int | None = None
 
     def keep(self, outcome: Outcome) -> None:
         self.outcomes.append(outcome)
@@ -347,7 +433,9 @@ class RequestGuard:
 
         def guarded(transport: httpx.HTTPTransport, request: httpx.Request) -> httpx.Response:
             kind = self.check(request)
-            with _InFlight(self.now().isoformat(), kind, self.keep, self.pace) as flight:
+            at = self.now().isoformat()
+            tag = _tag_of(request)
+            with _InFlight(at, kind, self.keep, self.pace, self.attempts, tag) as flight:
                 response = send(transport, request)
                 flight.heard(response)
             return response
@@ -421,16 +509,19 @@ class PaceLine:
         return d14(requests=self.requests, refused=self.refused, skipped=self.skipped)
 
 
-def pace_lines(outcomes: Iterable[Outcome]) -> dict[float, PaceLine]:
-    """Each pace's sums, lowest pace first, from a run's outcomes in the order they went out. A
-    request is right after an answer when the one before it in the run was answered, whatever
-    its pace; an outcome with no pace counts as the one before, in no line."""
-    counts: dict[float, Counter[str]] = {}
+def _lines_by[K](
+    outcomes: Iterable[Outcome], key: Callable[[Outcome], K | None]
+) -> dict[K, PaceLine]:
+    """Each *key*'s sums, in the order the keys first went out, from a run's outcomes in the order
+    they went out. A request is right after an answer when the one before it in the run was
+    answered, whatever its key; an outcome with no key counts as the one before, in no line."""
+    counts: dict[K, Counter[str]] = {}
     before: str | None = None
     for outcome in outcomes:
         ended = _ended(outcome)
-        if outcome.pace is not None:
-            sums = counts.setdefault(outcome.pace, Counter())
+        found = key(outcome)
+        if found is not None:
+            sums = counts.setdefault(found, Counter())
             sums[ended] += 1
             if before == _ANSWERED:
                 sums["after_answer"] += 1
@@ -438,7 +529,7 @@ def pace_lines(outcomes: Iterable[Outcome]) -> dict[float, PaceLine]:
                     sums["after_answer_refused"] += 1
         before = ended
     return {
-        pace: PaceLine(
+        found: PaceLine(
             requests=sums[_ANSWERED] + sums[_REFUSED] + sums[_SKIPPED],
             answered=sums[_ANSWERED],
             refused=sums[_REFUSED],
@@ -446,8 +537,13 @@ def pace_lines(outcomes: Iterable[Outcome]) -> dict[float, PaceLine]:
             after_answer=sums["after_answer"],
             after_answer_refused=sums["after_answer_refused"],
         )
-        for pace, sums in sorted(counts.items())
+        for found, sums in counts.items()
     }
+
+
+def pace_lines(outcomes: Iterable[Outcome]) -> dict[float, PaceLine]:
+    """Each pace's sums, lowest pace first (``_lines_by``)."""
+    return dict(sorted(_lines_by(outcomes, lambda outcome: outcome.pace).items()))
 
 
 def _share(part: int, whole: int) -> str:
@@ -473,6 +569,231 @@ def pace_report(outcomes: Iterable[Outcome]) -> list[str]:
     stays (4.1 D21, D22)."""
     lines = pace_lines(outcomes)
     return [_pace_line(pace, line) for pace, line in lines.items()] or ["by pace: none"]
+
+
+# --- the sums by tries (4.1 D23; 4.2 D28) -------------------------------------------------------
+
+
+@dataclass(frozen=True)
+class BatchRow:
+    """A batch the run made: its calls' tries, and its last row (the run's counts so far)."""
+
+    attempts: int
+    progress: Mapping[str, Any]
+
+
+@dataclass(frozen=True)
+class TriesLine:
+    """One side's sums: from its batches' rows, its requests, answers, refusals, skips, calls,
+    failed calls and minutes; from the outcomes, its requests right after a refusal."""
+
+    requests: int
+    answered: int
+    refused: int
+    skipped: int
+    calls: int
+    failed_calls: int  # calls whose every try was refused
+    minutes: float
+    after_refusal: int  # 1 try: the next key's request after a refusal; 3: the same key's next
+    after_refusal_refused: int
+
+    @property
+    def per_minute(self) -> float | None:
+        """Answers a minute: 4.1 D23's keep rule reads them."""
+        return self.answered / self.minutes if self.minutes > 0 else None
+
+
+_ROW_SUMS = ("calls", "failed", "skipped", "requests", "minutes")
+
+
+def _row_sums(progress: Mapping[str, Any]) -> dict[str, float]:
+    """A batch's last row's run counts so far, summed over the tiers."""
+
+    def total(name: str) -> float:
+        return float(sum(int(n) for n in (progress.get(name) or {}).values()))
+
+    return {
+        "calls": total("calls"),
+        "failed": total("failed"),
+        "skipped": total("skipped"),
+        "requests": float(progress.get("requests") or 0),
+        "minutes": float(progress.get("minutes") or 0.0),
+    }
+
+
+def _sums_by_side(batches: Iterable[BatchRow]) -> dict[int, dict[str, float]]:
+    """Each side's sums: each batch's last row less the one before it in the run."""
+    sides: dict[int, dict[str, float]] = {}
+    before = dict.fromkeys(_ROW_SUMS, 0.0)
+    for batch in batches:
+        now = _row_sums(batch.progress)
+        side = sides.setdefault(batch.attempts, dict.fromkeys(_ROW_SUMS, 0.0))
+        for name in _ROW_SUMS:
+            side[name] += now[name] - before[name]
+        before = now
+    return sides
+
+
+def _retried(outcome: Outcome) -> bool:
+    """tenacity tries again after a 429 or a 5xx with nothing raised (``_is_transient_mb_error``),
+    never after a timeout, a network error or a body that failed partway."""
+    status = outcome.status or 0
+    return outcome.error is None and (status == 429 or status >= 500)
+
+
+def _after_refusal(outcomes: Iterable[Outcome]) -> dict[int, Counter[str]]:
+    """Each side's requests right after a refusal, and those refused: on a side of one try, a
+    request whose request before it in the run was refused; on a side of more, a call's next try
+    (the request before it the same side's, retried, and short of its call's tries)."""
+    counts: dict[int, Counter[str]] = {}
+    before: Outcome | None = None
+    tried = 0  # the try *before* was, of its call
+    for outcome in outcomes:
+        attempts = outcome.attempts
+        retry = (
+            before is not None
+            and attempts is not None
+            and before.attempts == attempts
+            and _retried(before)
+            and tried < attempts
+        )
+        if attempts is not None:
+            sums = counts.setdefault(attempts, Counter())
+            follows = retry if attempts > 1 else before is not None and _ended(before) == _REFUSED
+            if follows:
+                sums["after"] += 1
+                if _ended(outcome) == _REFUSED:
+                    sums["refused"] += 1
+        tried = tried + 1 if retry else 1
+        before = outcome
+    return counts
+
+
+def tries_lines(outcomes: Iterable[Outcome], batches: Iterable[BatchRow]) -> dict[int, TriesLine]:
+    """Each side's sums, fewest tries first: from the batch rows, and from a run's outcomes in
+    the order they went out. A call answered on a later try is one answer: answered = calls -
+    failed - skipped, refused = requests - answered - skipped (``plan_run`` plans no cached key).
+    A batch that left no row (failed or killed) counts in no side's sums or minutes; an outcome
+    with no tries counts as the one before, in no side."""
+    sums = _sums_by_side(batches)
+    after = _after_refusal(outcomes)
+    lines: dict[int, TriesLine] = {}
+    for attempts in sorted(sums.keys() | after.keys()):
+        side = sums.get(attempts, dict.fromkeys(_ROW_SUMS, 0.0))
+        calls, failed, skipped = int(side["calls"]), int(side["failed"]), int(side["skipped"])
+        requests = int(side["requests"])
+        answered = calls - failed - skipped
+        follows = after.get(attempts, Counter())
+        lines[attempts] = TriesLine(
+            requests=requests,
+            answered=answered,
+            refused=requests - answered - skipped,
+            skipped=skipped,
+            calls=calls,
+            failed_calls=failed,
+            minutes=round(side["minutes"], 1),  # the rows' minutes are tenths
+            after_refusal=follows["after"],
+            after_refusal_refused=follows["refused"],
+        )
+    return lines
+
+
+def _tries(attempts: int) -> str:
+    return f"{attempts} {'try' if attempts == 1 else 'tries'}"
+
+
+def _counted_as(n: int, what: str) -> str:
+    return f"{n:,} {what}{'' if n == 1 else 's'}"
+
+
+def _per_minute(line: TriesLine) -> str:
+    per = line.per_minute
+    return "no minutes" if per is None else f"{per:.2f}"
+
+
+def _tries_line(attempts: int, line: TriesLine) -> str:
+    follows = (
+        "the next key's request, after the 10 s pause"
+        if attempts == 1
+        else "the same key's next try, after 2 s"
+    )
+    per = "no minutes" if line.per_minute is None else f"{_per_minute(line)} answers a minute"
+    return (
+        f"{_tries(attempts)}: {_counted_as(line.requests, 'request')}, {line.answered:,} answered,"
+        f" {line.refused:,} refused, {line.skipped:,} skipped; {_counted_as(line.calls, 'call')},"
+        f" {line.failed_calls:,} failed (every try refused); {line.minutes:.1f} batch minutes,"
+        f" {per}; right after a refusal ({follows}): {line.after_refusal:,}, of them refused"
+        f" {line.after_refusal_refused:,}{_share(line.after_refusal_refused, line.after_refusal)}"
+    )
+
+
+def tries_report(outcomes: Iterable[Outcome], batches: Iterable[BatchRow]) -> list[str]:
+    """4.1 D23's keep rule's line (answers a minute, a side), then a line a side, numbers only:
+    the coordinator reads them, and Lance decides whether the retry stays."""
+    lines = tries_lines(outcomes, batches)
+    if not lines:
+        return ["by tries: none"]
+    keep = ", ".join(f"{_tries(attempts)} {_per_minute(line)}" for attempts, line in lines.items())
+    return [
+        f"answers a minute (4.1 D23's keep rule: more): {keep}",
+        *(_tries_line(attempts, line) for attempts, line in lines.items()),
+    ]
+
+
+# --- the outcomes by tag (4.1 D24; 4.2 D29) -----------------------------------------------------
+
+
+def _agent_order(agent: str) -> int:
+    """Where *agent* comes in the tag lines: the alternation's order, any other last."""
+    known = ALTERNATING_AGENTS
+    return known.index(agent) if agent in known else len(known)
+
+
+def agent_lines(outcomes: Iterable[Outcome]) -> dict[str, PaceLine]:
+    """Each tag's sums, the new one first, counted as the pace lines count them."""
+    lines = _lines_by(outcomes, lambda outcome: outcome.agent)
+    return dict(sorted(lines.items(), key=lambda item: _agent_order(item[0])))
+
+
+def _pair(outcome: Outcome) -> tuple[int, str] | None:
+    """*outcome*'s tries and tag, or None when it lacks either."""
+    if outcome.attempts is None or outcome.agent is None:
+        return None
+    return outcome.attempts, outcome.agent
+
+
+def pair_lines(outcomes: Iterable[Outcome]) -> dict[tuple[int, str], PaceLine]:
+    """Each (tries, tag) pair's sums in the cycle's order: (1 try, new), (3 tries, new), (1 try,
+    old), (3 tries, old); counted as the pace lines count them."""
+    lines = _lines_by(outcomes, _pair)
+    return dict(sorted(lines.items(), key=lambda item: (_agent_order(item[0][1]), item[0][0])))
+
+
+def _tag_line(label: str, line: PaceLine) -> str:
+    return (
+        f"{label}: {_counted_as(line.requests, 'request')}, {line.answered:,} answered,"
+        f" {line.refused:,} refused, {line.skipped:,} skipped; right after an answer:"
+        f" {line.after_answer:,}, of them refused"
+        f" {line.after_answer_refused:,}{_share(line.after_answer_refused, line.after_answer)}"
+    )
+
+
+def agent_report(outcomes: Iterable[Outcome], *, crossed: bool) -> list[str]:
+    """The two tags, then a line a tag, then, *crossed* with the tries, a line a pair, numbers
+    only: the coordinator reads them, and Lance reads whether the tag matters (4.1 D24)."""
+    seen = list(outcomes)
+    tags = agent_lines(seen)
+    if not tags:
+        return ["by tag: none"]
+    named = ", ".join(f"{tag} {AGENTS[tag]}" for tag in ALTERNATING_AGENTS)
+    printed = [f"tags (4.1 D24): {named}"]
+    printed += [_tag_line(f"tag {tag}", line) for tag, line in tags.items()]
+    if crossed:
+        printed += [
+            _tag_line(f"{_tries(attempts)}, tag {tag}", line)
+            for (attempts, tag), line in pair_lines(seen).items()
+        ]
+    return printed
 
 
 def _exists(path: Path) -> str:
@@ -533,15 +854,25 @@ def refuse_zeroed_calls(progress: Mapping[str, Any], zeroed: Collection[FillTier
 
 @dataclass(frozen=True)
 class TailLedger:
-    used: int
+    used: int  # as the tail's cap counts it (4.1 D23)
     uncounted_batches: int  # failed batches that kept no counts, counted at their bound
+    requests: int = 0  # the tail's requests, every try (4.1 D23)
+
+
+def _tail(row: Mapping[str, Any], key: str) -> int:
+    """The tail's *key* count on *row*, or its calls on a row from before 4.1 D23 (one try made
+    a call one request, counted 1)."""
+    counts = row[key] if key in row else row.get("calls")
+    return int((counts or {}).get(FillTier.TAIL.value, 0))
 
 
 def tail_ledger(rows: Iterable[Mapping[str, Any]], *, batch_calls: int) -> TailLedger:
-    """The tail's calls so far, from the fill's progress rows (task type and status, with
-    progress_data's keys); other tasks' rows count for nothing."""
+    """The tail's count so far, from the fill's progress rows (task type and status, with
+    progress_data's keys); other tasks' rows count for nothing. Beside it, the tail's requests
+    (4.1 D23): each run's largest on its rows, summed."""
     largest: dict[str, int] = {}
-    unfinished: set[str] = set()
+    requests: dict[str, int] = {}
+    in_flight: dict[str, int] = {}  # a killed run's call in flight: the most it can count
     bounded = uncounted = 0
     for row in rows:
         if row.get("task_type") != FILL:
@@ -556,11 +887,17 @@ def tail_ledger(rows: Iterable[Mapping[str, Any]], *, batch_calls: int) -> TailL
                 )
                 uncounted += 1
             continue
-        tail = int((row.get("calls") or {}).get(FillTier.TAIL.value, 0))
-        largest[str(run)] = max(largest.get(str(run), 0), tail)
+        key = str(run)
+        largest[key] = max(largest.get(key, 0), _tail(row, "counted"))
+        requests[key] = max(requests.get(key, 0), _tail(row, "requested"))
         if not finished:
-            unfinished.add(str(run))
-    return TailLedger(sum(largest.values()) + len(unfinished) + bounded, uncounted)
+            most = MOST_TRIES if "counted" in row else 1
+            in_flight[key] = max(in_flight.get(key, 0), most)
+    return TailLedger(
+        sum(largest.values()) + sum(in_flight.values()) + bounded,
+        uncounted,
+        sum(requests.values()),
+    )
 
 
 # --- the report's sums (D14) --------------------------------------------------------------------
@@ -638,6 +975,7 @@ class Report:
     d14: dict[str, D14Line]  # "run", then each tier that made calls (while the split is known)
     cache_added: dict[str, int]  # mb_cache rows written since the run started, by key prefix
     tail_used: int
+    tail_requests: int  # the tail's requests, every try (4.1 D23)
     tail_left: int
     uncounted_batches: int
     work_left: dict[str, WorkLeft]
@@ -670,6 +1008,13 @@ def _counts(row: Mapping[str, Any], name: str) -> dict[str, int]:
     return {tier.value: int(found.get(tier.value, 0)) for tier in FillTier}
 
 
+def run_refused(*, requests: int, calls: int, failed: int) -> int:
+    """The run's refused requests: its failed calls' last tries, and every request past one a
+    call (a retried try, refused, 4.1 D23), when its requests exceed its calls. A call answered
+    from cache makes no request, so with fewer requests than calls only the failed calls count."""
+    return failed + max(0, requests - calls)
+
+
 def _run_lines(row: Mapping[str, Any]) -> tuple[dict[str, TierLine], dict[str, D14Line]]:
     """A run's tier lines and D14's lines, from its latest counted row."""
     calls, failed = _counts(row, "calls"), _counts(row, "failed")
@@ -688,9 +1033,10 @@ def _run_lines(row: Mapping[str, Any]) -> tuple[dict[str, TierLine], dict[str, D
     }
     lines: dict[str, D14Line] = {}
     if requests is not None:
-        lines["run"] = d14(
-            requests=int(requests), refused=sum(failed.values()), skipped=sum(skipped.values())
+        refused = run_refused(
+            requests=int(requests), calls=sum(calls.values()), failed=sum(failed.values())
         )
+        lines["run"] = d14(requests=int(requests), refused=refused, skipped=sum(skipped.values()))
     for tier, line in tiers.items():
         if line.calls and line.requests is not None:
             lines[tier] = d14(requests=line.requests, refused=line.refused, skipped=line.skipped)
@@ -731,6 +1077,14 @@ def _work_left(conn: Conn) -> dict[str, WorkLeft]:
     return {tier.value: WorkLeft(keys=keys[tier], requests=calls[tier]) for tier in FillTier}
 
 
+def _from_cache(calls: int, requests: Any) -> int | None:
+    """The run's calls answered from cache: unknown (None) with no requests on its row, or once
+    its requests exceed its calls (a retried try hides a cached call, 4.1 D23)."""
+    if requests is None or int(requests) > calls:
+        return None
+    return calls - int(requests)
+
+
 def read_report(dsn: str) -> Report:
     """The copy's report, from one read-only snapshot: nothing is written."""
     with gate_common.snapshot_read(dsn) as conn:
@@ -747,10 +1101,11 @@ def read_report(dsn: str) -> Report:
         last=rows[-1] if rows else {},
         tiers=tiers,
         requests=None if requests is None else int(requests),
-        from_cache=None if requests is None else calls - int(requests),
+        from_cache=_from_cache(calls, requests),
         d14=lines,
         cache_added=cache_added,
         tail_used=ledger.used,
+        tail_requests=ledger.requests,
         tail_left=max(0, D4_TAIL_TOTAL - ledger.used),
         uncounted_batches=ledger.uncounted_batches,
         work_left=work_left,
@@ -809,10 +1164,11 @@ def print_report(report: Report, copy: str) -> None:
     added = ", ".join(f"{prefix} {n:,}" for prefix, n in report.cache_added.items()) or "none"
     print(f"mb_cache rows written since the run started, by key prefix: {added}")
     bound = report.uncounted_batches
-    note = f" (failed batches counted at their bound: {bound:,})" if bound else ""
+    note = f"; failed batches counted at their bound: {bound:,}" if bound else ""
     print(
-        f"the tail (D23): {report.tail_used:,} of {D4_TAIL_TOTAL:,} calls used on this copy,"
-        f" {report.tail_left:,} left{note}"
+        f"the tail (D23): {report.tail_used:,} of {D4_TAIL_TOTAL:,} used on this copy,"
+        f" {report.tail_left:,} left ({report.tail_requests:,} requests; a call counts 1, or 3 if"
+        f" it took 3 tries{note})"
     )
     print("work left (keys, requests, at most minutes at the 1.1 s clock):")
     for tier, left in report.work_left.items():
@@ -832,19 +1188,37 @@ def _print_live_work(report: Report) -> None:
     )
 
 
-def limits_line(limits: FillLimits, *, alternate: bool) -> str:
-    """The run's caps and batch rules, its pace named, or the alternation (4.2 D27)."""
+def limits_line(
+    limits: FillLimits,
+    *,
+    alternate: bool,
+    alternate_retry: bool = False,
+    alternate_agent: bool = False,
+) -> str:
+    """The run's caps and batch rules, its pace and tries named, or their alternation, and the
+    tag's alternation when it alternates (4.2 D27, D28, D29)."""
     caps = ", ".join(
         f"{tier.value} {'uncapped' if limits.cap(tier) is None else f'{limits.cap(tier):,}'}"
         for tier in FillTier
     )
     paces = " / ".join(f"{pace:g} s" for pace in ALTERNATING_PACES)
     pace = f"alternating {paces} by batch" if alternate else f"a {limits.pace_seconds:g} s pace"
-    return (
+    each = " / ".join(_tries(attempts) for attempts in ALTERNATING_ATTEMPTS)
+    tries = f"alternating {each} by batch" if alternate_retry else f"{limits.attempts} attempt"
+    line = (
         f"caps: {caps}; a batch {limits.batch_calls} calls or {limits.batch_seconds:.0f} s,"
-        f" cut-off {limits.cutoff}, {limits.attempts} attempt, a {limits.pause_seconds:.0f} s"
-        f" pause, {pace}, {limits.run_minutes:.0f} minutes a run"
+        f" cut-off {limits.cutoff}, {tries}, a {limits.pause_seconds:.0f} s pause, {pace},"
+        f" {limits.run_minutes:.0f} minutes a run"
     )
+    if not alternate_agent:
+        return line
+    cycle = len(ALTERNATING_ATTEMPTS) * len(ALTERNATING_AGENTS)
+    tags = (
+        ", ".join(batch_agent(n, alternate=True, crossed=True) for n in range(1, cycle + 1))
+        if alternate_retry
+        else " / ".join(ALTERNATING_AGENTS)
+    )
+    return f"{line}; the User-Agent alternating {tags} by batch"
 
 
 def _did_not_start(running: Sequence[Mapping[str, Any]]) -> str:
@@ -858,9 +1232,9 @@ def _did_not_start(running: Sequence[Mapping[str, Any]]) -> str:
         f"did not start: a fill batch is RUNNING on the copy: {rows}.\n"
         "A run stopped with Ctrl-C leaves its batch's row RUNNING, and nothing sweeps the copy.\n"
         "If no fill is running, mark that row failed (UPDATE progress_tracking SET status ="
-        f" 'failed' WHERE task_id = '{task_id}'): its counts stay in the tail's ledger, with one\n"
-        "more for the call it killed. A DELETE would drop its calls, and marking it completed that"
-        " one."
+        f" 'failed' WHERE task_id = '{task_id}'): its counts stay in the tail's ledger, with the\n"
+        "most a call can count for the call it killed. A DELETE would drop its calls, and marking"
+        " it completed that call's."
     )
 
 
@@ -875,6 +1249,7 @@ class _Capture:
     rechecks: list[list[str]] = field(default_factory=list)
     kept_off: list[str] = field(default_factory=list)
     progress: dict[str, Any] = field(default_factory=dict)  # the last batch's last row
+    rows: list[BatchRow] = field(default_factory=list)  # each batch that ended: tries, last row
 
     def enqueue(self, task: Any) -> None:
         name = str(getattr(task, "name", task)).rsplit(".", 1)[-1]
@@ -935,6 +1310,15 @@ def _in_process(
         yield
 
 
+@dataclass(frozen=True)
+class Alternations:
+    """What a live run's batches alternate (4.2 D27, D28, D29): nothing by default."""
+
+    pace: bool = False
+    retry: bool = False
+    agent: bool = False
+
+
 def _print_batch(number: int, progress: Mapping[str, Any]) -> None:
     calls = sum(int(n) for n in (progress.get("calls") or {}).values())
     print(
@@ -949,11 +1333,11 @@ def _drive(
     guard: RequestGuard,
     zeroed: frozenset[FillTier],
     capture: _Capture,
-    *,
-    alternate: bool,
+    alternations: Alternations,
 ) -> str | None:
-    """The run: the start task, then each batch it queues, in turn, at its pace (*limits*' own,
-    or alternating), its hand-offs into *capture*. Returns why it stopped short, if it did."""
+    """The run: the start task, then each batch it queues, in turn, at its pace and tries
+    (*limits*' own, or alternating) with its tag, its hand-offs and last row into *capture*.
+    Returns why it stopped short, if it did."""
     from backend.tasks import cache_fill_tasks
 
     with _in_process(limits, zeroed, capture), guard.installed():
@@ -964,12 +1348,21 @@ def _drive(
             done = 0
             while capture.batches:
                 task = capture.batches.pop(0)
-                pace = batch_pace(limits, done + 1, alternate=alternate)
-                guard.pace = pace
-                paced = replace(limits, pace_seconds=pace)
-                with mock.patch.object(cache_fill_tasks, "FILL_LIMITS", paced):
+                number = done + 1
+                pace = batch_pace(limits, number, alternate=alternations.pace)
+                attempts = batch_attempts(limits, number, alternate=alternations.retry)
+                agent = batch_agent(
+                    number, alternate=alternations.agent, crossed=alternations.retry
+                )
+                guard.pace, guard.attempts = pace, attempts
+                batch_limits = replace(limits, pace_seconds=pace, attempts=attempts)
+                with (
+                    mock.patch.object(cache_fill_tasks, "FILL_LIMITS", batch_limits),
+                    mock.patch.object(mb_client, "_USER_AGENT", AGENTS[agent]),
+                ):
                     cache_fill_tasks.mb_cache_fill_batch_task.call_local(*task.args, **task.kwargs)
                 done += 1
+                capture.rows.append(BatchRow(attempts, dict(capture.progress)))
                 _print_batch(done, capture.progress)
         except (FillDriverError, MusicBrainzRefusingError) as stop:
             return f"stopped: {stop}"
@@ -991,9 +1384,17 @@ def _save_rechecks(path: Path, capture: _Capture) -> None:
     gate_common.write_doc(path, doc)
 
 
-def _hand_over(guard: RequestGuard, capture: _Capture, out: Path | None, *, live: bool) -> None:
-    """What the run let out, how a live run's requests ended, and what it handed on, *out*
-    written with the re-checks' names: after every run, a killed or failed one too."""
+def _hand_over(
+    guard: RequestGuard,
+    capture: _Capture,
+    out: Path | None,
+    alternations: Alternations,
+    *,
+    live: bool,
+) -> None:
+    """What the run let out, how a live run's requests ended (by tries and by tag too, when it
+    alternated them), and what it handed on, *out* written with the re-checks' names: after every
+    run, a killed or failed one too."""
     let_through = ", ".join(f"{n:,} {kind}" for kind, n in sorted(guard.passed.items()))
     print(f"the guard let through: {let_through or 'nothing'}")
     if live:
@@ -1001,6 +1402,12 @@ def _hand_over(guard: RequestGuard, capture: _Capture, out: Path | None, *, live
         print(retry_after_line(guard.outcomes))
         for line in pace_report(guard.outcomes):
             print(line)
+        if alternations.retry:
+            for line in tries_report(guard.outcomes, capture.rows):
+                print(line)
+        if alternations.agent:
+            for line in agent_report(guard.outcomes, crossed=alternations.retry):
+                print(line)
     print(f"re-checks: {len(capture.rechecks):,} hand-offs, counted and not run (D24)")
     if out is not None:
         _save_rechecks(out, capture)
@@ -1020,7 +1427,7 @@ def _fill(bare: str, args: argparse.Namespace) -> int:
             left = max(0, D4_TAIL_TOTAL - ledger.used)
             raise SystemExit(
                 f"--tail {args.tail:,} is over what is left of the tail (D23): {ledger.used:,}"
-                f" of {D4_TAIL_TOTAL:,} calls used on this copy, {left:,} left"
+                f" of {D4_TAIL_TOTAL:,} used on this copy, {left:,} left"
             )
         limits = fill_limits(FILL_LIMITS, payoff=args.payoff, tail=args.tail)
         kinds, zeroed = LIVE_KINDS, ZEROED
@@ -1028,15 +1435,26 @@ def _fill(bare: str, args: argparse.Namespace) -> int:
         limits = smoke_limits(FILL_LIMITS)
         kinds, zeroed = SMOKE_KINDS, frozenset(FillTier)
     print(f"{'live run' if args.live else 'smoke'} on {gate_common.dbname_of(bare)}")
-    alternate = bool(args.alternate_pace)
-    print(limits_line(limits, alternate=alternate))
+    alternations = Alternations(
+        pace=bool(args.alternate_pace),
+        retry=bool(args.alternate_retry),
+        agent=bool(args.alternate_agent),
+    )
+    print(
+        limits_line(
+            limits,
+            alternate=alternations.pace,
+            alternate_retry=alternations.retry,
+            alternate_agent=alternations.agent,
+        )
+    )
     capture = _Capture()
     with _outcomes_log(args.outcomes) as log:
         guard = RequestGuard(kinds, log=log)
         try:
-            stopped = _drive(limits, guard, zeroed, capture, alternate=alternate)
+            stopped = _drive(limits, guard, zeroed, capture, alternations)
         finally:
-            _hand_over(guard, capture, args.out, live=args.live)
+            _hand_over(guard, capture, args.out, alternations, live=args.live)
     if stopped is not None:
         print(stopped)
     print_report(read_report(bare), gate_common.dbname_of(bare))
@@ -1063,6 +1481,16 @@ def _parser() -> argparse.ArgumentParser:
         action="store_true",
         help="a live run's batches alternate the pace, 1.1 s then 1.5 s (4.2 D27)",
     )
+    parser.add_argument(
+        "--alternate-retry",
+        action="store_true",
+        help="a live run's batches alternate a call's tries, 1 then the client's 3 (4.2 D28)",
+    )
+    parser.add_argument(
+        "--alternate-agent",
+        action="store_true",
+        help="a live run's batches alternate the User-Agent, the new tag then the old (4.2 D29)",
+    )
     return parser
 
 
@@ -1075,7 +1503,8 @@ def _refuse_cap(flag: str, cap: int, ceiling: int, what: str) -> None:
 
 def _refuse_mode(args: argparse.Namespace) -> None:
     """One mode; caps with a live run only, and both of them, within D4's ceilings; an outcomes
-    file and the alternation with a live run only, the file a new one."""
+    file and an alternation with a live run only, the file a new one, the pace's alternation
+    alone."""
     modes = [flag for flag in ("--live", "--smoke", "--report") if getattr(args, flag[2:])]
     if len(modes) != 1:
         given = f", not {' and '.join(modes)}" if modes else " (no call without --live)"
@@ -1085,12 +1514,16 @@ def _refuse_mode(args: argparse.Namespace) -> None:
         for flag in ("--payoff", "--tail", "--out", "--outcomes")
         if getattr(args, flag[2:]) is not None
     ]
-    if args.alternate_pace:
-        extras.append("--alternate-pace")
+    extras += [flag for flag in ALTERNATIONS if getattr(args, flag[2:].replace("-", "_"))]
     if not args.live:
         if extras:
             raise SystemExit(f"{' and '.join(extras)} go with --live only")
         return
+    crossed = [flag for flag in ALTERNATIONS[1:] if getattr(args, flag[2:].replace("-", "_"))]
+    if args.alternate_pace and crossed:
+        raise SystemExit(
+            f"--alternate-pace runs alone, not with {' or '.join(crossed)} (4.2 D28, D29)"
+        )
     if args.payoff is None or args.tail is None:
         raise SystemExit("a live run names its caps: --payoff and --tail")
     _refuse_cap("--payoff", args.payoff, PAYOFF_CEILING, "D4's payoff cap for a run")

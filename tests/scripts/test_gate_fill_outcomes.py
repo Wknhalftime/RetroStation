@@ -16,8 +16,9 @@ request goes through a real ``httpx.Client`` with the guard installed.
 - **R3:** the outcomes counted by status code and exception class, and the Retry-After values.
 - **R4:** ``--outcomes`` goes with a live run only, and a file that exists is refused before any
   connection or request. Records are JSON Lines, each written as its request ends; a record
-  holds its eight fields and nothing else (no DSN). The eighth, ``pace``, is the pace its batch
-  took its turns at (4.2 D27), or None when the guard was given none.
+  holds its ten fields and nothing else (no DSN). The eighth, ``pace``, is the pace its batch
+  took its turns at (4.2 D27); the ninth, ``attempts``, its batch's tries a call (4.2 D28); the
+  tenth, ``agent``, the tag the request went out with (4.2 D29); each None when not given.
 """
 
 from __future__ import annotations
@@ -42,7 +43,18 @@ MBID_B = "0000000b-0000-4000-8000-000000000000"
 NAME_TITLE = {"query": 'artist:(HEART) AND recording:"Barracuda"', "fmt": "json", "limit": "100"}
 ALIASES = {"query": f"arid:({MBID_A})", "fmt": "json", "limit": "100"}
 T0 = datetime(2026, 12, 5, 10, 0, tzinfo=UTC)
-FIELDS = ["at", "kind", "status", "error", "message", "retry_after", "body", "pace"]
+FIELDS = [
+    "at",
+    "kind",
+    "status",
+    "error",
+    "message",
+    "retry_after",
+    "body",
+    "pace",
+    "attempts",
+    "agent",
+]
 BENCH = "host=localhost dbname=retrostation_bench_gate_unit user=retrostation"  # never reached
 LIVE = ["--dsn", BENCH, "--live", "--payoff", "1", "--tail", "1"]
 LONG = "x" * 150 + "é" * 100  # 250 characters: a record keeps the first 200
@@ -458,7 +470,7 @@ def test_each_record_is_one_json_line_written_as_its_request_ends(
     ]
 
 
-def test_a_record_holds_its_eight_fields_and_nothing_else(gate_fill: ModuleType) -> None:
+def test_a_record_holds_its_ten_fields_and_nothing_else(gate_fill: ModuleType) -> None:
     shapes = [
         outcome(gate_fill, 200),
         outcome(gate_fill, 503, retry_after="1", body="busy"),

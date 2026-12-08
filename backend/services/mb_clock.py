@@ -15,10 +15,10 @@ The sleep is capped at one cadence, so a clock file stamped in the future (syste
 stepped back, file restored) cannot hold the lock for long; ``touch`` then resets it.
 
 A caller that must ask more slowly than everyone else takes its turns under ``paced``
-(the cache fill at 1.5 s, AUD-R097): its turn waits that pace from the last call by any
-process, while every other caller's turn stays at ``CADENCE_S``. The pace is a context
-variable, so it holds only for the turns taken inside the block, on that thread or task,
-and ``wait_turn`` keeps a seam of no arguments.
+(the cache fill's pace, AUD-R097; 1.1 s again since 4.1 D23): its turn waits that pace from
+the last call by any process, while every other caller's turn stays at ``CADENCE_S``. The pace
+is a context variable, so it holds only for the turns taken inside the block, on that thread or
+task, and ``wait_turn`` keeps a seam of no arguments.
 """
 
 from __future__ import annotations

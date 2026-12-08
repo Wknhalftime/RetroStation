@@ -27,7 +27,7 @@ from __future__ import annotations
 
 import heapq
 from collections import defaultdict
-from collections.abc import Callable, Collection, Iterable, Mapping, Sequence
+from collections.abc import Callable, Collection, Iterable, Iterator, Mapping, Sequence
 from dataclasses import dataclass, field, replace
 from datetime import UTC, datetime, timedelta
 from enum import Enum, auto
@@ -45,6 +45,7 @@ from backend.domain.cache_fill import (
     QueuedPair,
     UnlinkedRecording,
     UntaggedFile,
+    cap_count,
 )
 from backend.domain.enums import ArtistNameSource, FillEnd, FillTier
 from backend.domain.matching import ARTIST_UNDECIDED_STATUSES
@@ -424,9 +425,10 @@ def _within_caps(
     run: FillRun,
     limits: FillLimits,
 ) -> list[FillCall]:
-    """Each tier's calls not done, up to its room left this run; a key already planned takes
-    the later call's names instead of a second call (M9), even past the tier's room, so every
-    name the key fills is re-checked (S7)."""
+    """Each tier's calls not done, up to its room left this run (its cap less what the run's
+    calls in it count, 4.1 D23; a call counts 1 at least, so no more calls fit);
+    a key already planned takes the later call's names instead of a second call (M9), even past
+    the tier's room, so every name the key fills is re-checked (S7)."""
     planned: dict[str, FillCall] = {}
     for tier in FillTier:
         cap = limits.cap(tier)
@@ -485,6 +487,8 @@ class _Tally:
     refused_in_a_row: int
     filled: dict[FillTier, set[str]]
     requests: int
+    requested: dict[FillTier, int]
+    counted: dict[FillTier, int]
 
     @classmethod
     def of(cls, run: FillRun) -> _Tally:
@@ -497,11 +501,17 @@ class _Tally:
             refused_in_a_row=run.refused_in_a_row,
             filled={tier: set(names) for tier, names in run.filled.items()},
             requests=run.requests,
+            requested=dict(run.requested),
+            counted=dict(run.counted),
         )
 
-    def record(self, call: FillCall, answer: _Answer) -> None:
+    def record(self, call: FillCall, answer: _Answer, *, requests: int) -> None:
+        """*call*, how it ended, and the *requests* it made, every try, with what they count
+        against its tier's cap (4.1 D23)."""
         tier = call.tier
         self.calls[tier] = self.calls.get(tier, 0) + 1
+        self.requested[tier] = self.requested.get(tier, 0) + requests
+        self.counted[tier] = self.counted.get(tier, 0) + cap_count(requests)
         if answer is _Answer.ANSWERED:
             self.in_a_row = 0
             self.refused_in_a_row = 0
@@ -526,6 +536,8 @@ class _Tally:
             refused_in_a_row=self.refused_in_a_row,
             filled={tier: frozenset(names) for tier, names in self.filled.items() if names},
             requests=self.requests,
+            requested=dict(self.requested),
+            counted=dict(self.counted),
         )
 
 
@@ -593,10 +605,22 @@ class _Batch:
     def cut_off(self) -> bool:
         return self.tally.in_a_row >= self.limits.cutoff
 
+    def capped(self, tier: FillTier) -> bool:
+        """What *tier*'s calls this run count has reached its cap (4.1 D23): its calls left wait
+        for a later run. The call that reaches it is made whole, its retries included."""
+        cap = self.limits.cap(tier)
+        return cap is not None and self.tally.counted.get(tier, 0) >= cap
+
+    def waiting(self, calls: Iterable[FillCall]) -> Iterator[FillCall]:
+        """*calls* this batch hasn't made, in a tier short of its cap."""
+        made = {call.key for call in self.made}
+        return (call for call in calls if call.key not in made and not self.capped(call.tier))
+
     @property
     def work_left(self) -> bool:
-        """The run has planned calls this batch hasn't made (this batch's or a later one's)."""
-        return len(self.plan) > len(self.made)
+        """The run has planned calls this batch hasn't made, in a tier short of its cap (this
+        batch's or a later one's)."""
+        return next(self.waiting(self.plan), None) is not None
 
     def request_follows(self, elapsed: float, now: datetime) -> bool:
         """After a refusal, another request follows in the run once the pause is over (R2b-b):
@@ -606,7 +630,8 @@ class _Batch:
         if not self.work_left:
             return False
         pause = self.limits.pause_seconds
-        if len(self.made) < len(self.calls) and elapsed + pause < self.limits.batch_seconds:
+        in_batch = next(self.waiting(self.calls), None) is not None
+        if in_batch and elapsed + pause < self.limits.batch_seconds:
             return True
         after_pause = now + timedelta(seconds=pause)
         return not _time_up(self.started_at, self.limits.run_minutes, after_pause)
@@ -640,7 +665,7 @@ class _Batch:
         row, its failed calls when there are any (D10's 4b)."""
         last = self.made[-1] if self.made else None
         if ended is FillEnd.TIME:
-            waiting = self.plan[len(self.made)].tier
+            waiting = next(self.waiting(self.plan)).tier
             row = self.row(waiting)
             row["detail"] = f"{waiting.value}, {TIME_UP}"
         else:
@@ -662,7 +687,7 @@ class _Batch:
         goes_on = self.work_left and not self.cut_off and not time_up
         ended = _ended(goes_on=goes_on, cut_off=self.cut_off, work_left=self.work_left)
         after = self.tally.run(self.started_at)
-        left = set(FillTier) if not goes_on else _tiers_left(self.plan, self.made)
+        left = set(FillTier) if not goes_on else _tiers_left(self.waiting(self.plan))
         rechecks = [
             (tier, sorted(after.filled[tier]))
             for tier in FillTier
@@ -682,6 +707,8 @@ def run_batch(
     once the run's minutes are spent (after a worker restart, E6) makes no call (D11). After a
     refusal another request follows only after ``pause_seconds``, on the batch's clock (D10); a
     refusal no request follows ends the batch and the run there, the run's last call (D18, D19).
+    A tier whose calls' count reaches its cap makes no more calls, and the batch goes on to the
+    next tier's (4.1 D23: a call counts 1, or 3 if it took 3 tries).
 
     Raises:
         MusicBrainzRefusingError: ``REFUSALS_TO_FAIL`` permanent errors in a row, with no answer
@@ -694,9 +721,12 @@ def run_batch(
     for call in batch.calls:
         if ports.clock() - start >= limits.batch_seconds:
             break
+        if batch.capped(call.tier):
+            continue  # its count reached its cap in this batch (4.1 D23)
         ports.report(batch.row(call.tier))
+        asked = ports.requests()
         answer = _ask(call, ports.client)
-        batch.tally.record(call, answer)
+        batch.tally.record(call, answer, requests=ports.requests() - asked)
         batch.tally.requests = run.requests + ports.requests() - sent_before
         ports.commit()
         batch.made.append(call)
@@ -722,8 +752,7 @@ def _refusing(call: FillCall, tally: _Tally) -> str:
     )
 
 
-def _tiers_left(plan: Iterable[FillCall], made: Sequence[FillCall]) -> set[FillTier]:
-    """The tiers whose every planned call this batch made: the run leaves them now."""
-    made_keys = {call.key for call in made}
-    waiting = {call.tier for call in plan if call.key not in made_keys}
-    return set(FillTier) - waiting
+def _tiers_left(waiting: Iterable[FillCall]) -> set[FillTier]:
+    """The tiers with no call *waiting* (each made, or its tier at its cap): the run leaves them
+    now."""
+    return set(FillTier) - {call.tier for call in waiting}
