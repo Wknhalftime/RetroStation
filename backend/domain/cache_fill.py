@@ -5,8 +5,10 @@ The work lists come from the database, one kind of row per tier; the fill turns 
 one MusicBrainz call. A run is a chain of batches, and what the chain must remember from batch
 to batch rides on it as a ``FillRun``: calls, failures and skips per tier, the keys tried and not
 answered (asked once a run), the transient failures in a row, the names each tier has filled
-and not yet handed to a re-check, and (PR 2b, D9) the requests the run has made. The cache
-can't hold that: a skipped call writes no row, and song matching writes C18's keys too.
+and not yet handed to a re-check, and (PR 2b, D9) the requests the run has made, in all and
+(4.1 D23) by tier, with what each tier's calls count against its cap: 1 a call, or 3 for a call
+that took 3 tries. The cache can't hold that: a skipped call writes no row, and song matching
+writes C18's keys too.
 """
 
 from __future__ import annotations
@@ -18,6 +20,9 @@ from datetime import datetime
 from typing import Any
 
 from backend.domain.enums import FillTier
+
+THREE_TRIES = 3
+"""A call that made this many requests counts them all against its tier's cap (4.1 D23)."""
 
 
 class CacheFillError(Exception):
@@ -103,21 +108,27 @@ class FillRun:
     refused_in_a_row: int = 0  # permanent errors since the last answer
     filled: Mapping[FillTier, frozenset[str]] = field(default_factory=dict)
     requests: int = 0  # every HTTP attempt the run has made (PR 2b, D9)
+    requested: Mapping[FillTier, int] = field(default_factory=dict)  # by tier (4.1 D23)
+    counted: Mapping[FillTier, int] = field(default_factory=dict)  # against the caps (4.1 D23)
 
     @classmethod
     def start(cls, at: datetime) -> FillRun:
         return cls(started_at=at.isoformat())
 
     def used(self, tier: FillTier) -> int:
-        """Calls the run has made in *tier*, failed and skipped ones included."""
-        return self.calls.get(tier, 0)
+        """What *tier*'s cap counts: each call the run has made in it, failed and skipped ones
+        included, as ``cap_count`` counts it (4.1 D23: "Count 3-try songs")."""
+        return self.counted.get(tier, 0)
 
     def totals(self) -> dict[str, dict[str, int]]:
-        """Calls, failures and skips per tier, for a progress row."""
+        """Calls, failures, skips, requests and what the caps count, per tier, for a progress
+        row."""
         return {
             "calls": _plain(self.calls),
             "failed": _plain(self.failed),
             "skipped": _plain(self.skipped),
+            "requested": _plain(self.requested),
+            "counted": _plain(self.counted),
         }
 
     def handed_off(self, tiers: Iterable[FillTier]) -> FillRun:
@@ -155,4 +166,16 @@ class FillRun:
                 for tier, names in (payload.get("filled") or {}).items()
             },
             requests=int(payload.get("requests", 0)),
+            # A run's state from before 4.1 D23 has neither: one try made a call one request,
+            # counted 1, so its calls are both.
+            requested=_counts(payload.get("requested", payload.get("calls"))),
+            counted=_counts(payload.get("counted", payload.get("calls"))),
         )
+
+
+def cap_count(requests: int) -> int:
+    """What a call of *requests* counts against its tier's cap (4.1 D23, Lance: "Retries don't
+    count", then "Count 3-try songs"): 1, or 3 for a call that made its 3 tries, answered on the
+    third or refused all three times. A call makes 3 requests at most, so 3 is the most it
+    counts."""
+    return THREE_TRIES if requests >= THREE_TRIES else 1

@@ -1,12 +1,14 @@
-"""The fill's pace (phase 4.1, D21; AUD-R093, AUD-R102, AUD-R104), on PostgreSQL through
+"""The fill's pace (phase 4.1, D21, D23; AUD-R093, AUD-R102, AUD-R104), on PostgreSQL through
 ``cache_fill_rig``.
 
-D21, "Try 1.5 s": the fill makes at most one request every 1.5 s, on the machine-wide clock,
-while the clock stays at 1.1 s for everyone else. The 10 s wait, the 5-in-a-row cut-off and the
-2 hours stay, and the time the pace adds counts in a batch's 110 s and the run's 120 minutes.
+D21, "Try 1.5 s": the fill made at most one request every 1.5 s, on the machine-wide clock,
+while the clock stayed at 1.1 s for everyone else. Run 5's read failed it, so D23 puts the fill
+back at 1.1 s; the pace stays in the run's limits (4.2 D27, D28). The 10 s wait, the 5-in-a-row
+cut-off and the 2 hours stay, and the time the pace adds counts in a batch's 110 s and the run's
+120 minutes.
 
 - Each fill request takes its turn on the machine-wide clock at the run's
-  ``FillLimits.pace_seconds``: 1.5 s by default, or what the run's limits say, read when its
+  ``FillLimits.pace_seconds``: 1.1 s by default (D23), or what the run's limits say, read when its
   batch starts (the driver's alternation, 4.2 D27, relies on it).
 - The 10 s wait after a refusal stays on the batch's clock, and the pace adds no wait of its own
   there; the cut-off still ends the run at the fifth refusal in a row.
@@ -117,7 +119,7 @@ def test_each_fill_request_takes_its_turn_at_the_fills_pace(
     fill.run()
 
     assert len(fill.server.requests) == 4  # three searches and the alias step's
-    assert paced.turns == [1.5] * 4
+    assert paced.turns == [1.1] * 4
 
 
 def test_the_pace_is_the_runs_limits(conn: Conn, fill: Fill, paced: PacedFill) -> None:
@@ -143,7 +145,7 @@ def test_a_refusal_still_waits_10_s_and_the_pace_adds_no_wait_of_its_own(
     fill.run()
 
     assert fill.server.pauses == [(2, PAUSE)]
-    assert paced.turns == [1.5] * 3
+    assert paced.turns == [1.1] * 3
 
 
 def test_the_cut_off_still_ends_the_run_at_the_fifth_refusal_in_a_row(
@@ -156,7 +158,7 @@ def test_the_cut_off_still_ends_the_run_at_the_fifth_refusal_in_a_row(
 
     assert len(fill.server.requests) == 5
     assert fill.server.pauses == [(n, PAUSE) for n in (1, 2, 3, 4)]
-    assert paced.turns == [1.5] * 5
+    assert paced.turns == [1.1] * 5
     assert fill.last()["ended"] == "cut_off"
 
 

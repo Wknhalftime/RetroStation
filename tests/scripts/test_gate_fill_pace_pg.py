@@ -10,7 +10,8 @@ driver's limits leaked to ``batch_calls=1``), so the run's three requests (payof
 aliases) are three batches, and the fill's 10 s wait after a refusal is not slept.
 
 - **P1:** with ``--alternate-pace`` the batches take their turns at 1.1 s, 1.5 s, 1.1 s; without
-  it, every batch at the fill's 1.5 s. Either way the app's ``FILL_LIMITS`` is put back after.
+  it, every batch at the fill's 1.1 s (4.1 D23). Either way the app's ``FILL_LIMITS`` is put
+  back after.
 - **P2:** each outcome record holds the pace its request's turn was taken at.
 - **P4:** the pace lines follow the outcomes line and the Retry-After line, one a pace.
 - **P5:** the caps line names the pace, or the alternation.
@@ -224,10 +225,10 @@ def test_a_run_without_the_option_runs_every_batch_at_the_fills_pace(
 
     assert code == 0
     assert server.requests == [PAYOFF, TAIL, ALIASES]
-    assert turns == [1.5, 1.5, 1.5]
+    assert turns == [1.1, 1.1, 1.1]
     records = [json.loads(text) for text in path.read_text(encoding="utf-8").splitlines()]
-    assert [r["pace"] for r in records] == [1.5, 1.5, 1.5]
-    assert caps_line(out).endswith(", a 10 s pause, a 1.5 s pace, 120 minutes a run")
+    assert [r["pace"] for r in records] == [1.1, 1.1, 1.1]
+    assert caps_line(out).endswith(", a 10 s pause, a 1.1 s pace, 120 minutes a run")
     assert cache_fill_tasks.FILL_LIMITS is FILL_LIMITS
 
 

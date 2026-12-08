@@ -38,7 +38,8 @@ type WaitTurn = Callable[[], None]
 
 # --- Module-level constants ---
 _MUSICBRAINZ_API = "https://musicbrainz.org/ws/2"
-_USER_AGENT = "RetroStation/0.1.0 (https://github.com/retrostation)"
+# MusicBrainz's "name/version ( contact )" form: the project's public repo, no email (4.1 D24).
+_USER_AGENT = "RetroStation/0.1.0 ( https://github.com/Wknhalftime/RetroStation )"
 _CACHE_TTL_DAYS = 30
 # MusicBrainz caps search results at 100 per request.
 _SEARCH_BATCH_SIZE = 100
@@ -350,8 +351,9 @@ class MusicBrainzApiClient:
         other caller. The view's counters start from 0. Closing the client closes the view.
 
         Given *cadence_s*, the view takes its turns on the clock at that pace instead of the
-        clock's 1.1 s (the cache fill's 1.5 s, AUD-R097); this client and every other caller keep
-        1.1 s. One view carries both: ``_fetch`` is bound to the view, so views don't chain.
+        clock's 1.1 s (the cache fill's ``pace_seconds``, AUD-R097; back at 1.1 s since 4.1 D23);
+        this client and every other caller keep 1.1 s. One view carries both: ``_fetch`` is bound
+        to the view, so views don't chain.
         """
         view = copy.copy(self)
         decorated: Any = type(self)._fetch  # tenacity's wrapper; retry_with copies its policy
