@@ -10,6 +10,7 @@ import logging
 from collections.abc import Generator
 from typing import Any
 
+import httpx
 import pytest
 import structlog
 from structlog.testing import capture_logs
@@ -21,6 +22,8 @@ from tests.fakes.musicbrainz_cache import FakeMusicBrainzCacheRepository
 class _StubResponse:
     def __init__(self, payload: dict[str, Any]) -> None:
         self._payload = payload
+        self.headers = httpx.Headers()
+        self.status_code = 200
 
     def json(self) -> dict[str, Any]:
         return self._payload

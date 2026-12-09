@@ -22,6 +22,23 @@ class StorageUnavailableError(SystemDomainError):
     """The database connection was lost mid-operation; a later attempt may succeed."""
 
 
+class MusicBrainzHoldError(SystemDomainError):
+    """MusicBrainz asked us (Retry-After) to wait longer than a call may: no request goes out
+    before ``until`` (AUD-R105). The message names the time, in UTC.
+
+    ``until`` is the exception's one argument, so the error pickles as it was raised.
+    """
+
+    def __init__(self, until: datetime) -> None:
+        super().__init__(until)
+        self.until = until
+
+    def __str__(self) -> str:
+        return (
+            f"MusicBrainz asked us to wait until {self.until.astimezone(UTC):%Y-%m-%d %H:%M:%S} UTC"
+        )
+
+
 @dataclass(frozen=True)
 class MusicBrainzCache:
     id: UUID

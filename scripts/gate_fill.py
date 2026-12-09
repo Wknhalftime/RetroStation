@@ -14,6 +14,10 @@ step before the first live run.
   refused before anything else. Its password goes in PGPASSWORD for the run
   (``gate.password_in_env``); give ``--dsn`` without one and set PGPASSWORD yourself, so no
   command line carries it.
+- **MusicBrainz's hold (AUD-R105):** while a Retry-After hold longer than
+  ``mb_clock.HOLD_LIMIT_S`` (110 s) is in force on this machine, ``--live`` is refused after the
+  bench check and before any connection, naming the time and the hold's file. A run such a hold
+  stops part-way ends ``held``, the time in its last row's detail.
 - **D4's limits:** FILL_LIMITS through ``dataclasses.replace``: C68, C18, confirmations (empty
   until 4.4) and work links at 0, payoff and the tail at the run's ``--payoff`` and ``--tail``,
   aliases uncapped, the batch rules as they are (100 calls or 110 s a batch, cut-off 5, one
@@ -129,8 +133,9 @@ from backend.domain.cache_fill import (  # noqa: E402
     cap_count,
 )
 from backend.domain.enums import FillTier, TaskStatus, TaskType  # noqa: E402
+from backend.domain.system import MusicBrainzHoldError  # noqa: E402
 from backend.services import cache_fill_service as fill_service  # noqa: E402
-from backend.services import mb_client  # noqa: E402
+from backend.services import mb_client, mb_clock  # noqa: E402
 from backend.services.cache_fill_constants import FILL_LIMITS, FillLimits  # noqa: E402
 from backend.services.mb_client import _LUCENE_SPECIALS, _USER_AGENT  # noqa: E402
 from backend.services.mb_clock import CADENCE_S  # noqa: E402
@@ -1532,10 +1537,23 @@ def _refuse_mode(args: argparse.Namespace) -> None:
         raise SystemExit(_exists(args.outcomes))
 
 
+def _refuse_hold() -> None:
+    """AUD-R105: while MusicBrainz's hold is longer than a turn waits out, a live run would stop
+    at its first turn, so it is refused before any connection, naming the time and the file."""
+    in_force = mb_clock.held()
+    if in_force is not None and in_force.too_long:
+        raise SystemExit(
+            f"{MusicBrainzHoldError(in_force.until)}: no live run before then. The hold is "
+            f"{mb_clock.hold_path()}; delete it only to clear a bogus value"
+        )
+
+
 def main(argv: Sequence[str] | None = None) -> int:
     args = _parser().parse_args(argv)
     gate_common.require_bench(args.dsn)  # S10: before anything else
     _refuse_mode(args)
+    if args.live:
+        _refuse_hold()
     with gate.password_in_env(args.dsn) as (bare,):
         if args.report:
             print_report(read_report(bare), gate_common.dbname_of(bare))
