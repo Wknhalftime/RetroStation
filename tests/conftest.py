@@ -3,8 +3,10 @@ from __future__ import annotations
 import contextlib
 import fnmatch
 import os
+import uuid
 import warnings
 from collections.abc import Generator
+from pathlib import Path
 from typing import Any
 
 import psycopg
@@ -110,6 +112,28 @@ def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item
             item.add_marker(pytest.mark.xdist_group(_ONE_WORKER_GROUP))
             if item.get_closest_marker("timeout") is None:
                 item.add_marker(pytest.mark.timeout(_ONE_WORKER_TIMEOUT_S))
+
+
+@pytest.fixture(scope="session")
+def _musicbrainz_clock_dir(tmp_path_factory: pytest.TempPathFactory) -> Path:
+    return tmp_path_factory.mktemp("musicbrainz-clock")
+
+
+@pytest.fixture(autouse=True)
+def _musicbrainz_clock_of_the_test(
+    _musicbrainz_clock_dir: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Give each test a MusicBrainz clock (and so a hold file, AUD-R105) of its own.
+
+    The machine-wide clock lives in the system temp folder, where the dev stack's API and
+    worker read it too: a test that recorded a Retry-After hold there would hold the dev
+    stack's real calls, and a test would wait out whatever the last one left. A test that
+    passes its own ``clock`` path is unaffected.
+    """
+    from backend.services import mb_clock
+
+    clock = _musicbrainz_clock_dir / f"{uuid.uuid4().hex}.clock"
+    monkeypatch.setattr(mb_clock, "CLOCK_PATH", clock)
 
 
 TEST_DATABASE_URL = os.environ.get(

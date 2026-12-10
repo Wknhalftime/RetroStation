@@ -16,6 +16,12 @@ run's requests, its minutes and how it ended, and the run's failed calls when th
 PR 2c (D18, D19; AUD-R094): a refusal that no request follows ends the batch and the run there,
 so the refused call is the run's last call.
 
+AUD-R105 (4.1 D25): MusicBrainz's Retry-After is obeyed through the clock's hold. A hold the
+client waits out is part of the call; one too long to wait (``MusicBrainzHoldError``) ends the
+batch and the run there, before a cut-off does: no pause, no batch handed on, and the last row
+``ended`` "held" with ``held_until``, the time. The held call is one failed call if it made its
+request, and none if the hold met it at its turn.
+
 PR 3's work links (S5; D13, D15, D16; AUD-R092): a tier between confirmations and the tail looks
 up the releases the work list names, the most covering first, and writes each track's
 ``recording-work:`` row with the call. A batch's plan is fixed, so a recording a 404 or a
@@ -49,7 +55,7 @@ from backend.domain.cache_fill import (
 )
 from backend.domain.enums import ArtistNameSource, FillEnd, FillTier
 from backend.domain.matching import ARTIST_UNDECIDED_STATUSES
-from backend.domain.system import MusicBrainzCache
+from backend.domain.system import MusicBrainzCache, MusicBrainzHoldError
 from backend.repositories.artist_catalog import ArtistCatalogRepository
 from backend.repositories.artist_names import ArtistNameRepository
 from backend.repositories.cache_fill_work import CacheFillWorkRepository
@@ -574,15 +580,27 @@ def _time_up(started_at: str, run_minutes: float, now: datetime) -> bool:
     return _elapsed(started_at, now) >= timedelta(minutes=run_minutes)
 
 
-def _ended(*, goes_on: bool, cut_off: bool, work_left: bool) -> FillEnd | None:
-    """How the run ended, or None while it hands on (D10's 4b): a cut-off first, even as the
-    time runs out (D8's words say more), then the time limit with work left (D11, or a refusal
-    whose pause the run's minutes end inside, D19), else nothing was left to do."""
+def _ended(*, held: bool, goes_on: bool, cut_off: bool, work_left: bool) -> FillEnd | None:
+    """How the run ended, or None while it hands on (D10's 4b): MusicBrainz's hold first (the
+    time is what the next run needs, AUD-R105), then a cut-off, even as the time runs out (D8's
+    words say more), then the time limit with work left (D11, or a refusal whose pause the run's
+    minutes end inside, D19), else nothing was left to do."""
     if goes_on:
         return None
+    if held:
+        return FillEnd.HELD
     if cut_off:
         return FillEnd.CUT_OFF
     return FillEnd.TIME if work_left else FillEnd.DONE
+
+
+@dataclass(frozen=True)
+class _Held:
+    """The call MusicBrainz's hold stopped (AUD-R105): its tier, and the hold's words and time."""
+
+    tier: FillTier
+    words: str
+    until: datetime
 
 
 @dataclass
@@ -595,6 +613,7 @@ class _Batch:
     tally: _Tally
     made: list[FillCall] = field(default_factory=list)
     ended_on_refusal: bool = False  # its last call a refusal no request follows (D18, D19)
+    held: _Held | None = None  # the call MusicBrainz's hold stopped, ending the run (AUD-R105)
 
     @property
     def calls(self) -> Sequence[FillCall]:
@@ -659,15 +678,31 @@ class _Batch:
             "requests": self.tally.requests,
         }
 
+    def stop_held(self, call: FillCall, hold: MusicBrainzHoldError, *, requests: int) -> None:
+        """MusicBrainz's hold stopped *call* (AUD-R105): one failed call when it made its
+        *requests*, none when the hold met it at its turn; the batch and the run end here."""
+        logger.warning(
+            "mb_cache_fill_held", tier=call.tier, key=call.key, held_until=_iso(hold.until)
+        )
+        if requests:
+            self.tally.record(call, _Answer.FAILED, requests=requests)
+            self.made.append(call)
+        self.held = _Held(tier=call.tier, words=str(hold), until=hold.until)
+
     def last_row(self, ended: FillEnd | None, now: datetime) -> dict[str, Any]:
         """The batch's last row: the last call's tier, or for a run the time limit ended the
-        tier the rest waits in (D12); the run's minutes and how it ended; and on the run's last
-        row, its failed calls when there are any (D10's 4b)."""
+        tier the rest waits in (D12), or for a held run the held call's, with the time
+        (AUD-R105); the run's minutes and how it ended; and on the run's last row, its failed
+        calls when there are any (D10's 4b)."""
         last = self.made[-1] if self.made else None
         if ended is FillEnd.TIME:
             waiting = next(self.waiting(self.plan)).tier
             row = self.row(waiting)
             row["detail"] = f"{waiting.value}, {TIME_UP}"
+        elif ended is FillEnd.HELD and self.held is not None:
+            row = self.row(self.held.tier)
+            row["detail"] = f"{self.held.tier.value}, stopped ({self.held.words})"
+            row["held_until"] = _iso(self.held.until)
         else:
             row = self.row(None if last is None else last.tier)
             if ended is FillEnd.CUT_OFF and last is not None:
@@ -682,10 +717,12 @@ class _Batch:
     def outcome(self, now: datetime) -> BatchOutcome:
         """The run goes on while work is left, short of a cut-off and the run's minutes (D11).
         A batch that ended on a refusal no request follows hands on no batch whatever the clock
-        reads: its pause would have spent the minutes (D19)."""
+        reads: its pause would have spent the minutes (D19). Nor does a batch MusicBrainz's hold
+        stopped (AUD-R105)."""
         time_up = self.ended_on_refusal or _time_up(self.started_at, self.limits.run_minutes, now)
-        goes_on = self.work_left and not self.cut_off and not time_up
-        ended = _ended(goes_on=goes_on, cut_off=self.cut_off, work_left=self.work_left)
+        held = self.held is not None
+        goes_on = self.work_left and not self.cut_off and not time_up and not held
+        ended = _ended(held=held, goes_on=goes_on, cut_off=self.cut_off, work_left=self.work_left)
         after = self.tally.run(self.started_at)
         left = set(FillTier) if not goes_on else _tiers_left(self.waiting(self.plan))
         rechecks = [
@@ -708,7 +745,8 @@ def run_batch(
     refusal another request follows only after ``pause_seconds``, on the batch's clock (D10); a
     refusal no request follows ends the batch and the run there, the run's last call (D18, D19).
     A tier whose calls' count reaches its cap makes no more calls, and the batch goes on to the
-    next tier's (4.1 D23: a call counts 1, or 3 if it took 3 tries).
+    next tier's (4.1 D23: a call counts 1, or 3 if it took 3 tries). A call MusicBrainz's hold
+    stops ends the batch and the run there, with no pause (AUD-R105).
 
     Raises:
         MusicBrainzRefusingError: ``REFUSALS_TO_FAIL`` permanent errors in a row, with no answer
@@ -725,7 +763,13 @@ def run_batch(
             continue  # its count reached its cap in this batch (4.1 D23)
         ports.report(batch.row(call.tier))
         asked = ports.requests()
-        answer = _ask(call, ports.client)
+        try:
+            answer = _ask(call, ports.client)
+        except MusicBrainzHoldError as hold:
+            batch.stop_held(call, hold, requests=ports.requests() - asked)
+            batch.tally.requests = run.requests + ports.requests() - sent_before
+            ports.commit()
+            break
         batch.tally.record(call, answer, requests=ports.requests() - asked)
         batch.tally.requests = run.requests + ports.requests() - sent_before
         ports.commit()
@@ -750,6 +794,11 @@ def _refusing(call: FillCall, tally: _Tally) -> str:
         f"{call.key}); the run stopped after {tally.requests:,} requests, "
         f"{sum(tally.failed.values()):,} failed calls"
     )
+
+
+def _iso(moment: datetime) -> str:
+    """*moment* in ISO form, UTC: how a hold's time is written (AUD-R105)."""
+    return moment.astimezone(UTC).isoformat()
 
 
 def _tiers_left(waiting: Iterable[FillCall]) -> set[FillTier]:

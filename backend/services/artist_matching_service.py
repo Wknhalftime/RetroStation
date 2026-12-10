@@ -14,6 +14,7 @@ from backend.domain.catalog import Artist
 from backend.domain.enums import LinkerMode, MatchStatus, MatchTier, ReasonCode, TargetType
 from backend.domain.log_name_status import NameState
 from backend.domain.matching import MappingRule
+from backend.domain.system import MusicBrainzHoldError
 from backend.repositories.artist_catalog import ArtistCatalogRepository
 from backend.repositories.broadcast_artists import BroadcastArtistRepository
 from backend.repositories.broadcast_track_identities import BroadcastTrackIdentityRepository
@@ -437,6 +438,9 @@ class DeferOnMusicBrainzOutage:
     dry run: a cache miss) passes through. After ``cutoff`` transient failures in a row, the
     remaining names are deferred without a call; any answer resets the count. One instance per
     engine, so one per run (one playlist).
+
+    MusicBrainz's hold (``MusicBrainzHoldError``, AUD-R105) defers the name the same way and cuts
+    the run off at once: no later name in it calls MusicBrainz.
     """
 
     def __init__(
@@ -445,12 +449,23 @@ class DeferOnMusicBrainzOutage:
         self._inner = inner
         self._cutoff = cutoff
         self._failures = 0
+        self._held = False
 
     def apply(self, broadcast_artist: BroadcastArtist) -> ArtistMatchResult | None:
-        if self._failures >= self._cutoff:
+        if self._held or self._failures >= self._cutoff:
             return _deferred_result()
         try:
             result = self._inner.apply(broadcast_artist)
+        except MusicBrainzHoldError as hold:
+            self._held = True
+            logger.warning(
+                "mb_artist_search_deferred",
+                broadcast_artist_id=str(broadcast_artist.id),
+                failures=self._failures,
+                cut_off=True,
+                held_until=hold.until.isoformat(),
+            )
+            return _deferred_result()
         except httpx.HTTPError as exc:
             if not is_transient_mb_failure(exc):
                 raise
@@ -528,6 +543,8 @@ def coalesce_artist_searches(
       - empty MB response -> key present with [] (strategy short-circuits
         to None without re-querying).
       - success -> key present with list of results.
+      - MusicBrainz's hold (AUD-R105) -> stop asking; the keys not yet asked are omitted, and
+        the stage's gate defers their names.
 
     Bucket key is `original_name.lower()` to match the cache key suffix
     `artist-search:{name.lower()}` used by MusicBrainzApiClient. Choice of
@@ -544,6 +561,14 @@ def coalesce_artist_searches(
         representative = sorted(originals)[0]
         try:
             result[name_key] = client.search_artist(representative)
+        except MusicBrainzHoldError as hold:
+            logger.warning(
+                "mb_coalesce_search_held",
+                name_key=name_key,
+                representative=representative,
+                held_until=hold.until.isoformat(),
+            )
+            break
         except httpx.HTTPError as exc:
             logger.warning(
                 "mb_coalesce_search_failed",

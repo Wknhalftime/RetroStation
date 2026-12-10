@@ -174,6 +174,7 @@ class FillEnd(StrEnum):
     DONE = "done"  # no capped work left
     CUT_OFF = "cut_off"  # five transient failures in a row (E1, D8)
     TIME = "time"  # its 2 hours were up with work left, or would be after a pause (D11, D12, D19)
+    HELD = "held"  # MusicBrainz asked us to wait past the limit (AUD-R105): held_until says when
 
 
 class LinkKind(StrEnum):

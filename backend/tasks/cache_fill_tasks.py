@@ -14,6 +14,9 @@ AUD-R014, AUD-R017, AUD-R042, AUD-R091).
 - PR 2b (D10, D11; AUD-R093): a batch asks through a one-attempt view of the client, pauses
   with ``sleep`` after a refusal, and reads the wall clock through ``utc_now``, which also stamps
   a run's ``started_at``: a run hands on no batch once its 2 hours are up.
+- AUD-R105 (4.1 D25): no run starts before the time MusicBrainz asked us to wait until. While a
+  hold longer than ``mb_clock.HOLD_LIMIT_S`` is in force the start refuses, logging
+  ``mb_cache_fill_refused`` with ``held_until``; a held run ends itself (``run_batch``).
 """
 
 from __future__ import annotations
@@ -31,6 +34,7 @@ from backend.db.repositories.task_progress import PgTaskProgressRepository
 from backend.db.sync_conn import commit_or_unavailable, connect_sync
 from backend.domain.cache_fill import FillRun
 from backend.domain.enums import LogCategory, TaskType
+from backend.services import mb_clock
 from backend.services.cache_fill_constants import FILL_BATCH_PRIORITY, FILL_LIMITS
 from backend.services.cache_fill_service import (
     BatchOutcome,
@@ -60,7 +64,13 @@ def utc_now() -> datetime:
 
 @huey.task()  # type: ignore[untyped-decorator]
 def mb_cache_fill_task() -> None:
-    """Start a fill run (D6), unless one is in progress."""
+    """Start a fill run (D6), unless one is in progress or MusicBrainz's hold is (AUD-R105)."""
+    in_force = mb_clock.held()
+    if in_force is not None and in_force.too_long:
+        logger.warning(
+            "mb_cache_fill_refused", held_until=in_force.until.astimezone(UTC).isoformat()
+        )
+        return
     settings = get_settings()
     with connect_sync(settings.database_url, autocommit=True) as conn:
         running = [

@@ -1248,9 +1248,14 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   cache fill's view takes its turns under `mb_clock.paced` (its `pace_seconds`, AUD-R097; 1.5 s
   failed its read and is back at 1.1 s, 4.1 D23), a context-local pace, so its turn waits that
   pace from the last request by any process while every other caller's waits 1.1 s, and
-  `WaitTurn` keeps no arguments. Artist lookups and library enrichment's recording
-  search are batched 100 per request; the recordings phase's `lookup_recording` stays one call
-  per recording because only it carries work relations.
+  `WaitTurn` keeps no arguments. MusicBrainz's Retry-After, on any answer and whatever it says,
+  holds every turn until the time it asks for (AUD-R105): a file beside the clock
+  (`%TEMP%/retrostation-musicbrainz.hold`), only ever extended, so each turn waits the longer of
+  its cadence and the hold. With more than `HOLD_LIMIT_S` (110 s) left the call stops with
+  `MusicBrainzHoldError` naming the time, and each caller answers it: the fill ends its run held,
+  the 4.2 driver refuses a live run, matching defers, the panel answers 503. Artist lookups and
+  library enrichment's recording search are batched 100 per request; the recordings phase's
+  `lookup_recording` stays one call per recording because only it carries work relations.
 - **The MusicBrainz cache is logged** (C42; AUD-R042, AUD-R090). 0057 made `mb_cache` LOGGED
   again (0020 had made it UNLOGGED, and a crash emptied the dev cache on 2026-11-06 and again on
   2026-11-11), because from phase 4.2 on matching reads only the cache. Reads filter on
@@ -1451,7 +1456,8 @@ baseline with `uv run poe events-baseline` and says why.
    aspiration.
 3. **Decisions live in `audit/rulings.jsonl`.** A ruling left PROPOSED for more than a week is
    treated as rejected. AUD-R032 to AUD-R099 are reserved for the artist model, which reaches
-   master in one merge and adds rulings in each phase, so the next ruling on master is AUD-R105.
+   master in one merge and adds rulings in each phase. AUD-R105 is the artist model's too (the
+   MusicBrainz client obeying Retry-After), so the next ruling on master is AUD-R106.
 
 ## Retired (C70, AUD-R045)
 

@@ -6,6 +6,9 @@ RecordingSearch translates the transient failures into the matching domain's
 MusicBrainzUnavailableError, so song matching defers the song instead of failing the playlist.
 After SONG_MB_FAILURE_CUTOFF of them in a row it stops calling MusicBrainz for the rest of the
 run. Permanent errors propagate unchanged.
+
+AUD-R105: MusicBrainz's hold (``MusicBrainzHoldError``, Retry-After past the limit) defers the
+song the same way, the time in the error's message, and cuts the run off at once.
 """
 
 from __future__ import annotations
@@ -14,6 +17,7 @@ import httpx
 import structlog
 
 from backend.domain.matching import MusicBrainzUnavailableError
+from backend.domain.system import MusicBrainzHoldError
 from backend.services.matching_constants import SONG_MB_FAILURE_CUTOFF
 from backend.services.mb_client import MusicBrainzClientProtocol, _is_transient_mb_error
 from backend.services.mb_types import MbRecording
@@ -58,6 +62,7 @@ class RecordingSearch:
         self._client = client
         self._cutoff = cutoff
         self._failures = 0
+        self._held = False  # MusicBrainz's hold met in this run (AUD-R105)
         self._answers: dict[tuple[str, str], list[MbRecording]] | None = (
             {} if remember_answers else None
         )
@@ -65,14 +70,15 @@ class RecordingSearch:
     @property
     def cut_off(self) -> bool:
         """True once this run has stopped calling MusicBrainz."""
-        return self._failures >= self._cutoff
+        return self._held or self._failures >= self._cutoff
 
     def search(self, artist_mbid: str, title: str) -> list[MbRecording]:
         """The client's search_recording, guarded by the cut-off.
 
         Raises:
-            MusicBrainzUnavailableError: the search failed transiently, or the cut-off was
-                reached earlier in this run (MusicBrainz is then not called).
+            MusicBrainzUnavailableError: the search failed transiently or MusicBrainz's hold
+                stopped it (the time in the message), or the cut-off was reached earlier in
+                this run (MusicBrainz is then not called).
             httpx.HTTPError: a permanent failure (another 4xx, a configuration fault).
         """
         if self.cut_off:
@@ -82,6 +88,14 @@ class RecordingSearch:
             return self._answers[(artist_mbid, title)]
         try:
             recordings = self._client.search_recording(artist_mbid=artist_mbid, title=title)
+        except MusicBrainzHoldError as hold:
+            self._held = True
+            logger.warning(
+                "song_matching_mb_cut_off",
+                consecutive_failures=self._failures,
+                held_until=hold.until.isoformat(),
+            )
+            raise MusicBrainzUnavailableError(str(hold)) from hold
         except httpx.HTTPError as exc:
             if not is_transient_mb_failure(exc):
                 raise

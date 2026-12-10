@@ -28,7 +28,7 @@ from backend.domain.matching import (
     PlaceholderArtistError,
     RecheckNotQueuedError,
 )
-from backend.domain.system import StorageUnavailableError
+from backend.domain.system import MusicBrainzHoldError, StorageUnavailableError
 from backend.services.artist_resolution_service import (
     ArtistResolutionRepos,
     cascade_preview,
@@ -1147,9 +1147,15 @@ async def search_mb_artists(
 
     A lost database connection (the cache's ``StorageUnavailableError``) answers 503, and so
     does any MusicBrainz error (``MusicBrainzUnavailableError``, phase 4.1 S6; AUD-R090).
+    MusicBrainz's hold (``MusicBrainzHoldError``, AUD-R105) answers 503 naming the time, which
+    the panel shows.
     """
     try:
         items = await asyncio.to_thread(search_artists_by_name, mb_client, query)
+    except MusicBrainzHoldError as held:
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail=str(held)
+        ) from held
     except StorageUnavailableError as lost:
         raise HTTPException(
             status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail="unavailable"

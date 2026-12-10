@@ -13,9 +13,15 @@ import structlog
 from tenacity import retry, retry_if_exception, stop_after_attempt, wait_exponential
 
 from backend.domain.catalog import MusicBrainzId
-from backend.domain.system import MusicBrainzCache
+from backend.domain.system import MusicBrainzCache, MusicBrainzHoldError
 from backend.repositories.musicbrainz_cache import MusicBrainzCacheRepository
 from backend.services import mb_clock
+from backend.services.mb_retry_after import (
+    LOGGED_RETRY_AFTER,
+    RetryAfterHeard,
+    RetryAfterObserver,
+    until_of,
+)
 from backend.services.mb_types import (
     MbAlias,
     MbArtist,
@@ -69,11 +75,14 @@ def _turn_at_pace(turn: WaitTurn, seconds: float) -> WaitTurn:
     return turn_at_pace
 
 
+def _is_transient_status(status: int) -> bool:
+    """A refusal worth another try later: 429, or a 5xx."""
+    return status == 429 or status >= 500
+
+
 def _is_transient_mb_error(exc: BaseException) -> bool:
     """Return True for HTTP errors that are transient and worth retrying (429, 5xx)."""
-    return isinstance(exc, httpx.HTTPStatusError) and (
-        exc.response.status_code == 429 or exc.response.status_code >= 500
-    )
+    return isinstance(exc, httpx.HTTPStatusError) and _is_transient_status(exc.response.status_code)
 
 
 class MusicBrainzClientProtocol(Protocol):
@@ -297,7 +306,10 @@ class MusicBrainzApiClient:
 
     Request pacing is machine-wide, not per process: every client waits its turn on
     the shared clock in ``mb_clock``, so the API and the worker together stay within
-    MusicBrainz's rate limit.
+    MusicBrainz's rate limit. MusicBrainz's Retry-After, on any answer, holds that clock
+    until the time it asks for, whatever it says (AUD-R105): every caller's turn waits it
+    out, or past ``mb_clock.HOLD_LIMIT_S`` stops with ``MusicBrainzHoldError``. Each value
+    heard goes to the client's observer (``LOGGED_RETRY_AFTER`` unless given another).
 
     If a future change swaps either backing resource for a driver that enforces
     a creator-thread check or relies on thread-local state (stdlib ``sqlite3``
@@ -314,11 +326,15 @@ class MusicBrainzApiClient:
         ttl_days: int = _CACHE_TTL_DAYS,
         transport: httpx.BaseTransport | None = None,
         wait_turn: WaitTurn | None = None,
+        *,
+        observer: RetryAfterObserver | None = None,
     ) -> None:
         self._cache = cache_repo
         self._ttl_days = ttl_days
         # ``wait_turn`` is a test seam; production paces on the machine-wide clock.
         self._wait_turn = wait_turn if wait_turn is not None else mb_clock.wait_turn
+        # Told of each Retry-After heard (AUD-R105); a view shares its client's.
+        self._observer = observer if observer is not None else LOGGED_RETRY_AFTER
         # ``transport`` is a test seam (httpx.MockTransport); production leaves
         # it None so the client's own settings, redirects included, apply.
         self._http = httpx.Client(
@@ -426,7 +442,12 @@ class MusicBrainzApiClient:
 
         Decorated with tenacity retry: up to 3 attempts with exponential backoff
         (2–30s) on transient errors (429, 5xx).  Non-transient errors (e.g. 404)
-        are re-raised immediately without retrying.
+        are re-raised immediately without retrying. Every answer's Retry-After is
+        obeyed through the clock's hold (AUD-R105), which each try's turn waits out.
+
+        Raises:
+            MusicBrainzHoldError: the hold is longer than a turn waits out, met at the
+                turn (no request), or asked for by this 429 or 5xx (no second try).
         """
         # Pre-fetch debug log: if a request hangs at the rate limiter or in the
         # HTTP call, the post-call info logs never fire. Emitting here makes
@@ -435,8 +456,33 @@ class MusicBrainzApiClient:
         self._wait_turn()
         self.requests_sent += 1
         response = self._http.get(url, params=params)
+        in_force = self._heed_retry_after(response)
+        if (
+            in_force is not None
+            and in_force.too_long
+            and _is_transient_status(response.status_code)
+        ):
+            raise MusicBrainzHoldError(in_force.until)
         response.raise_for_status()
         return response
+
+    def _heed_retry_after(self, response: httpx.Response) -> mb_clock.Hold | None:
+        """Hold the machine-wide clock until the time the answer's Retry-After asks for, and
+        report what was heard; the hold in force after (``None`` when no header, or none)."""
+        value = response.headers.get("Retry-After")
+        if value is None:
+            return None
+        asked = until_of(value, mb_clock.now())
+        in_force = mb_clock.hold(asked) if asked is not None else mb_clock.held()
+        self._observer.heard(
+            RetryAfterHeard(
+                status=response.status_code,
+                value=value,
+                asked=asked,
+                held_until=None if in_force is None else in_force.until,
+            )
+        )
+        return in_force
 
     def search_artist(self, name: str) -> list[MbArtistResult]:
         """Search MusicBrainz for artists matching name.
