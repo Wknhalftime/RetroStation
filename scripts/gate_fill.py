@@ -4,7 +4,8 @@
     uv run python scripts/gate_fill.py --dsn <copy> --report
     uv run python scripts/gate_fill.py --dsn <copy> --smoke
     uv run python scripts/gate_fill.py --dsn <copy> --live --payoff N --tail N [--out <file>]
-        [--outcomes <file>] [--alternate-pace | [--alternate-retry] [--alternate-agent]]
+        [--outcomes <file>]
+        [--alternate-pace | --alternate-wait | [--alternate-retry] [--alternate-agent]]
 
 ``--live`` makes REAL MusicBrainz calls: each run on Lance's own OK only. ``--report`` alone reads
 the copy and writes nothing. ``--smoke`` writes one fill row and makes no request: the zero-call
@@ -41,6 +42,13 @@ step before the first live run.
   contact is in this file alone, the first batch new; with the tries alternated too, the batches
   cycle (1 try, new), (3 tries, new), (1 try, old), (3 tries, old). Each batch's client is built
   with its tag put in, and each outcome records the tag its request went out with.
+- **The wait (4.1 D26; 4.2 D30; AUD-R106):** the wait after a failed call follows FILL_LIMITS'
+  rule, D10's fixed 10 s until run 7 is read. Given ``--alternate-wait`` (a live run only, and
+  alone: never with another alternation), the batches alternate it with the growing rule (10,
+  20, 40, then 80 s by failed calls in a row), the first batch fixed; both sides make one try a
+  call at 1.1 s with the new tag. A grown wait handed on is waited out at the next batch's start:
+  the driver runs each queued batch at once, its eta unread. Each outcome records its batch's
+  rule and the seconds since the request before it ended, on the guard's steady clock.
 - **The guard (D25):** only a name + title recording search (payoff and the tail) and an
   ``arid:`` artist alias search, on https://musicbrainz.org and as the client builds them, may go
   out. Anything else raises before it leaves, a redirect's next hop included, and the guard
@@ -57,7 +65,10 @@ step before the first live run.
   A live run prints them counted, by status code then exception class, and the Retry-After
   values seen, right after what the guard let through; then a line a pace: its requests
   answered, refused and skipped, those right after an answer and how many of them were refused,
-  and D14's two lines, numbers only. Under
+  and D14's two lines, numbers only. Under ``--alternate-wait`` the wait lines follow: refused
+  right after a refusal a side (4.1 D26's keep rule), then a line a side: its requests answered,
+  refused and skipped, those right after a refusal and how many were refused, and the same after
+  2 or more refusals in a row, numbers only. Under
   ``--alternate-retry`` the tries lines follow: answers a minute a side (4.1 D23's keep rule),
   then a line a side: its requests, answered, refused and skipped, its calls and failed calls and
   its batch minutes (from the batch rows), answers a minute, and the refused share of the request
@@ -111,6 +122,7 @@ from contextlib import ExitStack, contextmanager
 from dataclasses import asdict, dataclass, field, replace
 from datetime import UTC, datetime
 from pathlib import Path
+from time import monotonic
 from types import MappingProxyType, TracebackType
 from typing import Any, NoReturn, Protocol, TextIO
 from unittest import mock
@@ -189,8 +201,13 @@ ALTERNATING_AGENTS = ("new", "old")
 ``--alternate-retry`` too, each tag holds for one batch of each side's tries, so the batches cycle
 (1 try, new), (3 tries, new), (1 try, old), (3 tries, old) and each pair runs equally often."""
 
-ALTERNATIONS = ("--alternate-pace", "--alternate-retry", "--alternate-agent")
-"""What a live run's batches may alternate: the pace alone, or the tries, the tag or both."""
+ALTERNATING_WAITS = ("fixed", "growing")
+"""4.2 D30: ``--alternate-wait``'s rules for the wait after a refusal, in turn, batch by batch:
+the first batch D10's fixed 10 s, the next AUD-R106's growing 10, 20, 40, 80 s, and so on."""
+
+ALTERNATIONS = ("--alternate-pace", "--alternate-retry", "--alternate-agent", "--alternate-wait")
+"""What a live run's batches may alternate: the pace alone, the tries, the tag or both, or the
+wait alone."""
 
 FILL = TaskType.MB_CACHE_FILL.value
 BATCH_TASK = "mb_cache_fill_batch_task"
@@ -268,6 +285,15 @@ def batch_agent(number: int, *, alternate: bool, crossed: bool) -> str:
     return ALTERNATING_AGENTS[turn % len(ALTERNATING_AGENTS)]
 
 
+def batch_wait(limits: FillLimits, number: int, *, alternate: bool) -> str:
+    """The rule batch *number* (from 1) waits by after a refusal: *limits*' own ("growing" when
+    its ``pause_grows``, else "fixed"), or, alternating, ``ALTERNATING_WAITS`` in turn from the
+    first (4.2 D30)."""
+    if not alternate:
+        return ALTERNATING_WAITS[1] if limits.pause_grows else ALTERNATING_WAITS[0]
+    return ALTERNATING_WAITS[(number - 1) % len(ALTERNATING_WAITS)]
+
+
 # --- the guard (D25) ----------------------------------------------------------------------------
 
 
@@ -304,8 +330,9 @@ class Outcome:
     """How one request the guard let through ended: its status code, or what the transport
     raised (with the status too when a body failed partway); a non-2xx one with its Retry-After
     and its body's first characters; the pace its batch took its turns at and the tries its
-    batch's calls made; and the tag it went out with. Runs 1-5's records, without the last one to
-    three, read with None there."""
+    batch's calls made; the tag it went out with; and its batch's wait rule and the seconds since
+    the request before it ended (4.2 D30). Runs 1-6's records, without the last one to five, read
+    with None there."""
 
     at: str  # when it went out, UTC ISO 8601
     kind: str
@@ -317,6 +344,8 @@ class Outcome:
     pace: float | None = None  # its batch's pace, in seconds (4.2 D27); None when not given
     attempts: int | None = None  # its batch's tries a call (4.2 D28); None when not given
     agent: str | None = None  # "new" or "old" (4.2 D29), read from it; None for neither
+    wait: str | None = None  # its batch's wait rule, "fixed" or "growing" (4.2 D30)
+    waited: float | None = None  # seconds since the request before it ended; None for the first
 
     def record(self) -> dict[str, Any]:
         """The outcome as one JSON object: every field, null where it doesn't apply."""
@@ -325,6 +354,11 @@ class Outcome:
 
 def _utc_now() -> datetime:
     return datetime.now(UTC)
+
+
+def _steady() -> float:
+    """The guard's steady clock: the module's ``monotonic``, read at each call (a test seam)."""
+    return monotonic()
 
 
 def _read_through(response: httpx.Response) -> bytes | None:
@@ -360,6 +394,8 @@ class _InFlight:
     pace: float | None = None
     attempts: int | None = None
     agent: str | None = None
+    wait: str | None = None
+    waited: float | None = None
     status: int | None = None
     retry_after: str | None = None
     body: str | None = None
@@ -385,6 +421,8 @@ class _InFlight:
                 pace=self.pace,
                 attempts=self.attempts,
                 agent=self.agent,
+                wait=self.wait,
+                waited=self.waited,
             )
         )
 
@@ -402,9 +440,11 @@ class _InFlight:
 @dataclass
 class RequestGuard:
     """Lets through only *kinds* of request, counting each and keeping its outcome (written to
-    *log* too, when given, a JSON line each), stamped with *pace* and *attempts*, the pace and
-    the tries of the batch in flight (the driver sets them before each batch), and with the tag
-    read from the request; anything else raises ``OtherRequestError`` before it leaves."""
+    *log* too, when given, a JSON line each), stamped with *pace*, *attempts* and *wait*, the
+    pace, the tries and the wait rule of the batch in flight (the driver sets them before each
+    batch), with the tag read from the request, and with the seconds since the request before
+    it ended, on *clock*; anything else raises ``OtherRequestError`` before it leaves, and
+    neither waits nor ends a wait."""
 
     kinds: frozenset[str]
     passed: Counter[str] = field(default_factory=Counter)
@@ -413,6 +453,9 @@ class RequestGuard:
     now: Callable[[], datetime] = field(default=_utc_now)
     pace: float | None = None
     attempts: int | None = None
+    wait: str | None = None
+    clock: Callable[[], float] = field(default=_steady)
+    ended_at: float | None = field(default=None, init=False)  # the last one let through, on *clock*
 
     def keep(self, outcome: Outcome) -> None:
         self.outcomes.append(outcome)
@@ -440,9 +483,17 @@ class RequestGuard:
             kind = self.check(request)
             at = self.now().isoformat()
             tag = _tag_of(request)
-            with _InFlight(at, kind, self.keep, self.pace, self.attempts, tag) as flight:
-                response = send(transport, request)
-                flight.heard(response)
+            started = self.clock()
+            waited = None if self.ended_at is None else round(started - self.ended_at, 3)
+            flight = _InFlight(
+                at, kind, self.keep, self.pace, self.attempts, tag, wait=self.wait, waited=waited
+            )
+            try:
+                with flight:
+                    response = send(transport, request)
+                    flight.heard(response)
+            finally:
+                self.ended_at = self.clock()
             return response
 
         async def refused(_transport: httpx.AsyncHTTPTransport, request: httpx.Request) -> NoReturn:
@@ -799,6 +850,101 @@ def agent_report(outcomes: Iterable[Outcome], *, crossed: bool) -> list[str]:
             for (attempts, tag), line in pair_lines(seen).items()
         ]
     return printed
+
+
+# --- the outcomes by wait (4.1 D26; 4.2 D30) ----------------------------------------------------
+
+
+@dataclass(frozen=True)
+class WaitLine:
+    """One wait rule's sums: the requests its batches sent and how they ended, and the requests
+    right after one of its refusals (its wait before them), all of them and after 2 or more
+    refusals in a row, and how many of each were refused."""
+
+    requests: int
+    answered: int
+    refused: int
+    skipped: int
+    after_refusal: int  # the request before it in the run was refused, in a batch of this rule
+    after_refusal_refused: int
+    after_two: int  # of those, after 2 or more refusals in a row, where the rules' waits differ
+    after_two_refused: int
+
+
+def _wait_order(wait: str) -> int:
+    """Where *wait* comes in the wait lines: the alternation's order, any other last."""
+    known = ALTERNATING_WAITS
+    return known.index(wait) if wait in known else len(known)
+
+
+def wait_lines(outcomes: Iterable[Outcome]) -> dict[str, WaitLine]:
+    """Each wait rule's sums, fixed first, from a run's outcomes in the order they went out. A
+    request right after a refusal counts on the side of the refused request, whose batch picked
+    the wait before it. An answer ends refusals in a row; a skip is no refusal and ends none, as
+    the fill counts its failed calls in a row. An outcome with no rule counts as the one before,
+    in no side."""
+    counts: dict[str, Counter[str]] = {}
+    before: Outcome | None = None
+    in_a_row = 0  # refusals in a row, up to and including *before*
+    for outcome in outcomes:
+        ended = _ended(outcome)
+        if outcome.wait is not None:
+            counts.setdefault(outcome.wait, Counter())[ended] += 1
+        if before is not None and before.wait is not None and _ended(before) == _REFUSED:
+            sums = counts.setdefault(before.wait, Counter())
+            refused = int(ended == _REFUSED)
+            sums["after"] += 1
+            sums["after_refused"] += refused
+            if in_a_row >= 2:
+                sums["after_two"] += 1
+                sums["after_two_refused"] += refused
+        if ended == _REFUSED:
+            in_a_row += 1
+        elif ended == _ANSWERED:
+            in_a_row = 0
+        before = outcome
+    ordered = sorted(counts.items(), key=lambda item: _wait_order(item[0]))
+    return {
+        wait: WaitLine(
+            requests=sums[_ANSWERED] + sums[_REFUSED] + sums[_SKIPPED],
+            answered=sums[_ANSWERED],
+            refused=sums[_REFUSED],
+            skipped=sums[_SKIPPED],
+            after_refusal=sums["after"],
+            after_refusal_refused=sums["after_refused"],
+            after_two=sums["after_two"],
+            after_two_refused=sums["after_two_refused"],
+        )
+        for wait, sums in ordered
+    }
+
+
+def _wait_line(wait: str, line: WaitLine) -> str:
+    return (
+        f"wait {wait}: {_counted_as(line.requests, 'request')}, {line.answered:,} answered,"
+        f" {line.refused:,} refused, {line.skipped:,} skipped; right after a refusal:"
+        f" {line.after_refusal:,}, of them refused {line.after_refusal_refused:,}"
+        f"{_share(line.after_refusal_refused, line.after_refusal)}; after 2 or more in a row:"
+        f" {line.after_two:,}, of them refused {line.after_two_refused:,}"
+        f"{_share(line.after_two_refused, line.after_two)}"
+    )
+
+
+def wait_report(outcomes: Iterable[Outcome]) -> list[str]:
+    """4.1 D26's keep rule's line (refused right after a refusal, a side), then a line a side,
+    numbers only: the coordinator reads them, and Lance decides whether growing stays."""
+    lines = wait_lines(outcomes)
+    if not lines:
+        return ["by wait: none"]
+    keep = ", ".join(
+        f"{wait} {line.after_refusal_refused:,} of {line.after_refusal:,}"
+        f"{_share(line.after_refusal_refused, line.after_refusal)}"
+        for wait, line in lines.items()
+    )
+    return [
+        f"refused right after a refusal (4.1 D26's keep rule: fewer): {keep}",
+        *(_wait_line(wait, line) for wait, line in lines.items()),
+    ]
 
 
 def _exists(path: Path) -> str:
@@ -1193,15 +1339,33 @@ def _print_live_work(report: Report) -> None:
     )
 
 
+def _growing_steps(limits: FillLimits) -> str:
+    """The waits a growing rule takes before *limits*' cut-off: "10, 20, 40, 80 s" at D10's."""
+    grows = replace(limits, pause_grows=True)
+    steps = ", ".join(f"{grows.pause_after(n):.0f}" for n in range(1, limits.cutoff))
+    return f"{steps} s"
+
+
+def _pause(limits: FillLimits, *, alternate: bool) -> str:
+    """The wait after a refusal as the caps line names it: *limits*' own rule, or the
+    alternation of both (4.2 D30)."""
+    fixed = f"a fixed {limits.pause_seconds:.0f} s"
+    growing = f"a growing {_growing_steps(limits)}"
+    if alternate:
+        return f"alternating {fixed} / {growing} pause by batch"
+    return f"{growing} pause" if limits.pause_grows else f"a {limits.pause_seconds:.0f} s pause"
+
+
 def limits_line(
     limits: FillLimits,
     *,
     alternate: bool,
     alternate_retry: bool = False,
     alternate_agent: bool = False,
+    alternate_wait: bool = False,
 ) -> str:
-    """The run's caps and batch rules, its pace and tries named, or their alternation, and the
-    tag's alternation when it alternates (4.2 D27, D28, D29)."""
+    """The run's caps and batch rules, its pace, tries and pause named, or their alternation,
+    and the tag's alternation when it alternates (4.2 D27, D28, D29, D30)."""
     caps = ", ".join(
         f"{tier.value} {'uncapped' if limits.cap(tier) is None else f'{limits.cap(tier):,}'}"
         for tier in FillTier
@@ -1212,7 +1376,7 @@ def limits_line(
     tries = f"alternating {each} by batch" if alternate_retry else f"{limits.attempts} attempt"
     line = (
         f"caps: {caps}; a batch {limits.batch_calls} calls or {limits.batch_seconds:.0f} s,"
-        f" cut-off {limits.cutoff}, {tries}, a {limits.pause_seconds:.0f} s pause, {pace},"
+        f" cut-off {limits.cutoff}, {tries}, {_pause(limits, alternate=alternate_wait)}, {pace},"
         f" {limits.run_minutes:.0f} minutes a run"
     )
     if not alternate_agent:
@@ -1267,6 +1431,10 @@ class _Capture:
     def pending(self, *_args: Any, **_kwargs: Any) -> list[Any]:
         return list(self.batches)
 
+    def scheduled(self, *_args: Any, **_kwargs: Any) -> list[Any]:
+        """Huey's schedule as the run sees it: empty, every batch captured above (AUD-R106)."""
+        return []
+
     def recheck(self, names: Sequence[str]) -> None:
         self.rechecks.append(list(names))
 
@@ -1308,6 +1476,7 @@ def _in_process(
         (cache_fill_tasks, "rematch_names_task", capture.recheck),
         (huey, "enqueue", capture.enqueue),
         (huey, "pending", capture.pending),
+        (huey, "scheduled", capture.scheduled),
     )
     with gate_common.quiet_logging(), gate.stubbed_hand_offs(), ExitStack() as stack:
         for target, name, value in patches:
@@ -1317,11 +1486,12 @@ def _in_process(
 
 @dataclass(frozen=True)
 class Alternations:
-    """What a live run's batches alternate (4.2 D27, D28, D29): nothing by default."""
+    """What a live run's batches alternate (4.2 D27, D28, D29, D30): nothing by default."""
 
     pace: bool = False
     retry: bool = False
     agent: bool = False
+    wait: bool = False
 
 
 def _print_batch(number: int, progress: Mapping[str, Any]) -> None:
@@ -1340,8 +1510,9 @@ def _drive(
     capture: _Capture,
     alternations: Alternations,
 ) -> str | None:
-    """The run: the start task, then each batch it queues, in turn, at its pace and tries
-    (*limits*' own, or alternating) with its tag, its hand-offs and last row into *capture*.
+    """The run: the start task, then each batch it queues, in turn, at its pace, tries and wait
+    rule (*limits*' own, or alternating) with its tag, its hand-offs and last row into
+    *capture*. A batch queued with a wait runs at once and waits out the rest itself (AUD-R106).
     Returns why it stopped short, if it did."""
     from backend.tasks import cache_fill_tasks
 
@@ -1359,8 +1530,14 @@ def _drive(
                 agent = batch_agent(
                     number, alternate=alternations.agent, crossed=alternations.retry
                 )
-                guard.pace, guard.attempts = pace, attempts
-                batch_limits = replace(limits, pace_seconds=pace, attempts=attempts)
+                wait = batch_wait(limits, number, alternate=alternations.wait)
+                guard.pace, guard.attempts, guard.wait = pace, attempts, wait
+                batch_limits = replace(
+                    limits,
+                    pace_seconds=pace,
+                    attempts=attempts,
+                    pause_grows=wait == ALTERNATING_WAITS[1],
+                )
                 with (
                     mock.patch.object(cache_fill_tasks, "FILL_LIMITS", batch_limits),
                     mock.patch.object(mb_client, "_USER_AGENT", AGENTS[agent]),
@@ -1397,7 +1574,7 @@ def _hand_over(
     *,
     live: bool,
 ) -> None:
-    """What the run let out, how a live run's requests ended (by tries and by tag too, when it
+    """What the run let out, how a live run's requests ended (by wait, tries and tag too, when it
     alternated them), and what it handed on, *out* written with the re-checks' names: after every
     run, a killed or failed one too."""
     let_through = ", ".join(f"{n:,} {kind}" for kind, n in sorted(guard.passed.items()))
@@ -1407,6 +1584,9 @@ def _hand_over(
         print(retry_after_line(guard.outcomes))
         for line in pace_report(guard.outcomes):
             print(line)
+        if alternations.wait:
+            for line in wait_report(guard.outcomes):
+                print(line)
         if alternations.retry:
             for line in tries_report(guard.outcomes, capture.rows):
                 print(line)
@@ -1444,6 +1624,7 @@ def _fill(bare: str, args: argparse.Namespace) -> int:
         pace=bool(args.alternate_pace),
         retry=bool(args.alternate_retry),
         agent=bool(args.alternate_agent),
+        wait=bool(args.alternate_wait),
     )
     print(
         limits_line(
@@ -1451,6 +1632,7 @@ def _fill(bare: str, args: argparse.Namespace) -> int:
             alternate=alternations.pace,
             alternate_retry=alternations.retry,
             alternate_agent=alternations.agent,
+            alternate_wait=alternations.wait,
         )
     )
     capture = _Capture()
@@ -1496,6 +1678,11 @@ def _parser() -> argparse.ArgumentParser:
         action="store_true",
         help="a live run's batches alternate the User-Agent, the new tag then the old (4.2 D29)",
     )
+    parser.add_argument(
+        "--alternate-wait",
+        action="store_true",
+        help="a live run's batches alternate the wait after a refusal, fixed, growing (4.2 D30)",
+    )
     return parser
 
 
@@ -1509,7 +1696,7 @@ def _refuse_cap(flag: str, cap: int, ceiling: int, what: str) -> None:
 def _refuse_mode(args: argparse.Namespace) -> None:
     """One mode; caps with a live run only, and both of them, within D4's ceilings; an outcomes
     file and an alternation with a live run only, the file a new one, the pace's alternation
-    alone."""
+    alone, and the wait's alone (4.2 D30)."""
     modes = [flag for flag in ("--live", "--smoke", "--report") if getattr(args, flag[2:])]
     if len(modes) != 1:
         given = f", not {' and '.join(modes)}" if modes else " (no call without --live)"
@@ -1519,12 +1706,19 @@ def _refuse_mode(args: argparse.Namespace) -> None:
         for flag in ("--payoff", "--tail", "--out", "--outcomes")
         if getattr(args, flag[2:]) is not None
     ]
-    extras += [flag for flag in ALTERNATIONS if getattr(args, flag[2:].replace("-", "_"))]
+    alternated = [flag for flag in ALTERNATIONS if getattr(args, flag[2:].replace("-", "_"))]
+    extras += alternated
     if not args.live:
         if extras:
             raise SystemExit(f"{' and '.join(extras)} go with --live only")
         return
-    crossed = [flag for flag in ALTERNATIONS[1:] if getattr(args, flag[2:].replace("-", "_"))]
+    if args.alternate_wait:
+        others = [flag for flag in alternated if flag != "--alternate-wait"]
+        if others:
+            raise SystemExit(
+                f"--alternate-wait runs alone, not with {' or '.join(others)} (4.2 D30)"
+            )
+    crossed = [flag for flag in ("--alternate-retry", "--alternate-agent") if flag in alternated]
     if args.alternate_pace and crossed:
         raise SystemExit(
             f"--alternate-pace runs alone, not with {' or '.join(crossed)} (4.2 D28, D29)"

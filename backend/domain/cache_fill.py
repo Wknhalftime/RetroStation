@@ -8,7 +8,8 @@ answered (asked once a run), the transient failures in a row, the names each tie
 and not yet handed to a re-check, and (PR 2b, D9) the requests the run has made, in all and
 (4.1 D23) by tier, with what each tier's calls count against its cap: 1 a call, or 3 for a call
 that took 3 tries. The cache can't hold that: a skipped call writes no row, and song matching
-writes C18's keys too.
+writes C18's keys too. A run also carries the end of a wait a batch handed on (4.1 D26,
+AUD-R106): ``not_before``, on the wall clock, before which the next batch makes no request.
 """
 
 from __future__ import annotations
@@ -110,6 +111,7 @@ class FillRun:
     requests: int = 0  # every HTTP attempt the run has made (PR 2b, D9)
     requested: Mapping[FillTier, int] = field(default_factory=dict)  # by tier (4.1 D23)
     counted: Mapping[FillTier, int] = field(default_factory=dict)  # against the caps (4.1 D23)
+    not_before: datetime | None = None  # the end of a wait handed on (4.1 D26, AUD-R106)
 
     @classmethod
     def start(cls, at: datetime) -> FillRun:
@@ -147,6 +149,7 @@ class FillRun:
             "refused_in_a_row": self.refused_in_a_row,
             "filled": {tier.value: sorted(names) for tier, names in self.filled.items()},
             "requests": self.requests,
+            "not_before": None if self.not_before is None else self.not_before.isoformat(),
         }
         return json.dumps(payload, separators=(",", ":"))
 
@@ -170,7 +173,14 @@ class FillRun:
             # counted 1, so its calls are both.
             requested=_counts(payload.get("requested", payload.get("calls"))),
             counted=_counts(payload.get("counted", payload.get("calls"))),
+            # A run's state from before AUD-R106 has none: it waits for nothing.
+            not_before=_moment(payload.get("not_before")),
         )
+
+
+def _moment(raw: object) -> datetime | None:
+    """A moment the queue's JSON holds as an ISO time, or None for null or none."""
+    return None if raw is None else datetime.fromisoformat(str(raw))
 
 
 def cap_count(requests: int) -> int:

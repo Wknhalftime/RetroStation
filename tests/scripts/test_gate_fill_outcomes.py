@@ -16,9 +16,12 @@ request goes through a real ``httpx.Client`` with the guard installed.
 - **R3:** the outcomes counted by status code and exception class, and the Retry-After values.
 - **R4:** ``--outcomes`` goes with a live run only, and a file that exists is refused before any
   connection or request. Records are JSON Lines, each written as its request ends; a record
-  holds its ten fields and nothing else (no DSN). The eighth, ``pace``, is the pace its batch
+  holds its twelve fields and nothing else (no DSN). The eighth, ``pace``, is the pace its batch
   took its turns at (4.2 D27); the ninth, ``attempts``, its batch's tries a call (4.2 D28); the
-  tenth, ``agent``, the tag the request went out with (4.2 D29); each None when not given.
+  tenth, ``agent``, the tag the request went out with (4.2 D29); the eleventh, ``wait``, its
+  batch's wait rule, and the twelfth, ``waited``, the seconds since the request before it the
+  guard let through ended (4.2 D30); each None when not given. The guard's steady clock stands
+  still here, so every wait after the first request is 0 s.
 """
 
 from __future__ import annotations
@@ -54,6 +57,8 @@ FIELDS = [
     "pace",
     "attempts",
     "agent",
+    "wait",
+    "waited",
 ]
 BENCH = "host=localhost dbname=retrostation_bench_gate_unit user=retrostation"  # never reached
 LIVE = ["--dsn", BENCH, "--live", "--payoff", "1", "--tail", "1"]
@@ -118,6 +123,7 @@ def clock(*times: datetime) -> Callable[[], datetime]:
 
 def guard(gate_fill: ModuleType, **given: Any) -> Any:
     given.setdefault("now", clock(T0, T0 + timedelta(seconds=1), T0 + timedelta(seconds=2)))
+    given.setdefault("clock", lambda: 0.0)  # the steady clock stands still
     return gate_fill.RequestGuard(gate_fill.LIVE_KINDS, **given)
 
 
@@ -465,12 +471,19 @@ def test_each_record_is_one_json_line_written_as_its_request_ends(
     assert lines == records(watching)
     assert lines == [
         record(status=200),
-        record(T0 + timedelta(seconds=1), "aliases", status=503, retry_after="1", body="busy"),
-        record(T0 + timedelta(seconds=2), error="KeyboardInterrupt", message=""),
+        record(
+            T0 + timedelta(seconds=1),
+            "aliases",
+            status=503,
+            retry_after="1",
+            body="busy",
+            waited=0.0,
+        ),
+        record(T0 + timedelta(seconds=2), error="KeyboardInterrupt", message="", waited=0.0),
     ]
 
 
-def test_a_record_holds_its_ten_fields_and_nothing_else(gate_fill: ModuleType) -> None:
+def test_a_record_holds_its_twelve_fields_and_nothing_else(gate_fill: ModuleType) -> None:
     shapes = [
         outcome(gate_fill, 200),
         outcome(gate_fill, 503, retry_after="1", body="busy"),

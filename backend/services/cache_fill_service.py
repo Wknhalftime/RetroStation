@@ -22,6 +22,13 @@ batch and the run there, before a cut-off does: no pause, no batch handed on, an
 ``ended`` "held" with ``held_until``, the time. The held call is one failed call if it made its
 request, and none if the hold met it at its turn.
 
+Adaptive waits (4.1 D26; AUD-R106, amending AUD-R093 (2) and AUD-R094 (3)): the wait after a
+failed call is ``FillLimits.pause_after`` the run's failed calls in a row, computed once, so the
+wait ``request_follows`` reads is the wait slept. A wait is slept in the worker when a call
+follows in the batch and the wait ends before its 110 s; D10's 10 s that doesn't fit still spans
+the batch's end in place. A longer one ends the batch at the refusal and is handed on as the
+run's ``not_before``: the next batch waits out whatever is left before its first request.
+
 PR 3's work links (S5; D13, D15, D16; AUD-R092): a tier between confirmations and the tail looks
 up the releases the work list names, the most covering first, and writes each track's
 ``recording-work:`` row with the call. A batch's plan is fixed, so a recording a 404 or a
@@ -466,7 +473,7 @@ class BatchPorts:
     commit: Callable[[], None]
     clock: Callable[[], float]  # monotonic seconds: the batch's 110 s, the pause included
     report: Callable[[dict[str, Any]], None]  # the batch's RUNNING row
-    sleep: Callable[[float], None]  # the pause after a refusal (D10)
+    sleep: Callable[[float], None]  # the wait after a refusal (D10; AUD-R106), or its rest
     now: Callable[[], datetime]  # the wall clock: the run's minutes since started_at (D11)
     requests: Callable[[], int]  # the client's requests so far, every attempt (D9)
 
@@ -614,6 +621,7 @@ class _Batch:
     made: list[FillCall] = field(default_factory=list)
     ended_on_refusal: bool = False  # its last call a refusal no request follows (D18, D19)
     held: _Held | None = None  # the call MusicBrainz's hold stopped, ending the run (AUD-R105)
+    not_before: datetime | None = None  # the end of a wait it hands on (AUD-R106)
 
     @property
     def calls(self) -> Sequence[FillCall]:
@@ -641,19 +649,23 @@ class _Batch:
         batch's or a later one's)."""
         return next(self.waiting(self.plan), None) is not None
 
-    def request_follows(self, elapsed: float, now: datetime) -> bool:
-        """After a refusal, another request follows in the run once the pause is over (R2b-b):
+    def follows_in_batch(self, elapsed: float, wait: float) -> bool:
+        """A call of this batch follows once *wait* is over: one is left, and the wait ends
+        before the batch's ``batch_seconds``. *elapsed* is the batch's seconds so far."""
+        in_batch = next(self.waiting(self.calls), None) is not None
+        return in_batch and elapsed + wait < self.limits.batch_seconds
+
+    def request_follows(self, elapsed: float, now: datetime, wait: float) -> bool:
+        """After a refusal, another request follows in the run once *wait* is over (R2b-b):
         this batch makes another call, or it ends and the run, its minutes not yet spent, hands
         on a batch. When none follows, the batch and the run end at the refusal (D18, D19).
-        *elapsed* is the batch's seconds so far; *now* the wall clock."""
+        *wait* is the one the fill would sleep (AUD-R106); *now* the wall clock."""
         if not self.work_left:
             return False
-        pause = self.limits.pause_seconds
-        in_batch = next(self.waiting(self.calls), None) is not None
-        if in_batch and elapsed + pause < self.limits.batch_seconds:
+        if self.follows_in_batch(elapsed, wait):
             return True
-        after_pause = now + timedelta(seconds=pause)
-        return not _time_up(self.started_at, self.limits.run_minutes, after_pause)
+        after_wait = now + timedelta(seconds=wait)
+        return not _time_up(self.started_at, self.limits.run_minutes, after_wait)
 
     def detail(self, tier: FillTier) -> str:
         """D4: "payoff, 37 of 100 (cap 2,600)"; the uncapped alias step names no cap. Once the
@@ -732,8 +744,18 @@ class _Batch:
         ]
         row = self.last_row(ended, now)
         row.update(cut_off=self.cut_off, next_batch=goes_on)
-        next_run = after.handed_off(tier for tier, _names in rechecks) if goes_on else None
+        next_run = (
+            replace(after.handed_off(tier for tier, _n in rechecks), not_before=self.not_before)
+            if goes_on
+            else None
+        )
         return BatchOutcome(next_run=next_run, rechecks=rechecks, progress=row)
+
+    def sleeps_in_place(self, elapsed: float, wait: float) -> bool:
+        """The worker sleeps *wait* out (AUD-R106): a call of this batch follows inside its 110 s,
+        or the wait is D10's ``pause_seconds``, which spans the batch's end (AUD-R094 (3)). A
+        longer wait that doesn't fit is handed on instead."""
+        return self.follows_in_batch(elapsed, wait) or wait <= self.limits.pause_seconds
 
 
 def run_batch(
@@ -748,6 +770,11 @@ def run_batch(
     next tier's (4.1 D23: a call counts 1, or 3 if it took 3 tries). A call MusicBrainz's hold
     stops ends the batch and the run there, with no pause (AUD-R105).
 
+    AUD-R106: the wait after a refusal is ``limits.pause_after`` the run's failed calls in a row,
+    and the pause above is that wait. One the worker doesn't sleep (``sleeps_in_place``) ends
+    the batch, handing the run on with ``not_before``; a batch whose run has one makes no
+    request before it, the wait inside its own ``batch_seconds``.
+
     Raises:
         MusicBrainzRefusingError: ``REFUSALS_TO_FAIL`` permanent errors in a row, with no answer
             between; the calls already made stay committed.
@@ -756,6 +783,10 @@ def run_batch(
     if _time_up(run.started_at, limits.run_minutes, ports.now()):
         return batch.outcome(ports.now())
     sent_before, start = ports.requests(), ports.clock()
+    if run.not_before is not None:
+        left = (run.not_before - ports.now()).total_seconds()
+        if left > 0:
+            ports.sleep(left)  # the rest of the wait a batch before handed on (AUD-R106)
     for call in batch.calls:
         if ports.clock() - start >= limits.batch_seconds:
             break
@@ -779,10 +810,15 @@ def run_batch(
         if batch.cut_off:
             break
         if answer is _Answer.FAILED:
-            if not batch.request_follows(ports.clock() - start, ports.now()):
+            wait = limits.pause_after(batch.tally.in_a_row)  # computed once (AUD-R106)
+            elapsed, now = ports.clock() - start, ports.now()
+            if not batch.request_follows(elapsed, now, wait):
                 batch.ended_on_refusal = True
                 break
-            ports.sleep(limits.pause_seconds)
+            if not batch.sleeps_in_place(elapsed, wait):
+                batch.not_before = now + timedelta(seconds=wait)
+                break
+            ports.sleep(wait)
     return batch.outcome(ports.now())
 
 

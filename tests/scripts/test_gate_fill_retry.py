@@ -145,7 +145,7 @@ def test_the_guard_stamps_each_outcome_with_its_batchs_tries(
 def test_a_guard_given_no_tries_records_none_after_the_pace(gate_fill: ModuleType) -> None:
     assert gate_fill.RequestGuard(gate_fill.LIVE_KINDS).attempts is None
     assert outcome(gate_fill, None, 200).record()["attempts"] is None
-    assert list(outcome(gate_fill, 3, 200).record())[-3:-1] == ["pace", "attempts"]  # then the tag
+    assert list(outcome(gate_fill, 3, 200).record())[7:9] == ["pace", "attempts"]  # then the tag
 
 
 RUN_4 = {
@@ -165,7 +165,14 @@ def test_runs_1_to_5s_records_still_read(gate_fill: ModuleType, record: dict[str
     read = gate_fill.Outcome(**record)
 
     assert read.attempts is None
-    assert read.record() == {"pace": None, **record, "attempts": None, "agent": None}
+    assert read.record() == {
+        "pace": None,
+        **record,
+        "attempts": None,
+        "agent": None,
+        "wait": None,
+        "waited": None,
+    }
     assert gate_fill.tries_lines([read], []) == {}
 
 

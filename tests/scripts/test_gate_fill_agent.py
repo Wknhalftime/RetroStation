@@ -16,8 +16,8 @@ alongside D23's retry test.
   tag.
 - **G3, each outcome's tag:** the guard records the tag on the request as it went out, read from
   the request, not the batch's plan: "new" or "old", or None for a request carrying neither (a
-  test's plain client). It is the record's tenth field, last (``agent``). Older records read
-  with None there.
+  test's plain client). It is the record's tenth field (``agent``), after the tries; 4.2 D30's
+  wait fields follow it. Older records read with None there.
 - **G4, the sums by tag:** each tag's, and with the tries alternated each pair's, requests,
   answered, refused and skipped, and the requests right after an answer and those refused, as
   the pace lines count them (the request before it in the run, whatever its side, answered).
@@ -176,8 +176,8 @@ def test_the_guard_records_the_tag_the_request_went_out_with(
     assert seen[:2] == [NEW, OLD]  # the guard changes no header
 
 
-def test_the_tag_is_the_records_last_field(gate_fill: ModuleType) -> None:
-    assert list(outcome(gate_fill, 1, "new", 200).record())[-3:] == ["pace", "attempts", "agent"]
+def test_the_tag_follows_the_tries(gate_fill: ModuleType) -> None:
+    assert list(outcome(gate_fill, 1, "new", 200).record())[7:10] == ["pace", "attempts", "agent"]
     assert gate_fill.Outcome(at=T0.isoformat(), kind="name_title").agent is None
 
 
