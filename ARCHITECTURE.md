@@ -1166,8 +1166,9 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
     once, by name, and it hands off to nothing
   - the cache fill (phase 4.1, D6, AUD-R091): nothing queues `mb_cache_fill_task`; a run is queued
     by name (the cutover runbook, then on Lance's word). It refuses while a run is in progress
-    (a RUNNING `mb_cache_fill` row, or a batch in Huey's queue), else queues
-    `mb_cache_fill_batch_task` at priority −10 → the next batch while capped work remains, and
+    (a RUNNING `mb_cache_fill` row, or a batch in Huey's queue or schedule), else queues
+    `mb_cache_fill_batch_task` at priority −10 → the next batch while capped work remains (with
+    Huey's eta at the end of a wait handed on, AUD-R106), and
     `rematch_names_task(names)` per tier the run leaves with names filled →
     `artist_matching_task` per playlist with pending work → `identity_matching_task`. On a
     bench copy `scripts/gate_fill.py` (phase 4.2) runs the two tasks in process instead
@@ -1306,8 +1307,8 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   taken only when another request follows: not after the run's last call, a cut-off, or a
   refusal that ends the run's last batch as its minutes run out. A refusal that no request
   follows ends the batch and the run there, so it is the run's last call (phase 4.1 PR 2c; D18,
-  D19, AUD-R094): the run hands on no batch, up to 10 s before its 120 minutes, and ends `time`
-  with work left. A cut-off as the time runs out ends `cut_off` (D8's words say more). Known
+  D19, AUD-R094): the run hands on no batch, up to its wait before its 120 minutes (10 s, or up
+  to 80 s growing), and ends `time` with work left. A cut-off as the time runs out ends `cut_off` (D8's words say more). Known
   gap: a batch that fails (a crash, or `MusicBrainzRefusingError`) writes a FAILED row without
   the run's report; the refusal's error text carries the run's requests and failed calls, a
   crash's carries nothing. The fill's pace (phase 4.1 D21; AUD-R097, amending AUD-R093 (2)): a
@@ -1317,11 +1318,11 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   10 s pause and the cut-off stand), and its time counts in the batch's 110 s and the run's 120
   minutes. D21 tried 1.5 s; the gate's fill driver (`scripts/gate_fill.py --alternate-pace`,
   4.2 D27) alternated 1.1 s and 1.5 s by batch, and run 5 refused 1.5 s more right after an
-  answer, so `pace_seconds` is back at the clock's 1.1 s (4.1 D23). The client's own retry is on
+  answer, so `pace_seconds` is back at the clock's 1.1 s (4.1 D23). The client's own retry was on
   trial against D10's one try (4.1 D23): `--alternate-retry` (4.2 D28) alternates one try and
   `with_attempts(3)` (`_fetch`'s policy: 2 s, then 2 s, on a 429 or 5xx only) by batch, both at
-  1.1 s, and reports each side's answers a minute (the keep rule) and the refused share right
-  after a refusal. Under 3 tries D10's 10 s follows only a call whose tries all failed, the
+  1.1 s. Run 6 refused the retry 2 s after a refusal 85% of the time, so the fill keeps one try
+  a call (AUD-R106). Under 3 tries D10's 10 s follows only a call whose tries all failed, the
   cut-off counts failed calls, and tenacity's waits count in the batch's 110 s. Against the
   caps a call of 1 or 2 requests counts 1 and a call of 3 counts 3, answered on its third try or
   refused all three times (4.1 D23: "Retries don't count", then "Count 3-try songs";
@@ -1329,6 +1330,19 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   requests (`requested`), `FillRun.used(tier)` reads the count for every tier, and a tier whose
   count reaches its cap stops mid-batch, the call that reaches it made whole (2 past at most).
   The client's User-Agent names the project's public repo as its contact (4.1 D24, AUD-R099).
+  Adaptive waits (phase 4.1 D26; AUD-R106, amending AUD-R093 (2) and AUD-R094 (3)): the wait
+  after a failed call is `FillLimits.pause_after(in_a_row)`, the run's failed calls in a row
+  counting it: `pause_seconds` every time, or with `pause_grows` 10, 20, 40, then 80 s before
+  the cut-off, back to 10 s after an answer. It is computed once, so `request_follows` reads
+  the wait slept. A wait is slept in the worker when a call follows in the batch and the wait
+  ends before its 110 s; D10's 10 s that doesn't fit spans the batch's end in place, as before.
+  A longer one ends the batch at the refusal: the run is handed on with `not_before` (the wait's
+  end on the wall clock, in the `FillRun` JSON), the next batch is queued with Huey's eta at
+  that time, so the one worker is free meanwhile, and that batch waits out whatever is left
+  before its first request, inside its own 110 s. The start's guard counts a batch in Huey's
+  schedule as one in the queue. `FILL_LIMITS` keeps `pause_grows` off: run 7's driver
+  (`--alternate-wait`, 4.2 D30) alternates fixed and growing by batch, and growing is kept if
+  it is refused less right after a refusal.
 - **The cache fill's work links** (phase 4.1 PR 3; S5, D1, D13, D15, D16; AUD-R092). A
   `work_links` tier, capped at 3,000 calls a run, comes between confirmations and the tail. Its
   work list (`CacheFillWorkRepository.unlinked_recordings`) is each recording of a performance
@@ -1456,8 +1470,9 @@ baseline with `uv run poe events-baseline` and says why.
    aspiration.
 3. **Decisions live in `audit/rulings.jsonl`.** A ruling left PROPOSED for more than a week is
    treated as rejected. AUD-R032 to AUD-R099 are reserved for the artist model, which reaches
-   master in one merge and adds rulings in each phase. AUD-R105 is the artist model's too (the
-   MusicBrainz client obeying Retry-After), so the next ruling on master is AUD-R106.
+   master in one merge and adds rulings in each phase. AUD-R105 and AUD-R106 are the artist
+   model's too (the MusicBrainz client obeying Retry-After, and the cache fill's adaptive
+   waits), so the next ruling on master is AUD-R107.
 
 ## Retired (C70, AUD-R045)
 

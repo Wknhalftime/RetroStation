@@ -21,6 +21,12 @@ tried 1.5 s; run 5's read refused it more right after an answer (58% against 41%
 terms it went back to the clock's 1.1 s (4.1 D23), the default too. The field stays: the driver
 puts a batch's pace and tries in through it (4.2 D27, D28), and its time counts inside the batch's
 110 s and the run's 120 minutes.
+
+Adaptive waits (4.1 D26; AUD-R106, amending AUD-R093 (2)): ``pause_after`` is the wait after a
+failed call. It is ``pause_seconds`` every time (D10), or, with ``pause_grows``, it doubles with
+the run's failed calls in a row: 10, 20, 40, then 80 s before the cut-off, back to 10 s after an
+answer. Growing is on trial: FILL_LIMITS keeps it off, and run 7's driver turns it on for every
+other batch (4.2 D30).
 """
 
 from __future__ import annotations
@@ -45,10 +51,19 @@ class FillLimits:
     pause_seconds: float = 10.0  # the wait after a refusal before the next request (D10)
     run_minutes: float = 120.0  # no batch is handed on after this, since the run started (D11)
     pace_seconds: float = 1.1  # the fill's turns on the machine-wide clock (D21, D23)
+    pause_grows: bool = False  # the wait after a refusal doubles while they come (4.1 D26)
 
     def cap(self, tier: FillTier) -> int | None:
         """The tier's cap for a run, or None when it has none."""
         return self.caps.get(tier)
+
+    def pause_after(self, in_a_row: int) -> float:
+        """The wait after a failed call, *in_a_row* the run's failed calls in a row counting it:
+        ``pause_seconds`` every time, or, growing, ``pause_seconds`` x 2^(n-1). Never below
+        ``pause_seconds`` (AUD-R106)."""
+        if not self.pause_grows or in_a_row <= 1:
+            return self.pause_seconds
+        return self.pause_seconds * 2.0 ** (in_a_row - 1)
 
 
 FILL_LIMITS = FillLimits(

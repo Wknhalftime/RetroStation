@@ -17,6 +17,9 @@ AUD-R014, AUD-R017, AUD-R042, AUD-R091).
 - AUD-R105 (4.1 D25): no run starts before the time MusicBrainz asked us to wait until. While a
   hold longer than ``mb_clock.HOLD_LIMIT_S`` is in force the start refuses, logging
   ``mb_cache_fill_refused`` with ``held_until``; a held run ends itself (``run_batch``).
+- AUD-R106 (4.1 D26): a run handed on with a wait (``not_before``) queues its next batch with
+  Huey's ``eta`` at the wait's end, so the one worker is free in between and the consumer holds
+  the batch in its schedule. The start's guard counts a batch there as one in the queue.
 """
 
 from __future__ import annotations
@@ -78,7 +81,9 @@ def mb_cache_fill_task() -> None:
             for task in PgTaskProgressRepository(conn).list_running()
             if task.task_type is TaskType.MB_CACHE_FILL
         ]
-        queued = sum(1 for task in huey.pending() if task.name == BATCH_TASK)
+        # A batch with an eta waits in Huey's schedule, not its queue (AUD-R106).
+        waiting = [*huey.pending(), *huey.scheduled()]
+        queued = sum(1 for task in waiting if task.name == BATCH_TASK)
         if running or queued:
             logger.warning("mb_cache_fill_refused", running=running, queued=queued)
             return
@@ -157,8 +162,9 @@ def mb_cache_fill_batch_task(run: str) -> dict[str, int]:
             )
         next_run = outcome.next_run
         if next_run is not None:
+            # A wait handed on holds the batch until its end (eta None: at once), AUD-R106.
             enqueue_or_log(
-                lambda: mb_cache_fill_batch_task(next_run.to_json()),
+                lambda: mb_cache_fill_batch_task(next_run.to_json(), eta=next_run.not_before),
                 task_name=BATCH_TASK,
                 caller_task_id=handle.task_id,
                 log_category=LogCategory.ENRICHMENT,
