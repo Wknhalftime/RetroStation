@@ -33,6 +33,8 @@ from backend.services.credit_pick_service import CreditPickRepos
 from backend.services.identity_resolution_service import SongDecisionRepos
 from backend.services.master_choice_service import MasterChoiceRepos
 from backend.services.mb_client import MusicBrainzApiClient, MusicBrainzClientProtocol
+from backend.services.mb_mirror import PgMirrorReader, mirror_config
+from backend.services.mb_source import SourceStatus, source_status
 from backend.services.merge_list_service import MergeListRepos
 from backend.services.missing_file_reconciliation_service import ReconciliationRepos
 from backend.services.repository_factory import (
@@ -240,6 +242,15 @@ def get_station_year_repos(repos: SyncRepos) -> StationYearRepos:
 def get_user_settings(repos: SyncRepos) -> UserSettingRepository:
     """The user-settings repository, on the request's connection."""
     return repos.user_settings
+
+
+def get_musicbrainz_source_status(repos: SyncRepos) -> Callable[[], SourceStatus]:
+    """The Settings page's MusicBrainz source read (AUD-R107): the stored choice on the request's
+    connection, and the local copy's replication date through its own read-only connection. The
+    route runs it off the event loop: a copy that is down takes the 3 s connect timeout."""
+    return partial(
+        source_status, repos.user_settings, mirror_config(get_settings()), PgMirrorReader.open
+    )
 
 
 def get_streaming_state(request: Request) -> StreamingState:

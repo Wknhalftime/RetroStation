@@ -79,6 +79,7 @@ timeout_method = "thread"
 markers = [
     "integration: tests requiring a real PostgreSQL database",
     "slow: tests that take >1s (large fixture sets, network, etc.)",
+    "mirror_parity: opt-in; compares the local MusicBrainz copy with recorded API answers (AUD-R107)",
 ]
 
 [tool.mypy]

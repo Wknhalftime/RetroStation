@@ -4,7 +4,7 @@ from ipaddress import IPv4Address, IPv6Address
 from pathlib import Path
 from typing import Annotated, Literal, Self
 
-from pydantic import field_validator, model_validator
+from pydantic import SecretStr, field_validator, model_validator
 from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
 
 _BACKSLASH_DIGIT = re.compile(r"\\\d")
@@ -76,6 +76,14 @@ class Settings(BaseSettings):
         "http://localhost:5173",
         "http://127.0.0.1:5173",
     ]
+    # The local MusicBrainz copy (AUD-R107). The Huey worker reads lookups by MBID there first
+    # when host, user and password are all set; unset on every install without a copy. The
+    # password lives only here, in .env: it is never logged or shown.
+    mb_mirror_host: str | None = None
+    mb_mirror_port: int = 5433
+    mb_mirror_db: str = "musicbrainz_db"
+    mb_mirror_user: str | None = None
+    mb_mirror_password: SecretStr | None = None
 
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
 

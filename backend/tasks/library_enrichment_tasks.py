@@ -18,6 +18,7 @@ from backend.services.library_enrichment_service import (
     enrich_by_release,
 )
 from backend.services.mb_client import MusicBrainzApiClient
+from backend.services.mb_mirror_first import mirror_first
 from backend.services.repository_factory import RepositoryFactory
 from backend.services.untagged_recording_service import enrich_untagged_pair, untagged_pairs
 from backend.tasks._enqueue_chain import enqueue_or_log
@@ -138,9 +139,11 @@ def library_enrichment_task() -> dict[str, int]:
                 artists=repos.artists,
                 performances=repos.performances,
             )
-            with MusicBrainzApiClient(
-                cache_repo,
-                ttl_days=settings.mb_cache_ttl_days,
+            with mirror_first(
+                MusicBrainzApiClient(
+                    cache_repo,
+                    ttl_days=settings.mb_cache_ttl_days,
+                )
             ) as mb_client:
                 for index, chunk in enumerate(chunks, start=1):
                     try:

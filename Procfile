@@ -3,6 +3,6 @@
 # first needs run exclusion on the enrichment and hash-backfill tasks, a
 # cross-process MusicBrainz rate limit and the guarded writes of AUD-R018.
 api:    uv run python -m backend.run_server
-worker: uv run python -m huey.bin.huey_consumer backend.tasks.huey_app.huey -w 1
+worker: uv run python -m huey.bin.huey_consumer backend.tasks.worker_main.huey -w 1
 cues:   uv run python -m huey.bin.huey_consumer backend.tasks.cue_huey_app.cue_huey -w 1
 web:    cd frontend && npm run dev

@@ -6,8 +6,9 @@ fill's wait may grow with the run's failed calls in a row (10, 20, 40, then 80 s
 that doesn't fit the batch's 110 s handed on to the next batch through Huey's eta, and run 7
 alternates it with D10's fixed 10 s by batch, kept if it is refused less. It reverses AUD-R097's
 lost alternative "a wait that grows (10 s, then 30 s)". Master reserved the number for the
-artist model (master PR #291), so this branch's ARCHITECTURE.md rule 3 reads as master's does,
-line for line, and the request-budget bullet cites the ruling.
+artist model (master PR #291), and the request-budget bullet cites the ruling. The checks that
+rule 3 reads as master's and that R106 is the ledger's last line moved to the next ruling's audit
+test (AUD-R107, tests/audit/test_rulings_mirror_first.py).
 """
 
 from __future__ import annotations
@@ -27,16 +28,6 @@ R106_CHECK = (
     "tests/scripts/test_gate_fill_wait.py (4.2), "
     "tests/scripts/test_gate_fill_wait_pg.py (4.2)."
 )
-
-# Master's rule 3 (master PR #291, 8979d118), as master wraps it.
-RULE_3 = [
-    "3. **Decisions live in `audit/rulings.jsonl`.** A ruling left PROPOSED for more than a "
-    "week is",
-    "   treated as rejected. AUD-R032 to AUD-R099 are reserved for the artist model, which reaches",
-    "   master in one merge and adds rulings in each phase. AUD-R105 and AUD-R106 are the artist",
-    "   model's too (the MusicBrainz client obeying Retry-After, and the cache fill's adaptive",
-    "   waits), so the next ruling on master is AUD-R107.",
-]
 
 
 def _ruling(ruling_id: str) -> dict[str, Any]:
@@ -87,23 +78,9 @@ def test_r106_replaces_r098s_keep_rule_and_its_retry_trial() -> None:
     assert "answers a minute" in supersedes[0]
 
 
-def test_the_last_line_of_the_ledger_is_r106() -> None:
-    lines = LEDGER.read_text(encoding="utf-8").splitlines()
-
-    assert json.loads(lines[-1])["id"] == "AUD-R106"
-
-
 def test_the_rulings_it_amends_still_stand() -> None:
     for ruling_id in ("AUD-R093", "AUD-R094", "AUD-R098", "AUD-R105"):
         assert _ruling(ruling_id)["status"] == "ACTIVE", ruling_id
-
-
-def test_rule_3_reads_as_masters() -> None:
-    lines = ARCHITECTURE.read_text(encoding="utf-8").splitlines()
-    [start] = [n for n, line in enumerate(lines) if line.startswith("3. **Decisions live in")]
-
-    assert lines[start : start + len(RULE_3)] == RULE_3
-    assert not lines[start + len(RULE_3)].startswith("   ")  # nothing more in the item
 
 
 def test_the_request_budget_bullet_cites_r106() -> None:

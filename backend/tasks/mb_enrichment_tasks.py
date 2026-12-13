@@ -36,6 +36,7 @@ from backend.services.mb_client import (
     MusicBrainzClientProtocol,
     Progress,
 )
+from backend.services.mb_mirror_first import mirror_first
 from backend.services.mb_types import MbArtist, MbRecording
 from backend.services.normalization import normalize_artist
 from backend.services.repository_factory import RepositoryFactory
@@ -448,7 +449,9 @@ def _run_artist_phase(
     with connect_sync(settings.database_url) as conn:
         repos = RepositoryFactory(conn)
         cache_repo = PgMusicBrainzCacheRepository(conn)
-        with MusicBrainzApiClient(cache_repo, ttl_days=settings.mb_cache_ttl_days) as mb_client:
+        with mirror_first(
+            MusicBrainzApiClient(cache_repo, ttl_days=settings.mb_cache_ttl_days)
+        ) as mb_client:
             live_start = mb_client.live_fetches
             hits_start = mb_client.cache_hits
             rows_queued = len(pending_artists)
@@ -643,7 +646,9 @@ def _run_recordings_phase(
     with connect_sync(settings.database_url) as conn:
         repos = RepositoryFactory(conn)
         cache_repo = PgMusicBrainzCacheRepository(conn)
-        with MusicBrainzApiClient(cache_repo, ttl_days=settings.mb_cache_ttl_days) as mb_client:
+        with mirror_first(
+            MusicBrainzApiClient(cache_repo, ttl_days=settings.mb_cache_ttl_days)
+        ) as mb_client:
             live_start = mb_client.live_fetches
             hits_start = mb_client.cache_hits
 

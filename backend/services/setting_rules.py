@@ -13,9 +13,16 @@ from collections.abc import Callable
 from backend.config import get_settings
 from backend.domain.enums import LinkerMode
 from backend.domain.linking import ARTIST_LINKER_SETTING
-from backend.domain.system import InvalidSettingError, ManagedSettingError, UserSetting
+from backend.domain.system import (
+    MUSICBRAINZ_SOURCE_SETTING,
+    InvalidSettingError,
+    ManagedSettingError,
+    MusicBrainzSource,
+    UserSetting,
+)
 from backend.repositories.user_settings import UserSettingRepository
 from backend.services import link_gate
+from backend.services.mb_mirror import missing_mirror_keys
 from backend.services.streaming.errors import InvalidStreamSettingError
 from backend.services.streaming.max_sessions import MAX_SESSIONS_KEY, parse_max_sessions
 
@@ -52,9 +59,27 @@ def _check_artist_linker(value: str) -> None:
         )
 
 
+def _check_musicbrainz_source(value: str) -> None:
+    """AUD-R107: ``local_db`` or ``api``; ``local_db`` only on an install with a local copy. The
+    refusal names the missing ``MB_MIRROR_*`` keys, never their values."""
+    if value not in {source.value for source in MusicBrainzSource}:
+        raise InvalidSettingError(
+            f"{MUSICBRAINZ_SOURCE_SETTING} must be 'local_db' or 'api', got {value!r}"
+        )
+    if value != MusicBrainzSource.LOCAL_DB.value:
+        return
+    missing = missing_mirror_keys(get_settings())
+    if missing:
+        raise InvalidSettingError(
+            f"{MUSICBRAINZ_SOURCE_SETTING} can be 'local_db' only where a local MusicBrainz"
+            f" copy is set up: set {', '.join(missing)} in .env"
+        )
+
+
 _VALIDATORS: dict[str, _Validator] = {
     MAX_SESSIONS_KEY: _check_max_sessions,
     ARTIST_LINKER_SETTING: _check_artist_linker,
+    MUSICBRAINZ_SOURCE_SETTING: _check_musicbrainz_source,
 }
 
 
