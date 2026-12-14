@@ -33,6 +33,7 @@ from backend.services.artist_credit_backfill_service import (
     fill_batch,
 )
 from backend.services.mb_client import MusicBrainzApiClient
+from backend.services.mb_mirror_first import mirror_first
 from backend.services.normalization import normalize_artist
 from backend.services.repository_factory import RepositoryFactory
 from backend.services.shared_name_service import record_different_acts
@@ -136,7 +137,9 @@ def _run_backfill(
     from backend.tasks.artist_identity_tasks import sweep_artist_identities
 
     repos = RepositoryFactory(conn)
-    with MusicBrainzApiClient(PgMusicBrainzCacheRepository(conn), ttl_days=ttl_days) as client:
+    with mirror_first(
+        MusicBrainzApiClient(PgMusicBrainzCacheRepository(conn), ttl_days=ttl_days)
+    ) as client:
         ports = BackfillPorts(repos.artist_credit_files, repos.mb_cache_listing, client)
         _fill_columns(conn, ports, tally, report_progress)
     logger.info("artist_credits_filled", **asdict(tally))

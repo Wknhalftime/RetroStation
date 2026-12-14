@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { FolderCog, ListChecks, ScrollText, Radio } from "lucide-react";
+import { Database, FolderCog, ListChecks, ScrollText, Radio } from "lucide-react";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Spinner } from "@/components/ui/Spinner";
 import { EmptyState } from "@/components/ui/EmptyState";
@@ -54,6 +54,18 @@ export function Settings() {
             <div>
               <p className="text-sm font-medium text-gray-900">Streaming</p>
               <p className="text-xs text-gray-400">Listener limit and the sign-off clip</p>
+            </div>
+          </Link>
+          <Link
+            to="/settings/musicbrainz"
+            className="flex items-center gap-3 px-4 py-3 hover:bg-gray-50 transition-colors border-b border-gray-100"
+          >
+            <Database className="h-5 w-5 shrink-0 text-indigo-500" />
+            <div>
+              <p className="text-sm font-medium text-gray-900">MusicBrainz source</p>
+              <p className="text-xs text-gray-400">
+                Local MusicBrainz DB or the MusicBrainz API for lookups
+              </p>
             </div>
           </Link>
           <Link

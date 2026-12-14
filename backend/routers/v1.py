@@ -7,6 +7,7 @@ from backend.routers import (
     library,
     link_check,
     matching,
+    musicbrainz_source,
     playlists,
     settings,
     station_liners,
@@ -28,3 +29,4 @@ router.include_router(tasks.router, prefix="/tasks", tags=["tasks"])
 router.include_router(system_logs.router, prefix="/system-logs", tags=["system-logs"])
 router.include_router(streaming_settings.router, prefix="/streaming", tags=["streaming-settings"])
 router.include_router(link_check.router, prefix="/link-check", tags=["link-check"])
+router.include_router(musicbrainz_source.router, prefix="/musicbrainz", tags=["musicbrainz-source"])

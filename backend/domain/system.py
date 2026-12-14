@@ -5,6 +5,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from datetime import UTC, datetime
+from enum import StrEnum
 from typing import Any
 from uuid import UUID, uuid4
 
@@ -37,6 +38,40 @@ class MusicBrainzHoldError(SystemDomainError):
         return (
             f"MusicBrainz asked us to wait until {self.until.astimezone(UTC):%Y-%m-%d %H:%M:%S} UTC"
         )
+
+
+class MusicBrainzMirrorError(SystemDomainError):
+    """The local MusicBrainz copy could not answer (AUD-R107): lookups use the API instead."""
+
+
+class MirrorUnavailableError(MusicBrainzMirrorError):
+    """The local copy could not be reached: refused, timed out, or the connection was lost.
+    Normal for a few minutes after a reboot, while its database starts."""
+
+
+class MirrorSchemaError(MusicBrainzMirrorError):
+    """The local copy answered with an error other than a lost connection: most likely a table
+    or column renamed by a MusicBrainz schema upgrade."""
+
+
+MUSICBRAINZ_SOURCE_SETTING = "musicbrainz_source"
+"""The user setting the Settings page's "MusicBrainz source" choice is stored under (AUD-R107)."""
+
+
+class MusicBrainzSource(StrEnum):
+    """Where lookups by MBID go first: Lance's "Local MusicBrainz DB" or "MusicBrainz API"."""
+
+    LOCAL_DB = "local_db"
+    API = "api"
+
+
+def effective_musicbrainz_source(stored: str | None, *, configured: bool) -> MusicBrainzSource:
+    """The source in use (AUD-R107): the API on an install with no local copy, whatever is
+    stored; the API where the page says so; otherwise the local copy, so an install that has
+    one and no stored choice uses it."""
+    if not configured or stored == MusicBrainzSource.API.value:
+        return MusicBrainzSource.API
+    return MusicBrainzSource.LOCAL_DB
 
 
 @dataclass(frozen=True)

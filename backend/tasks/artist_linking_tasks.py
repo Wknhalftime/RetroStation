@@ -30,6 +30,7 @@ from backend.domain.enums import ArtistLinkOutcome, LogCategory, TaskType
 from backend.repositories.artist_linking import ArtistLinkingRepository
 from backend.services.artist_linking_service import link_artist
 from backend.services.mb_client import MusicBrainzApiClient, MusicBrainzClientProtocol
+from backend.services.mb_mirror_first import mirror_first
 from backend.services.repository_factory import RepositoryFactory
 from backend.tasks._task_run import TaskLifecycleMessages, TaskRunConfig, task_run
 from backend.tasks.huey_app import huey
@@ -94,7 +95,9 @@ def link_local_artists_task() -> dict[str, int]:
             handle.log_started(details={"artists": total})
             cache_repo = PgMusicBrainzCacheRepository(conn)
             streak = 0
-            with MusicBrainzApiClient(cache_repo, ttl_days=settings.mb_cache_ttl_days) as mb_client:
+            with mirror_first(
+                MusicBrainzApiClient(cache_repo, ttl_days=settings.mb_cache_ttl_days)
+            ) as mb_client:
                 for artist in due:
                     outcome = _link_one(artist, repo, mb_client, conn)
                     tally[outcome] += 1

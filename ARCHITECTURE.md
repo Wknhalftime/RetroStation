@@ -29,7 +29,7 @@ Liquidsoap. Python 3.13 + FastAPI + PostgreSQL (pgvector), React + Vite frontend
 | process | runs | job |
 |---|---|---|
 | `api` | `backend.run_server` | FastAPI with an async psycopg pool; `/ws` progress; launches Liquidsoap (`backend/playout`) |
-| `worker` | Huey consumer `backend.tasks.huey_app.huey -w 1` | library scan, watcher, enrichment, ingest, matching |
+| `worker` | Huey consumer `backend.tasks.worker_main.huey -w 1` | library scan, watcher, enrichment, ingest, matching |
 | `cues` | Huey consumer `backend.tasks.cue_huey_app.cue_huey -w 1` | stream cue analysis, on its own queue so it never waits behind a scan |
 | `web` | `npm run dev` in `frontend/` | UI |
 
@@ -1257,6 +1257,9 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   the 4.2 driver refuses a live run, matching defers, the panel answers 503. Artist lookups and
   library enrichment's recording search are batched 100 per request; the recordings phase's
   `lookup_recording` stays one call per recording because only it carries work relations.
+  Lookups by MBID may read the local MusicBrainz copy first (AUD-R107): mirror reads are not
+  paced; every API request still is. The API process reads only the copy's replication date,
+  for the settings page; it never looks anything up there.
 - **The MusicBrainz cache is logged** (C42; AUD-R042, AUD-R090). 0057 made `mb_cache` LOGGED
   again (0020 had made it UNLOGGED, and a crash emptied the dev cache on 2026-11-06 and again on
   2026-11-11), because from phase 4.2 on matching reads only the cache. Reads filter on
@@ -1470,9 +1473,10 @@ baseline with `uv run poe events-baseline` and says why.
    aspiration.
 3. **Decisions live in `audit/rulings.jsonl`.** A ruling left PROPOSED for more than a week is
    treated as rejected. AUD-R032 to AUD-R099 are reserved for the artist model, which reaches
-   master in one merge and adds rulings in each phase. AUD-R105 and AUD-R106 are the artist
-   model's too (the MusicBrainz client obeying Retry-After, and the cache fill's adaptive
-   waits), so the next ruling on master is AUD-R107.
+   master in one merge and adds rulings in each phase. AUD-R105, AUD-R106 and AUD-R107 are the
+   artist model's too (the MusicBrainz client obeying Retry-After, the cache fill's adaptive
+   waits, and lookups that read the local MusicBrainz copy first), so the next ruling on master
+   is AUD-R108.
 
 ## Retired (C70, AUD-R045)
 
