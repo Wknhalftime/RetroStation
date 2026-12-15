@@ -1259,12 +1259,17 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   `lookup_recording` stays one call per recording because only it carries work relations.
   Lookups by MBID may read the local MusicBrainz copy first (AUD-R107): mirror reads are not
   paced; every API request still is. The API process reads only the copy's replication date,
-  for the settings page; it never looks anything up there.
+  for the settings page; it never looks anything up there. The cache fill's name searches may
+  read the local search service first (AUD-R108): local search requests are not paced and never
+  hold or wait on the clock; every musicbrainz.org request still is.
 - **The MusicBrainz cache is logged** (C42; AUD-R042, AUD-R090). 0057 made `mb_cache` LOGGED
   again (0020 had made it UNLOGGED, and a crash emptied the dev cache on 2026-11-06 and again on
   2026-11-11), because from phase 4.2 on matching reads only the cache. Reads filter on
   `expires_at > now()`, live clients keep rows 3,650 days (`mb_cache_ttl_days`), and the
-  repository never commits: a caller commits the rows it wants to survive a restart.
+  repository never commits: a caller commits the rows it wants to survive a restart. Each row
+  names who answered it in `source` (0060, AUD-R108): "musicbrainz.org", or "local" for the
+  cache fill's two name searches answered by the local search service, whose empty answers keep
+  7 days only.
 - **The cache fill's client methods each have their own key prefix** (phase 4.1; AUD-R090):
   `search_recordings_by_name_title` (`recording-name-title:{words}:{title}`; every name word
   required, the title as a phrase; it keeps the hit count and each hit's score and whole credit
@@ -1473,10 +1478,10 @@ baseline with `uv run poe events-baseline` and says why.
    aspiration.
 3. **Decisions live in `audit/rulings.jsonl`.** A ruling left PROPOSED for more than a week is
    treated as rejected. AUD-R032 to AUD-R099 are reserved for the artist model, which reaches
-   master in one merge and adds rulings in each phase. AUD-R105, AUD-R106 and AUD-R107 are the
-   artist model's too (the MusicBrainz client obeying Retry-After, the cache fill's adaptive
-   waits, and lookups that read the local MusicBrainz copy first), so the next ruling on master
-   is AUD-R108.
+   master in one merge and adds rulings in each phase. AUD-R105 to AUD-R108 are the artist
+   model's too (the MusicBrainz client obeying Retry-After, the cache fill's adaptive waits,
+   lookups that read the local MusicBrainz copy first, and the cache fill's name searches that
+   read the local search service first), so the next ruling on master is AUD-R109.
 
 ## Retired (C70, AUD-R045)
 

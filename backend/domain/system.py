@@ -74,6 +74,33 @@ def effective_musicbrainz_source(stored: str | None, *, configured: bool) -> Mus
     return MusicBrainzSource.LOCAL_DB
 
 
+MUSICBRAINZ_SEARCH_SOURCE_SETTING = "musicbrainz_search_source"
+"""The user setting that sends the cache fill's two name searches to the local MusicBrainz search
+service (AUD-R108): ``local_db`` or ``api``. Separate from ``musicbrainz_source`` (lookups by
+MBID), and the API when no row is stored."""
+
+
+class LocalSearchUnavailableError(SystemDomainError):
+    """The local MusicBrainz search service did not answer a search: refused, timed out, dropped,
+    or a 429 or 5xx (AUD-R108). The cache fill stops on it and never asks the website instead.
+
+    Not a ``MusicBrainzMirrorError``: the mirror's callers catch that one and fall back to the
+    API, which the fill must never do. One message string, naming the service's base URL."""
+
+
+def effective_search_source(stored: str | None, *, configured: bool) -> MusicBrainzSource:
+    """Where the cache fill's name searches go (AUD-R108): the local search service only where one
+    is configured and ``local_db`` is stored; otherwise, no row included, the API."""
+    if configured and stored == MusicBrainzSource.LOCAL_DB.value:
+        return MusicBrainzSource.LOCAL_DB
+    return MusicBrainzSource.API
+
+
+MUSICBRAINZ_ORG_SOURCE = "musicbrainz.org"
+"""A cache row's ``source`` when musicbrainz.org answered it (AUD-R108): every row written before
+the column, and every writer that names none."""
+
+
 @dataclass(frozen=True)
 class MusicBrainzCache:
     id: UUID
@@ -83,6 +110,8 @@ class MusicBrainzCache:
     response_data: dict[str, Any]
     cached_at: datetime
     expires_at: datetime
+    # The service that answered (AUD-R108): its endpoint's name, "musicbrainz.org" or "local".
+    source: str = MUSICBRAINZ_ORG_SOURCE
 
 
 @dataclass

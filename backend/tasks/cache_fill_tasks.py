@@ -37,6 +37,8 @@ from backend.db.repositories.task_progress import PgTaskProgressRepository
 from backend.db.sync_conn import commit_or_unavailable, connect_sync
 from backend.domain.cache_fill import FillRun
 from backend.domain.enums import LogCategory, TaskType
+from backend.domain.system import MusicBrainzSource
+from backend.repositories.user_settings import UserSettingRepository
 from backend.services import mb_clock
 from backend.services.cache_fill_constants import FILL_BATCH_PRIORITY, FILL_LIMITS
 from backend.services.cache_fill_service import (
@@ -49,6 +51,12 @@ from backend.services.cache_fill_service import (
     work_link_writer,
 )
 from backend.services.mb_client import MusicBrainzApiClient
+from backend.services.mb_endpoint import MbEndpoint
+from backend.services.mb_local_search import (
+    LocalSearchClient,
+    local_search_endpoint,
+    search_source,
+)
 from backend.services.repository_factory import RepositoryFactory
 from backend.tasks._enqueue_chain import enqueue_or_log
 from backend.tasks._task_run import TaskLifecycleMessages, TaskRunConfig, TaskRunHandle, task_run
@@ -174,6 +182,31 @@ def mb_cache_fill_batch_task(run: str) -> dict[str, int]:
     return {"calls": sum(calls.values()), "rechecks": len(outcome.rechecks)}
 
 
+def _search_endpoint(user_settings: UserSettingRepository) -> MbEndpoint | None:
+    """Where this batch's two name searches go (AUD-R108): the local search service when this
+    machine has one (``MB_LOCAL_SEARCH_URL``) and the copy chose it, else None, the website.
+    Read per batch, on the batch's own connection, and logged."""
+    endpoint = local_search_endpoint(get_settings())
+    source = search_source(user_settings, endpoint)
+    if endpoint is None or source is not MusicBrainzSource.LOCAL_DB:
+        logger.info("mb_cache_fill_search_source", source=source.value)
+        return None
+    logger.info("mb_cache_fill_search_source", source=source.value, url=endpoint.base_url)
+    return endpoint
+
+
+def _clients(
+    cache: PgMusicBrainzCacheRepository, ttl_days: int, local: MbEndpoint | None
+) -> MusicBrainzApiClient | LocalSearchClient:
+    """The batch's client: today's, on musicbrainz.org; with *local*, a second one of the same
+    class beside it, and the two searches routed there (``LocalSearchClient``). Leaving the block
+    closes each client built."""
+    client = MusicBrainzApiClient(cache, ttl_days=ttl_days)
+    if local is None:
+        return client
+    return LocalSearchClient(client, MusicBrainzApiClient(cache, ttl_days=ttl_days, endpoint=local))
+
+
 def _batch(database_url: str, ttl_days: int, state: FillRun, shown: _Shown) -> BatchOutcome:
     """Plan the run's calls and make this batch's, on one transactional connection."""
     limits = FILL_LIMITS
@@ -187,7 +220,8 @@ def _batch(database_url: str, ttl_days: int, state: FillRun, shown: _Shown) -> B
             name_max_len=get_settings().broadcast_name_max_len,
         )
         plan = plan_run(sources, state, limits)
-        with MusicBrainzApiClient(PgMusicBrainzCacheRepository(conn), ttl_days=ttl_days) as client:
+        local = _search_endpoint(repos.user_settings)
+        with _clients(PgMusicBrainzCacheRepository(conn), ttl_days, local) as client:
             # D10: one request a call (the driver's --alternate-retry puts in 3 for every other
             # batch, 4.1 D23); the client's own 3 tries stay for every other caller.
             # D21 (AUD-R097): its turns on the machine-wide clock at the fill's pace, back at
