@@ -265,7 +265,9 @@ def catalog_artist(client: TestClient, name: str) -> dict[str, Any]:
 
 def ingest(conn: Conn, station: UUID, rows: list[tuple[str, str, str]], label: str) -> UUID:
     """One log for *station* through the ingestion task: (artist, title, "YYYY-MM-DD HH:MM:SS")
-    rows. Returns the playlist id. Its hand-off to matching lands in the in-memory queue."""
+    rows. Returns the playlist id. Its hand-off to matching lands in the in-memory queue. *conn*
+    is left outside a transaction: the test databases close a connection idle in one for 30 s,
+    and a caller may run slow tools (S10's six) before it uses *conn* again."""
     from backend.tasks.ingestion_tasks import ingestion_task
 
     conn.commit()
@@ -275,6 +277,7 @@ def ingest(conn: Conn, station: UUID, rows: list[tuple[str, str, str]], label: s
         "SELECT id FROM playlists WHERE station_id = %s ORDER BY ingested_at DESC LIMIT 1",
         (station,),
     ).fetchone()
+    conn.commit()
     assert row is not None
     return UUID(str(row["id"]))
 
