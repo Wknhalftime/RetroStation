@@ -339,7 +339,7 @@ baseline with `uv run poe events-baseline` and says why.
    aspiration.
 3. **Decisions live in `audit/rulings.jsonl`.** A ruling left PROPOSED for more than a week is
    treated as rejected. AUD-R032 to AUD-R099 are reserved for the artist model, which reaches
-   master in one merge and adds rulings in each phase. AUD-R105, AUD-R106 and AUD-R107 are the
-   artist model's too (the MusicBrainz client obeying Retry-After, the cache fill's adaptive
-   waits, and lookups that read the local MusicBrainz copy first), so the next ruling on master
-   is AUD-R108.
+   master in one merge and adds rulings in each phase. AUD-R105 to AUD-R108 are the artist
+   model's too (the MusicBrainz client obeying Retry-After, the cache fill's adaptive waits,
+   lookups that read the local MusicBrainz copy first, and the cache fill's name searches that
+   read the local search service first), so the next ruling on master is AUD-R109.
