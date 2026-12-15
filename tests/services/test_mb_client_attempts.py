@@ -146,11 +146,13 @@ def test_fetchs_own_decorator_keeps_three_tries() -> None:
 
 
 def test_only_the_fill_takes_a_one_attempt_view() -> None:
-    """D10: no other caller (the artist stage, song matching, enrichment) takes a view."""
+    """D10: no other caller (the artist stage, song matching, enrichment) takes a view. The
+    local search router (AUD-R108), which only the fill builds, makes the fill's view of the two
+    clients it routes to."""
     callers = sorted(
         path.relative_to(BACKEND).as_posix()
         for path in BACKEND.rglob("*.py")
         if ".with_attempts(" in path.read_text(encoding="utf-8")
     )
 
-    assert callers == ["tasks/cache_fill_tasks.py"]
+    assert callers == ["services/mb_local_search.py", "tasks/cache_fill_tasks.py"]
