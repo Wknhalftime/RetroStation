@@ -62,6 +62,10 @@ def test_the_machine_wide_clock_stays_at_11_s() -> None:
 
 def test_only_the_fill_names_a_pace() -> None:
     """No caller but the fill's task names a cadence, and only the client takes a paced turn
-    (``paced`` is defined in the clock and used in the client alone)."""
-    assert _callers("cadence_s=") == ["tasks/cache_fill_tasks.py"]
+    (``paced`` is defined in the clock and used in the client alone). The local search router
+    (AUD-R108), which only the fill builds, passes the fill's cadence on to its website view."""
+    assert _callers("cadence_s=") == [
+        "services/mb_local_search.py",
+        "tasks/cache_fill_tasks.py",
+    ]
     assert _callers("paced(") == ["services/mb_client.py", "services/mb_clock.py"]

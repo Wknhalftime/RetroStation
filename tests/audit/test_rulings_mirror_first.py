@@ -4,9 +4,9 @@ AUD-R102, AUD-R105 and AUD-R106).
 AUD-R107 records Lance's 2026-12-13 words (session local_3d44b561): the API client stays, and his
 local copy of the MusicBrainz database answers lookups by MBID first, chosen on the Settings page as
 "Local MusicBrainz DB" or "MusicBrainz API". He confirmed the October plan's D1, D2, D4 and D6
-("Yes, all four"). Master reserved the number for the artist model (master PR #292, 3bfdc4bf), so
-this branch's ARCHITECTURE.md rule 3 reads as master's does, line for line, and the last ledger
-line is R107 (these two checks moved here from R106's audit test). ARCHITECTURE.md names the
+("Yes, all four"). Master reserved the number for the artist model (master PR #292, 3bfdc4bf).
+The checks that rule 3 reads as master's and that the last ledger line is the newest ruling
+moved on to R108's audit test (test_rulings_local_search.py). ARCHITECTURE.md names the
 worker's new entry module, says mirror reads are not paced, and says what the API process reads.
 """
 
@@ -33,19 +33,6 @@ R107_CHECK = (
     "tests/audit/test_rulings_mirror_first.py (4.1), "
     "tests/services/test_mb_mirror_parity.py (4.1)."
 )
-
-# Master's rule 3 (master PR #292, 3bfdc4bf), as master wraps it.
-RULE_3 = [
-    "3. **Decisions live in `audit/rulings.jsonl`.** A ruling left PROPOSED for more than a "
-    "week is",
-    "   treated as rejected. AUD-R032 to AUD-R099 are reserved for the artist model, which reaches",
-    "   master in one merge and adds rulings in each phase. AUD-R105, AUD-R106 and AUD-R107 are "
-    "the",
-    "   artist model's too (the MusicBrainz client obeying Retry-After, the cache fill's adaptive",
-    "   waits, and lookups that read the local MusicBrainz copy first), so the next ruling on "
-    "master",
-    "   is AUD-R108.",
-]
 
 API_PROCESS = (
     "The API process reads only the copy's replication date, for the settings page; it never "
@@ -120,23 +107,9 @@ def test_r107s_check_parses() -> None:
     assert ("tests/services/test_mb_mirror_parity.py", "4.1") in check.files
 
 
-def test_the_last_line_of_the_ledger_is_r107() -> None:
-    lines = LEDGER.read_text(encoding="utf-8").splitlines()
-
-    assert json.loads(lines[-1])["id"] == "AUD-R107"
-
-
 def test_the_rulings_it_builds_on_still_stand() -> None:
     for ruling_id in ("AUD-R017", "AUD-R102", "AUD-R105", "AUD-R106"):
         assert _ruling(ruling_id)["status"] == "ACTIVE", ruling_id
-
-
-def test_rule_3_reads_as_masters() -> None:
-    lines = ARCHITECTURE.read_text(encoding="utf-8").splitlines()
-    [start] = [n for n, line in enumerate(lines) if line.startswith("3. **Decisions live in")]
-
-    assert lines[start : start + len(RULE_3)] == RULE_3
-    assert not lines[start + len(RULE_3)].startswith("   ")  # nothing more in the item
 
 
 def test_the_process_table_runs_the_worker_from_its_entry_module() -> None:

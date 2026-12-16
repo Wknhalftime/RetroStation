@@ -16,6 +16,7 @@ from backend.domain.catalog import MusicBrainzId
 from backend.domain.system import MusicBrainzCache, MusicBrainzHoldError
 from backend.repositories.musicbrainz_cache import MusicBrainzCacheRepository
 from backend.services import mb_clock
+from backend.services.mb_endpoint import MUSICBRAINZ_ORG, MbEndpoint
 from backend.services.mb_retry_after import (
     LOGGED_RETRY_AFTER,
     RetryAfterHeard,
@@ -43,7 +44,8 @@ type Progress = Callable[[int, int, str], None]
 type WaitTurn = Callable[[], None]
 
 # --- Module-level constants ---
-_MUSICBRAINZ_API = "https://musicbrainz.org/ws/2"
+# The website's base URL; a client's requests go to its endpoint's (AUD-R108).
+_MUSICBRAINZ_API = MUSICBRAINZ_ORG.base_url
 # MusicBrainz's "name/version ( contact )" form: the project's public repo, no email (4.1 D24).
 _USER_AGENT = "RetroStation/0.1.0 ( https://github.com/Wknhalftime/RetroStation )"
 _CACHE_TTL_DAYS = 30
@@ -63,6 +65,10 @@ _LUCENE_SPECIALS = r'+-&|!(){}[]^"~*?:\/'
 def _lucene_escape(value: str) -> str:
     """Escape Lucene special characters so a user string is a literal term."""
     return "".join(("\\" + ch) if ch in _LUCENE_SPECIALS else ch for ch in value)
+
+
+def _no_turn() -> None:
+    """An unpaced endpoint's turn (AUD-R108): none, so the website's hold never stops it."""
 
 
 def _turn_at_pace(turn: WaitTurn, seconds: float) -> WaitTurn:
@@ -311,6 +317,12 @@ class MusicBrainzApiClient:
     out, or past ``mb_clock.HOLD_LIMIT_S`` stops with ``MusicBrainzHoldError``. Each value
     heard goes to the client's observer (``LOGGED_RETRY_AFTER`` unless given another).
 
+    Where requests go is the client's ``endpoint`` (AUD-R108): musicbrainz.org unless given
+    another. Pacing and Retry-After belong to the website: a client on an unpaced endpoint (the
+    local search service, ``mb_endpoint.local_endpoint``) takes no turn on the clock, at any
+    cadence, and never reads, sets or reports a hold. Every row a client writes records its
+    endpoint's name as its ``source``.
+
     If a future change swaps either backing resource for a driver that enforces
     a creator-thread check or relies on thread-local state (stdlib ``sqlite3``
     with ``check_same_thread=True``, some ODBC drivers, etc.), the call sites
@@ -328,18 +340,24 @@ class MusicBrainzApiClient:
         wait_turn: WaitTurn | None = None,
         *,
         observer: RetryAfterObserver | None = None,
+        endpoint: MbEndpoint = MUSICBRAINZ_ORG,
     ) -> None:
         self._cache = cache_repo
         self._ttl_days = ttl_days
-        # ``wait_turn`` is a test seam; production paces on the machine-wide clock.
-        self._wait_turn = wait_turn if wait_turn is not None else mb_clock.wait_turn
+        self._endpoint = endpoint
+        # ``wait_turn`` is a test seam; production paces on the machine-wide clock, and an
+        # unpaced endpoint takes no turn (AUD-R108).
+        if wait_turn is not None:
+            self._wait_turn = wait_turn
+        else:
+            self._wait_turn = mb_clock.wait_turn if endpoint.paced else _no_turn
         # Told of each Retry-After heard (AUD-R105); a view shares its client's.
         self._observer = observer if observer is not None else LOGGED_RETRY_AFTER
         # ``transport`` is a test seam (httpx.MockTransport); production leaves
         # it None so the client's own settings, redirects included, apply.
         self._http = httpx.Client(
             headers={"User-Agent": _USER_AGENT, "Accept": "application/json"},
-            timeout=30.0,
+            timeout=endpoint.timeout_s,
             transport=transport,
             # A merged MBID answers 301 to the surviving entity; follow it so
             # the lookup returns that entity instead of failing every run.
@@ -357,6 +375,11 @@ class MusicBrainzApiClient:
     def __enter__(self) -> MusicBrainzApiClient:
         return self
 
+    @property
+    def endpoint(self) -> MbEndpoint:
+        """Where this client's requests go, and the rules of that place (AUD-R108)."""
+        return self._endpoint
+
     def with_attempts(
         self, attempts: int, *, cadence_s: float | None = None
     ) -> MusicBrainzApiClient:
@@ -369,13 +392,14 @@ class MusicBrainzApiClient:
         Given *cadence_s*, the view takes its turns on the clock at that pace instead of the
         clock's 1.1 s (the cache fill's ``pace_seconds``, AUD-R097; back at 1.1 s since 4.1 D23);
         this client and every other caller keep 1.1 s. One view carries both: ``_fetch`` is bound
-        to the view, so views don't chain.
+        to the view, so views don't chain. The cadence applies to a paced endpoint only: a view on
+        an unpaced one takes no turn at any cadence (AUD-R108).
         """
         view = copy.copy(self)
         decorated: Any = type(self)._fetch  # tenacity's wrapper; retry_with copies its policy
         fetch = decorated.retry_with(stop=stop_after_attempt(attempts))
         view._fetch = functools.partial(fetch, view)  # type: ignore[method-assign]
-        if cadence_s is not None:
+        if cadence_s is not None and self._endpoint.paced:
             view._wait_turn = _turn_at_pace(self._wait_turn, cadence_s)
         view.cache_hits = 0
         view.live_fetches = 0
@@ -392,17 +416,20 @@ class MusicBrainzApiClient:
         entity_type: str,
         entity_mbid: str,
         response_data: dict[str, Any],
+        ttl_days: int | None = None,
     ) -> None:
         """Build a MusicBrainzCache row, persist it, and emit a DEBUG log.
 
         Factored out so every cache-write site emits the same observable
         event (`mb_cache_set`) without copy-pasting the construction block.
+        *ttl_days*, when given, replaces the client's TTL for this row.
         """
         entry = self._cache_entry(
             cache_key=cache_key,
             entity_type=entity_type,
             entity_mbid=entity_mbid,
             response_data=response_data,
+            ttl_days=ttl_days,
         )
         self._cache.set(entry)
         logger.debug(
@@ -419,7 +446,10 @@ class MusicBrainzApiClient:
         entity_type: str,
         entity_mbid: str,
         response_data: dict[str, Any],
+        ttl_days: int | None = None,
     ) -> MusicBrainzCache:
+        """A row this client answered: kept *ttl_days* (the client's TTL when None), its
+        ``source`` the endpoint's name (AUD-R108)."""
         now = datetime.now(tz=UTC)
         return MusicBrainzCache(
             id=uuid4(),
@@ -428,8 +458,14 @@ class MusicBrainzApiClient:
             entity_mbid=entity_mbid,
             response_data=response_data,
             cached_at=now,
-            expires_at=now + timedelta(days=self._ttl_days),
+            expires_at=now + timedelta(days=self._ttl_days if ttl_days is None else ttl_days),
+            source=self._endpoint.name,
         )
+
+    def _search_ttl_days(self, hits: Sequence[object]) -> int | None:
+        """The TTL of a routed search's answer (AUD-R108): the endpoint's for an empty one where
+        it keeps empties apart (the local index lags the database), else the client's."""
+        return self._endpoint.empty_ttl_days if not hits else None
 
     @retry(
         retry=retry_if_exception(_is_transient_mb_error),
@@ -443,7 +479,8 @@ class MusicBrainzApiClient:
         Decorated with tenacity retry: up to 3 attempts with exponential backoff
         (2–30s) on transient errors (429, 5xx).  Non-transient errors (e.g. 404)
         are re-raised immediately without retrying. Every answer's Retry-After is
-        obeyed through the clock's hold (AUD-R105), which each try's turn waits out.
+        obeyed through the clock's hold (AUD-R105), which each try's turn waits out. An unpaced
+        endpoint's answer (AUD-R108) is never heard that way: the hold is the website's.
 
         Raises:
             MusicBrainzHoldError: the hold is longer than a turn waits out, met at the
@@ -456,7 +493,7 @@ class MusicBrainzApiClient:
         self._wait_turn()
         self.requests_sent += 1
         response = self._http.get(url, params=params)
-        in_force = self._heed_retry_after(response)
+        in_force = self._heed_retry_after(response) if self._endpoint.paced else None
         if (
             in_force is not None
             and in_force.too_long
@@ -500,7 +537,7 @@ class MusicBrainzApiClient:
 
         self.live_fetches += 1
         response = self._fetch(
-            f"{_MUSICBRAINZ_API}/artist/",
+            f"{self._endpoint.base_url}/artist/",
             {"query": name, "fmt": "json", "limit": "10"},
         )
         response_payload: dict[str, object] = response.json()
@@ -532,7 +569,7 @@ class MusicBrainzApiClient:
 
         self.live_fetches += 1
         response = self._fetch(
-            f"{_MUSICBRAINZ_API}/recording/",
+            f"{self._endpoint.base_url}/recording/",
             {
                 "query": (
                     f'arid:{_lucene_escape(artist_mbid)} AND recording:"{_lucene_escape(title)}"'
@@ -542,15 +579,16 @@ class MusicBrainzApiClient:
             },
         )
         response_payload: dict[str, object] = response.json()
+        recordings = cast(list[MbRecording], response_payload.get("recordings", []))
 
         self._cache_write(
             cache_key=cache_key,
             entity_type="recording-search",
             entity_mbid="",
             response_data=dict(response_payload),
+            ttl_days=self._search_ttl_days(recordings),
         )
 
-        recordings = cast(list[MbRecording], response_payload.get("recordings", []))
         logger.info(
             "mb_api_search_recording",
             artist_mbid=artist_mbid,
@@ -579,7 +617,7 @@ class MusicBrainzApiClient:
 
         self.live_fetches += 1
         response = self._fetch(
-            f"{_MUSICBRAINZ_API}/recording/",
+            f"{self._endpoint.base_url}/recording/",
             {
                 "query": _name_title_query(name_words, title),
                 "fmt": "json",
@@ -598,6 +636,7 @@ class MusicBrainzApiClient:
             entity_type="recording-name-title",
             entity_mbid="",
             response_data=dict(result),
+            ttl_days=self._search_ttl_days(hits),
         )
         logger.info(
             "mb_api_search_name_title",
@@ -706,7 +745,7 @@ class MusicBrainzApiClient:
             batch = misses[start : start + _SEARCH_BATCH_SIZE]
             self.live_fetches += 1
             response = self._fetch(
-                f"{_MUSICBRAINZ_API}/{entity.path}/",
+                f"{self._endpoint.base_url}/{entity.path}/",
                 {
                     "query": f"{entity.id_field}:(" + " OR ".join(batch) + ")",
                     "fmt": "json",
@@ -770,7 +809,7 @@ class MusicBrainzApiClient:
         self.live_fetches += 1
         try:
             response = self._fetch(
-                f"{_MUSICBRAINZ_API}/release/{mbid}",
+                f"{self._endpoint.base_url}/release/{mbid}",
                 {
                     "fmt": "json",
                     "inc": "recordings+artist-credits+release-groups"
@@ -838,7 +877,7 @@ class MusicBrainzApiClient:
         self.live_fetches += 1
         try:
             response = self._fetch(
-                f"{_MUSICBRAINZ_API}/recording/{mbid}",
+                f"{self._endpoint.base_url}/recording/{mbid}",
                 {"fmt": "json", "inc": "artist-credits+work-rels"},
             )
         except httpx.HTTPStatusError as exc:
@@ -882,7 +921,7 @@ class MusicBrainzApiClient:
         self.live_fetches += 1
         try:
             response = self._fetch(
-                f"{_MUSICBRAINZ_API}/artist/{mbid}",
+                f"{self._endpoint.base_url}/artist/{mbid}",
                 {"fmt": "json"},
             )
         except httpx.HTTPStatusError as exc:

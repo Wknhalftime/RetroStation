@@ -1,8 +1,9 @@
 import re
 from functools import lru_cache
-from ipaddress import IPv4Address, IPv6Address
+from ipaddress import IPv4Address, IPv6Address, ip_address
 from pathlib import Path
 from typing import Annotated, Literal, Self
+from urllib.parse import urlsplit
 
 from pydantic import SecretStr, field_validator, model_validator
 from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
@@ -14,6 +15,7 @@ _DEV_TOKEN = "dev-token"
 _EXAMPLE_TOKEN = "change-me-before-use"  # the placeholder in .env.example
 _PLACEHOLDER_TOKENS = frozenset({_DEV_TOKEN, _EXAMPLE_TOKEN})
 _LOOPBACK_CLIENTS = ("127.0.0.1", "::1")
+_LOOPBACK_SCHEMES = frozenset({"http", "https"})
 
 type BindHost = IPv4Address | IPv6Address | Literal["localhost"]
 """Where the API listens: an address, or ``localhost`` (D24, D45). A host name is refused."""
@@ -21,6 +23,24 @@ type BindHost = IPv4Address | IPv6Address | Literal["localhost"]
 
 def _is_loopback(host: BindHost) -> bool:
     return host == "localhost" or host.is_loopback
+
+
+def is_on_this_machine(url: str) -> bool:
+    """Whether *url* is an http(s) URL whose host is this machine's loopback: ``localhost`` or a
+    loopback address (AUD-R108's unpaced endpoints)."""
+    try:
+        parts = urlsplit(url)
+        host = parts.hostname
+    except ValueError:  # a malformed IPv6 literal
+        return False
+    if parts.scheme not in _LOOPBACK_SCHEMES or not host:
+        return False
+    if host == "localhost":
+        return True
+    try:
+        return ip_address(host).is_loopback
+    except ValueError:  # a host name, not an address
+        return False
 
 
 def callback_base_url(host: BindHost, port: int) -> str:
@@ -84,6 +104,10 @@ class Settings(BaseSettings):
     mb_mirror_db: str = "musicbrainz_db"
     mb_mirror_user: str | None = None
     mb_mirror_password: SecretStr | None = None
+    # The local MusicBrainz search service (AUD-R108), e.g. http://127.0.0.1:5000/ws/2: the cache
+    # fill's two name searches may go there first, once the musicbrainz_search_source setting
+    # says local_db. Empty is unset; a URL off this machine stops startup.
+    mb_local_search_url: str | None = None
 
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
 
@@ -93,6 +117,20 @@ class Settings(BaseSettings):
         if isinstance(value, str):
             return [origin.strip() for origin in value.split(",") if origin.strip()]
         return value
+
+    @field_validator("mb_local_search_url")
+    @classmethod
+    def _local_search_url_on_this_machine(cls, value: str | None) -> str | None:
+        """AUD-R108: empty is unset; anything but a loopback http(s) URL is refused, because the
+        local search service's requests are not paced."""
+        if value is None or not value.strip():
+            return None
+        if not is_on_this_machine(value.strip()):
+            raise ValueError(
+                f"MB_LOCAL_SEARCH_URL (.env): must be a loopback http(s) URL on this machine, such"
+                f" as http://127.0.0.1:5000/ws/2, got {value!r}"
+            )
+        return value.strip()
 
     @field_validator("server_port")
     @classmethod

@@ -4,7 +4,7 @@
     uv run python scripts/gate_fill.py --dsn <copy> --report
     uv run python scripts/gate_fill.py --dsn <copy> --smoke
     uv run python scripts/gate_fill.py --dsn <copy> --live --payoff N --tail N [--out <file>]
-        [--outcomes <file>]
+        [--outcomes <file>] [--local-search]
         [--alternate-pace | --alternate-wait | [--alternate-retry] [--alternate-agent]]
 
 ``--live`` makes REAL MusicBrainz calls: each run on Lance's own OK only. ``--report`` alone reads
@@ -79,6 +79,19 @@ step before the first live run.
   ``--outcomes``, it writes them to that file as JSON Lines, each as its request ends, so a
   killed run keeps the ones before. The file must be new: one that exists is refused before the
   run connects.
+- **The local search (AUD-R108):** given ``--local-search`` (a live run only), payoff's and
+  the tail's name searches go to the local search service at ``MB_LOCAL_SEARCH_URL``, as the
+  fill sends them where the copy's ``musicbrainz_search_source`` is ``local_db``; the alias
+  search still goes to musicbrainz.org. The flag is refused without ``MB_LOCAL_SEARCH_URL``
+  before any connection, and against the copy's effective choice either way (the flag while the
+  copy searches the website, no flag while it searches locally) before any request or fill row.
+  The guard then lets through ``LOCAL_LIVE_KINDS``: the local service's name + title search, as
+  the client builds it on that base and nothing else there, and the website's alias search; a
+  website name search is refused, so the run proves none went out. A local request is kept as a
+  ``LocalOutcome`` (when, status or exception, seconds), apart from the website's outcomes, the
+  ``--outcomes`` file and the wait they measure, and counted in one line at hand-over. A local
+  service that is down stops the run (``LocalSearchUnavailableError``), never asking the website
+  instead.
 - **In process:** ``mb_cache_fill_task``, then each batch it queues, through ``call_local``,
   inside ``gate.stubbed_hand_offs`` with Huey's ``enqueue`` captured, so nothing reaches a queue.
   The run ends by the app's own limits (its 120 minutes, 5 refusals in a row); the driver has no
@@ -145,12 +158,18 @@ from backend.domain.cache_fill import (  # noqa: E402
     cap_count,
 )
 from backend.domain.enums import FillTier, TaskStatus, TaskType  # noqa: E402
-from backend.domain.system import MusicBrainzHoldError  # noqa: E402
+from backend.domain.system import (  # noqa: E402
+    MUSICBRAINZ_SEARCH_SOURCE_SETTING,
+    LocalSearchUnavailableError,
+    MusicBrainzHoldError,
+    MusicBrainzSource,
+)
 from backend.services import cache_fill_service as fill_service  # noqa: E402
 from backend.services import mb_client, mb_clock  # noqa: E402
 from backend.services.cache_fill_constants import FILL_LIMITS, FillLimits  # noqa: E402
 from backend.services.mb_client import _LUCENE_SPECIALS, _USER_AGENT  # noqa: E402
 from backend.services.mb_clock import CADENCE_S  # noqa: E402
+from backend.services.mb_local_search import local_search_endpoint, search_source  # noqa: E402
 from backend.services.repository_factory import RepositoryFactory  # noqa: E402
 
 type Conn = psycopg.Connection[Any]
@@ -169,6 +188,14 @@ ZEROED = frozenset({FillTier.C68, FillTier.C18, FillTier.CONFIRMATIONS, FillTier
 LIVE_KINDS = frozenset({"name_title", "aliases"})
 """D25: what a live run may send: payoff's and the tail's name + title searches, and the alias
 step's ``arid:`` search."""
+
+LOCAL_NAME_TITLE = "local_name_title"
+"""AUD-R108: a name + title search on the local search service, in ``name_title``'s shape."""
+
+LOCAL_LIVE_KINDS = frozenset({LOCAL_NAME_TITLE, "aliases"})
+"""AUD-R108: what a ``--local-search`` run may send: payoff's and the tail's name + title
+searches to the local search service, and the alias step's ``arid:`` search to musicbrainz.org.
+A website name search is not among them."""
 
 SMOKE_KINDS: frozenset[str] = frozenset()
 """What the smoke may send: nothing."""
@@ -315,6 +342,25 @@ def _kind_of(request: httpx.Request) -> str | None:
     return kind if shape.fullmatch(queries[0]) else None
 
 
+def _local_kind_of(request: httpx.Request, base: str) -> str | None:
+    """``LOCAL_NAME_TITLE`` when *request* is a name + title search on the local service at
+    *base*, as the client builds it there; None for anything else (AUD-R108)."""
+    url, local = request.url, httpx.URL(base)
+    if (request.method, url.scheme, url.host, url.port) != (
+        "GET",
+        local.scheme,
+        local.host,
+        local.port,
+    ):
+        return None
+    queries = url.params.get_list("query")
+    if url.path != f"{local.path.rstrip('/')}/recording/" or len(queries) != 1:
+        return None
+    if not set(url.params.keys()) <= _SEARCH_PARAMS:
+        return None
+    return LOCAL_NAME_TITLE if _NAME_TITLE.fullmatch(queries[0]) else None
+
+
 def _tag_of(request: httpx.Request) -> str | None:
     """The tag *request* goes out with: "new" or "old" (4.1 D24), or None for neither."""
     sent = request.headers.get("User-Agent")
@@ -350,6 +396,24 @@ class Outcome:
     def record(self) -> dict[str, Any]:
         """The outcome as one JSON object: every field, null where it doesn't apply."""
         return asdict(self)
+
+
+@dataclass(frozen=True)
+class LocalOutcome:
+    """How one request to the local search service ended (AUD-R108): when it went out, its
+    status code or what the transport raised, and how long it took, on the guard's steady
+    clock. Kept apart from the website's ``Outcome``s, so every line read from those is the
+    website's alone."""
+
+    at: str  # when it went out, UTC ISO 8601
+    status: int | None
+    error: str | None  # the exception's class name
+    seconds: float
+
+    @property
+    def answered(self) -> bool:
+        """A 2xx answer, read through; anything else is a failure."""
+        return self.error is None and self.status is not None and 200 <= self.status < 300
 
 
 def _utc_now() -> datetime:
@@ -444,7 +508,9 @@ class RequestGuard:
     pace, the tries and the wait rule of the batch in flight (the driver sets them before each
     batch), with the tag read from the request, and with the seconds since the request before
     it ended, on *clock*; anything else raises ``OtherRequestError`` before it leaves, and
-    neither waits nor ends a wait."""
+    neither waits nor ends a wait. Given *local*, the local search service's base URL
+    (AUD-R108), a name + title search there is ``LOCAL_NAME_TITLE``, and its outcome a
+    ``LocalOutcome`` in *local_outcomes*: never logged, and never a wait's end."""
 
     kinds: frozenset[str]
     passed: Counter[str] = field(default_factory=Counter)
@@ -456,6 +522,8 @@ class RequestGuard:
     wait: str | None = None
     clock: Callable[[], float] = field(default=_steady)
     ended_at: float | None = field(default=None, init=False)  # the last one let through, on *clock*
+    local: str | None = None  # the local search service's base URL (AUD-R108); None: none
+    local_outcomes: list[LocalOutcome] = field(default_factory=list)
 
     def keep(self, outcome: Outcome) -> None:
         self.outcomes.append(outcome)
@@ -463,8 +531,12 @@ class RequestGuard:
             self.log.write(json.dumps(outcome.record()) + "\n")
             self.log.flush()
 
+    def _kind(self, request: httpx.Request) -> str | None:
+        local = None if self.local is None else _local_kind_of(request, self.local)
+        return local or _kind_of(request)
+
     def check(self, request: httpx.Request) -> str:
-        kind = _kind_of(request)
+        kind = self._kind(request)
         if kind is None or kind not in self.kinds:
             url = request.url
             where = f"{url.scheme}://{url.host}{url.path}"
@@ -481,6 +553,8 @@ class RequestGuard:
 
         def guarded(transport: httpx.HTTPTransport, request: httpx.Request) -> httpx.Response:
             kind = self.check(request)
+            if kind == LOCAL_NAME_TITLE:
+                return self._sent_locally(send, transport, request)
             at = self.now().isoformat()
             tag = _tag_of(request)
             started = self.clock()
@@ -505,6 +579,31 @@ class RequestGuard:
         ):
             yield self
 
+    def _sent_locally(
+        self,
+        send: Callable[[httpx.HTTPTransport, httpx.Request], httpx.Response],
+        transport: httpx.HTTPTransport,
+        request: httpx.Request,
+    ) -> httpx.Response:
+        """*request* to the local search service, its body read through, its ``LocalOutcome``
+        kept however it ends; the website's wait and outcomes untouched, anything raised passed
+        on unchanged."""
+        at = self.now().isoformat()
+        started = self.clock()
+        status: int | None = None
+        error: str | None = None
+        try:
+            response = send(transport, request)
+            status = response.status_code
+            _read_through(response)
+        except BaseException as failed:
+            error = type(failed).__name__
+            raise
+        finally:
+            seconds = round(self.clock() - started, 3)
+            self.local_outcomes.append(LocalOutcome(at, status, error, seconds))
+        return response
+
 
 # --- the outcomes -------------------------------------------------------------------------------
 
@@ -521,6 +620,19 @@ def outcomes_line(outcomes: Iterable[Outcome]) -> str:
     counts = Counter(_counted_under(outcome) for outcome in outcomes)
     shown = ", ".join(f"{label} × {n:,}" for (_, _, label), n in sorted(counts.items()))
     return f"outcomes: {shown or 'none'}"
+
+
+def local_line(outcomes: Sequence[LocalOutcome]) -> str:
+    """A local run's requests to the local search service (AUD-R108): how many, how many were
+    answered (a 2xx) and failed (anything else), and the slowest, to a tenth of a second."""
+    if not outcomes:
+        return "local searches: none"
+    answered = sum(1 for outcome in outcomes if outcome.answered)
+    slowest = max(outcome.seconds for outcome in outcomes)
+    return (
+        f"local searches: {len(outcomes):,} (answered {answered:,},"
+        f" failed {len(outcomes) - answered:,}), slowest {slowest:.1f} s"
+    )
 
 
 def _seconds_first(value: str) -> tuple[bool, int, str]:
@@ -1546,7 +1658,7 @@ def _drive(
                 done += 1
                 capture.rows.append(BatchRow(attempts, dict(capture.progress)))
                 _print_batch(done, capture.progress)
-        except (FillDriverError, MusicBrainzRefusingError) as stop:
+        except (FillDriverError, MusicBrainzRefusingError, LocalSearchUnavailableError) as stop:
             return f"stopped: {stop}"
         except KeyboardInterrupt:
             print(
@@ -1579,6 +1691,8 @@ def _hand_over(
     run, a killed or failed one too."""
     let_through = ", ".join(f"{n:,} {kind}" for kind, n in sorted(guard.passed.items()))
     print(f"the guard let through: {let_through or 'nothing'}")
+    if guard.local is not None:
+        print(local_line(guard.local_outcomes))
     if live:
         print(outcomes_line(guard.outcomes))
         print(retry_after_line(guard.outcomes))
@@ -1599,6 +1713,31 @@ def _hand_over(
         print(f"re-checks' names saved to {out}")
 
 
+def _local_base(bare: str, *, local_search: bool) -> str | None:
+    """The local search service's base URL for a ``--local-search`` run, else None, the copy's
+    effective search choice read first (AUD-R108): the flag is refused while the copy's name
+    searches go to musicbrainz.org, and a run without it while they go to the local service, so a
+    live run is never local, or never on the website, by surprise. Before any request."""
+    endpoint = local_search_endpoint(get_settings())
+    with gate_common.snapshot_read(bare) as conn:
+        source = search_source(RepositoryFactory(conn).user_settings, endpoint)
+    if endpoint is None or source is not MusicBrainzSource.LOCAL_DB:
+        if local_search:
+            raise SystemExit(
+                f"--local-search: the copy's {MUSICBRAINZ_SEARCH_SOURCE_SETTING} is not local_db,"
+                " so its name searches go to musicbrainz.org; choose the local search in the"
+                " copy's Settings first, or run without --local-search"
+            )
+        return None
+    if not local_search:
+        raise SystemExit(
+            f"the copy's {MUSICBRAINZ_SEARCH_SOURCE_SETTING} is local_db, so its name searches"
+            f" go to the local search service at {endpoint.base_url}: run with --local-search,"
+            " or choose musicbrainz.org in the copy's Settings first"
+        )
+    return endpoint.base_url
+
+
 def _fill(bare: str, args: argparse.Namespace) -> int:
     """A live run or the smoke on the copy, then the report."""
     gate_common.point_at(bare)
@@ -1614,9 +1753,11 @@ def _fill(bare: str, args: argparse.Namespace) -> int:
                 f"--tail {args.tail:,} is over what is left of the tail (D23): {ledger.used:,}"
                 f" of {D4_TAIL_TOTAL:,} used on this copy, {left:,} left"
             )
+        local = _local_base(bare, local_search=args.local_search)
         limits = fill_limits(FILL_LIMITS, payoff=args.payoff, tail=args.tail)
-        kinds, zeroed = LIVE_KINDS, ZEROED
+        kinds, zeroed = (LIVE_KINDS if local is None else LOCAL_LIVE_KINDS), ZEROED
     else:
+        local = None
         limits = smoke_limits(FILL_LIMITS)
         kinds, zeroed = SMOKE_KINDS, frozenset(FillTier)
     print(f"{'live run' if args.live else 'smoke'} on {gate_common.dbname_of(bare)}")
@@ -1637,7 +1778,7 @@ def _fill(bare: str, args: argparse.Namespace) -> int:
     )
     capture = _Capture()
     with _outcomes_log(args.outcomes) as log:
-        guard = RequestGuard(kinds, log=log)
+        guard = RequestGuard(kinds, log=log, local=local)
         try:
             stopped = _drive(limits, guard, zeroed, capture, alternations)
         finally:
@@ -1683,6 +1824,11 @@ def _parser() -> argparse.ArgumentParser:
         action="store_true",
         help="a live run's batches alternate the wait after a refusal, fixed, growing (4.2 D30)",
     )
+    parser.add_argument(
+        "--local-search",
+        action="store_true",
+        help="a live run's name searches go to MB_LOCAL_SEARCH_URL (AUD-R108)",
+    )
     return parser
 
 
@@ -1695,8 +1841,8 @@ def _refuse_cap(flag: str, cap: int, ceiling: int, what: str) -> None:
 
 def _refuse_mode(args: argparse.Namespace) -> None:
     """One mode; caps with a live run only, and both of them, within D4's ceilings; an outcomes
-    file and an alternation with a live run only, the file a new one, the pace's alternation
-    alone, and the wait's alone (4.2 D30)."""
+    file, an alternation and the local search with a live run only, the file a new one, the
+    pace's alternation alone, and the wait's alone (4.2 D30)."""
     modes = [flag for flag in ("--live", "--smoke", "--report") if getattr(args, flag[2:])]
     if len(modes) != 1:
         given = f", not {' and '.join(modes)}" if modes else " (no call without --live)"
@@ -1708,6 +1854,8 @@ def _refuse_mode(args: argparse.Namespace) -> None:
     ]
     alternated = [flag for flag in ALTERNATIONS if getattr(args, flag[2:].replace("-", "_"))]
     extras += alternated
+    if args.local_search:
+        extras.append("--local-search")
     if not args.live:
         if extras:
             raise SystemExit(f"{' and '.join(extras)} go with --live only")
@@ -1742,12 +1890,23 @@ def _refuse_hold() -> None:
         )
 
 
+def _refuse_local_url(args: argparse.Namespace) -> None:
+    """AUD-R108: a ``--local-search`` run needs the driver's ``MB_LOCAL_SEARCH_URL``; refused
+    without it before any connection."""
+    if args.local_search and local_search_endpoint(get_settings()) is None:
+        raise SystemExit(
+            "--local-search needs MB_LOCAL_SEARCH_URL in the driver's .env, the local search"
+            " service on this machine (such as http://127.0.0.1:5000/ws/2); it is not set"
+        )
+
+
 def main(argv: Sequence[str] | None = None) -> int:
     args = _parser().parse_args(argv)
     gate_common.require_bench(args.dsn)  # S10: before anything else
     _refuse_mode(args)
     if args.live:
         _refuse_hold()
+        _refuse_local_url(args)
     with gate.password_in_env(args.dsn) as (bare,):
         if args.report:
             print_report(read_report(bare), gate_common.dbname_of(bare))

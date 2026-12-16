@@ -12,12 +12,13 @@ from backend.repositories.musicbrainz_cache import MusicBrainzCacheRepository
 
 _UPSERT_SQL = """
     INSERT INTO mb_cache (id, cache_key, entity_type, entity_mbid,
-                          response_data, cached_at, expires_at)
-    VALUES (%s, %s, %s, %s, %s, %s, %s)
+                          response_data, cached_at, expires_at, source)
+    VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
     ON CONFLICT (cache_key) DO UPDATE SET
         response_data = EXCLUDED.response_data,
         cached_at = EXCLUDED.cached_at,
-        expires_at = EXCLUDED.expires_at
+        expires_at = EXCLUDED.expires_at,
+        source = EXCLUDED.source
 """
 
 
@@ -33,6 +34,7 @@ def _upsert_params(cache: MusicBrainzCache) -> tuple[Any, ...]:
         Jsonb(cache.response_data),
         cache.cached_at,
         cache.expires_at,
+        cache.source,
     )
 
 
@@ -52,6 +54,7 @@ class PgMusicBrainzCacheRepository(MusicBrainzCacheRepository):
             response_data=row["response_data"],
             cached_at=row["cached_at"],
             expires_at=row["expires_at"],
+            source=row["source"],
         )
 
     def get(self, cache_key: str) -> MusicBrainzCache | None:

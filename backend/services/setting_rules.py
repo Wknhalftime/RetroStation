@@ -14,6 +14,7 @@ from backend.config import get_settings
 from backend.domain.enums import LinkerMode
 from backend.domain.linking import ARTIST_LINKER_SETTING
 from backend.domain.system import (
+    MUSICBRAINZ_SEARCH_SOURCE_SETTING,
     MUSICBRAINZ_SOURCE_SETTING,
     InvalidSettingError,
     ManagedSettingError,
@@ -76,10 +77,25 @@ def _check_musicbrainz_source(value: str) -> None:
         )
 
 
+def _check_musicbrainz_search_source(value: str) -> None:
+    """AUD-R108: ``local_db`` or ``api``; ``local_db`` only where a local search service is set
+    up. The refusal names ``MB_LOCAL_SEARCH_URL``, never its value."""
+    if value not in {source.value for source in MusicBrainzSource}:
+        raise InvalidSettingError(
+            f"{MUSICBRAINZ_SEARCH_SOURCE_SETTING} must be 'local_db' or 'api', got {value!r}"
+        )
+    if value == MusicBrainzSource.LOCAL_DB.value and get_settings().mb_local_search_url is None:
+        raise InvalidSettingError(
+            f"{MUSICBRAINZ_SEARCH_SOURCE_SETTING} can be 'local_db' only where a local MusicBrainz"
+            " search service is set up: set MB_LOCAL_SEARCH_URL in .env"
+        )
+
+
 _VALIDATORS: dict[str, _Validator] = {
     MAX_SESSIONS_KEY: _check_max_sessions,
     ARTIST_LINKER_SETTING: _check_artist_linker,
     MUSICBRAINZ_SOURCE_SETTING: _check_musicbrainz_source,
+    MUSICBRAINZ_SEARCH_SOURCE_SETTING: _check_musicbrainz_search_source,
 }
 
 
