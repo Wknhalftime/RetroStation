@@ -99,6 +99,8 @@ class PgBroadcastTrackIdentityRepository(BroadcastTrackIdentityRepository):
         # EXISTS instead of DISTINCT, and no embedding column: matching never reads the
         # vector (AUD-R020), and DISTINCT li.* sorted it and parsed it per song (~200 ms a
         # stage on the 2026-10-18 profile).
+        # Ordered, or the rows come in table order, which any UPDATE of a song changes. Not by
+        # created_at: it defaults to now(), so the songs of one transaction all tie.
         rows = self._conn.execute(
             """SELECT li.id, li.broadcast_artist_id, li.original_title, li.normalized_title,
                       li.normalized_signature, li.match_status, li.match_tier, li.created_at,
@@ -108,8 +110,11 @@ class PgBroadcastTrackIdentityRepository(BroadcastTrackIdentityRepository):
                   AND EXISTS (
                       SELECT 1 FROM play_events le
                        WHERE le.identity_id = li.id AND le.playlist_id = %s
-                  )""",
-            (MatchStatus.PENDING.value, playlist_id),
+                  )
+                ORDER BY (SELECT min(le.played_at) FROM play_events le
+                           WHERE le.identity_id = li.id AND le.playlist_id = %s),
+                         li.id""",
+            (MatchStatus.PENDING.value, playlist_id, playlist_id),
         ).fetchall()
         return [self._row_to_model(r) for r in rows]
 
