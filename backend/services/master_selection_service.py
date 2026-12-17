@@ -67,6 +67,17 @@ def _score_file(lib_file: LibraryFile) -> tuple[int, int, int]:
     return score, bitrate, duration
 
 
+def tie_rank(file_id: UUID, master: SongMaster | None) -> tuple[bool, int]:
+    """Sort key that settles equal scores under ``max``: the work's current master first, so it
+    never changes between equally good files, then the lower file id."""
+    return master is not None and file_id == master.preferred_file_id, -file_id.int
+
+
+def _best(files: list[LibraryFile], master: SongMaster | None) -> LibraryFile:
+    """The best-scoring of *files*; :func:`tie_rank` settles a tie."""
+    return max(files, key=lambda f: (_score_file(f), tie_rank(f.id, master)))
+
+
 def _present(files: list[LibraryFile]) -> list[LibraryFile]:
     """Files on disk: a missing file is never a song master."""
     return [f for f in files if f.file_status == FileStatus.PRESENT]
@@ -84,7 +95,8 @@ def recalculate_song_masters(
     1. Skip if a manual selection already exists.
     2. Gather all recordings for the work.
     3. Gather all library files for each recording.
-    4. Score each file and pick the best (tiebreak: bitrate, then duration_ms).
+    4. Score each file and pick the best (tiebreak: bitrate, then duration_ms, then
+       :func:`tie_rank`).
     5. Upsert the SongMaster.
 
     When recording_repo or library_file_repo is None, falls back to no-op
@@ -119,7 +131,7 @@ def recalculate_song_masters(
             logger.debug("master_selection_no_files", work_id=work_id)
             continue
 
-        best = max(all_files, key=_score_file)
+        best = _best(all_files, existing)
         score_val, _, _ = _score_file(best)
 
         master = SongMaster(
@@ -171,14 +183,14 @@ def _pick_from_files(
     work_id: str,
     present: list[LibraryFile],
     manual_file_id: UUID | None,
-    master_id: UUID,
+    existing: SongMaster | None,
 ) -> SongMaster:
     """The carried manual choice when it is present, else the best-scoring present file."""
     carried = next((f for f in present if f.id == manual_file_id), None)
-    chosen = carried if carried is not None else max(present, key=_score_file)
+    chosen = carried if carried is not None else _best(present, existing)
     method = SelectionMethod.MANUAL if carried is not None else SelectionMethod.AUTO
     return SongMaster(
-        id=master_id,
+        id=existing.id if existing is not None else uuid4(),
         work_id=work_id,
         preferred_file_id=chosen.id,
         selection_method=method,
@@ -203,8 +215,7 @@ def _decide_master(
         if existing is None or _holds(existing, work_files):
             return _KeepMaster()
         return _RemoveMaster()
-    master_id = existing.id if existing is not None else uuid4()
-    master = _pick_from_files(work_id, present, manual_file_id, master_id)
+    master = _pick_from_files(work_id, present, manual_file_id, existing)
     return _StoreMaster(master=master, over_manual=is_manual)
 
 
