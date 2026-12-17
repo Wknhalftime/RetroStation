@@ -24,7 +24,8 @@ step before the first live run.
   aliases uncapped, the batch rules as they are (100 calls or 110 s a batch, cut-off 5, one
   attempt, a 10 s pause, a 1.1 s pace, 120 minutes a run: D10, D11, 4.1 D21, D23). The app's caps
   are per run, so each run names its own: payoff at most 2,600, the tail at most what is left of
-  its 4,100 in all (D23).
+  its 4,100 in all (D23). A ``--local-search`` run's tail may pass the 4,100, which spares
+  musicbrainz.org; the ledger counts its searches all the same (D31).
 - **The pace (4.1 D21, D22, D23; 4.2 D27):** a live run's batches take their turns on the
   machine-wide clock at FILL_LIMITS' pace, back at the clock's 1.1 s (4.1 D23: run 5's read
   refused 1.5 s more right after an answer). Given ``--alternate-pace`` (a live run only), they
@@ -177,7 +178,8 @@ type Conn = psycopg.Connection[Any]
 D4_TAIL_TOTAL = 4_100
 """D4, D23: the tail's searches on the copy across every fill run ("4,100 in all"), then aliases,
 each counted as the tail's cap counts it (4.1 D23: 1, or 3 for a call that took 3 tries). A
-different ruling is a change to this line alone."""
+different ruling is a change to this line alone. It holds a run whose name searches go to
+musicbrainz.org; a ``--local-search`` run may pass it, its searches counted too (D31)."""
 
 PAYOFF_CEILING = 2_600
 """D4: payoff's cap for one run (about 2,232 to fill)."""
@@ -1738,6 +1740,18 @@ def _local_base(bare: str, *, local_search: bool) -> str | None:
     return endpoint.base_url
 
 
+def _refuse_past_the_total(bare: str, tail: int) -> None:
+    """D23: a run is refused when its ``--tail`` is more than the copy's runs left of the 4,100,
+    local ones counted (D31)."""
+    ledger = _ledger(bare)
+    if ledger.used + tail > D4_TAIL_TOTAL:
+        left = max(0, D4_TAIL_TOTAL - ledger.used)
+        raise SystemExit(
+            f"--tail {tail:,} is over what is left of the tail (D23): {ledger.used:,}"
+            f" of {D4_TAIL_TOTAL:,} used on this copy, {left:,} left"
+        )
+
+
 def _fill(bare: str, args: argparse.Namespace) -> int:
     """A live run or the smoke on the copy, then the report."""
     gate_common.point_at(bare)
@@ -1746,13 +1760,8 @@ def _fill(bare: str, args: argparse.Namespace) -> int:
         print(_did_not_start(running))
         return 1
     if args.live:
-        ledger = _ledger(bare)
-        if ledger.used + args.tail > D4_TAIL_TOTAL:
-            left = max(0, D4_TAIL_TOTAL - ledger.used)
-            raise SystemExit(
-                f"--tail {args.tail:,} is over what is left of the tail (D23): {ledger.used:,}"
-                f" of {D4_TAIL_TOTAL:,} used on this copy, {left:,} left"
-            )
+        if not args.local_search:  # D31: a local run's name searches never reach the website
+            _refuse_past_the_total(bare, args.tail)
         local = _local_base(bare, local_search=args.local_search)
         limits = fill_limits(FILL_LIMITS, payoff=args.payoff, tail=args.tail)
         kinds, zeroed = (LIVE_KINDS if local is None else LOCAL_LIVE_KINDS), ZEROED
@@ -1832,10 +1841,11 @@ def _parser() -> argparse.ArgumentParser:
     return parser
 
 
-def _refuse_cap(flag: str, cap: int, ceiling: int, what: str) -> None:
+def _refuse_cap(flag: str, cap: int, ceiling: int | None, what: str) -> None:
+    """Refuse a negative *cap*, or one over *ceiling* (None: no ceiling)."""
     if cap < 0:
         raise SystemExit(f"{flag} {cap}: a cap is 0 or more")
-    if cap > ceiling:
+    if ceiling is not None and cap > ceiling:
         raise SystemExit(f"{flag} {cap:,} is over {ceiling:,}, {what}")
 
 
@@ -1874,7 +1884,8 @@ def _refuse_mode(args: argparse.Namespace) -> None:
     if args.payoff is None or args.tail is None:
         raise SystemExit("a live run names its caps: --payoff and --tail")
     _refuse_cap("--payoff", args.payoff, PAYOFF_CEILING, "D4's payoff cap for a run")
-    _refuse_cap("--tail", args.tail, D4_TAIL_TOTAL, "D4's tail in all (D23)")
+    tail_ceiling = None if args.local_search else D4_TAIL_TOTAL  # D31
+    _refuse_cap("--tail", args.tail, tail_ceiling, "D4's tail in all (D23)")
     if args.outcomes is not None and args.outcomes.exists():
         raise SystemExit(_exists(args.outcomes))
 
