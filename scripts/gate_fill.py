@@ -177,9 +177,9 @@ type Conn = psycopg.Connection[Any]
 
 D4_TAIL_TOTAL = 4_100
 """D4, D23: the tail's searches on the copy across every fill run ("4,100 in all"), then aliases,
-each counted as the tail's cap counts it (4.1 D23: 1, or 3 for a call that took 3 tries). A
-different ruling is a change to this line alone. It holds a run whose name searches go to
-musicbrainz.org; a ``--local-search`` run may pass it, its searches counted too (D31)."""
+each counted as the tail's cap counts it (4.1 D23: 1, or 3 for a call that took 3 tries). It
+holds a run whose name searches go to musicbrainz.org; a ``--local-search`` run may pass it, its
+searches counted too (D31). A different total is a change to this line alone."""
 
 PAYOFF_CEILING = 2_600
 """D4: payoff's cap for one run (about 2,232 to fill)."""
@@ -1742,10 +1742,11 @@ def _local_base(bare: str, *, local_search: bool) -> str | None:
 
 def _refuse_past_the_total(bare: str, tail: int) -> None:
     """D23: a run is refused when its ``--tail`` is more than the copy's runs left of the 4,100,
-    local ones counted (D31)."""
+    local ones counted (D31). One that asks none of the tail never is, though local runs have
+    passed the total."""
     ledger = _ledger(bare)
-    if ledger.used + tail > D4_TAIL_TOTAL:
-        left = max(0, D4_TAIL_TOTAL - ledger.used)
+    left = max(0, D4_TAIL_TOTAL - ledger.used)
+    if tail > left:
         raise SystemExit(
             f"--tail {tail:,} is over what is left of the tail (D23): {ledger.used:,}"
             f" of {D4_TAIL_TOTAL:,} used on this copy, {left:,} left"
