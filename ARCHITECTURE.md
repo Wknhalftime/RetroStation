@@ -91,7 +91,9 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
     tie goes to the target, then to the source listed first;
   - with no valid pick, the recalculation re-picks the master from the merged work's present
     files, stored automatic, as before (D8). Plays keep no automatic master, because every
-    matching run re-picks it (`tasks/identity_matching_tasks.py`).
+    matching run re-picks it (`tasks/identity_matching_tasks.py`). Both, and the pick after a
+    file moves between works, settle equal scores by `master_selection_service.tie_rank`: the
+    current master stays, else the lower file id wins.
 
   The fake's `matched_plays` returns nothing (the fakes hold no plays), so its check is
   `tests/integration/test_work_merge_service_pg.py`.

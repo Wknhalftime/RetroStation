@@ -58,7 +58,7 @@ from backend.repositories.work_keep_apart import WorkKeepApartRepository
 from backend.repositories.work_merges import MasterLine, WorkMergeRepository
 from backend.repositories.works import WorkRepository
 from backend.services.log_name_link_service import LogNameLinkService
-from backend.services.master_selection_service import score_file_row
+from backend.services.master_selection_service import score_file_row, tie_rank
 from backend.services.performance_service import move_out, place
 from backend.services.pin_upkeep import release_pins
 from backend.services.song_match_service import SongMatchService
@@ -121,8 +121,9 @@ def _recalculate_master(work_id: str, repos: WorkCurationRepos) -> None:
 
     A manual master stays only while its file is a present file of the work; otherwise the
     best-scoring present file replaces it as the automatic pick, whatever the stored
-    master's method. With no present file, a master on one of the work's own files stays
-    (the file may come back) and one on a file of another work is removed.
+    master's method; a tie keeps the master there is (``tie_rank``). With no present file, a
+    master on one of the work's own files stays (the file may come back) and one on a file of
+    another work is removed.
     """
     master = repos.song_masters.get_by_work(work_id)
     if master is not None and master.selection_method == SelectionMethod.MANUAL:
@@ -137,7 +138,7 @@ def _recalculate_master(work_id: str, repos: WorkCurationRepos) -> None:
     if not candidates:
         repos.curation.delete_master_off_work(work_id)
         return
-    best = max(candidates, key=_score)
+    best = max(candidates, key=lambda c: (_score(c), tie_rank(c.id, master)))
     master_id = master.id if master is not None else uuid4()
     repos.curation.store_auto_master(master_id, work_id, best.id, _score(best)[0])
 
