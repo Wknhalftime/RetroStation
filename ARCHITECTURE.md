@@ -1200,7 +1200,9 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
     `arid:` alias search; C68, C18, confirmations and work links are held at 0; the tail is
     held to 4,100 on the copy across runs, counted as its cap counts it (4.1 D23: a call of 1
     or 2 requests counts 1, a call of 3 counts 3; its ledger is the copy's fill rows, and the
-    report prints the tail's requests beside it); and the re-checks are counted, never run
+    report prints the tail's requests beside it), but a `--local-search` run, whose name
+    searches go to the local search service, may pass the 4,100, its searches counted too
+    (4.2 D31); and the re-checks are counted, never run
     (`--out` saves their names). `--alternate-agent` (4.2 D29) alternates the client's
     User-Agent with the old one by batch, crossed with `--alternate-retry`'s tries when both
     are given; each outcome records the tag it sent. Each request the guard lets
