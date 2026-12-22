@@ -1,0 +1,44 @@
+{
+ "id": "7736ce00-8996-48c0-9f84-bcef7d861cf3",
+ "name": "ERIC CARTMAN",
+ "plays": 21,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eric",
+   "cartman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "o holy night tv version",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "fresh cowboy",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "kyles moms a big fat bitch",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

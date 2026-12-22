@@ -1,0 +1,60 @@
+{
+ "id": "4fee0ce7-c96e-40d0-a8ea-6d15f94e213a",
+ "name": "SHIM",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shim"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:98e789e0-2261-4009-b61d-65659ff5b934",
+      "name": "SHIM"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sting like a bitch",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:98e789e0-2261-4009-b61d-65659ff5b934",
+        "name": "SHIM"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

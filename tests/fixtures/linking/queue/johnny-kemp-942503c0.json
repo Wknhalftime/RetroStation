@@ -1,0 +1,62 @@
+{
+ "id": "942503c0-fb8c-4521-a15f-ee73169219d1",
+ "name": "JOHNNY KEMP",
+ "plays": 27,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "kemp"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9537be8b-b07d-4c8e-a2b0-8fe63f4cf525",
+      "name": "Johnny Kemp"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "just got paid",
+    "acts": 1,
+    "holder": "mbid:603ba565-3967-4be1-931e-9cb945394e86",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9537be8b-b07d-4c8e-a2b0-8fe63f4cf525",
+        "name": "Johnny Kemp"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

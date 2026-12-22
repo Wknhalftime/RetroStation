@@ -1,0 +1,33 @@
+{
+ "id": "15f74beb-b582-4290-bcde-d277ea94bc95",
+ "name": "Dragonforce vs Death",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dragonforce",
+   "vs",
+   "death"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "evil dead",
+    "acts": 1,
+    "holder": "mbid:dbb3b771-ae77-4381-b61c-758b5b7898ec",
+    "hits": []
+   }
+  ]
+ }
+}

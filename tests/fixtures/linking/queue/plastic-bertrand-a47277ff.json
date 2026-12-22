@@ -1,0 +1,50 @@
+{
+ "id": "a47277ff-46f3-4219-96ee-8f7fee289b6c",
+ "name": "PLASTIC BERTRAND",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "plastic",
+   "bertrand"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:39cf1c51-8e6a-4d7a-a1f5-9ea212e66699",
+      "name": "Plastic Bertrand"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "ca plane pour moi",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "440da687-f27a-46d4-a197-80b97883921d",
+ "name": "CATHEDRAL",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cathedral"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e659c09d-8ec1-43d8-ab3f-72630b926157",
+      "name": "Cathedral"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tree of life and death",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e659c09d-8ec1-43d8-ab3f-72630b926157",
+        "name": "Cathedral"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "hopkins the witchfinder",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e659c09d-8ec1-43d8-ab3f-72630b926157",
+        "name": "Cathedral"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

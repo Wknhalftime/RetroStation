@@ -1,0 +1,62 @@
+{
+ "id": "b9102b68-1acc-493e-a198-e4dabefd343a",
+ "name": "COWARD BROTHERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "coward",
+   "brothers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fec0ea15-3d5a-4dcd-b0f6-07d4cba9be88",
+      "name": "The Coward Brothers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the peoples limousine",
+    "acts": 1,
+    "holder": "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fec0ea15-3d5a-4dcd-b0f6-07d4cba9be88",
+        "name": "The Coward Brothers"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

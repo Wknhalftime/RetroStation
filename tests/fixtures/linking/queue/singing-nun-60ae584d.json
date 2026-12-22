@@ -1,0 +1,64 @@
+{
+ "id": "60ae584d-b037-40aa-ae28-a5ad7e340341",
+ "name": "SINGING NUN",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "singing",
+   "nun"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c26869b8-a6f1-49e3-a2e1-9cb70304f3fe",
+      "name": "Sœur Sourire"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "soeur",
+      "sourire"
+     ],
+     "bystanders": [
+      "mbid:c26869b8-a6f1-49e3-a2e1-9cb70304f3fe"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dominique",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c26869b8-a6f1-49e3-a2e1-9cb70304f3fe",
+        "name": "Sœur Sourire"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

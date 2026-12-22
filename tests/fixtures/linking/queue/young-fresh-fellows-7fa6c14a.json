@@ -1,0 +1,64 @@
+{
+ "id": "7fa6c14a-e276-4dfe-81aa-e9f50e117dd7",
+ "name": "YOUNG FRESH FELLOWS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "young",
+   "fresh",
+   "fellows"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f3e93b5f-33ae-4b30-8e22-0a0fb4c4847e",
+      "name": "The Young Fresh Fellows"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "let the good times crawl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f3e93b5f-33ae-4b30-8e22-0a0fb4c4847e",
+        "name": "The Young Fresh Fellows"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

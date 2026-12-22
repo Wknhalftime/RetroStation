@@ -1,0 +1,137 @@
+{
+ "id": "86735db2-57a1-4880-8e32-1a221ae1ebf6",
+ "name": "JOHNNY TILLOTSON",
+ "plays": 106,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "tillotson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2e044523-e7a8-4167-99b4-f835b88ff712",
+      "name": "Johnny Tillotson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:2e044523-e7a8-4167-99b4-f835b88ff712",
+      "name": "Johnny Tillotson"
+     },
+     {
+      "key": "mbid:48c723b1-5044-4063-a934-b6a7602181b1",
+      "name": "Freddy Cannon"
+     },
+     {
+      "key": "mbid:1de9c97e-2409-409b-bf99-3ae711af6e4e",
+      "name": "Brian Hyland"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "freddy",
+      "cannon",
+      "brian",
+      "hyland"
+     ],
+     "bystanders": [
+      "mbid:1de9c97e-2409-409b-bf99-3ae711af6e4e",
+      "mbid:48c723b1-5044-4063-a934-b6a7602181b1"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "poetry in motion",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2e044523-e7a8-4167-99b4-f835b88ff712",
+        "name": "Johnny Tillotson"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "come on a sleigh ride with me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2e044523-e7a8-4167-99b4-f835b88ff712",
+        "name": "Johnny Tillotson"
+       },
+       {
+        "key": "mbid:48c723b1-5044-4063-a934-b6a7602181b1",
+        "name": "Freddy Cannon"
+       },
+       {
+        "key": "mbid:1de9c97e-2409-409b-bf99-3ae711af6e4e",
+        "name": "Brian Hyland"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "talk back trembling lips",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2e044523-e7a8-4167-99b4-f835b88ff712",
+        "name": "Johnny Tillotson"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   }
+  ]
+ }
+}

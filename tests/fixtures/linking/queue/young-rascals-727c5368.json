@@ -1,0 +1,73 @@
+{
+ "id": "727c5368-3b33-4b27-b9d4-b9a99110606c",
+ "name": "YOUNG RASCALS",
+ "plays": 1266,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "young",
+   "rascals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "artist:9ce78da4-b677-46cf-956a-411dd87db11a",
+      "name": "The Young Rascals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:219ce30a-0f3a-468c-9a13-55ee358ac0f0",
+      "name": "The Rascals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "groovin",
+      "acts": 2
+     },
+     {
+      "title": "i aint gonna eat out my",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

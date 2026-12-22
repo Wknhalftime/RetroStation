@@ -1,0 +1,62 @@
+{
+ "id": "f1f3922a-9a1a-44fc-8909-cb10784685be",
+ "name": "SLOW RUNNER",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slow",
+   "runner"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0f7be1c3-f695-40d3-a4a5-4ab25240a403",
+      "name": "Slow Runner"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "break your mamas back",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f7be1c3-f695-40d3-a4a5-4ab25240a403",
+        "name": "Slow Runner"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

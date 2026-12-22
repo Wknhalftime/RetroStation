@@ -1,0 +1,60 @@
+{
+ "id": "c36d91c9-8656-43cd-bde6-9ffaf316b88a",
+ "name": "CIVET",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "civet"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c8912da4-5533-4623-b6bb-e6f20cb3406e",
+      "name": "Civet"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hell hath no fury",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8912da4-5533-4623-b6bb-e6f20cb3406e",
+        "name": "Civet"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

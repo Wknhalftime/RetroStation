@@ -1,0 +1,62 @@
+{
+ "id": "4be27b3a-5919-4d34-8346-c2ab31b72083",
+ "name": "DAG NASTY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dag",
+   "nasty"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4709dd69-1034-4634-9e88-d1099453b192",
+      "name": "Dag Nasty"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "values here",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4709dd69-1034-4634-9e88-d1099453b192",
+        "name": "Dag Nasty"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

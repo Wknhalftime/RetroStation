@@ -1,0 +1,78 @@
+{
+ "id": "2a6da202-813d-4f16-848d-6d89a93ffa10",
+ "name": "NO ADDRESS",
+ "plays": 704,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "no",
+   "address"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a2fb78e5-27d3-4479-a511-d93bc0f98a51",
+      "name": "No Address"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "when im gone sadie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a2fb78e5-27d3-4479-a511-d93bc0f98a51",
+        "name": "No Address"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "lasting words",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a2fb78e5-27d3-4479-a511-d93bc0f98a51",
+        "name": "No Address"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

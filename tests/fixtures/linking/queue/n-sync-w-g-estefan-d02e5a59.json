@@ -1,0 +1,35 @@
+{
+ "id": "d02e5a59-3ab0-4907-818a-2049419cd101",
+ "name": "'N SYNC W/G. ESTEFAN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "n",
+   "sync",
+   "w",
+   "g",
+   "estefan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the music of my heart",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

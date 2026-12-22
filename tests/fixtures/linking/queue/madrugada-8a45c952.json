@@ -1,0 +1,60 @@
+{
+ "id": "8a45c952-3d8a-4545-87a3-77e87b95f5a7",
+ "name": "MADRUGADA",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "madrugada"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7520c1b4-59fe-4874-8a5f-6d4e6e36e98d",
+      "name": "Madrugada"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "majesty",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7520c1b4-59fe-4874-8a5f-6d4e6e36e98d",
+        "name": "Madrugada"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

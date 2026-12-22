@@ -1,0 +1,78 @@
+{
+ "id": "a6d938f3-2bbe-447c-a214-32236852c246",
+ "name": "RUTH BROWN",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ruth",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:948137e5-783e-4386-bd7c-a56c2666d1e2",
+      "name": "Ruth Brown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mama he treats your daughter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:948137e5-783e-4386-bd7c-a56c2666d1e2",
+        "name": "Ruth Brown"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "ice water in your veins",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:948137e5-783e-4386-bd7c-a56c2666d1e2",
+        "name": "Ruth Brown"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

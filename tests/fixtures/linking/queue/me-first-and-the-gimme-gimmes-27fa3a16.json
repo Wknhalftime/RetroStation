@@ -1,0 +1,82 @@
+{
+ "id": "27fa3a16-bc84-44c4-85b7-060493aeb751",
+ "name": "ME FIRST AND THE GIMME GIMMES",
+ "plays": 276,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "me",
+   "first",
+   "gimme",
+   "gimmes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9478e346-7c52-4780-9555-3d1577f0b905",
+      "name": "Me First and the Gimme Gimmes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rainbow connection",
+    "acts": 1,
+    "holder": "mbid:668fd73c-bf54-4310-a139-305517f05311",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9478e346-7c52-4780-9555-3d1577f0b905",
+        "name": "Me First and the Gimme Gimmes"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "nobody does it better",
+    "acts": 1,
+    "holder": "mbid:c4df30f5-5487-4806-9189-b69c9f27532c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9478e346-7c52-4780-9555-3d1577f0b905",
+        "name": "Me First and the Gimme Gimmes"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

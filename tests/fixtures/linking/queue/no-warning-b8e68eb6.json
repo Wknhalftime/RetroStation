@@ -1,0 +1,78 @@
+{
+ "id": "b8e68eb6-2dcf-43d8-a087-f775519a4ffe",
+ "name": "NO WARNING",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "no",
+   "warning"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7637ca15-c0eb-4fe1-bad0-23809f8f7870",
+      "name": "No Warning"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dirtier than the next",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7637ca15-c0eb-4fe1-bad0-23809f8f7870",
+        "name": "No Warning"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "bad timing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7637ca15-c0eb-4fe1-bad0-23809f8f7870",
+        "name": "No Warning"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "8c06a7c0-ad9e-4b37-92dc-3f33c7b31e41",
+ "name": "AGGROLITES",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "aggrolites"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ac241ded-3430-4f42-8451-f78667cc2f52",
+      "name": "The Aggrolites"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dirty reggae",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ac241ded-3430-4f42-8451-f78667cc2f52",
+        "name": "The Aggrolites"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "faster bullet",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ac241ded-3430-4f42-8451-f78667cc2f52",
+        "name": "The Aggrolites"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

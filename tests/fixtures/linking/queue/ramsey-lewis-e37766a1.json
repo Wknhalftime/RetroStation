@@ -1,0 +1,62 @@
+{
+ "id": "e37766a1-9b54-4c3a-801d-d4cbc539d297",
+ "name": "RAMSEY LEWIS",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ramsey",
+   "lewis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fe19b809-e86c-4736-882a-53b72e23171b",
+      "name": "Ramsey Lewis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the in crowd",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fe19b809-e86c-4736-882a-53b72e23171b",
+        "name": "Ramsey Lewis"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

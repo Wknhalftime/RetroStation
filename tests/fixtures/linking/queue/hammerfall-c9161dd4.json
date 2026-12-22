@@ -1,0 +1,60 @@
+{
+ "id": "c9161dd4-1a4d-4246-bbc8-70a4a6c71699",
+ "name": "Hammerfall",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hammerfall"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:abf5f674-dbad-4219-b3ad-dbd6fb163c8e",
+      "name": "HammerFall"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hearts on fire",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:abf5f674-dbad-4219-b3ad-dbd6fb163c8e",
+        "name": "HammerFall"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

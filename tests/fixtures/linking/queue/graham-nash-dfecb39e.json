@@ -1,0 +1,78 @@
+{
+ "id": "dfecb39e-9e13-47cd-aea4-c0116b234f95",
+ "name": "GRAHAM NASH",
+ "plays": 33,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "graham",
+   "nash"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624",
+      "name": "Graham Nash"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lost another one",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624",
+        "name": "Graham Nash"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "blizzard of lies",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624",
+        "name": "Graham Nash"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

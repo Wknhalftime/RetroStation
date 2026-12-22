@@ -1,0 +1,62 @@
+{
+ "id": "9049ab4a-322d-408f-a720-13944b70c053",
+ "name": "ORIGINAL CASTE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "original",
+   "caste"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9a585db5-5609-472f-92b6-22feb69c323c",
+      "name": "The Original Caste"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one tin soldier",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9a585db5-5609-472f-92b6-22feb69c323c",
+        "name": "The Original Caste"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

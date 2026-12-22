@@ -1,0 +1,108 @@
+{
+ "id": "79277716-d9e3-446c-a15e-efea8c2c4e35",
+ "name": "PEABO BRYSON & REGINA BELLE",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peabo",
+   "bryson",
+   "regina",
+   "belle"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b8170690-3a95-42e4-adef-afc9576ed90c",
+      "name": "Peabo Bryson"
+     },
+     {
+      "key": "mbid:e1235abf-1fab-40a5-833a-057968d90e48",
+      "name": "Regina Belle"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a whole new world",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b8170690-3a95-42e4-adef-afc9576ed90c",
+        "name": "Peabo Bryson"
+       },
+       {
+        "key": "mbid:e1235abf-1fab-40a5-833a-057968d90e48",
+        "name": "Regina Belle"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b8170690-3a95-42e4-adef-afc9576ed90c",
+        "name": "Peabo Bryson"
+       },
+       {
+        "key": "mbid:e1235abf-1fab-40a5-833a-057968d90e48",
+        "name": "Regina Belle"
+       },
+       {
+        "key": "mbid:66ea0139-149f-4a0c-8fbf-5ea9ec4a6e49",
+        "name": "[Disney]"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:817c68f4-e110-4529-82fa-aec902e9768f",
+        "name": "Alan Menken"
+       },
+       {
+        "key": "mbid:b8170690-3a95-42e4-adef-afc9576ed90c",
+        "name": "Peabo Bryson"
+       },
+       {
+        "key": "mbid:e1235abf-1fab-40a5-833a-057968d90e48",
+        "name": "Regina Belle"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

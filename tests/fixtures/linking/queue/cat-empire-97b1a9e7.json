@@ -1,0 +1,62 @@
+{
+ "id": "97b1a9e7-13ee-4ecb-8b46-23955fd3d716",
+ "name": "CAT EMPIRE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cat",
+   "empire"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a530492f-8806-4bd7-9c14-80c237eb92fe",
+      "name": "The Cat Empire"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sly",
+    "acts": 1,
+    "holder": "mbid:10adbe5e-a2c0-4bf3-8249-2b4cbf6e6ca8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a530492f-8806-4bd7-9c14-80c237eb92fe",
+        "name": "The Cat Empire"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

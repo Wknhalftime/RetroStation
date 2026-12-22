@@ -1,0 +1,87 @@
+{
+ "id": "963810d1-69c0-4e4a-a093-4d6c60b57ca6",
+ "name": "DAVID BROMBERG",
+ "plays": 48,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "bromberg"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:00daff08-6cd1-4f91-b1ec-2f8ce8603442",
+      "name": "David Bromberg"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the hold up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:00daff08-6cd1-4f91-b1ec-2f8ce8603442",
+        "name": "David Bromberg"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "i like to sleep late in the",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:00daff08-6cd1-4f91-b1ec-2f8ce8603442",
+        "name": "David Bromberg"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:86ea23fb-bc2b-406a-bd68-db677794e98c",
+        "name": "David Bromberg Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

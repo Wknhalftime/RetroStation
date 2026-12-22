@@ -1,0 +1,78 @@
+{
+ "id": "e414aa08-38b1-4c7e-93e5-f454301470a5",
+ "name": "RANDY BACHMAN",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "randy",
+   "bachman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9c102db7-a04d-4530-a83c-4cd169b99f68",
+      "name": "Randy Bachman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "between two mountains",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c102db7-a04d-4530-a83c-4cd169b99f68",
+        "name": "Randy Bachman"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "taking care of christmas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c102db7-a04d-4530-a83c-4cd169b99f68",
+        "name": "Randy Bachman"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

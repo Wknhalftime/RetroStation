@@ -1,0 +1,31 @@
+{
+ "id": "3e1d53d0-30c6-4d76-a450-f3c77e5ce734",
+ "name": "SEPTEMBER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "september"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "lashing out",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

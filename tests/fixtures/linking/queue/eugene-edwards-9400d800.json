@@ -1,0 +1,62 @@
+{
+ "id": "9400d800-424c-4dea-b937-daddadaa2e76",
+ "name": "EUGENE EDWARDS",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eugene",
+   "edwards"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5cdfb5bb-525e-4756-9162-c6c1deabc639",
+      "name": "Eugene Edwards"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "your own nightmare",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5cdfb5bb-525e-4756-9162-c6c1deabc639",
+        "name": "Eugene Edwards"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

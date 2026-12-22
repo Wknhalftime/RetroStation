@@ -1,0 +1,82 @@
+{
+ "id": "f95a6682-79f3-4a30-880d-b4824113d70e",
+ "name": "TAYLOR HAWKINS/COATTAIL RIDERS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "taylor",
+   "hawkins",
+   "coattail",
+   "riders"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:397cd952-ae9c-40cb-a504-fd0ef47ec120",
+      "name": "Taylor Hawkins & The Coattail Riders"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "way down",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:397cd952-ae9c-40cb-a504-fd0ef47ec120",
+        "name": "Taylor Hawkins & The Coattail Riders"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "your shoes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:397cd952-ae9c-40cb-a504-fd0ef47ec120",
+        "name": "Taylor Hawkins & The Coattail Riders"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

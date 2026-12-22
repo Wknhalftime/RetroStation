@@ -1,0 +1,60 @@
+{
+ "id": "a1c90985-c6a3-4c1e-812d-77caccb99508",
+ "name": "DOWNER",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "downer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a1a52999-b190-451f-a7e4-bdfea2820b0d",
+      "name": "Downer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "last time",
+    "acts": 1,
+    "holder": "mbid:2a5a3b60-d468-4b62-a28f-9c410ad3f71d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1a52999-b190-451f-a7e4-bdfea2820b0d",
+        "name": "Downer"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

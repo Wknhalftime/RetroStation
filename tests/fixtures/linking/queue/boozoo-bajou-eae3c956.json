@@ -1,0 +1,177 @@
+{
+ "id": "eae3c956-f19a-4890-9c7f-6328e2cffb97",
+ "name": "BOOZOO BAJOU",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "boozoo",
+   "bajou"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:97f3a6c0-fe2d-465a-919a-4269cbb735d6",
+      "name": "Boozoo Bajou"
+     },
+     {
+      "key": "mbid:810af667-6a1f-40df-87a9-27f726cba4f3",
+      "name": "Tony Joe White"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "tony",
+      "joe",
+      "white"
+     ],
+     "bystanders": [
+      "mbid:810af667-6a1f-40df-87a9-27f726cba4f3"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:97f3a6c0-fe2d-465a-919a-4269cbb735d6",
+      "name": "Boozoo Bajou"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:97f3a6c0-fe2d-465a-919a-4269cbb735d6",
+      "name": "Boozoo Bajou"
+     },
+     {
+      "key": "mbid:de7a3306-5466-4223-affc-f23ac39d4710",
+      "name": "Top Cat"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "top",
+      "cat"
+     ],
+     "bystanders": [
+      "mbid:de7a3306-5466-4223-affc-f23ac39d4710"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "keep going",
+    "acts": 1,
+    "holder": "mbid:ed4a08e1-2a79-4538-b519-87bb2ee0fd9d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97f3a6c0-fe2d-465a-919a-4269cbb735d6",
+        "name": "Boozoo Bajou"
+       },
+       {
+        "key": "mbid:810af667-6a1f-40df-87a9-27f726cba4f3",
+        "name": "Tony Joe White"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:97f3a6c0-fe2d-465a-919a-4269cbb735d6",
+        "name": "Boozoo Bajou"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "under my sensi",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97f3a6c0-fe2d-465a-919a-4269cbb735d6",
+        "name": "Boozoo Bajou"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "killer f top cat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97f3a6c0-fe2d-465a-919a-4269cbb735d6",
+        "name": "Boozoo Bajou"
+       },
+       {
+        "key": "mbid:de7a3306-5466-4223-affc-f23ac39d4710",
+        "name": "Top Cat"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:97f3a6c0-fe2d-465a-919a-4269cbb735d6",
+        "name": "Boozoo Bajou"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

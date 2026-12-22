@@ -1,0 +1,116 @@
+{
+ "id": "ab5c3461-5816-45b1-80a4-fb60db13041c",
+ "name": "EMIGRATE",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "emigrate"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1945e27b-5b00-4dc7-bd0a-7c653cb68f45",
+      "name": "Emigrate"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:1945e27b-5b00-4dc7-bd0a-7c653cb68f45",
+      "name": "Emigrate"
+     },
+     {
+      "key": "mbid:bd3a1749-57a4-4a4a-ae98-fa8256d3e6d4",
+      "name": "Frank Dellé"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "frank",
+      "delle"
+     ],
+     "bystanders": [
+      "mbid:bd3a1749-57a4-4a4a-ae98-fa8256d3e6d4"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "emigrate",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1945e27b-5b00-4dc7-bd0a-7c653cb68f45",
+        "name": "Emigrate"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "eat you alive",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1945e27b-5b00-4dc7-bd0a-7c653cb68f45",
+        "name": "Emigrate"
+       },
+       {
+        "key": "mbid:bd3a1749-57a4-4a4a-ae98-fa8256d3e6d4",
+        "name": "Frank Dellé"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1945e27b-5b00-4dc7-bd0a-7c653cb68f45",
+        "name": "Emigrate"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

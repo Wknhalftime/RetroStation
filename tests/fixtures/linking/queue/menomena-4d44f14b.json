@@ -1,0 +1,60 @@
+{
+ "id": "4d44f14b-dcef-4fd2-81f1-baf97a73fe30",
+ "name": "MENOMENA",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "menomena"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad386705-fb8c-40ec-94d7-e690e079e979",
+      "name": "Menomena"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wet and rusting",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad386705-fb8c-40ec-94d7-e690e079e979",
+        "name": "Menomena"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

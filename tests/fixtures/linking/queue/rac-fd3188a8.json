@@ -1,0 +1,119 @@
+{
+ "id": "fd3188a8-4671-4b8f-a253-ca1b08c2b152",
+ "name": "RAC",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rac"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4b75fd73-dddf-4220-96bb-0e595cc03297",
+      "name": "RAC"
+     },
+     {
+      "key": "mbid:66a7117a-4b67-4a85-83bf-94491340d22d",
+      "name": "Rostam"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "rostam"
+     ],
+     "bystanders": [
+      "mbid:66a7117a-4b67-4a85-83bf-94491340d22d"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:4b75fd73-dddf-4220-96bb-0e595cc03297",
+      "name": "RAC"
+     },
+     {
+      "key": "mbid:87b6344f-c874-49ce-a8b3-e467ed6e05d0",
+      "name": "Rivers Cuomo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "rivers",
+      "cuomo"
+     ],
+     "bystanders": [
+      "mbid:87b6344f-c874-49ce-a8b3-e467ed6e05d0"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "this song f rostam",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b75fd73-dddf-4220-96bb-0e595cc03297",
+        "name": "RAC"
+       },
+       {
+        "key": "mbid:66a7117a-4b67-4a85-83bf-94491340d22d",
+        "name": "Rostam"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "i still wanna know f r cuomo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b75fd73-dddf-4220-96bb-0e595cc03297",
+        "name": "RAC"
+       },
+       {
+        "key": "mbid:87b6344f-c874-49ce-a8b3-e467ed6e05d0",
+        "name": "Rivers Cuomo"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

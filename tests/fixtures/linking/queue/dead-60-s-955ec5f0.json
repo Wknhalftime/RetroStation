@@ -1,0 +1,62 @@
+{
+ "id": "955ec5f0-7b70-4e63-a61a-da9ab209ad9e",
+ "name": "DEAD 60'S",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dead",
+   "60s"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:87ebbe67-3910-4521-a418-4fe53eb912b7",
+      "name": "The Dead 60s"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "riot radio",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:87ebbe67-3910-4521-a418-4fe53eb912b7",
+        "name": "The Dead 60s"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

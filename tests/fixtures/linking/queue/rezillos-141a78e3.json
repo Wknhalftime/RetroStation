@@ -1,0 +1,76 @@
+{
+ "id": "141a78e3-17a2-41cb-a86a-3401f5ed18b7",
+ "name": "REZILLOS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rezillos"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e9a64ec8-afc6-4aff-aa1f-34fdd3448b7d",
+      "name": "The Rezillos"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "somebodys gonna get their",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9a64ec8-afc6-4aff-aa1f-34fdd3448b7d",
+        "name": "The Rezillos"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "top of the pops",
+    "acts": 1,
+    "holder": "mbid:fae2cd4c-f847-4cb3-b311-60c8906cdb0b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9a64ec8-afc6-4aff-aa1f-34fdd3448b7d",
+        "name": "The Rezillos"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   }
+  ]
+ }
+}

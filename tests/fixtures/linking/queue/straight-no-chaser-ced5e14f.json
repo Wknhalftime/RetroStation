@@ -1,0 +1,113 @@
+{
+ "id": "ced5e14f-075a-47b3-bf56-16895c90f680",
+ "name": "STRAIGHT NO CHASER",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "straight",
+   "no",
+   "chaser"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ea6c62ec-701e-4f01-bbcc-adfad2d3be70",
+      "name": "Straight No Chaser"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:ea6c62ec-701e-4f01-bbcc-adfad2d3be70",
+      "name": "Straight No Chaser"
+     },
+     {
+      "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+      "name": "Paul McCartney"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "paul",
+      "mccartney"
+     ],
+     "bystanders": [
+      "mbid:ba550d0e-adac-4864-b88b-407cab5e76af"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the christmas can can",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ea6c62ec-701e-4f01-bbcc-adfad2d3be70",
+        "name": "Straight No Chaser"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "wonderful christmastime",
+    "acts": 1,
+    "holder": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ea6c62ec-701e-4f01-bbcc-adfad2d3be70",
+        "name": "Straight No Chaser"
+       },
+       {
+        "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+        "name": "Paul McCartney"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

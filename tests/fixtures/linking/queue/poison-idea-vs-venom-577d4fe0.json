@@ -1,0 +1,34 @@
+{
+ "id": "577d4fe0-a499-4c1c-a2e2-f6c2c6514e55",
+ "name": "Poison Idea vs Venom",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "poison",
+   "idea",
+   "vs",
+   "venom"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "raise the dead venom cover",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

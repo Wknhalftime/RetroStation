@@ -1,0 +1,78 @@
+{
+ "id": "af75b199-a96e-4a8d-b64f-0daa4deeadb5",
+ "name": "JEN CHAPIN",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jen",
+   "chapin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2cd9944a-a5d6-4a49-a8e0-7d585992b48b",
+      "name": "Jen Chapin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little hours",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2cd9944a-a5d6-4a49-a8e0-7d585992b48b",
+        "name": "Jen Chapin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "strip it bare",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2cd9944a-a5d6-4a49-a8e0-7d585992b48b",
+        "name": "Jen Chapin"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

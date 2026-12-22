@@ -1,0 +1,80 @@
+{
+ "id": "5bf3f309-af6a-4f29-99ab-2542d78a9d8a",
+ "name": "WAR ON DRUGS",
+ "plays": 33,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "war",
+   "on",
+   "drugs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:87b9b3b8-ab93-426c-a200-4012d667a626",
+      "name": "The War on Drugs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "red eyes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:87b9b3b8-ab93-426c-a200-4012d667a626",
+        "name": "The War on Drugs"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "eyes to the wind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:87b9b3b8-ab93-426c-a200-4012d667a626",
+        "name": "The War on Drugs"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

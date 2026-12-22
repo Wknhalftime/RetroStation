@@ -1,0 +1,60 @@
+{
+ "id": "7430c283-1d91-441d-a0a1-c8c786e05e63",
+ "name": "TUFF",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tuff"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:40bd22c0-e633-46ef-b090-2d4a2c4fc255",
+      "name": "Tuff"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "american hair band",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:40bd22c0-e633-46ef-b090-2d4a2c4fc255",
+        "name": "Tuff"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

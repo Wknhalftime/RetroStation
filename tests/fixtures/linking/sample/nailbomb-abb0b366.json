@@ -1,0 +1,78 @@
+{
+ "id": "abb0b366-d686-46f4-a7b1-b861b2e75aa3",
+ "name": "Nailbomb",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:03d46d6b-adf7-4cd7-9b30-7c29063b06b3": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nailbomb"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:03d46d6b-adf7-4cd7-9b30-7c29063b06b3",
+      "name": "Nailbomb"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "vai toma no cu",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03d46d6b-adf7-4cd7-9b30-7c29063b06b3",
+        "name": "Nailbomb"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "wasting away",
+    "acts": 1,
+    "holder": "mbid:b7d224b3-a31c-4616-b69f-b6fcabd5cfbd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03d46d6b-adf7-4cd7-9b30-7c29063b06b3",
+        "name": "Nailbomb"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

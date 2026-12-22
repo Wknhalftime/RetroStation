@@ -1,0 +1,62 @@
+{
+ "id": "b049adc6-6bdf-434c-9771-9fa6bb826389",
+ "name": "FRANK STALLONE",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frank",
+   "stallone"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3c521c8f-0940-451c-85e3-f4310795dbcd",
+      "name": "Frank Stallone"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "far from over",
+    "acts": 1,
+    "holder": "mbid:6514b0d2-54c1-47a1-affd-d1ab6e03d778",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3c521c8f-0940-451c-85e3-f4310795dbcd",
+        "name": "Frank Stallone"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "id": "18b09d34-5288-42bf-8bfb-9b9c78666f9e",
+ "name": "TRIVIUM",
+ "plays": 869,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:1f5ff245-2837-4d4a-a609-e93e544478c3": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "trivium"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1f5ff245-2837-4d4a-a609-e93e544478c3",
+      "name": "Trivium"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "until the world goes cold",
+      "acts": 1
+     },
+     {
+      "title": "the rising",
+      "acts": 2
+     },
+     {
+      "title": "strife",
+      "acts": 1
+     },
+     {
+      "title": "pull harder on the strings",
+      "acts": 1
+     },
+     {
+      "title": "dying in your arms",
+      "acts": 1
+     },
+     {
+      "title": "in the court of the dragon",
+      "acts": 1
+     },
+     {
+      "title": "entrance of the conflagration",
+      "acts": 1
+     },
+     {
+      "title": "feast of fire",
+      "acts": 1
+     },
+     {
+      "title": "silence in the snow",
+      "acts": 1
+     },
+     {
+      "title": "villainy thrives",
+      "acts": 1
+     },
+     {
+      "title": "a gunshot to the head of trepidation",
+      "acts": 1
+     },
+     {
+      "title": "like light to the flies",
+      "acts": 1
+     },
+     {
+      "title": "no way back just through",
+      "acts": 1
+     },
+     {
+      "title": "brave this storm",
+      "acts": 1
+     },
+     {
+      "title": "pull harder on the strings of your martyr",
+      "acts": 1
+     },
+     {
+      "title": "through blood and dirt and",
+      "acts": 1
+     },
+     {
+      "title": "to the rats",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

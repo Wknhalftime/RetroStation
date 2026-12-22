@@ -1,0 +1,76 @@
+{
+ "id": "9f45e5d2-0f23-4c84-b4cd-8c593af9cead",
+ "name": "SHIRELLES",
+ "plays": 786,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shirelles"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a8540ea0-1a74-4c22-8b70-1348a77a74a0",
+      "name": "The Shirelles"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "will you love me tomorrow",
+    "acts": 1,
+    "holder": "mbid:bf6c29f5-b69f-4842-9031-37f9645d365d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a8540ea0-1a74-4c22-8b70-1348a77a74a0",
+        "name": "The Shirelles"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "mama said",
+    "acts": 1,
+    "holder": "mbid:65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a8540ea0-1a74-4c22-8b70-1348a77a74a0",
+        "name": "The Shirelles"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

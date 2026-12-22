@@ -1,0 +1,74 @@
+{
+ "id": "0d47d850-93f5-46a0-bcb5-7f743b2a3676",
+ "name": "B.B. KING/ROBERT CRAY",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bb",
+   "king",
+   "robert",
+   "cray"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+      "name": "B.B. King"
+     },
+     {
+      "key": "mbid:7112c4bc-5b15-4180-bfd5-2ca76745e87c",
+      "name": "Robert Cray"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "playin with my friends",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+        "name": "B.B. King"
+       },
+       {
+        "key": "mbid:7112c4bc-5b15-4180-bfd5-2ca76745e87c",
+        "name": "Robert Cray"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "id": "4780523f-8b93-4c6c-8b23-3d39aa87a4a6",
+ "name": "N. KHAN/E. VEDDER",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "n",
+   "khan",
+   "e",
+   "vedder"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5968383c-11c1-4c5b-ada0-504a38cec8e7",
+      "name": "Nusrat Fateh Ali Khan"
+     },
+     {
+      "key": "mbid:1a60d6dd-9d3e-40fc-a66d-3184f9ee0d61",
+      "name": "Eddie Vedder"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "fateh",
+      "ali"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the face of love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5968383c-11c1-4c5b-ada0-504a38cec8e7",
+        "name": "Nusrat Fateh Ali Khan"
+       },
+       {
+        "key": "mbid:1a60d6dd-9d3e-40fc-a66d-3184f9ee0d61",
+        "name": "Eddie Vedder"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

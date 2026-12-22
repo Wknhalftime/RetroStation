@@ -1,0 +1,62 @@
+{
+ "id": "1fecd46a-e71f-4ffe-b195-bae642cab330",
+ "name": "MANITOBA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "manitoba"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:735e3514-a8ae-401f-af3b-6300df1b8d2c",
+      "name": "Caribou"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "caribou"
+     ],
+     "bystanders": [
+      "mbid:735e3514-a8ae-401f-af3b-6300df1b8d2c"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hendrix with ko",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:735e3514-a8ae-401f-af3b-6300df1b8d2c",
+        "name": "Caribou"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

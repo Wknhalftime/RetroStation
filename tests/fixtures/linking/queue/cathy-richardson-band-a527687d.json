@@ -1,0 +1,33 @@
+{
+ "id": "a527687d-c599-4470-bfea-f4be43371b34",
+ "name": "CATHY RICHARDSON BAND",
+ "plays": 57,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cathy",
+   "richardson",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "blindsided by love",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

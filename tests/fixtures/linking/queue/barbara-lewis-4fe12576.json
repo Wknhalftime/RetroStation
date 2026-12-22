@@ -1,0 +1,78 @@
+{
+ "id": "4fe12576-1747-4791-af64-edf463ae3601",
+ "name": "BARBARA LEWIS",
+ "plays": 84,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "barbara",
+   "lewis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:79708fc2-d3ae-4a1f-9514-3e49e8c056b6",
+      "name": "Barbara Lewis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "make me your baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:79708fc2-d3ae-4a1f-9514-3e49e8c056b6",
+        "name": "Barbara Lewis"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   },
+   {
+    "title": "hello stranger",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:79708fc2-d3ae-4a1f-9514-3e49e8c056b6",
+        "name": "Barbara Lewis"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

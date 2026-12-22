@@ -1,0 +1,62 @@
+{
+ "id": "749dd611-53c4-4d57-a68d-15c2c551a961",
+ "name": "DANA RAYNE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dana",
+   "rayne"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:08970e07-74ca-4609-bdaa-5ad997325e09",
+      "name": "Dana Rayne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "object of my desire",
+    "acts": 1,
+    "holder": "artist:a17818c8-3d27-4ae6-bd57-675f9deb854b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:08970e07-74ca-4609-bdaa-5ad997325e09",
+        "name": "Dana Rayne"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

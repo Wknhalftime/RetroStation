@@ -1,0 +1,69 @@
+{
+ "id": "0255084d-f94b-4fe8-8b4c-3200fa3b3dfe",
+ "name": "STOOGES",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stooges"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:794c6bf2-3241-416f-9b8f-24e2d84a1c4b",
+      "name": "The Stooges"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no fun",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:794c6bf2-3241-416f-9b8f-24e2d84a1c4b",
+        "name": "The Stooges"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1253e5e9-eaa7-4ce6-81b8-09725e8cee43",
+        "name": "Iggy and The Stooges"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

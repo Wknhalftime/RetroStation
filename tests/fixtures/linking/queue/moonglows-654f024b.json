@@ -1,0 +1,76 @@
+{
+ "id": "654f024b-3e79-473b-82ae-f469e22f48d5",
+ "name": "MOONGLOWS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "moonglows"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:957fe961-876e-452d-9991-7be85d227e22",
+      "name": "The Moonglows"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sincerely",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:957fe961-876e-452d-9991-7be85d227e22",
+        "name": "The Moonglows"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "hey santa claus",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:957fe961-876e-452d-9991-7be85d227e22",
+        "name": "The Moonglows"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

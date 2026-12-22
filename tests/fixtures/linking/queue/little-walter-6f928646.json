@@ -1,0 +1,78 @@
+{
+ "id": "6f928646-e736-4581-8557-182663d95ebd",
+ "name": "LITTLE WALTER",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "little",
+   "walter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5545a012-0977-46ff-9d69-39bf5952616f",
+      "name": "Little Walter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blues with a feeling",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5545a012-0977-46ff-9d69-39bf5952616f",
+        "name": "Little Walter"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "boom boom out go the lights",
+    "acts": 1,
+    "holder": "mbid:79107217-3858-4af2-827b-a6fb7c535837",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5545a012-0977-46ff-9d69-39bf5952616f",
+        "name": "Little Walter"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

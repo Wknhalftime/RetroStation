@@ -1,0 +1,80 @@
+{
+ "id": "181614c8-1078-4acd-9a19-23263d59de72",
+ "name": "JAMES & BOBBY PURIFY",
+ "plays": 83,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "james",
+   "bobby",
+   "purify"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b99517b8-307c-487d-b0b9-058216f3451b",
+      "name": "James & Bobby Purify"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im your puppet",
+    "acts": 1,
+    "holder": "mbid:1c78ab62-db33-4433-8d0b-7c8dcf1849c2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b99517b8-307c-487d-b0b9-058216f3451b",
+        "name": "James & Bobby Purify"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "shake a tail feather",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b99517b8-307c-487d-b0b9-058216f3451b",
+        "name": "James & Bobby Purify"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "31fabfff-1157-4b48-b119-1a1e54d252e7",
+ "name": "ANIMAL COLLECTIVE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "animal",
+   "collective"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0c751690-c784-4a4f-b1e4-c1de27d47581",
+      "name": "Animal Collective"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "summertime clothes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0c751690-c784-4a4f-b1e4-c1de27d47581",
+        "name": "Animal Collective"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "my girls",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0c751690-c784-4a4f-b1e4-c1de27d47581",
+        "name": "Animal Collective"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": "092988c0-1b53-461d-89af-2ab0a974b10e",
+ "name": "Massacre",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "massacre"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "warhead",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5f21186b-60d6-4dff-9b91-1a3973e152e2",
+        "name": "Musical Massacre"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e22e4f7f-0973-4e45-a245-6bb59edbb07a",
+        "name": "Massacre"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

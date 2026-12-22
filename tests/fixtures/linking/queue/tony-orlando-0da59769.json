@@ -1,0 +1,62 @@
+{
+ "id": "0da59769-a0ba-447d-9ce2-053b4737abc3",
+ "name": "TONY ORLANDO",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tony",
+   "orlando"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:422fc30a-5343-4aad-b094-50b6d16b1484",
+      "name": "Tony Orlando"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bless you",
+    "acts": 1,
+    "holder": "mbid:4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:422fc30a-5343-4aad-b094-50b6d16b1484",
+        "name": "Tony Orlando"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

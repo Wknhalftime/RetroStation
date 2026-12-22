@@ -1,0 +1,71 @@
+{
+ "id": "b02a4440-c4f8-4cbc-be67-b3f5ed13e49c",
+ "name": "BOBBY LEWIS",
+ "plays": 47,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "lewis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:34092bf3-c768-4781-9933-97b210e35441",
+      "name": "Bobby Lewis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tossin and turnin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:34092bf3-c768-4781-9933-97b210e35441",
+        "name": "Bobby Lewis"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f959d6b8-d8b4-4282-9bd8-7f582b113722",
+        "name": "Bobby Lewis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

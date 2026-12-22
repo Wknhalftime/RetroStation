@@ -1,0 +1,73 @@
+{
+ "id": "1ebb23a9-b2e9-4287-917a-8498d27653c6",
+ "name": "JOHN PAUL YOUNG",
+ "plays": 169,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "paul",
+   "young"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2af13455-6062-473c-af2a-804a0ac7f641",
+      "name": "John Paul Young"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love is in the air",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2af13455-6062-473c-af2a-804a0ac7f641",
+        "name": "John Paul Young"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1b007ba0-c480-4eea-997d-9375b716d1e3",
+        "name": "John Paul Young"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

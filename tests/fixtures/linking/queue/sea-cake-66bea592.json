@@ -1,0 +1,78 @@
+{
+ "id": "66bea592-d920-4c56-9dac-a73e0af8bdda",
+ "name": "SEA & CAKE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sea",
+   "cake"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:74171cb6-1ff8-42bd-be8a-96660c22e3e0",
+      "name": "The Sea and Cake"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "crossing line",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:74171cb6-1ff8-42bd-be8a-96660c22e3e0",
+        "name": "The Sea and Cake"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "up on crutches",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:74171cb6-1ff8-42bd-be8a-96660c22e3e0",
+        "name": "The Sea and Cake"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

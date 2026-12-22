@@ -1,0 +1,59 @@
+{
+ "id": "0c8030c4-fe75-4875-9d41-dc889f161556",
+ "name": "MIKE GORDON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mike",
+   "gordon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the beltless buckler",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d942f71b-09d3-406c-8f7d-c52eba3135c1",
+        "name": "Trey Anastasio"
+       },
+       {
+        "key": "mbid:c172276a-fcbf-4477-894a-f37d1582557e",
+        "name": "Mike Gordon"
+       },
+       {
+        "key": "mbid:bba78c6c-21b9-42fd-88e8-d47a2ee1764b",
+        "name": "Benevento/Russo Duo"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c172276a-fcbf-4477-894a-f37d1582557e",
+        "name": "Mike Gordon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

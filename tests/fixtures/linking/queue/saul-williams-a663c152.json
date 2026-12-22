@@ -1,0 +1,75 @@
+{
+ "id": "a663c152-fd38-4ab5-ae4d-8eeeaeb14ab2",
+ "name": "SAUL WILLIAMS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "saul",
+   "williams"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:756cf672-d4ae-4470-a3af-a43d776a211d",
+      "name": "Saul Williams"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "list of demands",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:756cf672-d4ae-4470-a3af-a43d776a211d",
+        "name": "Saul Williams"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:756cf672-d4ae-4470-a3af-a43d776a211d",
+        "name": "Saul Williams"
+       },
+       {
+        "key": "mbid:b7ffd2af-418f-4be2-bdd1-22f8b48613da",
+        "name": "Nine Inch Nails"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

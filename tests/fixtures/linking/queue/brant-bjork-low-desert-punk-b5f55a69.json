@@ -1,0 +1,28 @@
+{
+ "id": "b5f55a69-7f1b-425a-ad81-24cd32490ea2",
+ "name": "BRANT BJORK/LOW DESERT PUNK..",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brant",
+   "bjork",
+   "low",
+   "desert",
+   "punk"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

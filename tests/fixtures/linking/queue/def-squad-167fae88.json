@@ -1,0 +1,55 @@
+{
+ "id": "167fae88-1caa-49a5-b47a-4339ef104010",
+ "name": "DEF SQUAD",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "def",
+   "squad"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "countdown",
+    "acts": 1,
+    "holder": "mbid:c3cceeed-3332-4cf0-8c4c-bbde425147b6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97c5c47c-555d-4392-92ec-5c3bd1217228",
+        "name": "Def Squad"
+       },
+       {
+        "key": "mbid:4ea6edfb-93b4-4552-82e9-1d8fafc93b9b",
+        "name": "Jamal"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:97c5c47c-555d-4392-92ec-5c3bd1217228",
+        "name": "Def Squad"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

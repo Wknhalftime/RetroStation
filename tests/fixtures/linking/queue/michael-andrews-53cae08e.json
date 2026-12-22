@@ -1,0 +1,84 @@
+{
+ "id": "53cae08e-0f44-4669-b476-945ee39ff876",
+ "name": "MICHAEL ANDREWS",
+ "plays": 146,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "andrews"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ee6e8790-7123-40ab-b7e9-03c4fe6aa08f",
+      "name": "Michael Andrews"
+     },
+     {
+      "key": "mbid:3d65bead-6eae-4012-8665-d5f593ea4a62",
+      "name": "Gary Jules"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "gary",
+      "jules"
+     ],
+     "bystanders": [
+      "mbid:3d65bead-6eae-4012-8665-d5f593ea4a62"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mad world f gary jules",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ee6e8790-7123-40ab-b7e9-03c4fe6aa08f",
+        "name": "Michael Andrews"
+       },
+       {
+        "key": "mbid:3d65bead-6eae-4012-8665-d5f593ea4a62",
+        "name": "Gary Jules"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ee6e8790-7123-40ab-b7e9-03c4fe6aa08f",
+        "name": "Michael Andrews"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

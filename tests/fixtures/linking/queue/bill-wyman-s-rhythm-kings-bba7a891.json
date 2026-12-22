@@ -1,0 +1,66 @@
+{
+ "id": "bba7a891-c554-4513-88e3-896e6d61d1b6",
+ "name": "BILL WYMAN'S RHYTHM KINGS",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bill",
+   "wymans",
+   "rhythm",
+   "kings"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ecf3698d-f86a-4f9b-b462-36e509c7065c",
+      "name": "Bill Wyman’s Rhythm Kings"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "disappearing nightly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ecf3698d-f86a-4f9b-b462-36e509c7065c",
+        "name": "Bill Wyman’s Rhythm Kings"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

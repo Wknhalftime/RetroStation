@@ -1,0 +1,64 @@
+{
+ "id": "51a77505-f8c1-4397-93f7-a3c5c41cf109",
+ "name": "HOT ROD CIRCUIT",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hot",
+   "rod",
+   "circuit"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0e4df37c-a45c-4398-8c74-c2e9b53e3009",
+      "name": "Hot Rod Circuit"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the pharmacist",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0e4df37c-a45c-4398-8c74-c2e9b53e3009",
+        "name": "Hot Rod Circuit"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

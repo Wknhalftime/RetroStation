@@ -1,0 +1,76 @@
+{
+ "id": "ef7d3fba-4bb0-4cc8-8b44-4bcacb6d5685",
+ "name": "BRASSY",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brassy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3617825d-9e4c-409a-b824-7ad1bfc5c7ed",
+      "name": "Brassy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hit em hard",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3617825d-9e4c-409a-b824-7ad1bfc5c7ed",
+        "name": "Brassy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "work it out",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3617825d-9e4c-409a-b824-7ad1bfc5c7ed",
+        "name": "Brassy"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

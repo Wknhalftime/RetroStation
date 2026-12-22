@@ -1,0 +1,62 @@
+{
+ "id": "9f6a8433-5660-4f4f-91ba-f6261d4e4040",
+ "name": "APOPTYGMA BERZERK",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "apoptygma",
+   "berzerk"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:98ed42ad-aafa-46a8-899b-150fa237133a",
+      "name": "Apoptygma Berzerk"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "kathys song come lie next to",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:98ed42ad-aafa-46a8-899b-150fa237133a",
+        "name": "Apoptygma Berzerk"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

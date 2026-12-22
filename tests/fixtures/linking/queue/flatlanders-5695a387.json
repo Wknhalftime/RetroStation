@@ -1,0 +1,76 @@
+{
+ "id": "5695a387-bdc2-46d0-b831-7ed92883b502",
+ "name": "FLATLANDERS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flatlanders"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f68b47aa-a7e0-4e2e-bf6a-f6e23e88fec8",
+      "name": "The Flatlanders"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "julia",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f68b47aa-a7e0-4e2e-bf6a-f6e23e88fec8",
+        "name": "The Flatlanders"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "my wildest dreams grow",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f68b47aa-a7e0-4e2e-bf6a-f6e23e88fec8",
+        "name": "The Flatlanders"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

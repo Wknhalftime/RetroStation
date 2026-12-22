@@ -1,0 +1,54 @@
+{
+ "id": "b2b93991-59c7-4897-92ed-92e29f4ea5a6",
+ "name": "MICHAEL SEMBELLO",
+ "plays": 1381,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "sembello"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fcde7037-181e-437f-9417-60a38958c0fa",
+      "name": "Michael Sembello"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "maniac",
+      "acts": 2
+     },
+     {
+      "title": "automatic man",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "da30200b-aece-4699-8b6d-76f4e7a3d827",
+ "name": "ROSEBUDS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rosebuds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:14714316-e9eb-41d8-9b07-2bf74b3b7b3e",
+      "name": "The Rosebuds"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "kicks in the schoolyard",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:14714316-e9eb-41d8-9b07-2bf74b3b7b3e",
+        "name": "The Rosebuds"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "you better get ready",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:14714316-e9eb-41d8-9b07-2bf74b3b7b3e",
+        "name": "The Rosebuds"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

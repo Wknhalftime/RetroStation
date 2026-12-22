@@ -1,0 +1,68 @@
+{
+ "id": "29472b15-20b5-498e-8ec6-16b15902442f",
+ "name": "JANIS JOPLIN",
+ "plays": 1733,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:76c9a186-75bd-436a-85c0-823e3efddb7f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "janis",
+   "joplin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:76c9a186-75bd-436a-85c0-823e3efddb7f",
+      "name": "Janis Joplin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "move over",
+      "acts": 2
+     },
+     {
+      "title": "half moon",
+      "acts": 1
+     },
+     {
+      "title": "cry baby",
+      "acts": 2
+     },
+     {
+      "title": "mercedes benz",
+      "acts": 1
+     },
+     {
+      "title": "get it while you can",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

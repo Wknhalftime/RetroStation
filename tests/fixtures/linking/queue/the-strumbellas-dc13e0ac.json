@@ -1,0 +1,60 @@
+{
+ "id": "dc13e0ac-6005-41ae-8dad-d5cde68fe46d",
+ "name": "THE STRUMBELLAS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "strumbellas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2a9b17db-4f22-4ffa-a547-4fdfda1ce946",
+      "name": "The Strumbellas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "spirits",
+    "acts": 1,
+    "holder": "mbid:6def3fa9-836f-4b50-8815-b96cc92e63b8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2a9b17db-4f22-4ffa-a547-4fdfda1ce946",
+        "name": "The Strumbellas"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

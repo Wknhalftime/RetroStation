@@ -1,0 +1,96 @@
+{
+ "id": "7bfa3b23-d326-423b-8597-ff5463515bd3",
+ "name": "DAVID RUFFIN",
+ "plays": 101,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "ruffin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3d2ac089-fdc8-4381-a4b5-fcdc7fc36590",
+      "name": "David Ruffin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "walk away from love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3d2ac089-fdc8-4381-a4b5-fcdc7fc36590",
+        "name": "David Ruffin"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:497adaba-e002-49ef-97aa-bc09ba3734e1",
+        "name": "The Ruffin Brothers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "my whole world ended the",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3d2ac089-fdc8-4381-a4b5-fcdc7fc36590",
+        "name": "David Ruffin"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:497adaba-e002-49ef-97aa-bc09ba3734e1",
+        "name": "The Ruffin Brothers"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

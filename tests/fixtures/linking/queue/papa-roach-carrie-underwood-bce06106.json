@@ -1,0 +1,98 @@
+{
+ "id": "bce06106-d5ec-4509-bc38-fa08e8bd0232",
+ "name": "PAPA ROACH & CARRIE UNDERWOOD",
+ "plays": 1317,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "papa",
+   "roach",
+   "carrie",
+   "underwood"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5eb9407-caeb-4303-b383-6929aa94021c",
+      "name": "Papa Roach"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "leave a light on",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:c5eb9407-caeb-4303-b383-6929aa94021c",
+      "name": "Papa Roach"
+     },
+     {
+      "key": "mbid:70f0e309-5418-49b6-a130-666e2f76eecd",
+      "name": "Carrie Underwood"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "leave a light on",
+    "acts": 1,
+    "holder": "mbid:c5eb9407-caeb-4303-b383-6929aa94021c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5eb9407-caeb-4303-b383-6929aa94021c",
+        "name": "Papa Roach"
+       },
+       {
+        "key": "mbid:70f0e309-5418-49b6-a130-666e2f76eecd",
+        "name": "Carrie Underwood"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

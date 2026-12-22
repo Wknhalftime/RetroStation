@@ -1,0 +1,76 @@
+{
+ "id": "49c14c62-dfaa-4f3e-a827-3844c047ae40",
+ "name": "TROUBLE",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "trouble"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2bfd6269-90a6-405e-8ce2-db6ad23a489c",
+      "name": "Trouble"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "at the end of my daze",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2bfd6269-90a6-405e-8ce2-db6ad23a489c",
+        "name": "Trouble"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "bastards will pay",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2bfd6269-90a6-405e-8ce2-db6ad23a489c",
+        "name": "Trouble"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

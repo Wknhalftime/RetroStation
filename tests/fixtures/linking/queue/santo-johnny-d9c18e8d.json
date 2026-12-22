@@ -1,0 +1,62 @@
+{
+ "id": "d9c18e8d-e902-4116-a32c-fb79ce6d6196",
+ "name": "SANTO & JOHNNY",
+ "plays": 45,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "santo",
+   "johnny"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d7aa31ba-5739-427f-a9b5-8f0ce1c1e729",
+      "name": "Santo & Johnny"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sleep walk",
+    "acts": 1,
+    "holder": "mbid:3f0b02ae-bc83-4417-ab1d-055b23d829fe",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d7aa31ba-5739-427f-a9b5-8f0ce1c1e729",
+        "name": "Santo & Johnny"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

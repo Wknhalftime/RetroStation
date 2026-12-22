@@ -1,0 +1,78 @@
+{
+ "id": "82f5e719-405d-4cab-aa60-75abb5158e2c",
+ "name": "MILLI VANILLI",
+ "plays": 117,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "milli",
+   "vanilli"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d3d83a98-4a2e-433c-903c-5b4c79ccb42e",
+      "name": "Milli Vanilli"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blame it on the rain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d3d83a98-4a2e-433c-903c-5b4c79ccb42e",
+        "name": "Milli Vanilli"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "girl you know its true",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d3d83a98-4a2e-433c-903c-5b4c79ccb42e",
+        "name": "Milli Vanilli"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

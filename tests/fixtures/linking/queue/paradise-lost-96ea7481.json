@@ -1,0 +1,78 @@
+{
+ "id": "96ea7481-9490-4334-a3b7-dbb9ac48c4db",
+ "name": "PARADISE LOST",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paradise",
+   "lost"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:10bf95b6-30e3-44f1-817f-45762cdc0de0",
+      "name": "Paradise Lost"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "serpent on the cross",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10bf95b6-30e3-44f1-817f-45762cdc0de0",
+        "name": "Paradise Lost"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "faith divides us death",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10bf95b6-30e3-44f1-817f-45762cdc0de0",
+        "name": "Paradise Lost"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

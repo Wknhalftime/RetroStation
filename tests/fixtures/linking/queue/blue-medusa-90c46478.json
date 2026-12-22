@@ -1,0 +1,78 @@
+{
+ "id": "90c46478-a941-4344-9508-5f4b67766911",
+ "name": "BLUE MEDUSA",
+ "plays": 64,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blue",
+   "medusa"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:66a0df65-4dc6-45d5-bbd5-27b39e9dbc76",
+      "name": "Blue Medusa"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "crocodile",
+    "acts": 1,
+    "holder": "mbid:ba2f4f3b-0293-4bc8-bb94-2f73b5207343",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66a0df65-4dc6-45d5-bbd5-27b39e9dbc76",
+        "name": "Blue Medusa"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "checkmate",
+    "acts": 1,
+    "holder": "mbid:298909e4-ebcb-47b8-95e9-cc53b087fc65",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66a0df65-4dc6-45d5-bbd5-27b39e9dbc76",
+        "name": "Blue Medusa"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

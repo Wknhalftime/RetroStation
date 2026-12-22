@@ -1,0 +1,66 @@
+{
+ "id": "05db1d14-7c84-4fe3-9e79-fae1b3440c97",
+ "name": "WIDOW7",
+ "plays": 81,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "widow7"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4502b4a6-b10b-4ac1-a001-0ebb30f19cc6",
+      "name": "Widow7"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shadow me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4502b4a6-b10b-4ac1-a001-0ebb30f19cc6",
+        "name": "Widow7"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "miserable",
+    "acts": 1,
+    "holder": "mbid:5ccb9a53-092d-4806-b337-470a582893d7",
+    "hits": []
+   }
+  ]
+ }
+}

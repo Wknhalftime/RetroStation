@@ -1,0 +1,43 @@
+{
+ "id": "8543f180-abd6-43ad-a3e2-c2ff722bf93a",
+ "name": "MOTOGRATER",
+ "plays": 364,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "motograter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bf707936-f786-45c3-869c-3f90f4b54c2c",
+      "name": "Motograter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "c34790e8-9afc-48b8-aa2f-d525606a92f4",
+ "name": "SIERRA PILOT",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sierra",
+   "pilot"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d24c6287-bdbb-44df-9a33-c32c173d3c3d",
+      "name": "Sierra Pilot"
+     },
+     {
+      "key": "mbid:8bb5b069-8d34-4f27-ae81-d3d6a0906eb5",
+      "name": "Devour the Day"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "devour",
+      "day"
+     ],
+     "bystanders": [
+      "mbid:8bb5b069-8d34-4f27-ae81-d3d6a0906eb5"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "replicants",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d24c6287-bdbb-44df-9a33-c32c173d3c3d",
+        "name": "Sierra Pilot"
+       },
+       {
+        "key": "mbid:8bb5b069-8d34-4f27-ae81-d3d6a0906eb5",
+        "name": "Devour the Day"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "f726ada6-6cb1-4a45-802f-afde9755c41b",
+ "name": "VHS OR BETA",
+ "plays": 94,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vhs",
+   "or",
+   "beta"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:632fa908-1fff-4446-a600-72fa41f76a20",
+      "name": "VHS or Beta"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "night on fire",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:632fa908-1fff-4446-a600-72fa41f76a20",
+        "name": "VHS or Beta"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   },
+   {
+    "title": "no cabaret",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:632fa908-1fff-4446-a600-72fa41f76a20",
+        "name": "VHS or Beta"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "e87da07a-b764-489d-a510-b3a44aae68cd",
+ "name": "DELFONICS",
+ "plays": 115,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "delfonics"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cfe0dee4-4409-46e3-bbf2-edac88971132",
+      "name": "The Delfonics"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "la la means i love you",
+    "acts": 1,
+    "holder": "mbid:e5257dc5-1edd-4fca-b7e6-1158e00522c8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cfe0dee4-4409-46e3-bbf2-edac88971132",
+        "name": "The Delfonics"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "didnt i blow your mind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cfe0dee4-4409-46e3-bbf2-edac88971132",
+        "name": "The Delfonics"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

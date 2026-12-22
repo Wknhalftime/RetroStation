@@ -1,0 +1,81 @@
+{
+ "id": "0a4806ef-d84c-49ea-b14d-5f31fe2190b7",
+ "name": "GRASS ROOTS",
+ "plays": 5303,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "grass",
+   "roots"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3452655c-831e-4552-935a-729129df92da",
+      "name": "The Grass Roots"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "midnight confessions",
+      "acts": 1
+     },
+     {
+      "title": "temptation eyes",
+      "acts": 1
+     },
+     {
+      "title": "lets live for today",
+      "acts": 1
+     },
+     {
+      "title": "id wait a million years",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:34ec9a8d-c65b-48fd-bcdd-aad2f72fdb47",
+      "name": "Love"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": []
+ }
+}

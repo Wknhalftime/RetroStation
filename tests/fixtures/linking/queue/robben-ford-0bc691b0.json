@@ -1,0 +1,126 @@
+{
+ "id": "0bc691b0-cc28-4441-a310-83557c57c44b",
+ "name": "ROBBEN FORD",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robben",
+   "ford"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9c17c956-de06-4463-9a87-234652c306dc",
+      "name": "Robben Ford"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lovin cup",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c17c956-de06-4463-9a87-234652c306dc",
+        "name": "Robben Ford"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9a954426-5fbe-4f82-a67f-0a48d5524647",
+        "name": "Robben Ford & The Blue Line"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6410628b-a242-4599-acfc-927b62a924d0",
+        "name": "The Ford Blues Band"
+       },
+       {
+        "key": "mbid:9c17c956-de06-4463-9a87-234652c306dc",
+        "name": "Robben Ford"
+       },
+       {
+        "key": "mbid:203f7612-e343-4481-9500-da15010b24ee",
+        "name": "Chris Cain"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "talk to your daughter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c17c956-de06-4463-9a87-234652c306dc",
+        "name": "Robben Ford"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9a954426-5fbe-4f82-a67f-0a48d5524647",
+        "name": "Robben Ford & The Blue Line"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f1f81989-dfa9-4bd3-805e-dcf3900c43e3",
+        "name": "Larry Carlton"
+       },
+       {
+        "key": "mbid:9c17c956-de06-4463-9a87-234652c306dc",
+        "name": "Robben Ford"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

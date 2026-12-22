@@ -1,0 +1,62 @@
+{
+ "id": "5fbb69be-44f8-4f47-821f-67074aa8e822",
+ "name": "DAVID NAUGHTON",
+ "plays": 287,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "naughton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9d96b244-617f-46a2-9b71-302f4bd44003",
+      "name": "David Naughton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "makin it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9d96b244-617f-46a2-9b71-302f4bd44003",
+        "name": "David Naughton"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   }
+  ]
+ }
+}

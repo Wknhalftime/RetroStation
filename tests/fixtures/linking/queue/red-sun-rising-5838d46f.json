@@ -1,0 +1,60 @@
+{
+ "id": "5838d46f-f29f-4a70-a1ea-c1a679679dc2",
+ "name": "RED SUN RISING",
+ "plays": 1275,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "red",
+   "sun",
+   "rising"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cf02d468-f916-46a6-b110-82fa1dc3eb5f",
+      "name": "Red Sun Rising"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "the otherside",
+      "acts": 1
+     },
+     {
+      "title": "veins",
+      "acts": 1
+     },
+     {
+      "title": "deathwish",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

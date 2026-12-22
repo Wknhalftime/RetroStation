@@ -1,0 +1,62 @@
+{
+ "id": "6f221e84-4485-4e13-b5d3-db2ba680e45d",
+ "name": "VON BONDIES",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "von",
+   "bondies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2db9d3bf-c1da-45a9-a635-e19bdc3c1add",
+      "name": "The Von Bondies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cmon cmon",
+    "acts": 1,
+    "holder": "mbid:80ccfede-c258-4575-a7ad-c982e9932e0f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2db9d3bf-c1da-45a9-a635-e19bdc3c1add",
+        "name": "The Von Bondies"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

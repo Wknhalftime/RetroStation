@@ -1,0 +1,62 @@
+{
+ "id": "796712c3-e7e1-4a8c-8e93-f1353bb9bfc8",
+ "name": "RONNY & DAYTONAS",
+ "plays": 170,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ronny",
+   "daytonas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cf87d94a-c537-464e-9a6a-4f621cc154ad",
+      "name": "Ronny & the Daytonas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gto",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf87d94a-c537-464e-9a6a-4f621cc154ad",
+        "name": "Ronny & the Daytonas"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

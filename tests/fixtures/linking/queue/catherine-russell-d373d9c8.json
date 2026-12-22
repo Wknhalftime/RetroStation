@@ -1,0 +1,62 @@
+{
+ "id": "d373d9c8-4d9b-44b5-8632-867dc75b93c0",
+ "name": "CATHERINE RUSSELL",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "catherine",
+   "russell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4abc9193-5f45-499a-9ffa-1a819d0a6afd",
+      "name": "Catherine Russell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "new speedway boogie",
+    "acts": 1,
+    "holder": "mbid:6faa7ca7-0d99-4a5e-bfa6-1fd5037520c6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4abc9193-5f45-499a-9ffa-1a819d0a6afd",
+        "name": "Catherine Russell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

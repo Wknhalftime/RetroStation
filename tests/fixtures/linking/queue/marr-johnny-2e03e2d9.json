@@ -1,0 +1,32 @@
+{
+ "id": "2e03e2d9-7657-4e77-adae-9c828a7596c7",
+ "name": "MARR, JOHNNY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marr",
+   "johnny"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "dont think twice its",
+    "acts": 1,
+    "holder": "mbid:92d37892-6186-4459-9cc1-f0dde57652d0",
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "eb6b584f-10be-41c7-8f72-1a633b9097dd",
+ "name": "YOUNGBLOODS",
+ "plays": 1166,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "youngbloods"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:88044f02-113a-4176-b09b-b786ef6ffbb4",
+      "name": "The Youngbloods"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "darkness darkness",
+    "acts": 1,
+    "holder": "mbid:bd53f9a7-8be9-46b0-bf7d-1deea3cb57bc",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:88044f02-113a-4176-b09b-b786ef6ffbb4",
+        "name": "The Youngbloods"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "sunlight",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:88044f02-113a-4176-b09b-b786ef6ffbb4",
+        "name": "The Youngbloods"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

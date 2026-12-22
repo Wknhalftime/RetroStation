@@ -1,0 +1,29 @@
+{
+ "id": "c7e8e56a-e29c-4ee7-91b1-2d4d12b76a5c",
+ "name": "SLY/FAMILY STONE W/STEVEN TYLE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sly",
+   "family",
+   "stone",
+   "w",
+   "steven",
+   "tyle"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

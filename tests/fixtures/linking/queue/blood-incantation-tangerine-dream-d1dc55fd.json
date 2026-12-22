@@ -1,0 +1,34 @@
+{
+ "id": "d1dc55fd-538e-4b9c-8e0f-5acfcac73846",
+ "name": "Blood Incantation/Tangerine Dream",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blood",
+   "incantation",
+   "tangerine",
+   "dream"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the stargate tablet ii",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

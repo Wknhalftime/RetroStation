@@ -1,0 +1,105 @@
+{
+ "id": "5860336f-4b75-4478-80f1-7c2259b2487c",
+ "name": "BOB MARLEY",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "marley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ed2ac1e9-d51d-4eff-a2c2-85e81abd6360",
+      "name": "Bob Marley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:c296e10c-110a-4103-9e77-47bfebb7fb2e",
+      "name": "Bob Marley & The Wailers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "wailers"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "slogans f eric clapton",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c296e10c-110a-4103-9e77-47bfebb7fb2e",
+        "name": "Bob Marley & The Wailers"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c296e10c-110a-4103-9e77-47bfebb7fb2e",
+        "name": "Bob Marley & The Wailers"
+       },
+       {
+        "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+        "name": "Eric Clapton"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ed2ac1e9-d51d-4eff-a2c2-85e81abd6360",
+        "name": "Bob Marley"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

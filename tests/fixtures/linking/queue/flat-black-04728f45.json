@@ -1,0 +1,54 @@
+{
+ "id": "04728f45-1659-4b5e-b773-8825a47f9b69",
+ "name": "FLAT BLACK",
+ "plays": 306,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flat",
+   "black"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:19536a4d-988e-466a-bd5b-9eb96009013f",
+      "name": "FLAT BLACK"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "a bit of lightning",
+      "acts": 1
+     },
+     {
+      "title": "its your lack of respect",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

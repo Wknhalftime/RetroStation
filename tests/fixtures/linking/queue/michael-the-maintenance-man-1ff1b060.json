@@ -1,0 +1,33 @@
+{
+ "id": "1ff1b060-56c4-40ac-9a8b-b5ce1e5758b7",
+ "name": "MICHAEL THE MAINTENANCE  MAN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "maintenance",
+   "man"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "me and mrs claus",
+    "acts": 1,
+    "holder": "artist:b17c6ae3-d220-4b88-9342-b5468f06ac3c",
+    "hits": []
+   }
+  ]
+ }
+}

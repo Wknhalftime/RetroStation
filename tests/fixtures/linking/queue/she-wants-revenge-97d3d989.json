@@ -1,0 +1,80 @@
+{
+ "id": "97d3d989-b5b4-42f7-ab5b-c9b0250e401f",
+ "name": "SHE WANTS REVENGE",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "she",
+   "wants",
+   "revenge"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f434ae2b-b203-490d-a8ac-aa9cd51c0e73",
+      "name": "She Wants Revenge"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tear you apart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f434ae2b-b203-490d-a8ac-aa9cd51c0e73",
+        "name": "She Wants Revenge"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   },
+   {
+    "title": "red flags and long nights",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f434ae2b-b203-490d-a8ac-aa9cd51c0e73",
+        "name": "She Wants Revenge"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "cea5092b-9c46-4eee-9599-ac7e16944ee8",
+ "name": "DEAD BOYS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dead",
+   "boys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7e2cf7cc-211e-4588-9069-b3126a29d1b1",
+      "name": "Dead Boys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sonic reducer",
+    "acts": 1,
+    "holder": "mbid:83b9cbe7-9857-49e2-ab8e-b57b01038103",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7e2cf7cc-211e-4588-9069-b3126a29d1b1",
+        "name": "Dead Boys"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

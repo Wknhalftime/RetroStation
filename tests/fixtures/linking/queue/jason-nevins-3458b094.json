@@ -1,0 +1,88 @@
+{
+ "id": "3458b094-2510-4166-bf2f-0d3beb223145",
+ "name": "JASON NEVINS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jason",
+   "nevins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c9df45d4-b84b-499f-ae58-3d5a4b94d5e8",
+      "name": "Jason Nevins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im in heaven f holly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c9df45d4-b84b-499f-ae58-3d5a4b94d5e8",
+        "name": "Jason Nevins"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c9df45d4-b84b-499f-ae58-3d5a4b94d5e8",
+        "name": "Jason Nevins"
+       },
+       {
+        "key": "mbid:cfb400f8-e51a-42ec-b8a1-4d47d0d27b1e",
+        "name": "Holly James"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c9df45d4-b84b-499f-ae58-3d5a4b94d5e8",
+        "name": "Jason Nevins"
+       },
+       {
+        "key": "mbid:62690fb2-1898-4b65-adf2-d5d2056efc05",
+        "name": "U.K.N.Y."
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

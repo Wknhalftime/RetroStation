@@ -1,0 +1,137 @@
+{
+ "id": "9dc66658-79ab-4924-8b60-3143cdc7575a",
+ "name": "HOUSTON",
+ "plays": 627,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "houston"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:50840ae7-d000-4858-8aac-bd776a12dafa",
+      "name": "Prince Paul"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i like that f chingy n dogg",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7b856335-76b2-4787-86ea-c2619383cbb7",
+        "name": "Houston"
+       },
+       {
+        "key": "mbid:2c311e1d-5da3-4ffb-a46e-572981b5849f",
+        "name": "Chingy"
+       },
+       {
+        "key": "mbid:d0791823-9eee-4754-90f8-ecad01f40645",
+        "name": "I‐20"
+       },
+       {
+        "key": "mbid:405528df-2632-4730-80fc-83e775a97651",
+        "name": "Nate Dogg"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7b856335-76b2-4787-86ea-c2619383cbb7",
+        "name": "Houston"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:405528df-2632-4730-80fc-83e775a97651",
+        "name": "Nate Dogg"
+       },
+       {
+        "key": "mbid:2c311e1d-5da3-4ffb-a46e-572981b5849f",
+        "name": "Chingy"
+       },
+       {
+        "key": "mbid:7b856335-76b2-4787-86ea-c2619383cbb7",
+        "name": "Houston"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:125ec42a-7229-4250-afc5-e057484327fe",
+        "name": "[unknown]"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8b2aa5b4-54e2-4e2b-a774-ebd2570313da",
+        "name": "Houston"
+       },
+       {
+        "key": "mbid:2c311e1d-5da3-4ffb-a46e-572981b5849f",
+        "name": "Chingy"
+       },
+       {
+        "key": "mbid:405528df-2632-4730-80fc-83e775a97651",
+        "name": "Nate Dogg"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7b856335-76b2-4787-86ea-c2619383cbb7",
+        "name": "Houston"
+       },
+       {
+        "key": "mbid:d0791823-9eee-4754-90f8-ecad01f40645",
+        "name": "I‐20"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

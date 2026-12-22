@@ -1,0 +1,29 @@
+{
+ "id": "f822580a-e91b-441a-bf60-fe76a16d0728",
+ "name": "ROD STEWART F/CEE LO GREEN",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rod",
+   "stewart",
+   "f",
+   "cee",
+   "lo",
+   "green"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

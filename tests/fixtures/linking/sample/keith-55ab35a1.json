@@ -1,0 +1,78 @@
+{
+ "id": "55ab35a1-231d-40a5-81c8-7f8b0831840a",
+ "name": "KEITH",
+ "plays": 56,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:dbd11eca-af4a-449a-8f0a-bcba998ad61c": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "keith"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dbd11eca-af4a-449a-8f0a-bcba998ad61c",
+      "name": "Keith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "986",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbd11eca-af4a-449a-8f0a-bcba998ad61c",
+        "name": "Keith"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "aint gonna lie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbd11eca-af4a-449a-8f0a-bcba998ad61c",
+        "name": "Keith"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "id": "b6d51175-3e55-4635-8972-2847d4f83ab7",
+ "name": "TOO $HORT",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "too",
+   "hort"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8e0fe7bd-bd17-4d25-9b68-1e6a60705477",
+      "name": "Too $hort"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:8e0fe7bd-bd17-4d25-9b68-1e6a60705477",
+      "name": "Too $hort"
+     },
+     {
+      "key": "mbid:243c6f61-d83b-4459-bebd-5899df0da111",
+      "name": "Lil Jon & The East Side Boyz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "lil",
+      "jon",
+      "east",
+      "side",
+      "boyz"
+     ],
+     "bystanders": [
+      "mbid:243c6f61-d83b-4459-bebd-5899df0da111"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shake that monkey f lil jon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8e0fe7bd-bd17-4d25-9b68-1e6a60705477",
+        "name": "Too $hort"
+       },
+       {
+        "key": "mbid:243c6f61-d83b-4459-bebd-5899df0da111",
+        "name": "Lil Jon & The East Side Boyz"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8e0fe7bd-bd17-4d25-9b68-1e6a60705477",
+        "name": "Too $hort"
+       },
+       {
+        "key": "mbid:a449973b-074b-4cf0-a4d6-f11fa2d1073f",
+        "name": "E‐40"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8e0fe7bd-bd17-4d25-9b68-1e6a60705477",
+        "name": "Too $hort"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

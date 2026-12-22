@@ -1,0 +1,73 @@
+{
+ "id": "5c9303fb-b132-4b9e-8501-2b6567908dbe",
+ "name": "ONLY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "only"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a0ef7e1d-44ff-4039-9435-7d5fefdeecc9",
+      "name": "[theatre]"
+     },
+     {
+      "key": "mbid:4441bda8-61a5-4922-baee-0f034db4298c",
+      "name": "Pippa Duffy"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "theatre",
+      "pippa",
+      "duffy"
+     ],
+     "bystanders": [
+      "mbid:4441bda8-61a5-4922-baee-0f034db4298c",
+      "mbid:a0ef7e1d-44ff-4039-9435-7d5fefdeecc9"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what have i",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a0ef7e1d-44ff-4039-9435-7d5fefdeecc9",
+        "name": "[theatre]"
+       },
+       {
+        "key": "mbid:4441bda8-61a5-4922-baee-0f034db4298c",
+        "name": "Pippa Duffy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

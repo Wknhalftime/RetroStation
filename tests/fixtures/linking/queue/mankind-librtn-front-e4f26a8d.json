@@ -1,0 +1,33 @@
+{
+ "id": "e4f26a8d-88e1-43ef-b299-910a6c9694ab",
+ "name": "MANKIND LIBRTN FRONT",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mankind",
+   "librtn",
+   "front"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "warm strong numb",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

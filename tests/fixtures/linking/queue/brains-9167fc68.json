@@ -1,0 +1,60 @@
+{
+ "id": "9167fc68-ca8f-4ffb-848f-9fac8a886bdc",
+ "name": "BRAINS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brains"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2f179135-b60c-4f8c-bfaf-8cf170bede4b",
+      "name": "The Brains"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "money changes everything",
+    "acts": 1,
+    "holder": "mbid:7bd9e20e-74b9-446a-a2ed-a223f82a36e7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f179135-b60c-4f8c-bfaf-8cf170bede4b",
+        "name": "The Brains"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

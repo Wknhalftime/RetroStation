@@ -1,0 +1,68 @@
+{
+ "id": "80141aec-39e6-481d-8456-217fa7fcc2cc",
+ "name": "BLACK UHURU",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "uhuru"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8ee00333-ec2c-439b-a619-ae160aca2a15",
+      "name": "Black Uhuru"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what is life",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8ee00333-ec2c-439b-a619-ae160aca2a15",
+        "name": "Black Uhuru"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "spongji reggae",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

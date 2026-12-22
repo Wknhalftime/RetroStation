@@ -1,0 +1,31 @@
+{
+ "id": "283849f7-1ece-4bbe-8735-3a658560efb4",
+ "name": "LONGFELLOW",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "longfellow"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "brooklyn",
+    "acts": 1,
+    "holder": "mbid:822e92ef-72ea-42e0-9af1-b987816b487a",
+    "hits": []
+   }
+  ]
+ }
+}

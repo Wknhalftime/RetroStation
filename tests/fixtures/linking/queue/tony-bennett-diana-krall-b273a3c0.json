@@ -1,0 +1,74 @@
+{
+ "id": "b273a3c0-14ca-4e52-98c6-56eca6cf9d55",
+ "name": "TONY BENNETT/DIANA KRALL",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tony",
+   "bennett",
+   "diana",
+   "krall"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8be0594f-8c13-46bb-ab06-f93ffba5c776",
+      "name": "Tony Bennett"
+     },
+     {
+      "key": "mbid:67d2cb7a-9ddb-4a7f-82bf-5a2d1a038e98",
+      "name": "Diana Krall"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the best is yet to come",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8be0594f-8c13-46bb-ab06-f93ffba5c776",
+        "name": "Tony Bennett"
+       },
+       {
+        "key": "mbid:67d2cb7a-9ddb-4a7f-82bf-5a2d1a038e98",
+        "name": "Diana Krall"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

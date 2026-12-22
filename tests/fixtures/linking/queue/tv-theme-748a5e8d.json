@@ -1,0 +1,38 @@
+{
+ "id": "748a5e8d-342f-4836-b3b6-977427ec0387",
+ "name": "TV THEME",
+ "plays": 78,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tv",
+   "theme"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the young ones",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "spiderman theme",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

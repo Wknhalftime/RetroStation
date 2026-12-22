@@ -1,0 +1,74 @@
+{
+ "id": "dafe4a00-6652-467c-a749-3f306336e1c7",
+ "name": "B.B. KING/KOKO TAYLOR",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bb",
+   "king",
+   "koko",
+   "taylor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+      "name": "B.B. King"
+     },
+     {
+      "key": "mbid:9ebffe22-c6e0-49bc-a6c2-f79a97bc38b3",
+      "name": "Koko Taylor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "something you got",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+        "name": "B.B. King"
+       },
+       {
+        "key": "mbid:9ebffe22-c6e0-49bc-a6c2-f79a97bc38b3",
+        "name": "Koko Taylor"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

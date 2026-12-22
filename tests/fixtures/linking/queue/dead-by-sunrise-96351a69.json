@@ -1,0 +1,64 @@
+{
+ "id": "96351a69-a723-4d6c-b803-afc205cfeea5",
+ "name": "DEAD BY SUNRISE",
+ "plays": 298,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dead",
+   "by",
+   "sunrise"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:10a0bbc1-4236-4de2-b827-f9fc25f3655c",
+      "name": "Dead by Sunrise"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "crawl back in",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10a0bbc1-4236-4de2-b827-f9fc25f3655c",
+        "name": "Dead by Sunrise"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

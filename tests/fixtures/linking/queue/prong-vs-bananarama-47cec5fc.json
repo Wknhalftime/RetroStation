@@ -1,0 +1,26 @@
+{
+ "id": "47cec5fc-b366-45e0-9b91-c204499ad414",
+ "name": "Prong vs Bananarama",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "prong",
+   "vs",
+   "bananarama"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

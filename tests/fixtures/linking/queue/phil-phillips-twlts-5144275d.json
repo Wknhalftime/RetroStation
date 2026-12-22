@@ -1,0 +1,33 @@
+{
+ "id": "5144275d-d2c1-4a81-8e22-ffb26586d730",
+ "name": "PHIL PHILLIPS/TWLTS",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "phil",
+   "phillips",
+   "twlts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "sea of love",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

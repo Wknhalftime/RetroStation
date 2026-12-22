@@ -1,0 +1,132 @@
+{
+ "id": "1525471f-f441-4431-bfbc-8315710af695",
+ "name": "JIMMIE DALE GILMORE",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmie",
+   "dale",
+   "gilmore"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:631b4595-2539-43cb-b3f5-57794ed2aff2",
+      "name": "Jimmie Dale Gilmore"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dallas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:631b4595-2539-43cb-b3f5-57794ed2aff2",
+        "name": "Jimmie Dale Gilmore"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1af93f55-e8be-4b20-9d71-3bbd435f5223",
+        "name": "Butch Hancock"
+       },
+       {
+        "key": "mbid:631b4595-2539-43cb-b3f5-57794ed2aff2",
+        "name": "Jimmie Dale Gilmore"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b9a06530-1241-4162-836f-7b8e79deaa58",
+        "name": "10,000 Maniacs"
+       },
+       {
+        "key": "mbid:631b4595-2539-43cb-b3f5-57794ed2aff2",
+        "name": "Jimmie Dale Gilmore"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tonight i think im gonna go",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:631b4595-2539-43cb-b3f5-57794ed2aff2",
+        "name": "Jimmie Dale Gilmore"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1af93f55-e8be-4b20-9d71-3bbd435f5223",
+        "name": "Butch Hancock"
+       },
+       {
+        "key": "mbid:631b4595-2539-43cb-b3f5-57794ed2aff2",
+        "name": "Jimmie Dale Gilmore"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:631b4595-2539-43cb-b3f5-57794ed2aff2",
+        "name": "Jimmie Dale Gilmore"
+       },
+       {
+        "key": "mbid:f68b47aa-a7e0-4e2e-bf6a-f6e23e88fec8",
+        "name": "The Flatlanders"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

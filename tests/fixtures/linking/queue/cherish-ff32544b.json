@@ -1,0 +1,73 @@
+{
+ "id": "ff32544b-3202-49ac-9785-ed971fbbe682",
+ "name": "CHERISH",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cherish"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e82500a8-70ce-46ad-a028-b0690420d560",
+      "name": "Cherish"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "miss p",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e82500a8-70ce-46ad-a028-b0690420d560",
+        "name": "Cherish"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e82500a8-70ce-46ad-a028-b0690420d560",
+        "name": "Cherish"
+       },
+       {
+        "key": "mbid:f545eed4-cd4c-40a3-89c0-edf4d195e52e",
+        "name": "Da Brat"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

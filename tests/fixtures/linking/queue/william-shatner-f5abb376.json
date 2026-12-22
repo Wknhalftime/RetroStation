@@ -1,0 +1,168 @@
+{
+ "id": "f5abb376-7f77-4238-b523-1725cfc27d84",
+ "name": "WILLIAM SHATNER",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "william",
+   "shatner"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a406a684-7c88-442b-836d-3b9b67bbc91d",
+      "name": "William Shatner"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:a406a684-7c88-442b-836d-3b9b67bbc91d",
+      "name": "William Shatner"
+     },
+     {
+      "key": "mbid:656b39fb-979c-4c57-bb87-61d1a8eb38d1",
+      "name": "Henry Rollins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "henry",
+      "rollins"
+     ],
+     "bystanders": [
+      "mbid:656b39fb-979c-4c57-bb87-61d1a8eb38d1"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "common people",
+    "acts": 1,
+    "holder": "artist:d4f6df26-5de6-4154-93a7-048bcdb79742",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a406a684-7c88-442b-836d-3b9b67bbc91d",
+        "name": "William Shatner"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a406a684-7c88-442b-836d-3b9b67bbc91d",
+        "name": "William Shatner"
+       },
+       {
+        "key": "mbid:07f6d469-38f3-46da-9cfa-2f532422b84e",
+        "name": "Joe Jackson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "jingle bells f rollins punk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a406a684-7c88-442b-836d-3b9b67bbc91d",
+        "name": "William Shatner"
+       },
+       {
+        "key": "mbid:656b39fb-979c-4c57-bb87-61d1a8eb38d1",
+        "name": "Henry Rollins"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "i cant get behind that",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a406a684-7c88-442b-836d-3b9b67bbc91d",
+        "name": "William Shatner"
+       },
+       {
+        "key": "mbid:656b39fb-979c-4c57-bb87-61d1a8eb38d1",
+        "name": "Henry Rollins"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a406a684-7c88-442b-836d-3b9b67bbc91d",
+        "name": "William Shatner"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "lucy in the sky with diamonds",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a406a684-7c88-442b-836d-3b9b67bbc91d",
+        "name": "William Shatner"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "f9b1762d-3c52-4f56-9a2e-f5806b2e8626",
+ "name": "OLIVER",
+ "plays": 1194,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "oliver"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a3ce2ff1-db41-4337-9c3c-6e19667ca5ac",
+      "name": "Oliver"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "good morning starshine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a3ce2ff1-db41-4337-9c3c-6e19667ca5ac",
+        "name": "Oliver"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "jean",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a3ce2ff1-db41-4337-9c3c-6e19667ca5ac",
+        "name": "Oliver"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

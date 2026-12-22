@@ -1,0 +1,62 @@
+{
+ "id": "2caa24ed-acb8-4118-b7e4-b54159e4937c",
+ "name": "INGRID LUCIA",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ingrid",
+   "lucia"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0d1500b0-9f6d-4837-931d-9fa1c02a019d",
+      "name": "Ingrid Lucia"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "zat you santa claus",
+    "acts": 1,
+    "holder": "mbid:eea8a864-fcda-4602-9569-38ab446decd6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0d1500b0-9f6d-4837-931d-9fa1c02a019d",
+        "name": "Ingrid Lucia"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

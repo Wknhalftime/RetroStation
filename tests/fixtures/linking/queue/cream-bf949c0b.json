@@ -1,0 +1,76 @@
+{
+ "id": "bf949c0b-1f31-443a-b9eb-775fff965ac9",
+ "name": "CREAM",
+ "plays": 549,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cream"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:04cd0cfd-bfd1-4c36-bc38-95c35e2c045f",
+      "name": "Cream"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "white room",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:04cd0cfd-bfd1-4c36-bc38-95c35e2c045f",
+        "name": "Cream"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "sunshine of your love",
+    "acts": 1,
+    "holder": "mbid:4f1949ab-fefd-4bf3-9317-814084c29cc0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:04cd0cfd-bfd1-4c36-bc38-95c35e2c045f",
+        "name": "Cream"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

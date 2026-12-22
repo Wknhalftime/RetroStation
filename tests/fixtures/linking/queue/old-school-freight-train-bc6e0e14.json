@@ -1,0 +1,66 @@
+{
+ "id": "bc6e0e14-af86-4f83-8ee7-fe09eda22939",
+ "name": "OLD SCHOOL FREIGHT TRAIN",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "old",
+   "school",
+   "freight",
+   "train"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e41a36e5-7a98-427f-a26f-73d34b0ab3f9",
+      "name": "Old School Freight Train"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "heart of glass",
+    "acts": 1,
+    "holder": "mbid:4d2956d1-a3f7-44bb-9a41-67563e1a0c94",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e41a36e5-7a98-427f-a26f-73d34b0ab3f9",
+        "name": "Old School Freight Train"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

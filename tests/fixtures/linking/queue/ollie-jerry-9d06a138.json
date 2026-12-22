@@ -1,0 +1,151 @@
+{
+ "id": "9d06a138-76f3-4d80-821b-a1b26e6de867",
+ "name": "OLLIE & JERRY",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ollie",
+   "jerry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:df5482f2-1007-41dc-b5a8-118f12ad0afe",
+      "name": "Ollie & Jerry"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "breakintheres no stopping",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:df5482f2-1007-41dc-b5a8-118f12ad0afe",
+        "name": "Ollie & Jerry"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6f191c70-1345-4ea5-b7af-5db9ee50d7c0",
+        "name": "Rob Base & D.J. E‐Z Rock"
+       },
+       {
+        "key": "mbid:527c65d1-9fdb-4482-8796-dde2980bd63a",
+        "name": "Neneh Cherry"
+       },
+       {
+        "key": "mbid:b013686b-0fa5-4e88-a5bc-f941efc7855a",
+        "name": "Trio"
+       },
+       {
+        "key": "mbid:6d6faafd-2e49-4ec1-bedc-71c6f46f0dfd",
+        "name": "Shannon"
+       },
+       {
+        "key": "mbid:faaf4f84-7751-4613-9903-32c9d6a49741",
+        "name": "Grandmaster Melle Mel"
+       },
+       {
+        "key": "mbid:16da4997-78e1-4837-85f6-9247d10cde1f",
+        "name": "Tone‐Lōc"
+       },
+       {
+        "key": "mbid:f53973d3-9573-4195-b77f-1c734d6bac3f",
+        "name": "The Rock Steady Crew"
+       },
+       {
+        "key": "mbid:2abf0a10-e80f-4c10-99bb-3fbe650cc7f0",
+        "name": "Break Machine"
+       },
+       {
+        "key": "mbid:df5482f2-1007-41dc-b5a8-118f12ad0afe",
+        "name": "Ollie & Jerry"
+       },
+       {
+        "key": "mbid:58e2800d-991d-4fe9-860b-1d27931ae8de",
+        "name": "Paul Hardcastle"
+       },
+       {
+        "key": "mbid:cc3c8231-3f07-49da-88fa-04986e954a9a",
+        "name": "Malcolm McLaren"
+       },
+       {
+        "key": "mbid:154130ca-47d4-4dcc-80f1-4d6abafcaaae",
+        "name": "The World’s Famous Supreme Team"
+       },
+       {
+        "key": "mbid:3bd08e76-bf53-4b16-82ee-63f95ca5cdae",
+        "name": "Harold Faltermeyer"
+       },
+       {
+        "key": "mbid:c616aef1-e21f-46f8-864f-b7bad96f41b2",
+        "name": "Yello"
+       },
+       {
+        "key": "mbid:adbd993c-fd28-4885-ad2d-0349546119ab",
+        "name": "Freeez"
+       },
+       {
+        "key": "mbid:58e2800d-991d-4fe9-860b-1d27931ae8de",
+        "name": "Paul Hardcastle"
+       },
+       {
+        "key": "mbid:c616aef1-e21f-46f8-864f-b7bad96f41b2",
+        "name": "Yello"
+       },
+       {
+        "key": "mbid:2abf0a10-e80f-4c10-99bb-3fbe650cc7f0",
+        "name": "Break Machine"
+       },
+       {
+        "key": "mbid:8f3efffd-4045-4074-bc4b-746d224084be",
+        "name": "Krush"
+       },
+       {
+        "key": "mbid:900e9144-019d-4043-86cb-ec0e127c39d0",
+        "name": "Chaka Khan"
+       },
+       {
+        "key": "mbid:27613b78-1b9d-4ec3-9db5-fa0743465fdd",
+        "name": "Herbie Hancock"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

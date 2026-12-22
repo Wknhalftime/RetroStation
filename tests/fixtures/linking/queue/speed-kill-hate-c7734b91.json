@@ -1,0 +1,64 @@
+{
+ "id": "c7734b91-5c35-4bcd-b5d9-d53d29ac5200",
+ "name": "SPEED KILL HATE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "speed",
+   "kill",
+   "hate"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:24413459-f34a-4c00-95ca-0da2496fd58d",
+      "name": "/Speed\\Kill/Hate\\"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "written in blood",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:24413459-f34a-4c00-95ca-0da2496fd58d",
+        "name": "/Speed\\Kill/Hate\\"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "id": "208e397c-057f-4ae7-837d-124a1aa27cb5",
+ "name": "EDGAR WINTER",
+ "plays": 2773,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "edgar",
+   "winter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d1c7bef2-12cb-4fe8-b9bc-3b58e3ac0c5c",
+      "name": "The Edgar Winter Group"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "group"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "free ride",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

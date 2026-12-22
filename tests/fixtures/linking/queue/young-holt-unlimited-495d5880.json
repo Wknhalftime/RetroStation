@@ -1,0 +1,62 @@
+{
+ "id": "495d5880-bc79-4bbb-b600-0b204d313f50",
+ "name": "YOUNG-HOLT UNLIMITED",
+ "plays": 343,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "young-holt",
+   "unlimited"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:20da153b-cb7c-487d-a4fe-0bd5c9b4b003",
+      "name": "Young–Holt Unlimited"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "soulful strut",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:20da153b-cb7c-487d-a4fe-0bd5c9b4b003",
+        "name": "Young–Holt Unlimited"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

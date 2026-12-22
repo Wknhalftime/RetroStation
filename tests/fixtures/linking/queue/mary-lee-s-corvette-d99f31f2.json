@@ -1,0 +1,64 @@
+{
+ "id": "d99f31f2-1395-4d89-bebf-3d726c1fc311",
+ "name": "MARY LEE'S CORVETTE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mary",
+   "lees",
+   "corvette"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c0ef3bec-1e2e-46b3-a826-7887349739f9",
+      "name": "Mary Lee’s Corvette"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tangled up in blue",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c0ef3bec-1e2e-46b3-a826-7887349739f9",
+        "name": "Mary Lee’s Corvette"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

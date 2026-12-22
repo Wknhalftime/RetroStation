@@ -1,0 +1,80 @@
+{
+ "id": "f181c7eb-3d99-4e2e-961b-8779883a0de9",
+ "name": "JONAH SMITH",
+ "plays": 35,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:705aa29a-8406-48d5-b537-9a1482678728": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jonah",
+   "smith"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:705aa29a-8406-48d5-b537-9a1482678728",
+      "name": "Jonah Smith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my morning scene",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:705aa29a-8406-48d5-b537-9a1482678728",
+        "name": "Jonah Smith"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "when we say goodnight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:705aa29a-8406-48d5-b537-9a1482678728",
+        "name": "Jonah Smith"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

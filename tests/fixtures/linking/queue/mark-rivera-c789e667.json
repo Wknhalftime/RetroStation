@@ -1,0 +1,62 @@
+{
+ "id": "c789e667-35a8-48aa-abc4-4bde2d915010",
+ "name": "MARK RIVERA",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mark",
+   "rivera"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:68868bf5-7b90-4367-ba5d-a26871b5c206",
+      "name": "Mark Rivera"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "money money money",
+    "acts": 1,
+    "holder": "mbid:d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:68868bf5-7b90-4367-ba5d-a26871b5c206",
+        "name": "Mark Rivera"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "7669fd2f-3ffa-4144-ac10-2fb46e1a2eb0",
+ "name": "Black Breath",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "breath"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e9df4e93-6f7a-448a-a5ac-d30c27a6d22c",
+      "name": "Black Breath"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "escape from death",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9df4e93-6f7a-448a-a5ac-d30c27a6d22c",
+        "name": "Black Breath"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "sentenced to life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9df4e93-6f7a-448a-a5ac-d30c27a6d22c",
+        "name": "Black Breath"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

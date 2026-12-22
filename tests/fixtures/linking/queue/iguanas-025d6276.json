@@ -1,0 +1,76 @@
+{
+ "id": "025d6276-19ce-413a-adee-1e8be1c95c36",
+ "name": "IGUANAS",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "iguanas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:62eca362-aff5-4d84-9ebc-34d930afeacf",
+      "name": "The Iguanas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "late at night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:62eca362-aff5-4d84-9ebc-34d930afeacf",
+        "name": "The Iguanas"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "oye isabel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:62eca362-aff5-4d84-9ebc-34d930afeacf",
+        "name": "The Iguanas"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

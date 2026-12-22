@@ -1,0 +1,45 @@
+{
+ "id": "9bec1a1e-dffc-4e39-8d45-3f1f7acfc4f7",
+ "name": "SUZI QUATRO",
+ "plays": 188,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "suzi",
+   "quatro"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2c16cb3f-e85f-4158-889f-ffc038f5792d",
+      "name": "Suzi Quatro"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": []
+ }
+}

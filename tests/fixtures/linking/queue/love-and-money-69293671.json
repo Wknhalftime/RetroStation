@@ -1,0 +1,62 @@
+{
+ "id": "69293671-e315-425d-9b9f-e9a290e2bcd0",
+ "name": "LOVE AND MONEY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "love",
+   "money"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8f51137c-acdc-438c-a7fc-00fafe4cac02",
+      "name": "Love and Money"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "candybar express",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8f51137c-acdc-438c-a7fc-00fafe4cac02",
+        "name": "Love and Money"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

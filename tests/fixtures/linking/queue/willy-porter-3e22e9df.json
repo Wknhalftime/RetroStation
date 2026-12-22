@@ -1,0 +1,78 @@
+{
+ "id": "3e22e9df-7541-49e8-8a62-c999773c3edf",
+ "name": "WILLY PORTER",
+ "plays": 40,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "willy",
+   "porter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dd01c895-e124-413b-84f9-8e2112d2802e",
+      "name": "Willy Porter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "angry words",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dd01c895-e124-413b-84f9-8e2112d2802e",
+        "name": "Willy Porter"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "loose gravel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dd01c895-e124-413b-84f9-8e2112d2802e",
+        "name": "Willy Porter"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

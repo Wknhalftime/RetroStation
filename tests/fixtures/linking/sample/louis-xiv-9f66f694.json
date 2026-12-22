@@ -1,0 +1,80 @@
+{
+ "id": "9f66f694-430c-4b91-b2bf-443416c2ad6c",
+ "name": "LOUIS XIV",
+ "plays": 265,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:b0c29120-f45b-43f2-bf3f-9865aaa07acb": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "louis",
+   "xiv"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b0c29120-f45b-43f2-bf3f-9865aaa07acb",
+      "name": "Louis XIV"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "finding out true love is blind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b0c29120-f45b-43f2-bf3f-9865aaa07acb",
+        "name": "Louis XIV"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "god killed the queen",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b0c29120-f45b-43f2-bf3f-9865aaa07acb",
+        "name": "Louis XIV"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

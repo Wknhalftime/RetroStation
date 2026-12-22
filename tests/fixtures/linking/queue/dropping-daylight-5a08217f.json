@@ -1,0 +1,45 @@
+{
+ "id": "5a08217f-7c58-46c9-9f12-b4c7fbbb6609",
+ "name": "DROPPING DAYLIGHT",
+ "plays": 450,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dropping",
+   "daylight"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3d2ca5ee-d9d8-46d4-ae4d-2eab022ada08",
+      "name": "Dropping Daylight"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": []
+ }
+}

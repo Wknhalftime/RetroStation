@@ -1,0 +1,128 @@
+{
+ "id": "aa1e55e0-4acb-46b0-a849-dda9ef3d0493",
+ "name": "JASTA",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jasta"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2e7bf0c6-1679-4061-81d5-58101545d97f",
+      "name": "Jasta"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:2ae17f26-c50c-4b3b-ac2d-ed5293c03e6c",
+      "name": "Jamey Jasta"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jamey"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:2ae17f26-c50c-4b3b-ac2d-ed5293c03e6c",
+      "name": "Jamey Jasta"
+     },
+     {
+      "key": "mbid:b109e75a-89d9-4fb2-843c-c0418b755d4c",
+      "name": "Zakk Wylde"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jamey",
+      "zakk",
+      "wylde"
+     ],
+     "bystanders": [
+      "mbid:b109e75a-89d9-4fb2-843c-c0418b755d4c"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "when the contagion is you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ae17f26-c50c-4b3b-ac2d-ed5293c03e6c",
+        "name": "Jamey Jasta"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the fearless must endure",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ae17f26-c50c-4b3b-ac2d-ed5293c03e6c",
+        "name": "Jamey Jasta"
+       },
+       {
+        "key": "mbid:b109e75a-89d9-4fb2-843c-c0418b755d4c",
+        "name": "Zakk Wylde"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

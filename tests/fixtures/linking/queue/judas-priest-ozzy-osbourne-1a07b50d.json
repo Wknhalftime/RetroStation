@@ -1,0 +1,74 @@
+{
+ "id": "1a07b50d-f404-4196-aeac-8d33d975fd1b",
+ "name": "Judas Priest/Ozzy Osbourne",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "judas",
+   "priest",
+   "ozzy",
+   "osbourne"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6b335658-22c8-485d-93de-0bc29a1d0349",
+      "name": "Judas Priest"
+     },
+     {
+      "key": "mbid:8aa5b65a-5b3c-4029-92bf-47a544356934",
+      "name": "Ozzy Osbourne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "war pigs charity version",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6b335658-22c8-485d-93de-0bc29a1d0349",
+        "name": "Judas Priest"
+       },
+       {
+        "key": "mbid:8aa5b65a-5b3c-4029-92bf-47a544356934",
+        "name": "Ozzy Osbourne"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

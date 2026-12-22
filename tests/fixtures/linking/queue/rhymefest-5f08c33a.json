@@ -1,0 +1,73 @@
+{
+ "id": "5f08c33a-7452-44ac-9bd9-760cecdcd3cb",
+ "name": "RHYMEFEST",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rhymefest"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1f8e7e6f-fb43-4121-83c6-f4c9992b7036",
+      "name": "Rhymefest"
+     },
+     {
+      "key": "mbid:9b21f670-8359-4e11-be1d-bf75b649a719",
+      "name": "Citizen Cope"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "citizen",
+      "cope"
+     ],
+     "bystanders": [
+      "mbid:9b21f670-8359-4e11-be1d-bf75b649a719"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bullet f citizen cope",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1f8e7e6f-fb43-4121-83c6-f4c9992b7036",
+        "name": "Rhymefest"
+       },
+       {
+        "key": "mbid:9b21f670-8359-4e11-be1d-bf75b649a719",
+        "name": "Citizen Cope"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

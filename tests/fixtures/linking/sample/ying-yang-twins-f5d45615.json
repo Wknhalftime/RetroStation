@@ -1,0 +1,380 @@
+{
+ "id": "f5d45615-c6f4-46dc-83ff-7c7932d90f41",
+ "name": "YING YANG TWINS",
+ "plays": 53,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ying",
+   "yang",
+   "twins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+      "name": "Ying Yang Twins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+      "name": "Ying Yang Twins"
+     },
+     {
+      "key": "mbid:243c6f61-d83b-4459-bebd-5899df0da111",
+      "name": "Lil Jon & The East Side Boyz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "lil",
+      "jon",
+      "east",
+      "side",
+      "boyz"
+     ],
+     "bystanders": [
+      "mbid:243c6f61-d83b-4459-bebd-5899df0da111"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+      "name": "Ying Yang Twins"
+     },
+     {
+      "key": "mbid:8efb78e6-9401-4f54-902b-57e9c3b54e64",
+      "name": "Trick Daddy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "trick",
+      "daddy"
+     ],
+     "bystanders": [
+      "mbid:8efb78e6-9401-4f54-902b-57e9c3b54e64"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "salt shaker",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       },
+       {
+        "key": "mbid:243c6f61-d83b-4459-bebd-5899df0da111",
+        "name": "Lil Jon & The East Side Boyz"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       },
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       },
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       },
+       {
+        "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+        "name": "Murphy Lee"
+       },
+       {
+        "key": "mbid:a6a4c910-2b22-4a6f-aebe-805b176c47b8",
+        "name": "Fat Joe"
+       },
+       {
+        "key": "mbid:ba9afaf0-ef3a-42a6-afe0-f924193629bb",
+        "name": "Juvenile"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f0863299-873e-4811-a0a7-d7a1fcaf6a9c",
+        "name": "DJ Erb"
+       },
+       {
+        "key": "mbid:3798b104-01cb-484c-a3b0-56adc6399b80",
+        "name": "Rage Against the Machine"
+       },
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       },
+       {
+        "key": "mbid:ba9afaf0-ef3a-42a6-afe0-f924193629bb",
+        "name": "Juvenile"
+       },
+       {
+        "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+        "name": "Murphy Lee"
+       },
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       },
+       {
+        "key": "mbid:a6a4c910-2b22-4a6f-aebe-805b176c47b8",
+        "name": "Fat Joe"
+       },
+       {
+        "key": "mbid:d262ea27-3ffe-40f7-b922-85c42d625e67",
+        "name": "Pitbull"
+       },
+       {
+        "key": "mbid:c129d4ba-0fc9-4bdb-a36f-ed2e7e3e8f8e",
+        "name": "Jacki‐O"
+       },
+       {
+        "key": "mbid:435837d0-9896-48f1-a80f-66579628ca06",
+        "name": "B.G."
+       },
+       {
+        "key": "mbid:d3d20e96-5783-4126-9d64-075566611c5e",
+        "name": "Fatman Scoop"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       },
+       {
+        "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+        "name": "Murphy Lee"
+       },
+       {
+        "key": "mbid:a6a4c910-2b22-4a6f-aebe-805b176c47b8",
+        "name": "Fat Joe"
+       },
+       {
+        "key": "mbid:c129d4ba-0fc9-4bdb-a36f-ed2e7e3e8f8e",
+        "name": "Jacki‐O"
+       },
+       {
+        "key": "mbid:ba9afaf0-ef3a-42a6-afe0-f924193629bb",
+        "name": "Juvenile"
+       },
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       },
+       {
+        "key": "mbid:d3d20e96-5783-4126-9d64-075566611c5e",
+        "name": "Fatman Scoop"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       },
+       {
+        "key": "mbid:d3d20e96-5783-4126-9d64-075566611c5e",
+        "name": "Fatman Scoop"
+       },
+       {
+        "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+        "name": "Murphy Lee"
+       },
+       {
+        "key": "mbid:a6a4c910-2b22-4a6f-aebe-805b176c47b8",
+        "name": "Fat Joe"
+       },
+       {
+        "key": "mbid:c129d4ba-0fc9-4bdb-a36f-ed2e7e3e8f8e",
+        "name": "Jacki‐O"
+       },
+       {
+        "key": "mbid:ba9afaf0-ef3a-42a6-afe0-f924193629bb",
+        "name": "Juvenile"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "whats happenin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       },
+       {
+        "key": "mbid:8efb78e6-9401-4f54-902b-57e9c3b54e64",
+        "name": "Trick Daddy"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       },
+       {
+        "key": "mbid:8efb78e6-9401-4f54-902b-57e9c3b54e64",
+        "name": "Trick Daddy"
+       },
+       {
+        "key": "mbid:d262ea27-3ffe-40f7-b922-85c42d625e67",
+        "name": "Pitbull"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "say i yi yi",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "by myself",
+    "acts": 1,
+    "holder": "mbid:f59c5520-5f46-4d2c-b2c4-822eabf53419",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2e80ba15-ec0f-4bd4-b263-7e0671f38255",
+        "name": "Ying Yang Twins"
+       },
+       {
+        "key": "mbid:2f58fbec-0845-44f4-abc7-cb29ad95be58",
+        "name": "Mr. Ball"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

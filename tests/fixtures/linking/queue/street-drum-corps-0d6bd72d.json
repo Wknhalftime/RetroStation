@@ -1,0 +1,26 @@
+{
+ "id": "0d6bd72d-6f01-4e5f-a126-d54adb6770e8",
+ "name": "STREET DRUM CORPS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "street",
+   "drum",
+   "corps"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

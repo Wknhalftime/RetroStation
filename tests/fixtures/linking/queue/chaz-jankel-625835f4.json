@@ -1,0 +1,62 @@
+{
+ "id": "625835f4-b944-4744-94c2-96c5c93a99c0",
+ "name": "CHAZ JANKEL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chaz",
+   "jankel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ae49f3a6-8610-4bd2-97b9-795f5e78cd3e",
+      "name": "Chaz Jankel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ai no corrida",
+    "acts": 1,
+    "holder": "mbid:5803c81e-739a-4057-9a5c-cf84e55db630",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ae49f3a6-8610-4bd2-97b9-795f5e78cd3e",
+        "name": "Chaz Jankel"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

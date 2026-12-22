@@ -1,0 +1,91 @@
+{
+ "id": "8e64dd2b-2687-4aa1-b6d5-db3f954ea7a4",
+ "name": "EL DORADOS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "el",
+   "dorados"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:96c53224-6263-414b-8489-2a412192df70",
+      "name": "The El Dorados"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "at my front door",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:96c53224-6263-414b-8489-2a412192df70",
+        "name": "The El Dorados"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "ill be forever loving you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:96c53224-6263-414b-8489-2a412192df70",
+        "name": "The El Dorados"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:96c53224-6263-414b-8489-2a412192df70",
+        "name": "The El Dorados"
+       },
+       {
+        "key": "mbid:392bd27e-1f4d-43fe-853d-b85772e8e9e7",
+        "name": "Al Smith's Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

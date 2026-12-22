@@ -1,0 +1,25 @@
+{
+ "id": "dec44ee5-0336-4734-9d3b-fdf9cb1fe5bd",
+ "name": "ROBERTA CHILDS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "roberta",
+   "childs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

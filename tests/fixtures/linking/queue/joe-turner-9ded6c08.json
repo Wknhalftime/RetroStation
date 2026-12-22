@@ -1,0 +1,98 @@
+{
+ "id": "9ded6c08-c98c-4559-ba42-0a52a1555fcf",
+ "name": "JOE TURNER",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "turner"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b123ba15-c4a5-4281-8117-2e57f8f02496",
+      "name": "Big Joe Turner"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "big"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "corrina corrina",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b123ba15-c4a5-4281-8117-2e57f8f02496",
+        "name": "Big Joe Turner"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e59359ca-5f85-4052-8fa8-70f30a1f2922",
+        "name": "Joe Turner"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "flip flop and fly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b123ba15-c4a5-4281-8117-2e57f8f02496",
+        "name": "Big Joe Turner"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e59359ca-5f85-4052-8fa8-70f30a1f2922",
+        "name": "Joe Turner"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

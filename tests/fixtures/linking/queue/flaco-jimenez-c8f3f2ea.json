@@ -1,0 +1,132 @@
+{
+ "id": "c8f3f2ea-31c3-4d39-a91f-f1b6123936ce",
+ "name": "FLACO JIMENEZ",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flaco",
+   "jimenez"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f3387fe6-63ff-4dcb-95e6-cf14fc13f60b",
+      "name": "Flaco Jiménez"
+     },
+     {
+      "key": "mbid:2b9967c7-3246-4658-a561-ded5408dd9af",
+      "name": "Los Lobos"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "los",
+      "lobos"
+     ],
+     "bystanders": [
+      "mbid:2b9967c7-3246-4658-a561-ded5408dd9af"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:f3387fe6-63ff-4dcb-95e6-cf14fc13f60b",
+      "name": "Flaco Jiménez"
+     },
+     {
+      "key": "mbid:0fb711af-c7ba-4bdc-b0b6-b8495fc0a590",
+      "name": "Dwight Yoakam"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "dwight",
+      "yoakam"
+     ],
+     "bystanders": [
+      "mbid:0fb711af-c7ba-4bdc-b0b6-b8495fc0a590"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont worry baby f los lobos",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f3387fe6-63ff-4dcb-95e6-cf14fc13f60b",
+        "name": "Flaco Jiménez"
+       },
+       {
+        "key": "mbid:2b9967c7-3246-4658-a561-ded5408dd9af",
+        "name": "Los Lobos"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "carmelita f d yoakam",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f3387fe6-63ff-4dcb-95e6-cf14fc13f60b",
+        "name": "Flaco Jiménez"
+       },
+       {
+        "key": "mbid:0fb711af-c7ba-4bdc-b0b6-b8495fc0a590",
+        "name": "Dwight Yoakam"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f3387fe6-63ff-4dcb-95e6-cf14fc13f60b",
+        "name": "Flaco Jiménez"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

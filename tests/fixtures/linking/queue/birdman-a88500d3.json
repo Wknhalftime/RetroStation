@@ -1,0 +1,173 @@
+{
+ "id": "a88500d3-ad36-4a2c-b344-d723cb2c686a",
+ "name": "BIRDMAN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "birdman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dcf5807c-ef1f-4291-b452-6824080ecac4",
+      "name": "Baby"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:dcf5807c-ef1f-4291-b452-6824080ecac4",
+      "name": "Birdman"
+     },
+     {
+      "key": "mbid:e6424fa5-08d3-41c6-96f3-8549f733708c",
+      "name": "Clipse"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "clipse"
+     ],
+     "bystanders": [
+      "mbid:e6424fa5-08d3-41c6-96f3-8549f733708c"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:dcf5807c-ef1f-4291-b452-6824080ecac4",
+      "name": "Birdman"
+     },
+     {
+      "key": "mbid:bf94071b-f5ec-48e9-9d9a-629c22cbfa87",
+      "name": "The #1 Stunna"
+     },
+     {
+      "key": "mbid:cabb4fcf-4067-4ba5-908d-76ee66fcf0c6",
+      "name": "Diddy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "1",
+      "stunna",
+      "diddy"
+     ],
+     "bystanders": [
+      "mbid:bf94071b-f5ec-48e9-9d9a-629c22cbfa87",
+      "mbid:cabb4fcf-4067-4ba5-908d-76ee66fcf0c6"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what happened to that boy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcf5807c-ef1f-4291-b452-6824080ecac4",
+        "name": "Birdman"
+       },
+       {
+        "key": "mbid:e6424fa5-08d3-41c6-96f3-8549f733708c",
+        "name": "Clipse"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dcf5807c-ef1f-4291-b452-6824080ecac4",
+        "name": "Birdman"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:73a59da7-eda5-4753-bfec-1d0531840b76",
+        "name": "Thunderbird Juicebox"
+       },
+       {
+        "key": "mbid:dcf5807c-ef1f-4291-b452-6824080ecac4",
+        "name": "Birdman"
+       },
+       {
+        "key": "mbid:e6424fa5-08d3-41c6-96f3-8549f733708c",
+        "name": "Clipse"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "do that f p diddy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcf5807c-ef1f-4291-b452-6824080ecac4",
+        "name": "Birdman"
+       },
+       {
+        "key": "mbid:bf94071b-f5ec-48e9-9d9a-629c22cbfa87",
+        "name": "The #1 Stunna"
+       },
+       {
+        "key": "mbid:cabb4fcf-4067-4ba5-908d-76ee66fcf0c6",
+        "name": "Diddy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "4074c466-bbfb-41e0-a8cf-2381cc9343fe",
+ "name": "Destruction",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "destruction"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:371f152d-1643-4b54-b32b-dd13d4c23442",
+      "name": "Destruction"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thrash till death",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:371f152d-1643-4b54-b32b-dd13d4c23442",
+        "name": "Destruction"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "angst",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:371f152d-1643-4b54-b32b-dd13d4c23442",
+        "name": "Destruction"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

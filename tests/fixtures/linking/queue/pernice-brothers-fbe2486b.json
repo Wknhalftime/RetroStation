@@ -1,0 +1,119 @@
+{
+ "id": "fbe2486b-b876-4794-bdeb-b32d2b2fec7c",
+ "name": "PERNICE BROTHERS",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pernice",
+   "brothers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:48b83db5-1aa2-48d3-8f5c-8cc1d585e585",
+      "name": "Pernice Brothers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "somerville",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:48b83db5-1aa2-48d3-8f5c-8cc1d585e585",
+        "name": "Pernice Brothers"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9a516d2b-3229-4511-a2d3-210a0e51cde5",
+        "name": "Leah Callahan"
+       },
+       {
+        "key": "mbid:f40fb1a6-f1ff-4819-b9f1-8629fb4f36f6",
+        "name": "Amy Millan"
+       },
+       {
+        "key": "mbid:4b585938-f271-45e2-b19a-91c634b5e396",
+        "name": "Kate Bush"
+       },
+       {
+        "key": "mbid:0b461f11-c7af-4ddb-a30e-5cb0aabb3e7f",
+        "name": "Kristin Hersh"
+       },
+       {
+        "key": "mbid:48b83db5-1aa2-48d3-8f5c-8cc1d585e585",
+        "name": "Pernice Brothers"
+       },
+       {
+        "key": "mbid:a96ac800-bfcb-412a-8a63-0a98df600700",
+        "name": "Modest Mouse"
+       },
+       {
+        "key": "mbid:87461424-712f-4b44-b58d-55b549929b59",
+        "name": "Palomar"
+       },
+       {
+        "key": "mbid:b846d440-6a2a-4cfe-a4c6-5d65d7695f07",
+        "name": "Anagram"
+       },
+       {
+        "key": "mbid:4a56b131-1c1a-4121-b6b0-9288d5d0929f",
+        "name": "Slumber Party"
+       },
+       {
+        "key": "mbid:503877b0-4e1b-452b-851c-5e3f478d3714",
+        "name": "The Pipettes"
+       },
+       {
+        "key": "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d",
+        "name": "Lily Allen"
+       },
+       {
+        "key": "mbid:23b58ea2-1cc3-468a-9e76-5027e196e851",
+        "name": "CSS"
+       },
+       {
+        "key": "mbid:62c6e387-f0fd-4c82-8358-0eb37be17218",
+        "name": "The Icicles"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

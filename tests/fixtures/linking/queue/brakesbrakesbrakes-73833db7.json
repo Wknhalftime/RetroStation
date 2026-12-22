@@ -1,0 +1,74 @@
+{
+ "id": "73833db7-e524-47bf-8cc7-6459bef0a825",
+ "name": "BRAKESBRAKESBRAKES",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brakesbrakesbrakes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0e2bd3f3-0a64-42e3-beb0-11f8955b45b6",
+      "name": "Brakes"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "brakes"
+     ],
+     "bystanders": [
+      "mbid:0e2bd3f3-0a64-42e3-beb0-11f8955b45b6"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hold me in the river",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0e2bd3f3-0a64-42e3-beb0-11f8955b45b6",
+        "name": "Brakes"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "beatific visions",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "mobile communication",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "dbbc0ea1-7865-4b5b-994a-2aaf5299136e",
+ "name": "DAVID FATHEAD NEWMAN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "fathead",
+   "newman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "rock house pts 1 and 2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

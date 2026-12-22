@@ -1,0 +1,60 @@
+{
+ "id": "47a3e7bf-f054-4413-a16c-5d1912664ee3",
+ "name": "BLOODROCK",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bloodrock"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a5d9716e-659c-4e04-b911-eb1b7ab2a6cf",
+      "name": "Bloodrock"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "doa",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a5d9716e-659c-4e04-b911-eb1b7ab2a6cf",
+        "name": "Bloodrock"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

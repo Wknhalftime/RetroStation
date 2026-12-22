@@ -1,0 +1,69 @@
+{
+ "id": "88545232-fac6-4830-8963-c3b7b7ca621a",
+ "name": "TIMELORDS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "timelords"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8092b8b7-235e-4844-9f72-95a9d5a73dbf",
+      "name": "The KLF"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "doctorin the tardis",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8092b8b7-235e-4844-9f72-95a9d5a73dbf",
+        "name": "The KLF"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:517142a0-df04-4b57-9eb5-95bfb2dea0a6",
+        "name": "The Timelords"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

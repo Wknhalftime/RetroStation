@@ -1,0 +1,33 @@
+{
+ "id": "ab8640df-0aa6-4d63-bf25-fd39c8857734",
+ "name": "R. MARTIN/C.AGUILERA",
+ "plays": 395,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "r",
+   "martin",
+   "caguilera"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "nobody wants to be lonely",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

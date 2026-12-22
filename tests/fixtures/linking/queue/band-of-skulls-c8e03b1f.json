@@ -1,0 +1,64 @@
+{
+ "id": "c8e03b1f-9a72-43c8-8fcc-b63d685aadb8",
+ "name": "BAND OF SKULLS",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "band",
+   "of",
+   "skulls"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1641141b-3c9c-4772-a5cc-7e23fdf17382",
+      "name": "Band of Skulls"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i know what i am",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1641141b-3c9c-4772-a5cc-7e23fdf17382",
+        "name": "Band of Skulls"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

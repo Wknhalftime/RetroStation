@@ -1,0 +1,76 @@
+{
+ "id": "f1eb4c05-95d6-4bb4-bda3-f4b6e6d99ff4",
+ "name": "FAR",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "far"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e48fa0b9-7e30-4406-aed2-3605854c9e52",
+      "name": "Far"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "deafening",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e48fa0b9-7e30-4406-aed2-3605854c9e52",
+        "name": "Far"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "pony",
+    "acts": 1,
+    "holder": "mbid:9e5fd95d-c0c1-412c-be11-06e7fbe99556",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e48fa0b9-7e30-4406-aed2-3605854c9e52",
+        "name": "Far"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": "1f21e9d6-532b-48ee-b29b-ab937c7fce04",
+ "name": "RIOT",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "riot"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ca04e657-2ffc-4949-9150-cb43d9f231e2",
+      "name": "Riot V"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "v"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bloodstreets",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca04e657-2ffc-4949-9150-cb43d9f231e2",
+        "name": "Riot V"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   },
+   {
+    "title": "swords and tequila",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca04e657-2ffc-4949-9150-cb43d9f231e2",
+        "name": "Riot V"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e664b439-94fe-42fb-890d-70d100913ecc",
+        "name": "Riot Act"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

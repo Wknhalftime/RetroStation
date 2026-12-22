@@ -1,0 +1,38 @@
+{
+ "id": "38bf78a6-4e7a-41da-961c-d3ed269a6779",
+ "name": "MARK GARDNER",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mark",
+   "gardner"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "beautiful ghosts w goldrush",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "getting out of your own way",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

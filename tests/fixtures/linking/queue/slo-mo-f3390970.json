@@ -1,0 +1,73 @@
+{
+ "id": "f3390970-8ae4-4d54-b831-8a8c519a534e",
+ "name": "SLO-MO",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slo-mo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f3be8fb7-c561-4847-b6de-cba6e6444ed8",
+      "name": "slo-mo"
+     },
+     {
+      "key": "mbid:69d5da92-b5b6-4024-a1ac-45eac8c48b02",
+      "name": "Mic Wrecka"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "mic",
+      "wrecka"
+     ],
+     "bystanders": [
+      "mbid:69d5da92-b5b6-4024-a1ac-45eac8c48b02"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my buzz comes back",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f3be8fb7-c561-4847-b6de-cba6e6444ed8",
+        "name": "slo-mo"
+       },
+       {
+        "key": "mbid:69d5da92-b5b6-4024-a1ac-45eac8c48b02",
+        "name": "Mic Wrecka"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "10ce5298-c571-4e2a-b0ac-fa0cad2982d0",
+ "name": "MIKE DOUGHTY",
+ "plays": 177,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:f3bcf7b3-be33-493b-8557-b201b3567828": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mike",
+   "doughty"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f3bcf7b3-be33-493b-8557-b201b3567828",
+      "name": "Mike Doughty"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "looking at the world from",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f3bcf7b3-be33-493b-8557-b201b3567828",
+        "name": "Mike Doughty"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "busting up a starbucks",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f3bcf7b3-be33-493b-8557-b201b3567828",
+        "name": "Mike Doughty"
+       }
+      ],
+      "hits": 23
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "5bac9a4d-7a8c-4c43-b499-4e9bd4e17682",
+ "name": "STRING CHEESE INCIDENT",
+ "plays": 225,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "string",
+   "cheese",
+   "incident"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cff95140-6d57-498a-8834-10eb72865b29",
+      "name": "The String Cheese Incident"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "outside and inside",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cff95140-6d57-498a-8834-10eb72865b29",
+        "name": "The String Cheese Incident"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   },
+   {
+    "title": "valley of the jig",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cff95140-6d57-498a-8834-10eb72865b29",
+        "name": "The String Cheese Incident"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

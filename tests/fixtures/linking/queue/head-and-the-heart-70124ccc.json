@@ -1,0 +1,78 @@
+{
+ "id": "70124ccc-06df-4fdb-bdac-f241eb3f8827",
+ "name": "HEAD AND THE HEART",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "head",
+   "heart"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:98cb416e-5271-484c-ab3b-6bed6b4aae12",
+      "name": "The Head and the Heart"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rhythm and blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:98cb416e-5271-484c-ab3b-6bed6b4aae12",
+        "name": "The Head and the Heart"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "all we ever knew",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:98cb416e-5271-484c-ab3b-6bed6b4aae12",
+        "name": "The Head and the Heart"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

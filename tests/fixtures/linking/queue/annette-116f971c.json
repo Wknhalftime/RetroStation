@@ -1,0 +1,127 @@
+{
+ "id": "116f971c-7844-4ec0-b54e-73bab95e5c45",
+ "name": "ANNETTE",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "annette"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:59b8608d-6af2-4dc7-87c7-4d52e7ab6e6a",
+      "name": "Annette Funicello"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "funicello"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tall paul",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:59b8608d-6af2-4dc7-87c7-4d52e7ab6e6a",
+        "name": "Annette Funicello"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1b07e62c-5689-4c36-99c7-d7f6db104a0c",
+        "name": "Annette & the Afterbeats"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:59b8608d-6af2-4dc7-87c7-4d52e7ab6e6a",
+        "name": "Annette Funicello"
+       },
+       {
+        "key": "mbid:716fdb40-5665-419a-bf5c-52418d9eb90c",
+        "name": "Tutti Camarata"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bfd3867f-c473-4098-8540-ecf683dd5328",
+        "name": "Annette"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "first name initial",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:59b8608d-6af2-4dc7-87c7-4d52e7ab6e6a",
+        "name": "Annette Funicello"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1b07e62c-5689-4c36-99c7-d7f6db104a0c",
+        "name": "Annette & the Afterbeats"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4db0b2cd-fa39-4fb2-92a4-5a7f3c684f94",
+        "name": "Annette"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

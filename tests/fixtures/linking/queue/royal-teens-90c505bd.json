@@ -1,0 +1,71 @@
+{
+ "id": "90c505bd-fa98-4bb9-b733-eb56ba20b046",
+ "name": "ROYAL TEENS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "royal",
+   "teens"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aaba85b2-3f0b-4cfe-9ba7-4e1ae2bc8deb",
+      "name": "Royal Teens"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "short shorts",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aaba85b2-3f0b-4cfe-9ba7-4e1ae2bc8deb",
+        "name": "Royal Teens"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:177ca40a-794d-4dd7-9df6-7005489b199d",
+        "name": "The Royal Teens"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

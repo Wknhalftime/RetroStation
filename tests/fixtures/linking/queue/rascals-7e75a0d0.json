@@ -1,0 +1,76 @@
+{
+ "id": "7e75a0d0-5b4b-475b-88b1-399ae2e31a10",
+ "name": "RASCALS",
+ "plays": 3390,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rascals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:219ce30a-0f3a-468c-9a13-55ee358ac0f0",
+      "name": "The Rascals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a beautiful morning",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:219ce30a-0f3a-468c-9a13-55ee358ac0f0",
+        "name": "The Rascals"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "people got to be free",
+    "acts": 1,
+    "holder": "mbid:280ddd36-ac7d-4446-8689-a548d6f3458e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:219ce30a-0f3a-468c-9a13-55ee358ac0f0",
+        "name": "The Rascals"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

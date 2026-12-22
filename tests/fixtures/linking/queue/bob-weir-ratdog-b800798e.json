@@ -1,0 +1,92 @@
+{
+ "id": "b800798e-0528-4ac1-bb13-69e96a59bd12",
+ "name": "BOB WEIR & RATDOG",
+ "plays": 209,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "weir",
+   "ratdog"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c8a63580-9e6b-4852-bf93-c09760035e76",
+      "name": "Bob Weir"
+     },
+     {
+      "key": "mbid:73c5a9bc-3e0d-45e6-a981-ba67435e1f58",
+      "name": "Ratdog"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "odessa",
+    "acts": 1,
+    "holder": "mbid:bf0f7e29-dfe1-416c-b5c6-f9ebc19ea810",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8a63580-9e6b-4852-bf93-c09760035e76",
+        "name": "Bob Weir"
+       },
+       {
+        "key": "mbid:73c5a9bc-3e0d-45e6-a981-ba67435e1f58",
+        "name": "Ratdog"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "ashes and glass",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8a63580-9e6b-4852-bf93-c09760035e76",
+        "name": "Bob Weir"
+       },
+       {
+        "key": "mbid:73c5a9bc-3e0d-45e6-a981-ba67435e1f58",
+        "name": "Ratdog"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

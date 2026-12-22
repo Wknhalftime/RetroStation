@@ -1,0 +1,135 @@
+{
+ "id": "9fc53d6b-09d4-46fc-a42d-fea77d5babdc",
+ "name": "MARIANNE FAITHFULL",
+ "plays": 57,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marianne",
+   "faithfull"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e795e03d-b5d5-4a5f-834d-162cfb308a2c",
+      "name": "PJ Harvey"
+     },
+     {
+      "key": "mbid:14ed9dea-1bb0-4743-ba32-39674a71da89",
+      "name": "Marianne Faithfull"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "pj",
+      "harvey"
+     ],
+     "bystanders": [
+      "mbid:e795e03d-b5d5-4a5f-834d-162cfb308a2c"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:14ed9dea-1bb0-4743-ba32-39674a71da89",
+      "name": "Marianne Faithfull"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my friends have",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e795e03d-b5d5-4a5f-834d-162cfb308a2c",
+        "name": "PJ Harvey"
+       },
+       {
+        "key": "mbid:14ed9dea-1bb0-4743-ba32-39674a71da89",
+        "name": "Marianne Faithfull"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:14ed9dea-1bb0-4743-ba32-39674a71da89",
+        "name": "Marianne Faithfull"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "as tears go by",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:14ed9dea-1bb0-4743-ba32-39674a71da89",
+        "name": "Marianne Faithfull"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "broken english",
+    "acts": 1,
+    "holder": "mbid:e942594a-91cc-427a-8beb-6815c28e9254",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:14ed9dea-1bb0-4743-ba32-39674a71da89",
+        "name": "Marianne Faithfull"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

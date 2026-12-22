@@ -1,0 +1,164 @@
+{
+ "id": "31a2b3eb-7732-4b95-9dbd-01c9ef0be32e",
+ "name": "PETE SEEGER",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pete",
+   "seeger"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:af18a9bc-e4ab-4068-9489-b64e8186fcf1",
+      "name": "Pete Seeger"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "guantanamera",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af18a9bc-e4ab-4068-9489-b64e8186fcf1",
+        "name": "Pete Seeger"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b8efe8ac-45db-4a71-bb51-c1503986172f",
+        "name": "Arlo Guthrie"
+       },
+       {
+        "key": "mbid:af18a9bc-e4ab-4068-9489-b64e8186fcf1",
+        "name": "Pete Seeger"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:af18a9bc-e4ab-4068-9489-b64e8186fcf1",
+        "name": "Pete Seeger"
+       },
+       {
+        "key": "mbid:5a9eaeba-62e3-4326-a4aa-f5cc5668038b",
+        "name": "Rev. Frederick Douglass Kirkpatrick"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4b53c7f2-83e8-438b-b787-73c033de5c91",
+        "name": "Holly Near"
+       },
+       {
+        "key": "mbid:b8efe8ac-45db-4a71-bb51-c1503986172f",
+        "name": "Arlo Guthrie"
+       },
+       {
+        "key": "mbid:9afdb5f2-9a20-4f34-94c2-d0da4c20b0bc",
+        "name": "Ronnie Gilbert"
+       },
+       {
+        "key": "mbid:af18a9bc-e4ab-4068-9489-b64e8186fcf1",
+        "name": "Pete Seeger"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:af18a9bc-e4ab-4068-9489-b64e8186fcf1",
+        "name": "Pete Seeger"
+       },
+       {
+        "key": "mbid:a8f319e5-107d-45ba-9cf2-8a76fe9efce5",
+        "name": "Héctor Angulo"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:af18a9bc-e4ab-4068-9489-b64e8186fcf1",
+        "name": "Pete Seeger"
+       },
+       {
+        "key": "mbid:dbe1d6c8-1319-4369-924a-65bb1f9fced5",
+        "name": "León Gieco"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "maple syrup time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af18a9bc-e4ab-4068-9489-b64e8186fcf1",
+        "name": "Pete Seeger"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:af18a9bc-e4ab-4068-9489-b64e8186fcf1",
+        "name": "Pete Seeger"
+       },
+       {
+        "key": "mbid:97b2c920-05b7-4505-b10f-210f39b103fd",
+        "name": "Tao Rodríguez‐Seeger"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

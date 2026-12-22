@@ -1,0 +1,174 @@
+{
+ "id": "a2ac620b-8996-4822-b90a-f8fb45bd53b2",
+ "name": "LONDON SYMPHONY ORCHESTRA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "london",
+   "symphony",
+   "orchestra"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:38712b4c-0fd4-4c65-8c7a-45676fecc973",
+      "name": "London Symphony Orchestra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:38712b4c-0fd4-4c65-8c7a-45676fecc973",
+      "name": "London Symphony Orchestra"
+     },
+     {
+      "key": "mbid:53b106e7-0cc6-42cc-ac95-ed8d30a3a98e",
+      "name": "John Williams"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "john",
+      "williams"
+     ],
+     "bystanders": [
+      "mbid:53b106e7-0cc6-42cc-ac95-ed8d30a3a98e"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dance of the sugarplum",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:38712b4c-0fd4-4c65-8c7a-45676fecc973",
+        "name": "London Symphony Orchestra"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "star wars main title",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:38712b4c-0fd4-4c65-8c7a-45676fecc973",
+        "name": "London Symphony Orchestra"
+       },
+       {
+        "key": "mbid:53b106e7-0cc6-42cc-ac95-ed8d30a3a98e",
+        "name": "John Williams"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:37f1e277-5342-48a2-b76e-edcfd98e0bf3",
+        "name": "Roy Budd"
+       },
+       {
+        "key": "mbid:38712b4c-0fd4-4c65-8c7a-45676fecc973",
+        "name": "London Symphony Orchestra"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:38712b4c-0fd4-4c65-8c7a-45676fecc973",
+        "name": "London Symphony Orchestra"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:38712b4c-0fd4-4c65-8c7a-45676fecc973",
+        "name": "London Symphony Orchestra"
+       },
+       {
+        "key": "mbid:4db4e744-3007-4386-b87d-9653acfe0464",
+        "name": "Morton Gould"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:38712b4c-0fd4-4c65-8c7a-45676fecc973",
+        "name": "London Symphony Orchestra"
+       },
+       {
+        "key": "mbid:c1632a1f-2c7c-4da4-a4f6-ba05d9690055",
+        "name": "Stanley Black"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:38712b4c-0fd4-4c65-8c7a-45676fecc973",
+        "name": "London Symphony Orchestra"
+       },
+       {
+        "key": "mbid:eda35f55-c5be-4a84-b353-1c19f39415c7",
+        "name": "Ettore Stratta"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

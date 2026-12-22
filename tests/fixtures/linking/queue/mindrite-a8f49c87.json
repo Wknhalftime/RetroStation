@@ -1,0 +1,61 @@
+{
+ "id": "a8f49c87-e50c-458e-a12a-44455cffa801",
+ "name": "MINDRITE",
+ "plays": 186,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mindrite"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "driver",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "drug abuse",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "hail the queen",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "pulse",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "humility",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "scion",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

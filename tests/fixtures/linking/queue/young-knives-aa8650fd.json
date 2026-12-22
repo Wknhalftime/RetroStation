@@ -1,0 +1,62 @@
+{
+ "id": "aa8650fd-0504-496d-8af5-dbca5e48caf2",
+ "name": "YOUNG KNIVES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "young",
+   "knives"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b26b4b58-10b6-42e9-ba80-b1addd4b0adf",
+      "name": "Young Knives"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shes attracted to",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b26b4b58-10b6-42e9-ba80-b1addd4b0adf",
+        "name": "Young Knives"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

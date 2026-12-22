@@ -1,0 +1,80 @@
+{
+ "id": "be7045d8-1699-4ebc-b2ad-16f3cc079b2c",
+ "name": "RED LETTER AGENT",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "red",
+   "letter",
+   "agent"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:caf804d0-e3db-47e6-ab53-de157c9c388b",
+      "name": "Red Letter Agent"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "under starlight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:caf804d0-e3db-47e6-ab53-de157c9c388b",
+        "name": "Red Letter Agent"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "burn the good ones down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:caf804d0-e3db-47e6-ab53-de157c9c388b",
+        "name": "Red Letter Agent"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

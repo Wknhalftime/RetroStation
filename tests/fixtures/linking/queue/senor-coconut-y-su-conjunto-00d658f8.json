@@ -1,0 +1,81 @@
+{
+ "id": "00d658f8-77e6-4327-b05e-ffd7702c5519",
+ "name": "SENOR COCONUT Y SU CONJUNTO",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "senor",
+   "coconut",
+   "y",
+   "su",
+   "conjunto"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ba07ae41-8e41-4411-bcf6-e37e4864d821",
+      "name": "Señor Coconut"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tour de france",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba07ae41-8e41-4411-bcf6-e37e4864d821",
+        "name": "Señor Coconut"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "trans europe express",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba07ae41-8e41-4411-bcf6-e37e4864d821",
+        "name": "Señor Coconut"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

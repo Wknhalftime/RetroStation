@@ -1,0 +1,62 @@
+{
+ "id": "2c4f484c-0c40-417f-9c69-14631715234a",
+ "name": "IRON BUTTERFLY",
+ "plays": 84,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "iron",
+   "butterfly"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3da3e7e1-e817-47e8-8624-635df4aedbe6",
+      "name": "Iron Butterfly"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in a gadda da vida",
+    "acts": 1,
+    "holder": "mbid:bdacc37b-8633-4bf8-9dd5-4662ee651aec",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3da3e7e1-e817-47e8-8624-635df4aedbe6",
+        "name": "Iron Butterfly"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

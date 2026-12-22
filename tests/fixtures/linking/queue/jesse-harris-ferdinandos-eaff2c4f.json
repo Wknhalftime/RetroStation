@@ -1,0 +1,64 @@
+{
+ "id": "eaff2c4f-0c1d-41a5-b25d-00762b6c6bf1",
+ "name": "JESSE HARRIS & FERDINANDOS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jesse",
+   "harris",
+   "ferdinandos"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:42d62e15-9780-4756-a21f-a0516a37d5cb",
+      "name": "Jesse Harris & the Ferdinandos"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the secret sun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:42d62e15-9780-4756-a21f-a0516a37d5cb",
+        "name": "Jesse Harris & the Ferdinandos"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

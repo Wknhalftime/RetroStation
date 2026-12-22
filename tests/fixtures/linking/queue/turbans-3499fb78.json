@@ -1,0 +1,60 @@
+{
+ "id": "3499fb78-ff8e-42fd-816c-3b0cbdb298f1",
+ "name": "TURBANS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "turbans"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:82327631-ed4b-4d6c-9b3d-138cf0022895",
+      "name": "The Turbans"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "when you dance",
+    "acts": 1,
+    "holder": "mbid:4d3279bc-b3de-45da-aa2c-2274ef08c6dd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82327631-ed4b-4d6c-9b3d-138cf0022895",
+        "name": "The Turbans"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

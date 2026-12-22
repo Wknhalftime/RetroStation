@@ -1,0 +1,54 @@
+{
+ "id": "c4df2c75-8c15-4ba0-ac33-e98599555320",
+ "name": "GARY PUCKETT/UNION GAP",
+ "plays": 2553,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gary",
+   "puckett",
+   "union",
+   "gap"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:77e92ee5-1a51-472e-b03e-3366663cf793",
+      "name": "Gary Puckett & the Union Gap"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "young girl",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

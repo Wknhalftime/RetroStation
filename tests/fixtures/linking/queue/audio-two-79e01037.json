@@ -1,0 +1,62 @@
+{
+ "id": "79e01037-2e80-4984-87de-f59e604cb3ea",
+ "name": "AUDIO TWO",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "audio",
+   "two"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f05ffafd-6875-46f8-ac88-1bdbe3be71ac",
+      "name": "Audio Two"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "step",
+    "acts": 1,
+    "holder": "mbid:26bcd35d-56a3-4e4d-8ad7-7bc5787c3af1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f05ffafd-6875-46f8-ac88-1bdbe3be71ac",
+        "name": "Audio Two"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

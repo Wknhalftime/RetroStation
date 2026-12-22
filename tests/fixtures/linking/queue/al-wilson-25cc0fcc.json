@@ -1,0 +1,78 @@
+{
+ "id": "25cc0fcc-9b91-4533-bbed-0073b0d8bc76",
+ "name": "AL WILSON",
+ "plays": 170,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "al",
+   "wilson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5f9afa6a-ef83-44ba-b5f3-44c576b9d737",
+      "name": "Al Wilson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "show and tell",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5f9afa6a-ef83-44ba-b5f3-44c576b9d737",
+        "name": "Al Wilson"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "the snake",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5f9afa6a-ef83-44ba-b5f3-44c576b9d737",
+        "name": "Al Wilson"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

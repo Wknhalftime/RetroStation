@@ -1,0 +1,89 @@
+{
+ "id": "a4095185-8f0b-4ecb-b778-7211081246bd",
+ "name": "TOBYMAC",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tobymac"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8484e4ab-b6b5-4326-b837-72eb72c9e8a4",
+      "name": "tobyMac"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "yours",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8484e4ab-b6b5-4326-b837-72eb72c9e8a4",
+        "name": "tobyMac"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a49b5d41-7399-49ef-bcb8-a5779a30d2e9",
+        "name": "Relient K"
+       },
+       {
+        "key": "mbid:8484e4ab-b6b5-4326-b837-72eb72c9e8a4",
+        "name": "tobyMac"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "whats goin down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8484e4ab-b6b5-4326-b837-72eb72c9e8a4",
+        "name": "tobyMac"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

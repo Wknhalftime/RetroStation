@@ -1,0 +1,78 @@
+{
+ "id": "c17b8001-ea30-4bfb-94c6-dd1aea0e048c",
+ "name": "PIXIES",
+ "plays": 219,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:b6b2bb8d-54a9-491f-9607-7b546023b433": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pixies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b6b2bb8d-54a9-491f-9607-7b546023b433",
+      "name": "Pixies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "here comes your man",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b6b2bb8d-54a9-491f-9607-7b546023b433",
+        "name": "Pixies"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "where is my mind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b6b2bb8d-54a9-491f-9607-7b546023b433",
+        "name": "Pixies"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

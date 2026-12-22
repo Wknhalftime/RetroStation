@@ -1,0 +1,73 @@
+{
+ "id": "06ed078e-cc89-48e7-a81a-122403910118",
+ "name": "OSBORNE/KENNEDY",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "osborne",
+   "kennedy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:64324919-5e82-45d9-850b-97bc2f526a90",
+      "name": "Joyce Kennedy"
+     },
+     {
+      "key": "mbid:dfb666cb-933c-4675-8678-da8d6b43f86b",
+      "name": "Jeffrey Osborne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "joyce",
+      "jeffrey"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "last time i made love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:64324919-5e82-45d9-850b-97bc2f526a90",
+        "name": "Joyce Kennedy"
+       },
+       {
+        "key": "mbid:dfb666cb-933c-4675-8678-da8d6b43f86b",
+        "name": "Jeffrey Osborne"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

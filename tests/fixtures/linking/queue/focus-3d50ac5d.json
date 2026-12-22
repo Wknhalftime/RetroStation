@@ -1,0 +1,60 @@
+{
+ "id": "3d50ac5d-f9a7-492e-8b9e-7776b1ef2d9e",
+ "name": "FOCUS",
+ "plays": 76,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "focus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:821e11d6-cfec-44a7-9615-06a4e631c975",
+      "name": "Focus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hocus pocus",
+    "acts": 1,
+    "holder": "artist:fd6b45fa-1ab7-4a6c-9239-b1d1891fbd58",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:821e11d6-cfec-44a7-9615-06a4e631c975",
+        "name": "Focus"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "f2e1c0b0-d331-4e45-b224-1e7d1f4772af",
+ "name": "PETER MULVEY",
+ "plays": 21,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peter",
+   "mulvey"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a9e5337b-0608-4401-91d4-18ab4cf47ff8",
+      "name": "Peter Mulvey"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "girl in the hi tops",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a9e5337b-0608-4401-91d4-18ab4cf47ff8",
+        "name": "Peter Mulvey"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "if love is not enough",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a9e5337b-0608-4401-91d4-18ab4cf47ff8",
+        "name": "Peter Mulvey"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "a0118e4b-4a52-49b0-8e75-bb09f3be5efc",
+ "name": "A.C. REED",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ac",
+   "reed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:933f1de3-42a1-40b5-b764-dbcbfe422af3",
+      "name": "A.C. Reed"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "these blues is killing me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:933f1de3-42a1-40b5-b764-dbcbfe422af3",
+        "name": "A.C. Reed"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ebee549e-c4e3-4e40-8939-663d55edf5ff",
+        "name": "A. C. Reed"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

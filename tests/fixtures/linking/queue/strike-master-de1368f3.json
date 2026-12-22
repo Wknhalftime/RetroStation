@@ -1,0 +1,84 @@
+{
+ "id": "de1368f3-0efe-4f1a-b65d-5db30c3d341a",
+ "name": "Strike Master",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "strike",
+   "master"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f753bae5-ff46-43b5-9e86-17729f8a8e3b",
+      "name": "Strike Master"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "crystallized",
+    "acts": 1,
+    "holder": "mbid:4ad8190b-d2fd-46f8-a3d9-c0f55c034976",
+    "hits": []
+   },
+   {
+    "title": "mother hyena",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f753bae5-ff46-43b5-9e86-17729f8a8e3b",
+        "name": "Strike Master"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "up for the massacre",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f753bae5-ff46-43b5-9e86-17729f8a8e3b",
+        "name": "Strike Master"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

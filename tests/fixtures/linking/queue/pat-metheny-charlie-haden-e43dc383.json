@@ -1,0 +1,74 @@
+{
+ "id": "e43dc383-c4fb-465c-9503-de32122e9fdd",
+ "name": "PAT METHENY/CHARLIE HADEN",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pat",
+   "metheny",
+   "charlie",
+   "haden"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1f0cdc02-c8d5-4228-8227-37ec0c289b48",
+      "name": "Charlie Haden"
+     },
+     {
+      "key": "mbid:7daac7f9-8fcc-485f-a14f-f8091d98cf25",
+      "name": "Pat Metheny"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the precious jewel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1f0cdc02-c8d5-4228-8227-37ec0c289b48",
+        "name": "Charlie Haden"
+       },
+       {
+        "key": "mbid:7daac7f9-8fcc-485f-a14f-f8091d98cf25",
+        "name": "Pat Metheny"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

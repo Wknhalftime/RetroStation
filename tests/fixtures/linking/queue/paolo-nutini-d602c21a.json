@@ -1,0 +1,78 @@
+{
+ "id": "d602c21a-faea-40a6-87b4-9ab107dcc9f4",
+ "name": "PAOLO NUTINI",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paolo",
+   "nutini"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:24ea074c-59cc-41c5-a5de-f68c2952965f",
+      "name": "Paolo Nutini"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "new shoes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:24ea074c-59cc-41c5-a5de-f68c2952965f",
+        "name": "Paolo Nutini"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "jenny dont be hasty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:24ea074c-59cc-41c5-a5de-f68c2952965f",
+        "name": "Paolo Nutini"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

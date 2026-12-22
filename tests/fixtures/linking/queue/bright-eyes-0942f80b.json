@@ -1,0 +1,78 @@
+{
+ "id": "0942f80b-39f5-4e5d-be76-031b1ee87a9a",
+ "name": "BRIGHT EYES",
+ "plays": 137,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bright",
+   "eyes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:78f797e3-4913-4026-aad0-1cd858bd735b",
+      "name": "Bright Eyes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "first day of my life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78f797e3-4913-4026-aad0-1cd858bd735b",
+        "name": "Bright Eyes"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "i woke up with this song in",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78f797e3-4913-4026-aad0-1cd858bd735b",
+        "name": "Bright Eyes"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

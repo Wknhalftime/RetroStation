@@ -1,0 +1,78 @@
+{
+ "id": "b20dc08c-d372-4c35-9ada-bfe486c26b14",
+ "name": "RIALTO",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:55c36b06-4030-42a7-9f14-d1a5317c5a22": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rialto"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:55c36b06-4030-42a7-9f14-d1a5317c5a22",
+      "name": "Rialto"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "girl on a train",
+    "acts": 1,
+    "holder": "mbid:b9a06530-1241-4162-836f-7b8e79deaa58",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:55c36b06-4030-42a7-9f14-d1a5317c5a22",
+        "name": "Rialto"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "london crawling",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:55c36b06-4030-42a7-9f14-d1a5317c5a22",
+        "name": "Rialto"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

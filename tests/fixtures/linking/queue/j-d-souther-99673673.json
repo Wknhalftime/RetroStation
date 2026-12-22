@@ -1,0 +1,75 @@
+{
+ "id": "99673673-34aa-4b06-a981-1e32912d94f2",
+ "name": "J.D. SOUTHER",
+ "plays": 73,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jd",
+   "souther"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:81e2f4b1-4b48-4bdb-9717-4180e0f1ebc2",
+      "name": "J.D. Souther"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "youre only lonely",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:81e2f4b1-4b48-4bdb-9717-4180e0f1ebc2",
+        "name": "J.D. Souther"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:81e2f4b1-4b48-4bdb-9717-4180e0f1ebc2",
+        "name": "J.D. Souther"
+       },
+       {
+        "key": "mbid:107d0c22-d051-4d98-8206-4e14de02132a",
+        "name": "James Taylor"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

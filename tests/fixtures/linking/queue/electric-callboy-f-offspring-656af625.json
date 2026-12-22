@@ -1,0 +1,27 @@
+{
+ "id": "656af625-9331-4737-86f4-8a42785e5984",
+ "name": "ELECTRIC CALLBOY F/OFFSPRING",
+ "plays": 354,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "electric",
+   "callboy",
+   "f",
+   "offspring"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "b3a9b69f-d9f6-4753-ad5c-525016110df0",
+ "name": "VENDETTA RED",
+ "plays": 318,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vendetta",
+   "red"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:072e6967-a712-469f-8d2a-a8ef2296dab9",
+      "name": "Vendetta Red"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shatterday",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:072e6967-a712-469f-8d2a-a8ef2296dab9",
+        "name": "Vendetta Red"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "seconds away",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:072e6967-a712-469f-8d2a-a8ef2296dab9",
+        "name": "Vendetta Red"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

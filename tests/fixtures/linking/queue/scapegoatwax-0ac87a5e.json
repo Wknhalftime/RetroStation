@@ -1,0 +1,84 @@
+{
+ "id": "0ac87a5e-76ac-45ef-b9d1-5680ccce98f0",
+ "name": "SCAPEGOATWAX",
+ "plays": 206,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "scapegoatwax"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ea9078ef-20ca-4506-81ea-2ae5fe3a42e8",
+      "name": "Madlib"
+     },
+     {
+      "key": "mbid:540e9359-4360-4694-95fc-ba42be67bf03",
+      "name": "Scapegoat Wax"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "madlib"
+     ],
+     "bystanders": [
+      "mbid:ea9078ef-20ca-4506-81ea-2ae5fe3a42e8"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "aisle 10 hello allison",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ea9078ef-20ca-4506-81ea-2ae5fe3a42e8",
+        "name": "Madlib"
+       },
+       {
+        "key": "mbid:540e9359-4360-4694-95fc-ba42be67bf03",
+        "name": "Scapegoat Wax"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "crawling",
+    "acts": 1,
+    "holder": "mbid:f59c5520-5f46-4d2c-b2c4-822eabf53419",
+    "hits": []
+   },
+   {
+    "title": "lost cause",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

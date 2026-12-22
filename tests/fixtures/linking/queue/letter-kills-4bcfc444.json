@@ -1,0 +1,62 @@
+{
+ "id": "4bcfc444-df86-49b5-a17b-a9aa3226f7e8",
+ "name": "LETTER KILLS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "letter",
+   "kills"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e3eb5f1d-f57e-4cc5-9821-e79bf2b4f0b6",
+      "name": "Letter Kills"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont believe",
+    "acts": 1,
+    "holder": "mbid:fbcd7b29-455f-49e6-9c4f-8249d20a055e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e3eb5f1d-f57e-4cc5-9821-e79bf2b4f0b6",
+        "name": "Letter Kills"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

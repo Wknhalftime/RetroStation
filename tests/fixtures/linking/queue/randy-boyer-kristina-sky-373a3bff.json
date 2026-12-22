@@ -1,0 +1,87 @@
+{
+ "id": "373a3bff-e9c5-431c-8aa9-c92d9385e48e",
+ "name": "RANDY BOYER & KRISTINA SKY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "randy",
+   "boyer",
+   "kristina",
+   "sky"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bdc80065-52e6-4ea0-a294-e804e311508a",
+      "name": "Randy Boyer"
+     },
+     {
+      "key": "mbid:3cca4b7e-6430-47ae-8cfa-062da3151548",
+      "name": "Kristina Sky"
+     },
+     {
+      "key": "mbid:ecbc189c-581d-40b9-88c6-49332a71588a",
+      "name": "Cari Golden"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "cari",
+      "golden"
+     ],
+     "bystanders": [
+      "mbid:ecbc189c-581d-40b9-88c6-49332a71588a"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no limit f cari golden",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bdc80065-52e6-4ea0-a294-e804e311508a",
+        "name": "Randy Boyer"
+       },
+       {
+        "key": "mbid:3cca4b7e-6430-47ae-8cfa-062da3151548",
+        "name": "Kristina Sky"
+       },
+       {
+        "key": "mbid:ecbc189c-581d-40b9-88c6-49332a71588a",
+        "name": "Cari Golden"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

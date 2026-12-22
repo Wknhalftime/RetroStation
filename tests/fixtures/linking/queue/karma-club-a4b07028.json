@@ -1,0 +1,62 @@
+{
+ "id": "a4b07028-8503-41ec-9a02-098032ab4e36",
+ "name": "KARMA CLUB",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "karma",
+   "club"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d94ce793-176b-4e72-bb10-abe3bc053b7f",
+      "name": "Karma Club"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lucky star",
+    "acts": 1,
+    "holder": "mbid:79239441-bfd5-4981-a70c-55c3f15c1287",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d94ce793-176b-4e72-bb10-abe3bc053b7f",
+        "name": "Karma Club"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

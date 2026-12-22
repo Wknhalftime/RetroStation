@@ -1,0 +1,38 @@
+{
+ "id": "f0edd196-c90e-4e97-a009-7e61c734782b",
+ "name": "CROSS TIDE",
+ "plays": 152,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cross",
+   "tide"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "talk radio",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "making friends",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

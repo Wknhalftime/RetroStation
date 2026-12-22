@@ -1,0 +1,78 @@
+{
+ "id": "6e9046e5-fdac-4c49-b4a1-087301819951",
+ "name": "SAHARA HOTNIGHTS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sahara",
+   "hotnights"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5984e4ec-8a8e-4762-a5fb-e7d53436e0bd",
+      "name": "Sahara Hotnights"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "alright alright heres my",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5984e4ec-8a8e-4762-a5fb-e7d53436e0bd",
+        "name": "Sahara Hotnights"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "on top of your world",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5984e4ec-8a8e-4762-a5fb-e7d53436e0bd",
+        "name": "Sahara Hotnights"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

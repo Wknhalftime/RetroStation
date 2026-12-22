@@ -1,0 +1,75 @@
+{
+ "id": "49fbbe2b-601b-48e1-84ff-80a083c3d856",
+ "name": "BERT JANSCH",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bert",
+   "jansch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d7f95537-2b48-403d-9ac2-f1fc7aad0960",
+      "name": "Bert Jansch"
+     },
+     {
+      "key": "mbid:214d84a5-e9e5-4432-af95-8c84da7ba4c0",
+      "name": "Beth Orton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "beth",
+      "orton"
+     ],
+     "bystanders": [
+      "mbid:214d84a5-e9e5-4432-af95-8c84da7ba4c0"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "when the sun comes up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d7f95537-2b48-403d-9ac2-f1fc7aad0960",
+        "name": "Bert Jansch"
+       },
+       {
+        "key": "mbid:214d84a5-e9e5-4432-af95-8c84da7ba4c0",
+        "name": "Beth Orton"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

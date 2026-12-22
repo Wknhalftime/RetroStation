@@ -1,0 +1,75 @@
+{
+ "id": "5cc2880e-f35c-447d-bc8a-863d7a165820",
+ "name": "CILLA BLACK",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cilla",
+   "black"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e002853b-7843-449b-a46a-c35fe6b8bed5",
+      "name": "Cilla Black"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its for you",
+    "acts": 1,
+    "holder": "mbid:1a48176d-1414-4a18-9792-50ba585d4d59",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e002853b-7843-449b-a46a-c35fe6b8bed5",
+        "name": "Cilla Black"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e002853b-7843-449b-a46a-c35fe6b8bed5",
+        "name": "Cilla Black"
+       },
+       {
+        "key": "mbid:887b4dfd-269c-46a8-a42d-32560b417760",
+        "name": "Royal Liverpool Philharmonic Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

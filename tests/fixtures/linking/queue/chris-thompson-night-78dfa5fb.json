@@ -1,0 +1,33 @@
+{
+ "id": "78dfa5fb-75d0-4a1e-b59a-cc46e6307f7d",
+ "name": "CHRIS THOMPSON/NIGHT",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chris",
+   "thompson",
+   "night"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "if you remember me",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

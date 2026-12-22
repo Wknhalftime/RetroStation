@@ -1,0 +1,80 @@
+{
+ "id": "eb07c2ad-21e7-4e4f-83bd-02694ea1198c",
+ "name": "BEN E. KING",
+ "plays": 683,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ben",
+   "e",
+   "king"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:837555ba-012e-45f1-9a9c-9628da13ee54",
+      "name": "Ben E. King"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "spanish harlem",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:837555ba-012e-45f1-9a9c-9628da13ee54",
+        "name": "Ben E. King"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "supernatural thing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:837555ba-012e-45f1-9a9c-9628da13ee54",
+        "name": "Ben E. King"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "21886e4c-d8b2-4d80-b0f4-722eadf33dac",
+ "name": "HOURCAST",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hourcast"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:840a6a04-8628-49b6-b249-eae8d30b688e",
+      "name": "Hourcast"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "freakshow",
+    "acts": 1,
+    "holder": "mbid:16a43d5e-c52d-4eaa-9c3b-00b2c1d8e816",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:840a6a04-8628-49b6-b249-eae8d30b688e",
+        "name": "Hourcast"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "freeze",
+    "acts": 1,
+    "holder": "artist:55e0f4fe-bd04-4490-8515-878735d44a3a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:840a6a04-8628-49b6-b249-eae8d30b688e",
+        "name": "Hourcast"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

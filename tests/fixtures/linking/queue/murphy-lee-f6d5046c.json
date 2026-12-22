@@ -1,0 +1,231 @@
+{
+ "id": "f6d5046c-f0ca-4d23-9133-9f8b1f05b12f",
+ "name": "MURPHY LEE",
+ "plays": 252,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "murphy",
+   "lee"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+      "name": "Murphy Lee"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+      "name": "Murphy Lee"
+     },
+     {
+      "key": "mbid:fb75bc76-a50b-4d3a-b060-63092a4c6bbf",
+      "name": "Jermaine Dupri"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jermaine",
+      "dupri"
+     ],
+     "bystanders": [
+      "mbid:fb75bc76-a50b-4d3a-b060-63092a4c6bbf"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+      "name": "Murphy Lee"
+     },
+     {
+      "key": "mbid:bd1f2f64-67ec-4711-87e6-34b7f5dda1ba",
+      "name": "Jazze Pha"
+     },
+     {
+      "key": "mbid:e220955e-2810-4bbb-811b-6d30f62b6392",
+      "name": "Sleepy Brown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jazze",
+      "pha",
+      "sleepy",
+      "brown"
+     ],
+     "bystanders": [
+      "mbid:bd1f2f64-67ec-4711-87e6-34b7f5dda1ba",
+      "mbid:e220955e-2810-4bbb-811b-6d30f62b6392"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+      "name": "Murphy Lee"
+     },
+     {
+      "key": "mbid:811900b2-68fc-4d41-8bad-69b7a1f4d628",
+      "name": "Nelly"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "nelly"
+     ],
+     "bystanders": [
+      "mbid:811900b2-68fc-4d41-8bad-69b7a1f4d628"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wat da hook gon be f jdupri",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+        "name": "Murphy Lee"
+       },
+       {
+        "key": "mbid:fb75bc76-a50b-4d3a-b060-63092a4c6bbf",
+        "name": "Jermaine Dupri"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+        "name": "Murphy Lee"
+       },
+       {
+        "key": "mbid:5f6ab597-f57a-40da-be9e-adad48708203",
+        "name": "Dr. Dre"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+        "name": "Murphy Lee"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "luv me baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+        "name": "Murphy Lee"
+       },
+       {
+        "key": "mbid:bd1f2f64-67ec-4711-87e6-34b7f5dda1ba",
+        "name": "Jazze Pha"
+       },
+       {
+        "key": "mbid:e220955e-2810-4bbb-811b-6d30f62b6392",
+        "name": "Sleepy Brown"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "hold up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+        "name": "Murphy Lee"
+       },
+       {
+        "key": "mbid:811900b2-68fc-4d41-8bad-69b7a1f4d628",
+        "name": "Nelly"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+        "name": "Murphy Lee"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

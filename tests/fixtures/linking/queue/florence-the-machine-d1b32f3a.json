@@ -1,0 +1,78 @@
+{
+ "id": "d1b32f3a-c99d-43d5-8abd-2191575f65b2",
+ "name": "FLORENCE + THE MACHINE",
+ "plays": 70,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "florence",
+   "machine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5fee3020-513b-48c2-b1f7-4681b01db0c6",
+      "name": "Florence + the Machine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dog days are over",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5fee3020-513b-48c2-b1f7-4681b01db0c6",
+        "name": "Florence + the Machine"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "ship to wreck",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5fee3020-513b-48c2-b1f7-4681b01db0c6",
+        "name": "Florence + the Machine"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "318aa9de-da57-4d41-8769-5728bfb564e7",
+ "name": "MICK JAGGER/DAVE STEWART",
+ "plays": 43,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mick",
+   "jagger",
+   "dave",
+   "stewart"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5ffc3aa-b868-4b88-905f-d73d51dbe51c",
+      "name": "Mick Jagger"
+     },
+     {
+      "key": "mbid:183da50a-b033-408e-862b-cab1c2425cff",
+      "name": "Dave Stewart"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "old habits die hard f scrow",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5ffc3aa-b868-4b88-905f-d73d51dbe51c",
+        "name": "Mick Jagger"
+       },
+       {
+        "key": "mbid:183da50a-b033-408e-862b-cab1c2425cff",
+        "name": "Dave Stewart"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b5ffc3aa-b868-4b88-905f-d73d51dbe51c",
+        "name": "Mick Jagger"
+       },
+       {
+        "key": "mbid:183da50a-b033-408e-862b-cab1c2425cff",
+        "name": "Dave Stewart"
+       },
+       {
+        "key": "mbid:80ccfede-c258-4575-a7ad-c982e9932e0f",
+        "name": "Sheryl Crow"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

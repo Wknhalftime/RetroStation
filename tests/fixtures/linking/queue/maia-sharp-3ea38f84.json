@@ -1,0 +1,78 @@
+{
+ "id": "3ea38f84-dede-4e92-9049-acadc01631db",
+ "name": "MAIA SHARP",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "maia",
+   "sharp"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4e36d06c-40bf-41cc-9644-0763acaab1d7",
+      "name": "Maia Sharp"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "red dress",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4e36d06c-40bf-41cc-9644-0763acaab1d7",
+        "name": "Maia Sharp"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "i need this to be love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4e36d06c-40bf-41cc-9644-0763acaab1d7",
+        "name": "Maia Sharp"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

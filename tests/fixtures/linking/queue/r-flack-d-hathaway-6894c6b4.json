@@ -1,0 +1,27 @@
+{
+ "id": "6894c6b4-db76-4f6e-a2f7-6f9c093356e2",
+ "name": "R. FLACK/D. HATHAWAY",
+ "plays": 111,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "r",
+   "flack",
+   "d",
+   "hathaway"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "13f5102c-6cff-4684-b18f-718dabb07995",
+ "name": "WES MONTGOMERY",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:663f8232-8c46-4851-803f-a91d31593b14": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wes",
+   "montgomery"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:663f8232-8c46-4851-803f-a91d31593b14",
+      "name": "Wes Montgomery"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tequila",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:663f8232-8c46-4851-803f-a91d31593b14",
+        "name": "Wes Montgomery"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "a day in the life",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:663f8232-8c46-4851-803f-a91d31593b14",
+        "name": "Wes Montgomery"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "ff843ceb-4ef9-4a28-90dd-5d3b70d9191a",
+ "name": "VAUX",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vaux"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7f4d777a-3cea-43dc-bbbd-c08ebeecfab0",
+      "name": "Vaux"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "are you with me",
+    "acts": 1,
+    "holder": "mbid:b6cca708-1083-4bbb-8ba1-237d832088e4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f4d777a-3cea-43dc-bbbd-c08ebeecfab0",
+        "name": "Vaux"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

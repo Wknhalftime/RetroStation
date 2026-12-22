@@ -1,0 +1,62 @@
+{
+ "id": "919f86ba-20f1-4360-b263-7f586bea9086",
+ "name": "BUFFY SAINTE-MARIE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "buffy",
+   "sainte-marie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7b1a3022-6f4d-4c6b-acb3-bfa8919222b9",
+      "name": "Buffy Sainte‐Marie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "until its time for you to go",
+    "acts": 1,
+    "holder": "mbid:01809552-4f87-45b0-afff-2c6f0730a3be",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7b1a3022-6f4d-4c6b-acb3-bfa8919222b9",
+        "name": "Buffy Sainte‐Marie"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

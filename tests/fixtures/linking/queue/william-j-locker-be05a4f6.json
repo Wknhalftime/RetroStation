@@ -1,0 +1,69 @@
+{
+ "id": "be05a4f6-6ff0-44c7-b74d-80cdc23b62bb",
+ "name": "WILLIAM J LOCKER",
+ "plays": 113,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "william",
+   "j",
+   "locker"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "livin in denial",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "rock n roll man",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "between the lines",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "baby likes to rock and roll",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "hook",
+    "acts": 1,
+    "holder": "mbid:6b28ecf0-94e6-48bb-aa2a-5ede325b675b",
+    "hits": []
+   },
+   {
+    "title": "sugar wave hot tamale",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "world peace and happiness",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

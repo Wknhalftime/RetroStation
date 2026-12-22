@@ -1,0 +1,72 @@
+{
+ "id": "d451cd92-d4d0-4f7c-ac0e-6b3a5f8420e9",
+ "name": "OTTTO/Nick Oliveri",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ottto",
+   "nick",
+   "oliveri"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0ba38b10-d2cc-4cc0-8376-205cd3bcf0ab",
+      "name": "OTTTO"
+     },
+     {
+      "key": "mbid:f3907034-e3db-499b-b46e-0d485ce3dbf7",
+      "name": "Nick Oliveri"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sweaty pool",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0ba38b10-d2cc-4cc0-8376-205cd3bcf0ab",
+        "name": "OTTTO"
+       },
+       {
+        "key": "mbid:f3907034-e3db-499b-b46e-0d485ce3dbf7",
+        "name": "Nick Oliveri"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

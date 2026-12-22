@@ -1,0 +1,78 @@
+{
+ "id": "891a2752-f0c1-4597-8fd8-fe79741ae5ac",
+ "name": "JOE SIMON",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "simon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b7635355-a40d-4b08-b441-71aa91017bfd",
+      "name": "Joe Simon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "drowning in the sea of love",
+    "acts": 1,
+    "holder": "mbid:300c4c73-33ac-4255-9d57-4e32627f5e13",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7635355-a40d-4b08-b441-71aa91017bfd",
+        "name": "Joe Simon"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   },
+   {
+    "title": "get down get down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7635355-a40d-4b08-b441-71aa91017bfd",
+        "name": "Joe Simon"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

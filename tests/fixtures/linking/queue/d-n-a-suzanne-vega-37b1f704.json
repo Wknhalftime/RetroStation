@@ -1,0 +1,63 @@
+{
+ "id": "37b1f704-d3d8-453b-ab93-810fe6834baa",
+ "name": "D.N.A./SUZANNE VEGA",
+ "plays": 485,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dna",
+   "suzanne",
+   "vega"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cf119120-7df5-47d7-9dec-49f8837a4e40",
+      "name": "Suzanne Vega"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "toms diner",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf119120-7df5-47d7-9dec-49f8837a4e40",
+        "name": "Suzanne Vega"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

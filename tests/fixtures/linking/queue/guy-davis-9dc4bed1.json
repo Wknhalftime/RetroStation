@@ -1,0 +1,78 @@
+{
+ "id": "9dc4bed1-c692-494b-8c8e-0b98fa073f71",
+ "name": "GUY DAVIS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "guy",
+   "davis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:25a0dfe9-aca0-4089-81ec-d981e22fec71",
+      "name": "Guy Davis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "it takes love to make a home",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:25a0dfe9-aca0-4089-81ec-d981e22fec71",
+        "name": "Guy Davis"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the chocolate man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:25a0dfe9-aca0-4089-81ec-d981e22fec71",
+        "name": "Guy Davis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

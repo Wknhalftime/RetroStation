@@ -1,0 +1,76 @@
+{
+ "id": "64c2e8c2-5b44-442b-a3c5-5c71135e6b89",
+ "name": "WINTERPILLS",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "winterpills"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:835f0890-36cf-44bf-a0dd-cd84ee23462e",
+      "name": "Winterpills"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "laughing",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:835f0890-36cf-44bf-a0dd-cd84ee23462e",
+        "name": "Winterpills"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "a benediction",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:835f0890-36cf-44bf-a0dd-cd84ee23462e",
+        "name": "Winterpills"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

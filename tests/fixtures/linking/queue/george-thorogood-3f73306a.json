@@ -1,0 +1,52 @@
+{
+ "id": "3f73306a-bdce-4702-8bcb-166c00bee846",
+ "name": "GEORGE THOROGOOD",
+ "plays": 3568,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "george",
+   "thorogood"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bc01f01c-a401-40d8-9472-b377ac33af05",
+      "name": "George Thorogood & the Destroyers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "destroyers"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "move it on over",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

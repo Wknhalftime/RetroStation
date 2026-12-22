@@ -1,0 +1,74 @@
+{
+ "id": "2e8b71df-f481-497f-bc7f-b61e112cc0e4",
+ "name": "ISOBEL CAMPBELL/MARK LANEGAN",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "isobel",
+   "campbell",
+   "mark",
+   "lanegan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d51f3a15-12a2-41a0-acfa-33b5eae71164",
+      "name": "Isobel Campbell"
+     },
+     {
+      "key": "mbid:a9126556-f555-4920-9617-6e013f8228a7",
+      "name": "Mark Lanegan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ramblin man",
+    "acts": 1,
+    "holder": "mbid:72359492-22be-4ed9-aaa0-efa434fb2b01",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d51f3a15-12a2-41a0-acfa-33b5eae71164",
+        "name": "Isobel Campbell"
+       },
+       {
+        "key": "mbid:a9126556-f555-4920-9617-6e013f8228a7",
+        "name": "Mark Lanegan"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

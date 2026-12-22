@@ -1,0 +1,78 @@
+{
+ "id": "a1a7a35b-e322-4a3a-8081-54e24bf69589",
+ "name": "L.I.F.E. PROJECT",
+ "plays": 76,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "life",
+   "project"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d4a90e14-0a40-49fd-98c7-b83a69e5d77f",
+      "name": "The L.I.F.E. Project"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the nothingness",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4a90e14-0a40-49fd-98c7-b83a69e5d77f",
+        "name": "The L.I.F.E. Project"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "caught in a mosh",
+    "acts": 1,
+    "holder": "mbid:b616d6f0-ec1f-4c69-8a79-12a97ece7372",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4a90e14-0a40-49fd-98c7-b83a69e5d77f",
+        "name": "The L.I.F.E. Project"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

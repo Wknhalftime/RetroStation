@@ -1,0 +1,25 @@
+{
+ "id": "a95c0ef9-4234-4c6c-abee-1d8f3e9a3ce1",
+ "name": "LALO SCHIFRIN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lalo",
+   "schifrin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

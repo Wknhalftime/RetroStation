@@ -1,0 +1,91 @@
+{
+ "id": "d02c9eab-3b5b-4fc4-8a71-c397eb845441",
+ "name": "PORTUGAL. THE MAN",
+ "plays": 372,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "portugal",
+   "man"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3599a39e-4e10-4cb5-90d4-c8a015ebc73b",
+      "name": "Portugal. The Man"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "feel it still",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3599a39e-4e10-4cb5-90d4-c8a015ebc73b",
+        "name": "Portugal. The Man"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "modern jesus",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3599a39e-4e10-4cb5-90d4-c8a015ebc73b",
+        "name": "Portugal. The Man"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3599a39e-4e10-4cb5-90d4-c8a015ebc73b",
+        "name": "Portugal. The Man"
+       },
+       {
+        "key": "mbid:b9221984-913e-4845-8487-518f8f71b741",
+        "name": "Colorado Symphony"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

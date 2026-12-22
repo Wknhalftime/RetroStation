@@ -1,0 +1,76 @@
+{
+ "id": "e7109f86-cf3a-446c-b29b-9dc23a2db01e",
+ "name": "TOSCA",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tosca"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3231d12a-c42d-4977-b2a4-a6e4d87978e1",
+      "name": "Tosca"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "oysters in may",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3231d12a-c42d-4977-b2a4-a6e4d87978e1",
+        "name": "Tosca"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "dr dings",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3231d12a-c42d-4977-b2a4-a6e4d87978e1",
+        "name": "Tosca"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

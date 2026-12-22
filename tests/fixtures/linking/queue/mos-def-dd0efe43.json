@@ -1,0 +1,64 @@
+{
+ "id": "dd0efe43-64a9-40f8-9c25-86ee96b1d152",
+ "name": "MOS DEF",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mos",
+   "def"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f5c4c27e-5902-4fc0-adfb-7775da3d5363",
+      "name": "Yasiin Bey"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "yasiin",
+      "bey"
+     ],
+     "bystanders": [
+      "mbid:f5c4c27e-5902-4fc0-adfb-7775da3d5363"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "close edge",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5c4c27e-5902-4fc0-adfb-7775da3d5363",
+        "name": "Yasiin Bey"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

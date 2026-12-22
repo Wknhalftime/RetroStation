@@ -1,0 +1,64 @@
+{
+ "id": "cc8846d3-77b8-408a-8cdd-4c48d6d8de66",
+ "name": "CAROLE BAYER SAGER",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "carole",
+   "bayer",
+   "sager"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0b7c2cc8-0276-4b23-a538-746ebe4133ce",
+      "name": "Carole Bayer Sager"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "stronger than before",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0b7c2cc8-0276-4b23-a538-746ebe4133ce",
+        "name": "Carole Bayer Sager"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

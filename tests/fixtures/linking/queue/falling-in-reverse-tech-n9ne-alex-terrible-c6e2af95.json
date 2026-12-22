@@ -1,0 +1,30 @@
+{
+ "id": "c6e2af95-cc92-4129-96b5-83ccb45b970a",
+ "name": "Falling In Reverse/TECH N9NE/Alex Terrible",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "falling",
+   "in",
+   "reverse",
+   "tech",
+   "n9ne",
+   "alex",
+   "terrible"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

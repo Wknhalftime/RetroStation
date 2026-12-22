@@ -1,0 +1,55 @@
+{
+ "id": "be79b6d9-81ab-4b8e-8ce0-0c746f6268ea",
+ "name": "CAMPBELL BROTHERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "campbell",
+   "brothers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "frammin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b03979bc-6793-48ac-b2be-29960dc8a05f",
+        "name": "The Campbell Brothers"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b03979bc-6793-48ac-b2be-29960dc8a05f",
+        "name": "The Campbell Brothers"
+       },
+       {
+        "key": "mbid:b57bec34-8aec-44fe-b920-203e09a88dc1",
+        "name": "John Medeski"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "81250278-1fa5-4f12-af46-142e7e27ad7d",
+ "name": "SUNFLOWER DEAD",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sunflower",
+   "dead"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e8e2a0ae-9333-4791-a5dd-1c40a4fa7ded",
+      "name": "Sunflower Dead"
+     },
+     {
+      "key": "mbid:adfa9d07-123c-4dc8-b1bb-99282b166b60",
+      "name": "Jonathan Davis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jonathan",
+      "davis"
+     ],
+     "bystanders": [
+      "mbid:adfa9d07-123c-4dc8-b1bb-99282b166b60"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:e8e2a0ae-9333-4791-a5dd-1c40a4fa7ded",
+      "name": "Sunflower Dead"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its time to get weird",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e8e2a0ae-9333-4791-a5dd-1c40a4fa7ded",
+        "name": "Sunflower Dead"
+       },
+       {
+        "key": "mbid:adfa9d07-123c-4dc8-b1bb-99282b166b60",
+        "name": "Jonathan Davis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "turn away",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e8e2a0ae-9333-4791-a5dd-1c40a4fa7ded",
+        "name": "Sunflower Dead"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

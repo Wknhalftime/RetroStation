@@ -1,0 +1,80 @@
+{
+ "id": "bcdf0fc9-87fd-48fb-a31b-1ab309bf2639",
+ "name": "RICHARD & LINDA THOMPSON",
+ "plays": 56,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "richard",
+   "linda",
+   "thompson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fc60e1ff-04f2-4417-8d33-dde3aae9d8e9",
+      "name": "Richard & Linda Thompson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shoot out the lights",
+    "acts": 1,
+    "holder": "mbid:2b9967c7-3246-4658-a561-ded5408dd9af",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fc60e1ff-04f2-4417-8d33-dde3aae9d8e9",
+        "name": "Richard & Linda Thompson"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "wall of death",
+    "acts": 1,
+    "holder": "mbid:b9ffd0e7-7f95-46db-bc1c-8094d459f084",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fc60e1ff-04f2-4417-8d33-dde3aae9d8e9",
+        "name": "Richard & Linda Thompson"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

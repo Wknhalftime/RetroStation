@@ -1,0 +1,24 @@
+{
+ "id": "239a9fa5-7731-42a5-a9b4-774e910dc3ba",
+ "name": "CHERIE",
+ "plays": 38,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cherie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

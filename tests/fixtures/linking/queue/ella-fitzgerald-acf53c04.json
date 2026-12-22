@@ -1,0 +1,155 @@
+{
+ "id": "acf53c04-987f-4b73-8326-1caeb2214a7c",
+ "name": "ELLA FITZGERALD",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ella",
+   "fitzgerald"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eea8a864-fcda-4602-9569-38ab446decd6",
+      "name": "Louis Armstrong"
+     },
+     {
+      "key": "mbid:54799c0e-eb45-4eea-996d-c4d71a63c499",
+      "name": "Ella Fitzgerald"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "louis",
+      "armstrong"
+     ],
+     "bystanders": [
+      "mbid:eea8a864-fcda-4602-9569-38ab446decd6"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:54799c0e-eb45-4eea-996d-c4d71a63c499",
+      "name": "Ella Fitzgerald"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "slap that bass remix",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "gee baby aint i good to you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eea8a864-fcda-4602-9569-38ab446decd6",
+        "name": "Louis Armstrong"
+       },
+       {
+        "key": "mbid:54799c0e-eb45-4eea-996d-c4d71a63c499",
+        "name": "Ella Fitzgerald"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:54799c0e-eb45-4eea-996d-c4d71a63c499",
+        "name": "Ella Fitzgerald"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:54799c0e-eb45-4eea-996d-c4d71a63c499",
+        "name": "Ella Fitzgerald"
+       },
+       {
+        "key": "mbid:2f43e416-f1bf-4f04-8853-a0019aa12441",
+        "name": "Joe Pass"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:54799c0e-eb45-4eea-996d-c4d71a63c499",
+        "name": "Ella Fitzgerald"
+       },
+       {
+        "key": "mbid:eea8a864-fcda-4602-9569-38ab446decd6",
+        "name": "Louis Armstrong"
+       },
+       {
+        "key": "mbid:b083ec9b-27e0-4fda-801d-cb40861a0578",
+        "name": "The Oscar Peterson Trio"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "nice work if you can get it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:54799c0e-eb45-4eea-996d-c4d71a63c499",
+        "name": "Ella Fitzgerald"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

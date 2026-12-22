@@ -1,0 +1,111 @@
+{
+ "id": "90798e5a-4694-4204-be13-d346a253a08a",
+ "name": "RENAISSANCE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "renaissance"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:874aec28-dfa7-4a73-a3fa-8212f769754d",
+      "name": "Renaissance"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ashes are burning",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:874aec28-dfa7-4a73-a3fa-8212f769754d",
+        "name": "Renaissance"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:874aec28-dfa7-4a73-a3fa-8212f769754d",
+        "name": "Renaissance"
+       },
+       {
+        "key": "mbid:29de14d3-eddd-415a-b9ea-03e0b1a291d8",
+        "name": "Renaissance Chamber Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "ocean gypsy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:874aec28-dfa7-4a73-a3fa-8212f769754d",
+        "name": "Renaissance"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:874aec28-dfa7-4a73-a3fa-8212f769754d",
+        "name": "Renaissance"
+       },
+       {
+        "key": "mbid:29de14d3-eddd-415a-b9ea-03e0b1a291d8",
+        "name": "Renaissance Chamber Orchestra"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d45b806f-7084-4b79-95db-4dc4622d0f77",
+        "name": "Michael Dunford’s Renaissance"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

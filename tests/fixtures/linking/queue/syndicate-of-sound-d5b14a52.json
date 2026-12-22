@@ -1,0 +1,64 @@
+{
+ "id": "d5b14a52-fdf9-45c9-ae1c-bbf60d405f48",
+ "name": "SYNDICATE OF SOUND",
+ "plays": 42,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "syndicate",
+   "of",
+   "sound"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b7904538-a9cc-48f0-a480-245e8c82030c",
+      "name": "The Syndicate of Sound"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little girl",
+    "acts": 1,
+    "holder": "mbid:cf9d5b77-c1a0-4a92-b5ee-a00e77bc1738",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7904538-a9cc-48f0-a480-245e8c82030c",
+        "name": "The Syndicate of Sound"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

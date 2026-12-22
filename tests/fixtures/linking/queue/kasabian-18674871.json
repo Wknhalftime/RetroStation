@@ -1,0 +1,76 @@
+{
+ "id": "18674871-3ed9-451d-96e1-df660da08b50",
+ "name": "KASABIAN",
+ "plays": 168,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kasabian"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:69b39eab-6577-46a4-a9f5-817839092033",
+      "name": "Kasabian"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lsf lost souls forever",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:69b39eab-6577-46a4-a9f5-817839092033",
+        "name": "Kasabian"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "club foot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:69b39eab-6577-46a4-a9f5-817839092033",
+        "name": "Kasabian"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

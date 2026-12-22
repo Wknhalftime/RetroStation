@@ -1,0 +1,62 @@
+{
+ "id": "15423d33-98b2-41fc-b6ec-0255ea519427",
+ "name": "KEITH CARRADINE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "keith",
+   "carradine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f6594217-1039-4332-b0c9-5e7c62c085f1",
+      "name": "Keith Carradine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im easy",
+    "acts": 1,
+    "holder": "mbid:18a33653-bbaf-4aa7-884c-73f02a7a4515",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6594217-1039-4332-b0c9-5e7c62c085f1",
+        "name": "Keith Carradine"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   }
+  ]
+ }
+}

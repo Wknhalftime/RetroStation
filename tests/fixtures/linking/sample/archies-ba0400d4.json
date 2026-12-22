@@ -1,0 +1,78 @@
+{
+ "id": "ba0400d4-2223-46ba-b2df-637ef7f0c627",
+ "name": "ARCHIES",
+ "plays": 1466,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:623d5f3f-3093-4711-881f-ed33eda10882": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "archies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:623d5f3f-3093-4711-881f-ed33eda10882",
+      "name": "The Archies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sugar sugar",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:623d5f3f-3093-4711-881f-ed33eda10882",
+        "name": "The Archies"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "bang shang a lang",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:623d5f3f-3093-4711-881f-ed33eda10882",
+        "name": "The Archies"
+       }
+      ],
+      "hits": 23
+     }
+    ]
+   }
+  ]
+ }
+}

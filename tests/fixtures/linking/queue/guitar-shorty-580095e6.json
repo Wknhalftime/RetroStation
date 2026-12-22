@@ -1,0 +1,78 @@
+{
+ "id": "580095e6-0192-47a2-b5b5-fdea833593a8",
+ "name": "GUITAR SHORTY",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "guitar",
+   "shorty"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:732771e5-a544-40fd-9455-e484210604b2",
+      "name": "Guitar Shorty"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "old school",
+    "acts": 1,
+    "holder": "mbid:e78202c9-7717-435c-9aac-dd5ebc4e64d5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:732771e5-a544-40fd-9455-e484210604b2",
+        "name": "Guitar Shorty"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "story of my life",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:732771e5-a544-40fd-9455-e484210604b2",
+        "name": "Guitar Shorty"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

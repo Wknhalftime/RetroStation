@@ -1,0 +1,130 @@
+{
+ "id": "1b0b04e0-fe95-4a71-97ed-952c4d7d5181",
+ "name": "GORDON MACRAE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gordon",
+   "macrae"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:63da067e-d1ba-4e39-a1ac-ef09594993c4",
+      "name": "Gordon MacRae"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "oklahoma",
+    "acts": 1,
+    "holder": "mbid:664725d2-c2ee-46dd-8ab2-48e1a19b14d3",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:63da067e-d1ba-4e39-a1ac-ef09594993c4",
+        "name": "Gordon MacRae"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:720822b6-27f8-4b2f-822d-fc5f7bd061c8",
+        "name": "Charlotte Greenwood"
+       },
+       {
+        "key": "mbid:1e530eb2-ab1b-4b11-81d4-5e8586b04fa3",
+        "name": "Jay C. Flippen"
+       },
+       {
+        "key": "mbid:681cc70d-fa1e-44f5-bfec-a28d18743329",
+        "name": "Shirley Jones"
+       },
+       {
+        "key": "mbid:63da067e-d1ba-4e39-a1ac-ef09594993c4",
+        "name": "Gordon MacRae"
+       },
+       {
+        "key": "mbid:8b92252e-d66f-4315-8178-f65adc5f7806",
+        "name": "James Whitmore"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:681cc70d-fa1e-44f5-bfec-a28d18743329",
+        "name": "Shirley Jones"
+       },
+       {
+        "key": "mbid:63da067e-d1ba-4e39-a1ac-ef09594993c4",
+        "name": "Gordon MacRae"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:63da067e-d1ba-4e39-a1ac-ef09594993c4",
+        "name": "Gordon MacRae"
+       },
+       {
+        "key": "mbid:3baba176-55c7-4ba3-97b0-cb757617fb12",
+        "name": "Gene Nelson"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:63da067e-d1ba-4e39-a1ac-ef09594993c4",
+        "name": "Gordon MacRae"
+       },
+       {
+        "key": "mbid:681cc70d-fa1e-44f5-bfec-a28d18743329",
+        "name": "Shirley Jones"
+       },
+       {
+        "key": "mbid:720822b6-27f8-4b2f-822d-fc5f7bd061c8",
+        "name": "Charlotte Greenwood"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

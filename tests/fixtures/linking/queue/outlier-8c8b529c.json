@@ -1,0 +1,102 @@
+{
+ "id": "8c8b529c-b307-4f58-b416-11a2b39d4cbb",
+ "name": "OUTLIER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "outlier"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bb9f3afe-2f7a-4433-9c28-39a027b608c8",
+      "name": "Outlier"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:bb9f3afe-2f7a-4433-9c28-39a027b608c8",
+      "name": "Outlier"
+     },
+     {
+      "key": "mbid:1f242c20-f7ad-420c-a130-5e442fd8101e",
+      "name": "Sen Dog"
+     },
+     {
+      "key": "mbid:e1047bc2-d71e-4b65-81ad-3cc6270cfeec",
+      "name": "Hyro the Hero"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "sen",
+      "dog",
+      "hyro",
+      "hero"
+     ],
+     "bystanders": [
+      "mbid:1f242c20-f7ad-420c-a130-5e442fd8101e",
+      "mbid:e1047bc2-d71e-4b65-81ad-3cc6270cfeec"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "superstar f sen dog and",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bb9f3afe-2f7a-4433-9c28-39a027b608c8",
+        "name": "Outlier"
+       },
+       {
+        "key": "mbid:1f242c20-f7ad-420c-a130-5e442fd8101e",
+        "name": "Sen Dog"
+       },
+       {
+        "key": "mbid:e1047bc2-d71e-4b65-81ad-3cc6270cfeec",
+        "name": "Hyro the Hero"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

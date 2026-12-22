@@ -1,0 +1,56 @@
+{
+ "id": "d450589e-7355-4905-8503-620657b975c6",
+ "name": "D.J. JAZZY JEFF & FRESH PRINCE",
+ "plays": 89,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dj",
+   "jazzy",
+   "jeff",
+   "fresh",
+   "prince"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a663d7d0-754b-40e2-9ea3-3c6c39fd5937",
+      "name": "DJ Jazzy Jeff & the Fresh Prince"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "parents just dont understand",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

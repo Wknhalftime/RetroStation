@@ -1,0 +1,27 @@
+{
+ "id": "75af1358-ee72-4b13-aa0c-e93252664510",
+ "name": "TOM MORELLO/SPRINGSTEEN/VEDDER",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tom",
+   "morello",
+   "springsteen",
+   "vedder"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "471949be-3f95-4f0c-b168-c41e7009286e",
+ "name": "Ankla",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ankla"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:355633d6-a196-4c4b-bd02-0a04a4c777c1",
+      "name": "Ankla"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "deceit",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:355633d6-a196-4c4b-bd02-0a04a4c777c1",
+        "name": "Ankla"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "intro sinking",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "your grace makes me sick",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:355633d6-a196-4c4b-bd02-0a04a4c777c1",
+        "name": "Ankla"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

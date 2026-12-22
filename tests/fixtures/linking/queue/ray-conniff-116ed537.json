@@ -1,0 +1,140 @@
+{
+ "id": "116ed537-17b4-4c38-954e-1f13841c8a9f",
+ "name": "RAY CONNIFF",
+ "plays": 46,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ray",
+   "conniff"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b84dfb67-c437-4ccc-b512-1073fd4612eb",
+      "name": "Ray Conniff"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ring christmas bells",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:35e5aa58-6039-4fb9-bbfc-e168d75b8fd5",
+        "name": "The Ray Conniff Singers"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b84dfb67-c437-4ccc-b512-1073fd4612eb",
+        "name": "Ray Conniff"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b84dfb67-c437-4ccc-b512-1073fd4612eb",
+        "name": "Ray Conniff"
+       },
+       {
+        "key": "mbid:35e5aa58-6039-4fb9-bbfc-e168d75b8fd5",
+        "name": "The Ray Conniff Singers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "twelve days of christmas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b84dfb67-c437-4ccc-b512-1073fd4612eb",
+        "name": "Ray Conniff"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:35e5aa58-6039-4fb9-bbfc-e168d75b8fd5",
+        "name": "The Ray Conniff Singers"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b84dfb67-c437-4ccc-b512-1073fd4612eb",
+        "name": "Ray Conniff"
+       },
+       {
+        "key": "mbid:35e5aa58-6039-4fb9-bbfc-e168d75b8fd5",
+        "name": "The Ray Conniff Singers"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:80cf8942-4802-4a22-bb67-c793a049adf9",
+        "name": "Ray Conniff, His Orchestra & Chorus"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ba854d31-9abe-494c-ad55-79d2d1b102af",
+        "name": "Ray Conniff and His Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

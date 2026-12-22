@@ -1,0 +1,64 @@
+{
+ "id": "234f009e-5258-4317-b717-833cc7266d37",
+ "name": "TEN MASKED MEN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ten",
+   "masked",
+   "men"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:388abb52-946e-4745-a475-f5f031e2ceb4",
+      "name": "Ten Masked Men"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "livin la vida loca",
+    "acts": 1,
+    "holder": "mbid:70ea63ea-70dc-4b63-951a-2c249d2b3b0a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:388abb52-946e-4745-a475-f5f031e2ceb4",
+        "name": "Ten Masked Men"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

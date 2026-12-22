@@ -1,0 +1,66 @@
+{
+ "id": "20e8eecf-9823-443c-a678-f961fa926ccf",
+ "name": "SOUTHER HILLMAN FURAY BAND",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "souther",
+   "hillman",
+   "furay",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9ee14ffa-02fb-4fd0-a3f6-d67864cd441a",
+      "name": "The Souther, Hillman, Furay Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fallin in love",
+    "acts": 1,
+    "holder": "mbid:b79a3909-7611-4b89-ab5a-5609c4aaacae",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9ee14ffa-02fb-4fd0-a3f6-d67864cd441a",
+        "name": "The Souther, Hillman, Furay Band"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "f332efa4-9f5b-4260-8524-b12033a0ba21",
+ "name": "SARAH VAUGHAN",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sarah",
+   "vaughan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "peter gunn remixed",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "whatever lola wants remix",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

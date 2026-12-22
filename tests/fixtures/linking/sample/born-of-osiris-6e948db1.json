@@ -1,0 +1,82 @@
+{
+ "id": "6e948db1-7bcb-4921-9151-687216d11d07",
+ "name": "BORN OF OSIRIS",
+ "plays": 27,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:132ca1ea-0891-420f-b129-50247bb144b5": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "born",
+   "of",
+   "osiris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:132ca1ea-0891-420f-b129-50247bb144b5",
+      "name": "Born of Osiris"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "now arise",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:132ca1ea-0891-420f-b129-50247bb144b5",
+        "name": "Born of Osiris"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "follow the signs",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:132ca1ea-0891-420f-b129-50247bb144b5",
+        "name": "Born of Osiris"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

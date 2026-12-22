@@ -1,0 +1,86 @@
+{
+ "id": "c3654a27-0ef7-410d-8e06-ea054c194613",
+ "name": "NORTHERN LIGHT ORCHESTRA",
+ "plays": 21,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "northern",
+   "light",
+   "orchestra"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:17266ebd-28a3-49ac-90fc-281fdddd8056",
+      "name": "Northern Light Orchestra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "away in a manger come let us",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "celebrate christmas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17266ebd-28a3-49ac-90fc-281fdddd8056",
+        "name": "Northern Light Orchestra"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "bye bye bethlehem",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17266ebd-28a3-49ac-90fc-281fdddd8056",
+        "name": "Northern Light Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

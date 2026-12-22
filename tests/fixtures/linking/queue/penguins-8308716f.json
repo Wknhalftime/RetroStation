@@ -1,0 +1,76 @@
+{
+ "id": "8308716f-5b2a-437a-a0bd-a67802b3a289",
+ "name": "PENGUINS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "penguins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b64b1d21-b722-442e-a984-789e1050f95a",
+      "name": "The Penguins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "earth angel will you be mine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b64b1d21-b722-442e-a984-789e1050f95a",
+        "name": "The Penguins"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "memories of el monte",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b64b1d21-b722-442e-a984-789e1050f95a",
+        "name": "The Penguins"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

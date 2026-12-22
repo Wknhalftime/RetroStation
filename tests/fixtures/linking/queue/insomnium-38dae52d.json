@@ -1,0 +1,107 @@
+{
+ "id": "38dae52d-0628-4b5b-8c0b-9e5dc5474595",
+ "name": "INSOMNIUM",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "insomnium"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c1f8e226-75ea-4fe6-83ce-59c122bcbca4",
+      "name": "Insomnium"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:c1f8e226-75ea-4fe6-83ce-59c122bcbca4",
+      "name": "Insomnium"
+     },
+     {
+      "key": "mbid:0db3047f-9c2b-4510-b15f-ec6090900c4b",
+      "name": "Sakis Tolis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "sakis",
+      "tolis"
+     ],
+     "bystanders": [
+      "mbid:0db3047f-9c2b-4510-b15f-ec6090900c4b"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "arch of the sky",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c1f8e226-75ea-4fe6-83ce-59c122bcbca4",
+        "name": "Insomnium"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "white christ",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c1f8e226-75ea-4fe6-83ce-59c122bcbca4",
+        "name": "Insomnium"
+       },
+       {
+        "key": "mbid:0db3047f-9c2b-4510-b15f-ec6090900c4b",
+        "name": "Sakis Tolis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

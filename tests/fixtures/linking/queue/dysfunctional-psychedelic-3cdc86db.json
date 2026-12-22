@@ -1,0 +1,64 @@
+{
+ "id": "3cdc86db-6f3b-44ed-ba34-84c32a39d451",
+ "name": "DYSFUNCTIONAL PSYCHEDELIC",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dysfunctional",
+   "psychedelic"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4acee7b0-a256-44de-a94d-9c8e67306ad3",
+      "name": "The Dysfunctional Psychedelic Waltons"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "waltons"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "payback time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4acee7b0-a256-44de-a94d-9c8e67306ad3",
+        "name": "The Dysfunctional Psychedelic Waltons"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

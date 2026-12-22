@@ -1,0 +1,90 @@
+{
+ "id": "ad7d920d-14fc-4f0f-ba9b-b84be5aeb595",
+ "name": "KATHY YOUNG AND THE INNOCENTS",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kathy",
+   "young",
+   "innocents"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bcf8a5d0-9339-41f4-8015-582c54cc251c",
+      "name": "Kathy Young"
+     },
+     {
+      "key": "mbid:69a4536d-7082-471c-8acb-7f0113cae179",
+      "name": "The Innocents"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a thousand stars",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bcf8a5d0-9339-41f4-8015-582c54cc251c",
+        "name": "Kathy Young"
+       },
+       {
+        "key": "mbid:69a4536d-7082-471c-8acb-7f0113cae179",
+        "name": "The Innocents"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bcf8a5d0-9339-41f4-8015-582c54cc251c",
+        "name": "Kathy Young"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:69a4536d-7082-471c-8acb-7f0113cae179",
+        "name": "The Innocents"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

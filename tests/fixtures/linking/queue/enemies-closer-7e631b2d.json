@@ -1,0 +1,38 @@
+{
+ "id": "7e631b2d-67f6-4419-81c0-c7b4af3a84b2",
+ "name": "ENEMIES CLOSER",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "enemies",
+   "closer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "your moms teenage years",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "faller",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

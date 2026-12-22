@@ -1,0 +1,66 @@
+{
+ "id": "8dcc1cd3-4a0f-48e8-ae47-c4b42f871a0d",
+ "name": "MARCATO",
+ "plays": 47,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marcato"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5d02b440-1755-438d-85d6-a322bcf2df9a",
+      "name": "Marcato"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "where is the ghost",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "bury my bones",
+    "acts": 1,
+    "holder": "mbid:921e6603-320c-4dde-8611-3049332d2b61",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5d02b440-1755-438d-85d6-a322bcf2df9a",
+        "name": "Marcato"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

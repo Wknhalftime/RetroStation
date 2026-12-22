@@ -1,0 +1,82 @@
+{
+ "id": "73e12e92-0575-47d3-aaa9-d0850c3313bb",
+ "name": "EAGLES OF DEATH METAL",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eagles",
+   "of",
+   "death",
+   "metal"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:de11b037-d880-40e0-8901-0397c768c457",
+      "name": "Eagles of Death Metal"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i want you so hard boys",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:de11b037-d880-40e0-8901-0397c768c457",
+        "name": "Eagles of Death Metal"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "wannabe in la",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:de11b037-d880-40e0-8901-0397c768c457",
+        "name": "Eagles of Death Metal"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

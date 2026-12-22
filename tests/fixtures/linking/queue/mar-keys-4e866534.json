@@ -1,0 +1,24 @@
+{
+ "id": "4e866534-f410-429c-bf6c-3accea946a2c",
+ "name": "MAR-KEYS",
+ "plays": 23,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mar-keys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

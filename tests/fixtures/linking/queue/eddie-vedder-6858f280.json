@@ -1,0 +1,78 @@
+{
+ "id": "6858f280-b2b8-4a34-b5e9-7f1a846fa3d6",
+ "name": "EDDIE VEDDER",
+ "plays": 159,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eddie",
+   "vedder"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1a60d6dd-9d3e-40fc-a66d-3184f9ee0d61",
+      "name": "Eddie Vedder"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hard sun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a60d6dd-9d3e-40fc-a66d-3184f9ee0d61",
+        "name": "Eddie Vedder"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   },
+   {
+    "title": "brother the cloud",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a60d6dd-9d3e-40fc-a66d-3184f9ee0d61",
+        "name": "Eddie Vedder"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

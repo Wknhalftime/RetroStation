@@ -1,0 +1,78 @@
+{
+ "id": "a9ca1228-eab0-4c85-992c-d1c75a86755e",
+ "name": "JACK SCOTT",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jack",
+   "scott"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f2cf0640-295d-4931-ad4e-95f7ce92b6f9",
+      "name": "Jack Scott"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "theres trouble brewin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2cf0640-295d-4931-ad4e-95f7ce92b6f9",
+        "name": "Jack Scott"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "goodbye baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2cf0640-295d-4931-ad4e-95f7ce92b6f9",
+        "name": "Jack Scott"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

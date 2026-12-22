@@ -1,0 +1,97 @@
+{
+ "id": "b0a81622-3dbe-4dff-aad5-f3644e7de836",
+ "name": "FAT BOYS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fat",
+   "boys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:19c14dc3-77b9-46ca-8df0-4a18041696dd",
+      "name": "Fat Boys"
+     },
+     {
+      "key": "mbid:920febb2-ea05-4339-8a08-17294e60c736",
+      "name": "Chubby Checker"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "chubby",
+      "checker"
+     ],
+     "bystanders": [
+      "mbid:920febb2-ea05-4339-8a08-17294e60c736"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "twist",
+    "acts": 1,
+    "holder": "mbid:ac865b2e-bba8-4f5a-8756-dd40d5e39f46",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:19c14dc3-77b9-46ca-8df0-4a18041696dd",
+        "name": "Fat Boys"
+       },
+       {
+        "key": "mbid:920febb2-ea05-4339-8a08-17294e60c736",
+        "name": "Chubby Checker"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:19c14dc3-77b9-46ca-8df0-4a18041696dd",
+        "name": "Fat Boys"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:33aa2ead-2bb3-4e25-9f33-6c8cfa010cf0",
+        "name": "Fat Boys"
+       },
+       {
+        "key": "mbid:920febb2-ea05-4339-8a08-17294e60c736",
+        "name": "Chubby Checker"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "b8eab00c-0f00-4c95-9bd8-39da594ad2fa",
+ "name": "NATIONAL LAMPOON",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "national",
+   "lampoon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:769f3506-5104-4cb5-a5ac-7b3e40aa3bfe",
+      "name": "National Lampoon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "deteriorata",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:769f3506-5104-4cb5-a5ac-7b3e40aa3bfe",
+        "name": "National Lampoon"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "kung fu christmas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:769f3506-5104-4cb5-a5ac-7b3e40aa3bfe",
+        "name": "National Lampoon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

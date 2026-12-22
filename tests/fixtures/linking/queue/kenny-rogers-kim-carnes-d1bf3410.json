@@ -1,0 +1,74 @@
+{
+ "id": "d1bf3410-0eeb-436e-af1e-65666f6073f4",
+ "name": "KENNY ROGERS/KIM CARNES",
+ "plays": 35,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kenny",
+   "rogers",
+   "kim",
+   "carnes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c3d14b41-a48d-488f-bfed-ce0597bb0b1f",
+      "name": "Kenny Rogers"
+     },
+     {
+      "key": "mbid:600c5212-a8e6-458e-bd3f-78b6fbfe329a",
+      "name": "Kim Carnes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont fall in love with a",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3d14b41-a48d-488f-bfed-ce0597bb0b1f",
+        "name": "Kenny Rogers"
+       },
+       {
+        "key": "mbid:600c5212-a8e6-458e-bd3f-78b6fbfe329a",
+        "name": "Kim Carnes"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

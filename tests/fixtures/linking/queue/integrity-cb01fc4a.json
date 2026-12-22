@@ -1,0 +1,76 @@
+{
+ "id": "cb01fc4a-f7c5-4809-b894-5a4953383e7b",
+ "name": "Integrity",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "integrity"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f626335d-d234-408d-a67c-37a3c2c7e98a",
+      "name": "Integrity"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "systems overload",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f626335d-d234-408d-a67c-37a3c2c7e98a",
+        "name": "Integrity"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "diehard",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f626335d-d234-408d-a67c-37a3c2c7e98a",
+        "name": "Integrity"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

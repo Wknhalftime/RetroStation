@@ -1,0 +1,94 @@
+{
+ "id": "5a5a27e3-ea5c-4dbf-994a-6b062c17f505",
+ "name": "JERRY GARCIA/DAVID GRISMAN",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jerry",
+   "garcia",
+   "david",
+   "grisman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+      "name": "Jerry Garcia"
+     },
+     {
+      "key": "mbid:402e4f4f-33aa-4b2b-9fdb-3cb4eb38f729",
+      "name": "David Grisman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sittin here in limbo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+        "name": "Jerry Garcia"
+       },
+       {
+        "key": "mbid:402e4f4f-33aa-4b2b-9fdb-3cb4eb38f729",
+        "name": "David Grisman"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the thrill is gone",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+        "name": "Jerry Garcia"
+       },
+       {
+        "key": "mbid:402e4f4f-33aa-4b2b-9fdb-3cb4eb38f729",
+        "name": "David Grisman"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

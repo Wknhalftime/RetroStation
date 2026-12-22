@@ -1,0 +1,76 @@
+{
+ "id": "bc5e9564-5142-4887-b21a-7ce3d231d613",
+ "name": "HELIX",
+ "plays": 43,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "helix"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dbf13cf6-3fd6-4994-b93e-389b0a9c72ef",
+      "name": "Helix"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rock you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbf13cf6-3fd6-4994-b93e-389b0a9c72ef",
+        "name": "Helix"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "heavy metal love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbf13cf6-3fd6-4994-b93e-389b0a9c72ef",
+        "name": "Helix"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "7e3d67a3-ebfe-4a25-a58f-a4c4e8c8844e",
+ "name": "ESCUELA GRIND",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "escuela",
+   "grind"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6268d4d3-e46a-439e-9f4e-92f366305d26",
+      "name": "Escuela Grind"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "always watching you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6268d4d3-e46a-439e-9f4e-92f366305d26",
+        "name": "Escuela Grind"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "cliffhanger",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6268d4d3-e46a-439e-9f4e-92f366305d26",
+        "name": "Escuela Grind"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

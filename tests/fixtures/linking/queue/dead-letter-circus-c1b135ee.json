@@ -1,0 +1,80 @@
+{
+ "id": "c1b135ee-830b-4f52-8649-a90ae16d4c64",
+ "name": "DEAD LETTER CIRCUS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dead",
+   "letter",
+   "circus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a92f9025-b15e-460c-8cc4-4784c8d66f39",
+      "name": "Dead Letter Circus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one step",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a92f9025-b15e-460c-8cc4-4784c8d66f39",
+        "name": "Dead Letter Circus"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "lodestar",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a92f9025-b15e-460c-8cc4-4784c8d66f39",
+        "name": "Dead Letter Circus"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

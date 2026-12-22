@@ -1,0 +1,80 @@
+{
+ "id": "96fc45ba-d805-4b51-a2f8-c8b8b113c2ed",
+ "name": "TAB BENOIT",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:19684481-05d4-4f73-ade6-a386853c0b20": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tab",
+   "benoit"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:19684481-05d4-4f73-ade6-a386853c0b20",
+      "name": "Tab Benoit"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i smell a rat",
+    "acts": 1,
+    "holder": "mbid:4336a134-d091-4e54-9967-c7c433db6d4e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:19684481-05d4-4f73-ade6-a386853c0b20",
+        "name": "Tab Benoit"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "little girl blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:19684481-05d4-4f73-ade6-a386853c0b20",
+        "name": "Tab Benoit"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

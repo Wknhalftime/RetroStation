@@ -1,0 +1,116 @@
+{
+ "id": "beecd149-e281-4e95-a0c9-03ec5d82937e",
+ "name": "BIG STAR",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "big",
+   "star"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:21d177ba-3d51-461e-9b3f-ad9a80b419dc",
+      "name": "Big Star"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lady sweet",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21d177ba-3d51-461e-9b3f-ad9a80b419dc",
+        "name": "Big Star"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "mine exclusively",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21d177ba-3d51-461e-9b3f-ad9a80b419dc",
+        "name": "Big Star"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e6f8912b-7df9-4aae-b551-2cd03dc29588",
+        "name": "Teenage Fanclub"
+       },
+       {
+        "key": "mbid:21d177ba-3d51-461e-9b3f-ad9a80b419dc",
+        "name": "Big Star"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "september gurls",
+    "acts": 1,
+    "holder": "mbid:f31ec2ac-9071-4306-acd1-d2c8321033b5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21d177ba-3d51-461e-9b3f-ad9a80b419dc",
+        "name": "Big Star"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fb97fe09-a136-4711-ba1b-9b51795c1cc3",
+        "name": "Big Star’s Third"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

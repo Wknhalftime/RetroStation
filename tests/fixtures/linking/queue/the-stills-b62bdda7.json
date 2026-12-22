@@ -1,0 +1,76 @@
+{
+ "id": "b62bdda7-9c8d-4a19-8ece-3004480c301c",
+ "name": "THE STILLS",
+ "plays": 92,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stills"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e8eed2c6-269a-47c0-aed9-8517a304b02c",
+      "name": "The Stills"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lola stars and stripes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e8eed2c6-269a-47c0-aed9-8517a304b02c",
+        "name": "The Stills"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "in the beginning",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e8eed2c6-269a-47c0-aed9-8517a304b02c",
+        "name": "The Stills"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

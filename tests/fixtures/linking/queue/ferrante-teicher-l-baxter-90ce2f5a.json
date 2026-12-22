@@ -1,0 +1,34 @@
+{
+ "id": "90ce2f5a-05d9-419a-9d64-f6bdbc1952be",
+ "name": "FERRANTE & TEICHER/L. BAXTER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ferrante",
+   "teicher",
+   "l",
+   "baxter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "sleigh ride santa claus party",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

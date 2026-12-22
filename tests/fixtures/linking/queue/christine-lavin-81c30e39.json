@@ -1,0 +1,84 @@
+{
+ "id": "81c30e39-54dd-4e23-8c34-d4d3e7fae388",
+ "name": "CHRISTINE LAVIN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "christine",
+   "lavin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:03172678-72c4-423a-b3ca-4bbc7fc89d04",
+      "name": "Christine Lavin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "french toast bread pudding",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "happiness runs",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03172678-72c4-423a-b3ca-4bbc7fc89d04",
+        "name": "Christine Lavin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "winter in manhattan",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03172678-72c4-423a-b3ca-4bbc7fc89d04",
+        "name": "Christine Lavin"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

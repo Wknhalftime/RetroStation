@@ -1,0 +1,75 @@
+{
+ "id": "12f0ca70-7162-45e3-aa3e-bca3d4b49c69",
+ "name": "HARRY STYLES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "harry",
+   "styles"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7eb1ce54-a355-41f9-8d68-e018b096d427",
+      "name": "Harry Styles"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "american girls",
+    "acts": 1,
+    "holder": "mbid:a0327dc2-dc76-44d5-aec6-47cd2dff1469",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "name": "Harry Styles"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "name": "Harry Styles"
+       },
+       {
+        "key": "mbid:34c63966-445c-4613-afe1-4f0e1e53ae9a",
+        "name": "Fatboy Slim"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

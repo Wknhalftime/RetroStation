@@ -1,0 +1,62 @@
+{
+ "id": "e3de813c-b548-432a-976d-b48f8fce7bf8",
+ "name": "19 WHEELS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "19",
+   "wheels"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1e2dc9e8-c97e-40a9-9770-00152ad0b03d",
+      "name": "19 Wheels"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "so cool",
+    "acts": 1,
+    "holder": "mbid:6ae51665-8261-4ae5-883f-1899651ad31b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1e2dc9e8-c97e-40a9-9770-00152ad0b03d",
+        "name": "19 Wheels"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

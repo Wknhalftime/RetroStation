@@ -1,0 +1,80 @@
+{
+ "id": "26371094-3c32-4f9b-9536-a00bebe34eb8",
+ "name": "DAVE BRUBECK QUARTET",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dave",
+   "brubeck",
+   "quartet"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7bf711e9-4e69-4e08-b6e8-c0cb5805f1e7",
+      "name": "The Dave Brubeck Quartet"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blue rondo a la turk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7bf711e9-4e69-4e08-b6e8-c0cb5805f1e7",
+        "name": "The Dave Brubeck Quartet"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "take five",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7bf711e9-4e69-4e08-b6e8-c0cb5805f1e7",
+        "name": "The Dave Brubeck Quartet"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

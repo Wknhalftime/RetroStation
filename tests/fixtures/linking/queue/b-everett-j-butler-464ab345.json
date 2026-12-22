@@ -1,0 +1,27 @@
+{
+ "id": "464ab345-7a1c-4cb8-bbbf-e3dfae1dc4c3",
+ "name": "B. EVERETT/J. BUTLER",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "b",
+   "everett",
+   "j",
+   "butler"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "96d8494a-029c-4326-b189-6d724bd8f511",
+ "name": "ROCKY BURNETTE",
+ "plays": 178,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rocky",
+   "burnette"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9d9ef140-1fd0-4c35-a061-7c80c4dd8242",
+      "name": "Rocky Burnette"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tired of toein the line",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9d9ef140-1fd0-4c35-a061-7c80c4dd8242",
+        "name": "Rocky Burnette"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

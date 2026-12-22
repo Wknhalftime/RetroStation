@@ -1,0 +1,80 @@
+{
+ "id": "8a8d0107-ff05-4ae9-9059-9793f115ca2f",
+ "name": "BILLY JOE ROYAL",
+ "plays": 1509,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billy",
+   "joe",
+   "royal"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4bf357d0-942c-4a0f-a504-2e20d65e953a",
+      "name": "Billy Joe Royal"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "down in the boondocks",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4bf357d0-942c-4a0f-a504-2e20d65e953a",
+        "name": "Billy Joe Royal"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "cherry hill park",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4bf357d0-942c-4a0f-a504-2e20d65e953a",
+        "name": "Billy Joe Royal"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

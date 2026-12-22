@@ -1,0 +1,101 @@
+{
+ "id": "6d64f12d-343c-4634-97db-64ad1d7abc5e",
+ "name": "August Burns Red/Will Ramos",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "august",
+   "burns",
+   "red",
+   "will",
+   "ramos"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5bac9b4f-2f1c-4d39-8d11-231d5b6650ce",
+      "name": "August Burns Red"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "the cleansing",
+      "acts": 2
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:5bac9b4f-2f1c-4d39-8d11-231d5b6650ce",
+      "name": "August Burns Red"
+     },
+     {
+      "key": "mbid:83678db8-18e5-4cc8-a5c9-639cb22ad72a",
+      "name": "Will Ramos"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the cleansing",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5bac9b4f-2f1c-4d39-8d11-231d5b6650ce",
+        "name": "August Burns Red"
+       },
+       {
+        "key": "mbid:83678db8-18e5-4cc8-a5c9-639cb22ad72a",
+        "name": "Will Ramos"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

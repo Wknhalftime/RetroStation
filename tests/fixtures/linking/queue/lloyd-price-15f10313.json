@@ -1,0 +1,78 @@
+{
+ "id": "15f10313-b7ac-4e4a-b8cc-cd730c3c50df",
+ "name": "LLOYD PRICE",
+ "plays": 75,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lloyd",
+   "price"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d047ee24-6fac-401a-8769-34edbda52113",
+      "name": "Lloyd Price"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "stagger lee",
+    "acts": 1,
+    "holder": "mbid:2be6ae30-d220-4419-80da-2a46813ed872",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d047ee24-6fac-401a-8769-34edbda52113",
+        "name": "Lloyd Price"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "personality",
+    "acts": 1,
+    "holder": "artist:a5030db4-27d7-490e-bff9-5d03d950ea60",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d047ee24-6fac-401a-8769-34edbda52113",
+        "name": "Lloyd Price"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

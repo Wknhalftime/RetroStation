@@ -1,0 +1,78 @@
+{
+ "id": "08772014-4c8c-40ba-b717-c617f94def69",
+ "name": "CALLOUS DAOBOYS",
+ "plays": 35,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "callous",
+   "daoboys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9b4f5865-eeba-4b00-9b54-d3c2ec9fbdf9",
+      "name": "The Callous Daoboys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gigantic parasite tongue",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9b4f5865-eeba-4b00-9b54-d3c2ec9fbdf9",
+        "name": "The Callous Daoboys"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "watching us kiss",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9b4f5865-eeba-4b00-9b54-d3c2ec9fbdf9",
+        "name": "The Callous Daoboys"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

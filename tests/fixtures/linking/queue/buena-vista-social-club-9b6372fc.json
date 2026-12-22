@@ -1,0 +1,100 @@
+{
+ "id": "9b6372fc-0139-415e-9b71-764081fa1d7f",
+ "name": "BUENA VISTA SOCIAL CLUB",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "buena",
+   "vista",
+   "social",
+   "club"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2a85ecff-41e9-4be1-aca6-c87054a4c334",
+      "name": "Buena Vista Social Club"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chan chan",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2a85ecff-41e9-4be1-aca6-c87054a4c334",
+        "name": "Buena Vista Social Club"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ecbe7008-86ad-4eb2-a75d-25e9c91c750d",
+        "name": "Gaudi"
+       },
+       {
+        "key": "mbid:50d9730b-c4ab-4abd-8625-4fc0ebb81b18",
+        "name": "Mista Savona"
+       },
+       {
+        "key": "mbid:2a85ecff-41e9-4be1-aca6-c87054a4c334",
+        "name": "Buena Vista Social Club"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7b71ee93-d78c-4809-b821-4499e091a08f",
+        "name": "Original Broadway Cast of Buena Vista Social Club"
+       },
+       {
+        "key": "mbid:7f125162-3df9-4681-99f2-32395418d94d",
+        "name": "Renesito Avich"
+       },
+       {
+        "key": "mbid:a2258a18-c5ab-49e9-84d4-9674a7a08159",
+        "name": "David Oquendo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

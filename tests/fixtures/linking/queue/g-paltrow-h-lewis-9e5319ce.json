@@ -1,0 +1,74 @@
+{
+ "id": "9e5319ce-c09d-47df-bc17-f7afc313bad3",
+ "name": "G. PALTROW/H. LEWIS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "g",
+   "paltrow",
+   "h",
+   "lewis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dc71c08e-3ee5-409d-ae0d-f4fd9050e170",
+      "name": "Gwyneth Paltrow"
+     },
+     {
+      "key": "mbid:b0b6393a-a5fb-4246-921e-33e0c20371cf",
+      "name": "Huey Lewis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cruisin",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc71c08e-3ee5-409d-ae0d-f4fd9050e170",
+        "name": "Gwyneth Paltrow"
+       },
+       {
+        "key": "mbid:b0b6393a-a5fb-4246-921e-33e0c20371cf",
+        "name": "Huey Lewis"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

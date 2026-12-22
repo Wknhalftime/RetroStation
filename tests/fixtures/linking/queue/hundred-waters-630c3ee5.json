@@ -1,0 +1,75 @@
+{
+ "id": "630c3ee5-1beb-461a-9320-21c859f71c46",
+ "name": "HUNDRED WATERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hundred",
+   "waters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:49d461f0-3abf-422e-9569-8813e90074d7",
+      "name": "Hundred Waters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "particle",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:49d461f0-3abf-422e-9569-8813e90074d7",
+        "name": "Hundred Waters"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:49d461f0-3abf-422e-9569-8813e90074d7",
+        "name": "Hundred Waters"
+       },
+       {
+        "key": "mbid:f8564ebc-95e5-423e-b20e-2ed034d56e67",
+        "name": "Nicole Miglis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

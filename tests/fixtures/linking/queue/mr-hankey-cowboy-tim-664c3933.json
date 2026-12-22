@@ -1,0 +1,34 @@
+{
+ "id": "664c3933-9bd8-455d-b9cd-171af48d2d53",
+ "name": "MR. HANKEY/COWBOY TIM",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mr",
+   "hankey",
+   "cowboy",
+   "tim"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "mr hankey the christmas poo",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

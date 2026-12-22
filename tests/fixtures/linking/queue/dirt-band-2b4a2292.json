@@ -1,0 +1,121 @@
+{
+ "id": "2b4a2292-5858-4513-8399-56aedb1f73d8",
+ "name": "DIRT BAND",
+ "plays": 23,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dirt",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ac8a45f8-5520-4463-9fda-f63f8844cb50",
+      "name": "Nitty Gritty Dirt Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "an american dream",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ac8a45f8-5520-4463-9fda-f63f8844cb50",
+        "name": "Nitty Gritty Dirt Band"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ac8a45f8-5520-4463-9fda-f63f8844cb50",
+        "name": "Nitty Gritty Dirt Band"
+       },
+       {
+        "key": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+        "name": "Linda Ronstadt"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ac8a45f8-5520-4463-9fda-f63f8844cb50",
+        "name": "Nitty Gritty Dirt Band"
+       },
+       {
+        "key": "mbid:a201fa9d-5896-423d-b629-327228c62a7c",
+        "name": "Rodney Crowell"
+       },
+       {
+        "key": "mbid:6b064ead-91a4-4ac8-8076-b1febe4f4aac",
+        "name": "Alison Krauss"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "make a little magic",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ac8a45f8-5520-4463-9fda-f63f8844cb50",
+        "name": "Nitty Gritty Dirt Band"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ac8a45f8-5520-4463-9fda-f63f8844cb50",
+        "name": "Nitty Gritty Dirt Band"
+       },
+       {
+        "key": "mbid:a45071c0-1805-4ec6-83c4-e3f62e2916b1",
+        "name": "Nicolette Larson"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

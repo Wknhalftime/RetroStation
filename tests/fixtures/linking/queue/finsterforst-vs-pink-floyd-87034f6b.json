@@ -1,0 +1,34 @@
+{
+ "id": "87034f6b-b94e-4c30-8642-9bf6a26625e2",
+ "name": "Finsterforst vs Pink Floyd",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "finsterforst",
+   "vs",
+   "pink",
+   "floyd"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "another brick in the wall pt ii",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

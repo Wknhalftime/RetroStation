@@ -1,0 +1,25 @@
+{
+ "id": "2d058dab-721a-4460-8e3e-d5715f2b27b5",
+ "name": "THURL RAVENSCROFT",
+ "plays": 106,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thurl",
+   "ravenscroft"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "f788d25c-fc02-48ce-8112-6073748bcdd7",
+ "name": "DAN TEDESCO",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dan",
+   "tedesco"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "american darkness",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "the overwhelming",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

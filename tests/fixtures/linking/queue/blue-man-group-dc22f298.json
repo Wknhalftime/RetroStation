@@ -1,0 +1,90 @@
+{
+ "id": "dc22f298-7992-43c9-855d-953bc0326b4f",
+ "name": "BLUE MAN GROUP",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blue",
+   "man",
+   "group"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dbcec54d-49c8-4d61-8512-8025bb37bf8e",
+      "name": "Blue Man Group"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the current",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbcec54d-49c8-4d61-8512-8025bb37bf8e",
+        "name": "Blue Man Group"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dbcec54d-49c8-4d61-8512-8025bb37bf8e",
+        "name": "Blue Man Group"
+       },
+       {
+        "key": "mbid:d530dad4-81e5-4874-808a-d708039289fb",
+        "name": "Gavin Rossdale"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dbcec54d-49c8-4d61-8512-8025bb37bf8e",
+        "name": "Blue Man Group"
+       },
+       {
+        "key": "mbid:04e7fe7d-1648-4ff5-b0d9-9ccef908d986",
+        "name": "Peter Moore"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "fb0c4462-f963-4bdc-aee2-c07ba830766b",
+ "name": "SHIRLEY ELLIS",
+ "plays": 61,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shirley",
+   "ellis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:68aafb3e-cfc2-4549-8dd5-e1d8753dd697",
+      "name": "Shirley Ellis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the name game",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:68aafb3e-cfc2-4549-8dd5-e1d8753dd697",
+        "name": "Shirley Ellis"
+       }
+      ],
+      "hits": 21
+     }
+    ]
+   },
+   {
+    "title": "nitty gritty",
+    "acts": 1,
+    "holder": "artist:5fd7c071-d6ec-4c45-bd18-5422fd4b8172",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:68aafb3e-cfc2-4549-8dd5-e1d8753dd697",
+        "name": "Shirley Ellis"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:68aafb3e-cfc2-4549-8dd5-e1d8753dd697",
+        "name": "Shirley Ellis"
+       },
+       {
+        "key": "mbid:29d6fe45-0585-48b6-8a84-cf87ec2f1040",
+        "name": "Hutch Davie Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

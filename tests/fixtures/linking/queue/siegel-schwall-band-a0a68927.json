@@ -1,0 +1,62 @@
+{
+ "id": "a0a68927-0504-4e25-9ad5-faa6aa8a2897",
+ "name": "SIEGEL-SCHWALL BAND",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "siegel-schwall",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:145323f9-0cfe-44fa-a741-6782a8524941",
+      "name": "The Siegel‐Schwall Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i think it was the wine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:145323f9-0cfe-44fa-a741-6782a8524941",
+        "name": "The Siegel‐Schwall Band"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

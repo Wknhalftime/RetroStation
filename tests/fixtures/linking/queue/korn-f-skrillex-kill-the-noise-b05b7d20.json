@@ -1,0 +1,28 @@
+{
+ "id": "b05b7d20-47d3-4607-b517-09ef6d02b591",
+ "name": "KORN F/SKRILLEX/KILL THE NOISE",
+ "plays": 227,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "korn",
+   "f",
+   "skrillex",
+   "kill",
+   "noise"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

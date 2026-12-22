@@ -1,0 +1,66 @@
+{
+ "id": "04fdfb3a-6f0c-41a5-b84c-3942cce10a6a",
+ "name": "DICK DALE/DEL-TONES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dick",
+   "dale",
+   "del-tones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:820263ae-ab51-426d-85e9-bed5a74f00e1",
+      "name": "Dick Dale and His Del‐Tones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "his"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "misirlou twist",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:820263ae-ab51-426d-85e9-bed5a74f00e1",
+        "name": "Dick Dale and His Del‐Tones"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "1697305f-ee62-4054-b5a4-2b17d2097176",
+ "name": "RETURN TO DUST",
+ "plays": 1012,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "return",
+   "to",
+   "dust"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:11b34f7b-42d0-4d16-a96f-f47a517cca7d",
+      "name": "Return to Dust"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bored",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:11b34f7b-42d0-4d16-a96f-f47a517cca7d",
+        "name": "Return to Dust"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "belly up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:11b34f7b-42d0-4d16-a96f-f47a517cca7d",
+        "name": "Return to Dust"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

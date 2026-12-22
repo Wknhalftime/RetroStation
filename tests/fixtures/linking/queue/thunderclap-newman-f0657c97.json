@@ -1,0 +1,62 @@
+{
+ "id": "f0657c97-e24c-489c-b456-59909625aa75",
+ "name": "THUNDERCLAP NEWMAN",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thunderclap",
+   "newman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e5ef73d3-58ce-4a71-bbf7-72cf5cb2393a",
+      "name": "Thunderclap Newman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "something in the air",
+    "acts": 1,
+    "holder": "mbid:f93dbc64-6f08-4033-bcc7-8a0bb4689849",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e5ef73d3-58ce-4a71-bbf7-72cf5cb2393a",
+        "name": "Thunderclap Newman"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

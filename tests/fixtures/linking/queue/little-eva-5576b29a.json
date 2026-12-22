@@ -1,0 +1,78 @@
+{
+ "id": "5576b29a-5cb7-4712-b73c-e8ee442929a7",
+ "name": "LITTLE EVA",
+ "plays": 496,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "little",
+   "eva"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:531643e6-b3ba-4c7f-9d0d-f2831dc42317",
+      "name": "Little Eva"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the loco motion",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:531643e6-b3ba-4c7f-9d0d-f2831dc42317",
+        "name": "Little Eva"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "lets turkey trot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:531643e6-b3ba-4c7f-9d0d-f2831dc42317",
+        "name": "Little Eva"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

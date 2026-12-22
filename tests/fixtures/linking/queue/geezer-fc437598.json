@@ -1,0 +1,87 @@
+{
+ "id": "fc437598-4c4d-4991-aa8b-8a076307bc42",
+ "name": "Geezer",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "geezer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:123814ce-f7f7-44c9-b84d-0088b1e230a4",
+      "name": "Geezer Butler"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "butler"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "box of six",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:123814ce-f7f7-44c9-b84d-0088b1e230a4",
+        "name": "Geezer Butler"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:faba0d97-6d88-4d0a-b29d-9dc59bb45dfb",
+        "name": "G//Z/R"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "house of clouds",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:123814ce-f7f7-44c9-b84d-0088b1e230a4",
+        "name": "Geezer Butler"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "4c8e989e-fee8-4ab8-81c8-7d6aff36b1c7",
+ "name": "KINGS OF CONVENIENCE",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kings",
+   "of",
+   "convenience"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cf0f4547-ffbd-4011-98ad-0bec9ba022db",
+      "name": "Kings of Convenience"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "toxic girl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf0f4547-ffbd-4011-98ad-0bec9ba022db",
+        "name": "Kings of Convenience"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "stay out of trouble",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf0f4547-ffbd-4011-98ad-0bec9ba022db",
+        "name": "Kings of Convenience"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

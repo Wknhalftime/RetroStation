@@ -1,0 +1,91 @@
+{
+ "id": "fb9e1d1a-8824-4b4d-9e1c-a0893f59a4f9",
+ "name": "WAYNE NEWTON",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wayne",
+   "newton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b6b6f1cf-e1c8-46e9-bc54-1a63ed1f8d51",
+      "name": "Wayne Newton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "daddy dont you walk so fast",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b6b6f1cf-e1c8-46e9-bc54-1a63ed1f8d51",
+        "name": "Wayne Newton"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "danke schoen",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b6b6f1cf-e1c8-46e9-bc54-1a63ed1f8d51",
+        "name": "Wayne Newton"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b6b6f1cf-e1c8-46e9-bc54-1a63ed1f8d51",
+        "name": "Wayne Newton"
+       },
+       {
+        "key": "mbid:2ac93dbf-c444-40a0-9979-3d948fa0e437",
+        "name": "The Newton Brothers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

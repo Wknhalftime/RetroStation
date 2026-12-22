@@ -1,0 +1,150 @@
+{
+ "id": "cecedd12-24cd-4e50-96f9-ab20c40e3057",
+ "name": "CASSIDY",
+ "plays": 400,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cassidy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:32090ac9-6e46-47c5-b9ce-69c504a4a7bc",
+      "name": "Cassidy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:32090ac9-6e46-47c5-b9ce-69c504a4a7bc",
+      "name": "Cassidy"
+     },
+     {
+      "key": "mbid:1d0b6074-b9cd-48fe-bb5f-39463c7e5b51",
+      "name": "Mashonda"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "mashonda"
+     ],
+     "bystanders": [
+      "mbid:1d0b6074-b9cd-48fe-bb5f-39463c7e5b51"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hotel f r kelly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:32090ac9-6e46-47c5-b9ce-69c504a4a7bc",
+        "name": "Cassidy"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:32090ac9-6e46-47c5-b9ce-69c504a4a7bc",
+        "name": "Cassidy"
+       },
+       {
+        "key": "mbid:c2d25856-a09a-4d15-b404-77dd19c19e63",
+        "name": "R. Kelly"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4326c1e5-ab65-4fcd-a071-22f03ac9e97f",
+        "name": "Butch Cassidy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "get no better",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:32090ac9-6e46-47c5-b9ce-69c504a4a7bc",
+        "name": "Cassidy"
+       },
+       {
+        "key": "mbid:1d0b6074-b9cd-48fe-bb5f-39463c7e5b51",
+        "name": "Mashonda"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:32090ac9-6e46-47c5-b9ce-69c504a4a7bc",
+        "name": "Cassidy"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:32090ac9-6e46-47c5-b9ce-69c504a4a7bc",
+        "name": "Cassidy"
+       },
+       {
+        "key": "mbid:698ff525-ff51-4206-8f08-60a7458aab24",
+        "name": "Swizz Beatz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

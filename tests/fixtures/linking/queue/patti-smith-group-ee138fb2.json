@@ -1,0 +1,80 @@
+{
+ "id": "ee138fb2-6bfc-479e-81c7-aa3a9dc5203f",
+ "name": "PATTI SMITH GROUP",
+ "plays": 147,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "patti",
+   "smith",
+   "group"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:26638df8-ef34-40d1-8d93-616836b72878",
+      "name": "Patti Smith Group"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "because the night",
+    "acts": 1,
+    "holder": "mbid:b9a06530-1241-4162-836f-7b8e79deaa58",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:26638df8-ef34-40d1-8d93-616836b72878",
+        "name": "Patti Smith Group"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "dancing barefoot",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:26638df8-ef34-40d1-8d93-616836b72878",
+        "name": "Patti Smith Group"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

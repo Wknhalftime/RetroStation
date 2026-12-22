@@ -1,0 +1,104 @@
+{
+ "id": "ecafbf80-5005-46e4-a3ed-3fa9b13bcdcc",
+ "name": "JUDY GARLAND",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "judy",
+   "garland"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b9348d59-b91b-423f-847b-8db155a0653b",
+      "name": "Judy Garland"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dear mr gable you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b9348d59-b91b-423f-847b-8db155a0653b",
+        "name": "Judy Garland"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b9348d59-b91b-423f-847b-8db155a0653b",
+        "name": "Judy Garland"
+       },
+       {
+        "key": "mbid:0fc7f01d-5468-43d7-a4b4-7201ba5f08f8",
+        "name": "Harry Sosnik and His Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "easter parade",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b9348d59-b91b-423f-847b-8db155a0653b",
+        "name": "Judy Garland"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3ae3fa20-d295-467c-b59f-969376a28470",
+        "name": "Fred Astaire"
+       },
+       {
+        "key": "mbid:b9348d59-b91b-423f-847b-8db155a0653b",
+        "name": "Judy Garland"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

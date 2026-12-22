@@ -1,0 +1,76 @@
+{
+ "id": "ad709e57-c1d3-4985-8d02-3f1c9e98704c",
+ "name": "NILE",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nile"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:adc68a50-38ee-456d-927e-715cbf74c0d5",
+      "name": "Nile"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lashed to the slave stick",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:adc68a50-38ee-456d-927e-715cbf74c0d5",
+        "name": "Nile"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "permitting the noble dead to descend",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:adc68a50-38ee-456d-927e-715cbf74c0d5",
+        "name": "Nile"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

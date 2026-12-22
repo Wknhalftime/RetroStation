@@ -1,0 +1,64 @@
+{
+ "id": "59fece09-9acd-48c8-a534-ec3201053f13",
+ "name": "JEANNIE C. RILEY",
+ "plays": 100,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jeannie",
+   "c",
+   "riley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:79251d77-dd72-46d3-a324-61c27760ce25",
+      "name": "Jeannie C. Riley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "harper valley pta",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:79251d77-dd72-46d3-a324-61c27760ce25",
+        "name": "Jeannie C. Riley"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

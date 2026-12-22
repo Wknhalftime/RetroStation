@@ -1,0 +1,68 @@
+{
+ "id": "8e408177-1c18-495e-a5ad-dfba184a7ce8",
+ "name": "JOHNNY & HURRICANES",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "hurricanes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c17f8b94-759f-4b13-8666-2ad2a215722a",
+      "name": "Johnny and the Hurricanes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "red river rock",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c17f8b94-759f-4b13-8666-2ad2a215722a",
+        "name": "Johnny and the Hurricanes"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "reville rock",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

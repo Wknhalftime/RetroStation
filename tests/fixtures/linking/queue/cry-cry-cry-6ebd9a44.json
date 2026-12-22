@@ -1,0 +1,85 @@
+{
+ "id": "6ebd9a44-4281-49ed-84fd-bb96a788c720",
+ "name": "CRY CRY CRY",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cry",
+   "cry",
+   "cry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:323d96ff-a352-42ac-8eb2-81756f020e5c",
+      "name": "Cry Cry Cry"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fall on me",
+    "acts": 1,
+    "holder": "mbid:ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:323d96ff-a352-42ac-8eb2-81756f020e5c",
+        "name": "Cry Cry Cry"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:323d96ff-a352-42ac-8eb2-81756f020e5c",
+        "name": "Cry Cry Cry"
+       },
+       {
+        "key": "mbid:f9908eb1-30ac-4fc9-929c-81fe2dcf2266",
+        "name": "Dar Williams"
+       },
+       {
+        "key": "mbid:9781630c-797b-4164-a539-e1e9ac16eae8",
+        "name": "Lucy Kaplansky"
+       },
+       {
+        "key": "mbid:e690e807-2d40-4c96-8dc5-f9baaf1cccfc",
+        "name": "Richard Shindell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

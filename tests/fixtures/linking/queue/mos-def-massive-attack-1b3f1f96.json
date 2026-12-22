@@ -1,0 +1,77 @@
+{
+ "id": "1b3f1f96-1e5c-4c77-9618-0dd55bd1aeec",
+ "name": "MOS DEF / MASSIVE ATTACK",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mos",
+   "def",
+   "massive",
+   "attack"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f5c4c27e-5902-4fc0-adfb-7775da3d5363",
+      "name": "Yasiin Bey"
+     },
+     {
+      "key": "mbid:10adbe5e-a2c0-4bf3-8249-2b4cbf6e6ca8",
+      "name": "Massive Attack"
+     }
+    ],
+    "fit": {
+     "explained": [
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "yasiin",
+      "bey"
+     ],
+     "bystanders": [
+      "mbid:f5c4c27e-5902-4fc0-adfb-7775da3d5363"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i against i",
+    "acts": 1,
+    "holder": "artist:070ed0ba-c873-4114-bef6-b7746a62b980",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5c4c27e-5902-4fc0-adfb-7775da3d5363",
+        "name": "Yasiin Bey"
+       },
+       {
+        "key": "mbid:10adbe5e-a2c0-4bf3-8249-2b4cbf6e6ca8",
+        "name": "Massive Attack"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "b6e1552f-6bf4-4af6-875c-8208ae771ce8",
+ "name": "MOUTH & MACNEAL",
+ "plays": 104,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mouth",
+   "macneal"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:81bd336d-3d55-41fa-9a3a-b26fd1c2566b",
+      "name": "Mouth & MacNeal"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "how do you do",
+    "acts": 1,
+    "holder": "mbid:d3b2711f-2baa-441a-be95-14945ca7e6ea",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:81bd336d-3d55-41fa-9a3a-b26fd1c2566b",
+        "name": "Mouth & MacNeal"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

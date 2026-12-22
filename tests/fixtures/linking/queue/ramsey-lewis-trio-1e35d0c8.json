@@ -1,0 +1,26 @@
+{
+ "id": "1e35d0c8-be1f-4385-a4aa-ddede20fe4d6",
+ "name": "RAMSEY LEWIS TRIO",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ramsey",
+   "lewis",
+   "trio"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

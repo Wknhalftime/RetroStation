@@ -1,0 +1,80 @@
+{
+ "id": "37f43d63-cd17-4b77-b6eb-80217599f6e8",
+ "name": "Sepultura vs Motorhead",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sepultura",
+   "vs",
+   "motorhead"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "orgasmatron",
+      "acts": 2
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:57961a97-3796-4bf7-9f02-a985a8979ae9",
+      "name": "Motörhead"
+     }
+    ],
+    "fit": {
+     "explained": [
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "orgasmatron",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "orgasmatron",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "195d1ac1-1c8e-4e22-ac4f-c5551bb78841",
+ "name": "BELA FLECK & THE FLECKTONES",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bela",
+   "fleck",
+   "flecktones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:830dce6f-c9ff-4ebe-944b-2ea2ab22fcdf",
+      "name": "Béla Fleck and the Flecktones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "kaleidoscope",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:830dce6f-c9ff-4ebe-944b-2ea2ab22fcdf",
+        "name": "Béla Fleck and the Flecktones"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the sinister minister",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:830dce6f-c9ff-4ebe-944b-2ea2ab22fcdf",
+        "name": "Béla Fleck and the Flecktones"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

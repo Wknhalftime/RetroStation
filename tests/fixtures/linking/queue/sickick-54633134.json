@@ -1,0 +1,60 @@
+{
+ "id": "54633134-2bf0-4548-84d7-d673ec86caf5",
+ "name": "SICKICK",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sickick"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ef8bad58-7034-4ece-8ee2-fc262a483433",
+      "name": "Sickick"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no games",
+    "acts": 1,
+    "holder": "mbid:854a1807-025b-42a8-ba8c-2a39717f1d25",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef8bad58-7034-4ece-8ee2-fc262a483433",
+        "name": "Sickick"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

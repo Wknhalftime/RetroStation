@@ -1,0 +1,26 @@
+{
+ "id": "ada47181-292c-48ad-b2dd-6605cc00cd51",
+ "name": "MIGHTY LEMON DROPS",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mighty",
+   "lemon",
+   "drops"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "d69731a6-f13a-4f39-9c2b-23d59baee719",
+ "name": "OSMONDS",
+ "plays": 448,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "osmonds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:be96eda1-7e36-44f6-affe-80780400fae0",
+      "name": "The Osmonds"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one bad apple",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:be96eda1-7e36-44f6-affe-80780400fae0",
+        "name": "The Osmonds"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   },
+   {
+    "title": "down by the lazy river",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:be96eda1-7e36-44f6-affe-80780400fae0",
+        "name": "The Osmonds"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "1499feb3-6989-4511-a4ab-0c8924a1f862",
+ "name": "IAIN MATTHEWS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "iain",
+   "matthews"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:17c3cfb3-0f55-4734-b9c8-1ee5683cca19",
+      "name": "Iain Matthews"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "something mighty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17c3cfb3-0f55-4734-b9c8-1ee5683cca19",
+        "name": "Iain Matthews"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7dd2a29e-5415-4180-9af9-231b1d5716ad",
+        "name": "Elliott Murphy"
+       },
+       {
+        "key": "mbid:17c3cfb3-0f55-4734-b9c8-1ee5683cca19",
+        "name": "Iain Matthews"
+       },
+       {
+        "key": "mbid:0c0971db-69fc-4b79-8e37-b8e4724fba03",
+        "name": "Olivier Durand"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:17c3cfb3-0f55-4734-b9c8-1ee5683cca19",
+        "name": "Iain Matthews"
+       },
+       {
+        "key": "mbid:bbb8523a-e753-43fd-bfd5-3092d002bdd7",
+        "name": "The Salmon Smokers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

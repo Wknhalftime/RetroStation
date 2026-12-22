@@ -1,0 +1,60 @@
+{
+ "id": "21d2a136-1bd5-4505-b51d-c76a55c76fff",
+ "name": "PLANKEYE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "plankeye"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eccc9b9d-81d1-4301-aa5b-ea0fbc0d958f",
+      "name": "Plankeye"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "away in a manger",
+    "acts": 1,
+    "holder": "artist:773ef12c-294f-430d-8eeb-ebb205a72bf9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eccc9b9d-81d1-4301-aa5b-ea0fbc0d958f",
+        "name": "Plankeye"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

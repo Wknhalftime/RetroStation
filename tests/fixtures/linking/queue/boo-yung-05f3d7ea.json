@@ -1,0 +1,75 @@
+{
+ "id": "05f3d7ea-ef50-441f-94dc-69592e6b4796",
+ "name": "BOO YUNG",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "boo",
+   "yung"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d87eca6f-6e8c-4dad-acc3-a1a3e92a23ff",
+      "name": "Boo Yung"
+     },
+     {
+      "key": "mbid:7d9c70ac-7bb8-4bbc-9f4d-25405fd12e6f",
+      "name": "Teresa Victoria"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "teresa",
+      "victoria"
+     ],
+     "bystanders": [
+      "mbid:7d9c70ac-7bb8-4bbc-9f4d-25405fd12e6f"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get naked f teresa victoria",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d87eca6f-6e8c-4dad-acc3-a1a3e92a23ff",
+        "name": "Boo Yung"
+       },
+       {
+        "key": "mbid:7d9c70ac-7bb8-4bbc-9f4d-25405fd12e6f",
+        "name": "Teresa Victoria"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

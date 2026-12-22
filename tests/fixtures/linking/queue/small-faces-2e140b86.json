@@ -1,0 +1,62 @@
+{
+ "id": "2e140b86-cc71-4a70-af02-6f97df8f0669",
+ "name": "SMALL FACES",
+ "plays": 92,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "small",
+   "faces"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7771a68c-ef6a-400f-978d-64050d45a54c",
+      "name": "Small Faces"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "itchycoo park",
+    "acts": 1,
+    "holder": "mbid:3a9f3479-4f0c-4355-8ccd-c9ed5cd01586",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7771a68c-ef6a-400f-978d-64050d45a54c",
+        "name": "Small Faces"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

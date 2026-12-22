@@ -1,0 +1,105 @@
+{
+ "id": "38512bbb-82b4-40bc-be47-66adee92c07f",
+ "name": "KEVIN RUDOLF",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kevin",
+   "rudolf"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e0e1db18-f7ba-4dee-95ff-7ae8cf545460",
+      "name": "Kid Cudi"
+     },
+     {
+      "key": "mbid:2a0cce30-071b-4ba9-bf78-ae76c9eb7316",
+      "name": "Kevin Rudolf"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "kid",
+      "cudi"
+     ],
+     "bystanders": [
+      "mbid:e0e1db18-f7ba-4dee-95ff-7ae8cf545460"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "welcome to the world",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e0e1db18-f7ba-4dee-95ff-7ae8cf545460",
+        "name": "Kid Cudi"
+       },
+       {
+        "key": "mbid:2a0cce30-071b-4ba9-bf78-ae76c9eb7316",
+        "name": "Kevin Rudolf"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2a0cce30-071b-4ba9-bf78-ae76c9eb7316",
+        "name": "Kevin Rudolf"
+       },
+       {
+        "key": "mbid:13bcb2bb-db37-4397-baf5-e0f085be2d64",
+        "name": "Rick Ross"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e0e1db18-f7ba-4dee-95ff-7ae8cf545460",
+        "name": "Kid Cudi"
+       },
+       {
+        "key": "mbid:2a0cce30-071b-4ba9-bf78-ae76c9eb7316",
+        "name": "Kevin Rudolf"
+       },
+       {
+        "key": "mbid:13bcb2bb-db37-4397-baf5-e0f085be2d64",
+        "name": "Rick Ross"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

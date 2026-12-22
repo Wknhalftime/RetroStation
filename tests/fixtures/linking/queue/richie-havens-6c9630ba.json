@@ -1,0 +1,78 @@
+{
+ "id": "6c9630ba-acf0-4f26-96a1-8551cf87847b",
+ "name": "RICHIE HAVENS",
+ "plays": 56,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "richie",
+   "havens"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b45ea9f4-d0a1-45e1-b3a8-bf4fe509b8d0",
+      "name": "Richie Havens"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "just like a woman",
+    "acts": 1,
+    "holder": "mbid:72c536dc-7137-4477-a521-567eeb840fa8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b45ea9f4-d0a1-45e1-b3a8-bf4fe509b8d0",
+        "name": "Richie Havens"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   },
+   {
+    "title": "high flyin bird",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b45ea9f4-d0a1-45e1-b3a8-bf4fe509b8d0",
+        "name": "Richie Havens"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

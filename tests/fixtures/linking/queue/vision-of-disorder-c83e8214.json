@@ -1,0 +1,80 @@
+{
+ "id": "c83e8214-b776-4e98-b04d-25bf9d96d51b",
+ "name": "VISION OF DISORDER",
+ "plays": 59,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vision",
+   "of",
+   "disorder"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:618a18b1-dec3-4c4a-813b-988d9c065722",
+      "name": "Vision of Disorder"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "southbound",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:618a18b1-dec3-4c4a-813b-988d9c065722",
+        "name": "Vision of Disorder"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "element",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:618a18b1-dec3-4c4a-813b-988d9c065722",
+        "name": "Vision of Disorder"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

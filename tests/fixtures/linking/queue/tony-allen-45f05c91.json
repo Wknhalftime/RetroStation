@@ -1,0 +1,69 @@
+{
+ "id": "45f05c91-48aa-4749-95cf-8a717bdb017f",
+ "name": "TONY ALLEN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tony",
+   "allen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "nite owl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a3bc3479-55aa-4f8d-9ccc-a8889d962290",
+        "name": "Tony Allen & The Chimes"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d074d738-c80c-4092-9540-f94154bd45b1",
+        "name": "Tony Allen & the Champs"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:60935ccf-448b-4126-b8a2-a366a99a1ca5",
+        "name": "Tony Allen"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a622a3e8-0c88-4f49-810c-7cea9f5209cd",
+        "name": "Tony Allen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

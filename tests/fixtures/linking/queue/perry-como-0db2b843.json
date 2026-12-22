@@ -1,0 +1,78 @@
+{
+ "id": "0db2b843-5718-4b62-a54e-ca5c33f94419",
+ "name": "PERRY COMO",
+ "plays": 73,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "perry",
+   "como"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0182474b-8a1d-46d0-9d0f-e6df353335ea",
+      "name": "Perry Como"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its beginning to look a lot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0182474b-8a1d-46d0-9d0f-e6df353335ea",
+        "name": "Perry Como"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "home for the holidays",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0182474b-8a1d-46d0-9d0f-e6df353335ea",
+        "name": "Perry Como"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

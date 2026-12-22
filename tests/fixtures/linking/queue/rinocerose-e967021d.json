@@ -1,0 +1,73 @@
+{
+ "id": "e967021d-9611-4617-ae58-a0e3577ef2f5",
+ "name": "RINOCEROSE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rinocerose"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:68179c0f-792c-407c-8b51-fc2f1b72be91",
+      "name": "Rinôçérôse"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cubicle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:68179c0f-792c-407c-8b51-fc2f1b72be91",
+        "name": "Rinôçérôse"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:68179c0f-792c-407c-8b51-fc2f1b72be91",
+        "name": "Rinôçérôse"
+       },
+       {
+        "key": "mbid:26879224-f1c7-4007-96ae-ecc3de827fcb",
+        "name": "Bnann Watts"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "d0c8e836-2d6f-46ad-86be-e7f9f7cf55fd",
+ "name": "HELMET/HOUSE OF PAIN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "helmet",
+   "house",
+   "of",
+   "pain"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

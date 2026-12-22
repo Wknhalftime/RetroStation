@@ -1,0 +1,128 @@
+{
+ "id": "a4d950d4-d334-42e4-9705-b1c8e657e5af",
+ "name": "THE WORD ALIVE",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "word",
+   "alive"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e2cd69b3-ef80-4d53-aa86-a97d6f44573a",
+      "name": "The Word Alive"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:e2cd69b3-ef80-4d53-aa86-a97d6f44573a",
+      "name": "The Word Alive"
+     },
+     {
+      "key": "mbid:0976dbd8-e7fe-4161-9a49-58c57f7a7787",
+      "name": "Riot Games Music Team"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "riot",
+      "games",
+      "music",
+      "team"
+     ],
+     "bystanders": [
+      "mbid:0976dbd8-e7fe-4161-9a49-58c57f7a7787"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rise redux",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e2cd69b3-ef80-4d53-aa86-a97d6f44573a",
+        "name": "The Word Alive"
+       },
+       {
+        "key": "mbid:0976dbd8-e7fe-4161-9a49-58c57f7a7787",
+        "name": "Riot Games Music Team"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "made this way",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e2cd69b3-ef80-4d53-aa86-a97d6f44573a",
+        "name": "The Word Alive"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "new reality",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e2cd69b3-ef80-4d53-aa86-a97d6f44573a",
+        "name": "The Word Alive"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

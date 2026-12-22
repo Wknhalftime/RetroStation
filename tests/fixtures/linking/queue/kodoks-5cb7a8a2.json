@@ -1,0 +1,78 @@
+{
+ "id": "5cb7a8a2-e7cd-40f8-8189-7141feb983a1",
+ "name": "KODOKS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kodoks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:de5d6ad7-4f84-4353-96c7-ea1ed5ecefc7",
+      "name": "The Kodoks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "oh gee oh gosh",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:de5d6ad7-4f84-4353-96c7-ea1ed5ecefc7",
+        "name": "The Kodoks"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3327fd0d-ed60-4116-995b-e9976ea53b52",
+        "name": "The Kodaks"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a5ed0f2e-8297-4be0-b935-52973307bd65",
+        "name": "The Kodoks featuring Pearl McKinnon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

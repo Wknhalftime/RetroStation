@@ -1,0 +1,76 @@
+{
+ "id": "8707f34d-e728-418d-acf5-56246aec02d1",
+ "name": "ASG",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "asg"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:73a0cdfd-8695-4db6-a2ae-33d21a768719",
+      "name": "ASG"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dream song",
+    "acts": 1,
+    "holder": "mbid:13df2a46-f72f-40e7-aa63-26fcf62c7048",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:73a0cdfd-8695-4db6-a2ae-33d21a768719",
+        "name": "ASG"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "killers for hire",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:73a0cdfd-8695-4db6-a2ae-33d21a768719",
+        "name": "ASG"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

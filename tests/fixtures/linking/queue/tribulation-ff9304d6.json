@@ -1,0 +1,76 @@
+{
+ "id": "ff9304d6-3a93-47dc-9f97-293cccb2fa1d",
+ "name": "TRIBULATION",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tribulation"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a986ffff-d7ad-48e3-ba77-d7763b935649",
+      "name": "Tribulation"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "saturn coming down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a986ffff-d7ad-48e3-ba77-d7763b935649",
+        "name": "Tribulation"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the lament",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a986ffff-d7ad-48e3-ba77-d7763b935649",
+        "name": "Tribulation"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

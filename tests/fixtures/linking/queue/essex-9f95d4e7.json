@@ -1,0 +1,89 @@
+{
+ "id": "9f95d4e7-7a7c-4c5e-aacc-12b6e1b7bc56",
+ "name": "ESSEX",
+ "plays": 58,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "essex"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:24ff43c8-df80-414d-9e29-d8481d5e1b61",
+      "name": "The Essex"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "easier said than done",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:24ff43c8-df80-414d-9e29-d8481d5e1b61",
+        "name": "The Essex"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "a walkin miracle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:24ff43c8-df80-414d-9e29-d8481d5e1b61",
+        "name": "The Essex"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:24ff43c8-df80-414d-9e29-d8481d5e1b61",
+        "name": "The Essex"
+       },
+       {
+        "key": "mbid:6727bd30-409f-4103-9d10-afa0d49597d4",
+        "name": "Anita Humes"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "88fa3136-5779-46e0-89d8-78f0bb3cf9ec",
+ "name": "KING ULTRAMEGA",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "king",
+   "ultramega"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d1dc5c1a-665c-4495-a258-e10082ad892c",
+      "name": "King Ultramega"
+     },
+     {
+      "key": "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd",
+      "name": "Lzzy Hale"
+     },
+     {
+      "key": "mbid:e31955f8-989c-454a-a22f-a812ca1d2827",
+      "name": "Dave Krusen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "lzzy",
+      "hale",
+      "dave",
+      "krusen"
+     ],
+     "bystanders": [
+      "mbid:e31955f8-989c-454a-a22f-a812ca1d2827",
+      "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "loud love",
+    "acts": 1,
+    "holder": "mbid:153c9281-268f-4cf3-8938-f5a4593e5df4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d1dc5c1a-665c-4495-a258-e10082ad892c",
+        "name": "King Ultramega"
+       },
+       {
+        "key": "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd",
+        "name": "Lzzy Hale"
+       },
+       {
+        "key": "mbid:e31955f8-989c-454a-a22f-a812ca1d2827",
+        "name": "Dave Krusen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

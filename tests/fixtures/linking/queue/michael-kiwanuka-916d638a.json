@@ -1,0 +1,75 @@
+{
+ "id": "916d638a-a0a0-4cec-afd3-8b399a6a6b98",
+ "name": "MICHAEL KIWANUKA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "kiwanuka"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:11f570ff-44d9-4e9c-8812-e6d56103c5c1",
+      "name": "Michael Kiwanuka"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cold little heart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:11f570ff-44d9-4e9c-8812-e6d56103c5c1",
+        "name": "Michael Kiwanuka"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:11f570ff-44d9-4e9c-8812-e6d56103c5c1",
+        "name": "Michael Kiwanuka"
+       },
+       {
+        "key": "mbid:fc3e8983-1f51-4c80-b2b5-146bf2162dc2",
+        "name": "Tom Misch"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

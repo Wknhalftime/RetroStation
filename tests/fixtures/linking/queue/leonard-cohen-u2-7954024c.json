@@ -1,0 +1,26 @@
+{
+ "id": "7954024c-2377-403d-9856-a2ec598da9ba",
+ "name": "LEONARD COHEN/U2",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "leonard",
+   "cohen",
+   "u2"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

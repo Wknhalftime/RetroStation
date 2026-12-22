@@ -1,0 +1,72 @@
+{
+ "id": "023894b4-563d-4de7-b601-79226bccf2b8",
+ "name": "MGK & FRED DURST",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mgk",
+   "fred",
+   "durst"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f6af669a-56ea-448a-a044-de76181ada33",
+      "name": "mgk"
+     },
+     {
+      "key": "mbid:39c346d7-c098-4b04-ab74-62d59fe4070b",
+      "name": "Fred Durst"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fix ur face",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6af669a-56ea-448a-a044-de76181ada33",
+        "name": "mgk"
+       },
+       {
+        "key": "mbid:39c346d7-c098-4b04-ab74-62d59fe4070b",
+        "name": "Fred Durst"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "4cddb866-8933-4660-ba14-8b4ef8bdaf50",
+ "name": "KILLER DWARFS",
+ "plays": 23,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "killer",
+   "dwarfs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:974ec795-7a71-49b1-ad72-e07a65c0c88c",
+      "name": "Killer Dwarfs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dirty weapons",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:974ec795-7a71-49b1-ad72-e07a65c0c88c",
+        "name": "Killer Dwarfs"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

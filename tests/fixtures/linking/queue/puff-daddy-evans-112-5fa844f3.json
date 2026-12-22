@@ -1,0 +1,27 @@
+{
+ "id": "5fa844f3-8065-4837-ba7a-45667df67713",
+ "name": "PUFF DADDY/EVANS/112",
+ "plays": 431,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "puff",
+   "daddy",
+   "evans",
+   "112"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

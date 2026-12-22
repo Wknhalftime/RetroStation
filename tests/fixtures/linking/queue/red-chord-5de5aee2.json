@@ -1,0 +1,78 @@
+{
+ "id": "5de5aee2-2bfa-43eb-8892-e7562d83a750",
+ "name": "Red Chord",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "red",
+   "chord"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d1322057-e047-45ee-a573-769b37a395dc",
+      "name": "The Red Chord"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "demoralizer",
+    "acts": 1,
+    "holder": "mbid:b5a31e9b-1fa2-45f9-91f5-b3a25fb38038",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d1322057-e047-45ee-a573-769b37a395dc",
+        "name": "The Red Chord"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "send the death storm",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d1322057-e047-45ee-a573-769b37a395dc",
+        "name": "The Red Chord"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "9d8424f5-cbcd-4d3e-8fe9-27ab4faa087e",
+ "name": "WEEPIES",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "weepies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:59d34d63-e209-4f26-8a09-b08d12202082",
+      "name": "The Weepies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "take it from me",
+    "acts": 1,
+    "holder": "mbid:7bbd2f4c-b5b3-4ed1-92ce-53aef244f00d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:59d34d63-e209-4f26-8a09-b08d12202082",
+        "name": "The Weepies"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "citywide rodeo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:59d34d63-e209-4f26-8a09-b08d12202082",
+        "name": "The Weepies"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

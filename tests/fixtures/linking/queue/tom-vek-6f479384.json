@@ -1,0 +1,62 @@
+{
+ "id": "6f479384-1a08-464c-a6ce-49fa50f152bf",
+ "name": "TOM VEK",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tom",
+   "vek"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:83e72d2b-501e-4715-9bdf-8e6ffca42881",
+      "name": "Tom Vek"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nothing but green lights",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83e72d2b-501e-4715-9bdf-8e6ffca42881",
+        "name": "Tom Vek"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

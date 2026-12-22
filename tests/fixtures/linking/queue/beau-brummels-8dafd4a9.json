@@ -1,0 +1,78 @@
+{
+ "id": "8dafd4a9-9cae-4d9b-af68-495c06cc0505",
+ "name": "BEAU BRUMMELS",
+ "plays": 41,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "beau",
+   "brummels"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f6f3a309-9d14-4b7c-895a-166333c25f9c",
+      "name": "The Beau Brummels"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "laugh laugh",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6f3a309-9d14-4b7c-895a-166333c25f9c",
+        "name": "The Beau Brummels"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "just a little",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6f3a309-9d14-4b7c-895a-166333c25f9c",
+        "name": "The Beau Brummels"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

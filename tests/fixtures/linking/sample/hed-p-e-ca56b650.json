@@ -1,0 +1,52 @@
+{
+ "id": "ca56b650-1626-4891-8068-fa7602b49972",
+ "name": "(HED) P.E.",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:19516266-e5d9-4774-b749-812bb76a6559": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hed",
+   "pe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:19516266-e5d9-4774-b749-812bb76a6559",
+      "name": "(həd) p.e."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "serpent boy",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

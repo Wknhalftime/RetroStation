@@ -1,0 +1,80 @@
+{
+ "id": "57329c57-8df0-484f-9b55-49f1d7a7bb27",
+ "name": "EX DEO",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:af575064-0f47-42d3-abb5-6d07ae292e55": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ex",
+   "deo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:af575064-0f47-42d3-abb5-6d07ae292e55",
+      "name": "Ex Deo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "vespasian",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af575064-0f47-42d3-abb5-6d07ae292e55",
+        "name": "Ex Deo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "i caligvla",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af575064-0f47-42d3-abb5-6d07ae292e55",
+        "name": "Ex Deo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

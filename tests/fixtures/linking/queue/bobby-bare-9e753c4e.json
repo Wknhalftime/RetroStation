@@ -1,0 +1,68 @@
+{
+ "id": "9e753c4e-7261-4019-8230-160051f3a699",
+ "name": "BOBBY BARE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "bare"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b7798819-d9b2-442b-bd22-e55b40a1a69f",
+      "name": "Bobby Bare"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "everybodys talkin at me",
+    "acts": 1,
+    "holder": "mbid:5642774a-72c0-4099-8da4-7c1ab36378a8",
+    "hits": []
+   },
+   {
+    "title": "its all in the game",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7798819-d9b2-442b-bd22-e55b40a1a69f",
+        "name": "Bobby Bare"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

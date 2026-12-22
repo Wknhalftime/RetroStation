@@ -1,0 +1,137 @@
+{
+ "id": "718eab89-4dab-49d9-842b-4fb7b8d06448",
+ "name": "MOONSPELL",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "moonspell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:386b19c6-a3d2-414a-bef2-c178572b1cbe",
+      "name": "Moonspell"
+     },
+     {
+      "key": "mbid:7ec864b4-660c-45d1-98af-bac9a8bf972d",
+      "name": "Anneke van Giersbergen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "anneke",
+      "van",
+      "giersbergen"
+     ],
+     "bystanders": [
+      "mbid:7ec864b4-660c-45d1-98af-bac9a8bf972d"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:386b19c6-a3d2-414a-bef2-c178572b1cbe",
+      "name": "Moonspell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "scorpion flower",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:386b19c6-a3d2-414a-bef2-c178572b1cbe",
+        "name": "Moonspell"
+       },
+       {
+        "key": "mbid:7ec864b4-660c-45d1-98af-bac9a8bf972d",
+        "name": "Anneke van Giersbergen"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:386b19c6-a3d2-414a-bef2-c178572b1cbe",
+        "name": "Moonspell"
+       },
+       {
+        "key": "mbid:018ad772-c9f8-4f63-8988-1b5d0d3b2b1c",
+        "name": "Orquestra Sinfonietta de Lisboa"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "in and above men",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:386b19c6-a3d2-414a-bef2-c178572b1cbe",
+        "name": "Moonspell"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "ruin and misery",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:386b19c6-a3d2-414a-bef2-c178572b1cbe",
+        "name": "Moonspell"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

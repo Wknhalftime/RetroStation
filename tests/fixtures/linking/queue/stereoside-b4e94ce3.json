@@ -1,0 +1,24 @@
+{
+ "id": "b4e94ce3-4a8e-4f2a-b0fe-90e7ffca5c9a",
+ "name": "STEREOSIDE",
+ "plays": 110,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stereoside"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

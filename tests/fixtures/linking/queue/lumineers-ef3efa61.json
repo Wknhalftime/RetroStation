@@ -1,0 +1,76 @@
+{
+ "id": "ef3efa61-0466-4647-8c9c-b626a74a8cf1",
+ "name": "LUMINEERS",
+ "plays": 213,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lumineers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bfcb6630-9b31-4e63-b11f-7b0363be72b5",
+      "name": "The Lumineers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cleopatra",
+    "acts": 1,
+    "holder": "mbid:6fe07aa5-fec0-4eca-a456-f29bff451b04",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bfcb6630-9b31-4e63-b11f-7b0363be72b5",
+        "name": "The Lumineers"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "ho hey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bfcb6630-9b31-4e63-b11f-7b0363be72b5",
+        "name": "The Lumineers"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

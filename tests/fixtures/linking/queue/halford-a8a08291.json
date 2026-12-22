@@ -1,0 +1,82 @@
+{
+ "id": "a8a08291-561f-47da-b1e4-4693e329d9d8",
+ "name": "HALFORD",
+ "plays": 42,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "halford"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9b96dcab-ed89-42f4-9863-ca5ec473860e",
+      "name": "Halford"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get into the spirit",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9b96dcab-ed89-42f4-9863-ca5ec473860e",
+        "name": "Halford"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "oh come oh come emanuel",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "sun",
+    "acts": 1,
+    "holder": "mbid:cba77ba2-862d-4cee-a8f6-d3f9daf7211c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9b96dcab-ed89-42f4-9863-ca5ec473860e",
+        "name": "Halford"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

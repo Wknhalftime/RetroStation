@@ -1,0 +1,86 @@
+{
+ "id": "652b319f-e070-4a9c-823e-c4c82d8bcc06",
+ "name": "THE NEIGHBOURHOOD",
+ "plays": 27,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "neighbourhood"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:97b8d224-5660-419c-8dff-4b3bf0c33983",
+      "name": "The Neighbourhood"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sweater weather",
+    "acts": 1,
+    "holder": "mbid:bd0f203c-6d4b-4c44-89d1-63be9c60acc3",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97b8d224-5660-419c-8dff-4b3bf0c33983",
+        "name": "The Neighbourhood"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:97b8d224-5660-419c-8dff-4b3bf0c33983",
+        "name": "The Neighbourhood"
+       },
+       {
+        "key": "mbid:b490a668-9b0d-4db6-88ca-a58501d8e72a",
+        "name": "Andrea Oliva"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:97b8d224-5660-419c-8dff-4b3bf0c33983",
+        "name": "The Neighbourhood"
+       },
+       {
+        "key": "mbid:c477810c-50fe-456d-9ee1-da1afedfd46a",
+        "name": "622chaos"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

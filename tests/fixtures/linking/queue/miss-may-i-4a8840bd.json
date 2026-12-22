@@ -1,0 +1,80 @@
+{
+ "id": "4a8840bd-afda-48e6-a031-2f960ce92c7b",
+ "name": "MISS MAY I",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "miss",
+   "may",
+   "i"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ddd38886-728c-4cc7-8593-0c42edbef734",
+      "name": "Miss May I"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "unconquered",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ddd38886-728c-4cc7-8593-0c42edbef734",
+        "name": "Miss May I"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "death threat",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ddd38886-728c-4cc7-8593-0c42edbef734",
+        "name": "Miss May I"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

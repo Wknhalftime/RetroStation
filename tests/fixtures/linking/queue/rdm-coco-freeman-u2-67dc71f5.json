@@ -1,0 +1,27 @@
+{
+ "id": "67dc71f5-f88c-4b95-8e07-36099a9cc60a",
+ "name": "RDM/COCO FREEMAN & U2",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rdm",
+   "coco",
+   "freeman",
+   "u2"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

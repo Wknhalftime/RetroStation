@@ -1,0 +1,64 @@
+{
+ "id": "a503b1df-0921-47ab-a830-57537c5e4d33",
+ "name": "RAMBLIN' JACK ELLIOTT",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ramblin",
+   "jack",
+   "elliott"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:41ed6db5-7a87-4535-b9f1-67ce54598662",
+      "name": "Ramblin’ Jack Elliott"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "woodys last ride",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:41ed6db5-7a87-4535-b9f1-67ce54598662",
+        "name": "Ramblin’ Jack Elliott"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

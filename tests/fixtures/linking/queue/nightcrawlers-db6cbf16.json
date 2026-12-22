@@ -1,0 +1,69 @@
+{
+ "id": "db6cbf16-5f78-40bf-b0a1-84110a031b14",
+ "name": "NIGHTCRAWLERS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nightcrawlers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1c817da9-dbd9-42f9-8e41-c36e961d33bd",
+      "name": "The Nightcrawlers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little black egg",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c817da9-dbd9-42f9-8e41-c36e961d33bd",
+        "name": "The Nightcrawlers"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5dba4fd6-ab84-4f5c-8014-98396598a038",
+        "name": "The Nightcrawlers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

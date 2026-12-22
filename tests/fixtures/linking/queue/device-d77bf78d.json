@@ -1,0 +1,123 @@
+{
+ "id": "d77bf78d-2073-4b60-b03d-6b0ed7ec3afd",
+ "name": "DEVICE",
+ "plays": 281,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "device"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b50e0f61-541f-4352-a346-61f23df981a9",
+      "name": "Device"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:b50e0f61-541f-4352-a346-61f23df981a9",
+      "name": "Device"
+     },
+     {
+      "key": "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd",
+      "name": "Lzzy Hale"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "lzzy",
+      "hale"
+     ],
+     "bystanders": [
+      "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "vilify",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b50e0f61-541f-4352-a346-61f23df981a9",
+        "name": "Device"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "close my eyes forever",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b50e0f61-541f-4352-a346-61f23df981a9",
+        "name": "Device"
+       },
+       {
+        "key": "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd",
+        "name": "Lzzy Hale"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "you think you know",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b50e0f61-541f-4352-a346-61f23df981a9",
+        "name": "Device"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

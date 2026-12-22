@@ -1,0 +1,78 @@
+{
+ "id": "b256fbff-670f-4a07-8d51-4807199f262e",
+ "name": "FISCHERSPOONER",
+ "plays": 56,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:a4f54716-24d9-4c6b-8ba7-1d7e7a5173d0": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fischerspooner"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a4f54716-24d9-4c6b-8ba7-1d7e7a5173d0",
+      "name": "Fischerspooner"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "emerge",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a4f54716-24d9-4c6b-8ba7-1d7e7a5173d0",
+        "name": "Fischerspooner"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "all we are",
+    "acts": 1,
+    "holder": "mbid:f3e5d65a-0510-4dd2-8bfb-0d06e86b6035",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a4f54716-24d9-4c6b-8ba7-1d7e7a5173d0",
+        "name": "Fischerspooner"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

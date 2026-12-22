@@ -1,0 +1,78 @@
+{
+ "id": "e6ccba28-73ee-4325-8c49-dba93be7d040",
+ "name": "ARTHUR CONLEY",
+ "plays": 526,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "arthur",
+   "conley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:162fc0a7-4385-4433-a85d-73619272d237",
+      "name": "Arthur Conley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sweet soul music",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:162fc0a7-4385-4433-a85d-73619272d237",
+        "name": "Arthur Conley"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "funky street",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:162fc0a7-4385-4433-a85d-73619272d237",
+        "name": "Arthur Conley"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

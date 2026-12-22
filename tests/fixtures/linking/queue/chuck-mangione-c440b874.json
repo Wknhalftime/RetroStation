@@ -1,0 +1,78 @@
+{
+ "id": "c440b874-78b9-4807-9ec1-d65cdfa5cd51",
+ "name": "CHUCK MANGIONE",
+ "plays": 71,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chuck",
+   "mangione"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4861e415-2a6e-4682-98c0-ae212683faf4",
+      "name": "Chuck Mangione"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "feels so good",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4861e415-2a6e-4682-98c0-ae212683faf4",
+        "name": "Chuck Mangione"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "give it all you got",
+    "acts": 1,
+    "holder": "artist:892aafb4-d160-4006-9797-5bf3e0ca8abb",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4861e415-2a6e-4682-98c0-ae212683faf4",
+        "name": "Chuck Mangione"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

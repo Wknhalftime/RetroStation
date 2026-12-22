@@ -1,0 +1,80 @@
+{
+ "id": "08acec97-6669-4a59-bf98-b5233bbb645d",
+ "name": "LOS SUPER SEVEN",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "los",
+   "super",
+   "seven"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6f6ce604-91d8-4446-9d85-0ce56675f207",
+      "name": "Los Super Seven"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "teresa",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6f6ce604-91d8-4446-9d85-0ce56675f207",
+        "name": "Los Super Seven"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "campesino",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6f6ce604-91d8-4446-9d85-0ce56675f207",
+        "name": "Los Super Seven"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

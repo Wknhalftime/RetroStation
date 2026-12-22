@@ -1,0 +1,76 @@
+{
+ "id": "5d40de5a-a8df-42e5-8036-d3d8f12d4d1f",
+ "name": "MELANIE",
+ "plays": 334,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "melanie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c8c3beb5-d213-40e6-9ef6-d4e1cad59e12",
+      "name": "Melanie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "brand new key",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8c3beb5-d213-40e6-9ef6-d4e1cad59e12",
+        "name": "Melanie"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "lay down candles in the rain",
+    "acts": 1,
+    "holder": "mbid:6f033da5-396f-4381-a581-1f38c2d0a2d4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8c3beb5-d213-40e6-9ef6-d4e1cad59e12",
+        "name": "Melanie"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

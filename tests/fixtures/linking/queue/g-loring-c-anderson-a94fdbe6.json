@@ -1,0 +1,32 @@
+{
+ "id": "a94fdbe6-507f-42d0-9b15-4e6bc09738a1",
+ "name": "G.LORING/C.ANDERSON",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gloring",
+   "canderson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "friends and lovers",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

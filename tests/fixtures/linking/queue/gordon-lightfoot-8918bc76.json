@@ -1,0 +1,54 @@
+{
+ "id": "8918bc76-b1ac-41e3-aa7c-670731f68b60",
+ "name": "GORDON LIGHTFOOT",
+ "plays": 2292,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gordon",
+   "lightfoot"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9d97b077-b28d-4ba8-a3d9-c71926e3b2b6",
+      "name": "Gordon Lightfoot"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "sundown",
+      "acts": 2
+     },
+     {
+      "title": "carefree highway",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

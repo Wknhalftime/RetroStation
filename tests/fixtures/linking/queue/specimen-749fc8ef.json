@@ -1,0 +1,94 @@
+{
+ "id": "749fc8ef-75cf-48eb-be80-eae95c4e5514",
+ "name": "SPECIMEN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "specimen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3ee1304c-1790-4b43-8e1f-4f32dbf150bd",
+      "name": "Specimen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "kiss kiss bang bang",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3ee1304c-1790-4b43-8e1f-4f32dbf150bd",
+        "name": "Specimen"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d66e02b6-a848-4712-931b-32ab50a0bad1",
+        "name": "Atomizer"
+       },
+       {
+        "key": "mbid:3ee1304c-1790-4b43-8e1f-4f32dbf150bd",
+        "name": "Specimen"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3ee1304c-1790-4b43-8e1f-4f32dbf150bd",
+        "name": "Specimen"
+       },
+       {
+        "key": "mbid:d66e02b6-a848-4712-931b-32ab50a0bad1",
+        "name": "Atomizer"
+       },
+       {
+        "key": "mbid:646aa473-aee1-41fa-b6fc-7648343d4e1d",
+        "name": "Jonny Slut"
+       },
+       {
+        "key": "mbid:b053217b-a631-445b-9fa8-61be7ab08cdd",
+        "name": "Fil OK"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

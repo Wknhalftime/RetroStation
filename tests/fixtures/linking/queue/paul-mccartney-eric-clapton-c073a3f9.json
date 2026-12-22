@@ -1,0 +1,27 @@
+{
+ "id": "c073a3f9-e2ab-4a8e-9531-4646cee6b658",
+ "name": "PAUL MCCARTNEY/ERIC CLAPTON",
+ "plays": 33,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "mccartney",
+   "eric",
+   "clapton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

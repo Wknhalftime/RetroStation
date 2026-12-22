@@ -1,0 +1,78 @@
+{
+ "id": "b93be965-2f32-4b0f-91a6-77eb8d71b09e",
+ "name": "Dying Fetus",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dying",
+   "fetus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f76167bb-c117-4022-8b6b-54c796edf5c9",
+      "name": "Dying Fetus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "abandon all hope",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f76167bb-c117-4022-8b6b-54c796edf5c9",
+        "name": "Dying Fetus"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "epidemic of hate",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f76167bb-c117-4022-8b6b-54c796edf5c9",
+        "name": "Dying Fetus"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

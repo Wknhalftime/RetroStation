@@ -1,0 +1,32 @@
+{
+ "id": "37d705bf-a324-426d-8075-3abe2a77a8d6",
+ "name": "CHRIS LEAMY",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chris",
+   "leamy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "american man",
+    "acts": 1,
+    "holder": "mbid:3a528006-1429-47f4-ae9b-2ea95343e16a",
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "de619e84-4ab5-4f51-863a-d82ae7aab183",
+ "name": "PASSION PIT",
+ "plays": 89,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:daeec599-bf5d-4428-994a-e76ba5f86e2f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "passion",
+   "pit"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:daeec599-bf5d-4428-994a-e76ba5f86e2f",
+      "name": "Passion Pit"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the reeling",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:daeec599-bf5d-4428-994a-e76ba5f86e2f",
+        "name": "Passion Pit"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "take a walk",
+    "acts": 1,
+    "holder": "mbid:120e728a-4078-47b7-a31c-d581ade28bde",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:daeec599-bf5d-4428-994a-e76ba5f86e2f",
+        "name": "Passion Pit"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

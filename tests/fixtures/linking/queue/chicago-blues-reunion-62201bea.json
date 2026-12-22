@@ -1,0 +1,70 @@
+{
+ "id": "62201bea-fc7a-461d-a86f-16aaf0cf768a",
+ "name": "CHICAGO BLUES REUNION",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chicago",
+   "blues",
+   "reunion"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2a41a7ae-25eb-49d2-aa63-8e0cdad8e67b",
+      "name": "Chicago Blues Reunion"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "born in chicago",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2a41a7ae-25eb-49d2-aa63-8e0cdad8e67b",
+        "name": "Chicago Blues Reunion"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "lets work together",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

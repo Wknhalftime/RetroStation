@@ -1,0 +1,91 @@
+{
+ "id": "f4b7f56f-ae79-4aab-b795-a4666413ae0d",
+ "name": "LUCY KAPLANSKY",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lucy",
+   "kaplansky"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9781630c-797b-4164-a539-e1e9ac16eae8",
+      "name": "Lucy Kaplansky"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the tide",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9781630c-797b-4164-a539-e1e9ac16eae8",
+        "name": "Lucy Kaplansky"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "ten year night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9781630c-797b-4164-a539-e1e9ac16eae8",
+        "name": "Lucy Kaplansky"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:323d96ff-a352-42ac-8eb2-81756f020e5c",
+        "name": "Cry Cry Cry"
+       },
+       {
+        "key": "mbid:9781630c-797b-4164-a539-e1e9ac16eae8",
+        "name": "Lucy Kaplansky"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

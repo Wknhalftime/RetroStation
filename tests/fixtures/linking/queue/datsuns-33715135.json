@@ -1,0 +1,76 @@
+{
+ "id": "33715135-7a13-4984-a02e-8773da1272e5",
+ "name": "DATSUNS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "datsuns"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7a5bcae1-45e5-495b-9f5b-254987b364bf",
+      "name": "The Datsuns"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7a5bcae1-45e5-495b-9f5b-254987b364bf",
+        "name": "The Datsuns"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "mf from hell",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7a5bcae1-45e5-495b-9f5b-254987b364bf",
+        "name": "The Datsuns"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

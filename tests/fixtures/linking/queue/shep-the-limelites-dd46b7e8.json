@@ -1,0 +1,62 @@
+{
+ "id": "dd46b7e8-a80c-4e0f-9dea-6e0b153e3ab4",
+ "name": "SHEP & THE LIMELITES",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shep",
+   "limelites"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:166e9a22-d399-40dc-ac13-e492a64b9c26",
+      "name": "Shep & the Limelites"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "daddys home",
+    "acts": 1,
+    "holder": "mbid:ccbdc2ab-1055-44d5-8417-a6b4898bf91b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:166e9a22-d399-40dc-ac13-e492a64b9c26",
+        "name": "Shep & the Limelites"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

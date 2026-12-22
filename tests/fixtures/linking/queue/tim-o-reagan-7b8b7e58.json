@@ -1,0 +1,78 @@
+{
+ "id": "7b8b7e58-6c0c-4877-bffb-432242e04274",
+ "name": "TIM O'REAGAN",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tim",
+   "oreagan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cb3ccb6a-f91e-48ea-aef4-4544db314031",
+      "name": "Tim O’Reagan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "river bends",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cb3ccb6a-f91e-48ea-aef4-4544db314031",
+        "name": "Tim O’Reagan"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "highway flowers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cb3ccb6a-f91e-48ea-aef4-4544db314031",
+        "name": "Tim O’Reagan"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

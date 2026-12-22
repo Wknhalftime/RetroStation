@@ -1,0 +1,64 @@
+{
+ "id": "0e205816-4f4c-4f07-9273-6764db59b664",
+ "name": "AIRBORNE TOXIC EVENT",
+ "plays": 197,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "airborne",
+   "toxic",
+   "event"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:892fb2e4-0af4-42be-9e60-22898de51d32",
+      "name": "The Airborne Toxic Event"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sometime around midnight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:892fb2e4-0af4-42be-9e60-22898de51d32",
+        "name": "The Airborne Toxic Event"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

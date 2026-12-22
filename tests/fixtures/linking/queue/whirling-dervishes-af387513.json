@@ -1,0 +1,25 @@
+{
+ "id": "af387513-ce2d-4fe3-9fb6-b9729da6eb4f",
+ "name": "WHIRLING DERVISHES",
+ "plays": 77,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "whirling",
+   "dervishes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

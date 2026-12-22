@@ -1,0 +1,92 @@
+{
+ "id": "ca99acc4-49d1-4912-9427-22e493b1cfdd",
+ "name": "WILCO",
+ "plays": 1064,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wilco"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9e53f84d-ef44-4c16-9677-5fd4d78cbd7d",
+      "name": "Wilco"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "theologians",
+      "acts": 1
+     },
+     {
+      "title": "heavy metal drummer",
+      "acts": 1
+     },
+     {
+      "title": "jesus etc",
+      "acts": 1
+     },
+     {
+      "title": "im a wheel",
+      "acts": 1
+     },
+     {
+      "title": "kamera",
+      "acts": 1
+     },
+     {
+      "title": "im the man who loves you",
+      "acts": 1
+     },
+     {
+      "title": "pot kettle black",
+      "acts": 1
+     },
+     {
+      "title": "the late greats",
+      "acts": 1
+     },
+     {
+      "title": "handshake drugs",
+      "acts": 1
+     },
+     {
+      "title": "muzzle of bees",
+      "acts": 1
+     },
+     {
+      "title": "war on war",
+      "acts": 1
+     },
+     {
+      "title": "i am trying to break your",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

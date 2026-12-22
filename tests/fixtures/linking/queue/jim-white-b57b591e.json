@@ -1,0 +1,87 @@
+{
+ "id": "b57b591e-f990-4900-872e-dd0bfc355892",
+ "name": "JIM WHITE",
+ "plays": 62,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jim",
+   "white"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e1f83b22-d40e-400a-8ebb-4e59b5b53d31",
+      "name": "Jim White"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "static on the radio",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e1f83b22-d40e-400a-8ebb-4e59b5b53d31",
+        "name": "Jim White"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e1f83b22-d40e-400a-8ebb-4e59b5b53d31",
+        "name": "Jim White"
+       },
+       {
+        "key": "mbid:db3c0a20-bf05-4b30-ac22-f294aea24172",
+        "name": "Aimee Mann"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "handcuffed to a fence in ms",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "10 miles to go on a 9 mile rd",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

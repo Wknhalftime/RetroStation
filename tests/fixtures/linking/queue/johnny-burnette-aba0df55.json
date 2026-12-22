@@ -1,0 +1,78 @@
+{
+ "id": "aba0df55-a10f-4c04-be69-77b248d03835",
+ "name": "JOHNNY BURNETTE",
+ "plays": 140,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "burnette"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e92e6d99-d4b3-4942-a6e6-b59427dae61e",
+      "name": "Johnny Burnette"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "youre sixteen",
+    "acts": 1,
+    "holder": "mbid:300c4c73-33ac-4255-9d57-4e32627f5e13",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e92e6d99-d4b3-4942-a6e6-b59427dae61e",
+        "name": "Johnny Burnette"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "dreamin",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e92e6d99-d4b3-4942-a6e6-b59427dae61e",
+        "name": "Johnny Burnette"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": "3e4d8f6d-8bfc-4909-b270-7d70bbfbe15f",
+ "name": "BOB WILLS & HIS TEXAS PLAYBOYS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "wills",
+   "his",
+   "texas",
+   "playboys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2dae7fe4-40a4-4089-b9da-c3f1a6b4490c",
+      "name": "Bob Wills and His Texas Playboys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bubbles in my beer",
+    "acts": 1,
+    "holder": "mbid:668fd73c-bf54-4310-a139-305517f05311",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2dae7fe4-40a4-4089-b9da-c3f1a6b4490c",
+        "name": "Bob Wills and His Texas Playboys"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "cherokee maiden",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2dae7fe4-40a4-4089-b9da-c3f1a6b4490c",
+        "name": "Bob Wills and His Texas Playboys"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "7e1348cc-1efa-42ef-aa9a-f0b8248b4f14",
+ "name": "LORDS OF ACID",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:b0e81c40-ea89-40b9-95b3-e63d5cad5e67": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lords",
+   "of",
+   "acid"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b0e81c40-ea89-40b9-95b3-e63d5cad5e67",
+      "name": "Lords of Acid"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "am i sexy",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "lover boy lover girl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b0e81c40-ea89-40b9-95b3-e63d5cad5e67",
+        "name": "Lords of Acid"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "pussy",
+    "acts": 1,
+    "holder": "mbid:b2d122f9-eadb-4930-a196-8f221eeb0c66",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b0e81c40-ea89-40b9-95b3-e63d5cad5e67",
+        "name": "Lords of Acid"
+       }
+      ],
+      "hits": 23
+     }
+    ]
+   }
+  ]
+ }
+}

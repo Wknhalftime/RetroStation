@@ -1,0 +1,78 @@
+{
+ "id": "357c7a42-5362-41df-90c5-908cf115ea66",
+ "name": "JENNIFER KIMBALL",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jennifer",
+   "kimball"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b9b7bb3d-c541-414b-a7b6-7d1853314bbf",
+      "name": "Jennifer Kimball"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cant climb up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b9b7bb3d-c541-414b-a7b6-7d1853314bbf",
+        "name": "Jennifer Kimball"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "lightning bugs",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b9b7bb3d-c541-414b-a7b6-7d1853314bbf",
+        "name": "Jennifer Kimball"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

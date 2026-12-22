@@ -1,0 +1,72 @@
+{
+ "id": "c1314724-daae-4ec4-a1d8-bf5ee11b1d94",
+ "name": "U2/GREEN DAY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "u2",
+   "green",
+   "day"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:084308bd-1654-436f-ba03-df6697104e19",
+      "name": "Green Day"
+     },
+     {
+      "key": "mbid:a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
+      "name": "U2"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the saints are coming",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:084308bd-1654-436f-ba03-df6697104e19",
+        "name": "Green Day"
+       },
+       {
+        "key": "mbid:a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
+        "name": "U2"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

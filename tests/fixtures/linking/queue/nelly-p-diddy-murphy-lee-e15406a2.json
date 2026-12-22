@@ -1,0 +1,83 @@
+{
+ "id": "e15406a2-b2a8-48c5-b4ea-05ad734d9bef",
+ "name": "NELLY/P. DIDDY/MURPHY LEE",
+ "plays": 1909,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nelly",
+   "p",
+   "diddy",
+   "murphy",
+   "lee"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:811900b2-68fc-4d41-8bad-69b7a1f4d628",
+      "name": "Nelly"
+     },
+     {
+      "key": "mbid:cabb4fcf-4067-4ba5-908d-76ee66fcf0c6",
+      "name": "Diddy"
+     },
+     {
+      "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+      "name": "Murphy Lee"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shake ya tailfeather",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:811900b2-68fc-4d41-8bad-69b7a1f4d628",
+        "name": "Nelly"
+       },
+       {
+        "key": "mbid:cabb4fcf-4067-4ba5-908d-76ee66fcf0c6",
+        "name": "Diddy"
+       },
+       {
+        "key": "mbid:b4984b38-6dad-4d8f-9942-a15131f37f98",
+        "name": "Murphy Lee"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

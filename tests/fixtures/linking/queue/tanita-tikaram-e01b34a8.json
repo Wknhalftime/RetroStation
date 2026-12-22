@@ -1,0 +1,62 @@
+{
+ "id": "e01b34a8-73c6-4b38-b84e-ed38554bd900",
+ "name": "TANITA TIKARAM",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tanita",
+   "tikaram"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:43554fe6-840b-4f61-b54b-8168398cb1e7",
+      "name": "Tanita Tikaram"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "twist in my sobriety",
+    "acts": 1,
+    "holder": "mbid:34cdf83c-0ba8-4411-814f-c3ef44588521",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:43554fe6-840b-4f61-b54b-8168398cb1e7",
+        "name": "Tanita Tikaram"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "49fe032b-bb21-4d7a-9ba0-690d3b2d5a19",
+ "name": "Dimmu Borgir vs Twisted Sister",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dimmu",
+   "borgir",
+   "vs",
+   "twisted",
+   "sister"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c6122fee-089f-41c4-a34f-e5f7e5607b05",
+      "name": "Twisted Sister"
+     }
+    ],
+    "fit": {
+     "explained": [
+      3,
+      4
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "burn in hell",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "burn in hell",
+    "acts": 1,
+    "holder": "mbid:c6122fee-089f-41c4-a34f-e5f7e5607b05",
+    "hits": []
+   }
+  ]
+ }
+}

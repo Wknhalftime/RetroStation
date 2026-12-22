@@ -1,0 +1,60 @@
+{
+ "id": "7322c52e-0b69-41e1-8422-60b68e09ad0a",
+ "name": "SAOSIN",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "saosin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:47b8b42a-96e8-46fa-9ea6-70c5136ae971",
+      "name": "Saosin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "starting over again",
+    "acts": 1,
+    "holder": "mbid:1d543e07-d0d2-4834-a8db-d65c50c2a856",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:47b8b42a-96e8-46fa-9ea6-70c5136ae971",
+        "name": "Saosin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

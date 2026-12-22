@@ -1,0 +1,26 @@
+{
+ "id": "f2f32fd3-acd7-46d3-ba0c-1aaa674cafe6",
+ "name": "SHADOWS OF KNIGHT",
+ "plays": 69,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shadows",
+   "of",
+   "knight"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

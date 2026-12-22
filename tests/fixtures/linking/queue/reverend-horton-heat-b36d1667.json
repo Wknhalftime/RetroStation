@@ -1,0 +1,80 @@
+{
+ "id": "b36d1667-e588-42fe-863c-8e2ee9598d08",
+ "name": "REVEREND HORTON HEAT",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "reverend",
+   "horton",
+   "heat"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cbf71c15-17c2-484f-8406-cfce12fd3e46",
+      "name": "Reverend Horton Heat"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "galaxy 500",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbf71c15-17c2-484f-8406-cfce12fd3e46",
+        "name": "Reverend Horton Heat"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "spend a night in the box",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbf71c15-17c2-484f-8406-cfce12fd3e46",
+        "name": "Reverend Horton Heat"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

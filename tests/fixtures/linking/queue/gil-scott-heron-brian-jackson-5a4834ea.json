@@ -1,0 +1,74 @@
+{
+ "id": "5a4834ea-4ded-4138-9a33-45d7aa6853f5",
+ "name": "GIL SCOTT-HERON/BRIAN JACKSON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gil",
+   "scott-heron",
+   "brian",
+   "jackson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5b89643-c488-4f39-a302-25cab31084a5",
+      "name": "Gil Scott‐Heron"
+     },
+     {
+      "key": "mbid:c4cdf239-e646-4339-b064-7a94f5af6583",
+      "name": "Brian Jackson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "johannesburg",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5b89643-c488-4f39-a302-25cab31084a5",
+        "name": "Gil Scott‐Heron"
+       },
+       {
+        "key": "mbid:c4cdf239-e646-4339-b064-7a94f5af6583",
+        "name": "Brian Jackson"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

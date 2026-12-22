@@ -1,0 +1,27 @@
+{
+ "id": "5e29a347-a699-44f4-a097-eb6f48f66684",
+ "name": "JOAN OSBORNE/JACKSON  BROWNE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joan",
+   "osborne",
+   "jackson",
+   "browne"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

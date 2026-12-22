@@ -1,0 +1,34 @@
+{
+ "id": "775e5c25-5906-4b4a-bc26-4f0770a7984d",
+ "name": "SRC (SNAKE RIVER CON",
+ "plays": 97,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "src",
+   "snake",
+   "river",
+   "con"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "vulcan",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

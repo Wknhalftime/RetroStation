@@ -1,0 +1,31 @@
+{
+ "id": "7c0ecab2-1795-4aee-a10f-eaaf9391f1b9",
+ "name": "DIRT",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dirt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "rock aint dead",
+    "acts": 1,
+    "holder": "mbid:74390d37-22d9-469f-8909-9704345319dd",
+    "hits": []
+   }
+  ]
+ }
+}

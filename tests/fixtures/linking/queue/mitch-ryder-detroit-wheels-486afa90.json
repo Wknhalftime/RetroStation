@@ -1,0 +1,95 @@
+{
+ "id": "486afa90-3ca2-485b-a6db-dee4a038cfc6",
+ "name": "MITCH RYDER/DETROIT WHEELS",
+ "plays": 1548,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mitch",
+   "ryder",
+   "detroit",
+   "wheels"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ddc78bb-bf16-470c-8115-48709bedebbd",
+      "name": "Mitch Ryder & The Detroit Wheels"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "devil with a blue dress on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ddc78bb-bf16-470c-8115-48709bedebbd",
+        "name": "Mitch Ryder & The Detroit Wheels"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "jenny take a ride",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ddc78bb-bf16-470c-8115-48709bedebbd",
+        "name": "Mitch Ryder & The Detroit Wheels"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:be0db714-2422-4f97-aa24-660bea716dcf",
+        "name": "William Levise, Jr."
+       },
+       {
+        "key": "mbid:4ddc78bb-bf16-470c-8115-48709bedebbd",
+        "name": "Mitch Ryder & The Detroit Wheels"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "0e4ebdbd-853c-4991-9fe1-3c7af9f1cc92",
+ "name": "LEFT BANKE",
+ "plays": 490,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "left",
+   "banke"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5c4dbf3-95da-4d3a-8a37-94bc50b8e7a7",
+      "name": "The Left Banke"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "walk away renee",
+    "acts": 1,
+    "holder": "mbid:0d21b01f-21f2-419b-8d98-4158ba0c0aa4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5c4dbf3-95da-4d3a-8a37-94bc50b8e7a7",
+        "name": "The Left Banke"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   },
+   {
+    "title": "pretty ballerina",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5c4dbf3-95da-4d3a-8a37-94bc50b8e7a7",
+        "name": "The Left Banke"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

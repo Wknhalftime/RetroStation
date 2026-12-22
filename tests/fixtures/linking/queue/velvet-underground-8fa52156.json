@@ -1,0 +1,87 @@
+{
+ "id": "8fa52156-927a-4060-917e-76ceb1caf8a8",
+ "name": "VELVET UNDERGROUND",
+ "plays": 177,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "velvet",
+   "underground"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:94b0fb9d-a066-4823-b2ec-af1d324bcfcf",
+      "name": "The Velvet Underground"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sweet jane",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:94b0fb9d-a066-4823-b2ec-af1d324bcfcf",
+        "name": "The Velvet Underground"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4175bf8c-5714-4870-81d1-904a3b4d505b",
+        "name": "Velvet Underground Revival"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "who loves the sun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:94b0fb9d-a066-4823-b2ec-af1d324bcfcf",
+        "name": "The Velvet Underground"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

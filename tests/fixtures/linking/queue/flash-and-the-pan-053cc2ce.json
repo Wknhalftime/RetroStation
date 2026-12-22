@@ -1,0 +1,62 @@
+{
+ "id": "053cc2ce-b093-4020-896e-68f3dd4cbfce",
+ "name": "FLASH AND THE PAN",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flash",
+   "pan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:411ac9fd-15a2-4366-9ced-c15fee3d93e9",
+      "name": "Flash and the Pan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hey st peter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:411ac9fd-15a2-4366-9ced-c15fee3d93e9",
+        "name": "Flash and the Pan"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "0722a17c-5f77-4915-afda-9e629775a031",
+ "name": "Misery Index",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "misery",
+   "index"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f9b57146-c5ce-41ad-adfb-ee904a4f7b19",
+      "name": "Misery Index"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ruling class cancelled",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f9b57146-c5ce-41ad-adfb-ee904a4f7b19",
+        "name": "Misery Index"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "new salem",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f9b57146-c5ce-41ad-adfb-ee904a4f7b19",
+        "name": "Misery Index"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

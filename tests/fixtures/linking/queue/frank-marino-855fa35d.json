@@ -1,0 +1,71 @@
+{
+ "id": "855fa35d-b8ca-4e00-b5d8-700b7abc95fe",
+ "name": "FRANK MARINO",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frank",
+   "marino"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:837d85bc-0764-4a08-90a4-61fb3c3c7a0a",
+      "name": "Frank Marino"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "strange dreams",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:837d85bc-0764-4a08-90a4-61fb3c3c7a0a",
+        "name": "Frank Marino"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:625e171a-6bca-4f91-9b78-7078ef52ab25",
+        "name": "Frank Marino & Mahogany Rush"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

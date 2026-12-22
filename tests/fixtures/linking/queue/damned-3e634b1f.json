@@ -1,0 +1,76 @@
+{
+ "id": "3e634b1f-435b-4f71-bb16-ebe7802b53d1",
+ "name": "DAMNED",
+ "plays": 36,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "damned"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:77d21c13-846f-4f48-9546-873949eff6ae",
+      "name": "The Damned"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "alone again or",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:77d21c13-846f-4f48-9546-873949eff6ae",
+        "name": "The Damned"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   },
+   {
+    "title": "neat neat neat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:77d21c13-846f-4f48-9546-873949eff6ae",
+        "name": "The Damned"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

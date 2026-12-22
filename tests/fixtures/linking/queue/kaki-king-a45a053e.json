@@ -1,0 +1,78 @@
+{
+ "id": "a45a053e-0680-4249-89e6-dd91276f629a",
+ "name": "KAKI KING",
+ "plays": 65,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kaki",
+   "king"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:451f8f16-990a-412c-ab3a-b61e5d265b55",
+      "name": "Kaki King"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "yellowcake",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:451f8f16-990a-412c-ab3a-b61e5d265b55",
+        "name": "Kaki King"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "gay sons of lesbian mothers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:451f8f16-990a-412c-ab3a-b61e5d265b55",
+        "name": "Kaki King"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

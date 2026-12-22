@@ -1,0 +1,59 @@
+{
+ "id": "0a40c54b-ace6-4499-9942-00c6c65f8c32",
+ "name": "Avatar/Lzzy Hale",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:a8d77515-f7b7-4d71-9646-8446a3b2a341": "right",
+  "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "avatar",
+   "lzzy",
+   "hale"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a8d77515-f7b7-4d71-9646-8446a3b2a341",
+      "name": "Avatar"
+     },
+     {
+      "key": "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd",
+      "name": "Lzzy Hale"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "violence no matter what",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "ebf0f5fc-712f-4ba2-8868-624be824a7e0",
+ "name": "IN THE VALLEY BELOW",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "in",
+   "valley",
+   "below"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:985159f2-95bb-434a-b595-44774fe14524",
+      "name": "In the Valley Below"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "peaches",
+    "acts": 1,
+    "holder": "mbid:7509421d-1074-442f-be8f-b526167afcb3",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:985159f2-95bb-434a-b595-44774fe14524",
+        "name": "In the Valley Below"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "f1a8fcff-5051-4bc4-aa18-c4dc5b1d9653",
+ "name": "JANUS",
+ "plays": 1028,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "janus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:64388a8a-9e80-471c-aca4-e8a0e320cbd8",
+      "name": "Janus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "eyesore",
+    "acts": 1,
+    "holder": "mbid:6acb932e-840d-47ac-8e0d-725ad8a6e52c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:64388a8a-9e80-471c-aca4-e8a0e320cbd8",
+        "name": "Janus"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "six letters sent",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:64388a8a-9e80-471c-aca4-e8a0e320cbd8",
+        "name": "Janus"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

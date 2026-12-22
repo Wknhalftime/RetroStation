@@ -1,0 +1,26 @@
+{
+ "id": "61b952d3-1405-4d49-a23c-4d630996d284",
+ "name": "BOOM BOOM SATELLITES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "boom",
+   "boom",
+   "satellites"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

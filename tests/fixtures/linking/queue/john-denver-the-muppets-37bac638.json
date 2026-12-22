@@ -1,0 +1,78 @@
+{
+ "id": "37bac638-538f-48ae-b38e-8328730a9489",
+ "name": "JOHN DENVER & THE MUPPETS",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "denver",
+   "muppets"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:34e10b51-b5c6-4bc1-b70e-f05f141eda1e",
+      "name": "John Denver"
+     },
+     {
+      "key": "mbid:2ca340a6-e8f2-489d-90c2-f37c5c802d49",
+      "name": "The Muppets"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "12 days of christmas",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "we wish you a merry christmas",
+    "acts": 1,
+    "holder": "mbid:5bac9b4f-2f1c-4d39-8d11-231d5b6650ce",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:34e10b51-b5c6-4bc1-b70e-f05f141eda1e",
+        "name": "John Denver"
+       },
+       {
+        "key": "mbid:2ca340a6-e8f2-489d-90c2-f37c5c802d49",
+        "name": "The Muppets"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

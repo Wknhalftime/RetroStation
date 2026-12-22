@@ -1,0 +1,80 @@
+{
+ "id": "e8f2c928-2e79-4ceb-838b-951a6108e44d",
+ "name": "THEA GILMORE",
+ "plays": 33,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:4176a7cc-5b9d-46c9-b616-8f2b19f7f92f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thea",
+   "gilmore"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4176a7cc-5b9d-46c9-b616-8f2b19f7f92f",
+      "name": "Thea Gilmore"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "call me your darling",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4176a7cc-5b9d-46c9-b616-8f2b19f7f92f",
+        "name": "Thea Gilmore"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "bad moon rising",
+    "acts": 1,
+    "holder": "mbid:109958eb-a335-4c5e-907e-597ff4c6af46",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4176a7cc-5b9d-46c9-b616-8f2b19f7f92f",
+        "name": "Thea Gilmore"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

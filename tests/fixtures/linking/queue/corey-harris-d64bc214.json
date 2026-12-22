@@ -1,0 +1,87 @@
+{
+ "id": "d64bc214-9386-47bc-83f3-668f60efca7e",
+ "name": "COREY HARRIS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "corey",
+   "harris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aabd53ee-308b-4e94-8e9b-4c3d46a0c471",
+      "name": "Corey Harris"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "diddy wah diddy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aabd53ee-308b-4e94-8e9b-4c3d46a0c471",
+        "name": "Corey Harris"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "wild west",
+    "acts": 1,
+    "holder": "mbid:07f6d469-38f3-46da-9cfa-2f532422b84e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aabd53ee-308b-4e94-8e9b-4c3d46a0c471",
+        "name": "Corey Harris"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:71269d59-7bcf-438c-b5b9-0a4d2ec855a0",
+        "name": "Corey Harris & the 5X5"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

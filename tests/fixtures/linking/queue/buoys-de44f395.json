@@ -1,0 +1,60 @@
+{
+ "id": "de44f395-31d6-4583-aa9d-d86066442b23",
+ "name": "BUOYS",
+ "plays": 59,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "buoys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dd1d5e59-5ea9-4e48-a49a-1823fa19906b",
+      "name": "The Buoys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "timothy",
+    "acts": 1,
+    "holder": "mbid:4efa55ba-93cf-497f-baf3-2ca9da7e193e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dd1d5e59-5ea9-4e48-a49a-1823fa19906b",
+        "name": "The Buoys"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

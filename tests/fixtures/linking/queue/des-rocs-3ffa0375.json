@@ -1,0 +1,54 @@
+{
+ "id": "3ffa0375-b6a4-4523-ab0e-ec9916f14f08",
+ "name": "DES ROCS",
+ "plays": 1027,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "des",
+   "rocs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:af9fd1b2-e4e7-48fb-8ccc-4cfcfed5f0c1",
+      "name": "Des Rocs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "i am the lightning",
+      "acts": 1
+     },
+     {
+      "title": "when the love is gone",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

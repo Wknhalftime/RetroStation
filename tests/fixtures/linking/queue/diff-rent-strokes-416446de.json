@@ -1,0 +1,62 @@
+{
+ "id": "416446de-869e-46a2-a6c1-61b63758a3c5",
+ "name": "DIFF'RENT STROKES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "diffrent",
+   "strokes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:16aacd08-a0f3-46c1-b7ec-f1736f5de60d",
+      "name": "The Diff'rent Strokes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hard to explain",
+    "acts": 1,
+    "holder": "mbid:f181961b-20f7-459e-89de-920ef03c7ed0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:16aacd08-a0f3-46c1-b7ec-f1736f5de60d",
+        "name": "The Diff'rent Strokes"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

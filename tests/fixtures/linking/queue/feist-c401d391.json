@@ -1,0 +1,76 @@
+{
+ "id": "c401d391-f6d6-41e5-9fc2-3c4577ad3046",
+ "name": "FEIST",
+ "plays": 109,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "feist"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a670e05a-cea8-4b37-bce9-d82daf1a0fa4",
+      "name": "Feist"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mushaboom",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a670e05a-cea8-4b37-bce9-d82daf1a0fa4",
+        "name": "Feist"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "my moon my man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a670e05a-cea8-4b37-bce9-d82daf1a0fa4",
+        "name": "Feist"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

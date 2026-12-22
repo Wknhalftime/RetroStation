@@ -1,0 +1,76 @@
+{
+ "id": "81526bd9-10d2-4eed-b3b2-43b2ffd4a91f",
+ "name": "Capra",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "capra"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fbf65dda-396f-410d-80ed-88cacdb93b20",
+      "name": "CAPRA"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "silana",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fbf65dda-396f-410d-80ed-88cacdb93b20",
+        "name": "CAPRA"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the locust preacher",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fbf65dda-396f-410d-80ed-88cacdb93b20",
+        "name": "CAPRA"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

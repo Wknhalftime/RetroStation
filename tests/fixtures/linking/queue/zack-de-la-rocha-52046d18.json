@@ -1,0 +1,66 @@
+{
+ "id": "52046d18-c722-4263-a177-6abe094dd372",
+ "name": "ZACK DE LA ROCHA",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "zack",
+   "de",
+   "la",
+   "rocha"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aa659468-db56-41c9-b6fe-61f4bb2ef1a6",
+      "name": "Zack de la Rocha"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "we want it all",
+    "acts": 1,
+    "holder": "mbid:0a41f86c-ced1-44e0-95a2-5c8b2368ab1d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aa659468-db56-41c9-b6fe-61f4bb2ef1a6",
+        "name": "Zack de la Rocha"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

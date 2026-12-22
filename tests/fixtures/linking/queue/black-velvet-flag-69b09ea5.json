@@ -1,0 +1,64 @@
+{
+ "id": "69b09ea5-2f74-4a43-8d6f-2814d055c172",
+ "name": "BLACK VELVET FLAG",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "velvet",
+   "flag"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5f5af47-bab8-4a3e-98f8-35c2ae3b5824",
+      "name": "Black Velvet Flag"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "institutionalized",
+    "acts": 1,
+    "holder": "mbid:e9e2a634-984f-4c10-bf7b-7970179e1ef1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5f5af47-bab8-4a3e-98f8-35c2ae3b5824",
+        "name": "Black Velvet Flag"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

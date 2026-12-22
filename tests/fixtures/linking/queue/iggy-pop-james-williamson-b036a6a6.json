@@ -1,0 +1,74 @@
+{
+ "id": "b036a6a6-2225-4003-8f9b-9f29d0494ec9",
+ "name": "IGGY POP & JAMES WILLIAMSON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "iggy",
+   "pop",
+   "james",
+   "williamson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f37b3f31-b1f8-4b88-8cb5-b34f709b17d7",
+      "name": "Iggy Pop"
+     },
+     {
+      "key": "mbid:ce433190-9ca1-467c-b5fd-c57ae7f4768c",
+      "name": "James Williamson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "kill city",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f37b3f31-b1f8-4b88-8cb5-b34f709b17d7",
+        "name": "Iggy Pop"
+       },
+       {
+        "key": "mbid:ce433190-9ca1-467c-b5fd-c57ae7f4768c",
+        "name": "James Williamson"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

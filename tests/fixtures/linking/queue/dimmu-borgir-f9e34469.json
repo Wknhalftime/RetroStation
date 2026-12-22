@@ -1,0 +1,104 @@
+{
+ "id": "f9e34469-7110-43ac-b073-80cc97a657a9",
+ "name": "DIMMU BORGIR",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dimmu",
+   "borgir"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:17167af8-c1da-45cc-bba2-9d23f068b7a3",
+      "name": "Dimmu Borgir"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "progenies of the great apoc",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17167af8-c1da-45cc-bba2-9d23f068b7a3",
+        "name": "Dimmu Borgir"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:17167af8-c1da-45cc-bba2-9d23f068b7a3",
+        "name": "Dimmu Borgir"
+       },
+       {
+        "key": "mbid:77138803-0cef-4a03-ac17-b43064310bda",
+        "name": "Český národní symfonický orchestr"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:17167af8-c1da-45cc-bba2-9d23f068b7a3",
+        "name": "Dimmu Borgir"
+       },
+       {
+        "key": "mbid:cb82063e-4060-4a0c-8368-b96ab0a45b50",
+        "name": "Kringkastingsorkestret"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "ascent",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17167af8-c1da-45cc-bba2-9d23f068b7a3",
+        "name": "Dimmu Borgir"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

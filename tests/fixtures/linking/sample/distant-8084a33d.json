@@ -1,0 +1,78 @@
+{
+ "id": "8084a33d-391f-4650-9b20-552911f67445",
+ "name": "DISTANT",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:525bc102-00fa-4e0f-9d14-d994d5bf63e9": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "distant"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:525bc102-00fa-4e0f-9d14-d994d5bf63e9",
+      "name": "Distant"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the shallow gaze",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:525bc102-00fa-4e0f-9d14-d994d5bf63e9",
+        "name": "Distant"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "fleshweaver",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:525bc102-00fa-4e0f-9d14-d994d5bf63e9",
+        "name": "Distant"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "f14795e8-4be9-42d8-8f27-30bfc8151529",
+ "name": "ARAB STRAP",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "arab",
+   "strap"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6caf09f5-2f01-4f76-bcc7-6207930c56c6",
+      "name": "Arab Strap"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dream sequence",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6caf09f5-2f01-4f76-bcc7-6207930c56c6",
+        "name": "Arab Strap"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "there is no ending",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6caf09f5-2f01-4f76-bcc7-6207930c56c6",
+        "name": "Arab Strap"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

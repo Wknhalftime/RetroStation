@@ -1,0 +1,34 @@
+{
+ "id": "f225bfcf-6937-4812-abb7-facbcea1d72d",
+ "name": "Tenacious D/Dave Grohl",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tenacious",
+   "d",
+   "dave",
+   "grohl"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "beelzeboss the final showdown",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

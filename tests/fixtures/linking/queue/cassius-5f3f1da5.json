@@ -1,0 +1,73 @@
+{
+ "id": "5f3f1da5-e3f9-4c3f-900a-fa6525e984e1",
+ "name": "CASSIUS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cassius"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:256160e8-37fd-4f8c-a3ef-530ebbaa4b3d",
+      "name": "Cassius"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thrilla f ghostface killah",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:256160e8-37fd-4f8c-a3ef-530ebbaa4b3d",
+        "name": "Cassius"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:256160e8-37fd-4f8c-a3ef-530ebbaa4b3d",
+        "name": "Cassius"
+       },
+       {
+        "key": "mbid:3b39abeb-0064-4eed-9ddd-ee47a45c54cb",
+        "name": "Ghostface Killah"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

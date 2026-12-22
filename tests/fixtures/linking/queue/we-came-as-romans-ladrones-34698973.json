@@ -1,0 +1,35 @@
+{
+ "id": "34698973-52eb-4227-8d67-227beae3e80d",
+ "name": "We Came As Romans/Ladrones",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "we",
+   "came",
+   "as",
+   "romans",
+   "ladrones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "culture wound o",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

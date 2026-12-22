@@ -1,0 +1,60 @@
+{
+ "id": "f1d7a121-ec1a-446d-b442-c2e1e137584e",
+ "name": "XFACTOR1",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "xfactor1"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ec0e143e-9004-4f7b-8e63-0ef921fd8b12",
+      "name": "Xfactor1"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the stroke",
+    "acts": 1,
+    "holder": "mbid:3792dcb3-036e-45d6-8ee2-ff8d12c6c6c9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec0e143e-9004-4f7b-8e63-0ef921fd8b12",
+        "name": "Xfactor1"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

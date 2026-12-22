@@ -1,0 +1,78 @@
+{
+ "id": "ff94b460-48e0-4835-a971-c88212dbe258",
+ "name": "BONNIE POINTER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bonnie",
+   "pointer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6b722954-beae-4f0d-8c98-47b37fa9cec5",
+      "name": "Bonnie Pointer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i cant help myself sugar",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6b722954-beae-4f0d-8c98-47b37fa9cec5",
+        "name": "Bonnie Pointer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "heaven must have sent you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6b722954-beae-4f0d-8c98-47b37fa9cec5",
+        "name": "Bonnie Pointer"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "414b5c19-768d-4c10-81b0-6f4e101c1468",
+ "name": "SONYA KITCHELL",
+ "plays": 60,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sonya",
+   "kitchell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6977357-a88b-45e6-a1f2-ab9b6cf6954f",
+      "name": "Sonya Kitchell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cold day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6977357-a88b-45e6-a1f2-ab9b6cf6954f",
+        "name": "Sonya Kitchell"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "think of you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6977357-a88b-45e6-a1f2-ab9b6cf6954f",
+        "name": "Sonya Kitchell"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

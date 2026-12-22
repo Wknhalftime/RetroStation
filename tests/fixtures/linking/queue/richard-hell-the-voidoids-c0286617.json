@@ -1,0 +1,99 @@
+{
+ "id": "c0286617-ec69-48d1-8dd1-eaaf9b9a3ff5",
+ "name": "RICHARD HELL  & THE VOIDOIDS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "richard",
+   "hell",
+   "voidoids"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:42995787-59e7-46fa-9d4f-d9bb68d27521",
+      "name": "Richard Hell & the Voidoids"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blank generation",
+    "acts": 1,
+    "holder": "mbid:22a1f4d7-81ff-4216-ac06-3387da6bc118",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:42995787-59e7-46fa-9d4f-d9bb68d27521",
+        "name": "Richard Hell & the Voidoids"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5c04c739-afeb-43de-a7cb-0991f625e1f6",
+        "name": "Richard Hell"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ddf271e5-3505-4e08-8d08-d488b22550f7",
+        "name": "The Heartbreakers"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3b14b1a7-2235-4fcf-a718-383beb79e856",
+        "name": "Johnny Thunders"
+       },
+       {
+        "key": "mbid:5c04c739-afeb-43de-a7cb-0991f625e1f6",
+        "name": "Richard Hell"
+       },
+       {
+        "key": "mbid:ddf271e5-3505-4e08-8d08-d488b22550f7",
+        "name": "The Heartbreakers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

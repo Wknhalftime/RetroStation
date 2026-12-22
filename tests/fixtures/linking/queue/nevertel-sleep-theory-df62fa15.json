@@ -1,0 +1,47 @@
+{
+ "id": "df62fa15-e38c-4402-99f6-c25627b164ba",
+ "name": "NEVERTEL & SLEEP THEORY",
+ "plays": 986,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nevertel",
+   "sleep",
+   "theory"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "artist:69998605-9c60-4e66-86a3-74ed9dc8e504",
+      "name": "Nevertel & Sleep Theory"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "7bcf9f5c-29e0-4453-9d6b-5fcd120a64a3",
+ "name": "MCFADDEN & WHITEHEAD",
+ "plays": 78,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mcfadden",
+   "whitehead"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:78245bc7-ee69-4fca-b17f-81b2975f4fc6",
+      "name": "McFadden & Whitehead"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "aint no stoppin us now",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78245bc7-ee69-4fca-b17f-81b2975f4fc6",
+        "name": "McFadden & Whitehead"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

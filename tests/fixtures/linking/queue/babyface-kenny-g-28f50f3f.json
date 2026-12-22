@@ -1,0 +1,116 @@
+{
+ "id": "28f50f3f-01a1-4e5a-a0df-980b3a71fef5",
+ "name": "BABYFACE/KENNY G",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "babyface",
+   "kenny",
+   "g"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7fa62c0b-2c74-491e-a2a1-17c3b043f326",
+      "name": "Babyface"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "every time i close my eyes",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:7fa62c0b-2c74-491e-a2a1-17c3b043f326",
+      "name": "Babyface"
+     },
+     {
+      "key": "mbid:4cd556a5-db82-43f6-8d55-99598b42da8f",
+      "name": "Kenny G"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "every time i close my eyes",
+    "acts": 1,
+    "holder": "mbid:7fa62c0b-2c74-491e-a2a1-17c3b043f326",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7fa62c0b-2c74-491e-a2a1-17c3b043f326",
+        "name": "Babyface"
+       },
+       {
+        "key": "mbid:4cd556a5-db82-43f6-8d55-99598b42da8f",
+        "name": "Kenny G"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7fa62c0b-2c74-491e-a2a1-17c3b043f326",
+        "name": "Babyface"
+       },
+       {
+        "key": "mbid:e6e4b25d-37d7-4fc1-9022-2b83a298fad8",
+        "name": "Sheila E."
+       },
+       {
+        "key": "mbid:494e8d09-f85b-4543-892f-a5096aed1cd4",
+        "name": "Mariah Carey"
+       },
+       {
+        "key": "mbid:4cd556a5-db82-43f6-8d55-99598b42da8f",
+        "name": "Kenny G"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

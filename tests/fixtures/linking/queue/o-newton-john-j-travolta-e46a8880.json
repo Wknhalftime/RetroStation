@@ -1,0 +1,58 @@
+{
+ "id": "e46a8880-cef9-45b3-b782-36a8c7175566",
+ "name": "O. NEWTON-JOHN/J. TRAVOLTA",
+ "plays": 4099,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "o",
+   "newton-john",
+   "j",
+   "travolta"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:94f4c61e-5cf3-4cba-ab3e-9bd5be99f6ab",
+      "name": "John Travolta"
+     },
+     {
+      "key": "mbid:10ccb5d8-f9d5-4954-9441-3419b522a214",
+      "name": "Olivia Newton‐John"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "youre the one that i want",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

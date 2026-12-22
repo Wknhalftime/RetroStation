@@ -1,0 +1,60 @@
+{
+ "id": "cbfb9cdd-1a56-401a-be1f-8850d1c6bfe6",
+ "name": "BECOMING",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "becoming"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4265a57c-ddbf-49f6-99c8-0e96e09a2520",
+      "name": "The Becoming"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i cry",
+    "acts": 1,
+    "holder": "mbid:2f294672-7c5b-481b-be4a-065976a503e8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4265a57c-ddbf-49f6-99c8-0e96e09a2520",
+        "name": "The Becoming"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

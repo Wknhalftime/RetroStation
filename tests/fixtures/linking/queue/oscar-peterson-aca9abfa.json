@@ -1,0 +1,84 @@
+{
+ "id": "aca9abfa-7d6a-4794-a4cc-5c746d0ec953",
+ "name": "OSCAR PETERSON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "oscar",
+   "peterson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ed801bdd-f057-41c0-94fb-76cb5676cd59",
+      "name": "Oscar Peterson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blues for smedley",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ed801bdd-f057-41c0-94fb-76cb5676cd59",
+        "name": "Oscar Peterson"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b083ec9b-27e0-4fda-801d-cb40861a0578",
+        "name": "The Oscar Peterson Trio"
+       },
+       {
+        "key": "mbid:2a760856-7bf1-4f65-a2d0-225e77085fcc",
+        "name": "Clark Terry"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b083ec9b-27e0-4fda-801d-cb40861a0578",
+        "name": "The Oscar Peterson Trio"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "cd088e03-5da9-4981-99ce-7351f7f7505c",
+ "name": "SUGARCUBES",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sugarcubes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:95303251-46d5-4239-89c8-eaf0b0947a11",
+      "name": "The Sugarcubes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hit",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:95303251-46d5-4239-89c8-eaf0b0947a11",
+        "name": "The Sugarcubes"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   },
+   {
+    "title": "motorcrash",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:95303251-46d5-4239-89c8-eaf0b0947a11",
+        "name": "The Sugarcubes"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

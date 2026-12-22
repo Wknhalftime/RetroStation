@@ -1,0 +1,76 @@
+{
+ "id": "c85c3668-4e0d-41c2-9842-0750baede1f9",
+ "name": "Wrath",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wrath"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bcc17168-f8d2-4354-8a65-0d41991a1f3f",
+      "name": "Wrath"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "insane society",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bcc17168-f8d2-4354-8a65-0d41991a1f3f",
+        "name": "Wrath"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "rip ripped into pieces",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bcc17168-f8d2-4354-8a65-0d41991a1f3f",
+        "name": "Wrath"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

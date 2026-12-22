@@ -1,0 +1,78 @@
+{
+ "id": "f9cd5f2b-afbc-439e-b6a7-c37cfbb2125e",
+ "name": "BIRD YORK",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bird",
+   "york"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a686e009-3cee-4718-83e5-b1dcf36c970f",
+      "name": "Bird York"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in the deep",
+    "acts": 1,
+    "holder": "mbid:60a23fda-a440-4ab9-a344-7dfdd2ed341a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a686e009-3cee-4718-83e5-b1dcf36c970f",
+        "name": "Bird York"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "wicked little high",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a686e009-3cee-4718-83e5-b1dcf36c970f",
+        "name": "Bird York"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

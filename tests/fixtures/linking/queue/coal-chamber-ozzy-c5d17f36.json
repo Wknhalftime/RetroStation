@@ -1,0 +1,98 @@
+{
+ "id": "c5d17f36-51b7-4818-a76c-c8bff28452ea",
+ "name": "COAL CHAMBER/OZZY",
+ "plays": 130,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "coal",
+   "chamber",
+   "ozzy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f3430779-bbec-437b-944d-1fbf45d2e786",
+      "name": "Coal Chamber"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "shock the monkey",
+      "acts": 2
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:f3430779-bbec-437b-944d-1fbf45d2e786",
+      "name": "Coal Chamber"
+     },
+     {
+      "key": "mbid:8aa5b65a-5b3c-4029-92bf-47a544356934",
+      "name": "Ozzy Osbourne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "osbourne"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shock the monkey",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f3430779-bbec-437b-944d-1fbf45d2e786",
+        "name": "Coal Chamber"
+       },
+       {
+        "key": "mbid:8aa5b65a-5b3c-4029-92bf-47a544356934",
+        "name": "Ozzy Osbourne"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

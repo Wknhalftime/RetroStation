@@ -1,0 +1,91 @@
+{
+ "id": "20e06096-fb5f-4991-ab3b-2b29738f4e14",
+ "name": "RICHARD SHINDELL",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "richard",
+   "shindell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e690e807-2d40-4c96-8dc5-f9baaf1cccfc",
+      "name": "Richard Shindell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "are you happy now",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e690e807-2d40-4c96-8dc5-f9baaf1cccfc",
+        "name": "Richard Shindell"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:df07bf82-a310-4cf7-8e3a-8fd36a2287ef",
+        "name": "Laurie MacAllister"
+       },
+       {
+        "key": "mbid:e690e807-2d40-4c96-8dc5-f9baaf1cccfc",
+        "name": "Richard Shindell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "confession",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e690e807-2d40-4c96-8dc5-f9baaf1cccfc",
+        "name": "Richard Shindell"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

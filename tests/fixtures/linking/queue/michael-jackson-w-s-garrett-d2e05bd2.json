@@ -1,0 +1,70 @@
+{
+ "id": "d2e05bd2-3baa-4d7e-a31e-357e449b6f49",
+ "name": "MICHAEL JACKSON W/S. GARRETT",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "jackson",
+   "w",
+   "s",
+   "garrett"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f27ec8db-af05-4f36-916e-3d57f91ecf5e",
+      "name": "Michael Jackson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "i just cant stop loving you",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i just cant stop loving you",
+    "acts": 1,
+    "holder": "mbid:f27ec8db-af05-4f36-916e-3d57f91ecf5e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f27ec8db-af05-4f36-916e-3d57f91ecf5e",
+        "name": "Michael Jackson"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

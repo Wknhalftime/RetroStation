@@ -1,0 +1,64 @@
+{
+ "id": "8cd9bcc7-24ad-4918-a021-6b112070f5d8",
+ "name": "GREGG ALLMAN BAND",
+ "plays": 91,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gregg",
+   "allman",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d418e0cc-64f0-477f-acda-407abd2f6c59",
+      "name": "The Gregg Allman Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im no angel",
+    "acts": 1,
+    "holder": "mbid:d1353a0c-26fb-4318-a116-defde9c7c9ad",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d418e0cc-64f0-477f-acda-407abd2f6c59",
+        "name": "The Gregg Allman Band"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

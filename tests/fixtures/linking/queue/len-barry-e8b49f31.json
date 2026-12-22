@@ -1,0 +1,25 @@
+{
+ "id": "e8b49f31-5be7-4b8d-b1cd-d50f10340dec",
+ "name": "LEN BARRY",
+ "plays": 643,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "len",
+   "barry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

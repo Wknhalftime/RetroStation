@@ -1,0 +1,78 @@
+{
+ "id": "62d29393-0b73-4ddb-adc6-9d3ad8ed3e78",
+ "name": "ROGERS SISTERS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rogers",
+   "sisters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d8a137b2-7958-4d64-9192-95fe4af8a8e4",
+      "name": "The Rogers Sisters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "why wont you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d8a137b2-7958-4d64-9192-95fe4af8a8e4",
+        "name": "The Rogers Sisters"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "you undecided",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d8a137b2-7958-4d64-9192-95fe4af8a8e4",
+        "name": "The Rogers Sisters"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

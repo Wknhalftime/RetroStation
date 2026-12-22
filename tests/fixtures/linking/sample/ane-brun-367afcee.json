@@ -1,0 +1,80 @@
+{
+ "id": "367afcee-7f7e-4598-b977-c42d6a5b3280",
+ "name": "ANE BRUN",
+ "plays": 7,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:d735497b-25f9-4503-8fb5-f50150730c18": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ane",
+   "brun"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d735497b-25f9-4503-8fb5-f50150730c18",
+      "name": "Ane Brun"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "balloon ranger",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d735497b-25f9-4503-8fb5-f50150730c18",
+        "name": "Ane Brun"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "laid in earth",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d735497b-25f9-4503-8fb5-f50150730c18",
+        "name": "Ane Brun"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

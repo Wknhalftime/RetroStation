@@ -1,0 +1,78 @@
+{
+ "id": "4ecee894-aa04-4d35-a72e-b8963f6624a1",
+ "name": "LAURA CANTRELL",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "laura",
+   "cantrell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:01aab0a6-4225-490c-9001-ced92055f79d",
+      "name": "Laura Cantrell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "14th street",
+    "acts": 1,
+    "holder": "mbid:78e46ae5-9bfd-433b-be3f-19e993d67ecc",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01aab0a6-4225-490c-9001-ced92055f79d",
+        "name": "Laura Cantrell"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "what you said",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01aab0a6-4225-490c-9001-ced92055f79d",
+        "name": "Laura Cantrell"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

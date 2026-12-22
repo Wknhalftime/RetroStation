@@ -1,0 +1,72 @@
+{
+ "id": "ca0c3f07-1032-4e00-9004-b911d5aa47ce",
+ "name": "NICOLE WRAY",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nicole",
+   "wray"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "if i was your girlfriend",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ae278e0f-abc8-4c2b-ac72-0a4175e7f36b",
+        "name": "Lady Wray"
+       },
+       {
+        "key": "mbid:412e1375-4ff4-4026-9be1-d9307a7dfa0e",
+        "name": "Peedi Crakk"
+       },
+       {
+        "key": "mbid:812d3015-2f4c-4fa7-bd7d-30ec4beb2c82",
+        "name": "N.O.R.E."
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ae278e0f-abc8-4c2b-ac72-0a4175e7f36b",
+        "name": "Lady Wray"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ae278e0f-abc8-4c2b-ac72-0a4175e7f36b",
+        "name": "Lady Wray"
+       },
+       {
+        "key": "mbid:412e1375-4ff4-4026-9be1-d9307a7dfa0e",
+        "name": "Peedi Crakk"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

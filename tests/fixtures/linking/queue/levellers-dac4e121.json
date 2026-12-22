@@ -1,0 +1,66 @@
+{
+ "id": "dac4e121-6a4e-4ca3-8b95-5f3cce480888",
+ "name": "LEVELLERS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "levellers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7c8c72f5-01ed-4a55-89d1-ced1a6b3fb0d",
+      "name": "Levellers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one way",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7c8c72f5-01ed-4a55-89d1-ced1a6b3fb0d",
+        "name": "Levellers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "revolution happy birthday",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

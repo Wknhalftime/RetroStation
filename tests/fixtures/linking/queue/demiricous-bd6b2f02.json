@@ -1,0 +1,76 @@
+{
+ "id": "bd6b2f02-1487-4024-a0e7-b3e12784b1af",
+ "name": "DEMIRICOUS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "demiricous"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f9974a34-a5ed-4e1c-8059-8225e113a43a",
+      "name": "Demiricous"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "never enough road",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f9974a34-a5ed-4e1c-8059-8225e113a43a",
+        "name": "Demiricous"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "to serve is to destroy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f9974a34-a5ed-4e1c-8059-8225e113a43a",
+        "name": "Demiricous"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

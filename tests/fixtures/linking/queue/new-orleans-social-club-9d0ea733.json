@@ -1,0 +1,34 @@
+{
+ "id": "9d0ea733-ab46-48a0-9240-c2d1f4d62cec",
+ "name": "NEW ORLEANS SOCIAL CLUB",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "new",
+   "orleans",
+   "social",
+   "club"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "make a better world",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

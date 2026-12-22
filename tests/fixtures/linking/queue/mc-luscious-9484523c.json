@@ -1,0 +1,62 @@
+{
+ "id": "9484523c-5efd-454b-9a13-a625253b62df",
+ "name": "MC LUSCIOUS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mc",
+   "luscious"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:04815574-4d62-464c-92a6-ade9a1fa285e",
+      "name": "MC Luscious"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "boom i got your boyfriend",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:04815574-4d62-464c-92a6-ade9a1fa285e",
+        "name": "MC Luscious"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

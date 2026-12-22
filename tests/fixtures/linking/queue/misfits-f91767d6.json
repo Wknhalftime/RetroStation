@@ -1,0 +1,76 @@
+{
+ "id": "f91767d6-ad7d-4139-83c4-ab6243cbd897",
+ "name": "MISFITS",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "misfits"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:936addc3-91aa-49de-8ec0-0dc186de151f",
+      "name": "Misfits"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "monster mash",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:936addc3-91aa-49de-8ec0-0dc186de151f",
+        "name": "Misfits"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "skulls",
+    "acts": 1,
+    "holder": "mbid:eaed2193-e026-493b-ac57-113360407b06",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:936addc3-91aa-49de-8ec0-0dc186de151f",
+        "name": "Misfits"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

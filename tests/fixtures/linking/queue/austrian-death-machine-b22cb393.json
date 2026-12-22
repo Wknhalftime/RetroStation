@@ -1,0 +1,80 @@
+{
+ "id": "b22cb393-7d03-4b72-9241-e1c9d2438976",
+ "name": "AUSTRIAN DEATH MACHINE",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "austrian",
+   "death",
+   "machine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6778f7b9-5da5-43dc-a890-72d169042723",
+      "name": "Austrian Death Machine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get to the choppa",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6778f7b9-5da5-43dc-a890-72d169042723",
+        "name": "Austrian Death Machine"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "i need your clothes your",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6778f7b9-5da5-43dc-a890-72d169042723",
+        "name": "Austrian Death Machine"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

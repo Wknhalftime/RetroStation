@@ -1,0 +1,87 @@
+{
+ "id": "f759ab62-52b2-4629-afce-3fd641e11c2e",
+ "name": "RAY STEVENS",
+ "plays": 246,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ray",
+   "stevens"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:140220f3-95fe-417a-8b66-4102d2deacb9",
+      "name": "Ray Stevens"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the streak",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:140220f3-95fe-417a-8b66-4102d2deacb9",
+        "name": "Ray Stevens"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "everything is beautiful",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:140220f3-95fe-417a-8b66-4102d2deacb9",
+        "name": "Ray Stevens"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c40ead26-4b85-4208-8b50-270cf8543d6c",
+        "name": "Ray Stevens"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

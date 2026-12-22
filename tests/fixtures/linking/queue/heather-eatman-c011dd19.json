@@ -1,0 +1,62 @@
+{
+ "id": "c011dd19-fa09-409c-b2fd-26374115560e",
+ "name": "HEATHER EATMAN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "heather",
+   "eatman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9cf10292-6b4f-4263-ae8a-21a67e7c113c",
+      "name": "Heather Eatman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "spoonful",
+    "acts": 1,
+    "holder": "mbid:828d31c5-d15a-4109-9619-ba350309834b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9cf10292-6b4f-4263-ae8a-21a67e7c113c",
+        "name": "Heather Eatman"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "id": "877fa3ee-0d92-4fe9-ba80-35c3b66b57d6",
+ "name": "TRACY CHAPMAN/ERIC CLAPTON",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tracy",
+   "chapman",
+   "eric",
+   "clapton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1129817c-488a-4096-80c1-77fc1b107c93",
+      "name": "Tracy Chapman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "give me one reason",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:1129817c-488a-4096-80c1-77fc1b107c93",
+      "name": "Tracy Chapman"
+     },
+     {
+      "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+      "name": "Eric Clapton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "give me one reason",
+    "acts": 1,
+    "holder": "mbid:1129817c-488a-4096-80c1-77fc1b107c93",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1129817c-488a-4096-80c1-77fc1b107c93",
+        "name": "Tracy Chapman"
+       },
+       {
+        "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+        "name": "Eric Clapton"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

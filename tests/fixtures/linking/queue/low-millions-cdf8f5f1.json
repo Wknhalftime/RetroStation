@@ -1,0 +1,62 @@
+{
+ "id": "cdf8f5f1-1dcc-474f-9a25-5aa95e435bf2",
+ "name": "LOW MILLIONS",
+ "plays": 97,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "low",
+   "millions"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:abcc1941-e8d2-406a-b4bb-6c208f36d2cf",
+      "name": "Low Millions"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "eleanor",
+    "acts": 1,
+    "holder": "mbid:4efa55ba-93cf-497f-baf3-2ca9da7e193e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:abcc1941-e8d2-406a-b4bb-6c208f36d2cf",
+        "name": "Low Millions"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

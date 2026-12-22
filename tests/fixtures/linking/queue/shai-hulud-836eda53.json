@@ -1,0 +1,78 @@
+{
+ "id": "836eda53-c03c-481c-ab84-f0b97b23fd35",
+ "name": "Shai Hulud",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shai",
+   "hulud"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2aaa7913-72ae-469b-9fdb-4c79cd70ed2e",
+      "name": "Shai Hulud"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "misanthropy pure",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2aaa7913-72ae-469b-9fdb-4c79cd70ed2e",
+        "name": "Shai Hulud"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "a profound hatred of man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2aaa7913-72ae-469b-9fdb-4c79cd70ed2e",
+        "name": "Shai Hulud"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

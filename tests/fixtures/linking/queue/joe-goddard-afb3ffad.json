@@ -1,0 +1,62 @@
+{
+ "id": "afb3ffad-c3fb-40f4-9c2b-6e7513ad359a",
+ "name": "JOE GODDARD",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "goddard"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cfe625e1-a5ce-4c48-a4a4-d781c44fb64f",
+      "name": "Joe Goddard"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "music is the answer",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cfe625e1-a5ce-4c48-a4a4-d781c44fb64f",
+        "name": "Joe Goddard"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

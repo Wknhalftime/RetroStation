@@ -1,0 +1,76 @@
+{
+ "id": "bf5ac370-a916-41cf-a042-30410162a806",
+ "name": "EYEHATEGOD",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eyehategod"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:742e54f5-debd-4fc1-a7c1-00edf9b673a5",
+      "name": "Eyehategod"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "serving time in the middle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:742e54f5-debd-4fc1-a7c1-00edf9b673a5",
+        "name": "Eyehategod"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "dixie whiskey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:742e54f5-debd-4fc1-a7c1-00edf9b673a5",
+        "name": "Eyehategod"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "4cf6b116-4ebe-46dc-97ad-2cba0f1fffd0",
+ "name": "BUCKINGHAMS",
+ "plays": 1280,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "buckinghams"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3793e809-5868-48f6-b372-9b2957a6612d",
+      "name": "The Buckinghams"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "kind of a drag",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3793e809-5868-48f6-b372-9b2957a6612d",
+        "name": "The Buckinghams"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "dont you care",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3793e809-5868-48f6-b372-9b2957a6612d",
+        "name": "The Buckinghams"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

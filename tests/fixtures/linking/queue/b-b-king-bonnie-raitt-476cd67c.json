@@ -1,0 +1,74 @@
+{
+ "id": "476cd67c-8500-4f7c-92d2-7251ee602f66",
+ "name": "B.B. KING & BONNIE RAITT",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bb",
+   "king",
+   "bonnie",
+   "raitt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+      "name": "B.B. King"
+     },
+     {
+      "key": "mbid:0f0da09c-3940-4cb5-879f-4cea28907810",
+      "name": "Bonnie Raitt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "right place wrong time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+        "name": "B.B. King"
+       },
+       {
+        "key": "mbid:0f0da09c-3940-4cb5-879f-4cea28907810",
+        "name": "Bonnie Raitt"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

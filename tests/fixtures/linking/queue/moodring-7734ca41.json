@@ -1,0 +1,81 @@
+{
+ "id": "7734ca41-46b7-46c8-b723-10ed889a75d9",
+ "name": "MOODRING",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "moodring"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2f834210-75a3-475c-9177-3c568cef133b",
+      "name": "PSYCHO-FRAME"
+     },
+     {
+      "key": "mbid:b0e216a9-b8ab-4882-9c07-c54d8f684cf0",
+      "name": "Moodring"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "psycho-frame"
+     ],
+     "bystanders": [
+      "mbid:2f834210-75a3-475c-9177-3c568cef133b"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "black wave",
+    "acts": 1,
+    "holder": "mbid:d1fc999f-6184-41a6-bcb1-7c59bf74a6e1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f834210-75a3-475c-9177-3c568cef133b",
+        "name": "PSYCHO-FRAME"
+       },
+       {
+        "key": "mbid:b0e216a9-b8ab-4882-9c07-c54d8f684cf0",
+        "name": "Moodring"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b0e216a9-b8ab-4882-9c07-c54d8f684cf0",
+        "name": "Moodring"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

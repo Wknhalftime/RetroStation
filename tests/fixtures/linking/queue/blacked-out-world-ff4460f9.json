@@ -1,0 +1,26 @@
+{
+ "id": "ff4460f9-b1f4-495d-afc4-640830de0acf",
+ "name": "BLACKED OUT WORLD",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blacked",
+   "out",
+   "world"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

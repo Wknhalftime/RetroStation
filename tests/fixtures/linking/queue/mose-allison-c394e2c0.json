@@ -1,0 +1,87 @@
+{
+ "id": "c394e2c0-12ff-4bda-a131-ae0f2340edd4",
+ "name": "MOSE ALLISON",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mose",
+   "allison"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:18b76828-4b12-44c1-b8d9-ae82b22557a0",
+      "name": "Mose Allison"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "your mind is on vacation",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:18b76828-4b12-44c1-b8d9-ae82b22557a0",
+        "name": "Mose Allison"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   },
+   {
+    "title": "everybodys cryin mercy",
+    "acts": 1,
+    "holder": "mbid:0f0da09c-3940-4cb5-879f-4cea28907810",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:18b76828-4b12-44c1-b8d9-ae82b22557a0",
+        "name": "Mose Allison"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1f57fe07-01ac-46eb-9ccd-7a17e9955980",
+        "name": "Tom Waits & Mose Allison"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

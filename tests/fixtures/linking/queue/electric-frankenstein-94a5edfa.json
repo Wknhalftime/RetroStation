@@ -1,0 +1,68 @@
+{
+ "id": "94a5edfa-4058-434e-b69f-bbee78dbc68d",
+ "name": "ELECTRIC FRANKENSTEIN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "electric",
+   "frankenstein"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f160ef28-881d-41fb-a3df-7b0df24267a0",
+      "name": "Electric Frankenstein"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "new york nights",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "the mess",
+    "acts": 1,
+    "holder": "mbid:d922d727-240a-4432-9a88-05a7cf9bc403",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f160ef28-881d-41fb-a3df-7b0df24267a0",
+        "name": "Electric Frankenstein"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

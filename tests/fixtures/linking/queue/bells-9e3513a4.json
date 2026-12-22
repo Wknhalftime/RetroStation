@@ -1,0 +1,82 @@
+{
+ "id": "9e3513a4-56e8-4c4c-a27b-ef03e349f384",
+ "name": "BELLS",
+ "plays": 35,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bells"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a2b23697-d0af-4f40-9f4b-1f6771a47e5f",
+      "name": "The Bells"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "stay awhile",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a2b23697-d0af-4f40-9f4b-1f6771a47e5f",
+        "name": "The Bells"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e7b33656-a017-457f-8792-601dd9d0476c",
+        "name": "Bells"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9199085c-8950-4613-b547-c106d26886eb",
+        "name": "Anaphylaxis"
+       },
+       {
+        "key": "mbid:a2b23697-d0af-4f40-9f4b-1f6771a47e5f",
+        "name": "The Bells"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

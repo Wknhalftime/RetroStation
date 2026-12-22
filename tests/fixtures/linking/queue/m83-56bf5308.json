@@ -1,0 +1,89 @@
+{
+ "id": "56bf5308-ef98-404c-ba4b-42825b8b89ee",
+ "name": "M83",
+ "plays": 56,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "m83"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6d7b7cd4-254b-4c25-83f6-dd20f98ceacd",
+      "name": "M83"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "midnight city",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6d7b7cd4-254b-4c25-83f6-dd20f98ceacd",
+        "name": "M83"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "run into flowers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6d7b7cd4-254b-4c25-83f6-dd20f98ceacd",
+        "name": "M83"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6d7b7cd4-254b-4c25-83f6-dd20f98ceacd",
+        "name": "M83"
+       },
+       {
+        "key": "mbid:f2a89b83-bd34-408d-9d33-3267c909074e",
+        "name": "Benoît de Villeneuve"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "a392695c-9e1c-45f4-8724-84a240af1077",
+ "name": "HAMILTON, JOE & REYN",
+ "plays": 2231,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hamilton",
+   "joe",
+   "reyn"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "dont pull your love",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "fallin in love",
+    "acts": 1,
+    "holder": "mbid:b79a3909-7611-4b89-ab5a-5609c4aaacae",
+    "hits": []
+   }
+  ]
+ }
+}

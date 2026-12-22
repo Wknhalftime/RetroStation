@@ -1,0 +1,78 @@
+{
+ "id": "24411a27-da78-4d7c-8ddc-80c60b0a3b76",
+ "name": "ELIANE ELIAS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eliane",
+   "elias"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9974cbc1-6a00-4a97-8a36-e4a25bfe0293",
+      "name": "Eliane Elias"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tropicalia",
+    "acts": 1,
+    "holder": "mbid:309c62ba-7a22-4277-9f67-4a162526d18a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9974cbc1-6a00-4a97-8a36-e4a25bfe0293",
+        "name": "Eliane Elias"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "kissed by nature",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9974cbc1-6a00-4a97-8a36-e4a25bfe0293",
+        "name": "Eliane Elias"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

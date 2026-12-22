@@ -1,0 +1,78 @@
+{
+ "id": "015efd7e-f1be-48ee-91c6-5b5e48c8b62b",
+ "name": "Iced Earth",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "iced",
+   "earth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8a0e10a9-80c7-40e0-bf5b-89f1d57f9537",
+      "name": "Iced Earth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "behold the wicked child",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a0e10a9-80c7-40e0-bf5b-89f1d57f9537",
+        "name": "Iced Earth"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "dracula",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a0e10a9-80c7-40e0-bf5b-89f1d57f9537",
+        "name": "Iced Earth"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

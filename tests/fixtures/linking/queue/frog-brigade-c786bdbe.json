@@ -1,0 +1,65 @@
+{
+ "id": "c786bdbe-6898-4463-b114-a9e106011a6d",
+ "name": "FROG BRIGADE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frog",
+   "brigade"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e61eedbd-3c87-4d26-a35f-e24e36a0302f",
+      "name": "The Les Claypool Frog Brigade"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "les",
+      "claypool"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "riddles are abound tonight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e61eedbd-3c87-4d26-a35f-e24e36a0302f",
+        "name": "The Les Claypool Frog Brigade"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "c9bca23b-f3a5-4713-9ae4-8eeb404dbf93",
+ "name": "J HOMME / PJ HARVEY",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "j",
+   "homme",
+   "pj",
+   "harvey"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "crawl home",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

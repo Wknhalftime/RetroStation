@@ -1,0 +1,76 @@
+{
+ "id": "b63711f4-776b-46c1-abe8-e18a4f5a479a",
+ "name": "EVERGREY",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "evergrey"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:40842674-a794-4580-a0f5-e43d5b600729",
+      "name": "Evergrey"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "architects of the new weave",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:40842674-a794-4580-a0f5-e43d5b600729",
+        "name": "Evergrey"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "blinded",
+    "acts": 1,
+    "holder": "mbid:d3112057-2475-4eb7-8853-503204761d15",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:40842674-a794-4580-a0f5-e43d5b600729",
+        "name": "Evergrey"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

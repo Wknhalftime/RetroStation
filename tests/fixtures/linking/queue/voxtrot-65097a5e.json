@@ -1,0 +1,149 @@
+{
+ "id": "65097a5e-60fa-4c4e-b6f2-65fc6c6fd808",
+ "name": "VOXTROT",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "voxtrot"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c163f6f1-84c0-48fa-81c5-8129739b6c3c",
+      "name": "Voxtrot"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "your biggest fan",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c163f6f1-84c0-48fa-81c5-8129739b6c3c",
+        "name": "Voxtrot"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c6488dd8-0d4e-4035-bbbb-11719d2f41cd",
+        "name": "Jason Collett"
+       },
+       {
+        "key": "mbid:d13f0f47-36f9-4661-87fe-2de56f45c649",
+        "name": "Tegan and Sara"
+       },
+       {
+        "key": "mbid:1d25e697-096d-43b1-94bd-74e0619c5567",
+        "name": "Tullycraft"
+       },
+       {
+        "key": "mbid:3b795eb4-8971-494d-94f0-963c22eb15d5",
+        "name": "Pelle Carlberg"
+       },
+       {
+        "key": "mbid:a1c29c2f-778f-4b02-9ac7-80f0c37cdea9",
+        "name": "Sondre Lerche"
+       },
+       {
+        "key": "mbid:d05f4ae2-b911-4d19-a428-5ea38ac342a5",
+        "name": "Ms. Led"
+       },
+       {
+        "key": "mbid:e7ad821c-7168-4f98-8998-84e8a12de9e2",
+        "name": "Au Revoir Simone"
+       },
+       {
+        "key": "mbid:9fedfa48-0c08-49b6-a9b4-915dd65980d4",
+        "name": "Patience Please"
+       },
+       {
+        "key": "mbid:570eaca8-210d-4758-8218-2d39fdced5f0",
+        "name": "Fred Astereo"
+       },
+       {
+        "key": "mbid:e0fc22ed-6fff-4161-8ff7-a568cdbe7850",
+        "name": "The Exploding Hearts"
+       },
+       {
+        "key": "mbid:c2f28620-9372-4af4-b961-cc4b9e44d60d",
+        "name": "The Frames"
+       },
+       {
+        "key": "mbid:881ca31a-d5f3-4406-a683-feec2e51fc47",
+        "name": "Johnette Napolitano"
+       },
+       {
+        "key": "mbid:4e60eb88-2ccc-45a6-bfad-41ebea039366",
+        "name": "Ultrababyfat"
+       },
+       {
+        "key": "mbid:034147e1-0acd-4a3a-9fcf-aa310cb41707",
+        "name": "The Ladybug Transistor"
+       },
+       {
+        "key": "mbid:6b66dd3a-d88b-4732-bc13-359d8964b7f2",
+        "name": "The Clientele"
+       },
+       {
+        "key": "mbid:eff0f76c-9d4a-4c80-b59e-5b6b5bcd8643",
+        "name": "Wheat"
+       },
+       {
+        "key": "mbid:835f0890-36cf-44bf-a0dd-cd84ee23462e",
+        "name": "Winterpills"
+       },
+       {
+        "key": "mbid:8e07e48a-e711-4f77-8309-fa5e4c460d73",
+        "name": "ballboy"
+       },
+       {
+        "key": "mbid:c163f6f1-84c0-48fa-81c5-8129739b6c3c",
+        "name": "Voxtrot"
+       },
+       {
+        "key": "mbid:966bd819-2ba1-4e1b-9d35-72385937e8ed",
+        "name": "The Long Winters"
+       },
+       {
+        "key": "mbid:424703f3-2e4c-4248-9109-9c2ec32b0865",
+        "name": "The Ike Reilly Assassination"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

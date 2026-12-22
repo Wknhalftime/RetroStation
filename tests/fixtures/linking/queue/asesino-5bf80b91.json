@@ -1,0 +1,103 @@
+{
+ "id": "5bf80b91-08bf-400e-b057-30625d277a49",
+ "name": "Asesino",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "asesino"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:95b4dd82-1c6d-413d-a6f3-533fe8e4db6f",
+      "name": "Asesino"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "padre pedofilio",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:95b4dd82-1c6d-413d-a6f3-533fe8e4db6f",
+        "name": "Asesino"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "asesino",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:95b4dd82-1c6d-413d-a6f3-533fe8e4db6f",
+        "name": "Asesino"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1ff0490d-3601-498e-939f-867db5d7f973",
+        "name": "Peyote Asesino"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4403f739-49d8-4a23-8c5e-50829d441474",
+        "name": "El Asesino del Romance"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9c4899f3-9848-4eb3-b9ca-9fe7b78b5efc",
+        "name": "Serial Asesino"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

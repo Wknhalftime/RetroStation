@@ -1,0 +1,76 @@
+{
+ "id": "cc776840-73ed-4edd-a6f0-6cb4cd56974a",
+ "name": "SEEKERS",
+ "plays": 84,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "seekers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2c07a0d6-b71f-4530-8059-065137ee2a10",
+      "name": "The Seekers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "georgy girl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c07a0d6-b71f-4530-8059-065137ee2a10",
+        "name": "The Seekers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "ill never find another you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c07a0d6-b71f-4530-8059-065137ee2a10",
+        "name": "The Seekers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

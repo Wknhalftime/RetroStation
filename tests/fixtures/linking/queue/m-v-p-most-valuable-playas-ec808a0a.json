@@ -1,0 +1,76 @@
+{
+ "id": "ec808a0a-d0aa-4759-8144-36e2e06a4480",
+ "name": "M.V.P. (MOST VALUABLE PLAYAS)",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mvp",
+   "most",
+   "valuable",
+   "playas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c3652223-4571-4aa2-b31a-76f7b5359d56",
+      "name": "MVP"
+     },
+     {
+      "key": "mbid:2365b195-16dd-4422-b884-badee2c0e32f",
+      "name": "Stagga Lee"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "stagga",
+      "lee"
+     ],
+     "bystanders": [
+      "mbid:2365b195-16dd-4422-b884-badee2c0e32f"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "roc ya body mic check 1 2",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3652223-4571-4aa2-b31a-76f7b5359d56",
+        "name": "MVP"
+       },
+       {
+        "key": "mbid:2365b195-16dd-4422-b884-badee2c0e32f",
+        "name": "Stagga Lee"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

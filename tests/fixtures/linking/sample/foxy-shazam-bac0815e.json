@@ -1,0 +1,80 @@
+{
+ "id": "bac0815e-d598-4cfe-b1cb-abc6c631805f",
+ "name": "FOXY SHAZAM",
+ "plays": 131,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:919e82ff-f3f3-4b05-a7e9-c28d1c7ac981": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "foxy",
+   "shazam"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:919e82ff-f3f3-4b05-a7e9-c28d1c7ac981",
+      "name": "Foxy Shazam"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "welcome to the church of",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:919e82ff-f3f3-4b05-a7e9-c28d1c7ac981",
+        "name": "Foxy Shazam"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "holy touch",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:919e82ff-f3f3-4b05-a7e9-c28d1c7ac981",
+        "name": "Foxy Shazam"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "20397d9d-0e7e-4658-b5f4-81712a7ecef1",
+ "name": "Immolation vs Sepultura",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "immolation",
+   "vs",
+   "sepultura"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "morbid visions ft max cavalera",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

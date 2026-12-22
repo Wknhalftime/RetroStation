@@ -1,0 +1,62 @@
+{
+ "id": "e3ab5f80-2abb-40c8-9bd2-a61629703712",
+ "name": "LIKE A STORM",
+ "plays": 1141,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "like",
+   "storm"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:67c39795-e1b2-4cea-a178-45f2cbb31617",
+      "name": "Like a Storm"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "wish you hell",
+      "acts": 1
+     },
+     {
+      "title": "love the way you hate me",
+      "acts": 1
+     },
+     {
+      "title": "become the enemy",
+      "acts": 2
+     },
+     {
+      "title": "break free",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

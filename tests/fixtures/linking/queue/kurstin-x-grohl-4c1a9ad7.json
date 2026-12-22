@@ -1,0 +1,26 @@
+{
+ "id": "4c1a9ad7-4f10-40d9-9ca5-47cba2365b80",
+ "name": "KURSTIN X GROHL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kurstin",
+   "x",
+   "grohl"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

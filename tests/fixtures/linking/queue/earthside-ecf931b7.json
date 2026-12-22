@@ -1,0 +1,72 @@
+{
+ "id": "ecf931b7-fd7a-4d93-b97d-4ec0d19262ad",
+ "name": "EARTHSIDE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "earthside"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cbb8ad1d-ea3f-46cb-8796-20fb6a206fd4",
+      "name": "Earthside"
+     },
+     {
+      "key": "mbid:46835ed2-ecda-4a71-8293-eed99816fb27",
+      "name": "Daedric"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "daedric"
+     ],
+     "bystanders": [
+      "mbid:46835ed2-ecda-4a71-8293-eed99816fb27"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "earthsink f daedric",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbb8ad1d-ea3f-46cb-8796-20fb6a206fd4",
+        "name": "Earthside"
+       },
+       {
+        "key": "mbid:46835ed2-ecda-4a71-8293-eed99816fb27",
+        "name": "Daedric"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

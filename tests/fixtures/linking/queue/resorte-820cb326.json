@@ -1,0 +1,76 @@
+{
+ "id": "820cb326-6a03-4a11-aed4-355b1147566a",
+ "name": "Resorte",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "resorte"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e93539c7-eeb9-4aa5-a09b-81912419ba91",
+      "name": "Resorte"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hazte pa lla",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e93539c7-eeb9-4aa5-a09b-81912419ba91",
+        "name": "Resorte"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "modo bestia",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e93539c7-eeb9-4aa5-a09b-81912419ba91",
+        "name": "Resorte"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

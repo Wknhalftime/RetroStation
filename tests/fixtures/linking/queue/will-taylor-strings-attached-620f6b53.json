@@ -1,0 +1,66 @@
+{
+ "id": "620f6b53-68a7-4181-abdc-173a3dea7ef5",
+ "name": "WILL TAYLOR & STRINGS ATTACHED",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "will",
+   "taylor",
+   "strings",
+   "attached"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e96737bb-e765-4ee8-a1a8-cdd0ecb0f3ac",
+      "name": "Will Taylor and Strings Attached"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tigris",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e96737bb-e765-4ee8-a1a8-cdd0ecb0f3ac",
+        "name": "Will Taylor and Strings Attached"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

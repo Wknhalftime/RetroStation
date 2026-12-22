@@ -1,0 +1,120 @@
+{
+ "id": "0fc410c5-2cfd-4ccb-bf7f-bd51aaa85581",
+ "name": "DAYNA KURTZ",
+ "plays": 41,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dayna",
+   "kurtz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ebe326b7-a1eb-46f2-9098-e220f497ec59",
+      "name": "Dayna Kurtz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nola",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ebe326b7-a1eb-46f2-9098-e220f497ec59",
+        "name": "Dayna Kurtz"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ebe326b7-a1eb-46f2-9098-e220f497ec59",
+        "name": "Dayna Kurtz"
+       },
+       {
+        "key": "mbid:03c11f86-b10d-4d0a-a45e-c30539db9167",
+        "name": "Robert Mache"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "another black feather",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ebe326b7-a1eb-46f2-9098-e220f497ec59",
+        "name": "Dayna Kurtz"
+       },
+       {
+        "key": "mbid:03c11f86-b10d-4d0a-a45e-c30539db9167",
+        "name": "Robert Mache"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ebe326b7-a1eb-46f2-9098-e220f497ec59",
+        "name": "Dayna Kurtz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "joy in repetition",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ebe326b7-a1eb-46f2-9098-e220f497ec59",
+        "name": "Dayna Kurtz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

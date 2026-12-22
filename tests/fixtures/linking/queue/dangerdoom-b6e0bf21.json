@@ -1,0 +1,54 @@
+{
+ "id": "b6e0bf21-2214-4ce7-bc0c-c948145fe0cf",
+ "name": "DANGERDOOM",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dangerdoom"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "benzie box f cee lo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:be0cb2f2-71c3-4e95-a584-c19248951ff4",
+        "name": "DANGERDOOM"
+       },
+       {
+        "key": "mbid:2c69465c-0f76-45ce-90a2-1ed0fdacc997",
+        "name": "CeeLo Green"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:be0cb2f2-71c3-4e95-a584-c19248951ff4",
+        "name": "DANGERDOOM"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

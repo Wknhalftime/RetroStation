@@ -1,0 +1,36 @@
+{
+ "id": "b1a758db-8a2a-4523-8841-846982784f97",
+ "name": "Halford/Jabs/Brown/Bowld vs Accept",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "halford",
+   "jabs",
+   "brown",
+   "bowld",
+   "vs",
+   "accept"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "balls to the wall",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

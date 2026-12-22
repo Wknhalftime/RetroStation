@@ -1,0 +1,62 @@
+{
+ "id": "1eb3228a-86b2-4a41-bc7c-24ab7064fdfc",
+ "name": "STONE BROKEN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stone",
+   "broken"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ffb99965-f6a6-47b3-8f3d-62781b18b87a",
+      "name": "Stone Broken"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "worth fighting for",
+    "acts": 1,
+    "holder": "mbid:6b335658-22c8-485d-93de-0bc29a1d0349",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ffb99965-f6a6-47b3-8f3d-62781b18b87a",
+        "name": "Stone Broken"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

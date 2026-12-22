@@ -1,0 +1,78 @@
+{
+ "id": "774ad38f-f21b-4cac-b3d7-0ab15dff3159",
+ "name": "Sadus",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:235f642f-a66f-40fb-a585-13d05ecaee47": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sadus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:235f642f-a66f-40fb-a585-13d05ecaee47",
+      "name": "Sadus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "anarchy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:235f642f-a66f-40fb-a585-13d05ecaee47",
+        "name": "Sadus"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "no peace",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:235f642f-a66f-40fb-a585-13d05ecaee47",
+        "name": "Sadus"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

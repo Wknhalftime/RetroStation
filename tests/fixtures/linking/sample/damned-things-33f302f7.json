@@ -1,0 +1,80 @@
+{
+ "id": "33f302f7-d585-4187-984a-ede0a71ed991",
+ "name": "DAMNED THINGS",
+ "plays": 239,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:f4a869bf-6160-47a8-9622-02f1c1702a6f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "damned",
+   "things"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f4a869bf-6160-47a8-9622-02f1c1702a6f",
+      "name": "The Damned Things"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "weve got a situation here",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4a869bf-6160-47a8-9622-02f1c1702a6f",
+        "name": "The Damned Things"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "a great reckoning",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4a869bf-6160-47a8-9622-02f1c1702a6f",
+        "name": "The Damned Things"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

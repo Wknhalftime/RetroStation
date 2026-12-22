@@ -1,0 +1,93 @@
+{
+ "id": "f4fb41e2-4a44-40be-91c3-d31a1f74a8e6",
+ "name": "ANN PEEBLES",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:a7e05e3f-7459-4ba6-9041-8b5cacf6338c": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ann",
+   "peebles"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a7e05e3f-7459-4ba6-9041-8b5cacf6338c",
+      "name": "Ann Peebles"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i cant stand the rain",
+    "acts": 1,
+    "holder": "mbid:9072df14-b61e-42e2-b4f4-6bbb7fdb5586",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a7e05e3f-7459-4ba6-9041-8b5cacf6338c",
+        "name": "Ann Peebles"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a7e05e3f-7459-4ba6-9041-8b5cacf6338c",
+        "name": "Ann Peebles"
+       },
+       {
+        "key": "mbid:8609d6f2-e820-49c9-bb86-4b2eaae8fe01",
+        "name": "Hi Rhythm Section"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tonight ill be staying here",
+    "acts": 1,
+    "holder": "mbid:72c536dc-7137-4477-a521-567eeb840fa8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a7e05e3f-7459-4ba6-9041-8b5cacf6338c",
+        "name": "Ann Peebles"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

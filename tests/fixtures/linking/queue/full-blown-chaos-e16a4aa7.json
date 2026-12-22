@@ -1,0 +1,80 @@
+{
+ "id": "e16a4aa7-b383-4ea6-ae78-edc09add1036",
+ "name": "FULL BLOWN CHAOS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "full",
+   "blown",
+   "chaos"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:732e4f97-92ed-4636-bd3d-1f51954ae6d7",
+      "name": "Full Blown Chaos"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "apocalypse",
+    "acts": 1,
+    "holder": "mbid:196c671b-b305-4504-8e9e-975f1c3e8a7e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:732e4f97-92ed-4636-bd3d-1f51954ae6d7",
+        "name": "Full Blown Chaos"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "red tide",
+    "acts": 1,
+    "holder": "mbid:e13d2935-8c42-4c0a-96d7-654062acf106",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:732e4f97-92ed-4636-bd3d-1f51954ae6d7",
+        "name": "Full Blown Chaos"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

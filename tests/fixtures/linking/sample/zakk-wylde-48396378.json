@@ -1,0 +1,102 @@
+{
+ "id": "48396378-67a1-4418-9f5f-b4b309d2d2d8",
+ "name": "ZAKK WYLDE",
+ "plays": 130,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:b109e75a-89d9-4fb2-843c-c0418b755d4c": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "zakk",
+   "wylde"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b109e75a-89d9-4fb2-843c-c0418b755d4c",
+      "name": "Zakk Wylde"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sleeping dogs f corey taylor",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b109e75a-89d9-4fb2-843c-c0418b755d4c",
+        "name": "Zakk Wylde"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b109e75a-89d9-4fb2-843c-c0418b755d4c",
+        "name": "Zakk Wylde"
+       },
+       {
+        "key": "mbid:15e02679-7a5f-4dd2-850c-5aa6e49d0878",
+        "name": "Corey Taylor"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "between heaven and hell",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b109e75a-89d9-4fb2-843c-c0418b755d4c",
+        "name": "Zakk Wylde"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a8e935c6-3fcc-414c-900c-77e8170e7e7c",
+        "name": "Black Label Society"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

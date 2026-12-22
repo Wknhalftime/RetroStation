@@ -1,0 +1,73 @@
+{
+ "id": "e3cb5848-6a29-421b-aa30-c5898ad6b808",
+ "name": "PENTATONIX",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pentatonix"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:79c67eb5-3851-4b28-bfe0-3adfcd6f58d7",
+      "name": "Pentatonix"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mary did you know",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:79c67eb5-3851-4b28-bfe0-3adfcd6f58d7",
+        "name": "Pentatonix"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:79c67eb5-3851-4b28-bfe0-3adfcd6f58d7",
+        "name": "Pentatonix"
+       },
+       {
+        "key": "mbid:294c5c3f-9b2c-4127-abbb-3e26c48a3046",
+        "name": "The String Mob"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

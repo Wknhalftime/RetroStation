@@ -1,0 +1,78 @@
+{
+ "id": "76ac4836-1dc7-476c-82e9-e95f9bdd1ca8",
+ "name": "FEATURES",
+ "plays": 18,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ad737fe7-0b69-44f8-937e-67f436cff02d": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "features"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad737fe7-0b69-44f8-937e-67f436cff02d",
+      "name": "The Features"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the way its meant to be",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad737fe7-0b69-44f8-937e-67f436cff02d",
+        "name": "The Features"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "this disorder",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad737fe7-0b69-44f8-937e-67f436cff02d",
+        "name": "The Features"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "4a434178-6d32-4aaa-a252-748b8a04aeba",
+ "name": "ORB",
+ "plays": 27,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "orb"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:42c14c80-bd17-47e4-9bb2-a35897638c4d",
+      "name": "The Orb"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little fluffy clouds",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:42c14c80-bd17-47e4-9bb2-a35897638c4d",
+        "name": "The Orb"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "the land of green ginger",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:42c14c80-bd17-47e4-9bb2-a35897638c4d",
+        "name": "The Orb"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

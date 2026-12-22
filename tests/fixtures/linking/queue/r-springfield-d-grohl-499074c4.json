@@ -1,0 +1,109 @@
+{
+ "id": "499074c4-949a-4932-bbef-948b2d4a61d6",
+ "name": "R. SPRINGFIELD/D. GROHL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "r",
+   "springfield",
+   "d",
+   "grohl"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:88543892-2eef-4a6a-a84c-5b8502b80421",
+      "name": "Rick Springfield"
+     },
+     {
+      "key": "mbid:4d5f891d-9bce-45ae-ad86-912dd27252fa",
+      "name": "Dave Grohl"
+     },
+     {
+      "key": "mbid:f0d35e7c-bbda-4063-a07b-0aa044fa5c8a",
+      "name": "Taylor Hawkins"
+     },
+     {
+      "key": "mbid:ba510f8c-f19d-41a2-921a-53afd27cfcbd",
+      "name": "Nate Mendel"
+     },
+     {
+      "key": "mbid:3da65013-dfdd-40c7-b9c7-e4c829862c66",
+      "name": "Pat Smear"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "taylor",
+      "hawkins",
+      "nate",
+      "mendel",
+      "pat",
+      "smear"
+     ],
+     "bystanders": [
+      "mbid:3da65013-dfdd-40c7-b9c7-e4c829862c66",
+      "mbid:ba510f8c-f19d-41a2-921a-53afd27cfcbd",
+      "mbid:f0d35e7c-bbda-4063-a07b-0aa044fa5c8a"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "man that never was",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:88543892-2eef-4a6a-a84c-5b8502b80421",
+        "name": "Rick Springfield"
+       },
+       {
+        "key": "mbid:4d5f891d-9bce-45ae-ad86-912dd27252fa",
+        "name": "Dave Grohl"
+       },
+       {
+        "key": "mbid:f0d35e7c-bbda-4063-a07b-0aa044fa5c8a",
+        "name": "Taylor Hawkins"
+       },
+       {
+        "key": "mbid:ba510f8c-f19d-41a2-921a-53afd27cfcbd",
+        "name": "Nate Mendel"
+       },
+       {
+        "key": "mbid:3da65013-dfdd-40c7-b9c7-e4c829862c66",
+        "name": "Pat Smear"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

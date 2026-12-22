@@ -1,0 +1,78 @@
+{
+ "id": "d7c508cc-3289-4ae4-af4f-ffe182130f04",
+ "name": "CHESTERFIELD KINGS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chesterfield",
+   "kings"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1d2dcc85-837a-4aa3-8b28-da0019f4fc61",
+      "name": "The Chesterfield Kings"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "death is the only real thing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d2dcc85-837a-4aa3-8b28-da0019f4fc61",
+        "name": "The Chesterfield Kings"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "i dont understand",
+    "acts": 1,
+    "holder": "mbid:0856d0a5-626e-48dd-941c-de70c8f682cd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d2dcc85-837a-4aa3-8b28-da0019f4fc61",
+        "name": "The Chesterfield Kings"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

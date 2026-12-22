@@ -1,0 +1,74 @@
+{
+ "id": "db3a46c8-43c4-40a9-b96e-ac61427191ef",
+ "name": "BRIAN ENO & DAVID BYRNE",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brian",
+   "eno",
+   "david",
+   "byrne"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ff95eb47-41c4-4f7f-a104-cdc30f02e872",
+      "name": "Brian Eno"
+     },
+     {
+      "key": "mbid:d4659efb-b8eb-4f03-95e9-f69ce35967a9",
+      "name": "David Byrne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the jezebel spirit",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ff95eb47-41c4-4f7f-a104-cdc30f02e872",
+        "name": "Brian Eno"
+       },
+       {
+        "key": "mbid:d4659efb-b8eb-4f03-95e9-f69ce35967a9",
+        "name": "David Byrne"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

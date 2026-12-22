@@ -1,0 +1,78 @@
+{
+ "id": "44b6aa32-bdf9-44bc-a1ba-bb271ebda52d",
+ "name": "OHIO EXPRESS",
+ "plays": 127,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ohio",
+   "express"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7ba71a5b-f9ee-46f3-9f5d-181cb2aab0bd",
+      "name": "Ohio Express"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "yummy yummy yummy",
+    "acts": 1,
+    "holder": "mbid:e7ee5f13-baf5-4a87-b58b-f871c137d4f5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ba71a5b-f9ee-46f3-9f5d-181cb2aab0bd",
+        "name": "Ohio Express"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "chewy chewy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ba71a5b-f9ee-46f3-9f5d-181cb2aab0bd",
+        "name": "Ohio Express"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

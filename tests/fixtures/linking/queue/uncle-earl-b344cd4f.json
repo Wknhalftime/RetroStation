@@ -1,0 +1,62 @@
+{
+ "id": "b344cd4f-549b-4302-b9a6-490dc8f4f392",
+ "name": "UNCLE EARL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "uncle",
+   "earl"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ec65d01-7985-4fe7-9a49-7189c30e53f9",
+      "name": "Uncle Earl"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sugar babe",
+    "acts": 1,
+    "holder": "mbid:e57f0cac-4f56-473c-8d7e-d93f753fd586",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ec65d01-7985-4fe7-9a49-7189c30e53f9",
+        "name": "Uncle Earl"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

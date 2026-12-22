@@ -1,0 +1,78 @@
+{
+ "id": "0cba4698-2b6d-4165-8f6a-4397385cc25d",
+ "name": "SLIP",
+ "plays": 27,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:5686efb4-aec0-4cd6-9abe-33fe92b6b7c2": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slip"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5686efb4-aec0-4cd6-9abe-33fe92b6b7c2",
+      "name": "The Slip"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "children of december",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5686efb4-aec0-4cd6-9abe-33fe92b6b7c2",
+        "name": "The Slip"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "even rats",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5686efb4-aec0-4cd6-9abe-33fe92b6b7c2",
+        "name": "The Slip"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

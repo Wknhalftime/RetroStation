@@ -1,0 +1,62 @@
+{
+ "id": "fac5c910-3635-4052-8329-5e807597ec8f",
+ "name": "WILBERT HARRISON",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wilbert",
+   "harrison"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4d12dcc2-ab89-4f68-aa7b-0939a839a068",
+      "name": "Wilbert Harrison"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "kansas city",
+    "acts": 1,
+    "holder": "mbid:b02cc1b7-35ef-4804-9678-e95085e106ae",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4d12dcc2-ab89-4f68-aa7b-0939a839a068",
+        "name": "Wilbert Harrison"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": "469eb265-4e59-449e-8c19-c0c9e601fea4",
+ "name": "GORDON GANO",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gordon",
+   "gano"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:93ee6a4f-bf30-40c4-80fd-0026f3cd60fa",
+      "name": "Gordon Gano"
+     },
+     {
+      "key": "mbid:e795e03d-b5d5-4a5f-834d-162cfb308a2c",
+      "name": "PJ Harvey"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "pj",
+      "harvey"
+     ],
+     "bystanders": [
+      "mbid:e795e03d-b5d5-4a5f-834d-162cfb308a2c"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hitting the ground f pharvey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:93ee6a4f-bf30-40c4-80fd-0026f3cd60fa",
+        "name": "Gordon Gano"
+       },
+       {
+        "key": "mbid:e795e03d-b5d5-4a5f-834d-162cfb308a2c",
+        "name": "PJ Harvey"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:93ee6a4f-bf30-40c4-80fd-0026f3cd60fa",
+        "name": "Gordon Gano"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

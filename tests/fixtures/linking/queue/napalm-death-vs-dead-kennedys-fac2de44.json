@@ -1,0 +1,35 @@
+{
+ "id": "fac2de44-9ef3-4461-b392-3a19bf3fe08c",
+ "name": "Napalm Death vs Dead Kennedys",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "napalm",
+   "death",
+   "vs",
+   "dead",
+   "kennedys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "nazi punks fck off",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "b59b1fd4-9e4f-4897-8aa0-6dceb5aa8819",
+ "name": "D.R.I.",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dri"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "beneath the wheel",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "thrashard",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "you say im scum",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "abduction",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "acid rain",
+    "acts": 1,
+    "holder": "mbid:24e1b53c-3085-4581-8472-0b0088d2508c",
+    "hits": []
+   },
+   {
+    "title": "couch slouch",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "gun control",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "snap",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "suit and tie guy",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "syringes in the sandbox",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

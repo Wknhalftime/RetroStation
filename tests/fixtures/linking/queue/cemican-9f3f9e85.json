@@ -1,0 +1,66 @@
+{
+ "id": "9f3f9e85-2ebd-4873-950d-592e926fd43d",
+ "name": "Cemican",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cemican"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d215f10e-c17a-40ec-917f-cc5cf22e2dbb",
+      "name": "Cemican"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "guerreros de cemican",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d215f10e-c17a-40ec-917f-cc5cf22e2dbb",
+        "name": "Cemican"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "taan ti le xibalba",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

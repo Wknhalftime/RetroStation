@@ -1,0 +1,74 @@
+{
+ "id": "bacb4db6-d935-4e72-a77d-e04c77115dbf",
+ "name": "STATIC-X/BURTON C. BELL",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "static-x",
+   "burton",
+   "c",
+   "bell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8ac9e35c-e92d-4030-99ef-ba4127b1555c",
+      "name": "Static‐X"
+     },
+     {
+      "key": "mbid:d0ec013f-6b1e-4f9a-b964-dccfe75f294e",
+      "name": "Burton C. Bell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "burning inside",
+    "acts": 1,
+    "holder": "mbid:13df2a46-f72f-40e7-aa63-26fcf62c7048",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8ac9e35c-e92d-4030-99ef-ba4127b1555c",
+        "name": "Static‐X"
+       },
+       {
+        "key": "mbid:d0ec013f-6b1e-4f9a-b964-dccfe75f294e",
+        "name": "Burton C. Bell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

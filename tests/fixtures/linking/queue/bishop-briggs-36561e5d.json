@@ -1,0 +1,25 @@
+{
+ "id": "36561e5d-f124-4db7-8a35-b0cfc6a73645",
+ "name": "BISHOP BRIGGS",
+ "plays": 75,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bishop",
+   "briggs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

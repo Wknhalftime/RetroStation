@@ -1,0 +1,36 @@
+{
+ "id": "c4ee4b77-e0bf-4eb1-ba77-e684467f96fd",
+ "name": "CAT MOTHER/ALL NIGHT NEWS BOYS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cat",
+   "mother",
+   "all",
+   "night",
+   "news",
+   "boys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "good old rock n roll",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

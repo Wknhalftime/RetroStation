@@ -1,0 +1,85 @@
+{
+ "id": "2207625b-4b0f-4857-80d1-25e1ce849ff0",
+ "name": "FACES",
+ "plays": 318,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "faces"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8c7a8406-f15a-408d-b0f6-23be813bdddc",
+      "name": "Faces"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ooh la la",
+    "acts": 1,
+    "holder": "mbid:ca9b9b7b-5fd8-4760-91cb-9d6d1db245bd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8c7a8406-f15a-408d-b0f6-23be813bdddc",
+        "name": "Faces"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7771a68c-ef6a-400f-978d-64050d45a54c",
+        "name": "Small Faces"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "miss judys farm",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8c7a8406-f15a-408d-b0f6-23be813bdddc",
+        "name": "Faces"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

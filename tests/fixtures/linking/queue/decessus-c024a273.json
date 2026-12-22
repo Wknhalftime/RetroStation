@@ -1,0 +1,76 @@
+{
+ "id": "c024a273-817b-4458-8461-71fbc911c2f2",
+ "name": "Decessus",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "decessus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:19b947d5-1c29-4eb4-8ef6-4b73114d6aa1",
+      "name": "Decessus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dark flames",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:19b947d5-1c29-4eb4-8ef6-4b73114d6aa1",
+        "name": "Decessus"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "dying hope blossoms",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:19b947d5-1c29-4eb4-8ef6-4b73114d6aa1",
+        "name": "Decessus"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

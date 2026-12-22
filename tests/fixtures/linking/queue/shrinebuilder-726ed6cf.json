@@ -1,0 +1,60 @@
+{
+ "id": "726ed6cf-81bb-4582-81d3-c80bf37d3e5b",
+ "name": "SHRINEBUILDER",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shrinebuilder"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2cffac8e-9bb3-47f2-b59e-0781398b0c7e",
+      "name": "Shrinebuilder"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the architect",
+    "acts": 1,
+    "holder": "mbid:27de2d8d-8fe3-4e4f-96a4-fa8214183796",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2cffac8e-9bb3-47f2-b59e-0781398b0c7e",
+        "name": "Shrinebuilder"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

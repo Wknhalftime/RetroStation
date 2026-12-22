@@ -1,0 +1,26 @@
+{
+ "id": "c89626a4-25a8-4171-afa2-0eb678b4b874",
+ "name": "WEST INDIAN GIRL",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "west",
+   "indian",
+   "girl"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

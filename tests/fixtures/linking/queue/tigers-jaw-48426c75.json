@@ -1,0 +1,78 @@
+{
+ "id": "48426c75-17a8-46fa-8348-8b57db60e86e",
+ "name": "TIGERS JAW",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tigers",
+   "jaw"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3cdf1327-39eb-4ffe-9ce3-20599ac6a468",
+      "name": "Tigers Jaw"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "favorite",
+    "acts": 1,
+    "holder": "mbid:149326c2-b8a3-48e3-b3d2-9b5b9593127f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3cdf1327-39eb-4ffe-9ce3-20599ac6a468",
+        "name": "Tigers Jaw"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "june",
+    "acts": 1,
+    "holder": "mbid:4fcb7864-42dd-4dcf-b269-6da0d9042956",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3cdf1327-39eb-4ffe-9ce3-20599ac6a468",
+        "name": "Tigers Jaw"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

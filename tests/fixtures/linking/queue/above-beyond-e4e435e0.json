@@ -1,0 +1,118 @@
+{
+ "id": "e4e435e0-0e5d-47ac-96d2-1860e13721d5",
+ "name": "ABOVE & BEYOND",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "above",
+   "beyond"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:370bd5a3-4abf-4356-8576-3a8fc0c11d65",
+      "name": "Above & Beyond"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:370bd5a3-4abf-4356-8576-3a8fc0c11d65",
+      "name": "Above & Beyond"
+     },
+     {
+      "key": "mbid:a558ed3c-ab7d-49b8-a52d-14071b95fa4f",
+      "name": "OceanLab"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "oceanlab"
+     ],
+     "bystanders": [
+      "mbid:a558ed3c-ab7d-49b8-a52d-14071b95fa4f"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "1001",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:370bd5a3-4abf-4356-8576-3a8fc0c11d65",
+        "name": "Above & Beyond"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "on a good day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:370bd5a3-4abf-4356-8576-3a8fc0c11d65",
+        "name": "Above & Beyond"
+       },
+       {
+        "key": "mbid:a558ed3c-ab7d-49b8-a52d-14071b95fa4f",
+        "name": "OceanLab"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:370bd5a3-4abf-4356-8576-3a8fc0c11d65",
+        "name": "Above & Beyond"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

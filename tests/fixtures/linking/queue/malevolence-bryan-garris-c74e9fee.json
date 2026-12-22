@@ -1,0 +1,72 @@
+{
+ "id": "c74e9fee-ea2c-4841-afd8-2fe09f821327",
+ "name": "Malevolence/Bryan Garris",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "malevolence",
+   "bryan",
+   "garris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:736680eb-da66-4859-bc3a-9e340c570625",
+      "name": "Malevolence"
+     },
+     {
+      "key": "mbid:14b5c315-b255-490e-9445-f1f89532638d",
+      "name": "Bryan Garris"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "keep your distance",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:736680eb-da66-4859-bc3a-9e340c570625",
+        "name": "Malevolence"
+       },
+       {
+        "key": "mbid:14b5c315-b255-490e-9445-f1f89532638d",
+        "name": "Bryan Garris"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "40400b24-9fc4-4874-80c1-2f4db65d00dd",
+ "name": "FEAR OF WATER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fear",
+   "of",
+   "water"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "codependent parasites",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:277f0c67-dd63-4ea5-9096-8c3841bd3675",
+        "name": "Fear of Water"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:277f0c67-dd63-4ea5-9096-8c3841bd3675",
+        "name": "Fear of Water"
+       },
+       {
+        "key": "mbid:6ef472a6-8a0a-49aa-bb60-54541c868846",
+        "name": "Elias Soriano"
+       },
+       {
+        "key": "mbid:f10177e4-b7f7-4e63-92b6-c805c6cc54d6",
+        "name": "Nonpoint"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

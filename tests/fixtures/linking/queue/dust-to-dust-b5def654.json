@@ -1,0 +1,80 @@
+{
+ "id": "b5def654-f4eb-44cc-9c79-393f32e26631",
+ "name": "DUST TO DUST",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dust",
+   "to",
+   "dust"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:85dc0ae0-e384-452f-a069-8cdf9d273e58",
+      "name": "Dust to Dust"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "submission",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:85dc0ae0-e384-452f-a069-8cdf9d273e58",
+        "name": "Dust to Dust"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "new low",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:85dc0ae0-e384-452f-a069-8cdf9d273e58",
+        "name": "Dust to Dust"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

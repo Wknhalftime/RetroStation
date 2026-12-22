@@ -1,0 +1,84 @@
+{
+ "id": "a4cc4c0f-0a87-4759-8127-fce3b11cd709",
+ "name": "MARCIA BALL",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marcia",
+   "ball"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:475eabb3-1ccd-4fda-944e-4dd6ca1d9e99",
+      "name": "Marcia Ball"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "louella",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:475eabb3-1ccd-4fda-944e-4dd6ca1d9e99",
+        "name": "Marcia Ball"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "mamas cookin",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "so many rivers to cross",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:475eabb3-1ccd-4fda-944e-4dd6ca1d9e99",
+        "name": "Marcia Ball"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

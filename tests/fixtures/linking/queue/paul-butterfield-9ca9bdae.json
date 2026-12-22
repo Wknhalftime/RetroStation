@@ -1,0 +1,94 @@
+{
+ "id": "9ca9bdae-7d35-4304-8562-5024d58ad9b6",
+ "name": "PAUL BUTTERFIELD",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "butterfield"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:20dcf3aa-c313-4f24-acd4-461327a76a73",
+      "name": "The Paul Butterfield Blues Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "blues",
+      "band"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shake your money maker",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:20dcf3aa-c313-4f24-acd4-461327a76a73",
+        "name": "The Paul Butterfield Blues Band"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3cc3942d-bbfc-446d-a8f4-f0e1e238ca86",
+        "name": "Foghat"
+       },
+       {
+        "key": "mbid:4b21201d-6ee6-4164-9339-06997e2e808c",
+        "name": "Paul Butterfield"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "i got my mojo working",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:20dcf3aa-c313-4f24-acd4-461327a76a73",
+        "name": "The Paul Butterfield Blues Band"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

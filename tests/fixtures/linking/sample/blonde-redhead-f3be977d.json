@@ -1,0 +1,93 @@
+{
+ "id": "f3be977d-185e-440b-9800-761b3d030381",
+ "name": "BLONDE REDHEAD",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:6821bf3f-5d5b-4b0f-8fa4-79d2ab2d9219": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blonde",
+   "redhead"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6821bf3f-5d5b-4b0f-8fa4-79d2ab2d9219",
+      "name": "Blonde Redhead"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "misery is a butterfly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6821bf3f-5d5b-4b0f-8fa4-79d2ab2d9219",
+        "name": "Blonde Redhead"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "messenger",
+    "acts": 1,
+    "holder": "mbid:52b9e109-44a0-45eb-a197-226c4abab232",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6821bf3f-5d5b-4b0f-8fa4-79d2ab2d9219",
+        "name": "Blonde Redhead"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6821bf3f-5d5b-4b0f-8fa4-79d2ab2d9219",
+        "name": "Blonde Redhead"
+       },
+       {
+        "key": "mbid:719db6b1-0d91-458c-8d18-875ec44105bf",
+        "name": "David Sylvian"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

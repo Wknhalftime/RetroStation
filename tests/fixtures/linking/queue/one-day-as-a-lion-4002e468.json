@@ -1,0 +1,66 @@
+{
+ "id": "4002e468-42fe-49d0-9f20-6480a811a61c",
+ "name": "ONE DAY AS A LION",
+ "plays": 70,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "one",
+   "day",
+   "as",
+   "lion"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ab20a44-3df1-48bc-9cc1-d130ef2179d4",
+      "name": "One Day as a Lion"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wild international",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ab20a44-3df1-48bc-9cc1-d130ef2179d4",
+        "name": "One Day as a Lion"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

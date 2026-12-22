@@ -1,0 +1,80 @@
+{
+ "id": "43ebf253-0f74-448f-8c96-6682c0ed0afd",
+ "name": "WHITE LIES",
+ "plays": 159,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:5bdb38bd-5c5b-4d0f-8901-8bbe1d7062d8": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "white",
+   "lies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5bdb38bd-5c5b-4d0f-8901-8bbe1d7062d8",
+      "name": "White Lies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "to lose my life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5bdb38bd-5c5b-4d0f-8901-8bbe1d7062d8",
+        "name": "White Lies"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   },
+   {
+    "title": "farewell to the fairground",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5bdb38bd-5c5b-4d0f-8901-8bbe1d7062d8",
+        "name": "White Lies"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "56ab2966-1eb3-432d-b621-4c0ff7b35921",
+ "name": "MAXIM F/ SKIN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "maxim",
+   "f",
+   "skin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:03ea7e10-0b02-4437-8846-82ab2335e057",
+      "name": "Maxim"
+     },
+     {
+      "key": "mbid:91f3e61e-dec2-4b73-b195-a42251fd72b5",
+      "name": "Skin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "carmen queasy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03ea7e10-0b02-4437-8846-82ab2335e057",
+        "name": "Maxim"
+       },
+       {
+        "key": "mbid:91f3e61e-dec2-4b73-b195-a42251fd72b5",
+        "name": "Skin"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

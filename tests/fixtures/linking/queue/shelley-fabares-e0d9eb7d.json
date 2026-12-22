@@ -1,0 +1,62 @@
+{
+ "id": "e0d9eb7d-0614-4529-b0f9-52fe54adebd2",
+ "name": "SHELLEY FABARES",
+ "plays": 253,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shelley",
+   "fabares"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:26055e60-857e-43f3-aad5-a0f1d6d1a828",
+      "name": "Shelley Fabares"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "johnny angel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:26055e60-857e-43f3-aad5-a0f1d6d1a828",
+        "name": "Shelley Fabares"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

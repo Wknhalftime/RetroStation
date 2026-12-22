@@ -1,0 +1,27 @@
+{
+ "id": "e1b7c470-7e49-4c0c-a691-895763dbd59f",
+ "name": "EDDIE RABBITT/CRYSTAL GAYLE",
+ "plays": 54,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eddie",
+   "rabbitt",
+   "crystal",
+   "gayle"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "a85f3782-9695-4235-af39-a37684acc0ff",
+ "name": "TWO DOOR CINEMA CLUB",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "two",
+   "door",
+   "cinema",
+   "club"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

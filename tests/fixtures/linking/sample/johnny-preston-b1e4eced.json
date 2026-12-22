@@ -1,0 +1,80 @@
+{
+ "id": "b1e4eced-2d1f-44a6-9eff-e12c52d9cd37",
+ "name": "JOHNNY PRESTON",
+ "plays": 21,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ac5fc994-05fc-4bf2-ac01-25977bf9e76b": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "preston"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ac5fc994-05fc-4bf2-ac01-25977bf9e76b",
+      "name": "Johnny Preston"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "running bear",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ac5fc994-05fc-4bf2-ac01-25977bf9e76b",
+        "name": "Johnny Preston"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "cradle of love",
+    "acts": 1,
+    "holder": "mbid:47c8f88b-987a-4b64-9175-2b1b57809727",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ac5fc994-05fc-4bf2-ac01-25977bf9e76b",
+        "name": "Johnny Preston"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

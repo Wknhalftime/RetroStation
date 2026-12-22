@@ -1,0 +1,80 @@
+{
+ "id": "6123eb6a-a396-4f00-a534-a3754dec5f69",
+ "name": "BUDDY & JULIE MILLER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "buddy",
+   "julie",
+   "miller"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:445fcaaa-1bc8-45a3-80f2-626c99f85690",
+      "name": "Buddy & Julie Miller"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you make my heart beat too",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:445fcaaa-1bc8-45a3-80f2-626c99f85690",
+        "name": "Buddy & Julie Miller"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "the rivers gonna run",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:445fcaaa-1bc8-45a3-80f2-626c99f85690",
+        "name": "Buddy & Julie Miller"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "f02e4a60-1907-43a7-9a55-44e9461186b4",
+ "name": "DEVIN TOWNSEND",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "devin",
+   "townsend"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:93e8c41e-8e4f-4d08-bbf5-bc1a903b2423",
+      "name": "Devin Townsend"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "powernerd",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:93e8c41e-8e4f-4d08-bbf5-bc1a903b2423",
+        "name": "Devin Townsend"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "zto",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:93e8c41e-8e4f-4d08-bbf5-bc1a903b2423",
+        "name": "Devin Townsend"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

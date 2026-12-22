@@ -1,0 +1,91 @@
+{
+ "id": "4c77bf65-5692-487c-9219-2e916ce9ed64",
+ "name": "LADY SOVEREIGN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lady",
+   "sovereign"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5fc21e44-d663-495a-b16a-7cc641af5deb",
+      "name": "Lady Sovereign"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a little bit of shhh",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5fc21e44-d663-495a-b16a-7cc641af5deb",
+        "name": "Lady Sovereign"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "random",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5fc21e44-d663-495a-b16a-7cc641af5deb",
+        "name": "Lady Sovereign"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5fc21e44-d663-495a-b16a-7cc641af5deb",
+        "name": "Lady Sovereign"
+       },
+       {
+        "key": "mbid:085f02e9-5689-4656-b15e-e96f1b68bd5a",
+        "name": "Riko Dan"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

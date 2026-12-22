@@ -1,0 +1,62 @@
+{
+ "id": "f5dd0e23-a7bc-47fd-ab5d-e831e8e0c87d",
+ "name": "DON FARDON",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "don",
+   "fardon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a5f36edd-db89-46e4-94d3-2aef6d070610",
+      "name": "Don Fardon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "indian reservation",
+    "acts": 1,
+    "holder": "mbid:7f6c83a6-f048-4895-99a1-94caf32a47ef",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a5f36edd-db89-46e4-94d3-2aef6d070610",
+        "name": "Don Fardon"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   }
+  ]
+ }
+}

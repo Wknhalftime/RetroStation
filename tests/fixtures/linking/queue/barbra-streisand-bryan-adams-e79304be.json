@@ -1,0 +1,97 @@
+{
+ "id": "e79304be-95dd-45f2-8fa1-305cc0a805f3",
+ "name": "BARBRA STREISAND/BRYAN ADAMS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "barbra",
+   "streisand",
+   "bryan",
+   "adams"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "i finally found someone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:56cd15a1-0d74-438b-8244-c96ffe1cae03",
+        "name": "Barbra Streisand"
+       },
+       {
+        "key": "mbid:4dbf5678-7a31-406a-abbe-232f8ac2cd63",
+        "name": "Bryan Adams"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:56cd15a1-0d74-438b-8244-c96ffe1cae03",
+        "name": "Barbra Streisand"
+       },
+       {
+        "key": "mbid:56cd15a1-0d74-438b-8244-c96ffe1cae03",
+        "name": "Barbra Streisand"
+       },
+       {
+        "key": "mbid:b9348d59-b91b-423f-847b-8db155a0653b",
+        "name": "Judy Garland"
+       },
+       {
+        "key": "mbid:56cd15a1-0d74-438b-8244-c96ffe1cae03",
+        "name": "Barbra Streisand"
+       },
+       {
+        "key": "mbid:b02e4ca5-312a-4d2e-b087-30db9d5ec579",
+        "name": "Barry Gibb"
+       },
+       {
+        "key": "mbid:56cd15a1-0d74-438b-8244-c96ffe1cae03",
+        "name": "Barbra Streisand"
+       },
+       {
+        "key": "mbid:4dbf5678-7a31-406a-abbe-232f8ac2cd63",
+        "name": "Bryan Adams"
+       },
+       {
+        "key": "mbid:56cd15a1-0d74-438b-8244-c96ffe1cae03",
+        "name": "Barbra Streisand"
+       },
+       {
+        "key": "mbid:847e8a0c-cc20-4213-9e16-975515c2a926",
+        "name": "Céline Dion"
+       },
+       {
+        "key": "mbid:56cd15a1-0d74-438b-8244-c96ffe1cae03",
+        "name": "Barbra Streisand"
+       },
+       {
+        "key": "mbid:a42d3fd5-55de-4206-86c3-4fbb5404018f",
+        "name": "Neil Diamond"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

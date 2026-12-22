@@ -1,0 +1,242 @@
+{
+ "id": "133561dc-1aba-46ea-b992-75086a4984bc",
+ "name": "CHIEFTAINS",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chieftains"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a41ac10f-0a56-4672-9161-b83f9b223559",
+      "name": "Van Morrison"
+     },
+     {
+      "key": "mbid:fce5eb9a-95a7-4a54-b9e4-fe1b036fbe57",
+      "name": "The Chieftains"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "van",
+      "morrison"
+     ],
+     "bystanders": [
+      "mbid:a41ac10f-0a56-4672-9161-b83f9b223559"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:fce5eb9a-95a7-4a54-b9e4-fe1b036fbe57",
+      "name": "The Chieftains"
+     },
+     {
+      "key": "mbid:7944ed53-2a58-4035-9b93-140a71e41c34",
+      "name": "Sting"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "sting"
+     ],
+     "bystanders": [
+      "mbid:7944ed53-2a58-4035-9b93-140a71e41c34"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:fce5eb9a-95a7-4a54-b9e4-fe1b036fbe57",
+      "name": "The Chieftains"
+     },
+     {
+      "key": "mbid:9cd9232e-7a3e-4eb9-8043-ee05c1e396ec",
+      "name": "Rickie Lee Jones"
+     },
+     {
+      "key": "mbid:afbf0314-f4de-46a4-9c2d-0b24ac23171d",
+      "name": "Suzie Katayama"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "rickie",
+      "lee",
+      "jones",
+      "suzie",
+      "katayama"
+     ],
+     "bystanders": [
+      "mbid:9cd9232e-7a3e-4eb9-8043-ee05c1e396ec",
+      "mbid:afbf0314-f4de-46a4-9c2d-0b24ac23171d"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:fce5eb9a-95a7-4a54-b9e4-fe1b036fbe57",
+      "name": "The Chieftains"
+     },
+     {
+      "key": "mbid:88527d26-7496-47c5-8358-ebdb1868a90f",
+      "name": "Jackson Browne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jackson",
+      "browne"
+     ],
+     "bystanders": [
+      "mbid:88527d26-7496-47c5-8358-ebdb1868a90f"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "have i told youf vanmorrison",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a41ac10f-0a56-4672-9161-b83f9b223559",
+        "name": "Van Morrison"
+       },
+       {
+        "key": "mbid:fce5eb9a-95a7-4a54-b9e4-fe1b036fbe57",
+        "name": "The Chieftains"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a41ac10f-0a56-4672-9161-b83f9b223559",
+        "name": "Van Morrison"
+       },
+       {
+        "key": "mbid:c78a77fa-507c-4c07-947a-0355029453bd",
+        "name": "Sinéad O’Connor"
+       },
+       {
+        "key": "mbid:fce5eb9a-95a7-4a54-b9e4-fe1b036fbe57",
+        "name": "The Chieftains"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "mo ghile mear our f sting",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fce5eb9a-95a7-4a54-b9e4-fe1b036fbe57",
+        "name": "The Chieftains"
+       },
+       {
+        "key": "mbid:7944ed53-2a58-4035-9b93-140a71e41c34",
+        "name": "Sting"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "o holy night f rl jones",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fce5eb9a-95a7-4a54-b9e4-fe1b036fbe57",
+        "name": "The Chieftains"
+       },
+       {
+        "key": "mbid:9cd9232e-7a3e-4eb9-8043-ee05c1e396ec",
+        "name": "Rickie Lee Jones"
+       },
+       {
+        "key": "mbid:afbf0314-f4de-46a4-9c2d-0b24ac23171d",
+        "name": "Suzie Katayama"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the rebel jesus f j browne",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fce5eb9a-95a7-4a54-b9e4-fe1b036fbe57",
+        "name": "The Chieftains"
+       },
+       {
+        "key": "mbid:88527d26-7496-47c5-8358-ebdb1868a90f",
+        "name": "Jackson Browne"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

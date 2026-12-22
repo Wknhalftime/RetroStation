@@ -1,0 +1,78 @@
+{
+ "id": "e1da1659-3329-413d-96b3-cca7373bd6e3",
+ "name": "FRANKE & KNOCKOUTS",
+ "plays": 45,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "franke",
+   "knockouts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:acf64d5d-91ab-4d8f-986e-b0183ef2e2ae",
+      "name": "Franke & the Knockouts"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sweetheart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:acf64d5d-91ab-4d8f-986e-b0183ef2e2ae",
+        "name": "Franke & the Knockouts"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "youre my girl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:acf64d5d-91ab-4d8f-986e-b0183ef2e2ae",
+        "name": "Franke & the Knockouts"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

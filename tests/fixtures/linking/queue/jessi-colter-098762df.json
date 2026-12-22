@@ -1,0 +1,104 @@
+{
+ "id": "098762df-2f6c-469a-9498-35ddfa2e16fa",
+ "name": "JESSI COLTER",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jessi",
+   "colter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2de9fcb9-543b-4696-84eb-043d70d723ae",
+      "name": "Jessi Colter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "velvet and steel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2de9fcb9-543b-4696-84eb-043d70d723ae",
+        "name": "Jessi Colter"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "im not lisa",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2de9fcb9-543b-4696-84eb-043d70d723ae",
+        "name": "Jessi Colter"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1a46826b-4d73-4e04-8590-f36c9d832f9e",
+        "name": "Waylon Jennings"
+       },
+       {
+        "key": "mbid:2de9fcb9-543b-4696-84eb-043d70d723ae",
+        "name": "Jessi Colter"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:49d04262-6389-4f51-829e-d8fd1b8b80fa",
+        "name": "Deana Carter"
+       },
+       {
+        "key": "mbid:2de9fcb9-543b-4696-84eb-043d70d723ae",
+        "name": "Jessi Colter"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

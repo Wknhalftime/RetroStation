@@ -1,0 +1,65 @@
+{
+ "id": "bf48c9a0-a747-4257-bbb0-bdfd1e038362",
+ "name": "JOHN POPPER/ERIC CLAPTON",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "popper",
+   "eric",
+   "clapton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "christmas blues",
+    "acts": 1,
+    "holder": "mbid:815a0279-558c-4522-ac3b-6a1e259e95b5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:815a0279-558c-4522-ac3b-6a1e259e95b5",
+        "name": "Canned Heat"
+       },
+       {
+        "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+        "name": "Eric Clapton"
+       },
+       {
+        "key": "mbid:d73c9a5d-5d7d-47ec-b15a-a924a1a271c4",
+        "name": "John Popper"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d73c9a5d-5d7d-47ec-b15a-a924a1a271c4",
+        "name": "John Popper"
+       },
+       {
+        "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+        "name": "Eric Clapton"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

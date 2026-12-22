@@ -1,0 +1,80 @@
+{
+ "id": "490a2120-b99d-4999-8fbe-a19f3b66edd0",
+ "name": "SCOTT MILLER/THE COMMONWEALTH",
+ "plays": 55,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "scott",
+   "miller",
+   "commonwealth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:35b9e38e-3068-4f9f-9806-fe63d053779f",
+      "name": "Scott Miller and The Commonwealth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "only everything",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:35b9e38e-3068-4f9f-9806-fe63d053779f",
+        "name": "Scott Miller and The Commonwealth"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "i wont go with you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:35b9e38e-3068-4f9f-9806-fe63d053779f",
+        "name": "Scott Miller and The Commonwealth"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "e9bc0a30-3901-46a6-9dc0-408062a2994b",
+ "name": "BOBBY FREEMAN",
+ "plays": 79,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "freeman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:610fc73e-7741-4d2d-8db6-b7bdecac6714",
+      "name": "Bobby Freeman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cmon and swim",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:610fc73e-7741-4d2d-8db6-b7bdecac6714",
+        "name": "Bobby Freeman"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "do you want to dance",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:610fc73e-7741-4d2d-8db6-b7bdecac6714",
+        "name": "Bobby Freeman"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

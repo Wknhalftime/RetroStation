@@ -1,0 +1,25 @@
+{
+ "id": "56693654-07f1-44ad-ad3a-c61b45dfd094",
+ "name": "RYDELL/CHECKER",
+ "plays": 44,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rydell",
+   "checker"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

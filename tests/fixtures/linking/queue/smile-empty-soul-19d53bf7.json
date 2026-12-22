@@ -1,0 +1,76 @@
+{
+ "id": "19d53bf7-bc96-4f2b-aef4-03a34c98be65",
+ "name": "SMILE EMPTY SOUL",
+ "plays": 6632,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "smile",
+   "empty",
+   "soul"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c0d35199-d7a8-4d13-bf8f-8997934a0a4c",
+      "name": "Smile Empty Soul"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "bottom of a bottle",
+      "acts": 1
+     },
+     {
+      "title": "nowhere kids",
+      "acts": 2
+     },
+     {
+      "title": "silhouettes",
+      "acts": 2
+     },
+     {
+      "title": "dont need you",
+      "acts": 1
+     },
+     {
+      "title": "every sunday",
+      "acts": 1
+     },
+     {
+      "title": "holes",
+      "acts": 1
+     },
+     {
+      "title": "i want my life",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

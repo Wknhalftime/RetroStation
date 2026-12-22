@@ -1,0 +1,62 @@
+{
+ "id": "2ab41b15-1a20-43d6-958a-fb0a81315100",
+ "name": "RACHEL PLATTEN",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rachel",
+   "platten"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:070c2401-1474-477d-b377-3e5827992fbf",
+      "name": "Rachel Platten"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fight song",
+    "acts": 1,
+    "holder": "mbid:5dfdca28-9ddc-4853-933c-8bc97d87beec",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:070c2401-1474-477d-b377-3e5827992fbf",
+        "name": "Rachel Platten"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

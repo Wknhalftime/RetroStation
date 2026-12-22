@@ -1,0 +1,63 @@
+{
+ "id": "af67d681-f712-4d54-ac9b-3be25120d3ea",
+ "name": "DESPINA VANDI",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "despina",
+   "vandi"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e2ed64f2-1ce3-4fdc-a6b4-0d213bd9fb95",
+      "name": "Δέσποινα Βανδή"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": true,
+     "leftovers": [
+      "bande"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gia",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e2ed64f2-1ce3-4fdc-a6b4-0d213bd9fb95",
+        "name": "Δέσποινα Βανδή"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "159dd904-0491-4287-be03-101dd4f2c624",
+ "name": "ROBERT KNIGHT",
+ "plays": 1164,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robert",
+   "knight"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

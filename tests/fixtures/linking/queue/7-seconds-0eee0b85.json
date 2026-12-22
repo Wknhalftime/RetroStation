@@ -1,0 +1,38 @@
+{
+ "id": "0eee0b85-3b7d-4435-a7ba-4ef9807de346",
+ "name": "7 SECONDS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "7",
+   "seconds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "99 red balloons",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "here we go again kids",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

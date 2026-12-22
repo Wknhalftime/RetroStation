@@ -1,0 +1,74 @@
+{
+ "id": "acb3ace2-5af1-43e6-9cff-900d20e7b2e5",
+ "name": "C. SIMON/J. TAYLOR",
+ "plays": 740,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "c",
+   "simon",
+   "j",
+   "taylor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c4df30f5-5487-4806-9189-b69c9f27532c",
+      "name": "Carly Simon"
+     },
+     {
+      "key": "mbid:107d0c22-d051-4d98-8206-4e14de02132a",
+      "name": "James Taylor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mockingbird",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c4df30f5-5487-4806-9189-b69c9f27532c",
+        "name": "Carly Simon"
+       },
+       {
+        "key": "mbid:107d0c22-d051-4d98-8206-4e14de02132a",
+        "name": "James Taylor"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

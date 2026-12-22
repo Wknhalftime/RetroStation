@@ -1,0 +1,25 @@
+{
+ "id": "0026fec7-c8e8-4152-85ec-a9bac3e9b7e3",
+ "name": "SKEETER DAVIS",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "skeeter",
+   "davis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

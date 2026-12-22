@@ -1,0 +1,139 @@
+{
+ "id": "2bf4f0b4-7ae1-4b98-8c2d-4e0da6399450",
+ "name": "YUNG WUN",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "yung",
+   "wun"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:14da60f1-f639-4b2f-8efd-3d9f1a94c4ed",
+      "name": "Yung Wun"
+     },
+     {
+      "key": "mbid:f3bf61f8-97d4-4e52-a73d-2ddbbe8196c8",
+      "name": "DMX"
+     },
+     {
+      "key": "mbid:981d39fc-bd00-4cc6-ac67-6410f8b89098",
+      "name": "Lil’ Flip"
+     },
+     {
+      "key": "mbid:c0cc5d77-937d-4296-a349-0a09d733fbfb",
+      "name": "David Banner"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "dmx",
+      "lil",
+      "flip",
+      "david",
+      "banner"
+     ],
+     "bystanders": [
+      "mbid:981d39fc-bd00-4cc6-ac67-6410f8b89098",
+      "mbid:c0cc5d77-937d-4296-a349-0a09d733fbfb",
+      "mbid:f3bf61f8-97d4-4e52-a73d-2ddbbe8196c8"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tear it up f dmx and lil flip",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:14da60f1-f639-4b2f-8efd-3d9f1a94c4ed",
+        "name": "Yung Wun"
+       },
+       {
+        "key": "mbid:f3bf61f8-97d4-4e52-a73d-2ddbbe8196c8",
+        "name": "DMX"
+       },
+       {
+        "key": "mbid:981d39fc-bd00-4cc6-ac67-6410f8b89098",
+        "name": "Lil’ Flip"
+       },
+       {
+        "key": "mbid:c0cc5d77-937d-4296-a349-0a09d733fbfb",
+        "name": "David Banner"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:14da60f1-f639-4b2f-8efd-3d9f1a94c4ed",
+        "name": "Yung Wun"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:14da60f1-f639-4b2f-8efd-3d9f1a94c4ed",
+        "name": "Yung Wun"
+       },
+       {
+        "key": "mbid:c0cc5d77-937d-4296-a349-0a09d733fbfb",
+        "name": "David Banner"
+       },
+       {
+        "key": "mbid:981d39fc-bd00-4cc6-ac67-6410f8b89098",
+        "name": "Lil’ Flip"
+       },
+       {
+        "key": "mbid:76144ae4-12db-4482-9955-2a77d01d102c",
+        "name": "The A.M."
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f3bf61f8-97d4-4e52-a73d-2ddbbe8196c8",
+        "name": "DMX"
+       },
+       {
+        "key": "mbid:14da60f1-f639-4b2f-8efd-3d9f1a94c4ed",
+        "name": "Yung Wun"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

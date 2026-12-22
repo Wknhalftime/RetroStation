@@ -1,0 +1,80 @@
+{
+ "id": "c619b25e-c08a-46b5-8fc9-dee823aca586",
+ "name": "SOUL SURVIVORS",
+ "plays": 298,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "soul",
+   "survivors"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c4af778c-9b44-4ff3-ac37-2440923b63bb",
+      "name": "The Soul Survivors"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "expressway to your heart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c4af778c-9b44-4ff3-ac37-2440923b63bb",
+        "name": "The Soul Survivors"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:144834ed-636a-490a-a961-2fab554a9c25",
+        "name": "Soul Survivors"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b1decc4c-a5ba-41cd-89bf-22292720af88",
+        "name": "Soul Survivors"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

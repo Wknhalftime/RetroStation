@@ -1,0 +1,80 @@
+{
+ "id": "4c0fdcd1-a878-405e-a727-4eaffe33becd",
+ "name": "HIGH ON FIRE",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "high",
+   "on",
+   "fire"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:720249d5-62c5-4679-8ead-dcda3329d6e7",
+      "name": "High on Fire"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "turk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:720249d5-62c5-4679-8ead-dcda3329d6e7",
+        "name": "High on Fire"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "ghost neck",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:720249d5-62c5-4679-8ead-dcda3329d6e7",
+        "name": "High on Fire"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

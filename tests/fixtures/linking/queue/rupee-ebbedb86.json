@@ -1,0 +1,86 @@
+{
+ "id": "ebbedb86-75a4-4f31-9ed5-f9b045daa23a",
+ "name": "RUPEE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rupee"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:72cbb076-2053-4649-ba52-eb4fe8826dd0",
+      "name": "Rupee"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tempted to touch",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:72cbb076-2053-4649-ba52-eb4fe8826dd0",
+        "name": "Rupee"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2f522f5c-111c-4ce8-8bd0-d82e97c227ad",
+        "name": "Daddy Yankee"
+       },
+       {
+        "key": "mbid:72cbb076-2053-4649-ba52-eb4fe8826dd0",
+        "name": "Rupee"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d79b2da4-6157-4403-8a3c-e129cdda6860",
+        "name": "Zaeden"
+       },
+       {
+        "key": "mbid:72cbb076-2053-4649-ba52-eb4fe8826dd0",
+        "name": "Rupee"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

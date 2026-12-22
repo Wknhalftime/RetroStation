@@ -1,0 +1,35 @@
+{
+ "id": "24779038-3a92-4451-b796-0ccf22cc0aa8",
+ "name": "Left To Suffer/Judge & Jury",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "left",
+   "to",
+   "suffer",
+   "judge",
+   "jury"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "noah",
+    "acts": 1,
+    "holder": "mbid:72956623-0271-4892-acca-1506e95c714d",
+    "hits": []
+   }
+  ]
+ }
+}

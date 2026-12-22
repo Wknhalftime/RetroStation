@@ -1,0 +1,55 @@
+{
+ "id": "5b7676d4-4a82-40bc-af09-27c185f734ba",
+ "name": "ANDY SUMMERS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "andy",
+   "summers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "round midnight f sting",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7944ed53-2a58-4035-9b93-140a71e41c34",
+        "name": "Sting"
+       },
+       {
+        "key": "mbid:7d81816f-200c-47d3-a71d-4421b3185d45",
+        "name": "Andy Summers"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7d81816f-200c-47d3-a71d-4421b3185d45",
+        "name": "Andy Summers"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

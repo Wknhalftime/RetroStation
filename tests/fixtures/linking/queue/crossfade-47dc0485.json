@@ -1,0 +1,68 @@
+{
+ "id": "47dc0485-a084-4627-8d88-b9fd80c18394",
+ "name": "CROSSFADE",
+ "plays": 10599,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crossfade"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:79d60c41-8fe0-448c-9bec-3f43c10f860a",
+      "name": "Crossfade"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "drown you out",
+      "acts": 1
+     },
+     {
+      "title": "dead skin",
+      "acts": 1
+     },
+     {
+      "title": "starless",
+      "acts": 2
+     },
+     {
+      "title": "the deep end",
+      "acts": 1
+     },
+     {
+      "title": "the unknown",
+      "acts": 2
+     },
+     {
+      "title": "washing the world away",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

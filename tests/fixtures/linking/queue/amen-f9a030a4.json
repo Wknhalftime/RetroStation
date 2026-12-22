@@ -1,0 +1,76 @@
+{
+ "id": "f9a030a4-1a60-448c-bca2-7155ba653267",
+ "name": "AMEN",
+ "plays": 31,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "amen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bc5b810e-8699-4735-a6f0-e30de9756a81",
+      "name": "Amen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the price of reality",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc5b810e-8699-4735-a6f0-e30de9756a81",
+        "name": "Amen"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "californias bleeding",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc5b810e-8699-4735-a6f0-e30de9756a81",
+        "name": "Amen"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

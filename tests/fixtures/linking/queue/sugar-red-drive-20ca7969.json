@@ -1,0 +1,26 @@
+{
+ "id": "20ca7969-146f-4444-bfb4-35a500c1da0c",
+ "name": "SUGAR RED DRIVE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sugar",
+   "red",
+   "drive"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

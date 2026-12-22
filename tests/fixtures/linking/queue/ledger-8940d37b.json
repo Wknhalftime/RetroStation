@@ -1,0 +1,60 @@
+{
+ "id": "8940d37b-798c-4715-8a27-1d2f08135b72",
+ "name": "LEDGER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ledger"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1823d604-49c7-49c4-9438-281fd4ef6e3e",
+      "name": "LEDGER"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "not dead yet",
+    "acts": 1,
+    "holder": "mbid:d2b83114-af3e-4397-b570-10d81f1dd650",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1823d604-49c7-49c4-9438-281fd4ef6e3e",
+        "name": "LEDGER"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

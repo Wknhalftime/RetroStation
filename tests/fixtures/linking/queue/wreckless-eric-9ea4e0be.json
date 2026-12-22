@@ -1,0 +1,62 @@
+{
+ "id": "9ea4e0be-dd30-458d-936e-1d3c91044f0f",
+ "name": "WRECKLESS ERIC",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wreckless",
+   "eric"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b80f2162-c04e-400d-bc5f-124eacbd9fd2",
+      "name": "Wreckless Eric"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "whole wide world",
+    "acts": 1,
+    "holder": "mbid:b41b38d4-ef3e-4f37-8c75-cfe9af999696",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b80f2162-c04e-400d-bc5f-124eacbd9fd2",
+        "name": "Wreckless Eric"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

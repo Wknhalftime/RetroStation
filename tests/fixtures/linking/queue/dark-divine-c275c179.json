@@ -1,0 +1,62 @@
+{
+ "id": "c275c179-610c-4268-854d-fd1730b3d368",
+ "name": "DARK DIVINE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dark",
+   "divine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ba27e2d0-ca52-4e84-8130-a9ca10d15e74",
+      "name": "Dark Divine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "permanent",
+    "acts": 1,
+    "holder": "mbid:db008806-16f6-48fc-8521-3d953709689d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba27e2d0-ca52-4e84-8130-a9ca10d15e74",
+        "name": "Dark Divine"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

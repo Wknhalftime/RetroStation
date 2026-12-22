@@ -1,0 +1,74 @@
+{
+ "id": "aaf1d758-8b91-4e8f-8d74-10044ae9a5a0",
+ "name": "CAREY & LURRIE BELL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "carey",
+   "lurrie",
+   "bell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:02284ac3-460d-4c28-9bcd-2103ac75ede9",
+      "name": "Carey Bell"
+     },
+     {
+      "key": "mbid:eb9c7f54-740b-48bf-9b5e-e727e682b727",
+      "name": "Lurrie Bell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "bell"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "five long years",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:02284ac3-460d-4c28-9bcd-2103ac75ede9",
+        "name": "Carey Bell"
+       },
+       {
+        "key": "mbid:eb9c7f54-740b-48bf-9b5e-e727e682b727",
+        "name": "Lurrie Bell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

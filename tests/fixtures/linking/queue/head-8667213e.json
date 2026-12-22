@@ -1,0 +1,69 @@
+{
+ "id": "8667213e-94a5-4517-91ae-a40d8a31e05d",
+ "name": "HEAD",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "head"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c6f9dc60-8313-4a95-9edc-0b6913bf4159",
+      "name": "Brian \"Head\" Welch"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:9d4e0a6c-7b56-4c51-99e2-5bb03995c5b1",
+      "name": "American Head Charge"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "american",
+      "charge"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "loyalty",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

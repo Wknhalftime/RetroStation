@@ -1,0 +1,78 @@
+{
+ "id": "49ecec1d-7dcf-40de-89c0-01a9db754492",
+ "name": "HARRY BELAFONTE",
+ "plays": 38,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "harry",
+   "belafonte"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:49c48b7f-1ff1-4f02-a1aa-ca1254b46ef2",
+      "name": "Harry Belafonte"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "marys boy child",
+    "acts": 1,
+    "holder": "mbid:5403bf6e-bc1d-4e62-b31f-926a2bf66a14",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:49c48b7f-1ff1-4f02-a1aa-ca1254b46ef2",
+        "name": "Harry Belafonte"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "banana boat day o",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:49c48b7f-1ff1-4f02-a1aa-ca1254b46ef2",
+        "name": "Harry Belafonte"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

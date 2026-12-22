@@ -1,0 +1,80 @@
+{
+ "id": "351d59fc-1130-4801-b126-98c5e0f514f2",
+ "name": "WILL KIMBROUGH",
+ "plays": 11,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:5d2e1e95-88ac-4a89-b038-a7197c451274": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "will",
+   "kimbrough"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5d2e1e95-88ac-4a89-b038-a7197c451274",
+      "name": "Will Kimbrough"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "brand new song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5d2e1e95-88ac-4a89-b038-a7197c451274",
+        "name": "Will Kimbrough"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "warring ways",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5d2e1e95-88ac-4a89-b038-a7197c451274",
+        "name": "Will Kimbrough"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "5f6e95c0-01a8-44e3-a50c-6f1082f3b21c",
+ "name": "COMEBACK KID",
+ "plays": 12,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:6d152109-c447-446d-9a06-3621c920bebd": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "comeback",
+   "kid"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6d152109-c447-446d-9a06-3621c920bebd",
+      "name": "Comeback Kid"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "disruption",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6d152109-c447-446d-9a06-3621c920bebd",
+        "name": "Comeback Kid"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "do yourself a favor",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6d152109-c447-446d-9a06-3621c920bebd",
+        "name": "Comeback Kid"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "57abfb7c-ca51-45ee-a801-446f48806b64",
+ "name": "STEEL DRAGON",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "steel",
+   "dragon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5825b40-3d56-4ca6-b052-ce355bc36546",
+      "name": "Steel Dragon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "we all die young",
+    "acts": 1,
+    "holder": "mbid:91bcf2c8-b847-4620-85a2-83108de217b0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5825b40-3d56-4ca6-b052-ce355bc36546",
+        "name": "Steel Dragon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

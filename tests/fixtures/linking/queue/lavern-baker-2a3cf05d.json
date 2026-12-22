@@ -1,0 +1,75 @@
+{
+ "id": "2a3cf05d-f3fa-45ad-84d5-81d4590ef781",
+ "name": "LAVERN BAKER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lavern",
+   "baker"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:affa0adf-7be7-4944-b30d-a09baeb7dd28",
+      "name": "LaVern Baker"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tweedlee dee",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:affa0adf-7be7-4944-b30d-a09baeb7dd28",
+        "name": "LaVern Baker"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:affa0adf-7be7-4944-b30d-a09baeb7dd28",
+        "name": "LaVern Baker"
+       },
+       {
+        "key": "mbid:dcef0341-db31-4a3e-9346-53402f736ed3",
+        "name": "The Gliders"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

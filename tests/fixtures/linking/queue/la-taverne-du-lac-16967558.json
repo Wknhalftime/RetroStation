@@ -1,0 +1,66 @@
+{
+ "id": "16967558-722a-4cb9-960d-760126376c0c",
+ "name": "LA TAVERNE DU LAC",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "la",
+   "taverne",
+   "du",
+   "lac"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a5d2557a-b9f4-4e72-b5eb-0e8d3c863aa1",
+      "name": "La Taverne du Lac"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "magic single barrel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a5d2557a-b9f4-4e72-b5eb-0e8d3c863aa1",
+        "name": "La Taverne du Lac"
+       }
+      ],
+      "hits": 23
+     }
+    ]
+   }
+  ]
+ }
+}

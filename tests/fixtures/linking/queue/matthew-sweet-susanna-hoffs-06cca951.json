@@ -1,0 +1,94 @@
+{
+ "id": "06cca951-b97a-4516-b9d3-3689e8cc0728",
+ "name": "MATTHEW SWEET & SUSANNA HOFFS",
+ "plays": 65,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "matthew",
+   "sweet",
+   "susanna",
+   "hoffs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3fbcd2d3-3d78-470f-9e47-8f4d66da2474",
+      "name": "Matthew Sweet"
+     },
+     {
+      "key": "mbid:75936880-d5bd-47a3-b167-00d67c82a6c5",
+      "name": "Susanna Hoffs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "and your bird can sing",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3fbcd2d3-3d78-470f-9e47-8f4d66da2474",
+        "name": "Matthew Sweet"
+       },
+       {
+        "key": "mbid:75936880-d5bd-47a3-b167-00d67c82a6c5",
+        "name": "Susanna Hoffs"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "everybody knows this is",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3fbcd2d3-3d78-470f-9e47-8f4d66da2474",
+        "name": "Matthew Sweet"
+       },
+       {
+        "key": "mbid:75936880-d5bd-47a3-b167-00d67c82a6c5",
+        "name": "Susanna Hoffs"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

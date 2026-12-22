@@ -1,0 +1,80 @@
+{
+ "id": "43b0bb42-bbb8-4f2b-9c5b-7c27e59f757d",
+ "name": "SEPTEMBER MOURNING",
+ "plays": 12,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:0c2d795e-8f62-4b49-be81-5c1f564f3e29": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "september",
+   "mourning"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0c2d795e-8f62-4b49-be81-5c1f564f3e29",
+      "name": "September Mourning"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "children of fate",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0c2d795e-8f62-4b49-be81-5c1f564f3e29",
+        "name": "September Mourning"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "unholy",
+    "acts": 1,
+    "holder": "mbid:e1f1e33e-2e4c-4d43-b91b-7064068d3283",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0c2d795e-8f62-4b49-be81-5c1f564f3e29",
+        "name": "September Mourning"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

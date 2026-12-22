@@ -1,0 +1,32 @@
+{
+ "id": "3383c1a5-c78f-4b2f-bb94-8cd82a876813",
+ "name": "JOHNNY GONDESEN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "gondesen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "christmas is here",
+    "acts": 1,
+    "holder": "mbid:822e92ef-72ea-42e0-9af1-b987816b487a",
+    "hits": []
+   }
+  ]
+ }
+}

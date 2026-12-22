@@ -1,0 +1,102 @@
+{
+ "id": "ed09df55-f460-4dc5-9b96-8afacdcb789f",
+ "name": "ERIC BURDON & WAR",
+ "plays": 422,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eric",
+   "burdon",
+   "war"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3e6bbdb8-66c8-439c-a3d9-87391ce88740",
+      "name": "War"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "spill the wine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3e6bbdb8-66c8-439c-a3d9-87391ce88740",
+        "name": "War"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:70ac2314-d7d8-4435-b56c-9bad9a516642",
+        "name": "Eric Burdon"
+       },
+       {
+        "key": "mbid:3e6bbdb8-66c8-439c-a3d9-87391ce88740",
+        "name": "War"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:70ac2314-d7d8-4435-b56c-9bad9a516642",
+        "name": "Eric Burdon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "magic mountain",
+    "acts": 1,
+    "holder": "mbid:1801bd47-46ae-49ff-bfcd-6e01b562d880",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3e6bbdb8-66c8-439c-a3d9-87391ce88740",
+        "name": "War"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

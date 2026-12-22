@@ -1,0 +1,25 @@
+{
+ "id": "1e86bd32-e0c8-4e63-b8e9-31b09a021fc2",
+ "name": "MUTINY WITHIN",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mutiny",
+   "within"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

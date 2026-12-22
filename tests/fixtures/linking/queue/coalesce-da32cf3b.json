@@ -1,0 +1,76 @@
+{
+ "id": "da32cf3b-763b-4db8-85e4-a002a7fa5e61",
+ "name": "Coalesce",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "coalesce"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3d722ad8-1986-4ce0-bc98-d0864ef625f2",
+      "name": "Coalesce"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the plot against my love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3d722ad8-1986-4ce0-bc98-d0864ef625f2",
+        "name": "Coalesce"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "have patience",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3d722ad8-1986-4ce0-bc98-d0864ef625f2",
+        "name": "Coalesce"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "caf60eaf-d23d-441a-89b7-02c64cfb1f31",
+ "name": "The Browning",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "browning"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fb759bfb-34ec-4f1d-91f9-fd46549bc3cd",
+      "name": "The Browning"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ashamed",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb759bfb-34ec-4f1d-91f9-fd46549bc3cd",
+        "name": "The Browning"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "not alone evolved",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb759bfb-34ec-4f1d-91f9-fd46549bc3cd",
+        "name": "The Browning"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

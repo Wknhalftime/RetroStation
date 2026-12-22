@@ -1,0 +1,43 @@
+{
+ "id": "6cdd164e-e0b1-4650-92f6-cc887a87f74a",
+ "name": "S.O.D.",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sod"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "freddy krueger",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "bigger than the devil",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "speak english or die",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

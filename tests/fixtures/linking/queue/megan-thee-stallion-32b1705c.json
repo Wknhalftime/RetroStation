@@ -1,0 +1,77 @@
+{
+ "id": "32b1705c-968b-46df-aab5-096cbf8db523",
+ "name": "MEGAN THEE STALLION",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "megan",
+   "thee",
+   "stallion"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ee27b2d8-648c-4a9d-a68c-e55066959975",
+      "name": "Megan Thee Stallion"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cobra",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ee27b2d8-648c-4a9d-a68c-e55066959975",
+        "name": "Megan Thee Stallion"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ee27b2d8-648c-4a9d-a68c-e55066959975",
+        "name": "Megan Thee Stallion"
+       },
+       {
+        "key": "mbid:9c935736-7530-41e4-b776-1dbcf534c061",
+        "name": "Spiritbox"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

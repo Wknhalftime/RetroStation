@@ -1,0 +1,31 @@
+{
+ "id": "c2ba4eff-4915-4dee-8bfd-7f18e18bf346",
+ "name": "CHARMING",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "charming"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "to be loved",
+    "acts": 1,
+    "holder": "mbid:c5eb9407-caeb-4303-b383-6929aa94021c",
+    "hits": []
+   }
+  ]
+ }
+}

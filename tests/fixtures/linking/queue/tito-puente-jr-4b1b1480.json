@@ -1,0 +1,116 @@
+{
+ "id": "4b1b1480-8e4f-4049-9768-2d93c2af6e30",
+ "name": "TITO PUENTE, JR",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tito",
+   "puente",
+   "jr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0828884e-2ee6-4315-9dba-62172933a245",
+      "name": "Tito Puente, Jr."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "oye como va",
+    "acts": 1,
+    "holder": "mbid:9a3bf45c-347d-4630-894d-7cf3e8e0b632",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0828884e-2ee6-4315-9dba-62172933a245",
+        "name": "Tito Puente, Jr."
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:99d9a871-71a5-446c-8d68-8afec2649a0c",
+        "name": "Tito Puente, Jr. & The Latin Rhythm"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0828884e-2ee6-4315-9dba-62172933a245",
+        "name": "Tito Puente, Jr."
+       },
+       {
+        "key": "mbid:fb842eee-c5c8-4748-8da8-e33e17e5041d",
+        "name": "India"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:17798370-49ea-42e3-b806-59292f0768aa",
+        "name": "India Puente"
+       },
+       {
+        "key": "mbid:f19ad155-d809-4770-ab8d-7579467d9f55",
+        "name": "Tito Puente"
+       },
+       {
+        "key": "mbid:0828884e-2ee6-4315-9dba-62172933a245",
+        "name": "Tito Puente, Jr."
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0828884e-2ee6-4315-9dba-62172933a245",
+        "name": "Tito Puente, Jr."
+       },
+       {
+        "key": "mbid:84064ddf-9144-4891-9f13-9dc9b0382ee4",
+        "name": "Michael Stuart"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

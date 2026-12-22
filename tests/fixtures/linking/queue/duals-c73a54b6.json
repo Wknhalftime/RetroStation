@@ -1,0 +1,60 @@
+{
+ "id": "c73a54b6-2e24-4d0e-b98b-9c3658e19912",
+ "name": "DUALS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "duals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:62c98db5-d59c-4395-b8a8-7481715ae40f",
+      "name": "The Duals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "stick shift",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:62c98db5-d59c-4395-b8a8-7481715ae40f",
+        "name": "The Duals"
+       }
+      ],
+      "hits": 23
+     }
+    ]
+   }
+  ]
+ }
+}

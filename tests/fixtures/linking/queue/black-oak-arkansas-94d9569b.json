@@ -1,0 +1,64 @@
+{
+ "id": "94d9569b-0186-4bc5-a650-08d662f94e26",
+ "name": "BLACK OAK ARKANSAS",
+ "plays": 67,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "oak",
+   "arkansas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ff4b10b-4214-48b7-87b4-64394773bfcc",
+      "name": "Black Oak Arkansas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "jim dandy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ff4b10b-4214-48b7-87b4-64394773bfcc",
+        "name": "Black Oak Arkansas"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   }
+  ]
+ }
+}

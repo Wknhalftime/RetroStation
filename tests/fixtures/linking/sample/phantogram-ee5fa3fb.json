@@ -1,0 +1,104 @@
+{
+ "id": "ee5fa3fb-b75c-4f5a-9c8b-3edd4e8b4acd",
+ "name": "PHANTOGRAM",
+ "plays": 46,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:dfe78af2-779e-4137-826a-3073a16e3278": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "phantogram"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dfe78af2-779e-4137-826a-3073a16e3278",
+      "name": "Phantogram"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fall in love",
+    "acts": 1,
+    "holder": "mbid:5dca4d22-d6c8-4e70-8ca1-4543e43353c7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfe78af2-779e-4137-826a-3073a16e3278",
+        "name": "Phantogram"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dfe78af2-779e-4137-826a-3073a16e3278",
+        "name": "Phantogram"
+       },
+       {
+        "key": "mbid:cd955539-c357-49ee-ac45-2a414440613e",
+        "name": "HNTR"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "you dont get me high anymore",
+    "acts": 1,
+    "holder": "mbid:fabb37f8-eb2a-4cc1-a72a-b56935bbb72d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfe78af2-779e-4137-826a-3073a16e3278",
+        "name": "Phantogram"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dfe78af2-779e-4137-826a-3073a16e3278",
+        "name": "Phantogram"
+       },
+       {
+        "key": "mbid:4fb6cf2d-9524-4580-b351-73d0f1d6c559",
+        "name": "Joey Purp"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "6190d916-e10f-4b25-be2e-08010ac28478",
+ "name": "LE ROUX",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "le",
+   "roux"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5a90e001-84e3-4169-a72f-7861f92fac6a",
+      "name": "LeRoux"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nobody said it was easy",
+    "acts": 1,
+    "holder": "artist:1401e170-272f-4bd8-8600-4ffa265538f1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5a90e001-84e3-4169-a72f-7861f92fac6a",
+        "name": "LeRoux"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

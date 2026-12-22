@@ -1,0 +1,38 @@
+{
+ "id": "eb11f2ac-04ba-4407-a2f1-7c0d77c4114b",
+ "name": "KENNY RANKIN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kenny",
+   "rankin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "heres the rainy day",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "a sunday kind of love",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

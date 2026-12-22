@@ -1,0 +1,72 @@
+{
+ "id": "0ed9ea0f-5518-45cc-907f-2082e2ae7c5e",
+ "name": "Volbeat/King Diamond",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "volbeat",
+   "king",
+   "diamond"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4753fcb7-9270-493a-974d-8daca4e49125",
+      "name": "Volbeat"
+     },
+     {
+      "key": "mbid:02808ac2-15ad-4997-a33c-00ae94203e89",
+      "name": "King Diamond"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "room 24",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4753fcb7-9270-493a-974d-8daca4e49125",
+        "name": "Volbeat"
+       },
+       {
+        "key": "mbid:02808ac2-15ad-4997-a33c-00ae94203e89",
+        "name": "King Diamond"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

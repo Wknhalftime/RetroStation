@@ -1,0 +1,72 @@
+{
+ "id": "347d1953-8dfa-44c7-b1f7-ef344cff2237",
+ "name": "CHER/PETER CETERA",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cher",
+   "peter",
+   "cetera"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bfcc6d75-a6a5-4bc6-8282-47aec8531818",
+      "name": "Cher"
+     },
+     {
+      "key": "mbid:cdcd53c9-f37c-48cc-b7e3-dfe34be22e92",
+      "name": "Peter Cetera"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "after all",
+    "acts": 1,
+    "holder": "mbid:aa266ac7-d919-4132-982e-76cbd95591a7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bfcc6d75-a6a5-4bc6-8282-47aec8531818",
+        "name": "Cher"
+       },
+       {
+        "key": "mbid:cdcd53c9-f37c-48cc-b7e3-dfe34be22e92",
+        "name": "Peter Cetera"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

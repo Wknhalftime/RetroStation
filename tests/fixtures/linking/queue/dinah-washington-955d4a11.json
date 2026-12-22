@@ -1,0 +1,94 @@
+{
+ "id": "955d4a11-7d47-4ad5-b715-5ddf8de07e26",
+ "name": "DINAH WASHINGTON",
+ "plays": 77,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dinah",
+   "washington"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d385947d-c00d-4311-9cf1-a032a1d4040b",
+      "name": "Dinah Washington"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "is you is or is youremix",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "what a diffrence a day makes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d385947d-c00d-4311-9cf1-a032a1d4040b",
+        "name": "Dinah Washington"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d385947d-c00d-4311-9cf1-a032a1d4040b",
+        "name": "Dinah Washington"
+       },
+       {
+        "key": "mbid:30a51011-038f-48d6-a8dd-8a74dd45020b",
+        "name": "Belford Hendricks' Orchestra"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d385947d-c00d-4311-9cf1-a032a1d4040b",
+        "name": "Dinah Washington"
+       },
+       {
+        "key": "mbid:a87a87d5-dd6e-4dea-b9fd-cb6151bd6153",
+        "name": "Hal Mooney & His Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

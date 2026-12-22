@@ -1,0 +1,54 @@
+{
+ "id": "4d24f491-6fe1-47a9-a309-f269cf2cf812",
+ "name": "PORNO FOR PYROS",
+ "plays": 77,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:211ee5ca-67e3-4845-8313-6e6cbab95b1b": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "porno",
+   "for",
+   "pyros"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:211ee5ca-67e3-4845-8313-6e6cbab95b1b",
+      "name": "Porno for Pyros"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "tahitian moon",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

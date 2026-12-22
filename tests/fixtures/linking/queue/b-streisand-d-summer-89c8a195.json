@@ -1,0 +1,147 @@
+{
+ "id": "89c8a195-1f00-4d46-ac07-a50dbbb60dfd",
+ "name": "B. STREISAND/D. SUMMER",
+ "plays": 31,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "b",
+   "streisand",
+   "d",
+   "summer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b60527cc-54f3-4bbe-a01b-dcf34c95ae14",
+      "name": "Donna Summer"
+     },
+     {
+      "key": "mbid:56cd15a1-0d74-438b-8244-c96ffe1cae03",
+      "name": "Barbra Streisand"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no more tears enough is",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b60527cc-54f3-4bbe-a01b-dcf34c95ae14",
+        "name": "Donna Summer"
+       },
+       {
+        "key": "mbid:56cd15a1-0d74-438b-8244-c96ffe1cae03",
+        "name": "Barbra Streisand"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:05ec70a5-3858-4346-a649-fda0a297b8c1",
+        "name": "Shirley Bassey"
+       },
+       {
+        "key": "mbid:4d35ec15-f23a-4358-852a-3a5d5dd27e1b",
+        "name": "Boys Town Gang"
+       },
+       {
+        "key": "mbid:4d35ec15-f23a-4358-852a-3a5d5dd27e1b",
+        "name": "Boys Town Gang"
+       },
+       {
+        "key": "mbid:bfa07730-ddc7-435c-870b-0b7af60c9dd0",
+        "name": "Hazell Dean"
+       },
+       {
+        "key": "mbid:be540c02-7898-4b79-9acc-c8122c7d9e83",
+        "name": "Pet Shop Boys"
+       },
+       {
+        "key": "mbid:43b58c98-3779-4b04-9a23-1c95cca3a145",
+        "name": "Erasure"
+       },
+       {
+        "key": "mbid:43b58c98-3779-4b04-9a23-1c95cca3a145",
+        "name": "Erasure"
+       },
+       {
+        "key": "mbid:d6979bdf-e467-49d2-957c-de840b0aa6b8",
+        "name": "Man 2 Man"
+       },
+       {
+        "key": "mbid:8679b5bb-0a63-45af-9800-06b288108baa",
+        "name": "Man Parrish"
+       },
+       {
+        "key": "mbid:77cc643d-8e35-45e0-ae52-a8cf1e38f87a",
+        "name": "Patrick Hernandez"
+       },
+       {
+        "key": "mbid:b60527cc-54f3-4bbe-a01b-dcf34c95ae14",
+        "name": "Donna Summer"
+       },
+       {
+        "key": "mbid:56cd15a1-0d74-438b-8244-c96ffe1cae03",
+        "name": "Barbra Streisand"
+       },
+       {
+        "key": "mbid:b60527cc-54f3-4bbe-a01b-dcf34c95ae14",
+        "name": "Donna Summer"
+       },
+       {
+        "key": "mbid:f19d3d49-be22-4ca6-9903-64d86984fbf2",
+        "name": "Village People"
+       },
+       {
+        "key": "mbid:8bc23f36-2d1e-45c5-ad47-69e402b0923a",
+        "name": "The Weather Girls"
+       },
+       {
+        "key": "mbid:90c7177f-4be5-413d-aabd-d228934c2b9b",
+        "name": "Vengaboys"
+       },
+       {
+        "key": "mbid:90c7177f-4be5-413d-aabd-d228934c2b9b",
+        "name": "Vengaboys"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

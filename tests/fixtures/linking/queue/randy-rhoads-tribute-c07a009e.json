@@ -1,0 +1,26 @@
+{
+ "id": "c07a009e-0b69-4212-bf95-c45e06e70aa7",
+ "name": "RANDY RHOADS TRIBUTE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "randy",
+   "rhoads",
+   "tribute"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

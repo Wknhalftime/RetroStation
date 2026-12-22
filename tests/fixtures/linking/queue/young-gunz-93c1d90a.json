@@ -1,0 +1,181 @@
+{
+ "id": "93c1d90a-6cd8-40c3-9843-7c30171352b3",
+ "name": "YOUNG GUNZ",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "young",
+   "gunz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:41762041-1e55-48c8-8f77-45e342e52ba9",
+      "name": "Young Gunz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:41762041-1e55-48c8-8f77-45e342e52ba9",
+      "name": "Young Gunz"
+     },
+     {
+      "key": "mbid:e99e2d8a-4516-4b22-ab93-65ded3b58297",
+      "name": "Rell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "rell"
+     ],
+     "bystanders": [
+      "mbid:e99e2d8a-4516-4b22-ab93-65ded3b58297"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cant stop wont stop",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:41762041-1e55-48c8-8f77-45e342e52ba9",
+        "name": "Young Gunz"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:41762041-1e55-48c8-8f77-45e342e52ba9",
+        "name": "Young Gunz"
+       },
+       {
+        "key": "mbid:2c311e1d-5da3-4ffb-a46e-572981b5849f",
+        "name": "Chingy"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac",
+        "name": "JAŸ-Z"
+       },
+       {
+        "key": "mbid:41762041-1e55-48c8-8f77-45e342e52ba9",
+        "name": "Young Gunz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "no better love f rell",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:41762041-1e55-48c8-8f77-45e342e52ba9",
+        "name": "Young Gunz"
+       },
+       {
+        "key": "mbid:e99e2d8a-4516-4b22-ab93-65ded3b58297",
+        "name": "Rell"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:41762041-1e55-48c8-8f77-45e342e52ba9",
+        "name": "Young Gunz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "friday night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:41762041-1e55-48c8-8f77-45e342e52ba9",
+        "name": "Young Gunz"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:48b48175-5ffd-49a2-88e2-ca84118544ca",
+        "name": "Biz Markie"
+       },
+       {
+        "key": "mbid:cabb4fcf-4067-4ba5-908d-76ee66fcf0c6",
+        "name": "Diddy"
+       },
+       {
+        "key": "mbid:41762041-1e55-48c8-8f77-45e342e52ba9",
+        "name": "Young Gunz"
+       },
+       {
+        "key": "mbid:15d2ba47-d023-43da-808a-ceeb671bf8a5",
+        "name": "Planet Asia"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

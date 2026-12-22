@@ -1,0 +1,33 @@
+{
+ "id": "02393960-dca3-473d-ab8e-ea6ad94b2356",
+ "name": "BILLIE JOE ARMSTRONG",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billie",
+   "joe",
+   "armstrong"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "life during wartime",
+    "acts": 1,
+    "holder": "mbid:a94a7155-c79d-4409-9fcf-220cb0e4dc3a",
+    "hits": []
+   }
+  ]
+ }
+}

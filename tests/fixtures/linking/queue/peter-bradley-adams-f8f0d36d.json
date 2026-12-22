@@ -1,0 +1,80 @@
+{
+ "id": "f8f0d36d-4010-40bb-9fb4-ebce6d45f2d1",
+ "name": "PETER BRADLEY ADAMS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peter",
+   "bradley",
+   "adams"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2c9418b5-d563-404b-892c-9195aa861c4d",
+      "name": "Peter Bradley Adams"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one foot down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c9418b5-d563-404b-892c-9195aa861c4d",
+        "name": "Peter Bradley Adams"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "unreconciled",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c9418b5-d563-404b-892c-9195aa861c4d",
+        "name": "Peter Bradley Adams"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

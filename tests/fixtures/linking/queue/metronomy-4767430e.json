@@ -1,0 +1,60 @@
+{
+ "id": "4767430e-40e3-42cf-be73-f72ffd8bbd05",
+ "name": "METRONOMY",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "metronomy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:93eb7110-0bc9-4d3f-816b-4b52ef982ec8",
+      "name": "Metronomy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "look",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:93eb7110-0bc9-4d3f-816b-4b52ef982ec8",
+        "name": "Metronomy"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

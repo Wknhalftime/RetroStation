@@ -1,0 +1,76 @@
+{
+ "id": "ef58ed84-482d-416f-9fe0-b6274cac45ce",
+ "name": "EARLS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "earls"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:45230374-16fa-46ce-b078-2ff9b41d44c2",
+      "name": "The Earls"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "remember then",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:45230374-16fa-46ce-b078-2ff9b41d44c2",
+        "name": "The Earls"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "life is but a dream",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:45230374-16fa-46ce-b078-2ff9b41d44c2",
+        "name": "The Earls"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

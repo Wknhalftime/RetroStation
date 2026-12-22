@@ -1,0 +1,64 @@
+{
+ "id": "3a0d94df-ac39-4a9d-9bae-5f2d537764a7",
+ "name": "FANTASTIC JOHNNY C",
+ "plays": 55,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fantastic",
+   "johnny",
+   "c"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6be2ae8a-7748-4a37-96f8-521543127bb9",
+      "name": "The Fantastic Johnny C"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "boogaloo down broadway",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6be2ae8a-7748-4a37-96f8-521543127bb9",
+        "name": "The Fantastic Johnny C"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "075f21c4-bacd-410f-971b-11e8a8c903cb",
+ "name": "GOB IRON",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gob",
+   "iron"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:87c8f1dd-d10f-4778-951b-eb7823cd3ce5",
+      "name": "Gob Iron"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "buzz and grind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:87c8f1dd-d10f-4778-951b-eb7823cd3ce5",
+        "name": "Gob Iron"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "deaths black train",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:87c8f1dd-d10f-4778-951b-eb7823cd3ce5",
+        "name": "Gob Iron"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

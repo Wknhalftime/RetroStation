@@ -1,0 +1,66 @@
+{
+ "id": "d257f3e4-788d-4c79-9aa5-0c94262bb52f",
+ "name": "ROBBERS ON HIGH STREET",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robbers",
+   "on",
+   "high",
+   "street"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b063c5ed-fc5e-4cd2-a3ee-e09d6f31a841",
+      "name": "Robbers on High Street"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "japanese girls",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b063c5ed-fc5e-4cd2-a3ee-e09d6f31a841",
+        "name": "Robbers on High Street"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

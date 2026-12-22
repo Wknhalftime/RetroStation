@@ -1,0 +1,26 @@
+{
+ "id": "ed39c8c9-ebad-4a61-85d9-3f1f48656136",
+ "name": "FAMILY OF THE YEAR",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "family",
+   "of",
+   "year"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "7f981b8e-3f37-41a6-b9e6-31f17bacb4c2",
+ "name": "GENE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gene"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:38b6fae0-dd60-47c2-8f46-cf5023d23664",
+      "name": "Gene"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fill her up",
+    "acts": 1,
+    "holder": "mbid:7944ed53-2a58-4035-9b93-140a71e41c34",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:38b6fae0-dd60-47c2-8f46-cf5023d23664",
+        "name": "Gene"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

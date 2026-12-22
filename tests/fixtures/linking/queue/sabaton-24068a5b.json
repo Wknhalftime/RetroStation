@@ -1,0 +1,102 @@
+{
+ "id": "24068a5b-50ef-46ec-b610-4c2f32bf7357",
+ "name": "SABATON",
+ "plays": 350,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sabaton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:39a31de6-763d-48b6-a45c-f7cfad58ffd8",
+      "name": "Sabaton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "crossing thef nothing more",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:39a31de6-763d-48b6-a45c-f7cfad58ffd8",
+        "name": "Sabaton"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:39a31de6-763d-48b6-a45c-f7cfad58ffd8",
+        "name": "Sabaton"
+       },
+       {
+        "key": "mbid:6def3fa9-836f-4b50-8815-b96cc92e63b8",
+        "name": "Nothing More"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "crossing the rubicon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:39a31de6-763d-48b6-a45c-f7cfad58ffd8",
+        "name": "Sabaton"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:39a31de6-763d-48b6-a45c-f7cfad58ffd8",
+        "name": "Sabaton"
+       },
+       {
+        "key": "mbid:6def3fa9-836f-4b50-8815-b96cc92e63b8",
+        "name": "Nothing More"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

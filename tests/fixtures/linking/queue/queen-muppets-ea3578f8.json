@@ -1,0 +1,93 @@
+{
+ "id": "ea3578f8-b6ea-447e-93af-12903b3316b0",
+ "name": "QUEEN + MUPPETS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "queen",
+   "muppets"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+      "name": "Queen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "bohemian rhapsody",
+      "acts": 2
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+      "name": "Queen"
+     },
+     {
+      "key": "mbid:2ca340a6-e8f2-489d-90c2-f37c5c802d49",
+      "name": "The Muppets"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bohemian rhapsody",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+        "name": "Queen"
+       },
+       {
+        "key": "mbid:2ca340a6-e8f2-489d-90c2-f37c5c802d49",
+        "name": "The Muppets"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

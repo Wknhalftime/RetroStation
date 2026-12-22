@@ -1,0 +1,76 @@
+{
+ "id": "f3af2d84-b8db-4159-bc10-7860039673da",
+ "name": "UFO",
+ "plays": 95,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ufo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c0bf9e20-2872-4897-ad1f-0882b83272a0",
+      "name": "UFO"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "too hot to handle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c0bf9e20-2872-4897-ad1f-0882b83272a0",
+        "name": "UFO"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "doctor doctor",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c0bf9e20-2872-4897-ad1f-0882b83272a0",
+        "name": "UFO"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

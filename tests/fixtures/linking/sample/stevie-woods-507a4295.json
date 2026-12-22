@@ -1,0 +1,80 @@
+{
+ "id": "507a4295-a606-4f77-b767-bbe3c17dc4c4",
+ "name": "STEVIE WOODS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:8a90a540-fb2e-44cf-9c5e-d3055362f49e": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stevie",
+   "woods"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8a90a540-fb2e-44cf-9c5e-d3055362f49e",
+      "name": "Stevie Woods"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "steal the night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a90a540-fb2e-44cf-9c5e-d3055362f49e",
+        "name": "Stevie Woods"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "just cant win em all",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a90a540-fb2e-44cf-9c5e-d3055362f49e",
+        "name": "Stevie Woods"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

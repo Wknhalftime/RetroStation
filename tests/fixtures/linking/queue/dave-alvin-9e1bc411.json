@@ -1,0 +1,78 @@
+{
+ "id": "9e1bc411-f4e4-4d83-ae6a-5195017362d7",
+ "name": "DAVE ALVIN",
+ "plays": 31,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dave",
+   "alvin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:306ebc54-d11c-4bf4-9f37-27adc37d00b4",
+      "name": "Dave Alvin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "surfer girl",
+    "acts": 1,
+    "holder": "mbid:ebfc1398-8d96-47e3-82c3-f782abcdb13d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:306ebc54-d11c-4bf4-9f37-27adc37d00b4",
+        "name": "Dave Alvin"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "here in california",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:306ebc54-d11c-4bf4-9f37-27adc37d00b4",
+        "name": "Dave Alvin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

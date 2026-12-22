@@ -1,0 +1,76 @@
+{
+ "id": "5aa76f1e-bc41-4825-b460-56039bf30487",
+ "name": "FAINT",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "faint"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a1419808-65d3-4d40-998c-1a0bac65eabc",
+      "name": "The Faint"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i disappear",
+    "acts": 1,
+    "holder": "mbid:65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1419808-65d3-4d40-998c-1a0bac65eabc",
+        "name": "The Faint"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "agenda suicide",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1419808-65d3-4d40-998c-1a0bac65eabc",
+        "name": "The Faint"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

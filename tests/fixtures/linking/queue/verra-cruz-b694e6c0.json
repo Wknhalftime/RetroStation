@@ -1,0 +1,78 @@
+{
+ "id": "b694e6c0-b6f2-4dec-9eae-aa3daf2bd547",
+ "name": "VERRA CRUZ",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "verra",
+   "cruz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f21bf31e-5d0f-4173-9a2b-40c76db9ff0f",
+      "name": "Verra Cruz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "soul collides",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f21bf31e-5d0f-4173-9a2b-40c76db9ff0f",
+        "name": "Verra Cruz"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "rock and a hard place",
+    "acts": 1,
+    "holder": "mbid:b071f9fa-14b0-4217-8e97-eb41da73f598",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f21bf31e-5d0f-4173-9a2b-40c76db9ff0f",
+        "name": "Verra Cruz"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

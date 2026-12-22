@@ -1,0 +1,64 @@
+{
+ "id": "1416d688-aa70-41ce-ae4d-7c53ade162fd",
+ "name": "STRAWBERRY ALARM CLOCK",
+ "plays": 457,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "strawberry",
+   "alarm",
+   "clock"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fe0f43fb-3a33-4757-8633-cdd210c2874e",
+      "name": "Strawberry Alarm Clock"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "incense and peppermints",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fe0f43fb-3a33-4757-8633-cdd210c2874e",
+        "name": "Strawberry Alarm Clock"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

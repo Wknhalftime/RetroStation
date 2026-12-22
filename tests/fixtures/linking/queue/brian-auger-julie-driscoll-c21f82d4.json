@@ -1,0 +1,57 @@
+{
+ "id": "c21f82d4-8481-42c5-90f6-15054bfc7388",
+ "name": "BRIAN AUGER & JULIE DRISCOLL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brian",
+   "auger",
+   "julie",
+   "driscoll"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "season of the witch",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2344ef1e-c053-4c04-9333-15a860e76b60",
+        "name": "Julie Driscoll, Brian Auger & The Trinity"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ba3927d8-7091-4c8f-bb6d-694e8501bdee",
+        "name": "Julie Driscoll"
+       },
+       {
+        "key": "mbid:6c3412f5-aa21-4ecf-a641-9d9ae885b1e5",
+        "name": "Brian Auger & the Trinity"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

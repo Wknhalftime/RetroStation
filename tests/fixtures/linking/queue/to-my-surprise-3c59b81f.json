@@ -1,0 +1,64 @@
+{
+ "id": "3c59b81f-75d7-4214-b3f7-abd3541c1524",
+ "name": "TO MY SURPRISE",
+ "plays": 74,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "to",
+   "my",
+   "surprise"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c78fec7d-5be0-45ee-89bc-5c4e2f3ebd9b",
+      "name": "To My Surprise"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get it to go",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c78fec7d-5be0-45ee-89bc-5c4e2f3ebd9b",
+        "name": "To My Surprise"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

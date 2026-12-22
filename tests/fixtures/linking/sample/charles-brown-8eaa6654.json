@@ -1,0 +1,80 @@
+{
+ "id": "8eaa6654-5c6c-4407-b26e-b70f3f9de0a4",
+ "name": "CHARLES BROWN",
+ "plays": 28,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:dbc9229a-6fb7-43b1-9763-df1e87112a93": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "charles",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dbc9229a-6fb7-43b1-9763-df1e87112a93",
+      "name": "Charles Brown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fools paradise",
+    "acts": 1,
+    "holder": "mbid:ba7c4a1c-aa4e-488a-92dc-be92cb6bca6b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbc9229a-6fb7-43b1-9763-df1e87112a93",
+        "name": "Charles Brown"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "i cried last night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbc9229a-6fb7-43b1-9763-df1e87112a93",
+        "name": "Charles Brown"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

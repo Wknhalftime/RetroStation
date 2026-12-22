@@ -1,0 +1,78 @@
+{
+ "id": "4f2b70ee-ac2a-42e0-afe8-2d8acfe44688",
+ "name": "HEAVY TRASH",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "heavy",
+   "trash"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:647ce4d6-4c3d-4d82-bcfd-a344215949c8",
+      "name": "Heavy Trash"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mr kia",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:647ce4d6-4c3d-4d82-bcfd-a344215949c8",
+        "name": "Heavy Trash"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "justine alright",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:647ce4d6-4c3d-4d82-bcfd-a344215949c8",
+        "name": "Heavy Trash"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

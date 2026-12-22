@@ -1,0 +1,78 @@
+{
+ "id": "f05c852a-7fe8-4bb5-b76a-5863fd6cc0ee",
+ "name": "PRETTY RECKLESS",
+ "plays": 9797,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pretty",
+   "reckless"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:54f8c12e-571c-4c5a-9f79-5336b39e84b0",
+      "name": "The Pretty Reckless"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "heaven knows",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:54f8c12e-571c-4c5a-9f79-5336b39e84b0",
+        "name": "The Pretty Reckless"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "follow me down",
+    "acts": 1,
+    "holder": "mbid:ef964462-a926-4c7f-b99c-427da6bd0be3",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:54f8c12e-571c-4c5a-9f79-5336b39e84b0",
+        "name": "The Pretty Reckless"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

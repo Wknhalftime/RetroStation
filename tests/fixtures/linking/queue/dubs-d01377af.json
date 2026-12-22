@@ -1,0 +1,76 @@
+{
+ "id": "d01377af-1394-408b-94bc-b353509d83ed",
+ "name": "DUBS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dubs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ddcc458c-f921-4f13-8e37-7e431df6fb07",
+      "name": "The Dubs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "could this be magic",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ddcc458c-f921-4f13-8e37-7e431df6fb07",
+        "name": "The Dubs"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "dont ask me to be lonely",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ddcc458c-f921-4f13-8e37-7e431df6fb07",
+        "name": "The Dubs"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "id": "e3a239ae-488b-42c5-b82f-1f1aa617b6a9",
+ "name": "PARK SLOPE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "park",
+   "slope"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:90862d47-599c-4752-bd5e-c4bba19c5214",
+      "name": "Park Slope"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "la dee da dee",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:90862d47-599c-4752-bd5e-c4bba19c5214",
+        "name": "Park Slope"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:90862d47-599c-4752-bd5e-c4bba19c5214",
+        "name": "Park Slope"
+       },
+       {
+        "key": "mbid:a1e0edf1-335a-416e-bc2c-0710004850b5",
+        "name": "Lou$tar"
+       },
+       {
+        "key": "mbid:a0ed6250-155a-4a04-b234-286006add98b",
+        "name": "The HoodStars"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:90862d47-599c-4752-bd5e-c4bba19c5214",
+        "name": "Park Slope"
+       },
+       {
+        "key": "mbid:a1e0edf1-335a-416e-bc2c-0710004850b5",
+        "name": "Lou$tar"
+       },
+       {
+        "key": "mbid:d946e8f2-e8ca-475c-86cc-76ac69453cdf",
+        "name": "The HoolStars"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:90862d47-599c-4752-bd5e-c4bba19c5214",
+        "name": "Park Slope"
+       },
+       {
+        "key": "mbid:e11b2557-b5b9-43be-94c2-d74fc5958162",
+        "name": "Lou$tar and the HoodStars"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

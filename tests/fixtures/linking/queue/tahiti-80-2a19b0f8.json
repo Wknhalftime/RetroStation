@@ -1,0 +1,78 @@
+{
+ "id": "2a19b0f8-dd73-4441-b1ea-e01d882c876e",
+ "name": "TAHITI 80",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tahiti",
+   "80"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cbdbfa40-a839-4fa2-a5e1-dbd6e84fe1fd",
+      "name": "Tahiti 80"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get yourself together",
+    "acts": 1,
+    "holder": "mbid:d15721d8-56b4-453d-b506-fc915b14cba2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbdbfa40-a839-4fa2-a5e1-dbd6e84fe1fd",
+        "name": "Tahiti 80"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "a love from outer space",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbdbfa40-a839-4fa2-a5e1-dbd6e84fe1fd",
+        "name": "Tahiti 80"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

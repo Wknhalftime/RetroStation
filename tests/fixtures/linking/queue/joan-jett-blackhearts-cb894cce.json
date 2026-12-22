@@ -1,0 +1,56 @@
+{
+ "id": "cb894cce-3e65-4d4c-8718-929f43d74fa6",
+ "name": "JOAN JETT/BLACKHEARTS",
+ "plays": 5733,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joan",
+   "jett",
+   "blackhearts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:46e63d3b-d91b-4791-bb73-e9f638a45ea0",
+      "name": "Joan Jett & The Blackhearts"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "i love rock n roll",
+      "acts": 2
+     },
+     {
+      "title": "i hate myself for loving you",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

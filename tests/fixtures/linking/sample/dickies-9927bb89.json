@@ -1,0 +1,78 @@
+{
+ "id": "9927bb89-714a-412c-bf2c-86e2ef0874fa",
+ "name": "DICKIES",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:82eeb914-c61b-4477-81c2-a0bf8604f2de": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dickies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:82eeb914-c61b-4477-81c2-a0bf8604f2de",
+      "name": "The Dickies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you drive me ape you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82eeb914-c61b-4477-81c2-a0bf8604f2de",
+        "name": "The Dickies"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "gigantor",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82eeb914-c61b-4477-81c2-a0bf8604f2de",
+        "name": "The Dickies"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

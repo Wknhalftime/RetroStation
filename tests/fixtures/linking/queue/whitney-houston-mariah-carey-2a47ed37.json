@@ -1,0 +1,74 @@
+{
+ "id": "2a47ed37-446c-49f3-96f4-40ef1e986514",
+ "name": "WHITNEY HOUSTON/MARIAH CAREY",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "whitney",
+   "houston",
+   "mariah",
+   "carey"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:494e8d09-f85b-4543-892f-a5096aed1cd4",
+      "name": "Mariah Carey"
+     },
+     {
+      "key": "mbid:0307edfc-437c-4b48-8700-80680e66a228",
+      "name": "Whitney Houston"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "when you believe",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:494e8d09-f85b-4543-892f-a5096aed1cd4",
+        "name": "Mariah Carey"
+       },
+       {
+        "key": "mbid:0307edfc-437c-4b48-8700-80680e66a228",
+        "name": "Whitney Houston"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

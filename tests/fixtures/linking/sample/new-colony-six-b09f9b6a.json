@@ -1,0 +1,82 @@
+{
+ "id": "b09f9b6a-a916-4f09-b367-b583d88d3660",
+ "name": "NEW COLONY SIX",
+ "plays": 39,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:5341004d-42ae-4fe2-8e98-14af9daea43f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "new",
+   "colony",
+   "six"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5341004d-42ae-4fe2-8e98-14af9daea43f",
+      "name": "The New Colony Six"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "things id like to say",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5341004d-42ae-4fe2-8e98-14af9daea43f",
+        "name": "The New Colony Six"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "i will always think about you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5341004d-42ae-4fe2-8e98-14af9daea43f",
+        "name": "The New Colony Six"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

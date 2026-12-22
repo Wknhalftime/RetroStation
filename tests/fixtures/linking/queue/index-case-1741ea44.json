@@ -1,0 +1,78 @@
+{
+ "id": "1741ea44-c425-4bec-8699-3cd5b1a84f5e",
+ "name": "INDEX CASE",
+ "plays": 208,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "index",
+   "case"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b1dce897-e240-42df-a53f-b62c1a9811d1",
+      "name": "Index Case"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "deserver",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b1dce897-e240-42df-a53f-b62c1a9811d1",
+        "name": "Index Case"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "this city has got to pay",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b1dce897-e240-42df-a53f-b62c1a9811d1",
+        "name": "Index Case"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

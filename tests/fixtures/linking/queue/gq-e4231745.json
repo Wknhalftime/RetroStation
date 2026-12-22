@@ -1,0 +1,76 @@
+{
+ "id": "e4231745-41d4-4a7d-9158-25cde619afca",
+ "name": "GQ",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gq"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a5f87ed6-f0f2-485f-a1c7-7ff64c899724",
+      "name": "GQ"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "disco nights rock freak",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a5f87ed6-f0f2-485f-a1c7-7ff64c899724",
+        "name": "GQ"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "i do love you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a5f87ed6-f0f2-485f-a1c7-7ff64c899724",
+        "name": "GQ"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "ccb6491b-eb3b-4695-b411-a7f9628116fa",
+ "name": "IMPRESSIONS",
+ "plays": 44,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "impressions"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8af64037-6d26-4d24-afd8-7e085abb01b1",
+      "name": "The Impressions"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its all right",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8af64037-6d26-4d24-afd8-7e085abb01b1",
+        "name": "The Impressions"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "were a winner",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8af64037-6d26-4d24-afd8-7e085abb01b1",
+        "name": "The Impressions"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4dca4bb2-23ba-4103-97e6-5810311db33a",
+        "name": "Curtis Mayfield"
+       },
+       {
+        "key": "mbid:8af64037-6d26-4d24-afd8-7e085abb01b1",
+        "name": "The Impressions"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

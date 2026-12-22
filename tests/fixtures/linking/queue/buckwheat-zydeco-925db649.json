@@ -1,0 +1,78 @@
+{
+ "id": "925db649-668a-4390-b346-e9844dfad954",
+ "name": "BUCKWHEAT ZYDECO",
+ "plays": 36,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "buckwheat",
+   "zydeco"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ca2b920b-702a-4c4a-9e22-a07e052b4fd8",
+      "name": "Buckwheat Zydeco"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what you gonna do",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca2b920b-702a-4c4a-9e22-a07e052b4fd8",
+        "name": "Buckwheat Zydeco"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "the midnight special",
+    "acts": 1,
+    "holder": "mbid:109958eb-a335-4c5e-907e-597ff4c6af46",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca2b920b-702a-4c4a-9e22-a07e052b4fd8",
+        "name": "Buckwheat Zydeco"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "cb7820c1-fdd3-46e8-9dab-a61889f5bf22",
+ "name": "SARAH HARMER",
+ "plays": 50,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:c1839df6-1f9d-4469-bbda-7779cc3da7de": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sarah",
+   "harmer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c1839df6-1f9d-4469-bbda-7779cc3da7de",
+      "name": "Sarah Harmer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i am aglow",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c1839df6-1f9d-4469-bbda-7779cc3da7de",
+        "name": "Sarah Harmer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "im a mountain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c1839df6-1f9d-4469-bbda-7779cc3da7de",
+        "name": "Sarah Harmer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

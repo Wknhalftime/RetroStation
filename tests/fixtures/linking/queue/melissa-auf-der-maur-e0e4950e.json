@@ -1,0 +1,82 @@
+{
+ "id": "e0e4950e-5697-44ca-b60b-767093271191",
+ "name": "MELISSA AUF DER MAUR",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "melissa",
+   "auf",
+   "der",
+   "maur"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0a87ad5f-728a-4a0f-b461-5ab84f63cd94",
+      "name": "Melissa Auf der Maur"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "followed the waves",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0a87ad5f-728a-4a0f-b461-5ab84f63cd94",
+        "name": "Melissa Auf der Maur"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "ill be anything you want",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0a87ad5f-728a-4a0f-b461-5ab84f63cd94",
+        "name": "Melissa Auf der Maur"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

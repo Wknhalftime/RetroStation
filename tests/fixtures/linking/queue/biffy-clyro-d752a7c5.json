@@ -1,0 +1,78 @@
+{
+ "id": "d752a7c5-a95c-4c21-9a81-2b3b8a7b2377",
+ "name": "BIFFY CLYRO",
+ "plays": 238,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "biffy",
+   "clyro"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:892500b7-09a6-4049-ba92-2d192dd70563",
+      "name": "Biffy Clyro"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "instant history",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:892500b7-09a6-4049-ba92-2d192dd70563",
+        "name": "Biffy Clyro"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "tiny indoor fireworks",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:892500b7-09a6-4049-ba92-2d192dd70563",
+        "name": "Biffy Clyro"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

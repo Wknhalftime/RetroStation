@@ -1,0 +1,75 @@
+{
+ "id": "731fa511-2250-4cd0-bf61-aa5f1a2f916c",
+ "name": "DIGITAL ROCKERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "digital",
+   "rockers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:61f51bba-b32d-4ebd-afbe-d624d92d8923",
+      "name": "Digital Rockers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "because i love you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:61f51bba-b32d-4ebd-afbe-d624d92d8923",
+        "name": "Digital Rockers"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:286c60d0-cade-4782-b726-69b7a1f9e590",
+        "name": "Mark ’Oh"
+       },
+       {
+        "key": "mbid:61f51bba-b32d-4ebd-afbe-d624d92d8923",
+        "name": "Digital Rockers"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

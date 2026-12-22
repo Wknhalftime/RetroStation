@@ -1,0 +1,27 @@
+{
+ "id": "4ee1cc24-e548-445a-81e1-8721eac8d891",
+ "name": "STEPHEN TIN TIN DUFFY",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stephen",
+   "tin",
+   "tin",
+   "duffy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "46080fb7-57e3-41c5-ba0b-bd09584d853e",
+ "name": "LUCE",
+ "plays": 151,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "luce"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d80bc785-b200-43df-b071-1c120e4118cc",
+      "name": "Luce"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "good day",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d80bc785-b200-43df-b071-1c120e4118cc",
+        "name": "Luce"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "buy a dog",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d80bc785-b200-43df-b071-1c120e4118cc",
+        "name": "Luce"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

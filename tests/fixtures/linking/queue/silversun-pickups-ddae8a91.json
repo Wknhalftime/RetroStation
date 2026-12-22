@@ -1,0 +1,78 @@
+{
+ "id": "ddae8a91-a912-46b7-ad3b-7d2963e63445",
+ "name": "SILVERSUN PICKUPS",
+ "plays": 409,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "silversun",
+   "pickups"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5bd9f88-962e-4730-84a7-795592ba42e8",
+      "name": "Silversun Pickups"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "panic switch",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5bd9f88-962e-4730-84a7-795592ba42e8",
+        "name": "Silversun Pickups"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "lazy eye",
+    "acts": 1,
+    "holder": "mbid:e2c00c56-8365-4160-9f40-a64682917633",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5bd9f88-962e-4730-84a7-795592ba42e8",
+        "name": "Silversun Pickups"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

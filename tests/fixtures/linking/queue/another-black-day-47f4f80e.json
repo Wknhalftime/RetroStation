@@ -1,0 +1,86 @@
+{
+ "id": "47f4f80e-693d-4837-bb09-3d68c0719a33",
+ "name": "ANOTHER BLACK DAY",
+ "plays": 309,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "another",
+   "black",
+   "day"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:de8a1248-4f85-4d1a-8ac8-726d951e5001",
+      "name": "Another Black Day"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wicked souls",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "another black day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:de8a1248-4f85-4d1a-8ac8-726d951e5001",
+        "name": "Another Black Day"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "hallowed",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:de8a1248-4f85-4d1a-8ac8-726d951e5001",
+        "name": "Another Black Day"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

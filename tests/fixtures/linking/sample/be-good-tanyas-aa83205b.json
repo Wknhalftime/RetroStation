@@ -1,0 +1,82 @@
+{
+ "id": "aa83205b-1729-4012-bf1c-b8200183a9b7",
+ "name": "BE GOOD TANYAS",
+ "plays": 29,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:bf52f343-a752-4633-8521-9e99eaad8f9f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "be",
+   "good",
+   "tanyas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bf52f343-a752-4633-8521-9e99eaad8f9f",
+      "name": "The Be Good Tanyas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the littlest birds",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bf52f343-a752-4633-8521-9e99eaad8f9f",
+        "name": "The Be Good Tanyas"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "scattered leaves",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bf52f343-a752-4633-8521-9e99eaad8f9f",
+        "name": "The Be Good Tanyas"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

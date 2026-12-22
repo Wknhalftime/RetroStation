@@ -1,0 +1,78 @@
+{
+ "id": "dd39a822-f801-4394-ac0b-141fc1bc4878",
+ "name": "TOMMY KEENE",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tommy",
+   "keene"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:16008482-67b4-4470-8470-617db730e75c",
+      "name": "Tommy Keene"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "black and white new york",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:16008482-67b4-4470-8470-617db730e75c",
+        "name": "Tommy Keene"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "warren in the 60s",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:16008482-67b4-4470-8470-617db730e75c",
+        "name": "Tommy Keene"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

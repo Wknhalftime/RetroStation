@@ -1,0 +1,27 @@
+{
+ "id": "e0cdf39f-026b-41c3-864e-ea9bbaa354dd",
+ "name": "FROM SWORD TO SUNRISE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "from",
+   "sword",
+   "to",
+   "sunrise"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "c5ce6bfa-1394-49e6-8273-0632c36a93fb",
+ "name": "CUARTO PODER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cuarto",
+   "poder"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9f985acb-5382-464a-8d8c-65af393ed3ca",
+      "name": "Cuarto Poder"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "arenita playita",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9f985acb-5382-464a-8d8c-65af393ed3ca",
+        "name": "Cuarto Poder"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9f985acb-5382-464a-8d8c-65af393ed3ca",
+        "name": "Cuarto Poder"
+       },
+       {
+        "key": "mbid:dac606a0-a7ee-4ae0-9cba-91e8030e21fd",
+        "name": "ESKA"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

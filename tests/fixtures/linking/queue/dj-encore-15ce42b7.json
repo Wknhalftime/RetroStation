@@ -1,0 +1,96 @@
+{
+ "id": "15ce42b7-b022-4981-a321-2ea8fdc615fa",
+ "name": "DJ ENCORE",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dj",
+   "encore"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dcecd582-6f3c-42af-8f06-6a083c0629a9",
+      "name": "DJ Encore"
+     },
+     {
+      "key": "mbid:ee0e2eb2-7243-4948-8fcb-2ba183596b10",
+      "name": "Engelina"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "engelina"
+     ],
+     "bystanders": [
+      "mbid:ee0e2eb2-7243-4948-8fcb-2ba183596b10"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i see right through to you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcecd582-6f3c-42af-8f06-6a083c0629a9",
+        "name": "DJ Encore"
+       },
+       {
+        "key": "mbid:ee0e2eb2-7243-4948-8fcb-2ba183596b10",
+        "name": "Engelina"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dcecd582-6f3c-42af-8f06-6a083c0629a9",
+        "name": "DJ Encore"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dcecd582-6f3c-42af-8f06-6a083c0629a9",
+        "name": "DJ Encore"
+       },
+       {
+        "key": "mbid:02b12f06-9bfd-4b82-827e-680225622ec2",
+        "name": "Evangelina"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

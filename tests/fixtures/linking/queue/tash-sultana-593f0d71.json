@@ -1,0 +1,62 @@
+{
+ "id": "593f0d71-b819-45ad-b131-6ed66093d84f",
+ "name": "TASH SULTANA",
+ "plays": 36,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tash",
+   "sultana"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b3adc16a-abdb-4668-9b05-baabbf942db6",
+      "name": "Tash Sultana"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "jungle",
+    "acts": 1,
+    "holder": "mbid:0c502791-4ee9-4c5f-9696-0602b721ff3b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b3adc16a-abdb-4668-9b05-baabbf942db6",
+        "name": "Tash Sultana"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

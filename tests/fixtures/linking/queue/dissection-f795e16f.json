@@ -1,0 +1,85 @@
+{
+ "id": "f795e16f-cc2d-44ff-906f-f8578e2ec0c7",
+ "name": "Dissection",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dissection"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:92d48f3d-a9cb-4011-a002-2e9ac3a6843d",
+      "name": "Dissection"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "beyond the horizon",
+    "acts": 1,
+    "holder": "mbid:72c536dc-7137-4477-a521-567eeb840fa8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:92d48f3d-a9cb-4011-a002-2e9ac3a6843d",
+        "name": "Dissection"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "frozen",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:92d48f3d-a9cb-4011-a002-2e9ac3a6843d",
+        "name": "Dissection"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:16c6a686-2dbf-4af2-a3ef-dac763777683",
+        "name": "Spiritual Dissection"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

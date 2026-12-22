@@ -1,0 +1,80 @@
+{
+ "id": "6940eb21-fa4f-42da-ba9f-76b903a717e1",
+ "name": "Dead To Fall",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dead",
+   "to",
+   "fall"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:292afb50-fa91-49b1-9118-7784543e920e",
+      "name": "Dead to Fall"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all my heroes have failed me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:292afb50-fa91-49b1-9118-7784543e920e",
+        "name": "Dead to Fall"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "major rager",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:292afb50-fa91-49b1-9118-7784543e920e",
+        "name": "Dead to Fall"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

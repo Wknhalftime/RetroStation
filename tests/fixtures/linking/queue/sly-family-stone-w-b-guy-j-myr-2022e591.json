@@ -1,0 +1,62 @@
+{
+ "id": "2022e591-4ba6-493c-a119-cc610ebe9911",
+ "name": "SLY/FAMILY STONE W/B.GUY&J.MYR",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sly",
+   "family",
+   "stone",
+   "w",
+   "bguy",
+   "jmyr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b7ec4c54-1f93-4bf2-957f-7b9921ab84ea",
+      "name": "Sly & the Family Stone"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "you can make it if you try",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you can make it if you try",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

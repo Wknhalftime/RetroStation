@@ -1,0 +1,78 @@
+{
+ "id": "96e812e7-436b-4f20-a1a8-f03524db0082",
+ "name": "Mortician",
+ "plays": 4,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:e79731e0-4af1-4104-825e-e070b9592bf0": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mortician"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e79731e0-4af1-4104-825e-e070b9592bf0",
+      "name": "Mortician"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chainsaw dismemberment",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e79731e0-4af1-4104-825e-e070b9592bf0",
+        "name": "Mortician"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "camp blood",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e79731e0-4af1-4104-825e-e070b9592bf0",
+        "name": "Mortician"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

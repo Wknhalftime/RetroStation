@@ -1,0 +1,94 @@
+{
+ "id": "c7c4bce6-de42-4772-80eb-9465abff0909",
+ "name": "TOYS",
+ "plays": 352,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "toys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ca7c7521-5ed5-4df7-9302-d357c716f273",
+      "name": "The Toys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a lovers concerto",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca7c7521-5ed5-4df7-9302-d357c716f273",
+        "name": "The Toys"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c1aa2ec9-53e7-4d90-8d36-bac75832e986",
+        "name": "The Supremes"
+       },
+       {
+        "key": "mbid:5c316ada-0201-427f-8bb6-535ebe17cf85",
+        "name": "The Foundations"
+       },
+       {
+        "key": "mbid:ca7c7521-5ed5-4df7-9302-d357c716f273",
+        "name": "The Toys"
+       },
+       {
+        "key": "mbid:a42d3fd5-55de-4206-86c3-4fbb5404018f",
+        "name": "Neil Diamond"
+       },
+       {
+        "key": "mbid:113d4d03-0feb-466e-849c-283eeba18cf5",
+        "name": "Len Barry"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b82bdfab-f777-41eb-a1dc-a6ff78c1042e",
+        "name": "Toys"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

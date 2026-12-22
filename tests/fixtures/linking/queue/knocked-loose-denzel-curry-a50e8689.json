@@ -1,0 +1,74 @@
+{
+ "id": "a50e8689-6244-4b9b-9d82-0e79c1e37122",
+ "name": "Knocked Loose/Denzel Curry",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "knocked",
+   "loose",
+   "denzel",
+   "curry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9ca10859-49e2-44e3-b3d6-04c535207bc2",
+      "name": "Knocked Loose"
+     },
+     {
+      "key": "mbid:5f95440d-7737-4a36-9bcf-c05337f7129b",
+      "name": "Denzel Curry"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hive mind",
+    "acts": 1,
+    "holder": "mbid:a466c2a2-6517-42fb-a160-1087c3bafd9f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9ca10859-49e2-44e3-b3d6-04c535207bc2",
+        "name": "Knocked Loose"
+       },
+       {
+        "key": "mbid:5f95440d-7737-4a36-9bcf-c05337f7129b",
+        "name": "Denzel Curry"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

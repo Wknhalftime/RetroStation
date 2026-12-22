@@ -1,0 +1,35 @@
+{
+ "id": "02219973-bcfa-44e4-9723-4bf836547ebe",
+ "name": "DANIEL ASH VS ZAK AMBROSE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "daniel",
+   "ash",
+   "vs",
+   "zak",
+   "ambrose"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "rock on dirty queen",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

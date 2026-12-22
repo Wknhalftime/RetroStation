@@ -1,0 +1,60 @@
+{
+ "id": "67a5d3fd-77cd-409b-9042-c150de8c863a",
+ "name": "HAUNTED",
+ "plays": 46,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "haunted"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4a60824c-be84-44c5-8632-c0c2b2ff145f",
+      "name": "The Haunted"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "all against all",
+      "acts": 1
+     },
+     {
+      "title": "cutting teeth",
+      "acts": 1
+     },
+     {
+      "title": "in fire reborn",
+      "acts": 1
+     },
+     {
+      "title": "warhead",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

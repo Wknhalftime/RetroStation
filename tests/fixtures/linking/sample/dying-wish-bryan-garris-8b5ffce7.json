@@ -1,0 +1,61 @@
+{
+ "id": "8b5ffce7-6965-46a8-9f90-2fda4e1b4673",
+ "name": "Dying Wish/Bryan Garris",
+ "plays": 1,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:14b5c315-b255-490e-9445-f1f89532638d": "right",
+  "mbid:a13e51cc-e031-45aa-92e4-1c92520faa0a": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dying",
+   "wish",
+   "bryan",
+   "garris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a13e51cc-e031-45aa-92e4-1c92520faa0a",
+      "name": "Dying Wish"
+     },
+     {
+      "key": "mbid:14b5c315-b255-490e-9445-f1f89532638d",
+      "name": "Bryan Garris"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "enemies in red",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "c08cf478-cdde-4421-bc3a-5a7407ef264a",
+ "name": "SOPWITH CAMEL",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sopwith",
+   "camel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:79f4b406-57b0-4b91-a9ee-43f58c3d612d",
+      "name": "Sopwith Camel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hello hello",
+    "acts": 1,
+    "holder": "mbid:1fb4591d-8884-4e23-bfea-f1ac71199180",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:79f4b406-57b0-4b91-a9ee-43f58c3d612d",
+        "name": "Sopwith Camel"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

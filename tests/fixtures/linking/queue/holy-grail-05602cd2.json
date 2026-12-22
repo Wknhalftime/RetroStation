@@ -1,0 +1,62 @@
+{
+ "id": "05602cd2-b5dd-4c0c-9d5d-c811ccdc4b4f",
+ "name": "Holy Grail",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "holy",
+   "grail"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bcaeea9a-dbec-40ec-a44e-3b4953900440",
+      "name": "Holy Grail"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dark passenger",
+    "acts": 1,
+    "holder": "mbid:1c5b9bd6-76e8-4fe7-a6df-3bc0b5a452cc",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bcaeea9a-dbec-40ec-a44e-3b4953900440",
+        "name": "Holy Grail"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

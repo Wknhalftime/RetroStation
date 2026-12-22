@@ -1,0 +1,34 @@
+{
+ "id": "0fa6cdc3-a503-4f82-a64a-78958a18cfef",
+ "name": "KID ROCK/JACKYL&HYDE",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kid",
+   "rock",
+   "jackyl",
+   "hyde"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "pimp of the nation remix",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

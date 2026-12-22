@@ -1,0 +1,62 @@
+{
+ "id": "036c7f10-c784-4917-826e-731d4d7ec1c7",
+ "name": "40 Below Summer w/ Cris Machado",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "40",
+   "below",
+   "summer",
+   "w",
+   "cris",
+   "machado"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fe3a41fe-56ea-452c-a98c-0e6f12e7ded2",
+      "name": "40 Below Summer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "fe",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fe",
+    "acts": 1,
+    "holder": "mbid:fe3a41fe-56ea-452c-a98c-0e6f12e7ded2",
+    "hits": []
+   }
+  ]
+ }
+}

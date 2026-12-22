@@ -1,0 +1,104 @@
+{
+ "id": "01524ee9-da09-4594-9ebe-c35cb7e3272e",
+ "name": "GRIZZLY BEAR",
+ "plays": 65,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "grizzly",
+   "bear"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:59a7fbcb-ff74-494d-abd0-9c82359040c9",
+      "name": "Grizzly Bear"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "two weeks",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:59a7fbcb-ff74-494d-abd0-9c82359040c9",
+        "name": "Grizzly Bear"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3b02795b-bd2c-4aac-8f6c-e581514cc2d8",
+        "name": "dead prez"
+       },
+       {
+        "key": "mbid:59a7fbcb-ff74-494d-abd0-9c82359040c9",
+        "name": "Grizzly Bear"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:edb22f92-64cb-4075-bee6-4ffd03402858",
+        "name": "Asaad"
+       },
+       {
+        "key": "mbid:59a7fbcb-ff74-494d-abd0-9c82359040c9",
+        "name": "Grizzly Bear"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "mourning sound",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:59a7fbcb-ff74-494d-abd0-9c82359040c9",
+        "name": "Grizzly Bear"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

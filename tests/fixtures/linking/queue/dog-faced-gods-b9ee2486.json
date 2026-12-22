@@ -1,0 +1,52 @@
+{
+ "id": "b9ee2486-6dfe-4d2f-a9df-e83692b39e45",
+ "name": "DOG FACED GODS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dog",
+   "faced",
+   "gods"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "brings me down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1f04de19-ea9b-41b9-95a7-f9ac32ff8c52",
+        "name": "Dog Faced Gods"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ec6ebe4f-b145-478a-965f-a820c166c472",
+        "name": "Dog Faced Gods"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

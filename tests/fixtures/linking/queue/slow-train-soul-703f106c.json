@@ -1,0 +1,77 @@
+{
+ "id": "703f106c-f24b-47f2-b557-5d68a2d4533f",
+ "name": "SLOW TRAIN SOUL",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slow",
+   "train",
+   "soul"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:52546f37-8b28-4cc8-93e8-c3005a2483d6",
+      "name": "Slow Train Soul"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in the black of night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:52546f37-8b28-4cc8-93e8-c3005a2483d6",
+        "name": "Slow Train Soul"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:52546f37-8b28-4cc8-93e8-c3005a2483d6",
+        "name": "Slow Train Soul"
+       },
+       {
+        "key": "mbid:88948e41-fc84-4906-9467-62f7cb89f054",
+        "name": "Michelle Nichol"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

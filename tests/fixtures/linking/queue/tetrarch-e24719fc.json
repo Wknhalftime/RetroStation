@@ -1,0 +1,60 @@
+{
+ "id": "e24719fc-2624-49d5-a6cd-709663d46999",
+ "name": "TETRARCH",
+ "plays": 72,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tetrarch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:300c8332-addc-42d1-bd72-8ca758e14035",
+      "name": "Tetrarch"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "live not fantasize",
+      "acts": 1
+     },
+     {
+      "title": "im not right",
+      "acts": 1
+     },
+     {
+      "title": "negative noise",
+      "acts": 1
+     },
+     {
+      "title": "you never listen",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

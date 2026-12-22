@@ -1,0 +1,73 @@
+{
+ "id": "149cc639-d675-4de6-bbe4-902aaf97f524",
+ "name": "VARANO",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "varano"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cc1f9b9d-05ed-4686-a829-3612fcc00697",
+      "name": "Varano"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dead end street",
+    "acts": 1,
+    "holder": "mbid:17b53d9f-5c63-4a09-a593-dde4608e0db9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc1f9b9d-05ed-4686-a829-3612fcc00697",
+        "name": "Varano"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cc1f9b9d-05ed-4686-a829-3612fcc00697",
+        "name": "Varano"
+       },
+       {
+        "key": "mbid:dd024df7-3672-4154-8ad1-15854f6df7d3",
+        "name": "Unni Wilhelmsen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

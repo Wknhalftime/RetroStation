@@ -1,0 +1,80 @@
+{
+ "id": "35368d05-27de-432c-b9eb-c2952627ab42",
+ "name": "PAUL DAVIS",
+ "plays": 207,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:589963d6-366e-4d55-adae-41621b74cece": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "davis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:589963d6-366e-4d55-adae-41621b74cece",
+      "name": "Paul Davis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i go crazy",
+    "acts": 1,
+    "holder": "artist:e81b0025-af6a-4dee-80da-3c3c952b38b7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:589963d6-366e-4d55-adae-41621b74cece",
+        "name": "Paul Davis"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "65 love affair",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:589963d6-366e-4d55-adae-41621b74cece",
+        "name": "Paul Davis"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

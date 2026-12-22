@@ -1,0 +1,78 @@
+{
+ "id": "eece1c2f-cc1e-4706-a991-42df34453794",
+ "name": "EVE F/ ALICIA KEYS",
+ "plays": 919,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eve",
+   "f",
+   "alicia",
+   "keys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ac10f5e-2079-4435-b78f-dda6ecdeba15",
+      "name": "Eve"
+     },
+     {
+      "key": "mbid:8ef1df30-ae4f-4dbd-9351-1a32b208a01e",
+      "name": "Alicia Keys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "gangsta lovin",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gangsta lovin",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ac10f5e-2079-4435-b78f-dda6ecdeba15",
+        "name": "Eve"
+       },
+       {
+        "key": "mbid:8ef1df30-ae4f-4dbd-9351-1a32b208a01e",
+        "name": "Alicia Keys"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

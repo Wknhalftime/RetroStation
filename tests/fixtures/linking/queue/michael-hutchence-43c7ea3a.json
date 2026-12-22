@@ -1,0 +1,96 @@
+{
+ "id": "43c7ea3a-f0c6-4ff2-94b7-85e4e491d1f4",
+ "name": "MICHAEL HUTCHENCE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "hutchence"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
+      "name": "U2"
+     },
+     {
+      "key": "mbid:a535e609-f98e-4a11-9ae9-a6f56158e38f",
+      "name": "Michael Hutchence"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "u2"
+     ],
+     "bystanders": [
+      "mbid:a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "slide away f bono",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
+        "name": "U2"
+       },
+       {
+        "key": "mbid:a535e609-f98e-4a11-9ae9-a6f56158e38f",
+        "name": "Michael Hutchence"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a535e609-f98e-4a11-9ae9-a6f56158e38f",
+        "name": "Michael Hutchence"
+       },
+       {
+        "key": "mbid:7f347782-eb14-40c3-98e2-17b6e1bfe56c",
+        "name": "Bono"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a535e609-f98e-4a11-9ae9-a6f56158e38f",
+        "name": "Michael Hutchence"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

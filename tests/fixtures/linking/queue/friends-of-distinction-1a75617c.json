@@ -1,0 +1,80 @@
+{
+ "id": "1a75617c-86a6-4329-ae2b-a1dd8e9674f2",
+ "name": "FRIENDS OF DISTINCTION",
+ "plays": 196,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "friends",
+   "of",
+   "distinction"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ad6164d-d34a-4c58-8e09-53341b190e77",
+      "name": "The Friends of Distinction"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "grazing in the grass",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ad6164d-d34a-4c58-8e09-53341b190e77",
+        "name": "The Friends of Distinction"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   },
+   {
+    "title": "love or let me be lonely",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ad6164d-d34a-4c58-8e09-53341b190e77",
+        "name": "The Friends of Distinction"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

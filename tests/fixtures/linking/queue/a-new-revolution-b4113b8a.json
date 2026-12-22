@@ -1,0 +1,57 @@
+{
+ "id": "b4113b8a-25d5-4c98-a9f4-9c3685b46327",
+ "name": "A NEW REVOLUTION",
+ "plays": 141,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "new",
+   "revolution"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fb1876a6-8a69-4918-9ee6-5d197a353ef9",
+      "name": "Anew Revolution"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": true,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "saddest song",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "saddest song",
+    "acts": 1,
+    "holder": "mbid:fb1876a6-8a69-4918-9ee6-5d197a353ef9",
+    "hits": []
+   }
+  ]
+ }
+}

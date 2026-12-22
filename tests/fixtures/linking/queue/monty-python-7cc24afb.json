@@ -1,0 +1,91 @@
+{
+ "id": "7cc24afb-3d21-442b-8e02-2adbd0a15594",
+ "name": "MONTY PYTHON",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "monty",
+   "python"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4a5c8526-f8ec-43f1-97af-49722ad88394",
+      "name": "Monty Python"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lumberjack song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a5c8526-f8ec-43f1-97af-49722ad88394",
+        "name": "Monty Python"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4a5c8526-f8ec-43f1-97af-49722ad88394",
+        "name": "Monty Python"
+       },
+       {
+        "key": "mbid:065d44ce-48cf-4b1c-85ad-555d0345ba6e",
+        "name": "Tom Hanks"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "parrot oh not again",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a5c8526-f8ec-43f1-97af-49722ad88394",
+        "name": "Monty Python"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

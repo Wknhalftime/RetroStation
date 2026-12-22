@@ -1,0 +1,62 @@
+{
+ "id": "3abe6739-0034-4a5e-aeec-74dd2f829da9",
+ "name": "LIONEL CARTWRIGHT",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lionel",
+   "cartwright"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:63c95eaf-9d41-44ad-bb0b-8ef8b0758a7e",
+      "name": "Lionel Cartwright"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i watched it all on my radio",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:63c95eaf-9d41-44ad-bb0b-8ef8b0758a7e",
+        "name": "Lionel Cartwright"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

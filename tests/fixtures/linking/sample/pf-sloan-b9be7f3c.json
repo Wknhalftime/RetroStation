@@ -1,0 +1,110 @@
+{
+ "id": "b9be7f3c-1fd6-4ed0-a898-a654a5c3dcaa",
+ "name": "PF SLOAN",
+ "plays": 7,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:4a9b6d5d-cdaf-412b-8fa1-381f51b81a3f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pf",
+   "sloan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4a9b6d5d-cdaf-412b-8fa1-381f51b81a3f",
+      "name": "P.F. Sloan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "eve of destruction",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a9b6d5d-cdaf-412b-8fa1-381f51b81a3f",
+        "name": "P.F. Sloan"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4a9b6d5d-cdaf-412b-8fa1-381f51b81a3f",
+        "name": "P.F. Sloan"
+       },
+       {
+        "key": "mbid:98a35a4d-a845-4282-bc7c-5679f2bb9bd2",
+        "name": "Frank Black"
+       },
+       {
+        "key": "mbid:ae9156f5-1ed4-4c42-828b-fe1f7b1876a7",
+        "name": "Buddy Miller"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "halloween mary f f black",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a9b6d5d-cdaf-412b-8fa1-381f51b81a3f",
+        "name": "P.F. Sloan"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4a9b6d5d-cdaf-412b-8fa1-381f51b81a3f",
+        "name": "P.F. Sloan"
+       },
+       {
+        "key": "mbid:98a35a4d-a845-4282-bc7c-5679f2bb9bd2",
+        "name": "Frank Black"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

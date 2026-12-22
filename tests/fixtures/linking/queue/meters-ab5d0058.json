@@ -1,0 +1,94 @@
+{
+ "id": "ab5d0058-b418-453c-b8cb-221f9c6ff87e",
+ "name": "METERS",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "meters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:851827d6-ae31-4093-a166-1420cac610a4",
+      "name": "The Meters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "people say",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:851827d6-ae31-4093-a166-1420cac610a4",
+        "name": "The Meters"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8c1ab21a-7410-4d0c-8e81-80a74ff33533",
+        "name": "The Legendary Meters"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "cissy strut",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:851827d6-ae31-4093-a166-1420cac610a4",
+        "name": "The Meters"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2aeb9baf-1fe7-4074-8e9e-4db8debc538f",
+        "name": "The Killer Meters"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

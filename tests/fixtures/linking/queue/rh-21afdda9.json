@@ -1,0 +1,82 @@
+{
+ "id": "21afdda9-bd57-48e1-a4c2-d0b1a8842ed0",
+ "name": "RH+",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rh"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7c8a146e-6240-4057-a36c-a5e10e03b592",
+      "name": "RH+"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "driomoplatz",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "shuggie ortiz",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7c8a146e-6240-4057-a36c-a5e10e03b592",
+        "name": "RH+"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the sing of the golden urg",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7c8a146e-6240-4057-a36c-a5e10e03b592",
+        "name": "RH+"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

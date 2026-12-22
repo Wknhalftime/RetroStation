@@ -1,0 +1,80 @@
+{
+ "id": "24760849-97e7-44e5-b281-0dab465f9c7f",
+ "name": "YEAH YEAH YEAHS",
+ "plays": 180,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "yeah",
+   "yeah",
+   "yeahs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:584c04d2-4acc-491b-8a0a-e63133f4bfc4",
+      "name": "Yeah Yeah Yeahs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "zero",
+    "acts": 1,
+    "holder": "mbid:ba0d6274-db14-4ef5-b28d-657ebde1a396",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:584c04d2-4acc-491b-8a0a-e63133f4bfc4",
+        "name": "Yeah Yeah Yeahs"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "gold lion",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:584c04d2-4acc-491b-8a0a-e63133f4bfc4",
+        "name": "Yeah Yeah Yeahs"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

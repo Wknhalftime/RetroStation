@@ -1,0 +1,127 @@
+{
+ "id": "e1f97a49-2fb4-439b-be7b-1444e1ffb2b2",
+ "name": "C.J. CHENIER",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cj",
+   "chenier"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f5133038-c9d7-4fa2-8ec4-a44199571e25",
+      "name": "C.J. Chenier"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:60a00bd8-ba3b-41ae-a404-5299a7069046",
+      "name": "C.J. Chenier and the Red Hot Louisiana Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "red",
+      "hot",
+      "louisiana",
+      "band"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "man smart woman smarter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5133038-c9d7-4fa2-8ec4-a44199571e25",
+        "name": "C.J. Chenier"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:60a00bd8-ba3b-41ae-a404-5299a7069046",
+        "name": "C.J. Chenier and the Red Hot Louisiana Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "mixed up and confused",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:60a00bd8-ba3b-41ae-a404-5299a7069046",
+        "name": "C.J. Chenier and the Red Hot Louisiana Band"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "absolutely sweet marie",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5133038-c9d7-4fa2-8ec4-a44199571e25",
+        "name": "C.J. Chenier"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

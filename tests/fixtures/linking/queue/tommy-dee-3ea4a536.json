@@ -1,0 +1,101 @@
+{
+ "id": "3ea4a536-af51-4b59-bc78-218abc5acc42",
+ "name": "TOMMY DEE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tommy",
+   "dee"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6916a09d-9311-439a-bd02-2092758e5dde",
+      "name": "Tommy Dee"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "three stars",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6916a09d-9311-439a-bd02-2092758e5dde",
+        "name": "Tommy Dee"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3865b692-3b9c-48f3-a04b-dccef582a99b",
+        "name": "Tommy Dee with The Teen Tones"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6916a09d-9311-439a-bd02-2092758e5dde",
+        "name": "Tommy Dee"
+       },
+       {
+        "key": "mbid:a769ae19-d2a6-4aee-86ba-a14a0e49f2bb",
+        "name": "Carol Kay"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6916a09d-9311-439a-bd02-2092758e5dde",
+        "name": "Tommy Dee"
+       },
+       {
+        "key": "mbid:a769ae19-d2a6-4aee-86ba-a14a0e49f2bb",
+        "name": "Carol Kay"
+       },
+       {
+        "key": "mbid:fd1d4947-2e6a-4ebb-8c83-f79758daa619",
+        "name": "Harley Davis & The Teen-Aires"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

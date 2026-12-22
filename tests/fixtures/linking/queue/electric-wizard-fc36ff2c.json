@@ -1,0 +1,62 @@
+{
+ "id": "fc36ff2c-8e2b-49e5-b0d5-3300faf0405b",
+ "name": "Electric Wizard",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "electric",
+   "wizard"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:da7d57e6-0619-4f0f-8d15-d0b4195c3f55",
+      "name": "Electric Wizard"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "black mass",
+    "acts": 1,
+    "holder": "mbid:8925a01a-8608-411d-a90b-f3a52d061208",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:da7d57e6-0619-4f0f-8d15-d0b4195c3f55",
+        "name": "Electric Wizard"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

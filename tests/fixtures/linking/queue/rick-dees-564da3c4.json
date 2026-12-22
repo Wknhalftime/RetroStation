@@ -1,0 +1,67 @@
+{
+ "id": "564da3c4-83fd-483d-8771-d8f74762a65c",
+ "name": "RICK DEES",
+ "plays": 140,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rick",
+   "dees"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:16636bc5-051a-45c7-9479-eca5f3596d5f",
+      "name": "Rick Dees & His Cast of Idiots"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "his",
+      "cast",
+      "of",
+      "idiots"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "disco duck part i",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:16636bc5-051a-45c7-9479-eca5f3596d5f",
+        "name": "Rick Dees & His Cast of Idiots"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

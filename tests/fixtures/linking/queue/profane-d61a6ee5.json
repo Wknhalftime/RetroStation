@@ -1,0 +1,31 @@
+{
+ "id": "d61a6ee5-9e48-4815-8cd9-92788724b4dc",
+ "name": "PROFANE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "profane"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "assassin",
+    "acts": 1,
+    "holder": "mbid:9c9f1380-2516-4fc9-a3e6-f9f61941d090",
+    "hits": []
+   }
+  ]
+ }
+}

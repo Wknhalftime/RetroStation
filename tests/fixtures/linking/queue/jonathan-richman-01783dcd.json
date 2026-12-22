@@ -1,0 +1,84 @@
+{
+ "id": "01783dcd-e554-4606-86ca-07e0c5adab78",
+ "name": "JONATHAN RICHMAN",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jonathan",
+   "richman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bae34b81-9abd-416e-a720-fedc359df775",
+      "name": "Jonathan Richman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "road runner",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "i was dancing in the lesbian",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bae34b81-9abd-416e-a720-fedc359df775",
+        "name": "Jonathan Richman"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "parties in the usa",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bae34b81-9abd-416e-a720-fedc359df775",
+        "name": "Jonathan Richman"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

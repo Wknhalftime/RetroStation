@@ -1,0 +1,164 @@
+{
+ "id": "3f802418-e7e7-4239-ae55-f2814feb0a7a",
+ "name": "SLASH",
+ "plays": 1597,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slash"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5e7a7026-dfc5-4aba-8496-95140716f3db",
+      "name": "Slash"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:7ce51ba7-91f4-46aa-a030-1e22aaa7510d",
+      "name": "Slash featuring Myles Kennedy and the Conspirators"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "bent to fly",
+      "acts": 1
+     },
+     {
+      "title": "youre a lie",
+      "acts": 1
+     },
+     {
+      "title": "standing in the sun",
+      "acts": 1
+     },
+     {
+      "title": "anastasia",
+      "acts": 1
+     },
+     {
+      "title": "beneath the savage sun",
+      "acts": 1
+     },
+     {
+      "title": "wicked stone",
+      "acts": 1
+     },
+     {
+      "title": "the dissident",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:5e7a7026-dfc5-4aba-8496-95140716f3db",
+      "name": "Slash"
+     },
+     {
+      "key": "mbid:faf4cefb-036c-4c88-b93a-5b03dd0a0e6b",
+      "name": "Demi Lovato"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "demi",
+      "lovato"
+     ],
+     "bystanders": [
+      "mbid:faf4cefb-036c-4c88-b93a-5b03dd0a0e6b"
+     ]
+    },
+    "library_titles": [
+     {
+      "title": "papa was a rolling stone",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bent to fly",
+    "acts": 1,
+    "holder": "mbid:7ce51ba7-91f4-46aa-a030-1e22aaa7510d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ce51ba7-91f4-46aa-a030-1e22aaa7510d",
+        "name": "Slash featuring Myles Kennedy and the Conspirators"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5e7a7026-dfc5-4aba-8496-95140716f3db",
+        "name": "Slash"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "youre a lie",
+    "acts": 1,
+    "holder": "mbid:7ce51ba7-91f4-46aa-a030-1e22aaa7510d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ce51ba7-91f4-46aa-a030-1e22aaa7510d",
+        "name": "Slash featuring Myles Kennedy and the Conspirators"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "f445c502-bab8-437d-a73b-254fcfd02bb4",
+ "name": "FASTWAY",
+ "plays": 48,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fastway"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5fe748c-28e4-409f-84d6-732555d27ce1",
+      "name": "Fastway"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "easy livin",
+    "acts": 1,
+    "holder": "mbid:f1548c5b-329e-4036-921c-02213a04b525",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5fe748c-28e4-409f-84d6-732555d27ce1",
+        "name": "Fastway"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "trick or treat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5fe748c-28e4-409f-84d6-732555d27ce1",
+        "name": "Fastway"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

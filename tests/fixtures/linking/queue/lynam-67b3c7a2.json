@@ -1,0 +1,76 @@
+{
+ "id": "67b3c7a2-dd75-4e92-9f42-cfc7110a9806",
+ "name": "LYNAM",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lynam"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f2654270-f094-45c0-9b09-ae8e6ce228e2",
+      "name": "Lynam"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "white trash superstar",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2654270-f094-45c0-9b09-ae8e6ce228e2",
+        "name": "Lynam"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tanis change your mind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2654270-f094-45c0-9b09-ae8e6ce228e2",
+        "name": "Lynam"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

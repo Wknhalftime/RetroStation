@@ -1,0 +1,62 @@
+{
+ "id": "b7dc50d9-556a-4b62-ba5d-7359ad3c5776",
+ "name": "JESSE BELVIN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jesse",
+   "belvin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0199f646-7c2d-459a-b524-c04926386239",
+      "name": "Jesse Belvin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "goodnight my love",
+    "acts": 1,
+    "holder": "mbid:4d3279bc-b3de-45da-aa2c-2274ef08c6dd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0199f646-7c2d-459a-b524-c04926386239",
+        "name": "Jesse Belvin"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

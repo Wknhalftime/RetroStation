@@ -1,0 +1,52 @@
+{
+ "id": "d1447af3-0f22-492d-9de8-66e6e9dbaa6e",
+ "name": "RONNIE EARL & THE BROADCASTERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ronnie",
+   "earl",
+   "broadcasters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "abandoned",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a3652ec-5bac-4f65-940e-6d80e0161a8a",
+        "name": "Ronnie Earl and the Broadcasters"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6b2fe9ad-1c87-47cc-8607-3278f9d695f4",
+        "name": "Ronnie Earl"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

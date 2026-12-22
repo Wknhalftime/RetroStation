@@ -1,0 +1,76 @@
+{
+ "id": "cea830c2-f652-4ca1-9d6c-3462cd381bcb",
+ "name": "KOOKS",
+ "plays": 109,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kooks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f82f3a3e-29c2-42ca-b589-bc5dc210fa9e",
+      "name": "The Kooks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "she moves in her own way",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f82f3a3e-29c2-42ca-b589-bc5dc210fa9e",
+        "name": "The Kooks"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "be who you are",
+    "acts": 1,
+    "holder": "mbid:fb4fc5a6-cbe1-45ff-954c-ef45faceb54d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f82f3a3e-29c2-42ca-b589-bc5dc210fa9e",
+        "name": "The Kooks"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

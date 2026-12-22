@@ -1,0 +1,72 @@
+{
+ "id": "e08f6f96-1c10-4839-b312-bba80870ab5f",
+ "name": "T BONE BURNETT",
+ "plays": 146,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "t",
+   "bone",
+   "burnett"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b821dd8c-4583-4385-9293-6f1015b74ef9",
+      "name": "T‐Bone Burnett"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "baby dont you say you love me",
+      "acts": 1
+     },
+     {
+      "title": "palestine texas",
+      "acts": 1
+     },
+     {
+      "title": "zombieland",
+      "acts": 1
+     },
+     {
+      "title": "seven times hotter than fire",
+      "acts": 1
+     },
+     {
+      "title": "shaken rattled and rolled",
+      "acts": 1
+     },
+     {
+      "title": "fear country",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

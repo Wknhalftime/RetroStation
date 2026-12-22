@@ -1,0 +1,73 @@
+{
+ "id": "35c51d23-d498-4951-9785-7af6fe7deb0d",
+ "name": "ALTAN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "altan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e6211cf7-272f-4431-bbd3-40c081b992d4",
+      "name": "Altan"
+     },
+     {
+      "key": "mbid:ec37ecfe-65b4-49a4-83c7-ee1ccaeec2e3",
+      "name": "Vince Gill"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "vince",
+      "gill"
+     ],
+     "bystanders": [
+      "mbid:ec37ecfe-65b4-49a4-83c7-ee1ccaeec2e3"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lets heal f vince gill",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e6211cf7-272f-4431-bbd3-40c081b992d4",
+        "name": "Altan"
+       },
+       {
+        "key": "mbid:ec37ecfe-65b4-49a4-83c7-ee1ccaeec2e3",
+        "name": "Vince Gill"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

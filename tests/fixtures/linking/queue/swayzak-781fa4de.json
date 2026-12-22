@@ -1,0 +1,76 @@
+{
+ "id": "781fa4de-3bdd-4ee1-95a0-0210b42adbae",
+ "name": "SWAYZAK",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "swayzak"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2d91695d-a291-49d4-a028-2584edbf9bd6",
+      "name": "Swayzak"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "then theres her",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d91695d-a291-49d4-a028-2584edbf9bd6",
+        "name": "Swayzak"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "another way",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d91695d-a291-49d4-a028-2584edbf9bd6",
+        "name": "Swayzak"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

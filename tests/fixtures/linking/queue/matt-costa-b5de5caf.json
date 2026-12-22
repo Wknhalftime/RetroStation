@@ -1,0 +1,58 @@
+{
+ "id": "b5de5caf-1348-402f-ae35-ab806ed39edb",
+ "name": "MATT COSTA",
+ "plays": 60,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "matt",
+   "costa"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fa7ed4fb-fa39-4820-8ae1-5fe98bc2ef8d",
+      "name": "Matt Costa"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "cold december",
+      "acts": 1
+     },
+     {
+      "title": "astair",
+      "acts": 1
+     },
+     {
+      "title": "sweet rose",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

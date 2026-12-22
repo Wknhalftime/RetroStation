@@ -1,0 +1,84 @@
+{
+ "id": "460c82f1-9ce6-4e26-9162-720357f07033",
+ "name": "CLAP YOUR HANDS SAY YEAH",
+ "plays": 48,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "clap",
+   "your",
+   "hands",
+   "say",
+   "yeah"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4b2d6a23-034d-4a29-9bb9-d2462796da4e",
+      "name": "Clap Your Hands Say Yeah"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "over and over again",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b2d6a23-034d-4a29-9bb9-d2462796da4e",
+        "name": "Clap Your Hands Say Yeah"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "let the cool goddess rust away",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b2d6a23-034d-4a29-9bb9-d2462796da4e",
+        "name": "Clap Your Hands Say Yeah"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

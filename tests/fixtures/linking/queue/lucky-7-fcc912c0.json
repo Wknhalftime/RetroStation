@@ -1,0 +1,62 @@
+{
+ "id": "fcc912c0-177d-4028-a569-95a4a496c6bb",
+ "name": "LUCKY 7",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lucky",
+   "7"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0294d372-5574-43e7-ba04-ad649a5fd1b8",
+      "name": "Lucky 7"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "come monday",
+    "acts": 1,
+    "holder": "mbid:16fdd9af-467f-47ce-bd29-3413b445b90f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0294d372-5574-43e7-ba04-ad649a5fd1b8",
+        "name": "Lucky 7"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

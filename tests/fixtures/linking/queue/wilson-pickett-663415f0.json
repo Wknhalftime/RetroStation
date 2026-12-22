@@ -1,0 +1,78 @@
+{
+ "id": "663415f0-5674-40bf-beac-b4fe0dfe0960",
+ "name": "WILSON PICKETT",
+ "plays": 2908,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wilson",
+   "pickett"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fc6214b3-6d82-4803-be74-01ece1723e42",
+      "name": "Wilson Pickett"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "land of 1000 dances",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fc6214b3-6d82-4803-be74-01ece1723e42",
+        "name": "Wilson Pickett"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "funky broadway",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fc6214b3-6d82-4803-be74-01ece1723e42",
+        "name": "Wilson Pickett"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

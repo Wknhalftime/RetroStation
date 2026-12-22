@@ -1,0 +1,78 @@
+{
+ "id": "d455c673-e6d0-40b6-ba68-60ba6dc15e6a",
+ "name": "ACCIDENT EXPERIMENT",
+ "plays": 373,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "accident",
+   "experiment"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ead8e628-8d63-4e93-8349-d0f99b8b242a",
+      "name": "The Accident Experiment"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sick love letter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ead8e628-8d63-4e93-8349-d0f99b8b242a",
+        "name": "The Accident Experiment"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "mind death machine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ead8e628-8d63-4e93-8349-d0f99b8b242a",
+        "name": "The Accident Experiment"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "5a76d4b0-34c4-43f1-97a7-ac39ef5eb33d",
+ "name": "EARTHA KITT",
+ "plays": 29,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eartha",
+   "kitt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "aa7788d1-b6e1-4cd5-a893-f5970346a677",
+ "name": "Dismember",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dismember"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:49c15d5f-469e-469c-ae94-89e8d31106dd",
+      "name": "Dismember"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "override of the overture",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:49c15d5f-469e-469c-ae94-89e8d31106dd",
+        "name": "Dismember"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "casket garden",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:49c15d5f-469e-469c-ae94-89e8d31106dd",
+        "name": "Dismember"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

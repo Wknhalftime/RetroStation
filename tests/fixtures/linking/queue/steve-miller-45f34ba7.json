@@ -1,0 +1,88 @@
+{
+ "id": "45f34ba7-6d57-4070-b090-68185694e81a",
+ "name": "STEVE MILLER",
+ "plays": 16640,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "steve",
+   "miller"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e57f0cac-4f56-473c-8d7e-d93f753fd586",
+      "name": "Steve Miller Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "band"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "rockn me",
+      "acts": 1
+     },
+     {
+      "title": "jet airliner",
+      "acts": 1
+     },
+     {
+      "title": "fly like an eagle",
+      "acts": 2
+     },
+     {
+      "title": "take the money and run",
+      "acts": 2
+     },
+     {
+      "title": "abracadabra",
+      "acts": 2
+     },
+     {
+      "title": "swingtown",
+      "acts": 1
+     },
+     {
+      "title": "jungle love",
+      "acts": 2
+     },
+     {
+      "title": "space intro",
+      "acts": 1
+     },
+     {
+      "title": "your cash aint nothin but",
+      "acts": 2
+     },
+     {
+      "title": "wild mountain honey",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

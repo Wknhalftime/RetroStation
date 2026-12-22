@@ -1,0 +1,62 @@
+{
+ "id": "0edcce21-7c96-4537-bb71-b87d767fa99f",
+ "name": "BUCKNER & GARCIA",
+ "plays": 59,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "buckner",
+   "garcia"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:506c5d6d-b410-4ade-9f8f-04b72a2551b7",
+      "name": "Buckner & Garcia"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pac man fever",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:506c5d6d-b410-4ade-9f8f-04b72a2551b7",
+        "name": "Buckner & Garcia"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

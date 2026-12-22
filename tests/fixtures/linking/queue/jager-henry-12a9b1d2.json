@@ -1,0 +1,55 @@
+{
+ "id": "12a9b1d2-628e-4280-874a-cc0470f8b49d",
+ "name": "JAGER HENRY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jager",
+   "henry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "heart of thorns f lil lotus",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:30ead4a0-7d15-4fd9-8b98-61553cf1c6ba",
+        "name": "Jager Henry"
+       },
+       {
+        "key": "mbid:260df4c8-c25c-4018-8cf9-76be0bd39d02",
+        "name": "LiL Lotus"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:30ead4a0-7d15-4fd9-8b98-61553cf1c6ba",
+        "name": "Jager Henry"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

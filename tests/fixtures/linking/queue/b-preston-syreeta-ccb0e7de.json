@@ -1,0 +1,72 @@
+{
+ "id": "ccb0e7de-022c-4b11-93b8-dfd7a9fb42a0",
+ "name": "B. PRESTON & SYREETA",
+ "plays": 29,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "b",
+   "preston",
+   "syreeta"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8a7cf497-dc5c-4523-932d-3fcbc9a69d38",
+      "name": "Billy Preston"
+     },
+     {
+      "key": "mbid:5cfeec75-f6e2-439c-946d-5317334cdc6c",
+      "name": "Syreeta"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "with you im born again",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a7cf497-dc5c-4523-932d-3fcbc9a69d38",
+        "name": "Billy Preston"
+       },
+       {
+        "key": "mbid:5cfeec75-f6e2-439c-946d-5317334cdc6c",
+        "name": "Syreeta"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

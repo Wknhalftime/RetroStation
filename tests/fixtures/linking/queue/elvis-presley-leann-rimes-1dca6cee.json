@@ -1,0 +1,27 @@
+{
+ "id": "1dca6cee-cf40-42d2-9cef-0e52d7624c69",
+ "name": "ELVIS PRESLEY/LEANN RIMES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "elvis",
+   "presley",
+   "leann",
+   "rimes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

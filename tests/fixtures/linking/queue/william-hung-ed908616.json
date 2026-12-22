@@ -1,0 +1,109 @@
+{
+ "id": "ed908616-f613-4739-9a78-9e5d5b1cf796",
+ "name": "WILLIAM HUNG",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "william",
+   "hung"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e41fa57c-cfde-4986-ac69-994c0b55f228",
+      "name": "William Hung"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:e41fa57c-cfde-4986-ac69-994c0b55f228",
+      "name": "William Hung"
+     },
+     {
+      "key": "mbid:ad820bcb-e4df-4b77-bec4-bd543f8d4fba",
+      "name": "The Gonnabees"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "gonnabees"
+     ],
+     "bystanders": [
+      "mbid:ad820bcb-e4df-4b77-bec4-bd543f8d4fba"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rocket man",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e41fa57c-cfde-4986-ac69-994c0b55f228",
+        "name": "William Hung"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "ymca",
+    "acts": 1,
+    "holder": "mbid:f19d3d49-be22-4ca6-9903-64d86984fbf2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e41fa57c-cfde-4986-ac69-994c0b55f228",
+        "name": "William Hung"
+       },
+       {
+        "key": "mbid:ad820bcb-e4df-4b77-bec4-bd543f8d4fba",
+        "name": "The Gonnabees"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

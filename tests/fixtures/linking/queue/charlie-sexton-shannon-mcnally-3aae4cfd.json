@@ -1,0 +1,100 @@
+{
+ "id": "3aae4cfd-b32d-4d62-b0fc-0241b4860a06",
+ "name": "CHARLIE SEXTON/SHANNON MCNALLY",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "charlie",
+   "sexton",
+   "shannon",
+   "mcnally"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dbc4f242-5402-4801-abdb-091e313ad6cc",
+      "name": "Charlie Sexton"
+     },
+     {
+      "key": "mbid:0fecf18b-9461-4927-b7d7-45df236baf98",
+      "name": "Shannon McNally"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "biloxi",
+    "acts": 1,
+    "holder": "mbid:16fdd9af-467f-47ce-bd29-3413b445b90f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbc4f242-5402-4801-abdb-091e313ad6cc",
+        "name": "Charlie Sexton"
+       },
+       {
+        "key": "mbid:0fecf18b-9461-4927-b7d7-45df236baf98",
+        "name": "Shannon McNally"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "burn 06",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "no place to fall",
+    "acts": 1,
+    "holder": "mbid:e4b3177f-8131-462f-805a-5d2583a69bac",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbc4f242-5402-4801-abdb-091e313ad6cc",
+        "name": "Charlie Sexton"
+       },
+       {
+        "key": "mbid:0fecf18b-9461-4927-b7d7-45df236baf98",
+        "name": "Shannon McNally"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "id": "17f6b0de-f0f8-47a6-89e4-b7456dbccaaa",
+ "name": "THE END",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "end"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3da53e3a-4055-4756-ae7f-3d800bf1a7f0",
+      "name": "The End"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:83c8887c-0c90-4e76-9c7f-ec72c02d8ed5",
+      "name": "END"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "throwing stones",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3da53e3a-4055-4756-ae7f-3d800bf1a7f0",
+        "name": "The End"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "gaping wounds of earth",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83c8887c-0c90-4e76-9c7f-ec72c02d8ed5",
+        "name": "END"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "id": "b45cf67b-116e-42e8-b61b-82cfc0eeeaa4",
+ "name": "HUEY 'PIANO' SMITH",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "huey",
+   "piano",
+   "smith"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b935e5c5-3f0d-4de1-b9a1-cd19fd4696cc",
+      "name": "Huey “Piano” Smith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:91120af3-5f27-46da-a105-2d28d453b973",
+      "name": "Huey “Piano” Smith & His Clowns"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "his",
+      "clowns"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont you just know it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b935e5c5-3f0d-4de1-b9a1-cd19fd4696cc",
+        "name": "Huey “Piano” Smith"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:91120af3-5f27-46da-a105-2d28d453b973",
+        "name": "Huey “Piano” Smith & His Clowns"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "rocking pneumonia and the",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:91120af3-5f27-46da-a105-2d28d453b973",
+        "name": "Huey “Piano” Smith & His Clowns"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b935e5c5-3f0d-4de1-b9a1-cd19fd4696cc",
+        "name": "Huey “Piano” Smith"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

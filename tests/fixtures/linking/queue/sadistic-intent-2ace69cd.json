@@ -1,0 +1,62 @@
+{
+ "id": "2ace69cd-399e-4e46-b606-dc45b4ad908e",
+ "name": "Sadistic Intent",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sadistic",
+   "intent"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b16573b8-6898-43a9-86fa-5621d51a585d",
+      "name": "Sadistic Intent"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "necrophiliac",
+    "acts": 1,
+    "holder": "mbid:bdacc37b-8633-4bf8-9dd5-4662ee651aec",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b16573b8-6898-43a9-86fa-5621d51a585d",
+        "name": "Sadistic Intent"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

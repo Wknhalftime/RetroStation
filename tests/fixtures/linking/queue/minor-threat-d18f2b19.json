@@ -1,0 +1,91 @@
+{
+ "id": "d18f2b19-3025-49bd-882f-6ee3d736f8d0",
+ "name": "MINOR THREAT",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "minor",
+   "threat"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:09037f07-42bc-46ac-a1ee-37f834451fee",
+      "name": "Minor Threat"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in my eyes",
+    "acts": 1,
+    "holder": "mbid:3798b104-01cb-484c-a3b0-56adc6399b80",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:09037f07-42bc-46ac-a1ee-37f834451fee",
+        "name": "Minor Threat"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:09037f07-42bc-46ac-a1ee-37f834451fee",
+        "name": "Minor Threat"
+       },
+       {
+        "key": "mbid:3a13b4b9-00cf-4b4c-bc6b-8101190d3c8c",
+        "name": "Subhumans"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "screaming at a wall",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:09037f07-42bc-46ac-a1ee-37f834451fee",
+        "name": "Minor Threat"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

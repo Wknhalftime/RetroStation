@@ -1,0 +1,74 @@
+{
+ "id": "f42cd316-ff32-4bc2-a910-8a79e9af8e85",
+ "name": "TONY BENNETT/ELVIS COSTELLO",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tony",
+   "bennett",
+   "elvis",
+   "costello"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8be0594f-8c13-46bb-ab06-f93ffba5c776",
+      "name": "Tony Bennett"
+     },
+     {
+      "key": "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba",
+      "name": "Elvis Costello"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "are you havin any fun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8be0594f-8c13-46bb-ab06-f93ffba5c776",
+        "name": "Tony Bennett"
+       },
+       {
+        "key": "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba",
+        "name": "Elvis Costello"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "33659ad3-6b8c-4ec4-a7f9-11dd74aeb682",
+ "name": "LIGHTHOUSE",
+ "plays": 27,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lighthouse"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dc7aafa5-423a-4e87-8778-b8c51e3612c6",
+      "name": "Lighthouse"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one fine morning",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc7aafa5-423a-4e87-8778-b8c51e3612c6",
+        "name": "Lighthouse"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   },
+   {
+    "title": "sunny days",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc7aafa5-423a-4e87-8778-b8c51e3612c6",
+        "name": "Lighthouse"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

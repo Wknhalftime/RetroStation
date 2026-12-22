@@ -1,0 +1,74 @@
+{
+ "id": "42526d7d-5ef0-4618-952c-eb30638fcddb",
+ "name": "LEO KOTTKE/MIKE GORDON",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "leo",
+   "kottke",
+   "mike",
+   "gordon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1a21878d-05b1-4983-a059-7cf3abee04b7",
+      "name": "Leo Kottke"
+     },
+     {
+      "key": "mbid:c172276a-fcbf-4477-894a-f37d1582557e",
+      "name": "Mike Gordon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sweet emotion",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a21878d-05b1-4983-a059-7cf3abee04b7",
+        "name": "Leo Kottke"
+       },
+       {
+        "key": "mbid:c172276a-fcbf-4477-894a-f37d1582557e",
+        "name": "Mike Gordon"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

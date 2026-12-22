@@ -1,0 +1,82 @@
+{
+ "id": "af4820ea-7b49-4a89-aad6-8a4cf4e8648a",
+ "name": "TOM MORELLO: THE NIGHTWATCHMAN",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:4b87ac1e-ed88-4951-9c52-6f3f7713f67d": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tom",
+   "morello",
+   "nightwatchman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4b87ac1e-ed88-4951-9c52-6f3f7713f67d",
+      "name": "Tom Morello: The Nightwatchman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "midnight in the city of",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b87ac1e-ed88-4951-9c52-6f3f7713f67d",
+        "name": "Tom Morello: The Nightwatchman"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the fabled city",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b87ac1e-ed88-4951-9c52-6f3f7713f67d",
+        "name": "Tom Morello: The Nightwatchman"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

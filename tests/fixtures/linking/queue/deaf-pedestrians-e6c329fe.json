@@ -1,0 +1,78 @@
+{
+ "id": "e6c329fe-472a-41c6-aa8a-6dd3c9a8bddb",
+ "name": "DEAF PEDESTRIANS",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "deaf",
+   "pedestrians"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:29395399-270e-4dd8-90af-1d361dbfbf45",
+      "name": "Deaf Pedestrians"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "15 beers ago",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29395399-270e-4dd8-90af-1d361dbfbf45",
+        "name": "Deaf Pedestrians"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "hail to the geek",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29395399-270e-4dd8-90af-1d361dbfbf45",
+        "name": "Deaf Pedestrians"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

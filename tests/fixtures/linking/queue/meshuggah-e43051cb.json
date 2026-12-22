@@ -1,0 +1,68 @@
+{
+ "id": "e43051cb-f0f7-4f81-b661-1550e40c0ed8",
+ "name": "MESHUGGAH",
+ "plays": 72,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "meshuggah"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cf8b3b8c-118e-4136-8d1d-c37091173413",
+      "name": "Meshuggah"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "combustion",
+      "acts": 2
+     },
+     {
+      "title": "the abysmal eye",
+      "acts": 1
+     },
+     {
+      "title": "broken cog",
+      "acts": 1
+     },
+     {
+      "title": "electric red",
+      "acts": 1
+     },
+     {
+      "title": "obzen",
+      "acts": 1
+     },
+     {
+      "title": "pineal gland optics",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

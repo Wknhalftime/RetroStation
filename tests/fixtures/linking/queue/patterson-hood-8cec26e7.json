@@ -1,0 +1,88 @@
+{
+ "id": "8cec26e7-17e5-4349-a419-e38a93ed8afe",
+ "name": "PATTERSON HOOD",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "patterson",
+   "hood"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:701312f1-3bef-40fd-9144-e7d1280af6b7",
+      "name": "Patterson Hood"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pollyanna",
+    "acts": 1,
+    "holder": "mbid:084308bd-1654-436f-ba03-df6697104e19",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:701312f1-3bef-40fd-9144-e7d1280af6b7",
+        "name": "Patterson Hood"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:701312f1-3bef-40fd-9144-e7d1280af6b7",
+        "name": "Patterson Hood"
+       },
+       {
+        "key": "mbid:267a4b61-bf38-4b08-8f2e-d80406853a25",
+        "name": "The Screwtopians"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:701312f1-3bef-40fd-9144-e7d1280af6b7",
+        "name": "Patterson Hood"
+       },
+       {
+        "key": "mbid:d91cd0bd-fde1-4aa4-b925-321bc708f42d",
+        "name": "The Downtown Rumblers"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "1bd6e91b-6287-42e9-96e7-361914a20004",
+ "name": "WHISTLING JACK SMITH",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "whistling",
+   "jack",
+   "smith"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:65cb4e85-ba32-4660-94fc-9c02ea0a63f2",
+      "name": "Whistling Jack Smith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i was kaiser bills batman",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:65cb4e85-ba32-4660-94fc-9c02ea0a63f2",
+        "name": "Whistling Jack Smith"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   }
+  ]
+ }
+}

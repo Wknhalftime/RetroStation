@@ -1,0 +1,40 @@
+{
+ "id": "3b78f2d2-e252-4e3b-9a31-caf9f9afdc18",
+ "name": "THELONIOUS MONK/JOHN COLTRANE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thelonious",
+   "monk",
+   "john",
+   "coltrane"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "blue monk live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "bye ya live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

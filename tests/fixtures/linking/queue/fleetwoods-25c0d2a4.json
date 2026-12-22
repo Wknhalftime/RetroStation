@@ -1,0 +1,76 @@
+{
+ "id": "25c0d2a4-acaf-4f0d-be1d-16f2b226dc1e",
+ "name": "FLEETWOODS",
+ "plays": 57,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fleetwoods"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4cda00d8-55d3-42cd-b5e3-5e1934406eaa",
+      "name": "The Fleetwoods"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mr blue",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4cda00d8-55d3-42cd-b5e3-5e1934406eaa",
+        "name": "The Fleetwoods"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "come softly to me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4cda00d8-55d3-42cd-b5e3-5e1934406eaa",
+        "name": "The Fleetwoods"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "75e9bad2-d5b6-4551-9b1f-477f02748176",
+ "name": "REV. MILTON BRUNSON & T.C.S.",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rev",
+   "milton",
+   "brunson",
+   "tcs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "he cares for me",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

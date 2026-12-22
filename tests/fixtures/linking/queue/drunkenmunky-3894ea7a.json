@@ -1,0 +1,60 @@
+{
+ "id": "3894ea7a-d6d1-40b0-aebb-99e0746beafa",
+ "name": "DRUNKENMUNKY",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "drunkenmunky"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fe85b129-cafa-44da-9bd0-bf4435150552",
+      "name": "Drunkenmunky"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "e",
+    "acts": 1,
+    "holder": "mbid:98ef1696-cb7e-4ecc-be1d-22f62bb308a4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fe85b129-cafa-44da-9bd0-bf4435150552",
+        "name": "Drunkenmunky"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

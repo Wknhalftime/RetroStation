@@ -1,0 +1,74 @@
+{
+ "id": "4bee5811-fa43-46e6-aaca-2b49e95219d2",
+ "name": "KEYSHIA COLE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "keyshia",
+   "cole"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ef73e6ed-9096-4ddb-9799-b94874d0ce33",
+      "name": "Keyshia Cole"
+     },
+     {
+      "key": "mbid:1ac10f5e-2079-4435-b78f-dda6ecdeba15",
+      "name": "Eve"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "eve"
+     ],
+     "bystanders": [
+      "mbid:1ac10f5e-2079-4435-b78f-dda6ecdeba15"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "never f eve",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef73e6ed-9096-4ddb-9799-b94874d0ce33",
+        "name": "Keyshia Cole"
+       },
+       {
+        "key": "mbid:1ac10f5e-2079-4435-b78f-dda6ecdeba15",
+        "name": "Eve"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

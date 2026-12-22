@@ -1,0 +1,79 @@
+{
+ "id": "c298d021-e9cc-4549-a665-ca927e70c01e",
+ "name": "TONY TRISCHKA",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tony",
+   "trischka"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ff84a40-f048-4cb7-abef-e92146f9a330",
+      "name": "Tony Trischka"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "world turning",
+    "acts": 1,
+    "holder": "mbid:bd13909f-1c29-4c27-a874-d4aaf27c5b1a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ff84a40-f048-4cb7-abef-e92146f9a330",
+        "name": "Tony Trischka"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4ff84a40-f048-4cb7-abef-e92146f9a330",
+        "name": "Tony Trischka"
+       },
+       {
+        "key": "mbid:6ef45340-0b62-4a14-aa6b-50326b65a362",
+        "name": "Dudley Connell"
+       },
+       {
+        "key": "mbid:6b064ead-91a4-4ac8-8076-b1febe4f4aac",
+        "name": "Alison Krauss"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

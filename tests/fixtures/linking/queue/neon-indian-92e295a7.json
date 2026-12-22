@@ -1,0 +1,79 @@
+{
+ "id": "92e295a7-6ff3-4e79-b261-644ce5bdc687",
+ "name": "NEON INDIAN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "neon",
+   "indian"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e8238c02-1cf0-4a51-bfd0-cee93904d351",
+      "name": "Neon Indian"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "annie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e8238c02-1cf0-4a51-bfd0-cee93904d351",
+        "name": "Neon Indian"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3ca09fae-fdee-4771-bab9-244708515a98",
+        "name": "Omarion"
+       },
+       {
+        "key": "mbid:ceb3f5b7-9f1a-430f-afbe-976fdcf30482",
+        "name": "Jhené Aiko"
+       },
+       {
+        "key": "mbid:e8238c02-1cf0-4a51-bfd0-cee93904d351",
+        "name": "Neon Indian"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

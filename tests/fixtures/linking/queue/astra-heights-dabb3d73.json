@@ -1,0 +1,62 @@
+{
+ "id": "dabb3d73-3857-4d19-9e1d-8c697a319273",
+ "name": "ASTRA HEIGHTS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "astra",
+   "heights"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:74be3097-7c76-461d-abc6-22891c741be7",
+      "name": "Astra Heights"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "choices",
+    "acts": 1,
+    "holder": "mbid:f1c8da15-b408-4149-b863-f1cbe9971f19",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:74be3097-7c76-461d-abc6-22891c741be7",
+        "name": "Astra Heights"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

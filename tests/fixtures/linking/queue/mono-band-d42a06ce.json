@@ -1,0 +1,75 @@
+{
+ "id": "d42a06ce-5a7b-460a-909d-9ab5bdf6b58f",
+ "name": "MONO BAND",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mono",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d65b3d24-0f23-4859-8286-32b7b1137b92",
+      "name": "mono band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "waves",
+    "acts": 1,
+    "holder": "mbid:b09de30a-09ac-4cc9-8812-49bb12e2bfa6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d65b3d24-0f23-4859-8286-32b7b1137b92",
+        "name": "mono band"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d65b3d24-0f23-4859-8286-32b7b1137b92",
+        "name": "mono band"
+       },
+       {
+        "key": "mbid:671d193b-921f-43e2-a7e5-ee02a73b804f",
+        "name": "Richard Walters"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

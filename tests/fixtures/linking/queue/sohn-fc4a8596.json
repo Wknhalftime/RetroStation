@@ -1,0 +1,102 @@
+{
+ "id": "fc4a8596-0c3a-4e3b-abba-009d6aee0e13",
+ "name": "SOHN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sohn"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8014af67-1b04-4123-8b02-6ca85840c514",
+      "name": "SOHN"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hard liquor",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8014af67-1b04-4123-8b02-6ca85840c514",
+        "name": "SOHN"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8014af67-1b04-4123-8b02-6ca85840c514",
+        "name": "SOHN"
+       },
+       {
+        "key": "mbid:9f2ae371-63ad-496e-95ca-f90bad9b5b23",
+        "name": "Metropole Orkest"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "conrad",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8014af67-1b04-4123-8b02-6ca85840c514",
+        "name": "SOHN"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8014af67-1b04-4123-8b02-6ca85840c514",
+        "name": "SOHN"
+       },
+       {
+        "key": "mbid:9f2ae371-63ad-496e-95ca-f90bad9b5b23",
+        "name": "Metropole Orkest"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

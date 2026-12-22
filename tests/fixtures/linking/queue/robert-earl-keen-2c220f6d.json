@@ -1,0 +1,106 @@
+{
+ "id": "2c220f6d-1668-40df-8dcd-f0f3b5e83537",
+ "name": "ROBERT EARL KEEN",
+ "plays": 62,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robert",
+   "earl",
+   "keen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c81d48a8-5c86-4160-b3d4-1275e7ba3212",
+      "name": "Robert Earl Keen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "road goes on forever",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c81d48a8-5c86-4160-b3d4-1275e7ba3212",
+        "name": "Robert Earl Keen"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c81d48a8-5c86-4160-b3d4-1275e7ba3212",
+        "name": "Robert Earl Keen"
+       },
+       {
+        "key": "mbid:3da0fcfd-01ff-4d0f-b6d3-92ec7bc66232",
+        "name": "Cody Canada"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c81d48a8-5c86-4160-b3d4-1275e7ba3212",
+        "name": "Robert Earl Keen"
+       },
+       {
+        "key": "mbid:4682ba8c-e15d-4543-9747-c72860392c76",
+        "name": "Joe Ely"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "feelin good again",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c81d48a8-5c86-4160-b3d4-1275e7ba3212",
+        "name": "Robert Earl Keen"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

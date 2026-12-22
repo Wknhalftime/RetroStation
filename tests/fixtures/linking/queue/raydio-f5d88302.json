@@ -1,0 +1,60 @@
+{
+ "id": "f5d88302-891c-4d3d-ba2d-8b162ff4b814",
+ "name": "RAYDIO",
+ "plays": 119,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "raydio"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f33514b5-2be7-4a86-91ba-39d1c295cace",
+      "name": "Raydio"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "jack and jill",
+    "acts": 1,
+    "holder": "mbid:f86a742a-8ca2-400a-939d-cf94b97d2b44",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f33514b5-2be7-4a86-91ba-39d1c295cace",
+        "name": "Raydio"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

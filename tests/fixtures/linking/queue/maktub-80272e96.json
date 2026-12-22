@@ -1,0 +1,76 @@
+{
+ "id": "80272e96-0aba-4a40-bbda-448613805356",
+ "name": "MAKTUB",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "maktub"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0d8af401-9461-41c2-b612-a8d0123db604",
+      "name": "Maktub"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you cant hide",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0d8af401-9461-41c2-b612-a8d0123db604",
+        "name": "Maktub"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "say what you mean",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0d8af401-9461-41c2-b612-a8d0123db604",
+        "name": "Maktub"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

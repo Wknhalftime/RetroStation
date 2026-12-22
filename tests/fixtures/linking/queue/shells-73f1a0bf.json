@@ -1,0 +1,76 @@
+{
+ "id": "73f1a0bf-cfa9-46d9-b79f-a92d3288fa2c",
+ "name": "SHELLS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shells"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9c823c88-9b96-482b-a507-b9d024477cf2",
+      "name": "The Shells"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "happy holiday",
+    "acts": 1,
+    "holder": "mbid:369cbaed-5209-4990-83c9-f8233d6c248b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c823c88-9b96-482b-a507-b9d024477cf2",
+        "name": "The Shells"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "baby oh baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c823c88-9b96-482b-a507-b9d024477cf2",
+        "name": "The Shells"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   }
+  ]
+ }
+}

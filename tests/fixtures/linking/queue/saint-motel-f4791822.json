@@ -1,0 +1,78 @@
+{
+ "id": "f4791822-dafc-40e0-8852-ae91f5ad9f48",
+ "name": "SAINT MOTEL",
+ "plays": 124,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "saint",
+   "motel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5c2593bc-1621-4c4d-821b-b7bb6ff213b5",
+      "name": "Saint Motel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cold cold man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c2593bc-1621-4c4d-821b-b7bb6ff213b5",
+        "name": "Saint Motel"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "my type",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c2593bc-1621-4c4d-821b-b7bb6ff213b5",
+        "name": "Saint Motel"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

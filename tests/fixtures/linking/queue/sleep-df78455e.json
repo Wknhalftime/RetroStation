@@ -1,0 +1,60 @@
+{
+ "id": "df78455e-9606-489c-99c4-1e0972f31b24",
+ "name": "SLEEP",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sleep"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6fc69ec6-3e59-4ff7-849d-b5da932abe4d",
+      "name": "Sleep"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dragonaut",
+    "acts": 1,
+    "holder": "mbid:6b335658-22c8-485d-93de-0bc29a1d0349",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6fc69ec6-3e59-4ff7-849d-b5da932abe4d",
+        "name": "Sleep"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

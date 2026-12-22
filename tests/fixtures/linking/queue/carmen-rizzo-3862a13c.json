@@ -1,0 +1,91 @@
+{
+ "id": "3862a13c-56e8-4bf2-ab65-78843de5c678",
+ "name": "CARMEN RIZZO",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "carmen",
+   "rizzo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1b0c2a44-60db-454f-85b2-64e869be0c47",
+      "name": "Carmen Rizzo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fantastique",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1b0c2a44-60db-454f-85b2-64e869be0c47",
+        "name": "Carmen Rizzo"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "too rude f esthero",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1b0c2a44-60db-454f-85b2-64e869be0c47",
+        "name": "Carmen Rizzo"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1b0c2a44-60db-454f-85b2-64e869be0c47",
+        "name": "Carmen Rizzo"
+       },
+       {
+        "key": "mbid:681bf706-8664-4658-ab1a-39e1d385fae2",
+        "name": "Esthero"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "id": "839f3d11-c7ec-40f6-9ab7-04508b9ad1b1",
+ "name": "GABRIEL & DRESDEN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gabriel",
+   "dresden"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7fedce48-0f20-442d-80fe-324c61339fc3",
+      "name": "Gabriel & Dresden"
+     },
+     {
+      "key": "mbid:4fc7dde6-88f3-4c10-8111-dc56066a17dc",
+      "name": "Jan Burton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jan",
+      "burton"
+     ],
+     "bystanders": [
+      "mbid:4fc7dde6-88f3-4c10-8111-dc56066a17dc"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:370bd5a3-4abf-4356-8576-3a8fc0c11d65",
+      "name": "Above & Beyond"
+     },
+     {
+      "key": "mbid:5509e5eb-67a4-49e9-992a-07d895500deb",
+      "name": "Zoë Johnston"
+     },
+     {
+      "key": "mbid:7fedce48-0f20-442d-80fe-324c61339fc3",
+      "name": "Gabriel & Dresden"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "above",
+      "beyond",
+      "zoe",
+      "johnston"
+     ],
+     "bystanders": [
+      "mbid:370bd5a3-4abf-4356-8576-3a8fc0c11d65",
+      "mbid:5509e5eb-67a4-49e9-992a-07d895500deb"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "external key f audioholics",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "dangerous power",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7fedce48-0f20-442d-80fe-324c61339fc3",
+        "name": "Gabriel & Dresden"
+       },
+       {
+        "key": "mbid:4fc7dde6-88f3-4c10-8111-dc56066a17dc",
+        "name": "Jan Burton"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7fedce48-0f20-442d-80fe-324c61339fc3",
+        "name": "Gabriel & Dresden"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "no one on earth",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:370bd5a3-4abf-4356-8576-3a8fc0c11d65",
+        "name": "Above & Beyond"
+       },
+       {
+        "key": "mbid:5509e5eb-67a4-49e9-992a-07d895500deb",
+        "name": "Zoë Johnston"
+       },
+       {
+        "key": "mbid:7fedce48-0f20-442d-80fe-324c61339fc3",
+        "name": "Gabriel & Dresden"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:370bd5a3-4abf-4356-8576-3a8fc0c11d65",
+        "name": "Above & Beyond"
+       },
+       {
+        "key": "mbid:7fedce48-0f20-442d-80fe-324c61339fc3",
+        "name": "Gabriel & Dresden"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

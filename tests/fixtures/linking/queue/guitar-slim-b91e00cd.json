@@ -1,0 +1,71 @@
+{
+ "id": "b91e00cd-516b-42d3-ba37-d3297bb86c5a",
+ "name": "GUITAR SLIM",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "guitar",
+   "slim"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:017151db-3920-4b4d-ab17-c8c5b6616648",
+      "name": "Guitar Slim"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the things that i used to do",
+    "acts": 1,
+    "holder": "mbid:f5426431-f490-4678-ad44-a75c71097bb4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:017151db-3920-4b4d-ab17-c8c5b6616648",
+        "name": "Guitar Slim"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:497616cc-1c66-45a6-8a8b-e523e2594d8a",
+        "name": "Guitar Slim and His Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

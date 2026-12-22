@@ -1,0 +1,69 @@
+{
+ "id": "de1cb9e3-f4e0-45e8-a7b4-9b7d3bbabd19",
+ "name": "TACO",
+ "plays": 202,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "taco"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:80da83e1-644f-43a7-8db1-143bfd0030d1",
+      "name": "Taco"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "puttin on the ritz",
+    "acts": 1,
+    "holder": "mbid:78e46ae5-9bfd-433b-be3f-19e993d67ecc",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:80da83e1-644f-43a7-8db1-143bfd0030d1",
+        "name": "Taco"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:042fba76-c23f-4880-b506-2bfc2e8bafe9",
+        "name": "Taco"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

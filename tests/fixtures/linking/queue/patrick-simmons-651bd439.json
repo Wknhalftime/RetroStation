@@ -1,0 +1,62 @@
+{
+ "id": "651bd439-eab9-43c5-82df-920e7f9bfb2d",
+ "name": "PATRICK SIMMONS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "patrick",
+   "simmons"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c61a3a94-63ee-4304-890b-407be8634209",
+      "name": "Patrick Simmons"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "so wrong",
+    "acts": 1,
+    "holder": "mbid:6f29020d-49c1-4e26-869a-0603d14b7ca7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c61a3a94-63ee-4304-890b-407be8634209",
+        "name": "Patrick Simmons"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": "f86c62a0-3262-4398-be94-594d9ffeab21",
+ "name": "BOBBY VEE",
+ "plays": 964,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "vee"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:97ebb1b4-1d9c-4303-bb60-074c993e2d53",
+      "name": "Bobby Vee"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "come back when you grow up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97ebb1b4-1d9c-4303-bb60-074c993e2d53",
+        "name": "Bobby Vee"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8af923d9-f129-4df8-ba53-a5473934c9e4",
+        "name": "Bobby Vee and the Strangers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "take good care of my baby",
+    "acts": 1,
+    "holder": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97ebb1b4-1d9c-4303-bb60-074c993e2d53",
+        "name": "Bobby Vee"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

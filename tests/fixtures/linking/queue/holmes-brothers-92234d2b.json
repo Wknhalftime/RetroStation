@@ -1,0 +1,78 @@
+{
+ "id": "92234d2b-7a6a-4c66-8745-e93576b48b64",
+ "name": "HOLMES BROTHERS",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "holmes",
+   "brothers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cc9228cc-0a1a-4e69-95d9-1dfbd91ba3c4",
+      "name": "The Holmes Brothers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "we meet we part we remember",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc9228cc-0a1a-4e69-95d9-1dfbd91ba3c4",
+        "name": "The Holmes Brothers"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "i shall not walk alone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc9228cc-0a1a-4e69-95d9-1dfbd91ba3c4",
+        "name": "The Holmes Brothers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

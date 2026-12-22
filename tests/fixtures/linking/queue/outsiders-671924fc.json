@@ -1,0 +1,94 @@
+{
+ "id": "671924fc-6ab3-45f3-b039-b8271a6d8063",
+ "name": "OUTSIDERS",
+ "plays": 363,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "outsiders"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:244a733d-97d7-49a1-a53c-293b84f8aadf",
+      "name": "The Outsiders"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "time wont let me",
+    "acts": 1,
+    "holder": "mbid:fae2cd4c-f847-4cb3-b311-60c8906cdb0b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:244a733d-97d7-49a1-a53c-293b84f8aadf",
+        "name": "The Outsiders"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b6c46400-587e-4fe5-85a2-92f23e70e5dd",
+        "name": "The Outsiders"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bdf56a50-e730-47cf-ad03-9b4efb56fe23",
+        "name": "The Outsiders"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "respectable",
+    "acts": 1,
+    "holder": "mbid:b071f9fa-14b0-4217-8e97-eb41da73f598",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:244a733d-97d7-49a1-a53c-293b84f8aadf",
+        "name": "The Outsiders"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "edbc6783-d24a-4d3a-923b-9d6da23e2eda",
+ "name": "SLIM HARPO",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slim",
+   "harpo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dcf7b2e3-d3aa-41e4-bba5-40515122f209",
+      "name": "Slim Harpo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im a king bee",
+    "acts": 1,
+    "holder": "mbid:b071f9fa-14b0-4217-8e97-eb41da73f598",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcf7b2e3-d3aa-41e4-bba5-40515122f209",
+        "name": "Slim Harpo"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "got love if you want it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcf7b2e3-d3aa-41e4-bba5-40515122f209",
+        "name": "Slim Harpo"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

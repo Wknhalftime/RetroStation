@@ -1,0 +1,96 @@
+{
+ "id": "8a0eb1a7-e34c-4eac-9502-bfd7353380e6",
+ "name": "ALBERT COLLINS",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "albert",
+   "collins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:73b8dddb-ec29-4d11-b449-d97fde73f07b",
+      "name": "Albert Collins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i aint drunk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:73b8dddb-ec29-4d11-b449-d97fde73f07b",
+        "name": "Albert Collins"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:269f365f-2a4f-44a9-b268-706b3f836731",
+        "name": "Albert Collins and the Icebreakers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "master charge",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:73b8dddb-ec29-4d11-b449-d97fde73f07b",
+        "name": "Albert Collins"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:269f365f-2a4f-44a9-b268-706b3f836731",
+        "name": "Albert Collins and the Icebreakers"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

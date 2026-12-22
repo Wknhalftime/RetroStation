@@ -1,0 +1,56 @@
+{
+ "id": "dcac7bfb-214e-456f-814c-3b504c3498ae",
+ "name": "200 STAB WOUNDS",
+ "plays": 68,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "200",
+   "stab",
+   "wounds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e9c41776-b083-443d-af79-4c6923db6db2",
+      "name": "200 Stab Wounds"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "masters of morbidity",
+      "acts": 1
+     },
+     {
+      "title": "hands of eternity",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "83d98369-f42b-45f0-b6f8-d53b88c97413",
+ "name": "BIG PUNISHER/JOE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "big",
+   "punisher",
+   "joe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:609e7afd-3552-4102-9501-7611858ea320",
+      "name": "Big Pun"
+     },
+     {
+      "key": "mbid:d6864f27-532d-4912-af81-d710d58b1f01",
+      "name": "Joe"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "pun"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "still not a player",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:609e7afd-3552-4102-9501-7611858ea320",
+        "name": "Big Pun"
+       },
+       {
+        "key": "mbid:d6864f27-532d-4912-af81-d710d58b1f01",
+        "name": "Joe"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:609e7afd-3552-4102-9501-7611858ea320",
+        "name": "Big Pun"
+       },
+       {
+        "key": "mbid:a6a4c910-2b22-4a6f-aebe-805b176c47b8",
+        "name": "Fat Joe"
+       },
+       {
+        "key": "mbid:b7517e94-8547-4c59-b098-85e593354976",
+        "name": "Lord Tariq & Peter Gunz"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:609e7afd-3552-4102-9501-7611858ea320",
+        "name": "Big Pun"
+       },
+       {
+        "key": "mbid:b57db116-5947-462e-aa7b-3dd1ecb5be45",
+        "name": "Necro"
+       },
+       {
+        "key": "mbid:d6864f27-532d-4912-af81-d710d58b1f01",
+        "name": "Joe"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

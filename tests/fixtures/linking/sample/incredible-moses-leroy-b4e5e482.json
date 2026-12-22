@@ -1,0 +1,82 @@
+{
+ "id": "b4e5e482-1266-4a22-84b8-9481a0479522",
+ "name": "INCREDIBLE MOSES LEROY",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:1081120d-2be5-4145-9704-4477d855f90c": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "incredible",
+   "moses",
+   "leroy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1081120d-2be5-4145-9704-4477d855f90c",
+      "name": "The Incredible Moses Leroy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "country robot letter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1081120d-2be5-4145-9704-4477d855f90c",
+        "name": "The Incredible Moses Leroy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "beep beep love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1081120d-2be5-4145-9704-4477d855f90c",
+        "name": "The Incredible Moses Leroy"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

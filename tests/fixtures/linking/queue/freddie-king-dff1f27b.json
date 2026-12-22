@@ -1,0 +1,84 @@
+{
+ "id": "dff1f27b-49ab-47c4-b111-9fc01ad1395b",
+ "name": "FREDDIE KING",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "freddie",
+   "king"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6ae4b23-965f-485a-b2c2-66c43ffaef20",
+      "name": "Freddie King"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im tore down",
+    "acts": 1,
+    "holder": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6ae4b23-965f-485a-b2c2-66c43ffaef20",
+        "name": "Freddie King"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "aint nobodys business if i",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "hide away",
+    "acts": 1,
+    "holder": "mbid:b5ffc3aa-b868-4b88-905f-d73d51dbe51c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6ae4b23-965f-485a-b2c2-66c43ffaef20",
+        "name": "Freddie King"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

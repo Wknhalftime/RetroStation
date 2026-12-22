@@ -1,0 +1,71 @@
+{
+ "id": "8c1f3383-0234-4dbe-baed-be9cd98ac6c0",
+ "name": "DON WALSER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "don",
+   "walser"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:214f912d-56c2-4f34-8f3b-9b5cdbcee551",
+      "name": "Don Walser"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rolling stone from texas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:214f912d-56c2-4f34-8f3b-9b5cdbcee551",
+        "name": "Don Walser"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:29ecead0-129d-4702-9ac1-39437e8c0c8d",
+        "name": "Don Walser and the Pure Texas Band"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

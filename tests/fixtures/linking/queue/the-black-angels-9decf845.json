@@ -1,0 +1,78 @@
+{
+ "id": "9decf845-9969-457c-af44-befa5c2751b9",
+ "name": "THE BLACK ANGELS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "angels"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:49814f71-8fef-41ec-9af8-b6995c0bd601",
+      "name": "The Black Angels"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hunt me down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:49814f71-8fef-41ec-9af8-b6995c0bd601",
+        "name": "The Black Angels"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "id kill for her",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:49814f71-8fef-41ec-9af8-b6995c0bd601",
+        "name": "The Black Angels"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

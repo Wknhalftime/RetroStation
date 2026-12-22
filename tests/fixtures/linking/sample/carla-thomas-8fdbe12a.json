@@ -1,0 +1,80 @@
+{
+ "id": "8fdbe12a-6b74-4285-9e99-3ce4f06a332b",
+ "name": "CARLA THOMAS",
+ "plays": 20,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:66e2a444-5303-4cdf-b20f-d377ecf465ed": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "carla",
+   "thomas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:66e2a444-5303-4cdf-b20f-d377ecf465ed",
+      "name": "Carla Thomas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "b a b y",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66e2a444-5303-4cdf-b20f-d377ecf465ed",
+        "name": "Carla Thomas"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "gee whiz look at his eyes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66e2a444-5303-4cdf-b20f-d377ecf465ed",
+        "name": "Carla Thomas"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   }
+  ]
+ }
+}

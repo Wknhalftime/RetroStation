@@ -1,0 +1,111 @@
+{
+ "id": "20baccd7-1dad-47ad-8563-a7c1e87d7ffc",
+ "name": "KEITH RICHARDS",
+ "plays": 35,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:f0ed72a3-ae8f-4cf7-b51d-2696a2330230": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "keith",
+   "richards"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f0ed72a3-ae8f-4cf7-b51d-2696a2330230",
+      "name": "Keith Richards"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "take it so hard",
+    "acts": 1,
+    "holder": "mbid:432141f5-51b8-4efc-b997-af87509bec8e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f0ed72a3-ae8f-4cf7-b51d-2696a2330230",
+        "name": "Keith Richards"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ac5d1b9c-e420-4fe1-8d88-21cfc45ac626",
+        "name": "Keith Richards and The X‐Pensive Winos"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "wicked as it seems",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f0ed72a3-ae8f-4cf7-b51d-2696a2330230",
+        "name": "Keith Richards"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ac5d1b9c-e420-4fe1-8d88-21cfc45ac626",
+        "name": "Keith Richards and The X‐Pensive Winos"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f0ed72a3-ae8f-4cf7-b51d-2696a2330230",
+        "name": "Keith Richards"
+       },
+       {
+        "key": "mbid:b071f9fa-14b0-4217-8e97-eb41da73f598",
+        "name": "The Rolling Stones"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

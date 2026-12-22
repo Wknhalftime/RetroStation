@@ -1,0 +1,78 @@
+{
+ "id": "76322fbd-546c-4750-a893-c587e4c9693c",
+ "name": "LOW SKIES",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "low",
+   "skies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:70e2d874-6f51-4221-b393-891ba32a4818",
+      "name": "Low Skies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "stone mountain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:70e2d874-6f51-4221-b393-891ba32a4818",
+        "name": "Low Skies"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "sweet young girls",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:70e2d874-6f51-4221-b393-891ba32a4818",
+        "name": "Low Skies"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

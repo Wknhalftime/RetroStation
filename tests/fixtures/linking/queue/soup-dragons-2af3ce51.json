@@ -1,0 +1,91 @@
+{
+ "id": "2af3ce51-93bf-4a7f-985b-a603f79fd175",
+ "name": "SOUP DRAGONS",
+ "plays": 150,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "soup",
+   "dragons"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5c42c9cf-5833-41d8-b600-177e70894046",
+      "name": "The Soup Dragons"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im free",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c42c9cf-5833-41d8-b600-177e70894046",
+        "name": "The Soup Dragons"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5c42c9cf-5833-41d8-b600-177e70894046",
+        "name": "The Soup Dragons"
+       },
+       {
+        "key": "mbid:065324d1-12c2-485f-955d-9eef408f92a6",
+        "name": "Junior Reid"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "divine thing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c42c9cf-5833-41d8-b600-177e70894046",
+        "name": "The Soup Dragons"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

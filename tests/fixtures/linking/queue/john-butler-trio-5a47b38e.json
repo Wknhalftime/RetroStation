@@ -1,0 +1,80 @@
+{
+ "id": "5a47b38e-ce51-458f-a0c0-ff03294255af",
+ "name": "JOHN BUTLER TRIO",
+ "plays": 90,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "butler",
+   "trio"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7952b266-9fd4-4a09-a324-7dc84f11b5fc",
+      "name": "John Butler Trio"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "zebra",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7952b266-9fd4-4a09-a324-7dc84f11b5fc",
+        "name": "John Butler Trio"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "pickapart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7952b266-9fd4-4a09-a324-7dc84f11b5fc",
+        "name": "John Butler Trio"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

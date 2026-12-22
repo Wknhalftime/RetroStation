@@ -1,0 +1,68 @@
+{
+ "id": "e2211fa6-15cf-482c-81f2-2cd8bba72e90",
+ "name": "MARILYN MCCOO/BILLY DAVIS, JR.",
+ "plays": 115,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marilyn",
+   "mccoo",
+   "billy",
+   "davis",
+   "jr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:63562051-8159-4703-857e-ffdb2f652acb",
+      "name": "Marilyn McCoo & Billy Davis Jr."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you dont have to be a star",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:63562051-8159-4703-857e-ffdb2f652acb",
+        "name": "Marilyn McCoo & Billy Davis Jr."
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

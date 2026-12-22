@@ -1,0 +1,78 @@
+{
+ "id": "c3f3371f-5a4e-46b3-9981-6a3fbf95360e",
+ "name": "JORMA KAUKONEN",
+ "plays": 84,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jorma",
+   "kaukonen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9753dd7c-63d4-4022-a0ec-fee4966c8cdd",
+      "name": "Jorma Kaukonen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blues stay away from me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9753dd7c-63d4-4022-a0ec-fee4966c8cdd",
+        "name": "Jorma Kaukonen"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "big river blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9753dd7c-63d4-4022-a0ec-fee4966c8cdd",
+        "name": "Jorma Kaukonen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "id": "13f7f6a8-2f4c-4442-b1b9-39fa40b7c330",
+ "name": "IRVIN MAYFIELD",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "irvin",
+   "mayfield"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "just a closer walk with thee",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:debaa9d9-a391-4dcb-b74a-fcc7de830cfb",
+        "name": "Kermit Ruffins"
+       },
+       {
+        "key": "mbid:4aa93ee7-7a97-41e8-8940-565c1a3e7bae",
+        "name": "Irvin Mayfield"
+       },
+       {
+        "key": "mbid:17f42bef-1a52-4762-b16d-044d7db37d69",
+        "name": "Topsy Chapman"
+       },
+       {
+        "key": "mbid:c14f0c2f-6091-4c7b-8e9e-8c34af9bde1b",
+        "name": "Jolynda Kiki Chapman"
+       },
+       {
+        "key": "mbid:f891a029-3f77-40d4-9e87-d1b450fb1f17",
+        "name": "Yolanda Robinson"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4aa93ee7-7a97-41e8-8940-565c1a3e7bae",
+        "name": "Irvin Mayfield"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

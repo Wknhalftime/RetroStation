@@ -1,0 +1,75 @@
+{
+ "id": "0692703b-79f6-4405-bf88-0d5810b4b546",
+ "name": "JAN GARBAREK",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jan",
+   "garbarek"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ea7aba28-8853-4e30-83b7-7deeb3da36cd",
+      "name": "Jan Garbarek"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in praise of dreams",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ea7aba28-8853-4e30-83b7-7deeb3da36cd",
+        "name": "Jan Garbarek"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ea7aba28-8853-4e30-83b7-7deeb3da36cd",
+        "name": "Jan Garbarek"
+       },
+       {
+        "key": "mbid:fa870f84-178c-4533-9fed-4f034d69e7e8",
+        "name": "Kim Kashkashian"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

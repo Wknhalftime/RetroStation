@@ -1,0 +1,27 @@
+{
+ "id": "66e0ca08-1c41-4b9b-a11f-53a115a75efa",
+ "name": "Heathen vs Iron Maiden",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "heathen",
+   "vs",
+   "iron",
+   "maiden"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

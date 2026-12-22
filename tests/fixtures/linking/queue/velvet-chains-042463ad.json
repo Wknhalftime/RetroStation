@@ -1,0 +1,78 @@
+{
+ "id": "042463ad-c748-4297-984d-e35c70220a9c",
+ "name": "VELVET CHAINS",
+ "plays": 68,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "velvet",
+   "chains"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:421e74fd-7fc2-4c8b-812e-dcfe90c8e7ff",
+      "name": "Velvet Chains"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "how the story ends",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:421e74fd-7fc2-4c8b-812e-dcfe90c8e7ff",
+        "name": "Velvet Chains"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "stuck against the wall",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:421e74fd-7fc2-4c8b-812e-dcfe90c8e7ff",
+        "name": "Velvet Chains"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

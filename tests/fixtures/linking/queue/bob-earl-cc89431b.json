@@ -1,0 +1,62 @@
+{
+ "id": "cc89431b-fb66-46cd-b274-3ac264766e36",
+ "name": "BOB & EARL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "earl"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:03c051c5-d424-419f-8cce-1d9f7aa12175",
+      "name": "Bob & Earl"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "harlem shuffle",
+    "acts": 1,
+    "holder": "mbid:b071f9fa-14b0-4217-8e97-eb41da73f598",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03c051c5-d424-419f-8cce-1d9f7aa12175",
+        "name": "Bob & Earl"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

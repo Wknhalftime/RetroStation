@@ -1,0 +1,78 @@
+{
+ "id": "70e781e1-2112-4e88-9922-ca4320a553ce",
+ "name": "GO! TEAM",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "go",
+   "team"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8a396a9c-2e4f-47e2-a587-c26e93a0953f",
+      "name": "The Go! Team"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ladyflash",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a396a9c-2e4f-47e2-a587-c26e93a0953f",
+        "name": "The Go! Team"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "the power is on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a396a9c-2e4f-47e2-a587-c26e93a0953f",
+        "name": "The Go! Team"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

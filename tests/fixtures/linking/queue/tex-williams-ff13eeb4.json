@@ -1,0 +1,71 @@
+{
+ "id": "ff13eeb4-9b79-4e2a-bb54-d2a29176fc9c",
+ "name": "TEX WILLIAMS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tex",
+   "williams"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:52889ea9-1c52-487e-95a4-8c53f8322ca2",
+      "name": "Tex Williams"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "smoke smoke smoke that",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:52889ea9-1c52-487e-95a4-8c53f8322ca2",
+        "name": "Tex Williams"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1bf375a8-eb01-4386-9a80-cd2767dfd032",
+        "name": "Tex Williams and His Western Caravan"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

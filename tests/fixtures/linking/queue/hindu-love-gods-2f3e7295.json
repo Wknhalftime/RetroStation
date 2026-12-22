@@ -1,0 +1,26 @@
+{
+ "id": "2f3e7295-1fe9-4326-a36e-e592c9629576",
+ "name": "HINDU LOVE GODS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hindu",
+   "love",
+   "gods"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

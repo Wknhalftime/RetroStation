@@ -1,0 +1,80 @@
+{
+ "id": "8b289cdf-3f19-4274-8e63-ba8fc49002f6",
+ "name": "REGGIE & THE FULL EFFECT",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "reggie",
+   "full",
+   "effect"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2bfce7d5-001d-4618-adc3-c57c30fb17e6",
+      "name": "Reggie and the Full Effect"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what wont kill you eats gas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2bfce7d5-001d-4618-adc3-c57c30fb17e6",
+        "name": "Reggie and the Full Effect"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "get well soon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2bfce7d5-001d-4618-adc3-c57c30fb17e6",
+        "name": "Reggie and the Full Effect"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

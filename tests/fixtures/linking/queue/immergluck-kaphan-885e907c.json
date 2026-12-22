@@ -1,0 +1,96 @@
+{
+ "id": "885e907c-27fc-4813-ad9f-0299e53a609d",
+ "name": "IMMERGLUCK, KAPHAN....",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "immergluck",
+   "kaphan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:441cc717-449e-43a4-ae50-c6a3a6f9830e",
+      "name": "David Immerglück"
+     },
+     {
+      "key": "mbid:94f2c918-333b-45bc-a0ff-67bf2d0e29ef",
+      "name": "Bruce Kaphan"
+     },
+     {
+      "key": "mbid:5600b62c-955b-4276-8e25-b43350d5a47c",
+      "name": "Victor Krummenacher"
+     },
+     {
+      "key": "mbid:02cb8cfa-6515-42f2-bbfd-087d47c5e27e",
+      "name": "John Hanes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "david",
+      "bruce",
+      "victor",
+      "krummenacher",
+      "john",
+      "hanes"
+     ],
+     "bystanders": [
+      "mbid:02cb8cfa-6515-42f2-bbfd-087d47c5e27e",
+      "mbid:5600b62c-955b-4276-8e25-b43350d5a47c"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "joe kirby blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:441cc717-449e-43a4-ae50-c6a3a6f9830e",
+        "name": "David Immerglück"
+       },
+       {
+        "key": "mbid:94f2c918-333b-45bc-a0ff-67bf2d0e29ef",
+        "name": "Bruce Kaphan"
+       },
+       {
+        "key": "mbid:5600b62c-955b-4276-8e25-b43350d5a47c",
+        "name": "Victor Krummenacher"
+       },
+       {
+        "key": "mbid:02cb8cfa-6515-42f2-bbfd-087d47c5e27e",
+        "name": "John Hanes"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

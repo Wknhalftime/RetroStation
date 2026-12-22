@@ -1,0 +1,78 @@
+{
+ "id": "5dc2eb28-162d-4211-a442-f62152eb6bbb",
+ "name": "JUDY COLLINS",
+ "plays": 59,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "judy",
+   "collins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:06f9c474-0547-40fc-be3d-1ae6ce38abd7",
+      "name": "Judy Collins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "both sides now",
+    "acts": 1,
+    "holder": "mbid:a6de8ef9-b1a1-4756-97aa-481bbb8a4069",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:06f9c474-0547-40fc-be3d-1ae6ce38abd7",
+        "name": "Judy Collins"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "amazing grace",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:06f9c474-0547-40fc-be3d-1ae6ce38abd7",
+        "name": "Judy Collins"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

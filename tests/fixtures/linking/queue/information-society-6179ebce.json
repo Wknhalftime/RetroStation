@@ -1,0 +1,78 @@
+{
+ "id": "6179ebce-0422-4d6c-a29f-743b2c10c694",
+ "name": "INFORMATION SOCIETY",
+ "plays": 69,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "information",
+   "society"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:051439e5-478e-4c03-8bea-774ad0c28c12",
+      "name": "Information Society"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "whats on your mind",
+    "acts": 1,
+    "holder": "mbid:33d700ce-064f-44f6-ab9e-60f9eed0fca1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:051439e5-478e-4c03-8bea-774ad0c28c12",
+        "name": "Information Society"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "peace and love inc",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:051439e5-478e-4c03-8bea-774ad0c28c12",
+        "name": "Information Society"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

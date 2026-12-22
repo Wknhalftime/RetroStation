@@ -1,0 +1,27 @@
+{
+ "id": "5decc372-f4a5-42a3-9a1b-cce9e7f5167d",
+ "name": "BILLY BOY ON POISON",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billy",
+   "boy",
+   "on",
+   "poison"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "e7fac459-494e-479e-9247-7e58350b00ec",
+ "name": "SALT OF SOCIETY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "salt",
+   "of",
+   "society"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "luck of the draw",
+    "acts": 1,
+    "holder": "mbid:0f0da09c-3940-4cb5-879f-4cea28907810",
+    "hits": []
+   }
+  ]
+ }
+}

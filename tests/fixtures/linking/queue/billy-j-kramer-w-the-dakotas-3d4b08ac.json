@@ -1,0 +1,82 @@
+{
+ "id": "3d4b08ac-5998-494e-94d9-e0e32fd6af70",
+ "name": "BILLY J. KRAMER W/ THE DAKOTAS",
+ "plays": 36,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billy",
+   "j",
+   "kramer",
+   "w",
+   "dakotas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:86d312b4-3081-4a47-9679-10e9660886bc",
+      "name": "Billy J. Kramer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bad to me",
+    "acts": 1,
+    "holder": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:86d312b4-3081-4a47-9679-10e9660886bc",
+        "name": "Billy J. Kramer"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "little children",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:86d312b4-3081-4a47-9679-10e9660886bc",
+        "name": "Billy J. Kramer"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

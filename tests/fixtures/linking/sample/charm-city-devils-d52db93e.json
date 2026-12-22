@@ -1,0 +1,82 @@
+{
+ "id": "d52db93e-5710-441e-8ddf-a67a430b38a1",
+ "name": "CHARM CITY DEVILS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:69a23979-e779-454a-bbba-d812ff514c7e": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "charm",
+   "city",
+   "devils"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:69a23979-e779-454a-bbba-d812ff514c7e",
+      "name": "Charm City Devils"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lets rock n roll",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:69a23979-e779-454a-bbba-d812ff514c7e",
+        "name": "Charm City Devils"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "man of constant sorrow",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:69a23979-e779-454a-bbba-d812ff514c7e",
+        "name": "Charm City Devils"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "c813ab4b-47de-4359-936e-98bf9815fbcf",
+ "name": "RAY DAVIES",
+ "plays": 284,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ray",
+   "davies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:afac07f5-d4aa-43f4-bad3-6bc2bb474cba",
+      "name": "Ray Davies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "after the fall",
+      "acts": 2
+     },
+     {
+      "title": "next door neighbour",
+      "acts": 1
+     },
+     {
+      "title": "other peoples lives",
+      "acts": 1
+     },
+     {
+      "title": "the getaway lonesome train",
+      "acts": 1
+     },
+     {
+      "title": "creatures of little faith",
+      "acts": 1
+     },
+     {
+      "title": "run away from time",
+      "acts": 1
+     },
+     {
+      "title": "the tourist",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

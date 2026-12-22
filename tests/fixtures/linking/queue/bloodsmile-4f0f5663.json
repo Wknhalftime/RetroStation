@@ -1,0 +1,31 @@
+{
+ "id": "4f0f5663-4031-4f92-a36a-d386951f7a1b",
+ "name": "BLOODSMILE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bloodsmile"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "down the line",
+    "acts": 1,
+    "holder": "mbid:57961a97-3796-4bf7-9f02-a985a8979ae9",
+    "hits": []
+   }
+  ]
+ }
+}

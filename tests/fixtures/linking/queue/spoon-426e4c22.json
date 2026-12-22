@@ -1,0 +1,76 @@
+{
+ "id": "426e4c22-0c72-4dd2-aac3-11e03ecf3ff1",
+ "name": "SPOON",
+ "plays": 216,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "spoon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:84eac621-1c5a-49a1-9500-555099c6e184",
+      "name": "Spoon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i turn my camera on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:84eac621-1c5a-49a1-9500-555099c6e184",
+        "name": "Spoon"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "dont you evah",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:84eac621-1c5a-49a1-9500-555099c6e184",
+        "name": "Spoon"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

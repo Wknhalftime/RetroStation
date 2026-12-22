@@ -1,0 +1,82 @@
+{
+ "id": "552115cb-d475-48f3-8b58-c2bc91b70781",
+ "name": "MAYLENE & THE SONS OF DISASTER",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "maylene",
+   "sons",
+   "of",
+   "disaster"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2ffdc2cd-d25c-44e3-9b85-65a26c0d9bb0",
+      "name": "Maylene and the Sons of Disaster"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "step up im on it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ffdc2cd-d25c-44e3-9b85-65a26c0d9bb0",
+        "name": "Maylene and the Sons of Disaster"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "memories of the grove",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ffdc2cd-d25c-44e3-9b85-65a26c0d9bb0",
+        "name": "Maylene and the Sons of Disaster"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

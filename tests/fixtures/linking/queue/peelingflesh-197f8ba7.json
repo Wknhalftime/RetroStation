@@ -1,0 +1,76 @@
+{
+ "id": "197f8ba7-f008-4348-8674-1fb0389227af",
+ "name": "PeelingFlesh",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peelingflesh"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e02e390d-a9bb-457a-a22d-4c00f9131575",
+      "name": "PeelingFlesh"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "crackology",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e02e390d-a9bb-457a-a22d-4c00f9131575",
+        "name": "PeelingFlesh"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "make a move",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e02e390d-a9bb-457a-a22d-4c00f9131575",
+        "name": "PeelingFlesh"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

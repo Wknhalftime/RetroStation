@@ -1,0 +1,38 @@
+{
+ "id": "4616bd43-e5e2-460f-a49d-fb7ed8f7bf4f",
+ "name": "Bayway NJ",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bayway",
+   "nj"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "malocchio",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "currency",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

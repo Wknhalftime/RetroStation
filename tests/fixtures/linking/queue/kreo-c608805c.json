@@ -1,0 +1,60 @@
+{
+ "id": "c608805c-ac8b-40c6-9e35-2a1079a3083b",
+ "name": "KREO",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kreo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:152b46f2-a81d-48f2-82a4-03c2820e7f14",
+      "name": "Kreo'"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "burn for you",
+    "acts": 1,
+    "holder": "mbid:481bf5f9-2e7c-4c44-b08a-05b32bc7c00d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:152b46f2-a81d-48f2-82a4-03c2820e7f14",
+        "name": "Kreo'"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

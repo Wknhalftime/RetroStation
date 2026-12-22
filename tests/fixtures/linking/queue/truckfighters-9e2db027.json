@@ -1,0 +1,60 @@
+{
+ "id": "9e2db027-be30-4233-b6fd-86185da47293",
+ "name": "TRUCKFIGHTERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "truckfighters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:724e826b-bd80-49ca-8bfe-4e470b0b9aa9",
+      "name": "Truckfighters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "prophet",
+    "acts": 1,
+    "holder": "mbid:6eaab7b4-f2cb-4c80-9b36-7e7d5c2fa8c5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:724e826b-bd80-49ca-8bfe-4e470b0b9aa9",
+        "name": "Truckfighters"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

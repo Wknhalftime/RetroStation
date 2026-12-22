@@ -1,0 +1,35 @@
+{
+ "id": "7dd919a7-6ce4-49cc-839a-c2e2dc8e4dad",
+ "name": "Cradle of Filth vs Slayer",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cradle",
+   "of",
+   "filth",
+   "vs",
+   "slayer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "hell awaits",
+    "acts": 1,
+    "holder": "mbid:bdacc37b-8633-4bf8-9dd5-4662ee651aec",
+    "hits": []
+   }
+  ]
+ }
+}

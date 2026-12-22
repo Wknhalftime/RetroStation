@@ -1,0 +1,64 @@
+{
+ "id": "da9ac0f1-1154-4f9a-a148-d8af70d51b24",
+ "name": "KEVIN MARTIN/HIWATTS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kevin",
+   "martin",
+   "hiwatts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2201e20b-1567-49de-b32a-e6d37d93547c",
+      "name": "Kevin Martin and the Hiwatts"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "if we could",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2201e20b-1567-49de-b32a-e6d37d93547c",
+        "name": "Kevin Martin and the Hiwatts"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

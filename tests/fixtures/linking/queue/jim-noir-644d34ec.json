@@ -1,0 +1,104 @@
+{
+ "id": "644d34ec-aaf0-494c-8587-fa2637fa58d2",
+ "name": "JIM NOIR",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jim",
+   "noir"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f6db288e-0b52-435b-9927-454694424181",
+      "name": "Jim Noir"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i me you im your",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6db288e-0b52-435b-9927-454694424181",
+        "name": "Jim Noir"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f6db288e-0b52-435b-9927-454694424181",
+        "name": "Jim Noir"
+       },
+       {
+        "key": "mbid:63e4168e-7fa5-4b95-9b0a-871ecb7e6b03",
+        "name": "The Beep Seals"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "eanie meany",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6db288e-0b52-435b-9927-454694424181",
+        "name": "Jim Noir"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f6db288e-0b52-435b-9927-454694424181",
+        "name": "Jim Noir"
+       },
+       {
+        "key": "mbid:63e4168e-7fa5-4b95-9b0a-871ecb7e6b03",
+        "name": "The Beep Seals"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

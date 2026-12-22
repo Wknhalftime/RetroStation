@@ -1,0 +1,28 @@
+{
+ "id": "fe1ab947-0bc7-458a-ad8c-e4da95176756",
+ "name": "Overkill vs Edgar Winter Group",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "overkill",
+   "vs",
+   "edgar",
+   "winter",
+   "group"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

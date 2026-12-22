@@ -1,0 +1,62 @@
+{
+ "id": "9e43df2d-7cb1-45b2-aa29-e2c0613b11c2",
+ "name": "SHANDI'S ADDICTION",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shandis",
+   "addiction"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9000ed1f-0357-4a8a-8442-1d9557eef511",
+      "name": "Shandi’s Addiction"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "calling dr love",
+    "acts": 1,
+    "holder": "mbid:e1f1e33e-2e4c-4d43-b91b-7064068d3283",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9000ed1f-0357-4a8a-8442-1d9557eef511",
+        "name": "Shandi’s Addiction"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

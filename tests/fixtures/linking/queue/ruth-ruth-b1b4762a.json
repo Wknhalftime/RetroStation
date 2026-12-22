@@ -1,0 +1,62 @@
+{
+ "id": "b1b4762a-1b85-4ca9-9066-50b83dc5ae7e",
+ "name": "RUTH RUTH",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ruth",
+   "ruth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1eb81458-10d5-4083-8722-0a26d57adaf9",
+      "name": "Ruth Ruth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "uninvited",
+    "acts": 1,
+    "holder": "mbid:4bdcee62-4902-4773-8cd1-e252e2e31225",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1eb81458-10d5-4083-8722-0a26d57adaf9",
+        "name": "Ruth Ruth"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

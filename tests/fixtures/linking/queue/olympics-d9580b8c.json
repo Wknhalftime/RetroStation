@@ -1,0 +1,85 @@
+{
+ "id": "d9580b8c-868a-45de-a70a-3476e1f9112e",
+ "name": "OLYMPICS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "olympics"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:98efb481-2fcc-4c52-a2e3-2136e4491294",
+      "name": "The Olympics"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "western movies",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:98efb481-2fcc-4c52-a2e3-2136e4491294",
+        "name": "The Olympics"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:040a36c0-3cce-4399-baa3-bc4622ff663c",
+        "name": "Olympics"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "big boy pete",
+    "acts": 1,
+    "holder": "mbid:1ac3366a-a0e9-4a55-8f6e-796fce32a3b2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:98efb481-2fcc-4c52-a2e3-2136e4491294",
+        "name": "The Olympics"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

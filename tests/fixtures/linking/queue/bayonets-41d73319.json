@@ -1,0 +1,82 @@
+{
+ "id": "41d73319-698f-49c9-a69b-958dd21e2db3",
+ "name": "BAYONETS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bayonets"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5c01b28-fab4-49d1-bab5-1788701fb621",
+      "name": "The Bayonets"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "christmas time is cruel",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "crash boom bang",
+    "acts": 1,
+    "holder": "mbid:d3b2711f-2baa-441a-be95-14945ca7e6ea",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5c01b28-fab4-49d1-bab5-1788701fb621",
+        "name": "The Bayonets"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "like she does",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5c01b28-fab4-49d1-bab5-1788701fb621",
+        "name": "The Bayonets"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

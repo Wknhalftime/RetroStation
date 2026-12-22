@@ -1,0 +1,34 @@
+{
+ "id": "7cb0d674-72a3-4222-b26d-784d1723d5ef",
+ "name": "LYLE LOVETT/KEB' MO'",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lyle",
+   "lovett",
+   "keb",
+   "mo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "till it shines",
+    "acts": 1,
+    "holder": "mbid:aeea3060-05ba-4dda-8c92-3dc899e24ce8",
+    "hits": []
+   }
+  ]
+ }
+}

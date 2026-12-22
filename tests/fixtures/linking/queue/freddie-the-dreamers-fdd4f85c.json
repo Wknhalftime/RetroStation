@@ -1,0 +1,78 @@
+{
+ "id": "fdd4f85c-5d39-41b6-b49e-41d2109eb0b2",
+ "name": "FREDDIE & THE DREAMERS",
+ "plays": 87,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "freddie",
+   "dreamers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5c0d53a1-daa6-4afe-bf2d-b324f0602e26",
+      "name": "Freddie & the Dreamers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im telling you now",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c0d53a1-daa6-4afe-bf2d-b324f0602e26",
+        "name": "Freddie & the Dreamers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "do the freddie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c0d53a1-daa6-4afe-bf2d-b324f0602e26",
+        "name": "Freddie & the Dreamers"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "b2ed6660-d4de-4937-b88b-f58dfa9d5a38",
+ "name": "SHOES",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shoes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6ae350f-a837-44ad-be5d-d24e3964cd03",
+      "name": "Shoes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tomorrow night",
+    "acts": 1,
+    "holder": "mbid:01809552-4f87-45b0-afff-2c6f0730a3be",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6ae350f-a837-44ad-be5d-d24e3964cd03",
+        "name": "Shoes"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   }
+  ]
+ }
+}

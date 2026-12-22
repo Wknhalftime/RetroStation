@@ -1,0 +1,78 @@
+{
+ "id": "79e36b0a-99d6-4858-8206-cfff0aac8b3a",
+ "name": "CHAD & JEREMY",
+ "plays": 213,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chad",
+   "jeremy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:efebc0f3-4ec1-4f83-a3a6-43570ec0b2f8",
+      "name": "Chad & Jeremy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a summer song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:efebc0f3-4ec1-4f83-a3a6-43570ec0b2f8",
+        "name": "Chad & Jeremy"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "yesterdays gone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:efebc0f3-4ec1-4f83-a3a6-43570ec0b2f8",
+        "name": "Chad & Jeremy"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

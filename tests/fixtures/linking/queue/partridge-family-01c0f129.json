@@ -1,0 +1,91 @@
+{
+ "id": "01c0f129-602e-4fae-9466-34c0425d4928",
+ "name": "PARTRIDGE FAMILY",
+ "plays": 263,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "partridge",
+   "family"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3376b487-95b4-42e6-b7f4-71cffffcad97",
+      "name": "The Partridge Family"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i think i love you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3376b487-95b4-42e6-b7f4-71cffffcad97",
+        "name": "The Partridge Family"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:37095068-147b-4c68-8d79-ea25a92b590a",
+        "name": "David Cassidy"
+       },
+       {
+        "key": "mbid:3376b487-95b4-42e6-b7f4-71cffffcad97",
+        "name": "The Partridge Family"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "doesnt somebody want to be",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3376b487-95b4-42e6-b7f4-71cffffcad97",
+        "name": "The Partridge Family"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

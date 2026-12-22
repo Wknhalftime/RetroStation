@@ -1,0 +1,63 @@
+{
+ "id": "fa38cd87-d93d-4ba8-bd2d-ec1c1b7a4246",
+ "name": "JUMPIN' GENE SIMMONS",
+ "plays": 47,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jumpin",
+   "gene",
+   "simmons"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5854a6da-4e3d-4ff6-9827-195e3f07dcaa",
+      "name": "Gene Simmons"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "haunted house",
+    "acts": 1,
+    "holder": "mbid:d60b3cac-e434-469d-8965-ead164d82a3e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5854a6da-4e3d-4ff6-9827-195e3f07dcaa",
+        "name": "Gene Simmons"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   }
+  ]
+ }
+}

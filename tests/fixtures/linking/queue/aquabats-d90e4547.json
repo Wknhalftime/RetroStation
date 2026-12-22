@@ -1,0 +1,76 @@
+{
+ "id": "d90e4547-ad55-4bea-940d-122d4bc91ca2",
+ "name": "AQUABATS!",
+ "plays": 31,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "aquabats"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0396220e-d266-4980-b5f2-b0926d905bec",
+      "name": "The Aquabats!"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "super rad",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0396220e-d266-4980-b5f2-b0926d905bec",
+        "name": "The Aquabats!"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "playdough",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0396220e-d266-4980-b5f2-b0926d905bec",
+        "name": "The Aquabats!"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

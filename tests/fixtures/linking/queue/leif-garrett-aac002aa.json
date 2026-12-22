@@ -1,0 +1,107 @@
+{
+ "id": "aac002aa-ac87-4560-abc6-9ccbc0d6ac1b",
+ "name": "LEIF GARRETT",
+ "plays": 132,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "leif",
+   "garrett"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d2b49663-b280-499e-89d1-3e2522f031bb",
+      "name": "Leif Garrett"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "runaround sue",
+    "acts": 1,
+    "holder": "mbid:89efeadd-8080-4cf9-af33-2e68a173df02",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d2b49663-b280-499e-89d1-3e2522f031bb",
+        "name": "Leif Garrett"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "i was made for dancin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d2b49663-b280-499e-89d1-3e2522f031bb",
+        "name": "Leif Garrett"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:577d92bd-32ac-48b6-86df-4db6b0b52fbf",
+        "name": "Neil Sedaka"
+       },
+       {
+        "key": "mbid:059e57d8-af63-4d90-8078-ebed36985fff",
+        "name": "Mick Jackson"
+       },
+       {
+        "key": "mbid:2100ca6c-5a1d-463e-b50b-7e649debc454",
+        "name": "Carl Douglas"
+       },
+       {
+        "key": "mbid:06ea4f74-d83a-4028-860e-52937e352411",
+        "name": "溫拿樂隊"
+       },
+       {
+        "key": "mbid:d2b49663-b280-499e-89d1-3e2522f031bb",
+        "name": "Leif Garrett"
+       },
+       {
+        "key": "mbid:606a2d8e-2ac3-494d-bf6c-f903a37fc7ca",
+        "name": "Peter Allen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

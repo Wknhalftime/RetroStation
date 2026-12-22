@@ -1,0 +1,62 @@
+{
+ "id": "996519d6-c345-4afb-88fc-9dcdb2b5b3c2",
+ "name": "JEAN KNIGHT",
+ "plays": 264,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jean",
+   "knight"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4a8d9623-4d6c-4b7c-8dc5-5d5319ab8a20",
+      "name": "Jean Knight"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mr big stuff",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a8d9623-4d6c-4b7c-8dc5-5d5319ab8a20",
+        "name": "Jean Knight"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

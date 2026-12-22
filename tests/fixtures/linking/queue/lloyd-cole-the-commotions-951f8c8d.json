@@ -1,0 +1,80 @@
+{
+ "id": "951f8c8d-9f89-4660-ae47-bc822c63cdfb",
+ "name": "LLOYD COLE & THE COMMOTIONS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lloyd",
+   "cole",
+   "commotions"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7451c6e2-02f0-4158-904c-7f477683ce5e",
+      "name": "Lloyd Cole and the Commotions"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "perfect skin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7451c6e2-02f0-4158-904c-7f477683ce5e",
+        "name": "Lloyd Cole and the Commotions"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "are you ready to be",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7451c6e2-02f0-4158-904c-7f477683ce5e",
+        "name": "Lloyd Cole and the Commotions"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

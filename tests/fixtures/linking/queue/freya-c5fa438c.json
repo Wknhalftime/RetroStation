@@ -1,0 +1,72 @@
+{
+ "id": "c5fa438c-0573-473c-b5db-4d1438564325",
+ "name": "FREYA",
+ "plays": 23,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "freya"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:00d414c3-9658-46e8-bdba-4d11797700e9",
+      "name": "Freya"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fight as one f freddy cricien",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "the light that rivaled the sun",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "threads of life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:00d414c3-9658-46e8-bdba-4d11797700e9",
+        "name": "Freya"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

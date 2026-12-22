@@ -1,0 +1,76 @@
+{
+ "id": "d80b599a-ff1d-4c5f-9772-065621db14c3",
+ "name": "XTC",
+ "plays": 415,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "xtc"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:97c86b2c-2765-46a2-aef8-76a7e24c430f",
+      "name": "XTC"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im the man who murdered love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97c86b2c-2765-46a2-aef8-76a7e24c430f",
+        "name": "XTC"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "senses working overtime",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97c86b2c-2765-46a2-aef8-76a7e24c430f",
+        "name": "XTC"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

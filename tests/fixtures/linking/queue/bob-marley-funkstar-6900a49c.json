@@ -1,0 +1,75 @@
+{
+ "id": "6900a49c-7122-40ee-988f-6cd6a36fedfd",
+ "name": "BOB MARLEY/FUNKSTAR",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "marley",
+   "funkstar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ed2ac1e9-d51d-4eff-a2c2-85e81abd6360",
+      "name": "Bob Marley"
+     },
+     {
+      "key": "mbid:b8db7846-1a9d-4c34-abda-b90ee3e69c6b",
+      "name": "Funkstar De Luxe"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "de",
+      "luxe"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sun is shining remix",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ed2ac1e9-d51d-4eff-a2c2-85e81abd6360",
+        "name": "Bob Marley"
+       },
+       {
+        "key": "mbid:b8db7846-1a9d-4c34-abda-b90ee3e69c6b",
+        "name": "Funkstar De Luxe"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

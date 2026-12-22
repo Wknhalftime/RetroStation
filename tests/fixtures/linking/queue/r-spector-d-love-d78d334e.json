@@ -1,0 +1,27 @@
+{
+ "id": "d78d334e-d05d-417e-895b-835b33272c6a",
+ "name": "R. SPECTOR/D. LOVE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "r",
+   "spector",
+   "d",
+   "love"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

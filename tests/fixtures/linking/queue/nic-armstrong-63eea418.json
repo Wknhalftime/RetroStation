@@ -1,0 +1,73 @@
+{
+ "id": "63eea418-0c59-4b0d-b7e0-999fd9d9daee",
+ "name": "NIC ARMSTRONG",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nic",
+   "armstrong"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d98354d5-c33c-4b93-b758-14a126337346",
+      "name": "Nic Armstrong & The Thieves"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "thieves"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "broken mouth blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d98354d5-c33c-4b93-b758-14a126337346",
+        "name": "Nic Armstrong & The Thieves"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:270bbb73-d8a8-4fc9-8583-e2333025c0f6",
+        "name": "Nic Armstrong"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

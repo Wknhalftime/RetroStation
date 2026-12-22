@@ -1,0 +1,78 @@
+{
+ "id": "62d59287-3b3a-4145-bfe0-58e8f3916064",
+ "name": "SHEMEKIA COPELAND",
+ "plays": 80,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shemekia",
+   "copeland"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ed241876-0c9e-4af9-b8d6-2dc41d3e438f",
+      "name": "Shemekia Copeland"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "livin on love",
+    "acts": 1,
+    "holder": "mbid:7291957b-c463-4275-a41c-a104c9e2337f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ed241876-0c9e-4af9-b8d6-2dc41d3e438f",
+        "name": "Shemekia Copeland"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "stay a little longer santa",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ed241876-0c9e-4af9-b8d6-2dc41d3e438f",
+        "name": "Shemekia Copeland"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

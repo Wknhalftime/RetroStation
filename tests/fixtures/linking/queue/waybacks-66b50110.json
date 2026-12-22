@@ -1,0 +1,76 @@
+{
+ "id": "66b50110-57b5-45f1-9334-37737bcf1ede",
+ "name": "WAYBACKS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "waybacks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a39fdbe7-1407-467b-9e6f-ec403de8bf65",
+      "name": "The Waybacks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "armandos rhumba",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a39fdbe7-1407-467b-9e6f-ec403de8bf65",
+        "name": "The Waybacks"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the petrified man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a39fdbe7-1407-467b-9e6f-ec403de8bf65",
+        "name": "The Waybacks"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

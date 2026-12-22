@@ -1,0 +1,25 @@
+{
+ "id": "7a430782-5697-490c-a01e-5f63ac127f9b",
+ "name": "SPOT BREAK",
+ "plays": 414506,
+ "placeholder": true,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "spot",
+   "break"
+  ],
+  "manual": false,
+  "waiting": true,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

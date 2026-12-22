@@ -1,0 +1,68 @@
+{
+ "id": "69988fd4-2662-4b55-a3e6-c9b703723d15",
+ "name": "CATHOLIC ACTION",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "catholic",
+   "action"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9d54ca2d-2b88-416f-bbea-b6534675ed1a",
+      "name": "Catholic Action"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "doing well",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9d54ca2d-2b88-416f-bbea-b6534675ed1a",
+        "name": "Catholic Action"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "rita ora",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

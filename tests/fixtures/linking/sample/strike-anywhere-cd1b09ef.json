@@ -1,0 +1,80 @@
+{
+ "id": "cd1b09ef-a3bd-4b25-9e17-2f45438bcd7c",
+ "name": "STRIKE ANYWHERE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ac82cb46-f2b2-4f99-9cfa-d0c322a4ba16": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "strike",
+   "anywhere"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ac82cb46-f2b2-4f99-9cfa-d0c322a4ba16",
+      "name": "Strike Anywhere"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "how to pray",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ac82cb46-f2b2-4f99-9cfa-d0c322a4ba16",
+        "name": "Strike Anywhere"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "instinct",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ac82cb46-f2b2-4f99-9cfa-d0c322a4ba16",
+        "name": "Strike Anywhere"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

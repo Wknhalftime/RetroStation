@@ -1,0 +1,60 @@
+{
+ "id": "16cd7012-c612-4327-8a1c-d1d1ada8054e",
+ "name": "MY DARKEST DAYS",
+ "plays": 3676,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "my",
+   "darkest",
+   "days"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:056bb0bc-6af7-4c25-bbfe-f96c6e6d9feb",
+      "name": "My Darkest Days"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "move your body",
+      "acts": 2
+     },
+     {
+      "title": "every lie",
+      "acts": 1
+     },
+     {
+      "title": "set it on fire",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

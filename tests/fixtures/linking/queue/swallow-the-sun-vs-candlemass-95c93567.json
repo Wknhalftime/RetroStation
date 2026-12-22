@@ -1,0 +1,27 @@
+{
+ "id": "95c93567-b892-4346-a29d-90250d70d689",
+ "name": "Swallow The Sun vs Candlemass",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "swallow",
+   "sun",
+   "vs",
+   "candlemass"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

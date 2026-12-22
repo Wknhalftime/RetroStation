@@ -1,0 +1,76 @@
+{
+ "id": "98dce382-63a6-4418-bd46-9bfe5b161e8f",
+ "name": "LULU",
+ "plays": 416,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lulu"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:002e9f6e-13af-4347-83c5-f5ace70e0ec4",
+      "name": "Lulu"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "to sir with love",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:002e9f6e-13af-4347-83c5-f5ace70e0ec4",
+        "name": "Lulu"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "i could never miss you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:002e9f6e-13af-4347-83c5-f5ace70e0ec4",
+        "name": "Lulu"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

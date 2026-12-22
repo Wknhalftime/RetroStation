@@ -1,0 +1,78 @@
+{
+ "id": "8a3ba025-4ae2-41cc-a8e7-26b4b4fa631f",
+ "name": "CHRIS THILE",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chris",
+   "thile"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ca452a01-b9db-461d-8e62-23d68747f6ab",
+      "name": "Chris Thile"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dead leaves and the dirty",
+    "acts": 1,
+    "holder": "mbid:11ae9fbb-f3d7-4a47-936f-4c0a04d3b3b5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca452a01-b9db-461d-8e62-23d68747f6ab",
+        "name": "Chris Thile"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "youre an angel and im gonna",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca452a01-b9db-461d-8e62-23d68747f6ab",
+        "name": "Chris Thile"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

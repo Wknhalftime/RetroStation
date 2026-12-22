@@ -1,0 +1,80 @@
+{
+ "id": "6f49c294-5b73-4a6d-b4a1-568a05ed4dac",
+ "name": "JUNIOR WELLS",
+ "plays": 18,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:5f526374-0e88-4508-a8d6-7f25c16cb2d8": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "junior",
+   "wells"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5f526374-0e88-4508-a8d6-7f25c16cb2d8",
+      "name": "Junior Wells"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "messin with the kid",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5f526374-0e88-4508-a8d6-7f25c16cb2d8",
+        "name": "Junior Wells"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "everybodys gettin them some",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5f526374-0e88-4508-a8d6-7f25c16cb2d8",
+        "name": "Junior Wells"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

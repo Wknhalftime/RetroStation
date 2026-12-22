@@ -1,0 +1,76 @@
+{
+ "id": "a3302abd-208a-4b43-a60e-36ed4e03f440",
+ "name": "BLESSTHEFALL",
+ "plays": 23,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blessthefall"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aafa70a4-2f06-4975-935e-b283fc87de7e",
+      "name": "blessthefall"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hey baby heres that song you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aafa70a4-2f06-4975-935e-b283fc87de7e",
+        "name": "blessthefall"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "to hell and back",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aafa70a4-2f06-4975-935e-b283fc87de7e",
+        "name": "blessthefall"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

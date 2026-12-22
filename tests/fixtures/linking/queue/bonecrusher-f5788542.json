@@ -1,0 +1,89 @@
+{
+ "id": "f5788542-04bb-4f39-ad3e-7c6082a6dd7f",
+ "name": "BONECRUSHER",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bonecrusher"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:71360fdb-d5b9-4a86-a62e-ba880bbf8edf",
+      "name": "Bone Crusher"
+     },
+     {
+      "key": "mbid:83735edd-f2a3-41d0-a31d-652bc3cadb3e",
+      "name": "Jadakiss"
+     },
+     {
+      "key": "mbid:10a9ff92-9637-4498-afea-7044b2ab0dc0",
+      "name": "Busta Rhymes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jadakiss",
+      "busta",
+      "rhymes"
+     ],
+     "bystanders": [
+      "mbid:10a9ff92-9637-4498-afea-7044b2ab0dc0",
+      "mbid:83735edd-f2a3-41d0-a31d-652bc3cadb3e"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "never scared",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:71360fdb-d5b9-4a86-a62e-ba880bbf8edf",
+        "name": "Bone Crusher"
+       },
+       {
+        "key": "mbid:83735edd-f2a3-41d0-a31d-652bc3cadb3e",
+        "name": "Jadakiss"
+       },
+       {
+        "key": "mbid:10a9ff92-9637-4498-afea-7044b2ab0dc0",
+        "name": "Busta Rhymes"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "take ya clothes off",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

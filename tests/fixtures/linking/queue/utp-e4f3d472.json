@@ -1,0 +1,98 @@
+{
+ "id": "e4f3d472-3c30-4e21-af49-9fae3c69b2a3",
+ "name": "UTP",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "utp"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e43ac48d-13a8-4562-8f40-441ee3d419ab",
+      "name": "UTP"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nolia clap",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e43ac48d-13a8-4562-8f40-441ee3d419ab",
+        "name": "UTP"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ba9afaf0-ef3a-42a6-afe0-f924193629bb",
+        "name": "Juvenile"
+       },
+       {
+        "key": "mbid:e43ac48d-13a8-4562-8f40-441ee3d419ab",
+        "name": "UTP"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e43ac48d-13a8-4562-8f40-441ee3d419ab",
+        "name": "UTP"
+       },
+       {
+        "key": "mbid:36cf5c5e-14fb-42c0-a232-56bd449a81df",
+        "name": "Z‐Ro"
+       },
+       {
+        "key": "mbid:c1f5d7c6-1bce-45f1-bb80-f9c74bb9c740",
+        "name": "Bun B"
+       },
+       {
+        "key": "mbid:e0f5273c-637e-4e10-8304-81f2f9a31523",
+        "name": "Slim Thug"
+       },
+       {
+        "key": "mbid:f7ba7fbe-c6bd-4ac0-bee9-c25c558d7d62",
+        "name": "T.I."
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

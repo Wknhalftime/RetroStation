@@ -1,0 +1,62 @@
+{
+ "id": "12afd4eb-a911-4e59-85c4-aa33caa85013",
+ "name": "ALTITUDES & ATTITUDE",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "altitudes",
+   "attitude"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f340e876-d19e-46d7-b685-a6545a214c34",
+      "name": "Altitudes & Attitude"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "late",
+    "acts": 1,
+    "holder": "mbid:51b7f46f-6c0f-46f2-9496-08c9ec2624d4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f340e876-d19e-46d7-b685-a6545a214c34",
+        "name": "Altitudes & Attitude"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

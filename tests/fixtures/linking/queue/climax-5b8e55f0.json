@@ -1,0 +1,73 @@
+{
+ "id": "5b8e55f0-94de-4ab2-8397-92cf6f5f340f",
+ "name": "CLIMAX",
+ "plays": 359,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "climax"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:85468a20-6eb3-41f1-ba74-93199ad68ca8",
+      "name": "Climax"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "precious and few",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:85468a20-6eb3-41f1-ba74-93199ad68ca8",
+        "name": "Climax"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:85468a20-6eb3-41f1-ba74-93199ad68ca8",
+        "name": "Climax"
+       },
+       {
+        "key": "mbid:21a946af-9c5a-4dd2-9e40-1c691673b3c5",
+        "name": "Sonny Geraci"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "d82c7f72-8a44-49f7-886e-59467dfdbe51",
+ "name": "Cephalic Carnage",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cephalic",
+   "carnage"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e4bb438c-321d-4130-8f36-5ea4f31a323c",
+      "name": "Cephalic Carnage"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dying will be the death of me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e4bb438c-321d-4130-8f36-5ea4f31a323c",
+        "name": "Cephalic Carnage"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "endless cycle of violence",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e4bb438c-321d-4130-8f36-5ea4f31a323c",
+        "name": "Cephalic Carnage"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

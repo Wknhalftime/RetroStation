@@ -1,0 +1,60 @@
+{
+ "id": "ffb3fc3d-f772-47d1-bd6c-192b68ace614",
+ "name": "ESSER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "esser"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:776c8e05-9640-400d-b67c-57934d849599",
+      "name": "Esser"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "headlock",
+    "acts": 1,
+    "holder": "mbid:328d146c-79f1-4eb6-9e40-8ee5710c14e5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:776c8e05-9640-400d-b67c-57934d849599",
+        "name": "Esser"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

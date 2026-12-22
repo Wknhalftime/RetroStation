@@ -1,0 +1,62 @@
+{
+ "id": "caf9015a-235c-4d9d-ad35-aa7ad912230f",
+ "name": "TANE CAIN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tane",
+   "cain"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b555bb0e-c6d4-4550-8363-54bfc2e126b6",
+      "name": "Tané Cain"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "holdin on",
+    "acts": 1,
+    "holder": "mbid:6e650a01-6489-4dc8-85e1-8ec809dd72a2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b555bb0e-c6d4-4550-8363-54bfc2e126b6",
+        "name": "Tané Cain"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

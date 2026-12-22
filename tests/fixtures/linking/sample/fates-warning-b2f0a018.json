@@ -1,0 +1,80 @@
+{
+ "id": "b2f0a018-a537-4ec2-94c0-eeabe6e1c404",
+ "name": "FATES WARNING",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:17fbada3-6dac-42f3-8a6c-8c1c1484f730": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fates",
+   "warning"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:17fbada3-6dac-42f3-8a6c-8c1c1484f730",
+      "name": "Fates Warning"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "point of view",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17fbada3-6dac-42f3-8a6c-8c1c1484f730",
+        "name": "Fates Warning"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "through different eyes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17fbada3-6dac-42f3-8a6c-8c1c1484f730",
+        "name": "Fates Warning"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

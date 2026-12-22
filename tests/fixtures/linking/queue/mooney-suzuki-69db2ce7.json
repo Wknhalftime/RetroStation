@@ -1,0 +1,78 @@
+{
+ "id": "69db2ce7-2ac2-49f5-a4b9-0fa4bdc21147",
+ "name": "MOONEY SUZUKI",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mooney",
+   "suzuki"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:56685d90-981e-4768-a9e9-488de5ecef9c",
+      "name": "The Mooney Suzuki"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "alive and amplified",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:56685d90-981e-4768-a9e9-488de5ecef9c",
+        "name": "The Mooney Suzuki"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "electric sweat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:56685d90-981e-4768-a9e9-488de5ecef9c",
+        "name": "The Mooney Suzuki"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "a28d8147-1338-42a6-b7e8-63d9bea31f51",
+ "name": "RAZORLIGHT",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:f2cb0435-d643-4fab-9587-fdb0279330a7": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "razorlight"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f2cb0435-d643-4fab-9587-fdb0279330a7",
+      "name": "Razorlight"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "golden touch",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2cb0435-d643-4fab-9587-fdb0279330a7",
+        "name": "Razorlight"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   },
+   {
+    "title": "rock n roll lies",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2cb0435-d643-4fab-9587-fdb0279330a7",
+        "name": "Razorlight"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

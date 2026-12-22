@@ -1,0 +1,62 @@
+{
+ "id": "9cb89535-f708-46ed-af23-9395af35dfd6",
+ "name": "FIG DISH",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fig",
+   "dish"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:46a4862e-2d0e-4129-b3e8-bf04b134da50",
+      "name": "Fig Dish"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont come around here no more",
+    "acts": 1,
+    "holder": "mbid:f93dbc64-6f08-4033-bcc7-8a0bb4689849",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:46a4862e-2d0e-4129-b3e8-bf04b134da50",
+        "name": "Fig Dish"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

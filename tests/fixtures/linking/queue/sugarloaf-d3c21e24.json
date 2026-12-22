@@ -1,0 +1,89 @@
+{
+ "id": "d3c21e24-86b6-4fff-9057-86b979ddcc75",
+ "name": "SUGARLOAF",
+ "plays": 1211,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sugarloaf"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1abf53af-e312-4857-b2cf-2638a04aeb59",
+      "name": "Sugarloaf"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "green eyed lady",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1abf53af-e312-4857-b2cf-2638a04aeb59",
+        "name": "Sugarloaf"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1abf53af-e312-4857-b2cf-2638a04aeb59",
+        "name": "Sugarloaf"
+       },
+       {
+        "key": "mbid:941223d0-ef1f-4932-a17b-594fe8c6e61f",
+        "name": "Jerry Corbetta"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "dont call us well call you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1abf53af-e312-4857-b2cf-2638a04aeb59",
+        "name": "Sugarloaf"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

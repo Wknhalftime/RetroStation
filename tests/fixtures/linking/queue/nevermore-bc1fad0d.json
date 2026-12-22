@@ -1,0 +1,76 @@
+{
+ "id": "bc1fad0d-2b73-4402-8628-cc4daf507797",
+ "name": "NEVERMORE",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nevermore"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7d093650-89be-4108-842b-ba7f5367504b",
+      "name": "Nevermore"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "final product",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7d093650-89be-4108-842b-ba7f5367504b",
+        "name": "Nevermore"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "the river dragon has come",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7d093650-89be-4108-842b-ba7f5367504b",
+        "name": "Nevermore"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

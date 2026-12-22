@@ -1,0 +1,116 @@
+{
+ "id": "13c0663e-0593-49dc-b25f-0008b2272a72",
+ "name": "KALAMITY KILLS",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kalamity",
+   "kills"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:364dcd1d-a52d-4b0a-a874-f6fb0f83145e",
+      "name": "KALAMITY KILLS"
+     },
+     {
+      "key": "mbid:0c3db5f8-372a-4825-9e31-decf2d176333",
+      "name": "Aaron Gillespie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "aaron",
+      "gillespie"
+     ],
+     "bystanders": [
+      "mbid:0c3db5f8-372a-4825-9e31-decf2d176333"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:364dcd1d-a52d-4b0a-a874-f6fb0f83145e",
+      "name": "KALAMITY KILLS"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "starry skies 988",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:364dcd1d-a52d-4b0a-a874-f6fb0f83145e",
+        "name": "KALAMITY KILLS"
+       },
+       {
+        "key": "mbid:0c3db5f8-372a-4825-9e31-decf2d176333",
+        "name": "Aaron Gillespie"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "jingle bells slay",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "these days are evil",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:364dcd1d-a52d-4b0a-a874-f6fb0f83145e",
+        "name": "KALAMITY KILLS"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

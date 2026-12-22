@@ -1,0 +1,74 @@
+{
+ "id": "ac71872d-0f2b-429b-aa50-06ae6d64a2ef",
+ "name": "Enterprise Earth/Ben Duerr",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "enterprise",
+   "earth",
+   "ben",
+   "duerr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fbeac9e5-64a5-4b5d-8b21-af7f14f9b11a",
+      "name": "Enterprise Earth"
+     },
+     {
+      "key": "mbid:9071f2bd-8f8b-4fe5-b48e-6ac3c982a996",
+      "name": "Ben Duerr"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "king of ruination",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fbeac9e5-64a5-4b5d-8b21-af7f14f9b11a",
+        "name": "Enterprise Earth"
+       },
+       {
+        "key": "mbid:9071f2bd-8f8b-4fe5-b48e-6ac3c982a996",
+        "name": "Ben Duerr"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

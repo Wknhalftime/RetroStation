@@ -1,0 +1,65 @@
+{
+ "id": "dc1b6563-22ca-4d2b-a1b3-7c642bb0ff27",
+ "name": "JENNY LEWIS/WATSON TWINS",
+ "plays": 190,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:7f4b5546-a3c3-4e55-ba8d-53bf937fed30": "right",
+  "mbid:9ad6d1e3-427f-4921-b603-7e9eda94a061": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jenny",
+   "lewis",
+   "watson",
+   "twins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9ad6d1e3-427f-4921-b603-7e9eda94a061",
+      "name": "Jenny Lewis"
+     },
+     {
+      "key": "mbid:7f4b5546-a3c3-4e55-ba8d-53bf937fed30",
+      "name": "The Watson Twins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "rise up with fists",
+      "acts": 2
+     },
+     {
+      "title": "the big guns",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

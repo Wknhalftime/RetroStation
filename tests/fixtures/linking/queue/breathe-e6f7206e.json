@@ -1,0 +1,76 @@
+{
+ "id": "e6f7206e-86e4-4bb9-8bf3-48d06bcca93a",
+ "name": "BREATHE",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "breathe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c6ddb55a-c82c-46a8-ac07-cd77d63c5136",
+      "name": "Breathe"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hands to heaven",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c6ddb55a-c82c-46a8-ac07-cd77d63c5136",
+        "name": "Breathe"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "how can i fall",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c6ddb55a-c82c-46a8-ac07-cd77d63c5136",
+        "name": "Breathe"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

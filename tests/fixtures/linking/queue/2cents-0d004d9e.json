@@ -1,0 +1,76 @@
+{
+ "id": "0d004d9e-6c63-4754-9535-22f8ac93d5ae",
+ "name": "2CENTS",
+ "plays": 82,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "2cents"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:01108e91-a43d-4286-adb3-34bdb5fe9beb",
+      "name": "2Cents"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get what",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01108e91-a43d-4286-adb3-34bdb5fe9beb",
+        "name": "2Cents"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "now you know",
+    "acts": 1,
+    "holder": "mbid:ccaeb8a9-8105-4a15-b1d2-d882888f4331",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01108e91-a43d-4286-adb3-34bdb5fe9beb",
+        "name": "2Cents"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

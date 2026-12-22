@@ -1,0 +1,64 @@
+{
+ "id": "1b91b1e6-68a1-4869-94f4-15629c5c5fa5",
+ "name": "ALL STATE CHAMPION",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "all",
+   "state",
+   "champion"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e51bfe9b-59d1-4168-b8b3-287ff1260e03",
+      "name": "All State Champion"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the greatest",
+    "acts": 1,
+    "holder": "artist:afb378e1-555b-471c-994f-6eb68adc9a6c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e51bfe9b-59d1-4168-b8b3-287ff1260e03",
+        "name": "All State Champion"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

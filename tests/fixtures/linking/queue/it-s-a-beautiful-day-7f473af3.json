@@ -1,0 +1,80 @@
+{
+ "id": "7f473af3-aaf1-494a-8ae3-6b5b8514020d",
+ "name": "IT'S A BEAUTIFUL DAY",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "its",
+   "beautiful",
+   "day"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2759051a-b7e2-4a10-8201-e036a10e5a63",
+      "name": "It’s a Beautiful Day"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hot summer day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2759051a-b7e2-4a10-8201-e036a10e5a63",
+        "name": "It’s a Beautiful Day"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "white bird",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2759051a-b7e2-4a10-8201-e036a10e5a63",
+        "name": "It’s a Beautiful Day"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

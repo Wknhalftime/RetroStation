@@ -1,0 +1,62 @@
+{
+ "id": "a9e9a54f-30c9-4518-bc32-b15c77d5b107",
+ "name": "DEMON HUNTER",
+ "plays": 80,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "demon",
+   "hunter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:73fe4a37-6860-4bb5-b3ec-0d0c367900ea",
+      "name": "Demon Hunter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "my place in the dirt",
+      "acts": 1
+     },
+     {
+      "title": "fading away",
+      "acts": 2
+     },
+     {
+      "title": "sorrow light the way",
+      "acts": 1
+     },
+     {
+      "title": "the pain in me is gone",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "fd55d095-3604-4a58-8f5d-e6bf610a448c",
+ "name": "PARIS SISTERS",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paris",
+   "sisters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:38762f81-da52-4e98-ac76-167014651898",
+      "name": "The Paris Sisters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i love how you love me",
+    "acts": 1,
+    "holder": "mbid:f37f26ea-6a9a-49b8-9614-bdad762f1ba6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:38762f81-da52-4e98-ac76-167014651898",
+        "name": "The Paris Sisters"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

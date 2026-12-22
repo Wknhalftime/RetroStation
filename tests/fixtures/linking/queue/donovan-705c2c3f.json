@@ -1,0 +1,76 @@
+{
+ "id": "705c2c3f-c73e-4ff1-8741-572e3c048ae9",
+ "name": "DONOVAN",
+ "plays": 1001,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "donovan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:72d7d717-0837-4f2a-9641-d0f9fdd3acf7",
+      "name": "Donovan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sunshine superman",
+    "acts": 1,
+    "holder": "mbid:abae8575-ec8a-4736-abc3-1ad5093a68aa",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:72d7d717-0837-4f2a-9641-d0f9fdd3acf7",
+        "name": "Donovan"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "mellow yellow",
+    "acts": 1,
+    "holder": "mbid:ba1bf556-2af2-4772-835f-ed2e15070758",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:72d7d717-0837-4f2a-9641-d0f9fdd3acf7",
+        "name": "Donovan"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

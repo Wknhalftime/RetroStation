@@ -1,0 +1,80 @@
+{
+ "id": "3ce200ba-6225-40e5-853c-ed495798c3ff",
+ "name": "LINDSEY BUCKINGHAM",
+ "plays": 290,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:5d12875c-a197-43b2-8f29-41dc0ad895c3": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lindsey",
+   "buckingham"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5d12875c-a197-43b2-8f29-41dc0ad895c3",
+      "name": "Lindsey Buckingham"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "holiday road",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5d12875c-a197-43b2-8f29-41dc0ad895c3",
+        "name": "Lindsey Buckingham"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "go insane",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5d12875c-a197-43b2-8f29-41dc0ad895c3",
+        "name": "Lindsey Buckingham"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

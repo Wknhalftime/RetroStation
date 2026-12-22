@@ -1,0 +1,78 @@
+{
+ "id": "e3623dc8-02d8-439d-8cb9-e539accc2e39",
+ "name": "JIMMIE RODGERS",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmie",
+   "rodgers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d5bc8537-5bc5-4e37-915a-008c88436092",
+      "name": "Jimmie Rodgers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "honeycomb",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5bc8537-5bc5-4e37-915a-008c88436092",
+        "name": "Jimmie Rodgers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "kisses sweeter than wine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5bc8537-5bc5-4e37-915a-008c88436092",
+        "name": "Jimmie Rodgers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

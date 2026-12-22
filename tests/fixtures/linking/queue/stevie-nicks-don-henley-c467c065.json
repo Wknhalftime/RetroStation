@@ -1,0 +1,58 @@
+{
+ "id": "c467c065-cd84-4dbb-843b-edf365a8821f",
+ "name": "STEVIE NICKS/DON HENLEY",
+ "plays": 693,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stevie",
+   "nicks",
+   "don",
+   "henley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b7f2cca2-72c6-41fb-ae33-53370fc62fe7",
+      "name": "Stevie Nicks"
+     },
+     {
+      "key": "mbid:b2c2d4fe-8c1e-44ec-8be6-ff500e105a90",
+      "name": "Don Henley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "leather and lace",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

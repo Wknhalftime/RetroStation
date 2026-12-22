@@ -1,0 +1,97 @@
+{
+ "id": "9e31b8b7-3af4-4a5e-82c9-a82241826951",
+ "name": "KIKI DEE",
+ "plays": 91,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kiki",
+   "dee"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ccb4d559-44f9-4927-9cf3-cd1530cc5bcc",
+      "name": "Kiki Dee"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ive got the music in me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ccb4d559-44f9-4927-9cf3-cd1530cc5bcc",
+        "name": "Kiki Dee"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b9ac19b1-a88d-4303-bd8f-e32dac2ae6da",
+        "name": "The Kiki Dee Band"
+       },
+       {
+        "key": "mbid:248dd9cf-8dfc-4efd-90b4-22eafc61ed11",
+        "name": "Phil Harding"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b9ac19b1-a88d-4303-bd8f-e32dac2ae6da",
+        "name": "The Kiki Dee Band"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ccb4d559-44f9-4927-9cf3-cd1530cc5bcc",
+        "name": "Kiki Dee"
+       },
+       {
+        "key": "mbid:1dbf7823-7556-4adf-a5dc-626b454d82a6",
+        "name": "Carmelo Luggeri"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

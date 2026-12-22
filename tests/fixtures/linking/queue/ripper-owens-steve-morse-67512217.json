@@ -1,0 +1,27 @@
+{
+ "id": "67512217-bef7-4455-a68b-1fbb8f9e3d6e",
+ "name": "RIPPER OWENS/STEVE MORSE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ripper",
+   "owens",
+   "steve",
+   "morse"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

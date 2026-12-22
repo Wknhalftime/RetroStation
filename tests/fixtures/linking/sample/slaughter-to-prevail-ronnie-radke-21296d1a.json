@@ -1,0 +1,63 @@
+{
+ "id": "21296d1a-bdd4-4754-862f-4ef4039c9b49",
+ "name": "Slaughter to Prevail/Ronnie Radke",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:4cda7e49-b8cc-4efe-a8f6-b294d812496d": "right",
+  "mbid:85a072a9-d4d9-4850-a29b-1907614845ec": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slaughter",
+   "to",
+   "prevail",
+   "ronnie",
+   "radke"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4cda7e49-b8cc-4efe-a8f6-b294d812496d",
+      "name": "Slaughter to Prevail"
+     },
+     {
+      "key": "mbid:85a072a9-d4d9-4850-a29b-1907614845ec",
+      "name": "Ronnie Radke"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "imdead",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

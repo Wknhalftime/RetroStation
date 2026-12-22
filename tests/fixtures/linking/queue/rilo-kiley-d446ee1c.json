@@ -1,0 +1,78 @@
+{
+ "id": "d446ee1c-d8a6-4f5c-a6ff-f876e1ab30cd",
+ "name": "RILO KILEY",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rilo",
+   "kiley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eaf6a7ca-105d-4a94-ba02-8c3e4040319a",
+      "name": "Rilo Kiley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its a hit",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eaf6a7ca-105d-4a94-ba02-8c3e4040319a",
+        "name": "Rilo Kiley"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   },
+   {
+    "title": "portions for foxes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eaf6a7ca-105d-4a94-ba02-8c3e4040319a",
+        "name": "Rilo Kiley"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

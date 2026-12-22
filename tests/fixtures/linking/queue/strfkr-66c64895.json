@@ -1,0 +1,76 @@
+{
+ "id": "66c64895-4979-4aa1-979c-e508f16dc235",
+ "name": "STRFKR",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "strfkr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0a19e3e4-7970-4adf-8439-90bdcc9c8661",
+      "name": "STRFKR"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "never ever",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0a19e3e4-7970-4adf-8439-90bdcc9c8661",
+        "name": "STRFKR"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "atlantis",
+    "acts": 1,
+    "holder": "mbid:8e8bce36-51e0-4d10-8be4-19a8931b73b1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0a19e3e4-7970-4adf-8439-90bdcc9c8661",
+        "name": "STRFKR"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "id": "1bb8b5ef-1bf0-4ee3-92fe-a65f992e6c2c",
+ "name": "Noisem vs Slayer",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "noisem",
+   "vs",
+   "slayer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bdacc37b-8633-4bf8-9dd5-4662ee651aec",
+      "name": "Slayer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "aggressive perfector",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "aggressive perfector",
+    "acts": 1,
+    "holder": "mbid:bdacc37b-8633-4bf8-9dd5-4662ee651aec",
+    "hits": []
+   }
+  ]
+ }
+}

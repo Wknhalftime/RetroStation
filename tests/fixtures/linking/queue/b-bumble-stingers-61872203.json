@@ -1,0 +1,80 @@
+{
+ "id": "61872203-9730-40de-b14c-7bd98fd17973",
+ "name": "B. BUMBLE & STINGERS",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "b",
+   "bumble",
+   "stingers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:72d32de0-21e3-4bbd-ab88-ebe7cea22dc5",
+      "name": "B. Bumble & the Stingers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bumble boogie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:72d32de0-21e3-4bbd-ab88-ebe7cea22dc5",
+        "name": "B. Bumble & the Stingers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "nut rocker",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:72d32de0-21e3-4bbd-ab88-ebe7cea22dc5",
+        "name": "B. Bumble & the Stingers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

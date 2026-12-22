@@ -1,0 +1,85 @@
+{
+ "id": "d0ec2fd2-31df-465a-88a1-bf0a42726da2",
+ "name": "FEAR",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fear"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5e6512dd-160b-4512-a4b4-2c30fa894a08",
+      "name": "Fear"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i love livin in the city",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5e6512dd-160b-4512-a4b4-2c30fa894a08",
+        "name": "Fear"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8a3e0cd6-60f2-46e0-b6ee-19cf7d0c7f1d",
+        "name": "The Rottweilers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "lets have a war",
+    "acts": 1,
+    "holder": "mbid:078a9376-3c04-4280-b7d7-b20e158f345d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5e6512dd-160b-4512-a4b4-2c30fa894a08",
+        "name": "Fear"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   }
+  ]
+ }
+}

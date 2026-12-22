@@ -1,0 +1,61 @@
+{
+ "id": "85215b5d-cd87-4020-9e30-1130071e0b04",
+ "name": "Shadow of Intent/Corpsegrinder",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shadow",
+   "of",
+   "intent",
+   "corpsegrinder"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "feeding the meatgrinder",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e49da23b-5624-49a8-8351-5a43b2d3d4e8",
+        "name": "Shadow of Intent"
+       },
+       {
+        "key": "mbid:2ded9132-ec61-4b79-9275-b3e0e534a5d5",
+        "name": "Corpsegrinder"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e49da23b-5624-49a8-8351-5a43b2d3d4e8",
+        "name": "Shadow of Intent"
+       },
+       {
+        "key": "mbid:b9295f20-77c7-4ac2-9f53-b35be0ca15fa",
+        "name": "Corpsegrinder"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

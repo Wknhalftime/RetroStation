@@ -1,0 +1,64 @@
+{
+ "id": "464226a3-233e-4d77-ab43-37648e15aa7a",
+ "name": "SONS OF FREEDOM",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sons",
+   "of",
+   "freedom"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a7b7fb11-1169-4343-b616-f0561ad100a3",
+      "name": "Sons of Freedom"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "youre no good",
+    "acts": 1,
+    "holder": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a7b7fb11-1169-4343-b616-f0561ad100a3",
+        "name": "Sons of Freedom"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

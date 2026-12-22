@@ -1,0 +1,33 @@
+{
+ "id": "880be0e9-1ecf-4cee-9902-68d6af76f617",
+ "name": "Distant/Darius Tehrani",
+ "plays": 34,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "distant",
+   "darius",
+   "tehrani"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the shallow gaze",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

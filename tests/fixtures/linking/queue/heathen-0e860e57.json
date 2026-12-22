@@ -1,0 +1,76 @@
+{
+ "id": "0e860e57-f985-4b59-848e-0356c9cebc07",
+ "name": "HEATHEN",
+ "plays": 46,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "heathen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dfbfe956-7719-4cd6-b4db-b9c22657c925",
+      "name": "Heathen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "escapegoat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfbfe956-7719-4cd6-b4db-b9c22657c925",
+        "name": "Heathen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "dying season",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfbfe956-7719-4cd6-b4db-b9c22657c925",
+        "name": "Heathen"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "id": "fc1dc4af-d49a-40cd-a742-0d50622c1d06",
+ "name": "PUPIL SLICER",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pupil",
+   "slicer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0d1e5908-4032-4b18-a791-c5e65c751abd",
+      "name": "Pupil Slicer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thermal runway",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "wounds upon my skin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0d1e5908-4032-4b18-a791-c5e65c751abd",
+        "name": "Pupil Slicer"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

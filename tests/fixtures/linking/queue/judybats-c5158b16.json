@@ -1,0 +1,76 @@
+{
+ "id": "c5158b16-f619-41a9-89b4-8bd2d0ee2462",
+ "name": "JUDYBATS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "judybats"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c3fc6493-eccf-411d-9e09-49ca6c198b01",
+      "name": "The Judybats"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "native son",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3fc6493-eccf-411d-9e09-49ca6c198b01",
+        "name": "The Judybats"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "saturday",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3fc6493-eccf-411d-9e09-49ca6c198b01",
+        "name": "The Judybats"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

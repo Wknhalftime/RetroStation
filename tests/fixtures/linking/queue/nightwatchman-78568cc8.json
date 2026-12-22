@@ -1,0 +1,79 @@
+{
+ "id": "78568cc8-a7af-490d-8912-ba4ca22bd4b8",
+ "name": "NIGHTWATCHMAN",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nightwatchman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4b87ac1e-ed88-4951-9c52-6f3f7713f67d",
+      "name": "Tom Morello: The Nightwatchman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "tom",
+      "morello"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "house gone up in flames",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b87ac1e-ed88-4951-9c52-6f3f7713f67d",
+        "name": "Tom Morello: The Nightwatchman"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "flesh shapes the day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b87ac1e-ed88-4951-9c52-6f3f7713f67d",
+        "name": "Tom Morello: The Nightwatchman"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

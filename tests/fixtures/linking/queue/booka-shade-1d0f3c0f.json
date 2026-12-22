@@ -1,0 +1,78 @@
+{
+ "id": "1d0f3c0f-b34a-4101-8b4d-620e25f27959",
+ "name": "BOOKA SHADE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "booka",
+   "shade"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9940c604-2456-4193-a403-ab18420bc1e9",
+      "name": "Booka Shade"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "outskirts",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9940c604-2456-4193-a403-ab18420bc1e9",
+        "name": "Booka Shade"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "solo city",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9940c604-2456-4193-a403-ab18420bc1e9",
+        "name": "Booka Shade"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

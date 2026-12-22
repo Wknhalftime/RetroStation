@@ -1,0 +1,78 @@
+{
+ "id": "0dc153b8-d3bd-4681-9619-a8766c3d8e42",
+ "name": "AL KOOPER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "al",
+   "kooper"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6bee229-1957-4891-8d44-c56ac7ea259e",
+      "name": "Al Kooper"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "green onions live",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6bee229-1957-4891-8d44-c56ac7ea259e",
+        "name": "Al Kooper"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "my hands are tied",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6bee229-1957-4891-8d44-c56ac7ea259e",
+        "name": "Al Kooper"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

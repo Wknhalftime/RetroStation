@@ -1,0 +1,60 @@
+{
+ "id": "622b8c23-88ed-433f-b908-6e8088a0ad8d",
+ "name": "RECORDS",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "records"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:70372543-ccc7-4997-a6ed-6ca099c1b4cb",
+      "name": "The Records"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "starry eyes",
+    "acts": 1,
+    "holder": "mbid:26f07661-e115-471d-a930-206f5c89d17c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:70372543-ccc7-4997-a6ed-6ca099c1b4cb",
+        "name": "The Records"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

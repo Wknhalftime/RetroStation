@@ -1,0 +1,78 @@
+{
+ "id": "324a56b9-5b48-4526-b190-e9a9241138f8",
+ "name": "FOX LAKE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fox",
+   "lake"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d5a66bb2-c0ef-48cc-abfd-6debde3b0088",
+      "name": "Fox Lake"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pure adrenaline",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5a66bb2-c0ef-48cc-abfd-6debde3b0088",
+        "name": "Fox Lake"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "cold hard truth",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5a66bb2-c0ef-48cc-abfd-6debde3b0088",
+        "name": "Fox Lake"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

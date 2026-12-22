@@ -1,0 +1,52 @@
+{
+ "id": "82ba4124-2a5d-4e20-85f6-ccafa30fdfaa",
+ "name": "KENNY ROGERS/FIRST ED.",
+ "plays": 578,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kenny",
+   "rogers",
+   "first",
+   "ed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "just dropped in to see",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "ruby dont take your love",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "somethings burning",
+    "acts": 1,
+    "holder": "mbid:f98a61b4-394d-4e1f-a5f3-f747b9494e5a",
+    "hits": []
+   },
+   {
+    "title": "ruben james",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

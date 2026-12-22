@@ -1,0 +1,86 @@
+{
+ "id": "caa8c0b1-2e91-4505-b4b7-15e965519282",
+ "name": "DAN PENN & SPOONER OLDHAM",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dan",
+   "penn",
+   "spooner",
+   "oldham"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cc54ec8d-ba66-4051-970d-6b3c24cd9e8b",
+      "name": "Dan Penn"
+     },
+     {
+      "key": "mbid:ba170eca-541b-4ee5-b332-54ff954b75ea",
+      "name": "Spooner Oldham"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cry like a baby",
+    "acts": 1,
+    "holder": "mbid:1c78ab62-db33-4433-8d0b-7c8dcf1849c2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc54ec8d-ba66-4051-970d-6b3c24cd9e8b",
+        "name": "Dan Penn"
+       },
+       {
+        "key": "mbid:ba170eca-541b-4ee5-b332-54ff954b75ea",
+        "name": "Spooner Oldham"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "dark end of the street live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "do right woman do rightlive",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

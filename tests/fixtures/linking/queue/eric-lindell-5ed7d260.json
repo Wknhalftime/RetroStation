@@ -1,0 +1,78 @@
+{
+ "id": "5ed7d260-e0af-466e-9cef-9e2671e604c2",
+ "name": "ERIC LINDELL",
+ "plays": 49,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eric",
+   "lindell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dfd778ea-e298-4549-88cb-3669b611a740",
+      "name": "Eric Lindell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "give it time",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfd778ea-e298-4549-88cb-3669b611a740",
+        "name": "Eric Lindell"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "feel like i do",
+    "acts": 1,
+    "holder": "mbid:87a73cf0-ebdf-483d-8b5a-3db1e5e72122",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfd778ea-e298-4549-88cb-3669b611a740",
+        "name": "Eric Lindell"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "834f5189-016c-4869-b897-e65b58488894",
+ "name": "MOJO MEN",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mojo",
+   "men"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:21acd12f-806d-44e6-bde1-6393ff33c487",
+      "name": "The Mojo Men"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sit down i think i love you",
+    "acts": 1,
+    "holder": "mbid:22dc19af-d085-4c9b-adfb-22ec256251f1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21acd12f-806d-44e6-bde1-6393ff33c487",
+        "name": "The Mojo Men"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

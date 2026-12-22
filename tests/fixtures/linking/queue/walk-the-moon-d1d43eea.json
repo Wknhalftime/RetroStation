@@ -1,0 +1,71 @@
+{
+ "id": "d1d43eea-95ee-4453-b8f6-bc707aa961bc",
+ "name": "WALK THE MOON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "walk",
+   "moon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d4aad415-9cd0-4845-9b05-0416fdcc9fc4",
+      "name": "WALK THE MOON"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shut up and dance",
+    "acts": 1,
+    "holder": "mbid:3d2b98e5-556f-4451-a3ff-c50ea18d57cb",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4aad415-9cd0-4845-9b05-0416fdcc9fc4",
+        "name": "WALK THE MOON"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4d6ca529-530e-480f-b4bc-18e78eb58a7d",
+        "name": "Walk the Moon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

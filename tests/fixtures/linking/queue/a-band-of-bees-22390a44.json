@@ -1,0 +1,45 @@
+{
+ "id": "22390a44-5d90-42a4-b674-98317de400fc",
+ "name": "A BAND OF BEES",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "band",
+   "of",
+   "bees"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "chicken payback",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "these are the ghosts",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "wash in the rain",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

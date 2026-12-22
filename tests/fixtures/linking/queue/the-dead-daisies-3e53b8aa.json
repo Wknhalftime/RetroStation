@@ -1,0 +1,78 @@
+{
+ "id": "3e53b8aa-fb74-46e5-a7ff-9365a1072438",
+ "name": "THE DEAD DAISIES",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dead",
+   "daisies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e935d070-004d-405a-8b9d-1d9e51590b55",
+      "name": "The Dead Daisies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im gonna ride",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e935d070-004d-405a-8b9d-1d9e51590b55",
+        "name": "The Dead Daisies"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "light em up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e935d070-004d-405a-8b9d-1d9e51590b55",
+        "name": "The Dead Daisies"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "id": "4d78bce9-9de8-470c-8a71-518d15954f0e",
+ "name": "PAPERBOY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paperboy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6724a5f-3c49-4362-a6df-649474966009",
+      "name": "Paperboy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ditty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6724a5f-3c49-4362-a6df-649474966009",
+        "name": "Paperboy"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ce55e49a-32f4-4757-9849-bf04d06d5fcc",
+        "name": "T‐Pain"
+       },
+       {
+        "key": "mbid:d6724a5f-3c49-4362-a6df-649474966009",
+        "name": "Paperboy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

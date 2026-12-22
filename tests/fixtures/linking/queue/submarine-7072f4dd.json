@@ -1,0 +1,73 @@
+{
+ "id": "7072f4dd-3c62-4428-971a-3c041222e92e",
+ "name": "SUBMARINE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "submarine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eebe9f67-23af-4cbc-a540-84f4ef67ce23",
+      "name": "Submarine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sunbeam",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eebe9f67-23af-4cbc-a540-84f4ef67ce23",
+        "name": "Submarine"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eebe9f67-23af-4cbc-a540-84f4ef67ce23",
+        "name": "Submarine"
+       },
+       {
+        "key": "mbid:6f6d8d41-5841-4b7b-93a1-cd8dc9812798",
+        "name": "Eric Kupper"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

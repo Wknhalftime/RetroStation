@@ -1,0 +1,64 @@
+{
+ "id": "31ac2988-ede0-40f2-8228-9daddc29824b",
+ "name": "DEAD GIRLS ACADEMY",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dead",
+   "girls",
+   "academy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cdb21c3e-0157-4880-a2f2-4d9a66ec9de6",
+      "name": "Dead Girls Academy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ill find a way",
+    "acts": 1,
+    "holder": "mbid:fdf9fd10-8a2a-4cb4-bed0-3c476c976ce0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cdb21c3e-0157-4880-a2f2-4d9a66ec9de6",
+        "name": "Dead Girls Academy"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

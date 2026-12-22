@@ -1,0 +1,89 @@
+{
+ "id": "d5a5686f-a2bb-4a42-a23a-79c6de5d9a20",
+ "name": "TERI DESARIO/K.C.",
+ "plays": 113,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "teri",
+   "desario",
+   "kc"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4f063999-7faf-4eae-91f2-7eeaa301468d",
+      "name": "Teri DeSario"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "yes im ready",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4f063999-7faf-4eae-91f2-7eeaa301468d",
+        "name": "Teri DeSario"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4f063999-7faf-4eae-91f2-7eeaa301468d",
+        "name": "Teri DeSario"
+       },
+       {
+        "key": "mbid:7d02fca6-e7ac-4a87-83fd-ad2cab8a0a6e",
+        "name": "KC"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4f063999-7faf-4eae-91f2-7eeaa301468d",
+        "name": "Teri DeSario"
+       },
+       {
+        "key": "mbid:76a5a114-ed6a-4eb6-8a81-ad5768d4b41c",
+        "name": "KC and the Sunshine Band"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": "2f4a3da3-1dd4-431a-9552-e5b2eef35d85",
+ "name": "KEANE",
+ "plays": 776,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "keane"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c7020c6d-cae9-4db3-92a7-e5c561cbad50",
+      "name": "Keane"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "is it any wonder",
+      "acts": 1
+     },
+     {
+      "title": "nothing in my way",
+      "acts": 1
+     },
+     {
+      "title": "put it behind you",
+      "acts": 1
+     },
+     {
+      "title": "atlantic",
+      "acts": 2
+     },
+     {
+      "title": "a bad dream",
+      "acts": 1
+     },
+     {
+      "title": "crystal ball",
+      "acts": 2
+     },
+     {
+      "title": "leaving so soon",
+      "acts": 1
+     },
+     {
+      "title": "the frog prince",
+      "acts": 1
+     },
+     {
+      "title": "broken toy",
+      "acts": 1
+     },
+     {
+      "title": "hamburg song",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

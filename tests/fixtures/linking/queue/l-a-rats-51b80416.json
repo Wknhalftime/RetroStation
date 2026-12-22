@@ -1,0 +1,62 @@
+{
+ "id": "51b80416-efe1-4125-9c60-c99d846c2f80",
+ "name": "L.A. RATS",
+ "plays": 202,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "la",
+   "rats"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3065999a-725e-4131-8197-891a6ae72bea",
+      "name": "L.A. Rats"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ive been everywhere",
+    "acts": 1,
+    "holder": "mbid:d43d12a1-2dc9-4257-a2fd-0a3bb1081b86",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3065999a-725e-4131-8197-891a6ae72bea",
+        "name": "L.A. Rats"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

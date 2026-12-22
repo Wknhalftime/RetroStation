@@ -1,0 +1,26 @@
+{
+ "id": "ad06cc57-ce77-4805-9a1b-a438811e5707",
+ "name": "E.SHEERAN/C.STAPLETON/B.MARS",
+ "plays": 186,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "esheeran",
+   "cstapleton",
+   "bmars"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

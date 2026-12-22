@@ -1,0 +1,76 @@
+{
+ "id": "228cd97d-c93f-4647-9464-391265e57fa4",
+ "name": "LIBERTINES",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "libertines"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:82b304c0-7da4-45d3-896a-0767c7ae1141",
+      "name": "The Libertines"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cant stand me now",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82b304c0-7da4-45d3-896a-0767c7ae1141",
+        "name": "The Libertines"
+       }
+      ],
+      "hits": 21
+     }
+    ]
+   },
+   {
+    "title": "i get along",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82b304c0-7da4-45d3-896a-0767c7ae1141",
+        "name": "The Libertines"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "0b5fc67f-3d65-4daa-88cd-517290be9bff",
+ "name": "PETRA HADEN/BILL FRISELL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "petra",
+   "haden",
+   "bill",
+   "frisell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:148b4b5a-cbd9-44cc-bd56-b91781497fc7",
+      "name": "Petra Haden"
+     },
+     {
+      "key": "mbid:a21318db-f228-4a4d-8bce-6947a62985a5",
+      "name": "Bill Frisell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i dont want to grow up",
+    "acts": 1,
+    "holder": "mbid:d6ed7887-a401-47a8-893c-34b967444d26",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:148b4b5a-cbd9-44cc-bd56-b91781497fc7",
+        "name": "Petra Haden"
+       },
+       {
+        "key": "mbid:a21318db-f228-4a4d-8bce-6947a62985a5",
+        "name": "Bill Frisell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

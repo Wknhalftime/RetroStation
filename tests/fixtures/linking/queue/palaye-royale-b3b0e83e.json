@@ -1,0 +1,78 @@
+{
+ "id": "b3b0e83e-953f-4c33-abea-929aa7ee169a",
+ "name": "PALAYE ROYALE",
+ "plays": 132,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "palaye",
+   "royale"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:669b08a0-2144-4800-a446-1522cfef228c",
+      "name": "Palaye Royale"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get higher",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:669b08a0-2144-4800-a446-1522cfef228c",
+        "name": "Palaye Royale"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "youll be fine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:669b08a0-2144-4800-a446-1522cfef228c",
+        "name": "Palaye Royale"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

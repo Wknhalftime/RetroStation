@@ -1,0 +1,73 @@
+{
+ "id": "7b099308-f6e3-40ba-9be0-654dfb11aae6",
+ "name": "ROBYN HITCHCOCK/THE EGYPTIANS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robyn",
+   "hitchcock",
+   "egyptians"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e3dff124-6537-4937-ae0d-97916bac7288",
+      "name": "Robyn Hitchcock and the Egyptians"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "balloon man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e3dff124-6537-4937-ae0d-97916bac7288",
+        "name": "Robyn Hitchcock and the Egyptians"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0584e561-1442-46c9-9593-923c34571eb7",
+        "name": "Robyn Hitchcock"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

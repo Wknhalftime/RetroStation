@@ -1,0 +1,71 @@
+{
+ "id": "230bab71-63aa-42c7-a7ca-447f7b3bf1b1",
+ "name": "BRAM TCHAIKOVSKY",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bram",
+   "tchaikovsky"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c7b017ab-995a-4bb8-b5d1-dc874ef66283",
+      "name": "Bram Tchaikovsky"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "girl of my dreams",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c7b017ab-995a-4bb8-b5d1-dc874ef66283",
+        "name": "Bram Tchaikovsky"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8b0b0b8e-f89c-4077-8f9d-94483460a357",
+        "name": "Bram Tchaikovsky"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

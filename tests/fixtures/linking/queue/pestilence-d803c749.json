@@ -1,0 +1,76 @@
+{
+ "id": "d803c749-5091-486f-b730-9acb4c48bc00",
+ "name": "Pestilence",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pestilence"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1dbc1f29-19b7-49de-950d-e7b7391f56f0",
+      "name": "Pestilence"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "out of the body",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1dbc1f29-19b7-49de-950d-e7b7391f56f0",
+        "name": "Pestilence"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "suspended animation",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1dbc1f29-19b7-49de-950d-e7b7391f56f0",
+        "name": "Pestilence"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

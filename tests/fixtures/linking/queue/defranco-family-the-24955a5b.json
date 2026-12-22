@@ -1,0 +1,75 @@
+{
+ "id": "24955a5b-6804-4190-8815-ebf2bc8bcd32",
+ "name": "DEFRANCO FAMILY,THE",
+ "plays": 115,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "defranco",
+   "family"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:58778651-486e-4261-9f58-e23f96570dbd",
+      "name": "The Defranco Family"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "heartbeat its a lovebeat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:58778651-486e-4261-9f58-e23f96570dbd",
+        "name": "The Defranco Family"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:58778651-486e-4261-9f58-e23f96570dbd",
+        "name": "The Defranco Family"
+       },
+       {
+        "key": "mbid:405b9eee-b403-46cc-ae7b-cc2c70c3ede8",
+        "name": "Tony DeFranco"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

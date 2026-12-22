@@ -1,0 +1,122 @@
+{
+ "id": "f3249f49-2a6c-4843-832d-544f7c184c1b",
+ "name": "BRAND OF SACRIFICE",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brand",
+   "of",
+   "sacrifice"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:503264c8-a8cb-4ce4-9a5c-3da7434bf402",
+      "name": "Brand of Sacrifice"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "purge",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:503264c8-a8cb-4ce4-9a5c-3da7434bf402",
+        "name": "Brand of Sacrifice"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "demon king",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:503264c8-a8cb-4ce4-9a5c-3da7434bf402",
+        "name": "Brand of Sacrifice"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:503264c8-a8cb-4ce4-9a5c-3da7434bf402",
+        "name": "Brand of Sacrifice"
+       },
+       {
+        "key": "mbid:fc3e7d8d-f3fd-4d07-98a1-177736bdd094",
+        "name": "Ryo Kinoshita"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "lifeblood",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:503264c8-a8cb-4ce4-9a5c-3da7434bf402",
+        "name": "Brand of Sacrifice"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:503264c8-a8cb-4ce4-9a5c-3da7434bf402",
+        "name": "Brand of Sacrifice"
+       },
+       {
+        "key": "mbid:83678db8-18e5-4cc8-a5c9-639cb22ad72a",
+        "name": "Will Ramos"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

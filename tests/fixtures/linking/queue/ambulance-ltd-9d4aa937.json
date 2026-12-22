@@ -1,0 +1,78 @@
+{
+ "id": "9d4aa937-7516-440e-aaa7-8c40f733bcc2",
+ "name": "AMBULANCE LTD",
+ "plays": 61,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ambulance",
+   "ltd"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b7c3af7b-1379-4125-8a64-95f3e1fb3546",
+      "name": "Ambulance LTD"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "primitive the way i treat you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7c3af7b-1379-4125-8a64-95f3e1fb3546",
+        "name": "Ambulance LTD"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "new english",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7c3af7b-1379-4125-8a64-95f3e1fb3546",
+        "name": "Ambulance LTD"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

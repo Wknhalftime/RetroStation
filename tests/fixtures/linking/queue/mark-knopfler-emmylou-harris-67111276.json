@@ -1,0 +1,86 @@
+{
+ "id": "67111276-dec0-40bb-b5b8-5ef6fabb303f",
+ "name": "MARK KNOPFLER/EMMYLOU HARRIS",
+ "plays": 250,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mark",
+   "knopfler",
+   "emmylou",
+   "harris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e49f69da-17d5-4c5c-bac0-dadcb0e588f5",
+      "name": "Mark Knopfler"
+     },
+     {
+      "key": "mbid:35ef61ca-43db-4772-ba27-0489e9ebcb69",
+      "name": "Emmylou Harris"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "this is us",
+      "acts": 2
+     },
+     {
+      "title": "beachcombing",
+      "acts": 2
+     },
+     {
+      "title": "belle starr",
+      "acts": 2
+     },
+     {
+      "title": "if this is goodbye",
+      "acts": 2
+     },
+     {
+      "title": "beyond my wildest dreams",
+      "acts": 2
+     },
+     {
+      "title": "donkey town",
+      "acts": 2
+     },
+     {
+      "title": "i dug up a diamond",
+      "acts": 2
+     },
+     {
+      "title": "red staggerwing",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

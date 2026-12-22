@@ -1,0 +1,75 @@
+{
+ "id": "c0abd7d6-6536-4c11-b010-34073caed0c9",
+ "name": "CROSSBONE SKULLY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crossbone",
+   "skully"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:41d4c8af-6417-4beb-a79b-59f4effc8980",
+      "name": "Crossbone Skully"
+     },
+     {
+      "key": "mbid:1999f41e-058f-4221-8c4b-d7379b00cceb",
+      "name": "Phil Collen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "phil",
+      "collen"
+     ],
+     "bystanders": [
+      "mbid:1999f41e-058f-4221-8c4b-d7379b00cceb"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the boom went the boom",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:41d4c8af-6417-4beb-a79b-59f4effc8980",
+        "name": "Crossbone Skully"
+       },
+       {
+        "key": "mbid:1999f41e-058f-4221-8c4b-d7379b00cceb",
+        "name": "Phil Collen"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

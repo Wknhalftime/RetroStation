@@ -1,0 +1,107 @@
+{
+ "id": "fa7f1596-5011-451e-9f32-cee3ed07bd0b",
+ "name": "CHARLIE MUSSELWHITE",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "charlie",
+   "musselwhite"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:034c320b-0f58-4eca-8eb2-66cafac06b3b",
+      "name": "Charlie Musselwhite"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gone too long",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:034c320b-0f58-4eca-8eb2-66cafac06b3b",
+        "name": "Charlie Musselwhite"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "homeless child",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:034c320b-0f58-4eca-8eb2-66cafac06b3b",
+        "name": "Charlie Musselwhite"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1582a5b8-538e-45e7-9ae4-4099439a0e79",
+        "name": "Ben Harper"
+       },
+       {
+        "key": "mbid:034c320b-0f58-4eca-8eb2-66cafac06b3b",
+        "name": "Charlie Musselwhite"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "black magic woman",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:034c320b-0f58-4eca-8eb2-66cafac06b3b",
+        "name": "Charlie Musselwhite"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

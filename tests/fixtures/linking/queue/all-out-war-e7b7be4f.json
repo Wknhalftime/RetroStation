@@ -1,0 +1,80 @@
+{
+ "id": "e7b7be4f-4515-43b3-9116-9dbc9eefddee",
+ "name": "All Out War",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "all",
+   "out",
+   "war"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:57f496a2-d22d-4a89-9b04-c9ee3812c781",
+      "name": "All Out War"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "curtain call for the crucified",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:57f496a2-d22d-4a89-9b04-c9ee3812c781",
+        "name": "All Out War"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "claim your innocence",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:57f496a2-d22d-4a89-9b04-c9ee3812c781",
+        "name": "All Out War"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

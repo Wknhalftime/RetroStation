@@ -1,0 +1,78 @@
+{
+ "id": "cf53dd91-3917-4031-9509-3e34d312dafe",
+ "name": "SOFT BOYS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "soft",
+   "boys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ae362950-090f-4686-82da-9d22a5f88f2e",
+      "name": "The Soft Boys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i wanna destroy you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ae362950-090f-4686-82da-9d22a5f88f2e",
+        "name": "The Soft Boys"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "mr kennedy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ae362950-090f-4686-82da-9d22a5f88f2e",
+        "name": "The Soft Boys"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "dca46ea8-4241-4268-8a78-a36b1860fa0f",
+ "name": "SEVEN NATIONS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "seven",
+   "nations"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:78e1253b-3d19-4f84-b726-ce681f10425e",
+      "name": "Seven Nations"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "big dog",
+    "acts": 1,
+    "holder": "mbid:7241e3ed-5ad4-4849-94df-6858ea833472",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78e1253b-3d19-4f84-b726-ce681f10425e",
+        "name": "Seven Nations"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

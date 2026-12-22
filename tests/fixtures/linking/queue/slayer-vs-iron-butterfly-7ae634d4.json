@@ -1,0 +1,34 @@
+{
+ "id": "7ae634d4-54a5-4f8d-a6dc-ea10af948c86",
+ "name": "Slayer vs Iron Butterfly",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slayer",
+   "vs",
+   "iron",
+   "butterfly"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "in a gadda da vida",
+    "acts": 1,
+    "holder": "mbid:bdacc37b-8633-4bf8-9dd5-4662ee651aec",
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "44061985-acb6-4379-a5fe-7f8847ed957a",
+ "name": "TDF",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tdf"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7bce1896-1716-4da0-baa2-033fa2cc6be1",
+      "name": "T.D.F."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rip stop",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7bce1896-1716-4da0-baa2-033fa2cc6be1",
+        "name": "T.D.F."
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

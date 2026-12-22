@@ -1,0 +1,60 @@
+{
+ "id": "55da7997-9f47-47ba-96c4-f1bca8e47138",
+ "name": "WAIFS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "waifs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a458b4a4-bba1-4733-a920-cbf4b2295417",
+      "name": "The Waifs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lighthouse",
+    "acts": 1,
+    "holder": "mbid:6e54ac59-8b9c-4c96-a1ca-3a759a2280d8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a458b4a4-bba1-4733-a920-cbf4b2295417",
+        "name": "The Waifs"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

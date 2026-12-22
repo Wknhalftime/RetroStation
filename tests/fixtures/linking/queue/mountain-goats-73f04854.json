@@ -1,0 +1,78 @@
+{
+ "id": "73f04854-07e6-4fff-b6cc-8cdf06f8e650",
+ "name": "MOUNTAIN GOATS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mountain",
+   "goats"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9639cd52-c351-4a17-9797-58880e95a7ef",
+      "name": "The Mountain Goats"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rain in soho",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9639cd52-c351-4a17-9797-58880e95a7ef",
+        "name": "The Mountain Goats"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "song for lonely giants",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9639cd52-c351-4a17-9797-58880e95a7ef",
+        "name": "The Mountain Goats"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "515f809c-da1c-44c1-965c-3834614d1f84",
+ "name": "SHRIEKBACK",
+ "plays": 26,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:748161b8-ec62-4423-b6f1-3a8026190ebb": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shriekback"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:748161b8-ec62-4423-b6f1-3a8026190ebb",
+      "name": "Shriekback"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lined up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:748161b8-ec62-4423-b6f1-3a8026190ebb",
+        "name": "Shriekback"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   },
+   {
+    "title": "my spine is the bassline",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:748161b8-ec62-4423-b6f1-3a8026190ebb",
+        "name": "Shriekback"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d808f8bb-8f30-44d0-b43e-2702170739f9",
+        "name": "Automat"
+       },
+       {
+        "key": "mbid:b8dd00ca-28a8-44a9-b06e-a72da17814e5",
+        "name": "Liaisons Dangereuses"
+       },
+       {
+        "key": "mbid:748161b8-ec62-4423-b6f1-3a8026190ebb",
+        "name": "Shriekback"
+       },
+       {
+        "key": "mbid:1946a82a-f927-40c2-8235-38d64f50d043",
+        "name": "The Chemical Brothers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "dca33ca0-58be-4fb6-b1b3-9c4ef06576c4",
+ "name": "DIRTY LITTLE RABBITS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dirty",
+   "little",
+   "rabbits"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:af874c06-e561-4151-80b9-52e5936144a8",
+      "name": "Dirty Little Rabbits"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you say",
+    "acts": 1,
+    "holder": "mbid:e25216bf-b0ac-4bd3-bc5a-1f82a7d0274f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af874c06-e561-4151-80b9-52e5936144a8",
+        "name": "Dirty Little Rabbits"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

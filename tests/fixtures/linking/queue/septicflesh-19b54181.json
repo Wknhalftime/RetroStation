@@ -1,0 +1,76 @@
+{
+ "id": "19b54181-dc3d-4078-abbc-6ff57056a2ea",
+ "name": "Septicflesh",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "septicflesh"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f23d00be-5619-43aa-a9b0-b32b73e5ba4f",
+      "name": "Septicflesh"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "portrait of a headless man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f23d00be-5619-43aa-a9b0-b32b73e5ba4f",
+        "name": "Septicflesh"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "the vampire from nazareth",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f23d00be-5619-43aa-a9b0-b32b73e5ba4f",
+        "name": "Septicflesh"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

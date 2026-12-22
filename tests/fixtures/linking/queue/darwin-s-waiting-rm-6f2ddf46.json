@@ -1,0 +1,60 @@
+{
+ "id": "6f2ddf46-cb63-4105-ba57-ae09385750e7",
+ "name": "DARWIN'S WAITING RM.",
+ "plays": 318,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "darwins",
+   "waiting",
+   "rm"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:739bc995-11b9-4e39-94f9-f75b429da8fe",
+      "name": "Darwin’s Waiting Room"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "room"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "feel so stupid table 9",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "feel so stupid table 9",
+    "acts": 1,
+    "holder": "mbid:739bc995-11b9-4e39-94f9-f75b429da8fe",
+    "hits": []
+   }
+  ]
+ }
+}

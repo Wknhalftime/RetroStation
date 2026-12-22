@@ -1,0 +1,80 @@
+{
+ "id": "b796687b-e998-47ed-813f-0e9c4fcb1572",
+ "name": "TOWNES VAN ZANDT",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "townes",
+   "van",
+   "zandt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d67d1a21-6e45-4dd6-aef0-0191ba3796e0",
+      "name": "Townes Van Zandt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pancho and lefty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d67d1a21-6e45-4dd6-aef0-0191ba3796e0",
+        "name": "Townes Van Zandt"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "for the sake of the song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d67d1a21-6e45-4dd6-aef0-0191ba3796e0",
+        "name": "Townes Van Zandt"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

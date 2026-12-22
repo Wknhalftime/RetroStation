@@ -1,0 +1,66 @@
+{
+ "id": "04b75d6f-68c9-4edc-97f6-fc75027f9d94",
+ "name": "THROUGH THE EYES OF THE DEAD",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "through",
+   "eyes",
+   "of",
+   "dead"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cfa9ad16-ecce-44c5-ae07-cc340d0a9afd",
+      "name": "Through the Eyes of the Dead"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "two inches from a main artery",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cfa9ad16-ecce-44c5-ae07-cc340d0a9afd",
+        "name": "Through the Eyes of the Dead"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "346bdfb3-a405-47be-89e4-d7b4eaa7271f",
+ "name": "HOLY WHITE HOUNDS",
+ "plays": 1388,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "holy",
+   "white",
+   "hounds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:17e0564f-ccb2-4813-a8ef-73015fafa55c",
+      "name": "Holy White Hounds"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "switchblade",
+    "acts": 1,
+    "holder": "mbid:43c0958c-27ef-46c4-b4cc-83cfca54170d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17e0564f-ccb2-4813-a8ef-73015fafa55c",
+        "name": "Holy White Hounds"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "no teeth",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17e0564f-ccb2-4813-a8ef-73015fafa55c",
+        "name": "Holy White Hounds"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

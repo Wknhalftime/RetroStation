@@ -1,0 +1,82 @@
+{
+ "id": "85fa6e8c-8239-4fa9-8c4d-356c39a4cc60",
+ "name": "JOHN MAYER TRIO",
+ "plays": 200,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "mayer",
+   "trio"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:64ecce47-720d-4caa-a59d-350380c3ced1",
+      "name": "John Mayer Trio"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "who did you think i was",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:64ecce47-720d-4caa-a59d-350380c3ced1",
+        "name": "John Mayer Trio"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "good love is on the way live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "wait until tomorrow live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "daughters live 05",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

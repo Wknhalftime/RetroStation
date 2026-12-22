@@ -1,0 +1,61 @@
+{
+ "id": "4b9c5615-7212-4f78-a457-ca1ddf1b8cb3",
+ "name": "KID ROCK/UNCLE KRACK",
+ "plays": 1,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ad0ecd8b-805e-406e-82cb-5b00c3a3a29e": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kid",
+   "rock",
+   "uncle",
+   "krack"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad0ecd8b-805e-406e-82cb-5b00c3a3a29e",
+      "name": "Kid Rock"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "paid",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "paid",
+    "acts": 1,
+    "holder": "mbid:ad0ecd8b-805e-406e-82cb-5b00c3a3a29e",
+    "hits": []
+   }
+  ]
+ }
+}

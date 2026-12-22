@@ -1,0 +1,80 @@
+{
+ "id": "43565ccc-1c37-4ba0-bdd9-b60299c258d1",
+ "name": "Will Haven",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:915d3d51-8a51-4864-a1f4-016bae819c7f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "will",
+   "haven"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:915d3d51-8a51-4864-a1f4-016bae819c7f",
+      "name": "Will Haven"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "if she could speak",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:915d3d51-8a51-4864-a1f4-016bae819c7f",
+        "name": "Will Haven"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "alpha male",
+    "acts": 1,
+    "holder": "mbid:b616d6f0-ec1f-4c69-8a79-12a97ece7372",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:915d3d51-8a51-4864-a1f4-016bae819c7f",
+        "name": "Will Haven"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "54e4a8ac-20db-4832-8035-c0d6459d5a9c",
+ "name": "SUBMARINES",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "submarines"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:33056391-3ed7-4af2-b9fd-66313daabd18",
+      "name": "The Submarines"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "peace and hate",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:33056391-3ed7-4af2-b9fd-66313daabd18",
+        "name": "The Submarines"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "brighter discontent",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:33056391-3ed7-4af2-b9fd-66313daabd18",
+        "name": "The Submarines"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:80623b93-dfa1-488e-ab22-cc3b0423db10",
+        "name": "The Submarines"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

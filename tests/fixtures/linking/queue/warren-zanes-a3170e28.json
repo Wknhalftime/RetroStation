@@ -1,0 +1,78 @@
+{
+ "id": "a3170e28-70d8-479d-bf06-7d2ff89846d2",
+ "name": "WARREN ZANES",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "warren",
+   "zanes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f1f82bfb-3464-44fc-b3d5-f225ace2d982",
+      "name": "Warren Zanes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "everyone here is made of",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f1f82bfb-3464-44fc-b3d5-f225ace2d982",
+        "name": "Warren Zanes"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "carrying me carrying you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f1f82bfb-3464-44fc-b3d5-f225ace2d982",
+        "name": "Warren Zanes"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

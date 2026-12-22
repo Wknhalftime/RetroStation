@@ -1,0 +1,35 @@
+{
+ "id": "797f1c67-5ebd-4913-a8e1-76a8dc90220b",
+ "name": "SUM 41 VS. TENACIOUS D",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sum",
+   "41",
+   "vs",
+   "tenacious",
+   "d"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "things i want",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

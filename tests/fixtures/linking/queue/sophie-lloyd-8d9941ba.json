@@ -1,0 +1,72 @@
+{
+ "id": "8d9941ba-ae4b-40bf-a15b-4b445fe69f2b",
+ "name": "SOPHIE LLOYD",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sophie",
+   "lloyd"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "do or die f nathan james",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e2cc78bc-7015-4387-a779-18712f031d20",
+        "name": "Sophie Lloyd"
+       },
+       {
+        "key": "mbid:4f788d56-a1fd-4564-91ed-35a0904d75c3",
+        "name": "Nathan James"
+       },
+       {
+        "key": "mbid:fafda46e-01bd-45d5-9f50-5f0d9ad75256",
+        "name": "Inglorious"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e2cc78bc-7015-4387-a779-18712f031d20",
+        "name": "Sophie Lloyd"
+       },
+       {
+        "key": "mbid:5afb3a06-d4b4-444f-acc3-06a8e97cda75",
+        "name": "Nathan James"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e2cc78bc-7015-4387-a779-18712f031d20",
+        "name": "Sophie Lloyd"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

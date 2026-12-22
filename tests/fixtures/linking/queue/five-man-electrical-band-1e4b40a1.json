@@ -1,0 +1,66 @@
+{
+ "id": "1e4b40a1-4214-44a8-a981-5896b2caa132",
+ "name": "FIVE MAN ELECTRICAL BAND",
+ "plays": 1450,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "five",
+   "man",
+   "electrical",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:76c515cd-6817-456f-b813-d98d19f7d865",
+      "name": "Five Man Electrical Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "absolutely right",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:76c515cd-6817-456f-b813-d98d19f7d865",
+        "name": "Five Man Electrical Band"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

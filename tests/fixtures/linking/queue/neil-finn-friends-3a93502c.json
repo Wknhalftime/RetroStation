@@ -1,0 +1,70 @@
+{
+ "id": "3a93502c-6e03-44a1-8721-5672f62f2b8e",
+ "name": "NEIL FINN & FRIENDS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "neil",
+   "finn",
+   "friends"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:633b4b47-a99b-4e94-a485-e19fb81b108a",
+      "name": "Neil Finn & Friends"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "there is a light that never go",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "weather with you",
+    "acts": 1,
+    "holder": "mbid:9854d99f-d954-4c0f-9ae5-58a0cdd885f5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:633b4b47-a99b-4e94-a485-e19fb81b108a",
+        "name": "Neil Finn & Friends"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

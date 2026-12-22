@@ -1,0 +1,56 @@
+{
+ "id": "c2e1009e-d3bb-448e-bfb5-422b9d9b0335",
+ "name": "IRON & WINE/CALEXICO",
+ "plays": 66,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "iron",
+   "wine",
+   "calexico"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c3f28da8-662d-4f09-bdc7-3084bf685930",
+      "name": "Iron & Wine"
+     },
+     {
+      "key": "mbid:5e372a49-5672-4fb8-ba14-18c90780c4f9",
+      "name": "Calexico"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "burn that broken bed",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "c2dc9f0c-7c1d-435b-8659-742f924e1fb9",
+ "name": "DIAMONDS",
+ "plays": 81,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "diamonds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ded75e69-b485-426c-96b9-79d1fff7d6bf",
+      "name": "The Diamonds"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little darlin",
+    "acts": 1,
+    "holder": "mbid:01809552-4f87-45b0-afff-2c6f0730a3be",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ded75e69-b485-426c-96b9-79d1fff7d6bf",
+        "name": "The Diamonds"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "the stroll",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ded75e69-b485-426c-96b9-79d1fff7d6bf",
+        "name": "The Diamonds"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

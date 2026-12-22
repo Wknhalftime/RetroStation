@@ -1,0 +1,78 @@
+{
+ "id": "626aa5bd-1a35-4a48-afc2-63a3a4d6308e",
+ "name": "MIDNIGHT MOVIES",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "midnight",
+   "movies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a554bfb7-390e-4720-b8c6-3ff08e2a08d6",
+      "name": "Midnight Movies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "patient eye",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a554bfb7-390e-4720-b8c6-3ff08e2a08d6",
+        "name": "Midnight Movies"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "just to play",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a554bfb7-390e-4720-b8c6-3ff08e2a08d6",
+        "name": "Midnight Movies"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

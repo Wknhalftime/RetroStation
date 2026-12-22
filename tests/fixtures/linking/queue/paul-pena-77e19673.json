@@ -1,0 +1,84 @@
+{
+ "id": "77e19673-4259-45c5-bdfa-5b4659483249",
+ "name": "PAUL PENA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "pena"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c241deef-3d84-401e-bf92-a0d7a767ab2e",
+      "name": "Kongar‐ol Ondar"
+     },
+     {
+      "key": "mbid:58ba1601-bb11-4385-ae35-a373c9e018e9",
+      "name": "Paul Pena"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "kongar-ol",
+      "ondar"
+     ],
+     "bystanders": [
+      "mbid:c241deef-3d84-401e-bf92-a0d7a767ab2e"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gonna move",
+    "acts": 1,
+    "holder": "mbid:deabe097-2a03-49ce-9ae3-c9645bc778c7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c241deef-3d84-401e-bf92-a0d7a767ab2e",
+        "name": "Kongar‐ol Ondar"
+       },
+       {
+        "key": "mbid:58ba1601-bb11-4385-ae35-a373c9e018e9",
+        "name": "Paul Pena"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:58ba1601-bb11-4385-ae35-a373c9e018e9",
+        "name": "Paul Pena"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

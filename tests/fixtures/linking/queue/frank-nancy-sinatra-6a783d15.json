@@ -1,0 +1,74 @@
+{
+ "id": "6a783d15-db10-4d08-9e0a-b7d6bc060837",
+ "name": "FRANK/NANCY SINATRA",
+ "plays": 39,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frank",
+   "nancy",
+   "sinatra"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c2e36518-9c3b-4dcb-82ad-a3fc7fe99c67",
+      "name": "Nancy Sinatra"
+     },
+     {
+      "key": "mbid:197450cd-0124-4164-b723-3c22dd16494d",
+      "name": "Frank Sinatra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "sinatra"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "somethin stupid",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c2e36518-9c3b-4dcb-82ad-a3fc7fe99c67",
+        "name": "Nancy Sinatra"
+       },
+       {
+        "key": "mbid:197450cd-0124-4164-b723-3c22dd16494d",
+        "name": "Frank Sinatra"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

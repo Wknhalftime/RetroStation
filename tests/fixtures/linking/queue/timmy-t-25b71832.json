@@ -1,0 +1,62 @@
+{
+ "id": "25b71832-2228-497d-81ca-8b3fe6fdbaa3",
+ "name": "TIMMY T",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "timmy",
+   "t"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:78d7b436-1b53-45d5-b864-5ee655482e1f",
+      "name": "Timmy T"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one more try",
+    "acts": 1,
+    "holder": "mbid:ccb8f30e-4d71-40c4-8b1d-846dafe73e2c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78d7b436-1b53-45d5-b864-5ee655482e1f",
+        "name": "Timmy T"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

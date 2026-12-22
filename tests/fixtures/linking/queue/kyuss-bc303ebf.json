@@ -1,0 +1,76 @@
+{
+ "id": "bc303ebf-5a23-4346-95ad-56bd16ff4408",
+ "name": "KYUSS",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kyuss"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ea0f2a37-7007-4217-a812-396227f5013a",
+      "name": "Kyuss"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "demon cleaner",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ea0f2a37-7007-4217-a812-396227f5013a",
+        "name": "Kyuss"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "gardenia",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ea0f2a37-7007-4217-a812-396227f5013a",
+        "name": "Kyuss"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

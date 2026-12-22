@@ -1,0 +1,68 @@
+{
+ "id": "9b499d28-03c2-4204-a245-3b2ed95d2654",
+ "name": "CRAZY JOE/VARIABLE SPEED BAND",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crazy",
+   "joe",
+   "variable",
+   "speed",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:81f65728-a2fe-40a4-9cb7-be0407a9230f",
+      "name": "Crazy Joe and the Variable Speed Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "eugene",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:81f65728-a2fe-40a4-9cb7-be0407a9230f",
+        "name": "Crazy Joe and the Variable Speed Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "c586ab69-bdcb-44af-8f8a-f1f7af4ed767",
+ "name": "ROCKPILE",
+ "plays": 43,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rockpile"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e0bcd6af-e702-4e3c-964d-355801ce2c65",
+      "name": "Rockpile"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "play that fast thing one",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "teacher teacher",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e0bcd6af-e702-4e3c-964d-355801ce2c65",
+        "name": "Rockpile"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "when i write the book",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e0bcd6af-e702-4e3c-964d-355801ce2c65",
+        "name": "Rockpile"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

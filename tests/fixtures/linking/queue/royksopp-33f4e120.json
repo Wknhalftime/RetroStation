@@ -1,0 +1,102 @@
+{
+ "id": "33f4e120-9894-4509-9639-6657a1e8b20f",
+ "name": "ROYKSOPP",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "royksopp"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1c70a3fc-fa3c-4be1-8b55-c3192db8a884",
+      "name": "Röyksopp"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "girl and the robot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c70a3fc-fa3c-4be1-8b55-c3192db8a884",
+        "name": "Röyksopp"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1c70a3fc-fa3c-4be1-8b55-c3192db8a884",
+        "name": "Röyksopp"
+       },
+       {
+        "key": "mbid:5a8e07d5-d932-4484-a7f7-e700793a9c94",
+        "name": "Robyn"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1c70a3fc-fa3c-4be1-8b55-c3192db8a884",
+        "name": "Röyksopp"
+       },
+       {
+        "key": "mbid:f066cb86-cff2-4752-8c1e-8fe00ee82c4a",
+        "name": "Jonna Lee"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "eple",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c70a3fc-fa3c-4be1-8b55-c3192db8a884",
+        "name": "Röyksopp"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": "89aef981-4b5f-4ffd-8c99-29143e98ef31",
+ "name": "JOHN MAYALL",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "mayall"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:18c1e06b-fe76-4802-b070-53a2f6b707bd",
+      "name": "John Mayall"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "room to move",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:18c1e06b-fe76-4802-b070-53a2f6b707bd",
+        "name": "John Mayall"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "congo square",
+    "acts": 1,
+    "holder": "mbid:5464e20c-7dcb-4a3e-9b25-13bb959fadc9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:18c1e06b-fe76-4802-b070-53a2f6b707bd",
+        "name": "John Mayall"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4756395c-57ed-4a63-afb2-01117f14dff6",
+        "name": "John Mayall & the Bluesbreakers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

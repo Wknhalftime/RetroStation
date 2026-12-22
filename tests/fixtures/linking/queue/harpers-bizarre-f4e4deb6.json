@@ -1,0 +1,62 @@
+{
+ "id": "f4e4deb6-e27d-4bee-badb-78d3953baa0a",
+ "name": "HARPERS BIZARRE",
+ "plays": 570,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "harpers",
+   "bizarre"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3aaceb91-c95d-4c5e-9539-086c5cef2b8d",
+      "name": "Harpers Bizarre"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "59th street bridge song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3aaceb91-c95d-4c5e-9539-086c5cef2b8d",
+        "name": "Harpers Bizarre"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   }
+  ]
+ }
+}

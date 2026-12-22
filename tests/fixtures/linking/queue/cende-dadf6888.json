@@ -1,0 +1,60 @@
+{
+ "id": "dadf6888-1916-4a6a-8ef6-ad16f6ffd6e8",
+ "name": "CENDE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cende"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fbbaa644-184e-4ce6-bc23-a4da1220425a",
+      "name": "Cende"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bed",
+    "acts": 1,
+    "holder": "mbid:3037bd18-0079-4e4b-9ce1-758689e210d8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fbbaa644-184e-4ce6-bc23-a4da1220425a",
+        "name": "Cende"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "a3a416ea-cb7b-4ea4-9dd9-370a3312f30e",
+ "name": "SNOW PATROL",
+ "plays": 780,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "snow",
+   "patrol"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a66999a7-ae5c-460e-ba94-1a01143ae847",
+      "name": "Snow Patrol"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "spitting games",
+      "acts": 1
+     },
+     {
+      "title": "tiny little fractures",
+      "acts": 1
+     },
+     {
+      "title": "how to be dead",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

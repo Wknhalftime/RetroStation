@@ -1,0 +1,72 @@
+{
+ "id": "03813c8c-11db-4f32-af90-5742cf648dc6",
+ "name": "ART OF DYING",
+ "plays": 1390,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "art",
+   "of",
+   "dying"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:61dedf14-34cf-41ff-af89-68d66faf3860",
+      "name": "Art of Dying"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "get thru this",
+      "acts": 1
+     },
+     {
+      "title": "die trying",
+      "acts": 1
+     },
+     {
+      "title": "sweet emotion",
+      "acts": 2
+     },
+     {
+      "title": "tear down the wall",
+      "acts": 1
+     },
+     {
+      "title": "clean break",
+      "acts": 1
+     },
+     {
+      "title": "torn down",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

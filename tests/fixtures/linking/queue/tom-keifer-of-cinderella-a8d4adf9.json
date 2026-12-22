@@ -1,0 +1,27 @@
+{
+ "id": "a8d4adf9-582e-46ac-a111-8362ebeb04be",
+ "name": "TOM KEIFER OF CINDERELLA",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tom",
+   "keifer",
+   "of",
+   "cinderella"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

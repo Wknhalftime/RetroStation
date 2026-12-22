@@ -1,0 +1,34 @@
+{
+ "id": "82168218-ea38-4b98-b665-4510c852733b",
+ "name": "R. STEWART/R. ISLEY",
+ "plays": 130,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "r",
+   "stewart",
+   "r",
+   "isley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "this old heart of mine 90",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

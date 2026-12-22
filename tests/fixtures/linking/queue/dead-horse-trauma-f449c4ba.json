@@ -1,0 +1,80 @@
+{
+ "id": "f449c4ba-1607-426a-b656-27f7ae08710c",
+ "name": "DEAD HORSE TRAUMA",
+ "plays": 111,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dead",
+   "horse",
+   "trauma"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a1aedfc8-a403-4760-915f-9051b276b53e",
+      "name": "Dead Horse Trauma"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "disbelief",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1aedfc8-a403-4760-915f-9051b276b53e",
+        "name": "Dead Horse Trauma"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "reckoning day",
+    "acts": 1,
+    "holder": "mbid:a9044915-8be3-4c7e-b11f-9e2d2ea0a91e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1aedfc8-a403-4760-915f-9051b276b53e",
+        "name": "Dead Horse Trauma"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

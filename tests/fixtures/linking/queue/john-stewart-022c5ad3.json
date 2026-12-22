@@ -1,0 +1,78 @@
+{
+ "id": "022c5ad3-f2dc-4d87-9c96-5f2a09477dfa",
+ "name": "JOHN STEWART",
+ "plays": 169,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "stewart"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:775f55c0-1ea8-43fd-a5d0-0817a5085575",
+      "name": "John Stewart"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gold",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:775f55c0-1ea8-43fd-a5d0-0817a5085575",
+        "name": "John Stewart"
+       }
+      ],
+      "hits": 21
+     }
+    ]
+   },
+   {
+    "title": "lost her in the sun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:775f55c0-1ea8-43fd-a5d0-0817a5085575",
+        "name": "John Stewart"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

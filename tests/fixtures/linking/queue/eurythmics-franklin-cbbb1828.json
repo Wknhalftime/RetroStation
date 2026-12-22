@@ -1,0 +1,95 @@
+{
+ "id": "cbbb1828-ee5b-4cfe-ad04-f138432c16dc",
+ "name": "EURYTHMICS/FRANKLIN",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eurythmics",
+   "franklin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b4d32cff-f19e-455f-86c4-f347d824ca61",
+      "name": "Eurythmics"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "sisters are doin it for",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:b4d32cff-f19e-455f-86c4-f347d824ca61",
+      "name": "Eurythmics"
+     },
+     {
+      "key": "mbid:2f9ecbed-27be-40e6-abca-6de49d50299e",
+      "name": "Aretha Franklin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "aretha"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sisters are doin it for",
+    "acts": 1,
+    "holder": "mbid:b4d32cff-f19e-455f-86c4-f347d824ca61",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b4d32cff-f19e-455f-86c4-f347d824ca61",
+        "name": "Eurythmics"
+       },
+       {
+        "key": "mbid:2f9ecbed-27be-40e6-abca-6de49d50299e",
+        "name": "Aretha Franklin"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "9241eed2-4f6e-46a3-a287-dc748a5ff4f7",
+ "name": "DON EDWARDS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "don",
+   "edwards"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bf69a157-325d-4b73-a11a-fce8079e539c",
+      "name": "Don Edwards"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "boots and saddle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bf69a157-325d-4b73-a11a-fce8079e539c",
+        "name": "Don Edwards"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "coyotes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bf69a157-325d-4b73-a11a-fce8079e539c",
+        "name": "Don Edwards"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:196cbcf6-7ebd-4974-ab5e-80b5dd23415c",
+        "name": "Waddie Mitchell"
+       },
+       {
+        "key": "mbid:bf69a157-325d-4b73-a11a-fce8079e539c",
+        "name": "Don Edwards"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

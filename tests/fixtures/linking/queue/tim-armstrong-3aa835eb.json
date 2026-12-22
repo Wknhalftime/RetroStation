@@ -1,0 +1,75 @@
+{
+ "id": "3aa835eb-c98e-4947-a63e-79de0c9db9ad",
+ "name": "TIM ARMSTRONG",
+ "plays": 49,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tim",
+   "armstrong"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:beaecc2d-20c7-4221-8fd2-682c82f0faab",
+      "name": "Tim Armstrong"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "into action",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:beaecc2d-20c7-4221-8fd2-682c82f0faab",
+        "name": "Tim Armstrong"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bbfc66fc-713e-424e-b822-051b48aaafed",
+        "name": "Skye Sweetnam"
+       },
+       {
+        "key": "mbid:beaecc2d-20c7-4221-8fd2-682c82f0faab",
+        "name": "Tim Armstrong"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

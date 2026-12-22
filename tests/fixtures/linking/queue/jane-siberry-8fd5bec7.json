@@ -1,0 +1,81 @@
+{
+ "id": "8fd5bec7-190d-4611-9f1a-bdc427feb0e3",
+ "name": "JANE SIBERRY",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jane",
+   "siberry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:711c9171-14c4-4644-9099-15831fcfa750",
+      "name": "Jane Siberry"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "calling all angels f kd lang",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:711c9171-14c4-4644-9099-15831fcfa750",
+        "name": "Jane Siberry"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:711c9171-14c4-4644-9099-15831fcfa750",
+        "name": "Jane Siberry"
+       },
+       {
+        "key": "mbid:675c1c5e-5625-4a5e-97a2-b02aab5db2fc",
+        "name": "k.d. lang"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "everything reminds me of my",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

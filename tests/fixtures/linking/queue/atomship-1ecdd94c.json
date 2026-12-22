@@ -1,0 +1,52 @@
+{
+ "id": "1ecdd94c-f2ca-48b1-b741-690b5d10168d",
+ "name": "ATOMSHIP",
+ "plays": 257,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "atomship"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:166c2b7c-4da2-4e08-a6da-26d7dd9fb328",
+      "name": "Atomship"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "pencil fight",
+      "acts": 1
+     },
+     {
+      "title": "withered",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "d68bfa8a-4de9-4f3d-9e84-08f821678c64",
+ "name": "MOMENTS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "moments"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f4dbedba-619c-4398-a010-75f48e1a469b",
+      "name": "The Moments"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love on a two way street",
+    "acts": 1,
+    "holder": "artist:79a73dca-e9b0-4059-8759-98abfdd66d7c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4dbedba-619c-4398-a010-75f48e1a469b",
+        "name": "The Moments"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

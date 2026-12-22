@@ -1,0 +1,80 @@
+{
+ "id": "e2d24659-2f11-4c25-b278-3b21f10ed173",
+ "name": "CHET BAKER",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:1ba1d493-7114-45e2-b163-a36d49a0c065": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chet",
+   "baker"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ba1d493-7114-45e2-b163-a36d49a0c065",
+      "name": "Chet Baker"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "almost blue",
+    "acts": 1,
+    "holder": "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ba1d493-7114-45e2-b163-a36d49a0c065",
+        "name": "Chet Baker"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   },
+   {
+    "title": "my funny valentine",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ba1d493-7114-45e2-b163-a36d49a0c065",
+        "name": "Chet Baker"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

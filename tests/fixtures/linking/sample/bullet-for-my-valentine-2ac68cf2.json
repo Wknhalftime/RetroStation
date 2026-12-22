@@ -1,0 +1,128 @@
+{
+ "id": "2ac68cf2-b16c-425c-9f01-4ece246857bc",
+ "name": "BULLET FOR MY VALENTINE",
+ "plays": 3901,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:d530dbf9-69b1-404f-98f2-0431104f5a1e": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bullet",
+   "for",
+   "my",
+   "valentine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d530dbf9-69b1-404f-98f2-0431104f5a1e",
+      "name": "Bullet for My Valentine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "your betrayal",
+      "acts": 1
+     },
+     {
+      "title": "scream aim fire",
+      "acts": 1
+     },
+     {
+      "title": "tears dont fall",
+      "acts": 1
+     },
+     {
+      "title": "bittersweet memories",
+      "acts": 1
+     },
+     {
+      "title": "hearts burst into fire",
+      "acts": 1
+     },
+     {
+      "title": "you want a battle heres",
+      "acts": 1
+     },
+     {
+      "title": "riot",
+      "acts": 2
+     },
+     {
+      "title": "waking the demon",
+      "acts": 1
+     },
+     {
+      "title": "breaking point",
+      "acts": 2
+     },
+     {
+      "title": "4 words to choke upon",
+      "acts": 1
+     },
+     {
+      "title": "venom",
+      "acts": 1
+     },
+     {
+      "title": "suffocating under words of",
+      "acts": 1
+     },
+     {
+      "title": "rainbow veins",
+      "acts": 1
+     },
+     {
+      "title": "temper temper",
+      "acts": 1
+     },
+     {
+      "title": "cries in vain",
+      "acts": 1
+     },
+     {
+      "title": "forever and always",
+      "acts": 1
+     },
+     {
+      "title": "her voice resides",
+      "acts": 1
+     },
+     {
+      "title": "no more tears to cry",
+      "acts": 1
+     },
+     {
+      "title": "the poison",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

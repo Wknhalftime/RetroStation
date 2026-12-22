@@ -1,0 +1,80 @@
+{
+ "id": "e40e2149-512d-4bf0-a75b-8165a09d76fb",
+ "name": "COUNTRY JOE & THE FISH",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "country",
+   "joe",
+   "fish"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5c57506f-9967-4503-9dc0-0b9254b6697b",
+      "name": "Country Joe and the Fish"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i feel like im fixin to",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c57506f-9967-4503-9dc0-0b9254b6697b",
+        "name": "Country Joe and the Fish"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   },
+   {
+    "title": "not so sweet martha lorraine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c57506f-9967-4503-9dc0-0b9254b6697b",
+        "name": "Country Joe and the Fish"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "2e57358e-0590-43cf-9632-73eca4cc664c",
+ "name": "T.S.O.L.",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tsol"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "come into my nightmare",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "pyro",
+    "acts": 1,
+    "holder": "mbid:adc0f033-95c2-4e0b-87bc-c23ed3f26ce6",
+    "hits": []
+   }
+  ]
+ }
+}

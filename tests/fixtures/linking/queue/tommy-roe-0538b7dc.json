@@ -1,0 +1,78 @@
+{
+ "id": "0538b7dc-23ce-48a4-b062-40590e1718c9",
+ "name": "TOMMY ROE",
+ "plays": 1457,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tommy",
+   "roe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:01e708f5-bb89-44b5-84db-df544cff636d",
+      "name": "Tommy Roe"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sweet pea",
+    "acts": 1,
+    "holder": "mbid:332228ce-fe8c-4a5e-90e0-e1361553e5ff",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01e708f5-bb89-44b5-84db-df544cff636d",
+        "name": "Tommy Roe"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "sheila",
+    "acts": 1,
+    "holder": "mbid:67f54f43-b549-4efc-a812-70471082412c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01e708f5-bb89-44b5-84db-df544cff636d",
+        "name": "Tommy Roe"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

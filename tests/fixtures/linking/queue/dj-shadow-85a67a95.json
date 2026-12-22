@@ -1,0 +1,199 @@
+{
+ "id": "85a67a95-9f54-43e5-b7b8-3aaaef1efac6",
+ "name": "DJ SHADOW",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dj",
+   "shadow"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+      "name": "DJ Shadow"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+      "name": "DJ Shadow"
+     },
+     {
+      "key": "mbid:7983dffc-cdb3-4b3b-8795-ddd8b1083088",
+      "name": "Chris James"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "chris",
+      "james"
+     ],
+     "bystanders": [
+      "mbid:7983dffc-cdb3-4b3b-8795-ddd8b1083088"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you cant go home again",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+        "name": "DJ Shadow"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "you made it f chris james",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+        "name": "DJ Shadow"
+       },
+       {
+        "key": "mbid:7983dffc-cdb3-4b3b-8795-ddd8b1083088",
+        "name": "Chris James"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+        "name": "DJ Shadow"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "six days",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+        "name": "DJ Shadow"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+        "name": "DJ Shadow"
+       },
+       {
+        "key": "mbid:f5c4c27e-5902-4fc0-adfb-7775da3d5363",
+        "name": "Yasiin Bey"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+        "name": "DJ Shadow"
+       },
+       {
+        "key": "mbid:309c62ba-7a22-4277-9f67-4a162526d18a",
+        "name": "Beck"
+       },
+       {
+        "key": "mbid:f5c4c27e-5902-4fc0-adfb-7775da3d5363",
+        "name": "Yasiin Bey"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+        "name": "DJ Shadow"
+       },
+       {
+        "key": "mbid:5203c579-4503-4566-bfaf-3f649461e68f",
+        "name": "D‐Code"
+       },
+       {
+        "key": "mbid:f5c4c27e-5902-4fc0-adfb-7775da3d5363",
+        "name": "Yasiin Bey"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7c7f9c94-dee8-4903-892b-6cf44652e2de",
+        "name": "Tears for Fears"
+       },
+       {
+        "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+        "name": "DJ Shadow"
+       },
+       {
+        "key": "mbid:f5c4c27e-5902-4fc0-adfb-7775da3d5363",
+        "name": "Yasiin Bey"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

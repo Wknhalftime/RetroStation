@@ -1,0 +1,78 @@
+{
+ "id": "8c1bc957-4f52-46f5-895f-3882d3268136",
+ "name": "ROBBIE FULKS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robbie",
+   "fulks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:217f526c-f353-4d8b-8ba7-67fe0407f489",
+      "name": "Robbie Fulks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lets kill saturday night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:217f526c-f353-4d8b-8ba7-67fe0407f489",
+        "name": "Robbie Fulks"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "fountains of wayne hotline",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:217f526c-f353-4d8b-8ba7-67fe0407f489",
+        "name": "Robbie Fulks"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": "ebd959ad-1423-44d0-a250-568c2d473ad0",
+ "name": "LENE LOVICH",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lene",
+   "lovich"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4eaceceb-cb2a-43ba-bee6-2fd7fe9aaaba",
+      "name": "Lene Lovich"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lucky number",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4eaceceb-cb2a-43ba-bee6-2fd7fe9aaaba",
+        "name": "Lene Lovich"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "new toy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4eaceceb-cb2a-43ba-bee6-2fd7fe9aaaba",
+        "name": "Lene Lovich"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6b095465-aab8-44f6-b332-dfeec79e9886",
+        "name": "Lene Lovich Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

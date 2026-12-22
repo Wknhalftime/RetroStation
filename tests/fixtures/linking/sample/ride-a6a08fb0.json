@@ -1,0 +1,78 @@
+{
+ "id": "a6a08fb0-411d-4964-8f30-82e1baeb9c2f",
+ "name": "RIDE",
+ "plays": 7,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:3f575ecd-627d-4f08-a89f-abd46d469c7e": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ride"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3f575ecd-627d-4f08-a89f-abd46d469c7e",
+      "name": "Ride"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "charm assault",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3f575ecd-627d-4f08-a89f-abd46d469c7e",
+        "name": "Ride"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "leave them all behind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3f575ecd-627d-4f08-a89f-abd46d469c7e",
+        "name": "Ride"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

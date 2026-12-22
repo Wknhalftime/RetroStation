@@ -1,0 +1,87 @@
+{
+ "id": "e5983720-873b-43b4-93fc-0102fbbe5f3d",
+ "name": "JOHN COLTRANE",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "coltrane"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b625448e-bf4a-41c3-a421-72ad46cdb831",
+      "name": "John Coltrane"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a love supreme",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b625448e-bf4a-41c3-a421-72ad46cdb831",
+        "name": "John Coltrane"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "every time we say goodbye",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b625448e-bf4a-41c3-a421-72ad46cdb831",
+        "name": "John Coltrane"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a43270af-bc4a-4552-847e-617b11f38d7b",
+        "name": "John Coltrane Quartet"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

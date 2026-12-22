@@ -1,0 +1,78 @@
+{
+ "id": "af573427-5564-4899-8cca-5c2b2de66e4b",
+ "name": "NANCY SINATRA",
+ "plays": 436,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nancy",
+   "sinatra"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c2e36518-9c3b-4dcb-82ad-a3fc7fe99c67",
+      "name": "Nancy Sinatra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "these boots are made for",
+    "acts": 1,
+    "holder": "artist:08369dbc-810d-493c-9e18-38aff5e19554",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c2e36518-9c3b-4dcb-82ad-a3fc7fe99c67",
+        "name": "Nancy Sinatra"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "sugar town",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c2e36518-9c3b-4dcb-82ad-a3fc7fe99c67",
+        "name": "Nancy Sinatra"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

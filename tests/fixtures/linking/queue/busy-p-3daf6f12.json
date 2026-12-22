@@ -1,0 +1,97 @@
+{
+ "id": "3daf6f12-fcc8-4b20-a7f7-6fd13889b2b8",
+ "name": "BUSY P",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "busy",
+   "p"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:03ba9e7e-0452-4f39-bd3d-c29671155122",
+      "name": "Busy P"
+     },
+     {
+      "key": "mbid:029fbb43-ea37-47a0-8c68-803d69abfa5e",
+      "name": "Mayer Hawthorne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "mayer",
+      "hawthorne"
+     ],
+     "bystanders": [
+      "mbid:029fbb43-ea37-47a0-8c68-803d69abfa5e"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "genie f mayer hawthorne",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03ba9e7e-0452-4f39-bd3d-c29671155122",
+        "name": "Busy P"
+       },
+       {
+        "key": "mbid:029fbb43-ea37-47a0-8c68-803d69abfa5e",
+        "name": "Mayer Hawthorne"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:03ba9e7e-0452-4f39-bd3d-c29671155122",
+        "name": "Busy P"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:24c0aaf3-4ac2-4f9a-9ce6-a1545a96f017",
+        "name": "Dennis Brown"
+       },
+       {
+        "key": "mbid:63e2a7b3-3167-460f-9f72-24af5670b7bc",
+        "name": "Busy Signal"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

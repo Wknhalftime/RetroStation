@@ -1,0 +1,78 @@
+{
+ "id": "cfee8b18-d8f0-4e01-90d9-79c19c3d1d07",
+ "name": "ROBERT POLLARD",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robert",
+   "pollard"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e7f29e49-6078-4528-a5dc-5d0eeb8a1437",
+      "name": "Robert Pollard"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love is stronger than",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e7f29e49-6078-4528-a5dc-5d0eeb8a1437",
+        "name": "Robert Pollard"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "dancing girls and dancing men",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e7f29e49-6078-4528-a5dc-5d0eeb8a1437",
+        "name": "Robert Pollard"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

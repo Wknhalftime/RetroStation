@@ -1,0 +1,78 @@
+{
+ "id": "62725271-16c8-4da9-993e-fb1272d232e9",
+ "name": "STAN FREBERG",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stan",
+   "freberg"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:04190e55-fc9d-4552-843c-0a2610a0ced8",
+      "name": "Stan Freberg"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "green chritma",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:04190e55-fc9d-4552-843c-0a2610a0ced8",
+        "name": "Stan Freberg"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "nuttin for christmas",
+    "acts": 1,
+    "holder": "mbid:1a2e489d-c6e5-4983-ae09-d8d80025c0c4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:04190e55-fc9d-4552-843c-0a2610a0ced8",
+        "name": "Stan Freberg"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

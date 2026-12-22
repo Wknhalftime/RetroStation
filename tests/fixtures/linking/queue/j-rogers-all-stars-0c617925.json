@@ -1,0 +1,46 @@
+{
+ "id": "0c617925-ccce-429c-8419-11a0a2142382",
+ "name": "J ROGERS/ALL STARS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "j",
+   "rogers",
+   "all",
+   "stars"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "trouble no more",
+    "acts": 1,
+    "holder": "mbid:72359492-22be-4ed9-aaa0-efa434fb2b01",
+    "hits": []
+   },
+   {
+    "title": "dont start me to talkin",
+    "acts": 1,
+    "holder": "mbid:588dea29-eea3-456b-a815-3ee04f75c8e7",
+    "hits": []
+   },
+   {
+    "title": "sweet home chicago",
+    "acts": 1,
+    "holder": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+    "hits": []
+   }
+  ]
+ }
+}

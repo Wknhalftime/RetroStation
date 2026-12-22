@@ -1,0 +1,72 @@
+{
+ "id": "442ed98b-bf5c-4f2a-b927-c437ff5e1620",
+ "name": "SCOTT WEILAND & THE WILDABOUTS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "scott",
+   "weiland",
+   "wildabouts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3b709eac-a251-4cc8-8259-4b379c4b9331",
+      "name": "Scott Weiland"
+     },
+     {
+      "key": "mbid:fd9700aa-f599-4bfa-a63b-58317d07d518",
+      "name": "The Wildabouts"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "white lightning",
+    "acts": 1,
+    "holder": "mbid:7249b899-8db8-43e7-9e6e-22f1e736024e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3b709eac-a251-4cc8-8259-4b379c4b9331",
+        "name": "Scott Weiland"
+       },
+       {
+        "key": "mbid:fd9700aa-f599-4bfa-a63b-58317d07d518",
+        "name": "The Wildabouts"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

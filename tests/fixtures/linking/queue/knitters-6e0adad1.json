@@ -1,0 +1,66 @@
+{
+ "id": "6e0adad1-4fd1-4ddd-a55a-1cfa104f2907",
+ "name": "KNITTERS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "knitters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ef06d4b0-8f38-4059-af25-b772135455cf",
+      "name": "The Knitters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rank stranger",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef06d4b0-8f38-4059-af25-b772135455cf",
+        "name": "The Knitters"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "burning house of love",
+    "acts": 1,
+    "holder": "mbid:ddd553d4-977e-416c-8f57-e4b72c0fc746",
+    "hits": []
+   }
+  ]
+ }
+}

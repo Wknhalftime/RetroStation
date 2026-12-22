@@ -1,0 +1,93 @@
+{
+ "id": "0a641eeb-718e-4f7c-9f52-e9ae8ca3f128",
+ "name": "DAMIEN DEMPSEY",
+ "plays": 9,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:547e23af-e455-41dd-baae-a3b58e065d0c": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "damien",
+   "dempsey"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:547e23af-e455-41dd-baae-a3b58e065d0c",
+      "name": "Damien Dempsey"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "not on your own tonight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:547e23af-e455-41dd-baae-a3b58e065d0c",
+        "name": "Damien Dempsey"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:547e23af-e455-41dd-baae-a3b58e065d0c",
+        "name": "Damien Dempsey"
+       },
+       {
+        "key": "mbid:57f89cad-d2ef-48df-9119-8287b106716a",
+        "name": "Glen Hansard"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "st patricks day",
+    "acts": 1,
+    "holder": "mbid:144ef525-85e9-40c3-8335-02c32d0861f3",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:547e23af-e455-41dd-baae-a3b58e065d0c",
+        "name": "Damien Dempsey"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

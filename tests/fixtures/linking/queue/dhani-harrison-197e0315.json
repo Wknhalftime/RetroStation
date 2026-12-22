@@ -1,0 +1,103 @@
+{
+ "id": "197e0315-3632-42bd-bdfc-6eb41bc45592",
+ "name": "DHANI HARRISON",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dhani",
+   "harrison"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:42a8f507-8412-4611-854f-926571049fa0",
+      "name": "George Harrison"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "george"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "let it down",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:f75b39e7-05b3-40d7-892c-a1f14592adcb",
+      "name": "Dhani Harrison"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "let it down",
+    "acts": 1,
+    "holder": "mbid:42a8f507-8412-4611-854f-926571049fa0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f75b39e7-05b3-40d7-892c-a1f14592adcb",
+        "name": "Dhani Harrison"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "savoy truffle",
+    "acts": 1,
+    "holder": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f75b39e7-05b3-40d7-892c-a1f14592adcb",
+        "name": "Dhani Harrison"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

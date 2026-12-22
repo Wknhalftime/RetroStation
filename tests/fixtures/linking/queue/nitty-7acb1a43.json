@@ -1,0 +1,89 @@
+{
+ "id": "7acb1a43-f09b-4cc8-979d-f753e7a31f1c",
+ "name": "NITTY",
+ "plays": 196,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nitty"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ed5788df-e22c-43cb-8099-12edc547c412",
+      "name": "Nitty"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nasty girl",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ed5788df-e22c-43cb-8099-12edc547c412",
+        "name": "Nitty"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé"
+       },
+       {
+        "key": "mbid:ed5788df-e22c-43cb-8099-12edc547c412",
+        "name": "Nitty"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "hey bitty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ed5788df-e22c-43cb-8099-12edc547c412",
+        "name": "Nitty"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

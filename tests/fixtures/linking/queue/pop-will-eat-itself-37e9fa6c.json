@@ -1,0 +1,82 @@
+{
+ "id": "37e9fa6c-e525-422f-a42d-3691f76c2b32",
+ "name": "POP WILL EAT ITSELF",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pop",
+   "will",
+   "eat",
+   "itself"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e74d6546-7d69-43aa-9580-51a80cd9ae54",
+      "name": "Pop Will Eat Itself"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "can you dig it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e74d6546-7d69-43aa-9580-51a80cd9ae54",
+        "name": "Pop Will Eat Itself"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "wise up sucker",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e74d6546-7d69-43aa-9580-51a80cd9ae54",
+        "name": "Pop Will Eat Itself"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

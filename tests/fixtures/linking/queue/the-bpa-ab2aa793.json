@@ -1,0 +1,73 @@
+{
+ "id": "ab2aa793-4bd7-46fb-8ad6-d76e6ae8d748",
+ "name": "THE BPA",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bpa"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3150be04-f42f-43e0-ab5c-77965a4f7a7d",
+      "name": "The BPA"
+     },
+     {
+      "key": "mbid:231475d8-fddb-4d7d-aad9-287e59e4b4ba",
+      "name": "Martha Wainwright"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "martha",
+      "wainwright"
+     ],
+     "bystanders": [
+      "mbid:231475d8-fddb-4d7d-aad9-287e59e4b4ba"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "spade f martha wainwright",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3150be04-f42f-43e0-ab5c-77965a4f7a7d",
+        "name": "The BPA"
+       },
+       {
+        "key": "mbid:231475d8-fddb-4d7d-aad9-287e59e4b4ba",
+        "name": "Martha Wainwright"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

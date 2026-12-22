@@ -1,0 +1,78 @@
+{
+ "id": "28e9ed37-d4aa-4005-94fb-5d40360c787e",
+ "name": "GECKO TURNER",
+ "plays": 38,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gecko",
+   "turner"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b8894479-20a3-4884-b988-c89c3a013cb4",
+      "name": "Gecko Turner"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "limon en la cabeza",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b8894479-20a3-4884-b988-c89c3a013cb4",
+        "name": "Gecko Turner"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "subterranean homesick blues",
+    "acts": 1,
+    "holder": "mbid:72c536dc-7137-4477-a521-567eeb840fa8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b8894479-20a3-4884-b988-c89c3a013cb4",
+        "name": "Gecko Turner"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

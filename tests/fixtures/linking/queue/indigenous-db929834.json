@@ -1,0 +1,76 @@
+{
+ "id": "db929834-1da9-4d21-8822-c175ccd6c470",
+ "name": "INDIGENOUS",
+ "plays": 939,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "indigenous"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4cd0fc03-a6a4-4bf5-b09b-5fdc6e510e42",
+      "name": "Indigenous"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rest of my days",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4cd0fc03-a6a4-4bf5-b09b-5fdc6e510e42",
+        "name": "Indigenous"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "now that youre gone",
+    "acts": 1,
+    "holder": "mbid:27de2d8d-8fe3-4e4f-96a4-fa8214183796",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4cd0fc03-a6a4-4bf5-b09b-5fdc6e510e42",
+        "name": "Indigenous"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

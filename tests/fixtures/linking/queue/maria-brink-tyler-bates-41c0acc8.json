@@ -1,0 +1,34 @@
+{
+ "id": "41c0acc8-f99d-4314-a86d-dbf0357650e3",
+ "name": "MARIA BRINK & TYLER BATES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "maria",
+   "brink",
+   "tyler",
+   "bates"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "meet me in fire",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "0c7f18df-423d-4ce1-af4f-5ddc42d437de",
+ "name": "Overcast",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "overcast"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:498b7f6a-a5cc-46e2-ac53-8c90bf86221a",
+      "name": "Overcast"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "root bound apollo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:498b7f6a-a5cc-46e2-ac53-8c90bf86221a",
+        "name": "Overcast"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "filter of syntax",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:498b7f6a-a5cc-46e2-ac53-8c90bf86221a",
+        "name": "Overcast"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "235e7ff2-031f-453f-8824-ff5fab46774f",
+ "name": "LOS BRAVOS",
+ "plays": 460,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "los",
+   "bravos"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:78357965-ea3e-409b-90e7-8c0dfb116288",
+      "name": "Los Bravos"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "black is black",
+    "acts": 1,
+    "holder": "mbid:88543892-2eef-4a6a-a84c-5b8502b80421",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78357965-ea3e-409b-90e7-8c0dfb116288",
+        "name": "Los Bravos"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

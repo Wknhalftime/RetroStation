@@ -1,0 +1,157 @@
+{
+ "id": "0de72347-8f75-481c-aacd-29f9582bad13",
+ "name": "MIKE SHINODA",
+ "plays": 273,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mike",
+   "shinoda"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c262b6bf-be56-4b26-bceb-42d7a27342f3",
+      "name": "Mike Shinoda"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:c262b6bf-be56-4b26-bceb-42d7a27342f3",
+      "name": "Mike Shinoda"
+     },
+     {
+      "key": "mbid:d1fc999f-6184-41a6-bcb1-7c59bf74a6e1",
+      "name": "K.Flay"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "kflay"
+     ],
+     "bystanders": [
+      "mbid:d1fc999f-6184-41a6-bcb1-7c59bf74a6e1"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "already over",
+    "acts": 1,
+    "holder": "mbid:0ff93a82-dc2f-4a6f-93c3-e260868b6566",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c262b6bf-be56-4b26-bceb-42d7a27342f3",
+        "name": "Mike Shinoda"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c262b6bf-be56-4b26-bceb-42d7a27342f3",
+        "name": "Mike Shinoda"
+       },
+       {
+        "key": "mbid:dfbf3630-192a-470a-bfe3-8c6b15412725",
+        "name": "Endel"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c262b6bf-be56-4b26-bceb-42d7a27342f3",
+        "name": "Mike Shinoda"
+       },
+       {
+        "key": "mbid:32f02957-6de6-4663-bf2d-0b3aa0662384",
+        "name": "Dom McLennon"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c262b6bf-be56-4b26-bceb-42d7a27342f3",
+        "name": "Mike Shinoda"
+       },
+       {
+        "key": "mbid:0d0b1b3c-5f16-4438-9031-ddf72b93157f",
+        "name": "DAMONA"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "make it up as i go f kflay",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c262b6bf-be56-4b26-bceb-42d7a27342f3",
+        "name": "Mike Shinoda"
+       },
+       {
+        "key": "mbid:d1fc999f-6184-41a6-bcb1-7c59bf74a6e1",
+        "name": "K.Flay"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c262b6bf-be56-4b26-bceb-42d7a27342f3",
+        "name": "Mike Shinoda"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

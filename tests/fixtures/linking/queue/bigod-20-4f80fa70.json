@@ -1,0 +1,75 @@
+{
+ "id": "4f80fa70-2251-4076-a8c0-788056e2e4ce",
+ "name": "BIGOD 20",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bigod",
+   "20"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f065700c-b356-486d-9f52-26dfffad2b45",
+      "name": "Bigod 20"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the bog",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f065700c-b356-486d-9f52-26dfffad2b45",
+        "name": "Bigod 20"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f065700c-b356-486d-9f52-26dfffad2b45",
+        "name": "Bigod 20"
+       },
+       {
+        "key": "mbid:2c444dd6-75b6-42e0-9f7e-a0a086c48ba9",
+        "name": "Jean-Luc de Meyer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

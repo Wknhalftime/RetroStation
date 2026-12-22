@@ -1,0 +1,35 @@
+{
+ "id": "d2e3f761-a4b1-4b3e-9625-bbeca83b3672",
+ "name": "Cavalera Conspiracy vs Black Flag",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cavalera",
+   "conspiracy",
+   "vs",
+   "black",
+   "flag"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "six pack",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

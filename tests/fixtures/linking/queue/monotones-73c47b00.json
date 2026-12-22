@@ -1,0 +1,60 @@
+{
+ "id": "73c47b00-e74b-449c-9320-137a1b0f6bf5",
+ "name": "MONOTONES",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "monotones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:abaabae8-2d0f-4fde-94e8-f2b88d6e11c8",
+      "name": "The Monotones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "book of love",
+    "acts": 1,
+    "holder": "mbid:bd13909f-1c29-4c27-a874-d4aaf27c5b1a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:abaabae8-2d0f-4fde-94e8-f2b88d6e11c8",
+        "name": "The Monotones"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

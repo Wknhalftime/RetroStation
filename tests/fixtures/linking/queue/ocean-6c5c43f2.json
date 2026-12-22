@@ -1,0 +1,119 @@
+{
+ "id": "6c5c43f2-19f7-4a7e-ab3d-f889bf214aa7",
+ "name": "OCEAN",
+ "plays": 100,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ocean"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bd8c0cb2-13ec-488e-9075-8bc1a3363a5f",
+      "name": "Ocean"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:8d0acf0e-c099-49ac-b4b3-d57ca9eb2561",
+      "name": "The Ocean"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "put your hand in the hand",
+    "acts": 1,
+    "holder": "mbid:01809552-4f87-45b0-afff-2c6f0730a3be",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bd8c0cb2-13ec-488e-9075-8bc1a3363a5f",
+        "name": "Ocean"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a55bbfed-a6ae-436c-90bf-cfa9ad0b8bf5",
+        "name": "Ocean Ocean"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "une saison en enfer",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8d0acf0e-c099-49ac-b4b3-d57ca9eb2561",
+        "name": "The Ocean"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the city in the sea",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8d0acf0e-c099-49ac-b4b3-d57ca9eb2561",
+        "name": "The Ocean"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "5c8eb067-d7be-4874-8164-337f0e46a78b",
+ "name": "JOHNNY ADAMS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "adams"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ebb042e3-ec96-44de-80fa-65457e9c9560",
+      "name": "Johnny Adams"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "body and fender man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ebb042e3-ec96-44de-80fa-65457e9c9560",
+        "name": "Johnny Adams"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "garbage man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ebb042e3-ec96-44de-80fa-65457e9c9560",
+        "name": "Johnny Adams"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

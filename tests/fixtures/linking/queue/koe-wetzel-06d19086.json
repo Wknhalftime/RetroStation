@@ -1,0 +1,62 @@
+{
+ "id": "06d19086-3b7c-4320-bf2f-9cda5cebd52d",
+ "name": "KOE WETZEL",
+ "plays": 143,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "koe",
+   "wetzel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cf59723d-febb-4481-9b9b-3cb2c7f2a7e6",
+      "name": "Koe Wetzel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "creeps",
+    "acts": 1,
+    "holder": "mbid:03610e08-3aa1-4290-87f4-e9bbf2e0048e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf59723d-febb-4481-9b9b-3cb2c7f2a7e6",
+        "name": "Koe Wetzel"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

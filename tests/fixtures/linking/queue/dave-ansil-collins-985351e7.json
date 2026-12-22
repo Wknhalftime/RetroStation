@@ -1,0 +1,65 @@
+{
+ "id": "985351e7-0845-457b-af09-a34e1a9cb692",
+ "name": "DAVE/ANSIL COLLINS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dave",
+   "ansil",
+   "collins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:339248fd-883b-4b2d-8803-62a7ded53e23",
+      "name": "Dave & Ansel Collins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "ansel"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "double barrel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:339248fd-883b-4b2d-8803-62a7ded53e23",
+        "name": "Dave & Ansel Collins"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

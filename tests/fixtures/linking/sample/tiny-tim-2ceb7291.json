@@ -1,0 +1,93 @@
+{
+ "id": "2ceb7291-86e3-4b62-8aa4-659d39062064",
+ "name": "TINY TIM",
+ "plays": 10,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:2f2f7eb6-37c3-446e-8288-f88f76295c2a": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tiny",
+   "tim"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2f2f7eb6-37c3-446e-8288-f88f76295c2a",
+      "name": "Tiny Tim"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tip toe thru the tulips",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f2f7eb6-37c3-446e-8288-f88f76295c2a",
+        "name": "Tiny Tim"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "girl f brave combo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f2f7eb6-37c3-446e-8288-f88f76295c2a",
+        "name": "Tiny Tim"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2f2f7eb6-37c3-446e-8288-f88f76295c2a",
+        "name": "Tiny Tim"
+       },
+       {
+        "key": "mbid:fdefbd57-abcd-435a-8b6c-d03cc4990efd",
+        "name": "Brave Combo"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

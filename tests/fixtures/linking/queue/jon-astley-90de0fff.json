@@ -1,0 +1,78 @@
+{
+ "id": "90de0fff-272d-44d9-a388-8b1651a41f1d",
+ "name": "JON ASTLEY",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jon",
+   "astley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ecffc56a-0aa1-44b0-8205-2dbf353ddbd6",
+      "name": "Jon Astley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "janes getting serious",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ecffc56a-0aa1-44b0-8205-2dbf353ddbd6",
+        "name": "Jon Astley"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "been there done that",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ecffc56a-0aa1-44b0-8205-2dbf353ddbd6",
+        "name": "Jon Astley"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

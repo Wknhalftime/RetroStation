@@ -1,0 +1,78 @@
+{
+ "id": "f2014019-cf01-4315-8093-90bab9fee6c4",
+ "name": "CHARLES DOUGLAS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "charles",
+   "douglas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:602b6386-3c46-4a22-b264-99860be08d26",
+      "name": "Charles Douglas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ancient mysteries",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:602b6386-3c46-4a22-b264-99860be08d26",
+        "name": "Charles Douglas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "splitting the atom",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:602b6386-3c46-4a22-b264-99860be08d26",
+        "name": "Charles Douglas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

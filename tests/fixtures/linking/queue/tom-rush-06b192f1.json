@@ -1,0 +1,84 @@
+{
+ "id": "06b192f1-e0ff-4a6b-9f5c-6fb18faef870",
+ "name": "TOM RUSH",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tom",
+   "rush"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7a64f2ab-0605-466b-92ce-ddeb7bef5d42",
+      "name": "Tom Rush"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "urge for goin",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "childs song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7a64f2ab-0605-466b-92ce-ddeb7bef5d42",
+        "name": "Tom Rush"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "the circle game",
+    "acts": 1,
+    "holder": "mbid:a6de8ef9-b1a1-4756-97aa-481bbb8a4069",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7a64f2ab-0605-466b-92ce-ddeb7bef5d42",
+        "name": "Tom Rush"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

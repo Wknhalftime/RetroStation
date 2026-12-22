@@ -1,0 +1,101 @@
+{
+ "id": "959b5a44-13c9-42fb-8f4a-de045f1f70b5",
+ "name": "WARLOCK",
+ "plays": 36,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "warlock"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ccbee8fa-1ec4-4e2b-aa95-d6e5fb2ef6de",
+      "name": "Warlock"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all we are",
+    "acts": 1,
+    "holder": "mbid:f3e5d65a-0510-4dd2-8bfb-0d06e86b6035",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ccbee8fa-1ec4-4e2b-aa95-d6e5fb2ef6de",
+        "name": "Warlock"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f3e5d65a-0510-4dd2-8bfb-0d06e86b6035",
+        "name": "Doro"
+       },
+       {
+        "key": "mbid:fa7dae50-95f8-434b-af06-c8cdb3c9471a",
+        "name": "Blaze Bayley"
+       },
+       {
+        "key": "mbid:b9d62ffa-379a-4799-a838-7e186e7809bb",
+        "name": "Circle II Circle"
+       },
+       {
+        "key": "mbid:c1bac143-17bc-4d30-b0d1-8b159f8c8cda",
+        "name": "Jean Beauvoir"
+       },
+       {
+        "key": "mbid:e3ea6186-7523-48de-8437-bac91bc47829",
+        "name": "Lemmy Kilmister"
+       },
+       {
+        "key": "mbid:243e6b41-4aa5-40eb-85f3-db4030befd4a",
+        "name": "Mikkey Dee"
+       },
+       {
+        "key": "mbid:bbd80354-597e-4d53-94e4-92b3a7cb8f2c",
+        "name": "Saxon"
+       },
+       {
+        "key": "mbid:da88dce8-9cca-428c-aafa-6bc968783b24",
+        "name": "Udo Dirkschneider"
+       },
+       {
+        "key": "mbid:ccbee8fa-1ec4-4e2b-aa95-d6e5fb2ef6de",
+        "name": "Warlock"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

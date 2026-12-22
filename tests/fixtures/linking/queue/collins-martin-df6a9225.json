@@ -1,0 +1,103 @@
+{
+ "id": "df6a9225-0519-4455-befd-588ad0324e24",
+ "name": "COLLINS/MARTIN",
+ "plays": 34,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "collins",
+   "martin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:401c3991-b76b-499d-8082-9f2df958ef78",
+      "name": "Phil Collins"
+     },
+     {
+      "key": "mbid:29422aad-e8f2-48e7-b870-8b81331a42cd",
+      "name": "Marilyn Martin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "phil",
+      "marilyn"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "separate lives",
+      "acts": 2
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:401c3991-b76b-499d-8082-9f2df958ef78",
+      "name": "Phil Collins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "phil"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "separate lives",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "separate lives",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:401c3991-b76b-499d-8082-9f2df958ef78",
+        "name": "Phil Collins"
+       },
+       {
+        "key": "mbid:29422aad-e8f2-48e7-b870-8b81331a42cd",
+        "name": "Marilyn Martin"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

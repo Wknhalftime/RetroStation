@@ -1,0 +1,86 @@
+{
+ "id": "3a0733b2-9a45-4dc1-94f7-6c2086b65c8f",
+ "name": "MOTORHEAD/ICE-T",
+ "plays": 1,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:57961a97-3796-4bf7-9f02-a985a8979ae9": "right",
+  "mbid:8a75ce0d-1df3-47cc-b076-ce2f4e8250f0": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "motorhead",
+   "ice-t"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:57961a97-3796-4bf7-9f02-a985a8979ae9",
+      "name": "Motörhead"
+     },
+     {
+      "key": "mbid:8a75ce0d-1df3-47cc-b076-ce2f4e8250f0",
+      "name": "Ice‐T"
+     },
+     {
+      "key": "mbid:47c1278e-b331-47b1-bd02-6d3dd44a9baf",
+      "name": "Whitfield Crane"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "whitfield",
+      "crane"
+     ],
+     "bystanders": [
+      "mbid:47c1278e-b331-47b1-bd02-6d3dd44a9baf"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "born to raise hell",
+    "acts": 1,
+    "holder": "mbid:57961a97-3796-4bf7-9f02-a985a8979ae9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:57961a97-3796-4bf7-9f02-a985a8979ae9",
+        "name": "Motörhead"
+       },
+       {
+        "key": "mbid:8a75ce0d-1df3-47cc-b076-ce2f4e8250f0",
+        "name": "Ice‐T"
+       },
+       {
+        "key": "mbid:47c1278e-b331-47b1-bd02-6d3dd44a9baf",
+        "name": "Whitfield Crane"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

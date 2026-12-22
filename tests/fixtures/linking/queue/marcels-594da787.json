@@ -1,0 +1,76 @@
+{
+ "id": "594da787-b947-4951-9972-919d56d898cb",
+ "name": "MARCELS",
+ "plays": 245,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marcels"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bf34de40-5223-4b4a-9c08-cf170210e041",
+      "name": "The Marcels"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "heartaches",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bf34de40-5223-4b4a-9c08-cf170210e041",
+        "name": "The Marcels"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   },
+   {
+    "title": "merry twist mas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bf34de40-5223-4b4a-9c08-cf170210e041",
+        "name": "The Marcels"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

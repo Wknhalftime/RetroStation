@@ -1,0 +1,85 @@
+{
+ "id": "917ff90b-1fbb-46df-92c4-45acb14c337d",
+ "name": "CONTOURS",
+ "plays": 566,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "contours"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c0f792c7-8334-46f4-822f-1c80abfc0d0d",
+      "name": "The Contours"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "do you love me",
+    "acts": 1,
+    "holder": "mbid:e1f1e33e-2e4c-4d43-b91b-7064068d3283",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c0f792c7-8334-46f4-822f-1c80abfc0d0d",
+        "name": "The Contours"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eb4cddff-9f74-4d2c-ac34-3d2738031ec5",
+        "name": "Contours"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "first i look at the purse",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c0f792c7-8334-46f4-822f-1c80abfc0d0d",
+        "name": "The Contours"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

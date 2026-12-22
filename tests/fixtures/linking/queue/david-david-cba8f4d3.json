@@ -1,0 +1,104 @@
+{
+ "id": "cba8f4d3-cfc4-4bb3-b619-b3a906bba7d0",
+ "name": "DAVID & DAVID",
+ "plays": 59,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "david"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:19ca09ed-6bda-4a2f-9796-15c4e50bec75",
+      "name": "David & David"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "welcome to the boomtown",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:19ca09ed-6bda-4a2f-9796-15c4e50bec75",
+        "name": "David & David"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:19ca09ed-6bda-4a2f-9796-15c4e50bec75",
+        "name": "David & David"
+       },
+       {
+        "key": "mbid:21f3468b-cc8f-46e7-9489-9605c8415ee2",
+        "name": "The Lover Speaks"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "swallowed by the cracks",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:19ca09ed-6bda-4a2f-9796-15c4e50bec75",
+        "name": "David & David"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:19ca09ed-6bda-4a2f-9796-15c4e50bec75",
+        "name": "David & David"
+       },
+       {
+        "key": "mbid:21f3468b-cc8f-46e7-9489-9605c8415ee2",
+        "name": "The Lover Speaks"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

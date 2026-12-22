@@ -1,0 +1,62 @@
+{
+ "id": "d6081db0-2193-4e22-aef7-2e46d13f0b87",
+ "name": "OWL CITY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "owl",
+   "city"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad279295-653f-42e1-9aaa-b731df2e78ba",
+      "name": "Owl City"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fireflies",
+    "acts": 1,
+    "holder": "mbid:ba0d6274-db14-4ef5-b28d-657ebde1a396",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad279295-653f-42e1-9aaa-b731df2e78ba",
+        "name": "Owl City"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

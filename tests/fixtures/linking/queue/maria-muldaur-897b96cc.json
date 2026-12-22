@@ -1,0 +1,91 @@
+{
+ "id": "897b96cc-9851-4a08-9637-564247c51f8d",
+ "name": "MARIA MULDAUR",
+ "plays": 131,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "maria",
+   "muldaur"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3aeb9e89-4fc3-46f4-a5a8-cf6c1b7e66a0",
+      "name": "Maria Muldaur"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "midnight at the oasis",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3aeb9e89-4fc3-46f4-a5a8-cf6c1b7e66a0",
+        "name": "Maria Muldaur"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "it aint the meat its the",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3aeb9e89-4fc3-46f4-a5a8-cf6c1b7e66a0",
+        "name": "Maria Muldaur"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3aeb9e89-4fc3-46f4-a5a8-cf6c1b7e66a0",
+        "name": "Maria Muldaur"
+       },
+       {
+        "key": "mbid:5d5e9bc9-5ded-40c3-b29c-01de0f8309b2",
+        "name": "Benny Carter and His Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

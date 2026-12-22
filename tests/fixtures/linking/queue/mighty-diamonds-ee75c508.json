@@ -1,0 +1,79 @@
+{
+ "id": "ee75c508-325d-4d41-afc7-60c7a0debdd6",
+ "name": "MIGHTY DIAMONDS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mighty",
+   "diamonds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e0885194-a186-4c9b-9643-f6d54aeb6bfd",
+      "name": "The Mighty Diamonds"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pass the kouchie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e0885194-a186-4c9b-9643-f6d54aeb6bfd",
+        "name": "The Mighty Diamonds"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e0885194-a186-4c9b-9643-f6d54aeb6bfd",
+        "name": "The Mighty Diamonds"
+       },
+       {
+        "key": "mbid:7464f571-c815-4e2f-906c-99e09df6db56",
+        "name": "Mr. Williamz"
+       },
+       {
+        "key": "mbid:870ec051-e50e-4bf9-b704-6098fe0e0297",
+        "name": "Yellowman"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "ccec654d-f1f9-4947-aec0-0f79ae665c78",
+ "name": "WYNTON MARSALIS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wynton",
+   "marsalis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0d74dcc7-5684-4695-830f-a9846aad8ba9",
+      "name": "Wynton Marsalis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cherokee",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0d74dcc7-5684-4695-830f-a9846aad8ba9",
+        "name": "Wynton Marsalis"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9f22dee3-6a58-4735-b547-48d649c3a181",
+        "name": "Wynton Marsalis Septet"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:75472b2f-55ca-47bb-a192-5ac8601350ba",
+        "name": "The Modern Jazz Quartet"
+       },
+       {
+        "key": "mbid:0d74dcc7-5684-4695-830f-a9846aad8ba9",
+        "name": "Wynton Marsalis"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cceb0238-fb34-4f83-8828-13aa60c99952",
+        "name": "Wynton Marsalis Quartet"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

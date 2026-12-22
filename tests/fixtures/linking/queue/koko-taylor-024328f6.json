@@ -1,0 +1,78 @@
+{
+ "id": "024328f6-8ee1-47f8-a82f-6ef1f8710253",
+ "name": "KOKO TAYLOR",
+ "plays": 45,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "koko",
+   "taylor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9ebffe22-c6e0-49bc-a6c2-f79a97bc38b3",
+      "name": "Koko Taylor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "have you heard the news",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9ebffe22-c6e0-49bc-a6c2-f79a97bc38b3",
+        "name": "Koko Taylor"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "wang dang doodle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9ebffe22-c6e0-49bc-a6c2-f79a97bc38b3",
+        "name": "Koko Taylor"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

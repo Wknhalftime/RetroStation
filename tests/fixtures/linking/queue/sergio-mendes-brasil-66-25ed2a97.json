@@ -1,0 +1,66 @@
+{
+ "id": "25ed2a97-0b4e-401f-84f2-1842151adfe3",
+ "name": "SERGIO MENDES & BRASIL '66",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sergio",
+   "mendes",
+   "brasil",
+   "66"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:491d8124-42e9-43f0-a828-e4a40c59e5ba",
+      "name": "Sérgio Mendes & Brasil ’66"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the fool on the hill",
+    "acts": 1,
+    "holder": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:491d8124-42e9-43f0-a828-e4a40c59e5ba",
+        "name": "Sérgio Mendes & Brasil ’66"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

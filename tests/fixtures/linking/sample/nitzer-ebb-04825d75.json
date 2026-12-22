@@ -1,0 +1,93 @@
+{
+ "id": "04825d75-910e-4bce-a7e7-ca31e146997d",
+ "name": "NITZER EBB",
+ "plays": 10,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:d260c14e-2ef1-4d3d-8739-70d517efac8a": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nitzer",
+   "ebb"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d260c14e-2ef1-4d3d-8739-70d517efac8a",
+      "name": "Nitzer Ebb"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "join in the chant",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d260c14e-2ef1-4d3d-8739-70d517efac8a",
+        "name": "Nitzer Ebb"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "murderous",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d260c14e-2ef1-4d3d-8739-70d517efac8a",
+        "name": "Nitzer Ebb"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:78be8fde-783f-4a52-8ec4-0bb4977656c0",
+        "name": "XMH"
+       },
+       {
+        "key": "mbid:d260c14e-2ef1-4d3d-8739-70d517efac8a",
+        "name": "Nitzer Ebb"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "id": "e2eae8fe-e276-4b5d-aad6-81cc28b27bac",
+ "name": "NO RESOLVE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "no",
+   "resolve"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f9b09c4c-78cf-443b-9554-69bb6e25cc36",
+      "name": "No Resolve"
+     },
+     {
+      "key": "mbid:66baa549-ec7d-410f-88bf-d4f9bbb21890",
+      "name": "From Ashes to New"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "from",
+      "ashes",
+      "to",
+      "new"
+     ],
+     "bystanders": [
+      "mbid:66baa549-ec7d-410f-88bf-d4f9bbb21890"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thriller f from ashes to new",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f9b09c4c-78cf-443b-9554-69bb6e25cc36",
+        "name": "No Resolve"
+       },
+       {
+        "key": "mbid:66baa549-ec7d-410f-88bf-d4f9bbb21890",
+        "name": "From Ashes to New"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

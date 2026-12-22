@@ -1,0 +1,86 @@
+{
+ "id": "e5466356-c2c8-4eb6-b734-9c3f4f38c4a1",
+ "name": "CERYS MATTHEWS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cerys",
+   "matthews"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eae1dc26-f366-4b1a-916a-3d0a6723549f",
+      "name": "Cerys Matthews"
+     },
+     {
+      "key": "mbid:4cdf9976-951c-45c2-a1ec-6fde579d2f1a",
+      "name": "John Jorgenson"
+     },
+     {
+      "key": "mbid:04488675-7446-4cae-89cf-82c0ca069ed6",
+      "name": "Stuart Duncan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "john",
+      "jorgenson",
+      "stuart",
+      "duncan"
+     ],
+     "bystanders": [
+      "mbid:04488675-7446-4cae-89cf-82c0ca069ed6",
+      "mbid:4cdf9976-951c-45c2-a1ec-6fde579d2f1a"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "an occasional song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eae1dc26-f366-4b1a-916a-3d0a6723549f",
+        "name": "Cerys Matthews"
+       },
+       {
+        "key": "mbid:4cdf9976-951c-45c2-a1ec-6fde579d2f1a",
+        "name": "John Jorgenson"
+       },
+       {
+        "key": "mbid:04488675-7446-4cae-89cf-82c0ca069ed6",
+        "name": "Stuart Duncan"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

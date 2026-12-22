@@ -1,0 +1,91 @@
+{
+ "id": "8c0715b7-b4d8-41a1-a659-772f7ca47151",
+ "name": "DIRTY HEADS",
+ "plays": 142,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dirty",
+   "heads"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0a9f8491-5f30-4678-8b11-066f32e9cf11",
+      "name": "Dirty Heads"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lay me down f rome",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0a9f8491-5f30-4678-8b11-066f32e9cf11",
+        "name": "Dirty Heads"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0a9f8491-5f30-4678-8b11-066f32e9cf11",
+        "name": "Dirty Heads"
+       },
+       {
+        "key": "mbid:ad51ea4c-c1bd-4a4c-9361-ba1325e2ea30",
+        "name": "Rome Ramirez"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "lifes been good",
+    "acts": 1,
+    "holder": "mbid:c6f5969f-1f65-465c-8603-ec2d1e31e39d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0a9f8491-5f30-4678-8b11-066f32e9cf11",
+        "name": "Dirty Heads"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

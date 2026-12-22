@@ -1,0 +1,80 @@
+{
+ "id": "6f16d4c6-782c-41db-ae35-c31e37798225",
+ "name": "EVERYTHING AT ONCE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "everything",
+   "at",
+   "once"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:99092814-4e38-4598-aef8-202e0863e453",
+      "name": "Everything at Once"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "find my own place",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:99092814-4e38-4598-aef8-202e0863e453",
+        "name": "Everything at Once"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "see you later",
+    "acts": 1,
+    "holder": "mbid:b10db9ad-b4c3-47f3-a7a4-37864b134f65",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:99092814-4e38-4598-aef8-202e0863e453",
+        "name": "Everything at Once"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

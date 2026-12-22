@@ -1,0 +1,80 @@
+{
+ "id": "73f9c114-9d90-4189-b503-b4a7c3667053",
+ "name": "SUPER FURRY ANIMALS",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "super",
+   "furry",
+   "animals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5f5dc27-3059-49c0-ae45-5009a01bb9ec",
+      "name": "Super Furry Animals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "drawing rings around the",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5f5dc27-3059-49c0-ae45-5009a01bb9ec",
+        "name": "Super Furry Animals"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "white socks flip flops",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5f5dc27-3059-49c0-ae45-5009a01bb9ec",
+        "name": "Super Furry Animals"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

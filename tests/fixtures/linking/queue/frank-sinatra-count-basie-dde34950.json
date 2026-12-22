@@ -1,0 +1,89 @@
+{
+ "id": "dde34950-152f-44ef-b619-b370eb350c31",
+ "name": "FRANK SINATRA/COUNT BASIE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frank",
+   "sinatra",
+   "count",
+   "basie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:197450cd-0124-4164-b723-3c22dd16494d",
+      "name": "Frank Sinatra"
+     },
+     {
+      "key": "mbid:885f0f99-e945-4181-9990-bff2762ef9b8",
+      "name": "The Count Basie Orchestra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "orchestra"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fly me to the moon in other",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:197450cd-0124-4164-b723-3c22dd16494d",
+        "name": "Frank Sinatra"
+       },
+       {
+        "key": "mbid:885f0f99-e945-4181-9990-bff2762ef9b8",
+        "name": "The Count Basie Orchestra"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:197450cd-0124-4164-b723-3c22dd16494d",
+        "name": "Frank Sinatra"
+       },
+       {
+        "key": "mbid:0dbd6300-efdc-420b-857e-895e18fad317",
+        "name": "Count Basie"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

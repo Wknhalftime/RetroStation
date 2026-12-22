@@ -1,0 +1,78 @@
+{
+ "id": "98c24d2c-b7d6-49b7-b4a7-53a71be4466c",
+ "name": "HUGH MASEKELA",
+ "plays": 363,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hugh",
+   "masekela"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:83a2e0fb-3d9b-46ff-b383-3dde54c15297",
+      "name": "Hugh Masekela"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "grazing in the grass",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83a2e0fb-3d9b-46ff-b383-3dde54c15297",
+        "name": "Hugh Masekela"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "bajabula bonke",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83a2e0fb-3d9b-46ff-b383-3dde54c15297",
+        "name": "Hugh Masekela"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

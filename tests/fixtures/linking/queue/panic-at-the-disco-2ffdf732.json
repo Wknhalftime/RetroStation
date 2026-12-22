@@ -1,0 +1,80 @@
+{
+ "id": "2ffdf732-2263-4adf-894f-3eb9d3a68410",
+ "name": "PANIC! AT THE DISCO",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "panic",
+   "at",
+   "disco"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b9472588-93f3-4922-a1a2-74082cdf9ce8",
+      "name": "Panic! at the Disco"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont threaten me with a",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b9472588-93f3-4922-a1a2-74082cdf9ce8",
+        "name": "Panic! at the Disco"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "i write sins not tragedies",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b9472588-93f3-4922-a1a2-74082cdf9ce8",
+        "name": "Panic! at the Disco"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "eb54ee08-1871-4214-91b2-4179526c13c7",
+ "name": "SYNDICATED PROGRAM",
+ "plays": 685,
+ "placeholder": true,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "syndicated",
+   "program"
+  ],
+  "manual": false,
+  "waiting": true,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

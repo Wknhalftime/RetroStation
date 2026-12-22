@@ -1,0 +1,87 @@
+{
+ "id": "4a61591c-476d-4f50-99d0-45a8861b2bd9",
+ "name": "JERRY BUTLER",
+ "plays": 197,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jerry",
+   "butler"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fec55784-ff5c-4992-83dd-1f7c4b10c6bf",
+      "name": "Jerry Butler"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "he will break your heart",
+    "acts": 1,
+    "holder": "mbid:1ac3366a-a0e9-4a55-8f6e-796fce32a3b2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fec55784-ff5c-4992-83dd-1f7c4b10c6bf",
+        "name": "Jerry Butler"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "only the strong survive",
+    "acts": 1,
+    "holder": "mbid:01809552-4f87-45b0-afff-2c6f0730a3be",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fec55784-ff5c-4992-83dd-1f7c4b10c6bf",
+        "name": "Jerry Butler"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7bef2432-6f1a-41fc-af1a-0e4e67646dad",
+        "name": "Jerry Butler"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "7cf4b327-377f-4a00-9ed5-85ff2afb8197",
+ "name": "SLEEPY BROWN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sleepy",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e220955e-2810-4bbb-811b-6d30f62b6392",
+      "name": "Sleepy Brown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:e220955e-2810-4bbb-811b-6d30f62b6392",
+      "name": "Sleepy Brown"
+     },
+     {
+      "key": "mbid:73fdb566-a9b1-494c-9f32-51768ec9fd27",
+      "name": "OutKast"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "outkast"
+     ],
+     "bystanders": [
+      "mbid:73fdb566-a9b1-494c-9f32-51768ec9fd27"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i cant wait f outkast",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e220955e-2810-4bbb-811b-6d30f62b6392",
+        "name": "Sleepy Brown"
+       },
+       {
+        "key": "mbid:73fdb566-a9b1-494c-9f32-51768ec9fd27",
+        "name": "OutKast"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

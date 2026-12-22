@@ -1,0 +1,80 @@
+{
+ "id": "89482093-62d4-4f8c-a623-a0afaa8dccaa",
+ "name": "Today Is The Day",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "today",
+   "is",
+   "day"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5790c27-5808-42a2-b409-5395b56c209f",
+      "name": "Today Is the Day"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "temple of the morning star",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5790c27-5808-42a2-b409-5395b56c209f",
+        "name": "Today Is the Day"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "who is the black angel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5790c27-5808-42a2-b409-5395b56c209f",
+        "name": "Today Is the Day"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

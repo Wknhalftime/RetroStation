@@ -1,0 +1,99 @@
+{
+ "id": "5aed79a3-f706-4a11-8973-c84ad822393d",
+ "name": "JONATHAN DAVIS",
+ "plays": 274,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:adfa9d07-123c-4dc8-b1bb-99282b166b60": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jonathan",
+   "davis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:adfa9d07-123c-4dc8-b1bb-99282b166b60",
+      "name": "Jonathan Davis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:b3c94036-6166-41d2-91a2-dc3a0b5fa188",
+      "name": "Q‐Tip"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "basic needs",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:adfa9d07-123c-4dc8-b1bb-99282b166b60",
+        "name": "Jonathan Davis"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "what it is",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:adfa9d07-123c-4dc8-b1bb-99282b166b60",
+        "name": "Jonathan Davis"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

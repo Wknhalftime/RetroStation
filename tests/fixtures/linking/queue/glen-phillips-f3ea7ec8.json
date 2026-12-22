@@ -1,0 +1,78 @@
+{
+ "id": "f3ea7ec8-cfb9-4c2d-8f07-50ad5f56c814",
+ "name": "GLEN PHILLIPS",
+ "plays": 127,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "glen",
+   "phillips"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fe0c9ff2-0fef-4f95-b0e1-c1d231d4a900",
+      "name": "Glen Phillips"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fred meyers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fe0c9ff2-0fef-4f95-b0e1-c1d231d4a900",
+        "name": "Glen Phillips"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "i want a new drug",
+    "acts": 1,
+    "holder": "mbid:2be6ae30-d220-4419-80da-2a46813ed872",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fe0c9ff2-0fef-4f95-b0e1-c1d231d4a900",
+        "name": "Glen Phillips"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

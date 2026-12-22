@@ -1,0 +1,76 @@
+{
+ "id": "1b906036-dc0a-4eb2-b45c-58a37c66264b",
+ "name": "WON-G",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "won-g"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d50b5ef7-6c7f-4fed-b5d5-14f1e18f28d8",
+      "name": "Won-G"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "if ya wanna ride",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d50b5ef7-6c7f-4fed-b5d5-14f1e18f28d8",
+        "name": "Won-G"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "we got what you want",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d50b5ef7-6c7f-4fed-b5d5-14f1e18f28d8",
+        "name": "Won-G"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

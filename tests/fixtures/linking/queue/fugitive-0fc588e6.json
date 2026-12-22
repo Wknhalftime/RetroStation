@@ -1,0 +1,76 @@
+{
+ "id": "0fc588e6-84ab-4b17-b644-19bc4a06586f",
+ "name": "FUGITIVE",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fugitive"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:68394ab3-1969-4e8c-acc7-2c7fac30fbd1",
+      "name": "Fugitive"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "spheres of virulence",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:68394ab3-1969-4e8c-acc7-2c7fac30fbd1",
+        "name": "Fugitive"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "blast furnace",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:68394ab3-1969-4e8c-acc7-2c7fac30fbd1",
+        "name": "Fugitive"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "85a010d9-18cc-4070-a9cf-839df083dee6",
+ "name": "MIDDLE CLASS RUT",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "middle",
+   "class",
+   "rut"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b19576ce-5da5-4e9a-9519-d289081f4e63",
+      "name": "Middle Class Rut"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "busy bein born",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b19576ce-5da5-4e9a-9519-d289081f4e63",
+        "name": "Middle Class Rut"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "aunt betty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b19576ce-5da5-4e9a-9519-d289081f4e63",
+        "name": "Middle Class Rut"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

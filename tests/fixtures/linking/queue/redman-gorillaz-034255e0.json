@@ -1,0 +1,70 @@
+{
+ "id": "034255e0-e181-4843-9a0b-d1111520a8e1",
+ "name": "REDMAN/GORILLAZ",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "redman",
+   "gorillaz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1f1f6737-b930-46fc-8d25-110bb99f7490",
+      "name": "Redman"
+     },
+     {
+      "key": "mbid:e21857d5-3256-4547-afb3-4b6ded592596",
+      "name": "Gorillaz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gorillaz on my mind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1f1f6737-b930-46fc-8d25-110bb99f7490",
+        "name": "Redman"
+       },
+       {
+        "key": "mbid:e21857d5-3256-4547-afb3-4b6ded592596",
+        "name": "Gorillaz"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

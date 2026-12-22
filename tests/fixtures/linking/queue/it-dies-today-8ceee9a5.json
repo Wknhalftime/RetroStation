@@ -1,0 +1,80 @@
+{
+ "id": "8ceee9a5-38ad-4c91-a1ef-88daa95238e6",
+ "name": "IT DIES TODAY",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "it",
+   "dies",
+   "today"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2d2948f6-570b-4709-896b-f90011fc89c6",
+      "name": "It Dies Today"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "severed ties yield severed",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d2948f6-570b-4709-896b-f90011fc89c6",
+        "name": "It Dies Today"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "feliz navidad",
+    "acts": 1,
+    "holder": "mbid:847e8a0c-cc20-4213-9e16-975515c2a926",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d2948f6-570b-4709-896b-f90011fc89c6",
+        "name": "It Dies Today"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

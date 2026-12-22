@@ -1,0 +1,62 @@
+{
+ "id": "17bbd5c4-43cf-4ae7-8c3c-ec889e1b7ee8",
+ "name": "VIOLENT SOHO",
+ "plays": 69,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "violent",
+   "soho"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2e0d8e0b-7031-41fd-86f9-b4a47eac0993",
+      "name": "Violent Soho"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "jesus stole my girlfriend",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2e0d8e0b-7031-41fd-86f9-b4a47eac0993",
+        "name": "Violent Soho"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

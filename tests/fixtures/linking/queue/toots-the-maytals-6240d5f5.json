@@ -1,0 +1,90 @@
+{
+ "id": "6240d5f5-872b-4b78-9674-d9da5d5bcc47",
+ "name": "TOOTS & THE MAYTALS",
+ "plays": 202,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "toots",
+   "maytals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:29730ee3-e1c7-4e28-9ccd-3a0e6b0e8103",
+      "name": "Toots & The Maytals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pressure drop 04 w clapton",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "funky kingston 04",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "pressure drop",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29730ee3-e1c7-4e28-9ccd-3a0e6b0e8103",
+        "name": "Toots & The Maytals"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "funky kingston",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29730ee3-e1c7-4e28-9ccd-3a0e6b0e8103",
+        "name": "Toots & The Maytals"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

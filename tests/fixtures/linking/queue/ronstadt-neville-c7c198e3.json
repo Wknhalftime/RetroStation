@@ -1,0 +1,73 @@
+{
+ "id": "c7c198e3-e8da-4b3d-b26a-908d455dc1c2",
+ "name": "RONSTADT/NEVILLE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ronstadt",
+   "neville"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+      "name": "Linda Ronstadt"
+     },
+     {
+      "key": "mbid:2f53411b-ec29-4979-aa46-62786a2bb377",
+      "name": "Aaron Neville"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "linda",
+      "aaron"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont know much",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+        "name": "Linda Ronstadt"
+       },
+       {
+        "key": "mbid:2f53411b-ec29-4979-aa46-62786a2bb377",
+        "name": "Aaron Neville"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

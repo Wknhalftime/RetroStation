@@ -1,0 +1,72 @@
+{
+ "id": "0cb358db-4075-4947-a912-f68e9b07dbc2",
+ "name": "Nails/Max Cavalera",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nails",
+   "max",
+   "cavalera"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a7d9c5f6-751d-4ea5-bf6d-39f1751d44a1",
+      "name": "Nails"
+     },
+     {
+      "key": "mbid:5970bee1-1713-4970-be17-a801b863a273",
+      "name": "Max Cavalera"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "endless resistance",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a7d9c5f6-751d-4ea5-bf6d-39f1751d44a1",
+        "name": "Nails"
+       },
+       {
+        "key": "mbid:5970bee1-1713-4970-be17-a801b863a273",
+        "name": "Max Cavalera"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

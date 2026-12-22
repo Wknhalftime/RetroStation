@@ -1,0 +1,88 @@
+{
+ "id": "df65f243-1c99-49d1-a212-89fab8e85249",
+ "name": "BIG DATA",
+ "plays": 33,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "big",
+   "data"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f3ae28b3-4d08-4b99-bd25-71d600a13916",
+      "name": "Big Data"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dangerous f joywave",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f3ae28b3-4d08-4b99-bd25-71d600a13916",
+        "name": "Big Data"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f3ae28b3-4d08-4b99-bd25-71d600a13916",
+        "name": "Big Data"
+       },
+       {
+        "key": "mbid:40ba9452-6a60-42a2-8704-572c7a598bf7",
+        "name": "Joywave"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f3ae28b3-4d08-4b99-bd25-71d600a13916",
+        "name": "Big Data"
+       },
+       {
+        "key": "mbid:cae19ff2-9e94-4745-8e8a-2dfc50387d6a",
+        "name": "Pink Feathers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

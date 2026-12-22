@@ -1,0 +1,71 @@
+{
+ "id": "d15f047b-2e43-4463-acf9-97cf0a5978f3",
+ "name": "GRIM REAPER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "grim",
+   "reaper"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f7ec5e27-6709-416b-8992-ae7ecc180739",
+      "name": "Grim Reaper"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "see you in hell",
+    "acts": 1,
+    "holder": "mbid:a0955511-1324-4e9b-834f-e1e140502850",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f7ec5e27-6709-416b-8992-ae7ecc180739",
+        "name": "Grim Reaper"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0530fa9f-81ca-4c69-b36d-04b8d93b48e7",
+        "name": "Grim Reaper"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

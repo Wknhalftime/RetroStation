@@ -1,0 +1,85 @@
+{
+ "id": "363ca673-bc9a-4cdb-bc45-5645e277d98d",
+ "name": "NOISETTES",
+ "plays": 130,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "noisettes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5221de81-b3cb-48d6-8e60-7c04b5daf02a",
+      "name": "Noisettes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "never forget you",
+    "acts": 1,
+    "holder": "mbid:494e8d09-f85b-4543-892f-a5096aed1cd4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5221de81-b3cb-48d6-8e60-7c04b5daf02a",
+        "name": "Noisettes"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "dont give up",
+    "acts": 1,
+    "holder": "mbid:8e66ea2b-b57b-47d9-8df0-df4630aeb8e5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5221de81-b3cb-48d6-8e60-7c04b5daf02a",
+        "name": "Noisettes"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2ed9352f-02f1-4b34-ab64-bfc077ed55bd",
+        "name": "The Noisettes"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

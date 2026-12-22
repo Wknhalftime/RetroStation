@@ -1,0 +1,78 @@
+{
+ "id": "1cf6c658-5b11-445f-8a28-7dc0e0a72e88",
+ "name": "FUTURE ISLANDS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "future",
+   "islands"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:74963434-dcb6-4b14-98cc-99873b06db66",
+      "name": "Future Islands"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "seasons waiting on you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:74963434-dcb6-4b14-98cc-99873b06db66",
+        "name": "Future Islands"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "ran",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:74963434-dcb6-4b14-98cc-99873b06db66",
+        "name": "Future Islands"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

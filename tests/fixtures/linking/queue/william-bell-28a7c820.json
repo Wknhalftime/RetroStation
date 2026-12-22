@@ -1,0 +1,119 @@
+{
+ "id": "28a7c820-6822-41b9-aaa0-07978c0346fe",
+ "name": "WILLIAM BELL",
+ "plays": 21,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "william",
+   "bell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d9c9cfb7-f751-4fb0-97c0-b3ddd768bc78",
+      "name": "William Bell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:d9c9cfb7-f751-4fb0-97c0-b3ddd768bc78",
+      "name": "William Bell"
+     },
+     {
+      "key": "mbid:6c9f103a-eef6-4a86-9d8d-82d783880d0c",
+      "name": "Judy Clay"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "judy",
+      "clay"
+     ],
+     "bystanders": [
+      "mbid:6c9f103a-eef6-4a86-9d8d-82d783880d0c"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tryin to love two",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d9c9cfb7-f751-4fb0-97c0-b3ddd768bc78",
+        "name": "William Bell"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "private number f judy clay",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d9c9cfb7-f751-4fb0-97c0-b3ddd768bc78",
+        "name": "William Bell"
+       },
+       {
+        "key": "mbid:6c9f103a-eef6-4a86-9d8d-82d783880d0c",
+        "name": "Judy Clay"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d9c9cfb7-f751-4fb0-97c0-b3ddd768bc78",
+        "name": "William Bell"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "4cc2587e-f47b-4ea4-972b-fc074a6254d9",
+ "name": "LE TIGRE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "le",
+   "tigre"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2d67239c-aa40-4ad5-a807-9052b66857a6",
+      "name": "Le Tigre"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tko",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d67239c-aa40-4ad5-a807-9052b66857a6",
+        "name": "Le Tigre"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "deceptacon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d67239c-aa40-4ad5-a807-9052b66857a6",
+        "name": "Le Tigre"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

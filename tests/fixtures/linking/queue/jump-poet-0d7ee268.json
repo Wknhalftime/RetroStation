@@ -1,0 +1,32 @@
+{
+ "id": "0d7ee268-8822-4ecb-afdd-4408896a4f77",
+ "name": "JUMP POET",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jump",
+   "poet"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "suicide",
+    "acts": 1,
+    "holder": "mbid:762c5757-aa6d-452e-9777-0811107ec81e",
+    "hits": []
+   }
+  ]
+ }
+}

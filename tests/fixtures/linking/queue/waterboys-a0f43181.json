@@ -1,0 +1,85 @@
+{
+ "id": "a0f43181-3f9e-4ced-b558-33c6f9f8fa07",
+ "name": "WATERBOYS",
+ "plays": 61,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "waterboys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:21666405-49f8-44f6-94bb-e064f202f7ba",
+      "name": "The Waterboys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the whole of the moon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21666405-49f8-44f6-94bb-e064f202f7ba",
+        "name": "The Waterboys"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:36deef3e-384d-4cdd-9a8e-f63aa3e16878",
+        "name": "Mike Scott"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "fishermans blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21666405-49f8-44f6-94bb-e064f202f7ba",
+        "name": "The Waterboys"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "3a66538a-2553-4b83-81a2-ca3c75f25098",
+ "name": "ELLE KING",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "elle",
+   "king"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e7287972-ca8d-4133-a1d6-5446486ed075",
+      "name": "Elle King"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "exs and ohs",
+    "acts": 1,
+    "holder": "mbid:17e137fb-59e5-4fd7-af48-afc34995396c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e7287972-ca8d-4133-a1d6-5446486ed075",
+        "name": "Elle King"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

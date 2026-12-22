@@ -1,0 +1,80 @@
+{
+ "id": "d807f00b-45bb-431c-85ab-f671c6389b1f",
+ "name": "ARCHIE BELL & THE DRELLS",
+ "plays": 184,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "archie",
+   "bell",
+   "drells"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9b89f290-eb18-4bc3-977a-e20c7d90db2d",
+      "name": "Archie Bell & the Drells"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tighten up",
+    "acts": 1,
+    "holder": "mbid:d15721d8-56b4-453d-b506-fc915b14cba2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9b89f290-eb18-4bc3-977a-e20c7d90db2d",
+        "name": "Archie Bell & the Drells"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "i cant stop dancing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9b89f290-eb18-4bc3-977a-e20c7d90db2d",
+        "name": "Archie Bell & the Drells"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

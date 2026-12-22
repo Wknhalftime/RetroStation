@@ -1,0 +1,95 @@
+{
+ "id": "bd4f212d-a622-44ad-9821-8b5fde255183",
+ "name": "BILLY WARD & THE DOMINOES",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billy",
+   "ward",
+   "dominoes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:162c7c0e-ca66-498e-a8b1-ce44ae47ab7f",
+      "name": "Billy Ward and His Dominoes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "his"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "have mercy baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:162c7c0e-ca66-498e-a8b1-ce44ae47ab7f",
+        "name": "Billy Ward and His Dominoes"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3c562ee6-4855-4a11-8411-5e9e6c10586a",
+        "name": "Clyde McPhatter"
+       },
+       {
+        "key": "mbid:162c7c0e-ca66-498e-a8b1-ce44ae47ab7f",
+        "name": "Billy Ward and His Dominoes"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "you cant keep a good",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:162c7c0e-ca66-498e-a8b1-ce44ae47ab7f",
+        "name": "Billy Ward and His Dominoes"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

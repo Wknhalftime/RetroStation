@@ -1,0 +1,84 @@
+{
+ "id": "0eb14b8f-57cf-4edf-b23e-c0895318d550",
+ "name": "BALL/THOMAS/NELSON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ball",
+   "thomas",
+   "nelson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:475eabb3-1ccd-4fda-944e-4dd6ca1d9e99",
+      "name": "Marcia Ball"
+     },
+     {
+      "key": "mbid:710c7ffa-977e-4431-9f00-c8d4eddf6808",
+      "name": "Irma Thomas"
+     },
+     {
+      "key": "mbid:f7972ce1-b8f9-41e1-b355-7a233a6b7772",
+      "name": "Tracy Nelson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "marcia",
+      "irma",
+      "tracy"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sing it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:475eabb3-1ccd-4fda-944e-4dd6ca1d9e99",
+        "name": "Marcia Ball"
+       },
+       {
+        "key": "mbid:710c7ffa-977e-4431-9f00-c8d4eddf6808",
+        "name": "Irma Thomas"
+       },
+       {
+        "key": "mbid:f7972ce1-b8f9-41e1-b355-7a233a6b7772",
+        "name": "Tracy Nelson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

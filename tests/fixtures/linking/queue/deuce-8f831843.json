@@ -1,0 +1,83 @@
+{
+ "id": "8f831843-310e-4a14-a174-f81c2940927b",
+ "name": "DEUCE",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "deuce"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6ce397eb-fe3c-47b2-bd83-4a6328ebb738",
+      "name": "Deuce"
+     },
+     {
+      "key": "mbid:a77c2580-fbc1-46bc-a9b8-e9345e714de5",
+      "name": "Truth"
+     },
+     {
+      "key": "mbid:76bf7aec-83f0-47a9-8964-eea180b99ac2",
+      "name": "Travie McCoy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "truth",
+      "travie",
+      "mccoy"
+     ],
+     "bystanders": [
+      "mbid:76bf7aec-83f0-47a9-8964-eea180b99ac2",
+      "mbid:a77c2580-fbc1-46bc-a9b8-e9345e714de5"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i came to party",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6ce397eb-fe3c-47b2-bd83-4a6328ebb738",
+        "name": "Deuce"
+       },
+       {
+        "key": "mbid:a77c2580-fbc1-46bc-a9b8-e9345e714de5",
+        "name": "Truth"
+       },
+       {
+        "key": "mbid:76bf7aec-83f0-47a9-8964-eea180b99ac2",
+        "name": "Travie McCoy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

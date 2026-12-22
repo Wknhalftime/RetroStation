@@ -1,0 +1,54 @@
+{
+ "id": "34b57941-608a-496b-badd-0d6b543e5fbf",
+ "name": "B.J. THOMAS",
+ "plays": 2129,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bj",
+   "thomas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:42a19448-ff60-4fd2-9d10-959bf2000729",
+      "name": "B.J. Thomas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "hooked on a feeling",
+      "acts": 2
+     },
+     {
+      "title": "the eyes of a new york woman",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

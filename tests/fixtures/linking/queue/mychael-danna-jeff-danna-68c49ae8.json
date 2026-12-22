@@ -1,0 +1,74 @@
+{
+ "id": "68c49ae8-d2ca-4bce-aec3-dfd9bcb26d33",
+ "name": "MYCHAEL DANNA/JEFF DANNA",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mychael",
+   "danna",
+   "jeff",
+   "danna"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:862b302b-10aa-4800-b1ce-2dd875290198",
+      "name": "Jeff Danna"
+     },
+     {
+      "key": "mbid:45926800-aa45-4bfc-a1f1-b25416d75215",
+      "name": "Mychael Danna"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the blood of cu chulainn",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:862b302b-10aa-4800-b1ce-2dd875290198",
+        "name": "Jeff Danna"
+       },
+       {
+        "key": "mbid:45926800-aa45-4bfc-a1f1-b25416d75215",
+        "name": "Mychael Danna"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

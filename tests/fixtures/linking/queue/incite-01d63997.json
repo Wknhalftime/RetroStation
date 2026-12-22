@@ -1,0 +1,76 @@
+{
+ "id": "01d63997-e3f9-42f7-add5-62b9b6b490ae",
+ "name": "INCITE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "incite"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a22fa81f-b408-4f31-b994-2f3c65b73212",
+      "name": "Incite"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no mercy no forgiveness",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a22fa81f-b408-4f31-b994-2f3c65b73212",
+        "name": "Incite"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "savage new times",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a22fa81f-b408-4f31-b994-2f3c65b73212",
+        "name": "Incite"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

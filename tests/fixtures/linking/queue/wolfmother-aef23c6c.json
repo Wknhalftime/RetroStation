@@ -1,0 +1,76 @@
+{
+ "id": "aef23c6c-7586-4c75-a3da-e03d43ed1519",
+ "name": "WOLFMOTHER",
+ "plays": 173,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wolfmother"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f0c8f75f-8736-4b1d-b312-9349fcff321d",
+      "name": "Wolfmother"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "white unicorn",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f0c8f75f-8736-4b1d-b312-9349fcff321d",
+        "name": "Wolfmother"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "joker and the thief",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f0c8f75f-8736-4b1d-b312-9349fcff321d",
+        "name": "Wolfmother"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

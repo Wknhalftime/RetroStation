@@ -1,0 +1,86 @@
+{
+ "id": "6b18007e-86ab-4c38-8ee5-f7e9d0b42c9b",
+ "name": "EMERSON, LAKE & PALMER",
+ "plays": 120,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "emerson",
+   "lake",
+   "palmer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad996aef-cc1c-42ac-af5c-619c370f4b8a",
+      "name": "Emerson, Lake & Palmer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "from the beginning",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad996aef-cc1c-42ac-af5c-619c370f4b8a",
+        "name": "Emerson, Lake & Palmer"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "karn evil 9 first part ii",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "fanfare for the common man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad996aef-cc1c-42ac-af5c-619c370f4b8a",
+        "name": "Emerson, Lake & Palmer"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

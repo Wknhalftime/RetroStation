@@ -1,0 +1,82 @@
+{
+ "id": "4d3406b0-39f7-41a3-bb8d-32ba7123216c",
+ "name": "QUASI",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "quasi"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3df29542-402a-49a5-ae1f-82f936184b3b",
+      "name": "Quasi"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "master and dog",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3df29542-402a-49a5-ae1f-82f936184b3b",
+        "name": "Quasi"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "good times rocknroll",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "the sword of god",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3df29542-402a-49a5-ae1f-82f936184b3b",
+        "name": "Quasi"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

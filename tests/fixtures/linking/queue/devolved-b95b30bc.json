@@ -1,0 +1,60 @@
+{
+ "id": "b95b30bc-6b6d-494b-9329-0d4fc03034c9",
+ "name": "DEVOLVED",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "devolved"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bebc9e3d-ef27-4b02-94be-8f1e0cc550db",
+      "name": "Devolved"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fractured",
+    "acts": 1,
+    "holder": "mbid:24282e0e-08ed-4181-8ff4-025270e84404",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bebc9e3d-ef27-4b02-94be-8f1e0cc550db",
+        "name": "Devolved"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

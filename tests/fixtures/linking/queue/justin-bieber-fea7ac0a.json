@@ -1,0 +1,97 @@
+{
+ "id": "fea7ac0a-db88-4174-b5f9-d9e2adf18c99",
+ "name": "JUSTIN BIEBER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "justin",
+   "bieber"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e0140a67-e4d1-4f13-8a01-364355bee46e",
+      "name": "Justin Bieber"
+     },
+     {
+      "key": "mbid:1036b808-f58c-4a3e-b461-a2c4492ecf1b",
+      "name": "Nicki Minaj"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "nicki",
+      "minaj"
+     ],
+     "bystanders": [
+      "mbid:1036b808-f58c-4a3e-b461-a2c4492ecf1b"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "beauty and a beat f n minaj",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber"
+       },
+       {
+        "key": "mbid:1036b808-f58c-4a3e-b461-a2c4492ecf1b",
+        "name": "Nicki Minaj"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:495c66a1-b4be-405c-a11a-734daecb4aac",
+        "name": "Luccas Neto"
+       },
+       {
+        "key": "mbid:e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "name": "Justin Bieber"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

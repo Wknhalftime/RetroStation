@@ -1,0 +1,80 @@
+{
+ "id": "f77e5bbf-47e6-4bd5-bd6e-f564ffa79942",
+ "name": "CALVIN HARRIS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:8dd98bdc-80ec-4e93-8509-2f46bafc09a7": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "calvin",
+   "harris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
+      "name": "Calvin Harris"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "colours",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
+        "name": "Calvin Harris"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "im not alone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
+        "name": "Calvin Harris"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

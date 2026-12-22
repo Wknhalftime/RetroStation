@@ -1,0 +1,62 @@
+{
+ "id": "ef223ac2-2d55-4e8b-8d70-49b0f9cf8ad1",
+ "name": "BRENDA HOLLOWAY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brenda",
+   "holloway"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:48b7b5ac-e332-40dd-870b-e3f0751bb319",
+      "name": "Brenda Holloway"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "youve made me so very happy",
+    "acts": 1,
+    "holder": "mbid:f81d592c-993f-4693-b53a-57db5a6257b9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:48b7b5ac-e332-40dd-870b-e3f0751bb319",
+        "name": "Brenda Holloway"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

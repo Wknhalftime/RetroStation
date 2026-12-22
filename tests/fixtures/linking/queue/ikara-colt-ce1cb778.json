@@ -1,0 +1,78 @@
+{
+ "id": "ce1cb778-c676-488b-8024-d8bd4ad7ab21",
+ "name": "IKARA COLT",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ikara",
+   "colt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6f21c5ae-db05-4ae0-9467-7a3a7afb2c4b",
+      "name": "Ikara Colt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "at the lodge",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6f21c5ae-db05-4ae0-9467-7a3a7afb2c4b",
+        "name": "Ikara Colt"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "one note",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6f21c5ae-db05-4ae0-9467-7a3a7afb2c4b",
+        "name": "Ikara Colt"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

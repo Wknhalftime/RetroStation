@@ -1,0 +1,78 @@
+{
+ "id": "777c20fb-c15c-45de-86d0-63e6992fef83",
+ "name": "CONJURER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ce45c8f5-3f83-4c5e-8eb0-0b5ac85edd5e": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "conjurer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ce45c8f5-3f83-4c5e-8eb0-0b5ac85edd5e",
+      "name": "Conjurer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "it dwells",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ce45c8f5-3f83-4c5e-8eb0-0b5ac85edd5e",
+        "name": "Conjurer"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "hang them in your head",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ce45c8f5-3f83-4c5e-8eb0-0b5ac85edd5e",
+        "name": "Conjurer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "ddd6262c-7469-4b2a-ba43-6cf6d58f488b",
+ "name": "DR. DRE/EMINEM",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dr",
+   "dre",
+   "eminem"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5f6ab597-f57a-40da-be9e-adad48708203",
+      "name": "Dr. Dre"
+     },
+     {
+      "key": "mbid:b95ce3ff-3d05-4e87-9e01-c97b66af13d4",
+      "name": "Eminem"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "forgot about dre",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5f6ab597-f57a-40da-be9e-adad48708203",
+        "name": "Dr. Dre"
+       },
+       {
+        "key": "mbid:b95ce3ff-3d05-4e87-9e01-c97b66af13d4",
+        "name": "Eminem"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "id": "eb2059cd-59c4-4025-9f0b-80d63ca8ee73",
+ "name": "ROOTS/BT",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "roots",
+   "bt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:80b3cf5e-18fe-4c59-98c7-e5bb87210710",
+      "name": "The Roots"
+     },
+     {
+      "key": "mbid:88e2147d-0332-46f6-85b2-b5f463ba957b",
+      "name": "BT"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tao of the machine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:80b3cf5e-18fe-4c59-98c7-e5bb87210710",
+        "name": "The Roots"
+       },
+       {
+        "key": "mbid:88e2147d-0332-46f6-85b2-b5f463ba957b",
+        "name": "BT"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

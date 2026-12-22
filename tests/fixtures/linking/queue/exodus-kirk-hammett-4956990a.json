@@ -1,0 +1,26 @@
+{
+ "id": "4956990a-143c-45a0-bdd1-f6b5be31c1fe",
+ "name": "Exodus/Kirk Hammett",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "exodus",
+   "kirk",
+   "hammett"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

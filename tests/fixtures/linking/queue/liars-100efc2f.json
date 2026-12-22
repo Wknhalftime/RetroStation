@@ -1,0 +1,76 @@
+{
+ "id": "100efc2f-9e3e-46ef-81da-83773678bd2a",
+ "name": "LIARS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "liars"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:03098741-08b3-4dd7-b3f6-1b0bfa2c879c",
+      "name": "Liars"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "grown men dont fall in the",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03098741-08b3-4dd7-b3f6-1b0bfa2c879c",
+        "name": "Liars"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "mr youre on fire mr",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03098741-08b3-4dd7-b3f6-1b0bfa2c879c",
+        "name": "Liars"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

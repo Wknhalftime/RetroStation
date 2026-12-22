@@ -1,0 +1,76 @@
+{
+ "id": "5c277218-302a-4abf-a9b6-3cf17a179933",
+ "name": "EDGEWATER",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "edgewater"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7abaa7e0-0be0-41d1-8d5c-695fada4ca44",
+      "name": "Edgewater"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "eyes wired shut",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7abaa7e0-0be0-41d1-8d5c-695fada4ca44",
+        "name": "Edgewater"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "inhale",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7abaa7e0-0be0-41d1-8d5c-695fada4ca44",
+        "name": "Edgewater"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "7b9dad74-f34b-4a29-a3ac-70b7c2595ff2",
+ "name": "CLEDUS T. JUDD",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cledus",
+   "t",
+   "judd"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:656c9796-abff-41d0-b8c6-a44668402f35",
+      "name": "Cledus T. Judd"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "christmas in rehab",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:656c9796-abff-41d0-b8c6-a44668402f35",
+        "name": "Cledus T. Judd"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "i love nascar",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:656c9796-abff-41d0-b8c6-a44668402f35",
+        "name": "Cledus T. Judd"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

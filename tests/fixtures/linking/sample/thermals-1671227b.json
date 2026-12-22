@@ -1,0 +1,78 @@
+{
+ "id": "1671227b-b1a9-4e91-8bb2-d59dac65270a",
+ "name": "THERMALS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:7cd2d860-c6d7-4be2-af50-57c51ee45687": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thermals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7cd2d860-c6d7-4be2-af50-57c51ee45687",
+      "name": "The Thermals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "how we know",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7cd2d860-c6d7-4be2-af50-57c51ee45687",
+        "name": "The Thermals"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "when i died",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7cd2d860-c6d7-4be2-af50-57c51ee45687",
+        "name": "The Thermals"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

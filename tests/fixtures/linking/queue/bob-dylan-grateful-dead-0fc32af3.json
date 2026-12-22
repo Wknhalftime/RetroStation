@@ -1,0 +1,34 @@
+{
+ "id": "0fc32af3-030a-4253-8ee8-3aecb83a024d",
+ "name": "BOB DYLAN/GRATEFUL DEAD",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "dylan",
+   "grateful",
+   "dead"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "all along the watchtowerlive",
+    "acts": 1,
+    "holder": "mbid:07e748f1-075e-428d-85dc-ce3be434e906",
+    "hits": []
+   }
+  ]
+ }
+}

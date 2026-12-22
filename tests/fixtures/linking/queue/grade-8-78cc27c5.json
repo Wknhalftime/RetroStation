@@ -1,0 +1,78 @@
+{
+ "id": "78cc27c5-5391-4e33-806a-921c12aafd0e",
+ "name": "GRADE 8",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "grade",
+   "8"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4488ebde-70d9-4887-a6fa-0d8fb56d9661",
+      "name": "Grade 8"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "brick by brick",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4488ebde-70d9-4887-a6fa-0d8fb56d9661",
+        "name": "Grade 8"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "another day to celebrate",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4488ebde-70d9-4887-a6fa-0d8fb56d9661",
+        "name": "Grade 8"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "1afc2785-345d-4f87-b082-634d0e3b5db2",
+ "name": "ELEMENO P",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "elemeno",
+   "p"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:91e52be0-3607-46d1-83d1-5bea9b8724a1",
+      "name": "Elemeno P"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fast times in tahoe",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:91e52be0-3607-46d1-83d1-5bea9b8724a1",
+        "name": "Elemeno P"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "verona",
+    "acts": 1,
+    "holder": "mbid:9c9f1380-2516-4fc9-a3e6-f9f61941d090",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:91e52be0-3607-46d1-83d1-5bea9b8724a1",
+        "name": "Elemeno P"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "07e97adf-64ed-4d37-b8c1-9c1537df29ca",
+ "name": "DOUG SAHM",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "doug",
+   "sahm"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b4745bd1-5db8-4523-8986-e09e3c1f3127",
+      "name": "Doug Sahm"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "texas tornado",
+    "acts": 1,
+    "holder": "mbid:56ff58b3-7a73-4c02-a0ae-70bebf3354f2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b4745bd1-5db8-4523-8986-e09e3c1f3127",
+        "name": "Doug Sahm"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cd3859cc-264e-4807-a377-da9f957eca84",
+        "name": "Doug Sahm & Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "is anybody going to san",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b4745bd1-5db8-4523-8986-e09e3c1f3127",
+        "name": "Doug Sahm"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:72c536dc-7137-4477-a521-567eeb840fa8",
+        "name": "Bob Dylan"
+       },
+       {
+        "key": "mbid:b4745bd1-5db8-4523-8986-e09e3c1f3127",
+        "name": "Doug Sahm"
+       },
+       {
+        "key": "mbid:7516003e-fa52-4d17-9c02-378978952211",
+        "name": "Charlie Owens"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cd3859cc-264e-4807-a377-da9f957eca84",
+        "name": "Doug Sahm & Band"
+       },
+       {
+        "key": "mbid:72c536dc-7137-4477-a521-567eeb840fa8",
+        "name": "Bob Dylan"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cd3859cc-264e-4807-a377-da9f957eca84",
+        "name": "Doug Sahm & Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

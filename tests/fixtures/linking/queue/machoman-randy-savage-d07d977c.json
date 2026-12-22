@@ -1,0 +1,39 @@
+{
+ "id": "d07d977c-c04c-45c4-abe8-018b7734a407",
+ "name": "MACHOMAN RANDY SAVAGE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "machoman",
+   "randy",
+   "savage"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "be a man",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "ru ready",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

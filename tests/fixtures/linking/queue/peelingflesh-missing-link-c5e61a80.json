@@ -1,0 +1,72 @@
+{
+ "id": "c5e61a80-77df-46bf-afe0-adb449b83077",
+ "name": "PeelingFlesh/Missing Link",
+ "plays": 47,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peelingflesh",
+   "missing",
+   "link"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e02e390d-a9bb-457a-a22d-4c00f9131575",
+      "name": "PeelingFlesh"
+     },
+     {
+      "key": "mbid:647a70d9-492b-4260-9f0e-bc46e567e74a",
+      "name": "Missing Link"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "murderous intent",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e02e390d-a9bb-457a-a22d-4c00f9131575",
+        "name": "PeelingFlesh"
+       },
+       {
+        "key": "mbid:647a70d9-492b-4260-9f0e-bc46e567e74a",
+        "name": "Missing Link"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

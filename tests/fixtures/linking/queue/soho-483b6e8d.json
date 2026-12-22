@@ -1,0 +1,73 @@
+{
+ "id": "483b6e8d-07d8-496d-8fb2-675d39f35b2e",
+ "name": "SOHO",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "soho"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2729b825-2cf2-4cde-894a-a9928ab708f0",
+      "name": "Soho"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hippychick",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2729b825-2cf2-4cde-894a-a9928ab708f0",
+        "name": "Soho"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:649ee945-18db-423d-960f-a05a6037d8ce",
+        "name": "Adam Sky"
+       },
+       {
+        "key": "mbid:7db062e4-0a8a-4c02-82f6-679f5b7b1304",
+        "name": "Soho 2008"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

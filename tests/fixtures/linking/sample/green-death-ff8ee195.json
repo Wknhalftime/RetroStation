@@ -1,0 +1,80 @@
+{
+ "id": "ff8ee195-0c8e-4fe3-ac2b-2945fb633635",
+ "name": "GREEN DEATH",
+ "plays": 178,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:c90ee993-02e2-4b61-8565-6b7dfdba2340": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "green",
+   "death"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c90ee993-02e2-4b61-8565-6b7dfdba2340",
+      "name": "Green Death"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bullet of silver",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c90ee993-02e2-4b61-8565-6b7dfdba2340",
+        "name": "Green Death"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "manufacturing evil",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c90ee993-02e2-4b61-8565-6b7dfdba2340",
+        "name": "Green Death"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

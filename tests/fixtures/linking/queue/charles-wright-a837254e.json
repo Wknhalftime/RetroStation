@@ -1,0 +1,90 @@
+{
+ "id": "a837254e-a7ff-499b-a82a-e3fb7570bc71",
+ "name": "CHARLES WRIGHT",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "charles",
+   "wright"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:38d92e5b-8945-4080-aac2-6f8f444682d4",
+      "name": "Charles Wright & the Watts 103rd Street Rhythm Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "watts",
+      "103rd",
+      "street",
+      "rhythm",
+      "band"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "express yourself",
+    "acts": 1,
+    "holder": "mbid:79239441-bfd5-4981-a70c-55c3f15c1287",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:38d92e5b-8945-4080-aac2-6f8f444682d4",
+        "name": "Charles Wright & the Watts 103rd Street Rhythm Band"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dd868e1f-6d8d-44bc-822e-1c6159a228dc",
+        "name": "Charles Wright"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dd868e1f-6d8d-44bc-822e-1c6159a228dc",
+        "name": "Charles Wright"
+       },
+       {
+        "key": "mbid:ea321799-9b1d-4e74-a074-a5facf597d82",
+        "name": "Fugees"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

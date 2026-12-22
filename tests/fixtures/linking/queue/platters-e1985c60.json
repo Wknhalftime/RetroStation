@@ -1,0 +1,76 @@
+{
+ "id": "e1985c60-dffd-4b6b-a7cf-9cf64104d520",
+ "name": "PLATTERS",
+ "plays": 131,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "platters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3fb55c03-3ad9-4341-8d0b-7c4c49aefca0",
+      "name": "The Platters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "only you and you alone",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3fb55c03-3ad9-4341-8d0b-7c4c49aefca0",
+        "name": "The Platters"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "twilight time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3fb55c03-3ad9-4341-8d0b-7c4c49aefca0",
+        "name": "The Platters"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "540c592a-d1da-43f7-afe3-a7419052d4e3",
+ "name": "Martyr",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "martyr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "virtual emotions mix",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "warp zone mix",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

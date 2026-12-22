@@ -1,0 +1,69 @@
+{
+ "id": "a68a9aa5-74c5-4a6c-b9e1-fc139c4eb56c",
+ "name": "NIGHT",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "night"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3ac6c9fb-8890-484b-8ddf-28a7d323df70",
+      "name": "Night"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hot summer nights",
+    "acts": 1,
+    "holder": "mbid:72b3b981-92b7-4b5c-8a83-35717358b76e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3ac6c9fb-8890-484b-8ddf-28a7d323df70",
+        "name": "Night"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:571531ea-377a-4ea5-a195-740a76ea6816",
+        "name": "Late Night Loops"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

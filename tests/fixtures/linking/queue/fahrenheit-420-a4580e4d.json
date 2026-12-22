@@ -1,0 +1,74 @@
+{
+ "id": "a4580e4d-c2e3-494c-9fac-4df56b5f4eeb",
+ "name": "FAHRENHEIT 420",
+ "plays": 75,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fahrenheit",
+   "420"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:16d9d827-4808-41a0-a861-2b8e86e5daea",
+      "name": "Fahrenheit 420"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "same damn thing",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "the high end of low",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:16d9d827-4808-41a0-a861-2b8e86e5daea",
+        "name": "Fahrenheit 420"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tie me up",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

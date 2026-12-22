@@ -1,0 +1,86 @@
+{
+ "id": "761c92d8-d725-4a66-a623-55a86994bece",
+ "name": "MICHAEL STANLEY BAND",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "stanley",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4e744ffc-767a-4b18-b485-47d4b123ff4a",
+      "name": "Michael Stanley Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "he cant love you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4e744ffc-767a-4b18-b485-47d4b123ff4a",
+        "name": "Michael Stanley Band"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "midwest midnight live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "my town",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4e744ffc-767a-4b18-b485-47d4b123ff4a",
+        "name": "Michael Stanley Band"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

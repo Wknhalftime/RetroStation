@@ -1,0 +1,25 @@
+{
+ "id": "ea764ec0-756c-46b6-bc30-610fca80e157",
+ "name": "SMILEZ & SOUTHSTAR",
+ "plays": 315,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "smilez",
+   "southstar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

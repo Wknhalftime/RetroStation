@@ -1,0 +1,76 @@
+{
+ "id": "27664f91-de6c-4b56-ae16-4448166520ad",
+ "name": "VRSTY",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vrsty"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0fca6805-24d1-424d-88ab-505e11fd4963",
+      "name": "VRSTY"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "glad you came",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0fca6805-24d1-424d-88ab-505e11fd4963",
+        "name": "VRSTY"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "face down",
+    "acts": 1,
+    "holder": "mbid:a79e35b4-4b82-4e6d-9689-63cb92d558e9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0fca6805-24d1-424d-88ab-505e11fd4963",
+        "name": "VRSTY"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

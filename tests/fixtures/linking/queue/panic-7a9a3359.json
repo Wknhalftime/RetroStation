@@ -1,0 +1,66 @@
+{
+ "id": "7a9a3359-4465-43c9-85e2-402276630562",
+ "name": "Panic",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "panic"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5c0049a-121b-4bf9-a8ba-090d970996a5",
+      "name": "Panic"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blackfeather shake",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "hellfire club",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5c0049a-121b-4bf9-a8ba-090d970996a5",
+        "name": "Panic"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

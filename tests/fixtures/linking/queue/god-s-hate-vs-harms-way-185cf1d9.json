@@ -1,0 +1,35 @@
+{
+ "id": "185cf1d9-8cb5-4898-a397-d0cedcd0290a",
+ "name": "God's Hate vs Harms Way",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gods",
+   "hate",
+   "vs",
+   "harms",
+   "way"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "warriors will reign",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "dd7eb477-1c03-4091-8b27-9924a0d5ae27",
+ "name": "MARK ERELLI",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mark",
+   "erelli"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:83a26bec-49fc-4c61-983c-0beef780b78d",
+      "name": "Mark Erelli"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "seeds of peace",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83a26bec-49fc-4c61-983c-0beef780b78d",
+        "name": "Mark Erelli"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "snowed in",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83a26bec-49fc-4c61-983c-0beef780b78d",
+        "name": "Mark Erelli"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "6c10ae43-8681-40d5-8825-14f2ea132381",
+ "name": "THROWDOWN",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "throwdown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:af7c56d2-8584-424a-97f9-f365f50e8868",
+      "name": "Throwdown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "holy roller",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af7c56d2-8584-424a-97f9-f365f50e8868",
+        "name": "Throwdown"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "this continuum",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af7c56d2-8584-424a-97f9-f365f50e8868",
+        "name": "Throwdown"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "4067d73a-f59c-47d5-8c30-d2851b616de4",
+ "name": "THE TING TINGS",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ting",
+   "tings"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e618770f-e994-41c3-856f-1eedf56b6d74",
+      "name": "The Ting Tings"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thats not my name",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e618770f-e994-41c3-856f-1eedf56b6d74",
+        "name": "The Ting Tings"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "fruit machine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e618770f-e994-41c3-856f-1eedf56b6d74",
+        "name": "The Ting Tings"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

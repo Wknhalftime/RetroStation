@@ -1,0 +1,62 @@
+{
+ "id": "69ce6195-aff5-4990-9a85-453b266bb7da",
+ "name": "STONE ROSES",
+ "plays": 111,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stone",
+   "roses"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5fa29f1-6c22-4321-a488-b5f363b06b06",
+      "name": "The Stone Roses"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "i wanna be adored",
+      "acts": 1
+     },
+     {
+      "title": "love spreads",
+      "acts": 1
+     },
+     {
+      "title": "elephant stone",
+      "acts": 1
+     },
+     {
+      "title": "ten storey love song",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

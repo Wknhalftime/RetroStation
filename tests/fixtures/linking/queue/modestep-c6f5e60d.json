@@ -1,0 +1,73 @@
+{
+ "id": "c6f5e60d-0f9e-4dbc-b22b-8d290de62f7e",
+ "name": "MODESTEP",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "modestep"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:04ef7efd-f54e-49b2-a367-bc4ed6c172f0",
+      "name": "Modestep"
+     },
+     {
+      "key": "mbid:ee57144c-bdcb-4740-92ca-235a678fd5e7",
+      "name": "Teddy Killerz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "teddy",
+      "killerz"
+     ],
+     "bystanders": [
+      "mbid:ee57144c-bdcb-4740-92ca-235a678fd5e7"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "make you mine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:04ef7efd-f54e-49b2-a367-bc4ed6c172f0",
+        "name": "Modestep"
+       },
+       {
+        "key": "mbid:ee57144c-bdcb-4740-92ca-235a678fd5e7",
+        "name": "Teddy Killerz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

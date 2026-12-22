@@ -1,0 +1,78 @@
+{
+ "id": "cb0b85ce-6126-4f80-9d0a-b44a21d4b286",
+ "name": "RADIO BIRDMAN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "radio",
+   "birdman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c2e2144d-d6c5-47d0-a4b4-aa859de5e0b4",
+      "name": "Radio Birdman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "die like april",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c2e2144d-d6c5-47d0-a4b4-aa859de5e0b4",
+        "name": "Radio Birdman"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "murder city nights",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c2e2144d-d6c5-47d0-a4b4-aa859de5e0b4",
+        "name": "Radio Birdman"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

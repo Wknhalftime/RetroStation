@@ -1,0 +1,80 @@
+{
+ "id": "2a6baa1e-6e03-4efb-8e07-28f3c105df25",
+ "name": "EDDIE RABBITT",
+ "plays": 273,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:486d04cf-355f-4afb-a694-a895918c45ac": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eddie",
+   "rabbitt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:486d04cf-355f-4afb-a694-a895918c45ac",
+      "name": "Eddie Rabbitt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i love a rainy night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:486d04cf-355f-4afb-a694-a895918c45ac",
+        "name": "Eddie Rabbitt"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "drivin my life away",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:486d04cf-355f-4afb-a694-a895918c45ac",
+        "name": "Eddie Rabbitt"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

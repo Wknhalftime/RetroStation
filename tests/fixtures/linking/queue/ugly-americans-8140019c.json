@@ -1,0 +1,62 @@
+{
+ "id": "8140019c-8fd5-4b56-a5f4-7c49ee74cf10",
+ "name": "UGLY AMERICANS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ugly",
+   "americans"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:756fe4fa-e41a-4d92-91f0-6f542a289631",
+      "name": "Ugly Americans"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you turn me on",
+    "acts": 1,
+    "holder": "mbid:875074d3-6458-47b4-b515-f7ecda93bd8d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:756fe4fa-e41a-4d92-91f0-6f542a289631",
+        "name": "Ugly Americans"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

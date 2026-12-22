@@ -1,0 +1,68 @@
+{
+ "id": "7b39755c-cba8-46b0-9962-a30818f83e4f",
+ "name": "CHUBBY CARRIER/BAYOU SWAMP...",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chubby",
+   "carrier",
+   "bayou",
+   "swamp"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5127a9ea-e42d-4039-a057-a4b3e8e1853a",
+      "name": "Chubby Carrier and The Bayou Swamp Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "band"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cisco kid",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5127a9ea-e42d-4039-a057-a4b3e8e1853a",
+        "name": "Chubby Carrier and The Bayou Swamp Band"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

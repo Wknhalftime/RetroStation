@@ -1,0 +1,75 @@
+{
+ "id": "83e21783-b188-47fb-9ba8-bf5db7ac4bda",
+ "name": "GARY PORTNOY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gary",
+   "portnoy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4d54e76f-cc4a-42d2-a38d-a070bacf4726",
+      "name": "Gary Portnoy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "where everybody knows your",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4d54e76f-cc4a-42d2-a38d-a070bacf4726",
+        "name": "Gary Portnoy"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4c2ba233-d1a4-4a98-8002-d3e305e5d644",
+        "name": "Judy Hart-Angelo"
+       },
+       {
+        "key": "mbid:4d54e76f-cc4a-42d2-a38d-a070bacf4726",
+        "name": "Gary Portnoy"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

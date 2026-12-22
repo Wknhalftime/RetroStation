@@ -1,0 +1,105 @@
+{
+ "id": "4d3fc27e-40a0-4678-a71b-970f22056320",
+ "name": "QB FINEST",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "qb",
+   "finest"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6a605056-5818-4792-b9ac-c9d383c174b0",
+      "name": "QB Finest"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "oochie wally",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6a605056-5818-4792-b9ac-c9d383c174b0",
+        "name": "QB Finest"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6a605056-5818-4792-b9ac-c9d383c174b0",
+        "name": "QB Finest"
+       },
+       {
+        "key": "mbid:cfbc0924-0035-4d6c-8197-f024653af823",
+        "name": "Nas"
+       },
+       {
+        "key": "mbid:cf7afdb9-ee6c-4478-af32-828ce76e1286",
+        "name": "Bravehearts"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6a605056-5818-4792-b9ac-c9d383c174b0",
+        "name": "QB Finest"
+       },
+       {
+        "key": "mbid:cf7afdb9-ee6c-4478-af32-828ce76e1286",
+        "name": "Bravehearts"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6a605056-5818-4792-b9ac-c9d383c174b0",
+        "name": "QB Finest"
+       },
+       {
+        "key": "mbid:cfbc0924-0035-4d6c-8197-f024653af823",
+        "name": "Nas"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

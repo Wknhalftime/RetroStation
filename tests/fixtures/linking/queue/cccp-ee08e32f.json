@@ -1,0 +1,73 @@
+{
+ "id": "ee08e32f-f4c7-4e44-8201-c888e93b6c24",
+ "name": "CCCP",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cccp"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:acd3d634-eece-4171-a3e9-69bc4fe2217b",
+      "name": "CCCP"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "american soviets",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:acd3d634-eece-4171-a3e9-69bc4fe2217b",
+        "name": "CCCP"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5a743c1b-afb2-4954-be77-f9b7a79730d7",
+        "name": "Except Europa"
+       },
+       {
+        "key": "mbid:acd3d634-eece-4171-a3e9-69bc4fe2217b",
+        "name": "CCCP"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "id": "a53ac8df-8e48-405f-a5aa-a36e03d34cf6",
+ "name": "QUICKIE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "quickie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:21348ded-73a8-48b3-9dc6-342ab7777c97",
+      "name": "Quickie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "medicated just to get by",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21348ded-73a8-48b3-9dc6-342ab7777c97",
+        "name": "Quickie"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "ymca",
+    "acts": 1,
+    "holder": "mbid:f19d3d49-be22-4ca6-9903-64d86984fbf2",
+    "hits": []
+   }
+  ]
+ }
+}

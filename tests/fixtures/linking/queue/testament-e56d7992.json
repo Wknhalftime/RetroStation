@@ -1,0 +1,156 @@
+{
+ "id": "e56d7992-03b7-4c0e-b34a-41dc53c73d19",
+ "name": "TESTAMENT",
+ "plays": 350,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "testament"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:05106775-5d45-4131-aecc-1177f813ba11",
+      "name": "Testament"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "more than meets the eye",
+      "acts": 1
+     },
+     {
+      "title": "infanticide ai",
+      "acts": 1
+     },
+     {
+      "title": "into the pit",
+      "acts": 1
+     },
+     {
+      "title": "native blood",
+      "acts": 1
+     },
+     {
+      "title": "shadow people",
+      "acts": 1
+     },
+     {
+      "title": "electric crown",
+      "acts": 1
+     },
+     {
+      "title": "dog faced gods",
+      "acts": 1
+     },
+     {
+      "title": "souls of black",
+      "acts": 1
+     },
+     {
+      "title": "brotherhood of the snake",
+      "acts": 1
+     },
+     {
+      "title": "dnr do not resuscitate",
+      "acts": 1
+     },
+     {
+      "title": "the legacy",
+      "acts": 2
+     },
+     {
+      "title": "henchmen ride",
+      "acts": 1
+     },
+     {
+      "title": "fall of sipledome",
+      "acts": 1
+     },
+     {
+      "title": "so many lies",
+      "acts": 1
+     },
+     {
+      "title": "deadline",
+      "acts": 2
+     },
+     {
+      "title": "return to serenity",
+      "acts": 2
+     },
+     {
+      "title": "the new order",
+      "acts": 1
+     },
+     {
+      "title": "high noon",
+      "acts": 1
+     },
+     {
+      "title": "legions of the dead",
+      "acts": 1
+     },
+     {
+      "title": "let go of my world",
+      "acts": 1
+     },
+     {
+      "title": "careful what you wish for",
+      "acts": 2
+     },
+     {
+      "title": "disciples of the watch",
+      "acts": 1
+     },
+     {
+      "title": "eerie inhabitants",
+      "acts": 1
+     },
+     {
+      "title": "face in the sky",
+      "acts": 1
+     },
+     {
+      "title": "falling fast",
+      "acts": 1
+     },
+     {
+      "title": "powerslave",
+      "acts": 2
+     },
+     {
+      "title": "shades of war",
+      "acts": 1
+     },
+     {
+      "title": "true american hate",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

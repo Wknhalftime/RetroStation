@@ -1,0 +1,76 @@
+{
+ "id": "7b38aed5-69b2-4ae6-a6f8-2b2dfc5c0dc7",
+ "name": "BLACKALICIOUS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blackalicious"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:92ee5562-3c1b-4e02-ac22-aae6261edac5",
+      "name": "Blackalicious"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "alphabet aerobics",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:92ee5562-3c1b-4e02-ac22-aae6261edac5",
+        "name": "Blackalicious"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "make you feel that way",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:92ee5562-3c1b-4e02-ac22-aae6261edac5",
+        "name": "Blackalicious"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "b61bc0ff-cb35-4571-874d-2f5d6f2801dd",
+ "name": "SAM THE SHAM AND THE PHARAOHS",
+ "plays": 980,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sam",
+   "sham",
+   "pharaohs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e9d7f684-d144-46c4-b411-19effff4defb",
+      "name": "Sam the Sham & the Pharaohs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lil red riding hood",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9d7f684-d144-46c4-b411-19effff4defb",
+        "name": "Sam the Sham & the Pharaohs"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "wooly bully",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9d7f684-d144-46c4-b411-19effff4defb",
+        "name": "Sam the Sham & the Pharaohs"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ad24d225-3635-4556-b2c3-665faf8933b2",
+        "name": "Sam the Sham"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:449e0b21-16c6-4071-8fba-8ebd0a8bd839",
+        "name": "Sam"
+       },
+       {
+        "key": "mbid:e9e21648-a14b-40dd-b53e-640798e24bec",
+        "name": "The Sham"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

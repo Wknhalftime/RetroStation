@@ -1,0 +1,127 @@
+{
+ "id": "fe8bb7a3-b5dd-420e-badd-2aa1c701add8",
+ "name": "TEDDYBEARS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "teddybears"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:677c6265-b0f7-4d5b-982e-ffe8b01e131f",
+      "name": "Teddybears"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cobrastyle f mad cobra",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:677c6265-b0f7-4d5b-982e-ffe8b01e131f",
+        "name": "Teddybears"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:677c6265-b0f7-4d5b-982e-ffe8b01e131f",
+        "name": "Teddybears"
+       },
+       {
+        "key": "mbid:89304e0a-2b2b-4421-9dea-01ad3e76168b",
+        "name": "Mad Cobra"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4dd548c9-1189-407f-9689-fbd033504cd5",
+        "name": "The Teddybears"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "magic kraut",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:677c6265-b0f7-4d5b-982e-ffe8b01e131f",
+        "name": "Teddybears"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "punkrocker f iggy pop",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:677c6265-b0f7-4d5b-982e-ffe8b01e131f",
+        "name": "Teddybears"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:677c6265-b0f7-4d5b-982e-ffe8b01e131f",
+        "name": "Teddybears"
+       },
+       {
+        "key": "mbid:f37b3f31-b1f8-4b88-8cb5-b34f709b17d7",
+        "name": "Iggy Pop"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

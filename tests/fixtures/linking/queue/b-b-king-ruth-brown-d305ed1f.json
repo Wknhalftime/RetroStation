@@ -1,0 +1,74 @@
+{
+ "id": "d305ed1f-bfa6-40d6-b65c-0ae4eb57dfe7",
+ "name": "B.B. KING/RUTH BROWN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bb",
+   "king",
+   "ruth",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+      "name": "B.B. King"
+     },
+     {
+      "key": "mbid:948137e5-783e-4386-bd7c-a56c2666d1e2",
+      "name": "Ruth Brown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "youre the boss",
+    "acts": 1,
+    "holder": "mbid:3c98e32e-5bf5-4484-bdab-bd8d1736112a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+        "name": "B.B. King"
+       },
+       {
+        "key": "mbid:948137e5-783e-4386-bd7c-a56c2666d1e2",
+        "name": "Ruth Brown"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

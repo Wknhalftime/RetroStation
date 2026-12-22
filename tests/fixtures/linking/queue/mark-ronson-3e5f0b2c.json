@@ -1,0 +1,428 @@
+{
+ "id": "3e5f0b2c-024d-4f9c-aca6-ad240dbfd2d7",
+ "name": "MARK RONSON",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mark",
+   "ronson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+      "name": "Mark Ronson"
+     },
+     {
+      "key": "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d",
+      "name": "Lily Allen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "lily",
+      "allen"
+     ],
+     "bystanders": [
+      "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+      "name": "Mark Ronson"
+     },
+     {
+      "key": "mbid:b92722e5-cfd1-4d63-9486-d9a5cd3dce13",
+      "name": "The Daptone Horns"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "daptone",
+      "horns"
+     ],
+     "bystanders": [
+      "mbid:b92722e5-cfd1-4d63-9486-d9a5cd3dce13"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+      "name": "Mark Ronson"
+     },
+     {
+      "key": "mbid:8d15eb91-9679-476c-bda5-2cb879b4ff9f",
+      "name": "Alex Greenwald"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "alex",
+      "greenwald"
+     ],
+     "bystanders": [
+      "mbid:8d15eb91-9679-476c-bda5-2cb879b4ff9f"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+      "name": "Mark Ronson"
+     },
+     {
+      "key": "mbid:dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3",
+      "name": "Amy Winehouse"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "amy",
+      "winehouse"
+     ],
+     "bystanders": [
+      "mbid:dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "oh my god f lily allen",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d",
+        "name": "Lily Allen"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d",
+        "name": "Lily Allen"
+       },
+       {
+        "key": "mbid:10a9ff92-9637-4498-afea-7044b2ab0dc0",
+        "name": "Busta Rhymes"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:b92722e5-cfd1-4d63-9486-d9a5cd3dce13",
+        "name": "The Daptone Horns"
+       },
+       {
+        "key": "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d",
+        "name": "Lily Allen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "god put a smile upon your face",
+    "acts": 1,
+    "holder": "mbid:cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:b92722e5-cfd1-4d63-9486-d9a5cd3dce13",
+        "name": "The Daptone Horns"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:b92722e5-cfd1-4d63-9486-d9a5cd3dce13",
+        "name": "The Daptone Horns"
+       },
+       {
+        "key": "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d",
+        "name": "Lily Allen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "just f alex greenwald",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:8d15eb91-9679-476c-bda5-2cb879b4ff9f",
+        "name": "Alex Greenwald"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:766a2b45-441f-4096-af05-dbbca9518c9d",
+        "name": "Phantom Planet"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:766a2b45-441f-4096-af05-dbbca9518c9d",
+        "name": "Phantom Planet"
+       },
+       {
+        "key": "mbid:8ae916d8-c470-4103-a0e0-2d5aca4f719a",
+        "name": "Blaq Poet"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "stop me f d merriweather",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:535401f6-2fd0-4f3b-a58a-5dba94f915f6",
+        "name": "Daniel Merriweather"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0fc6441d-ee08-4088-8a70-1d6ed2ad5a35",
+        "name": "Lumidee"
+       },
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "valerie f amy winehouse",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3",
+        "name": "Amy Winehouse"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3",
+        "name": "Amy Winehouse"
+       },
+       {
+        "key": "mbid:a2e90a8a-61ea-4a53-b96c-5ce25b8f56bc",
+        "name": "Rukus"
+       },
+       {
+        "key": "mbid:3d1247ec-cfff-415d-9da2-ad044298a85e",
+        "name": "Precha"
+       },
+       {
+        "key": "mbid:a2b2bbb2-a86d-47ff-bd33-eff31ef3959e",
+        "name": "Alex Blood"
+       },
+       {
+        "key": "mbid:adc745fa-44eb-4c26-a450-74b44e97655d",
+        "name": "Malik Alston"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c17f32b5-66fc-4d73-99c9-2085201ff9a6",
+        "name": "Violet Grohl"
+       },
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       },
+       {
+        "key": "mbid:e568d131-5d1a-4302-98a8-8a803b8e66dd",
+        "name": "Chris Chaney"
+       },
+       {
+        "key": "mbid:54c49b97-22bd-4e0e-998f-60ba4b9d7abf",
+        "name": "Jason Falkner"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "name": "Mark Ronson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

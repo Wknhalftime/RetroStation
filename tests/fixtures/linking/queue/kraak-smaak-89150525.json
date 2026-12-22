@@ -1,0 +1,75 @@
+{
+ "id": "89150525-7d56-46ef-93b3-0dce8477675c",
+ "name": "KRAAK & SMAAK",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kraak",
+   "smaak"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:472fcf2f-eaa2-44a2-8e8f-2ecd23cd0fc7",
+      "name": "Kraak & Smaak"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "squeeze me f ben westbeech",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:472fcf2f-eaa2-44a2-8e8f-2ecd23cd0fc7",
+        "name": "Kraak & Smaak"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:472fcf2f-eaa2-44a2-8e8f-2ecd23cd0fc7",
+        "name": "Kraak & Smaak"
+       },
+       {
+        "key": "mbid:cf103c39-b85b-4fbd-805b-ab3076ef0e11",
+        "name": "Ben Westbeech"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

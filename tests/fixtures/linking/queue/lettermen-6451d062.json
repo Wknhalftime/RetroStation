@@ -1,0 +1,76 @@
+{
+ "id": "6451d062-7df2-46b9-ae6e-c6979e06ec71",
+ "name": "LETTERMEN",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lettermen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c09d06fc-9867-4516-b382-d37c83f52ab3",
+      "name": "The Lettermen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "goin out of my head cant",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c09d06fc-9867-4516-b382-d37c83f52ab3",
+        "name": "The Lettermen"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "hurt so bad",
+    "acts": 1,
+    "holder": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c09d06fc-9867-4516-b382-d37c83f52ab3",
+        "name": "The Lettermen"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

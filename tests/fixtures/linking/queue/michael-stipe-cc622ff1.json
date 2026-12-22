@@ -1,0 +1,145 @@
+{
+ "id": "cc622ff1-c1d7-44b8-858d-e4f34069f6b8",
+ "name": "MICHAEL STIPE",
+ "plays": 82,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "stipe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:905a8f9b-03dc-4f47-b9bb-ecce7ea13ab1",
+      "name": "Michael Stipe"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:905a8f9b-03dc-4f47-b9bb-ecce7ea13ab1",
+      "name": "Michael Stipe"
+     },
+     {
+      "key": "mbid:98d1ec5a-dd97-4c0b-9c83-7928aac89bca",
+      "name": "Chris Martin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "chris",
+      "martin"
+     ],
+     "bystanders": [
+      "mbid:98d1ec5a-dd97-4c0b-9c83-7928aac89bca"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in the sun f various artists",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:905a8f9b-03dc-4f47-b9bb-ecce7ea13ab1",
+        "name": "Michael Stipe"
+       },
+       {
+        "key": "mbid:98d1ec5a-dd97-4c0b-9c83-7928aac89bca",
+        "name": "Chris Martin"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:905a8f9b-03dc-4f47-b9bb-ecce7ea13ab1",
+        "name": "Michael Stipe"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+        "name": "Coldplay"
+       },
+       {
+        "key": "mbid:905a8f9b-03dc-4f47-b9bb-ecce7ea13ab1",
+        "name": "Michael Stipe"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:905a8f9b-03dc-4f47-b9bb-ecce7ea13ab1",
+        "name": "Michael Stipe"
+       },
+       {
+        "key": "mbid:f24c343a-5c24-4633-8ae4-9a3e8cc1eee7",
+        "name": "Joseph Arthur"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "lhotel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:905a8f9b-03dc-4f47-b9bb-ecce7ea13ab1",
+        "name": "Michael Stipe"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

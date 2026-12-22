@@ -1,0 +1,78 @@
+{
+ "id": "a2c01ce9-9b29-4263-a273-e8a04fca3c0d",
+ "name": "FRANK ZAPPA",
+ "plays": 50,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frank",
+   "zappa"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e20747e7-55a4-452e-8766-7b985585082d",
+      "name": "Frank Zappa"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "montana",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e20747e7-55a4-452e-8766-7b985585082d",
+        "name": "Frank Zappa"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "peaches en regalia",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e20747e7-55a4-452e-8766-7b985585082d",
+        "name": "Frank Zappa"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

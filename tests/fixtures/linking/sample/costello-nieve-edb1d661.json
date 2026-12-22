@@ -1,0 +1,76 @@
+{
+ "id": "edb1d661-1bcd-4e7a-900a-51f718c00c92",
+ "name": "COSTELLO/NIEVE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba": "right",
+  "mbid:c304ac23-276d-4137-8b2c-ae38f624acaa": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "costello",
+   "nieve"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba",
+      "name": "Elvis Costello"
+     },
+     {
+      "key": "mbid:c304ac23-276d-4137-8b2c-ae38f624acaa",
+      "name": "Steve Nieve"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "elvis",
+      "steve"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "alison",
+    "acts": 1,
+    "holder": "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba",
+        "name": "Elvis Costello"
+       },
+       {
+        "key": "mbid:c304ac23-276d-4137-8b2c-ae38f624acaa",
+        "name": "Steve Nieve"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

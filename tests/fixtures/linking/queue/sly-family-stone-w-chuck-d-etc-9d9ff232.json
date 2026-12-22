@@ -1,0 +1,126 @@
+{
+ "id": "9d9ff232-9f54-4e39-99f6-2da3bdfed5fa",
+ "name": "SLY/FAMILY STONE W/CHUCK D ETC",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sly",
+   "family",
+   "stone",
+   "w",
+   "chuck",
+   "d",
+   "etc"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b7ec4c54-1f93-4bf2-957f-7b9921ab84ea",
+      "name": "Sly & the Family Stone"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "sing a simple song",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:b7ec4c54-1f93-4bf2-957f-7b9921ab84ea",
+      "name": "Sly & the Family Stone"
+     },
+     {
+      "key": "mbid:88633ac3-c8e2-420f-8415-77ac56b3105f",
+      "name": "Chuck D"
+     },
+     {
+      "key": "mbid:b66771cc-45fa-4a32-b14f-5337d7223d7a",
+      "name": "D’Angelo"
+     },
+     {
+      "key": "mbid:a2361c7d-ddb6-41c1-a9a0-be09fbbb8d21",
+      "name": "Isaac Hayes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      4,
+      5
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "dangelo",
+      "isaac",
+      "hayes"
+     ],
+     "bystanders": [
+      "mbid:a2361c7d-ddb6-41c1-a9a0-be09fbbb8d21",
+      "mbid:b66771cc-45fa-4a32-b14f-5337d7223d7a"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sing a simple song",
+    "acts": 1,
+    "holder": "mbid:b7ec4c54-1f93-4bf2-957f-7b9921ab84ea",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7ec4c54-1f93-4bf2-957f-7b9921ab84ea",
+        "name": "Sly & the Family Stone"
+       },
+       {
+        "key": "mbid:88633ac3-c8e2-420f-8415-77ac56b3105f",
+        "name": "Chuck D"
+       },
+       {
+        "key": "mbid:b66771cc-45fa-4a32-b14f-5337d7223d7a",
+        "name": "D’Angelo"
+       },
+       {
+        "key": "mbid:a2361c7d-ddb6-41c1-a9a0-be09fbbb8d21",
+        "name": "Isaac Hayes"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "b1e73fba-1961-49e1-a9a8-f85fedc87e9e",
+ "name": "COMAS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "comas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:de68274c-d21a-40d9-b17c-4b833b20126f",
+      "name": "The Comas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hannah t",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:de68274c-d21a-40d9-b17c-4b833b20126f",
+        "name": "The Comas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tonight on the wb",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:de68274c-d21a-40d9-b17c-4b833b20126f",
+        "name": "The Comas"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

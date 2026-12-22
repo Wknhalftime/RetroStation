@@ -1,0 +1,35 @@
+{
+ "id": "1d2e3316-3176-4bda-a28c-17952619a0be",
+ "name": "Vanguard vs Type O Negative",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vanguard",
+   "vs",
+   "type",
+   "o",
+   "negative"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "black no 1",
+    "acts": 1,
+    "holder": "mbid:a63df8c3-28e4-41db-bac2-c6c6e8ff8f28",
+    "hits": []
+   }
+  ]
+ }
+}

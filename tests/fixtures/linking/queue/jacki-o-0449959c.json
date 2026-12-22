@@ -1,0 +1,54 @@
+{
+ "id": "0449959c-6479-4f57-b672-7680066787f9",
+ "name": "JACKI-O",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jacki-o"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "nookie real good",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c129d4ba-0fc9-4bdb-a36f-ed2e7e3e8f8e",
+        "name": "Jacki‐O"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c129d4ba-0fc9-4bdb-a36f-ed2e7e3e8f8e",
+        "name": "Jacki‐O"
+       },
+       {
+        "key": "mbid:f5a1f12f-1fd2-41ee-8a46-a722f90fe843",
+        "name": "Rodney"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

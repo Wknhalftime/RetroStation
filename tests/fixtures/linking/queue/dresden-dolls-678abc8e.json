@@ -1,0 +1,78 @@
+{
+ "id": "678abc8e-6743-4758-8795-4d11bf1be53f",
+ "name": "DRESDEN DOLLS",
+ "plays": 34,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dresden",
+   "dolls"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:107c7983-0728-46ea-8550-77e698adf690",
+      "name": "The Dresden Dolls"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "backstabber",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:107c7983-0728-46ea-8550-77e698adf690",
+        "name": "The Dresden Dolls"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "coin operated boy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:107c7983-0728-46ea-8550-77e698adf690",
+        "name": "The Dresden Dolls"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

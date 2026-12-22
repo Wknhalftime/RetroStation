@@ -1,0 +1,90 @@
+{
+ "id": "9daa27d7-803a-4017-8ea3-b31889546de4",
+ "name": "SCOTT STAPP",
+ "plays": 1789,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "scott",
+   "stapp"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:82ee7141-6b93-42fa-9fbc-faf2fc964870",
+      "name": "Scott Stapp"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "black butterfly",
+      "acts": 1
+     },
+     {
+      "title": "higher power",
+      "acts": 1
+     },
+     {
+      "title": "deadmans trigger",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:82ee7141-6b93-42fa-9fbc-faf2fc964870",
+      "name": "Scott Stapp"
+     },
+     {
+      "key": "mbid:a458b83a-bffa-4a69-96f1-b00d4deff05b",
+      "name": "Dorothy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "dorothy"
+     ],
+     "bystanders": [
+      "mbid:a458b83a-bffa-4a69-96f1-b00d4deff05b"
+     ]
+    },
+    "library_titles": [
+     {
+      "title": "if these walls could talk",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

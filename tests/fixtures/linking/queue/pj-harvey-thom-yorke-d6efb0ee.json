@@ -1,0 +1,74 @@
+{
+ "id": "d6efb0ee-8528-4063-9b23-8ae0e2bcfae2",
+ "name": "PJ HARVEY/THOM YORKE",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pj",
+   "harvey",
+   "thom",
+   "yorke"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e795e03d-b5d5-4a5f-834d-162cfb308a2c",
+      "name": "PJ Harvey"
+     },
+     {
+      "key": "mbid:8ed2e0b3-aa4c-4e13-bec3-dc7393ed4d6b",
+      "name": "Thom Yorke"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "this mess were in",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e795e03d-b5d5-4a5f-834d-162cfb308a2c",
+        "name": "PJ Harvey"
+       },
+       {
+        "key": "mbid:8ed2e0b3-aa4c-4e13-bec3-dc7393ed4d6b",
+        "name": "Thom Yorke"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

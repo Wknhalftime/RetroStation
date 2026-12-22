@@ -1,0 +1,62 @@
+{
+ "id": "90c6aabf-4a01-48f1-8910-35c90844728a",
+ "name": "ANGEL CITY",
+ "plays": 23,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "angel",
+   "city"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:de69b501-2f60-4893-aca0-f1a6766b7fc6",
+      "name": "Angel City"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love me right",
+    "acts": 1,
+    "holder": "mbid:77db7b1e-f3e2-47cf-a95a-b1ef364b9f1a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:de69b501-2f60-4893-aca0-f1a6766b7fc6",
+        "name": "Angel City"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

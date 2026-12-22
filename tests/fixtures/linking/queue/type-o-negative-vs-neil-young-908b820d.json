@@ -1,0 +1,29 @@
+{
+ "id": "908b820d-0263-421e-b369-86d2327ea06a",
+ "name": "Type O Negative vs Neil Young",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "type",
+   "o",
+   "negative",
+   "vs",
+   "neil",
+   "young"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

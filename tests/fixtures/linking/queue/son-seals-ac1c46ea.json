@@ -1,0 +1,78 @@
+{
+ "id": "ac1c46ea-eca9-473d-b367-42bdf0f6724e",
+ "name": "SON SEALS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "son",
+   "seals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d2728d68-26f6-42b6-a490-ddae85b65d6d",
+      "name": "Son Seals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont fool with my baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d2728d68-26f6-42b6-a490-ddae85b65d6d",
+        "name": "Son Seals"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "telephone angel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d2728d68-26f6-42b6-a490-ddae85b65d6d",
+        "name": "Son Seals"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

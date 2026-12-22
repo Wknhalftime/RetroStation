@@ -1,0 +1,76 @@
+{
+ "id": "cba4799a-2626-45c5-a9d9-8dadef3681ce",
+ "name": "MAYHEM",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mayhem"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5f9e699-7b0d-4030-86dd-7acc8250d147",
+      "name": "Mayhem"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "life is a corpse you drag",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5f9e699-7b0d-4030-86dd-7acc8250d147",
+        "name": "Mayhem"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "despair",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5f9e699-7b0d-4030-86dd-7acc8250d147",
+        "name": "Mayhem"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "f5e90287-2423-41a1-b92b-5b364d0361f6",
+ "name": "CRYAN' SHAMES",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:07394528-0aec-42fa-8e78-05c98d5db5a3": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cryan",
+   "shames"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:07394528-0aec-42fa-8e78-05c98d5db5a3",
+      "name": "The Cryan’ Shames"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sugar and spice",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07394528-0aec-42fa-8e78-05c98d5db5a3",
+        "name": "The Cryan’ Shames"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "i wanna meet you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07394528-0aec-42fa-8e78-05c98d5db5a3",
+        "name": "The Cryan’ Shames"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

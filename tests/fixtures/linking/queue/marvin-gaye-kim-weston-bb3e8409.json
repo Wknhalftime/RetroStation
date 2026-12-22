@@ -1,0 +1,27 @@
+{
+ "id": "bb3e8409-b192-4fc7-aef1-92d684b6f333",
+ "name": "MARVIN GAYE & KIM WESTON",
+ "plays": 236,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marvin",
+   "gaye",
+   "kim",
+   "weston"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

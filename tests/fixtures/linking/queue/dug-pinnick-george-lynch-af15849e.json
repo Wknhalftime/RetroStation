@@ -1,0 +1,27 @@
+{
+ "id": "af15849e-3286-4e12-8676-fe67cb30cab4",
+ "name": "DUG PINNICK/GEORGE LYNCH",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dug",
+   "pinnick",
+   "george",
+   "lynch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

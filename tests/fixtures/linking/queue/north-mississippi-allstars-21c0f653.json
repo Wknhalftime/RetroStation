@@ -1,0 +1,68 @@
+{
+ "id": "21c0f653-15e5-40a8-b2ab-672d1844017b",
+ "name": "NORTH MISSISSIPPI ALLSTARS",
+ "plays": 267,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "north",
+   "mississippi",
+   "allstars"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:62fa3eb2-1b73-4029-ba35-16ab66d29d02",
+      "name": "North Mississippi Allstars"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "lord have mercy",
+      "acts": 1
+     },
+     {
+      "title": "freedom highway",
+      "acts": 1
+     },
+     {
+      "title": "snakes in my bushes",
+      "acts": 1
+     },
+     {
+      "title": "sugartown",
+      "acts": 1
+     },
+     {
+      "title": "51 phantom",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

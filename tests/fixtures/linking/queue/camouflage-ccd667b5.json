@@ -1,0 +1,85 @@
+{
+ "id": "ccd667b5-93d5-458c-9f04-cbc1d690e811",
+ "name": "CAMOUFLAGE",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "camouflage"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bc6b7d82-1d7b-4f48-b742-d32936f5d5c9",
+      "name": "Camouflage"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the great commandment",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc6b7d82-1d7b-4f48-b742-d32936f5d5c9",
+        "name": "Camouflage"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0392e8fe-f3c5-42e8-9664-1729a5ba52f6",
+        "name": "Camouflage"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "heaven i want you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc6b7d82-1d7b-4f48-b742-d32936f5d5c9",
+        "name": "Camouflage"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

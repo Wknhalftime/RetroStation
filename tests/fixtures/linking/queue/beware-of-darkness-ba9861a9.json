@@ -1,0 +1,80 @@
+{
+ "id": "ba9861a9-4cf7-47f9-83f1-e14922618bba",
+ "name": "BEWARE OF DARKNESS",
+ "plays": 56,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "beware",
+   "of",
+   "darkness"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0cb4c79e-09bb-44f9-87ad-50008e95cffc",
+      "name": "Beware of Darkness"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "howl",
+    "acts": 1,
+    "holder": "mbid:32b90c92-9978-4a07-90eb-caa4b22f4907",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0cb4c79e-09bb-44f9-87ad-50008e95cffc",
+        "name": "Beware of Darkness"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "bloodlines",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0cb4c79e-09bb-44f9-87ad-50008e95cffc",
+        "name": "Beware of Darkness"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

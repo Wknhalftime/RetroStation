@@ -1,0 +1,80 @@
+{
+ "id": "1910fe33-3457-46e8-8016-fa5d6ecedc3b",
+ "name": "TED LEO/PHARMACISTS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ted",
+   "leo",
+   "pharmacists"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:31095622-5a1e-4f22-8ad1-b08eb6255f37",
+      "name": "Ted Leo and the Pharmacists"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "me and mia",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:31095622-5a1e-4f22-8ad1-b08eb6255f37",
+        "name": "Ted Leo and the Pharmacists"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   },
+   {
+    "title": "little dawn",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:31095622-5a1e-4f22-8ad1-b08eb6255f37",
+        "name": "Ted Leo and the Pharmacists"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

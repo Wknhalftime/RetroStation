@@ -1,0 +1,117 @@
+{
+ "id": "347522c9-ce67-442e-901c-69cc96518805",
+ "name": "NAT KING COLE",
+ "plays": 321,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nat",
+   "king",
+   "cole"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eb45032c-80da-469c-be20-1d09f08ef37f",
+      "name": "Natalie Cole"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "unforgettable",
+      "acts": 2
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
+      "name": "Nat King Cole"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "caroling caroling",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
+        "name": "Nat King Cole"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "deck the hall",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
+        "name": "Nat King Cole"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fbe054ec-a143-4101-9e9e-64abc5ff5ac9",
+        "name": "Nat King Cole"
+       },
+       {
+        "key": "mbid:48896dee-a985-424d-9849-84802f7e79c9",
+        "name": "Johnny Mathis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

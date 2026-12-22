@@ -1,0 +1,78 @@
+{
+ "id": "41232be0-39f2-4913-898a-8dc522845ef7",
+ "name": "PATTI SCIALFA",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "patti",
+   "scialfa"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f09aa40c-b613-4ea2-a8cf-6056c2657a9a",
+      "name": "Patti Scialfa"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "23rd street lullaby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f09aa40c-b613-4ea2-a8cf-6056c2657a9a",
+        "name": "Patti Scialfa"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "rumble doll",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f09aa40c-b613-4ea2-a8cf-6056c2657a9a",
+        "name": "Patti Scialfa"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

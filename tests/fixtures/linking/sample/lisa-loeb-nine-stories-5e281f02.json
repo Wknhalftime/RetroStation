@@ -1,0 +1,61 @@
+{
+ "id": "5e281f02-a6ba-4794-851b-082c02e63c40",
+ "name": "LISA LOEB/NINE STORIES",
+ "plays": 351,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:22c5cef9-80e8-48d2-acd3-6d16f6c8a16d": "right",
+  "mbid:94204786-d86d-40ab-ba91-ef8e6c640e07": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lisa",
+   "loeb",
+   "nine",
+   "stories"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:22c5cef9-80e8-48d2-acd3-6d16f6c8a16d",
+      "name": "Lisa Loeb"
+     },
+     {
+      "key": "mbid:94204786-d86d-40ab-ba91-ef8e6c640e07",
+      "name": "Nine Stories"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "stay i missed you",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

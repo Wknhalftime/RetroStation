@@ -1,0 +1,45 @@
+{
+ "id": "35eef614-5831-493d-b6ee-6aa50565cdc9",
+ "name": "BEN TAYLOR BAND",
+ "plays": 23,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ben",
+   "taylor",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "nothing i can do",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "someday soon",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "think a man would know",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

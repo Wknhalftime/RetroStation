@@ -1,0 +1,90 @@
+{
+ "id": "2313e886-7371-4a37-8343-7ed51590eb0b",
+ "name": "LOUIS PRIMA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "louis",
+   "prima"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5997eef-2516-491a-a10e-5cee842bbcdc",
+      "name": "Louis Prima"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "just a gigalo i aint got",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "that old black magic",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5997eef-2516-491a-a10e-5cee842bbcdc",
+        "name": "Louis Prima"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ca3f7a20-1bff-4404-8928-f8eedab1ab4a",
+        "name": "Keely Smith"
+       },
+       {
+        "key": "mbid:b5997eef-2516-491a-a10e-5cee842bbcdc",
+        "name": "Louis Prima"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:94a44b70-dfcf-44d7-a829-8cde96c0ea56",
+        "name": "Louis Prima & Keely Smith"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

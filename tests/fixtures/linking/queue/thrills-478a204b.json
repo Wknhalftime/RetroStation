@@ -1,0 +1,91 @@
+{
+ "id": "478a204b-2e7b-47bd-9e8f-2226102f8153",
+ "name": "THRILLS",
+ "plays": 132,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thrills"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:048fad7a-10ba-4f9e-b305-580fb3ce32a4",
+      "name": "The Thrills"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "whatever happened to coreyhaim",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "one horse town",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:048fad7a-10ba-4f9e-b305-580fb3ce32a4",
+        "name": "The Thrills"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:88e6db17-1e75-4be4-a598-ac4241cfb21b",
+        "name": "Thrills"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "not for all the love in the",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:048fad7a-10ba-4f9e-b305-580fb3ce32a4",
+        "name": "The Thrills"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

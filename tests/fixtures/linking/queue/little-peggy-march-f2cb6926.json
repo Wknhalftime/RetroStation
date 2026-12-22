@@ -1,0 +1,63 @@
+{
+ "id": "f2cb6926-7a28-474f-b54b-1eb2536e9801",
+ "name": "LITTLE PEGGY MARCH",
+ "plays": 135,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "little",
+   "peggy",
+   "march"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1de1abbd-d800-41e6-9967-d3f904b2bb80",
+      "name": "Peggy March"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i will follow him",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1de1abbd-d800-41e6-9967-d3f904b2bb80",
+        "name": "Peggy March"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

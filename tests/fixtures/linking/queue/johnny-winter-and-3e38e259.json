@@ -1,0 +1,80 @@
+{
+ "id": "3e38e259-1acb-4d66-8049-72f5b6fa7aea",
+ "name": "JOHNNY WINTER AND",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "winter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8300d0fa-d120-47f6-a84e-91f140c74767",
+      "name": "Johnny Winter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rock and roll hoochie koo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8300d0fa-d120-47f6-a84e-91f140c74767",
+        "name": "Johnny Winter"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a0eb3513-0d21-4ebe-874b-a78069488aea",
+        "name": "Johnny Winter And"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:33295961-b66e-45a6-b839-d3c34d79d7da",
+        "name": "Johnny & Edgar Winter"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "3dd360c5-ac64-462b-b27f-180e51342b10",
+ "name": "JOHNNIE TAYLOR",
+ "plays": 356,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnnie",
+   "taylor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4c1c21bc-56d9-4bed-8b58-360b08e76ffa",
+      "name": "Johnnie Taylor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "disco lady",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c1c21bc-56d9-4bed-8b58-360b08e76ffa",
+        "name": "Johnnie Taylor"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "whos making love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c1c21bc-56d9-4bed-8b58-360b08e76ffa",
+        "name": "Johnnie Taylor"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

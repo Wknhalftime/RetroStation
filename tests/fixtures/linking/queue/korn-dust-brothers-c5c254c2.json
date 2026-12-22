@@ -1,0 +1,72 @@
+{
+ "id": "c5c254c2-d42c-46d8-bd3c-089338ee69be",
+ "name": "KORN/DUST BROTHERS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "korn",
+   "dust",
+   "brothers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ac865b2e-bba8-4f5a-8756-dd40d5e39f46",
+      "name": "Korn"
+     },
+     {
+      "key": "mbid:91d471a1-7639-4a70-baa4-a9e063fb4e83",
+      "name": "The Dust Brothers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "kick the pa",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ac865b2e-bba8-4f5a-8756-dd40d5e39f46",
+        "name": "Korn"
+       },
+       {
+        "key": "mbid:91d471a1-7639-4a70-baa4-a9e063fb4e83",
+        "name": "The Dust Brothers"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "548bcaeb-f63e-4301-a09c-ff9e0095ae36",
+ "name": "EUPHORIA",
+ "plays": 359,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "euphoria"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:795b836c-4237-4e95-af34-3957cf71f638",
+      "name": "Euphoria"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "delirium",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:795b836c-4237-4e95-af34-3957cf71f638",
+        "name": "Euphoria"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "back against the wall",
+    "acts": 1,
+    "holder": "mbid:b41b38d4-ef3e-4f37-8c75-cfe9af999696",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:795b836c-4237-4e95-af34-3957cf71f638",
+        "name": "Euphoria"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

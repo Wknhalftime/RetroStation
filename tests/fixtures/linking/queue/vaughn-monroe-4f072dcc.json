@@ -1,0 +1,84 @@
+{
+ "id": "4f072dcc-e6c1-42d4-8410-af8ee56cc980",
+ "name": "VAUGHN MONROE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vaughn",
+   "monroe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f6c901bc-145f-4075-b07f-ed9b93b3e6c3",
+      "name": "Vaughn Monroe"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "riders in the sky a cowboy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6c901bc-145f-4075-b07f-ed9b93b3e6c3",
+        "name": "Vaughn Monroe"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9591fd72-f700-49aa-9a91-cc39ccaf9f9e",
+        "name": "Vaughn Monroe and His Orchestra"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f6c901bc-145f-4075-b07f-ed9b93b3e6c3",
+        "name": "Vaughn Monroe"
+       },
+       {
+        "key": "mbid:0bd272c2-2dea-47a2-9c4e-95b3472340d1",
+        "name": "Sons of the Pioneers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

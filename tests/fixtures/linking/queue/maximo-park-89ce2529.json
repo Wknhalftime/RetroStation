@@ -1,0 +1,107 @@
+{
+ "id": "89ce2529-8b64-4046-a960-7553fb64f651",
+ "name": "MAXIMO PARK",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "maximo",
+   "park"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:92e634a7-6023-4be8-be15-ebba822f5b34",
+      "name": "Maxïmo Park"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "girls who play guitars",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:92e634a7-6023-4be8-be15-ebba822f5b34",
+        "name": "Maxïmo Park"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "apply some pressure",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:92e634a7-6023-4be8-be15-ebba822f5b34",
+        "name": "Maxïmo Park"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:76079f5d-0166-48bc-8a8c-1998e1e316e2",
+        "name": "Gravenhurst"
+       },
+       {
+        "key": "mbid:e6d0179f-b899-4563-b6c6-88715aaae0b8",
+        "name": "LFO"
+       },
+       {
+        "key": "mbid:f22942a1-6f70-4f48-866e-238cb2308fbd",
+        "name": "Aphex Twin"
+       },
+       {
+        "key": "mbid:fdc2a5d1-1ec4-48dc-aa6f-bb84b00672e0",
+        "name": "Harmonic 313"
+       },
+       {
+        "key": "mbid:92e634a7-6023-4be8-be15-ebba822f5b34",
+        "name": "Maxïmo Park"
+       },
+       {
+        "key": "mbid:59a7fbcb-ff74-494d-abd0-9c82359040c9",
+        "name": "Grizzly Bear"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

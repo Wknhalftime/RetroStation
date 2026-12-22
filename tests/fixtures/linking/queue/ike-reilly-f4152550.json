@@ -1,0 +1,78 @@
+{
+ "id": "f4152550-9eab-4473-8cc2-f0cad727b76d",
+ "name": "IKE REILLY",
+ "plays": 53,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ike",
+   "reilly"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c73672d1-6e45-4ebc-850b-1feaf76c5af7",
+      "name": "Ike Reilly"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hail hail",
+    "acts": 1,
+    "holder": "mbid:83b9cbe7-9857-49e2-ab8e-b57b01038103",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c73672d1-6e45-4ebc-850b-1feaf76c5af7",
+        "name": "Ike Reilly"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "last time",
+    "acts": 1,
+    "holder": "mbid:2a5a3b60-d468-4b62-a28f-9c410ad3f71d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c73672d1-6e45-4ebc-850b-1feaf76c5af7",
+        "name": "Ike Reilly"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

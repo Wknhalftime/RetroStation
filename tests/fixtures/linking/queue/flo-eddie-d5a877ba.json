@@ -1,0 +1,62 @@
+{
+ "id": "d5a877ba-6df0-465a-8168-4462a34de0fe",
+ "name": "FLO & EDDIE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flo",
+   "eddie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e109348d-9b67-4421-8ff8-b2d95c5540a8",
+      "name": "Flo & Eddie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "elenore",
+    "acts": 1,
+    "holder": "mbid:335b6182-0da8-4dc6-a5ec-fe13f0f87e4b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e109348d-9b67-4421-8ff8-b2d95c5540a8",
+        "name": "Flo & Eddie"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

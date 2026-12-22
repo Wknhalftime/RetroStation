@@ -1,0 +1,27 @@
+{
+ "id": "83031925-224c-47ac-8e69-3125a7d000b5",
+ "name": "JAY-Z/JA RULE/AMIL",
+ "plays": 965,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jay-z",
+   "ja",
+   "rule",
+   "amil"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

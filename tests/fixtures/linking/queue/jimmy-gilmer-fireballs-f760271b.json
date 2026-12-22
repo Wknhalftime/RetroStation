@@ -1,0 +1,103 @@
+{
+ "id": "f760271b-7caa-4ebf-9aca-14bc36b82e0b",
+ "name": "JIMMY GILMER/FIREBALLS",
+ "plays": 152,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmy",
+   "gilmer",
+   "fireballs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:edca23fa-0894-41e4-ae08-c19bb87a3c6b",
+      "name": "Jimmy Gilmer"
+     },
+     {
+      "key": "mbid:742ac24e-d1cd-48c5-8a4b-684fd3d84ddb",
+      "name": "The Fireballs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sugar shack",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:edca23fa-0894-41e4-ae08-c19bb87a3c6b",
+        "name": "Jimmy Gilmer"
+       },
+       {
+        "key": "mbid:742ac24e-d1cd-48c5-8a4b-684fd3d84ddb",
+        "name": "The Fireballs"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:742ac24e-d1cd-48c5-8a4b-684fd3d84ddb",
+        "name": "The Fireballs"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a617c12d-f1af-4ecc-bc47-f20bab3078a8",
+        "name": "Jimmy Gilmer & The Fireballs"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:edca23fa-0894-41e4-ae08-c19bb87a3c6b",
+        "name": "Jimmy Gilmer"
+       },
+       {
+        "key": "mbid:908fe32c-90d6-44ea-86c3-f0484ed2b67c",
+        "name": "Fireballs"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

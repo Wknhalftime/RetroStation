@@ -1,0 +1,76 @@
+{
+ "id": "9283c891-c636-4c7b-9e34-f973078e8115",
+ "name": "SNOOP DOGG/RAGE AGAINST THE M",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "snoop",
+   "dogg",
+   "rage",
+   "against",
+   "m"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f90e8b26-9e52-4669-a5c9-e28529c47894",
+      "name": "Snoop Dogg"
+     },
+     {
+      "key": "mbid:3798b104-01cb-484c-a3b0-56adc6399b80",
+      "name": "Rage Against the Machine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "snoop bounce",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f90e8b26-9e52-4669-a5c9-e28529c47894",
+        "name": "Snoop Dogg"
+       },
+       {
+        "key": "mbid:3798b104-01cb-484c-a3b0-56adc6399b80",
+        "name": "Rage Against the Machine"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

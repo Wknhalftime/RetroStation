@@ -1,0 +1,80 @@
+{
+ "id": "15b44688-be01-4f0c-8ea7-4953e7abad24",
+ "name": "BAT FOR LASHES",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bat",
+   "for",
+   "lashes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:10000730-525f-4ed5-aaa8-92888f060f5f",
+      "name": "Bat for Lashes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pearls dream",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10000730-525f-4ed5-aaa8-92888f060f5f",
+        "name": "Bat for Lashes"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "sleep alone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10000730-525f-4ed5-aaa8-92888f060f5f",
+        "name": "Bat for Lashes"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "id": "ac2f1522-974f-4196-951b-03d12279ed1d",
+ "name": "WILLIE DIXON",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ff4c8d42-4871-4778-885b-d41b01245133": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "willie",
+   "dixon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ff4c8d42-4871-4778-885b-d41b01245133",
+      "name": "Willie Dixon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i love the life i live and",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "im your hoochie coochie man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ff4c8d42-4871-4778-885b-d41b01245133",
+        "name": "Willie Dixon"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "spoonful",
+    "acts": 1,
+    "holder": "mbid:828d31c5-d15a-4109-9619-ba350309834b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ff4c8d42-4871-4778-885b-d41b01245133",
+        "name": "Willie Dixon"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:57d98064-481d-4341-a8d2-6d185bef7b4f",
+        "name": "Willie Dixon & The Chicago Allstars"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ca5b38c2-f39d-45a4-ad3d-daf4448846ef",
+        "name": "Howlin’ Wolf"
+       },
+       {
+        "key": "mbid:5bfa36d8-b208-400d-bfa1-8463c93c24ff",
+        "name": "Hubert Sumlin"
+       },
+       {
+        "key": "mbid:d6ae4b23-965f-485a-b2c2-66c43ffaef20",
+        "name": "Freddie King"
+       },
+       {
+        "key": "mbid:f9394d44-4139-4733-b387-836bc25ef303",
+        "name": "Fred Below"
+       },
+       {
+        "key": "mbid:c50309a7-ab85-4085-b2cc-8ff72e649e1a",
+        "name": "Leonard Chess"
+       },
+       {
+        "key": "mbid:78d01769-3a05-4900-a442-a3f700f03119",
+        "name": "Phil Chess"
+       },
+       {
+        "key": "mbid:ff609eb0-5425-4963-9e55-85d729f4648e",
+        "name": "Otis Spann"
+       },
+       {
+        "key": "mbid:ff4c8d42-4871-4778-885b-d41b01245133",
+        "name": "Willie Dixon"
+       },
+       {
+        "key": "mbid:ca5b38c2-f39d-45a4-ad3d-daf4448846ef",
+        "name": "Howlin’ Wolf"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ff4c8d42-4871-4778-885b-d41b01245133",
+        "name": "Willie Dixon"
+       },
+       {
+        "key": "mbid:8300d0fa-d120-47f6-a84e-91f140c74767",
+        "name": "Johnny Winter"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

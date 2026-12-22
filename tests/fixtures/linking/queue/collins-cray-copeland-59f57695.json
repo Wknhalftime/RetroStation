@@ -1,0 +1,84 @@
+{
+ "id": "59f57695-058a-45a8-a070-68bd23b5b04e",
+ "name": "COLLINS/CRAY/COPELAND",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "collins",
+   "cray",
+   "copeland"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:73b8dddb-ec29-4d11-b449-d97fde73f07b",
+      "name": "Albert Collins"
+     },
+     {
+      "key": "mbid:7112c4bc-5b15-4180-bfd5-2ca76745e87c",
+      "name": "Robert Cray"
+     },
+     {
+      "key": "mbid:dda28e24-42e8-4ef9-9f06-c12541cacbad",
+      "name": "Johnny Copeland"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "albert",
+      "robert",
+      "johnny"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "alberts alley",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:73b8dddb-ec29-4d11-b449-d97fde73f07b",
+        "name": "Albert Collins"
+       },
+       {
+        "key": "mbid:7112c4bc-5b15-4180-bfd5-2ca76745e87c",
+        "name": "Robert Cray"
+       },
+       {
+        "key": "mbid:dda28e24-42e8-4ef9-9f06-c12541cacbad",
+        "name": "Johnny Copeland"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

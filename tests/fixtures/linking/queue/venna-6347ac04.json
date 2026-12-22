@@ -1,0 +1,37 @@
+{
+ "id": "6347ac04-fcf8-4481-84b6-d30994424db6",
+ "name": "VENNA",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "venna"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "overcoming",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "i dont feel anything",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

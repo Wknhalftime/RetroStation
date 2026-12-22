@@ -1,0 +1,76 @@
+{
+ "id": "9e4b28de-a3e1-43b7-8bea-6e96dd72bf72",
+ "name": "CYRKLE",
+ "plays": 532,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cyrkle"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a1895b7f-749c-469c-b535-2947b7817363",
+      "name": "The Cyrkle"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "red rubber ball",
+    "acts": 1,
+    "holder": "mbid:a42d3fd5-55de-4206-86c3-4fbb5404018f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1895b7f-749c-469c-b535-2947b7817363",
+        "name": "The Cyrkle"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "turn down day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1895b7f-749c-469c-b535-2947b7817363",
+        "name": "The Cyrkle"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

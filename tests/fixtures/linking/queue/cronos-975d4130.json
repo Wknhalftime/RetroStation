@@ -1,0 +1,85 @@
+{
+ "id": "975d4130-25b1-44eb-a490-1aef46c92cd1",
+ "name": "Cronos",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cronos"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c38f23f0-f956-4ce1-b1ec-e2b10402f436",
+      "name": "Cronos"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "1000 days in sodom",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c38f23f0-f956-4ce1-b1ec-e2b10402f436",
+        "name": "Cronos"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8e3d391a-9868-4025-a77c-176a17cca614",
+        "name": "Cronos"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "at war with satan",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c38f23f0-f956-4ce1-b1ec-e2b10402f436",
+        "name": "Cronos"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

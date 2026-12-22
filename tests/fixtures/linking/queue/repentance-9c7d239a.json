@@ -1,0 +1,89 @@
+{
+ "id": "9c7d239a-f4b8-4c44-9c6c-a017c409af05",
+ "name": "REPENTANCE",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "repentance"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9844ebce-7fcc-460f-a8c7-7adf65c75be1",
+      "name": "Repentance"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "reborn f corey beaulieu",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9844ebce-7fcc-460f-a8c7-7adf65c75be1",
+        "name": "Repentance"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9844ebce-7fcc-460f-a8c7-7adf65c75be1",
+        "name": "Repentance"
+       },
+       {
+        "key": "mbid:202219c2-7780-49a7-b616-50d05899cf6d",
+        "name": "Corey Beaulieu"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "retaliate",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9844ebce-7fcc-460f-a8c7-7adf65c75be1",
+        "name": "Repentance"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

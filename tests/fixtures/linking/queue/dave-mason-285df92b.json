@@ -1,0 +1,117 @@
+{
+ "id": "285df92b-e69d-46fa-95b0-99246f034674",
+ "name": "DAVE MASON",
+ "plays": 207,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dave",
+   "mason"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d70c2ae1-911a-4bea-8ef4-63564a150ff2",
+      "name": "Dave Mason"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "we just disagree",
+    "acts": 1,
+    "holder": "mbid:e62becdf-2d36-478e-be2b-a9772d78db06",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d70c2ae1-911a-4bea-8ef4-63564a150ff2",
+        "name": "Dave Mason"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d70c2ae1-911a-4bea-8ef4-63564a150ff2",
+        "name": "Dave Mason"
+       },
+       {
+        "key": "mbid:277346a8-e246-48ec-a162-99cda6d350e6",
+        "name": "Jim Capaldi"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "only you know and i know",
+    "acts": 1,
+    "holder": "mbid:746916c9-fd36-44e6-823d-03185e596f58",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d70c2ae1-911a-4bea-8ef4-63564a150ff2",
+        "name": "Dave Mason"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d70c2ae1-911a-4bea-8ef4-63564a150ff2",
+        "name": "Dave Mason"
+       },
+       {
+        "key": "mbid:277346a8-e246-48ec-a162-99cda6d350e6",
+        "name": "Jim Capaldi"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d70c2ae1-911a-4bea-8ef4-63564a150ff2",
+        "name": "Dave Mason"
+       },
+       {
+        "key": "mbid:5642774a-72c0-4099-8da4-7c1ab36378a8",
+        "name": "Stephen Stills"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

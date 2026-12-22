@@ -1,0 +1,96 @@
+{
+ "id": "232517ea-0d83-40f4-b89d-a81089091911",
+ "name": "WET WILLIE",
+ "plays": 144,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wet",
+   "willie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5aef6fd1-1ba5-44e9-b4dd-a526ae5dd321",
+      "name": "Wet Willie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "keep on smilin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5aef6fd1-1ba5-44e9-b4dd-a526ae5dd321",
+        "name": "Wet Willie"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:277b5d37-d236-4cfa-af27-954a2273c25e",
+        "name": "The Wet Willie Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "street corner serenade",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5aef6fd1-1ba5-44e9-b4dd-a526ae5dd321",
+        "name": "Wet Willie"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:277b5d37-d236-4cfa-af27-954a2273c25e",
+        "name": "The Wet Willie Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

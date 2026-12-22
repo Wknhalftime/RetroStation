@@ -1,0 +1,78 @@
+{
+ "id": "f98ca5da-6971-46cc-a202-c85c399a72d9",
+ "name": "JOHN GORKA",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "gorka"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a2e9081f-cceb-443d-88f1-898e2c421cb9",
+      "name": "John Gorka"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chance of rain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a2e9081f-cceb-443d-88f1-898e2c421cb9",
+        "name": "John Gorka"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "im from new jersey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a2e9081f-cceb-443d-88f1-898e2c421cb9",
+        "name": "John Gorka"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "cd430a5e-6865-4c6d-bdd2-725c9e79bc7d",
+ "name": "SUNFLOWER BEAN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sunflower",
+   "bean"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

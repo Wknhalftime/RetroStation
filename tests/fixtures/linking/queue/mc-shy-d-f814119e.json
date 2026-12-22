@@ -1,0 +1,76 @@
+{
+ "id": "f814119e-2cce-4bd2-b7e7-498bf9a62b7e",
+ "name": "MC SHY-D",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mc",
+   "shy-d"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2b5127c0-7ee0-4221-8654-70d8dbf27c1e",
+      "name": "MC Shy D"
+     },
+     {
+      "key": "mbid:99bfaaf6-37eb-4b03-88f9-83d3693cadda",
+      "name": "DJ Smurf"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "shy",
+      "d",
+      "dj",
+      "smurf"
+     ],
+     "bystanders": [
+      "mbid:99bfaaf6-37eb-4b03-88f9-83d3693cadda"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shake it",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2b5127c0-7ee0-4221-8654-70d8dbf27c1e",
+        "name": "MC Shy D"
+       },
+       {
+        "key": "mbid:99bfaaf6-37eb-4b03-88f9-83d3693cadda",
+        "name": "DJ Smurf"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

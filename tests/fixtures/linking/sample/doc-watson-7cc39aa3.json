@@ -1,0 +1,80 @@
+{
+ "id": "7cc39aa3-a1fb-4d32-a715-fc41dde292fd",
+ "name": "DOC WATSON",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:8aa38215-217d-432e-aca6-f2d85b05e843": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "doc",
+   "watson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8aa38215-217d-432e-aca6-f2d85b05e843",
+      "name": "Doc Watson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "eight more miles to louisville",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8aa38215-217d-432e-aca6-f2d85b05e843",
+        "name": "Doc Watson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "greenville trestle high",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8aa38215-217d-432e-aca6-f2d85b05e843",
+        "name": "Doc Watson"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

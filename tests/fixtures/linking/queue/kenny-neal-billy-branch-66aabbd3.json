@@ -1,0 +1,74 @@
+{
+ "id": "66aabbd3-a41e-46e0-a103-ed907fe510b8",
+ "name": "KENNY NEAL & BILLY BRANCH",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kenny",
+   "neal",
+   "billy",
+   "branch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:adf3d1c6-6a7d-446c-b191-28bac7a2ee4a",
+      "name": "Kenny Neal"
+     },
+     {
+      "key": "mbid:c062b0c2-2b29-4550-b1c5-a427f784527c",
+      "name": "Billy Branch"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "going down slow",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:adf3d1c6-6a7d-446c-b191-28bac7a2ee4a",
+        "name": "Kenny Neal"
+       },
+       {
+        "key": "mbid:c062b0c2-2b29-4550-b1c5-a427f784527c",
+        "name": "Billy Branch"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

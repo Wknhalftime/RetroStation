@@ -1,0 +1,72 @@
+{
+ "id": "59302a76-c4dc-4882-88f8-8f1d08eed6df",
+ "name": "HourHouse/Shaolin G",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hourhouse",
+   "shaolin",
+   "g"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:28c28385-4dbd-4087-81c0-12d3e1fd03e8",
+      "name": "HourHouse"
+     },
+     {
+      "key": "mbid:880552ca-82f5-49bf-9187-147dce137564",
+      "name": "Shaolin G"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bodybag musik",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:28c28385-4dbd-4087-81c0-12d3e1fd03e8",
+        "name": "HourHouse"
+       },
+       {
+        "key": "mbid:880552ca-82f5-49bf-9187-147dce137564",
+        "name": "Shaolin G"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "08fc625c-f54a-4b54-8a09-cad7e8e15b1e",
+ "name": "ONE LESS REASON",
+ "plays": 214,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "one",
+   "less",
+   "reason"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:285983b0-0eb4-4dc5-9db3-10d82409bc1e",
+      "name": "One Less Reason"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "break me",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:285983b0-0eb4-4dc5-9db3-10d82409bc1e",
+        "name": "One Less Reason"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "faces",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:285983b0-0eb4-4dc5-9db3-10d82409bc1e",
+        "name": "One Less Reason"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

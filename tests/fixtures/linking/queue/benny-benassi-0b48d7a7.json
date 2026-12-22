@@ -1,0 +1,62 @@
+{
+ "id": "0b48d7a7-9bf6-4922-a74d-96d22874fd8c",
+ "name": "BENNY BENASSI",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "benny",
+   "benassi"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:674bf89f-8e70-4472-929d-6b4ed6f98c88",
+      "name": "Benny Benassi"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "satisfaction",
+    "acts": 1,
+    "holder": "mbid:1ac10f5e-2079-4435-b78f-dda6ecdeba15",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:674bf89f-8e70-4472-929d-6b4ed6f98c88",
+        "name": "Benny Benassi"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

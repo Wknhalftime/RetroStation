@@ -1,0 +1,62 @@
+{
+ "id": "9a932c63-8e6e-45d7-ae9c-64cd5dbb0797",
+ "name": "PAUL PETERSEN",
+ "plays": 21,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "petersen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e1fca60c-6998-4bc2-a4f5-806829af2772",
+      "name": "Paul Petersen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my dad",
+    "acts": 1,
+    "holder": "mbid:d558f844-4db0-4bc3-ba22-49ad2ca2722e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e1fca60c-6998-4bc2-a4f5-806829af2772",
+        "name": "Paul Petersen"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "id": "1b2b472d-823e-4bc0-b189-fa19b52bc29b",
+ "name": "KARL DENSON'S TINY UNIVERSE",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "karl",
+   "densons",
+   "tiny",
+   "universe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ff24a74c-237b-481b-adb5-7f4f6171f5f5",
+      "name": "Karl Denson’s Tiny Universe"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "because of her beauty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ff24a74c-237b-481b-adb5-7f4f6171f5f5",
+        "name": "Karl Denson’s Tiny Universe"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

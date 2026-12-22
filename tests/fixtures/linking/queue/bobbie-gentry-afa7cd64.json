@@ -1,0 +1,62 @@
+{
+ "id": "afa7cd64-8e21-4d29-9217-32f44a1ca43d",
+ "name": "BOBBIE GENTRY",
+ "plays": 438,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobbie",
+   "gentry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a5106366-6368-4a02-a580-73a3c02abb2f",
+      "name": "Bobbie Gentry"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ode to billie joe",
+    "acts": 1,
+    "holder": "mbid:c1aa2ec9-53e7-4d90-8d36-bac75832e986",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a5106366-6368-4a02-a580-73a3c02abb2f",
+        "name": "Bobbie Gentry"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

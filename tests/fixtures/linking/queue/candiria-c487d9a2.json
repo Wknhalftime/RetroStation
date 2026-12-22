@@ -1,0 +1,76 @@
+{
+ "id": "c487d9a2-7997-444f-8b9e-4a7b27a1f18c",
+ "name": "CANDIRIA",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "candiria"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a6b00c7d-d436-44cd-81fa-a4e78226b1b6",
+      "name": "Candiria"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pull",
+    "acts": 1,
+    "holder": "mbid:7986c185-d91d-4204-8ee2-eac5d503fe39",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a6b00c7d-d436-44cd-81fa-a4e78226b1b6",
+        "name": "Candiria"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "contents under pressure",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a6b00c7d-d436-44cd-81fa-a4e78226b1b6",
+        "name": "Candiria"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

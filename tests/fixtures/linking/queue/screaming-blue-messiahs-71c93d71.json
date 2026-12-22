@@ -1,0 +1,64 @@
+{
+ "id": "71c93d71-2a63-4918-9b9b-fcf7a484b147",
+ "name": "SCREAMING BLUE MESSIAHS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "screaming",
+   "blue",
+   "messiahs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:caddc5bb-26ec-46da-a934-e6c64b6135db",
+      "name": "The Screaming Blue Messiahs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i wanna be a flintstone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:caddc5bb-26ec-46da-a934-e6c64b6135db",
+        "name": "The Screaming Blue Messiahs"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

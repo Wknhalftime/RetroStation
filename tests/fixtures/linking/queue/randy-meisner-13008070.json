@@ -1,0 +1,78 @@
+{
+ "id": "13008070-4e01-4978-a029-bf448398cccd",
+ "name": "RANDY MEISNER",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "randy",
+   "meisner"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1798d7ba-fc22-4cca-bbda-7542ab5a3c67",
+      "name": "Randy Meisner"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "deep inside my heart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1798d7ba-fc22-4cca-bbda-7542ab5a3c67",
+        "name": "Randy Meisner"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "hearts on fire",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1798d7ba-fc22-4cca-bbda-7542ab5a3c67",
+        "name": "Randy Meisner"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

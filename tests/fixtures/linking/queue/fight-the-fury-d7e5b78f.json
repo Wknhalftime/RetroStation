@@ -1,0 +1,62 @@
+{
+ "id": "d7e5b78f-5e26-4d15-af15-0c61d24c9010",
+ "name": "FIGHT THE FURY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fight",
+   "fury"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d5766125-32a2-451a-9613-094ec0102c74",
+      "name": "Fight The Fury"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my demons",
+    "acts": 1,
+    "holder": "mbid:edf078bd-ab50-477a-9e3d-f4c0c1d3470b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5766125-32a2-451a-9613-094ec0102c74",
+        "name": "Fight The Fury"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

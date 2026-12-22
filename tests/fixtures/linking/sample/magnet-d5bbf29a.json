@@ -1,0 +1,78 @@
+{
+ "id": "d5bbf29a-499b-4171-8030-f983fed14a30",
+ "name": "MAGNET",
+ "plays": 24,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:78d5500f-7cd2-4cb0-a8e9-36f51d73b9d9": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "magnet"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:78d5500f-7cd2-4cb0-a8e9-36f51d73b9d9",
+      "name": "Magnet"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "duracellia",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78d5500f-7cd2-4cb0-a8e9-36f51d73b9d9",
+        "name": "Magnet"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "fall at your feet",
+    "acts": 1,
+    "holder": "mbid:9854d99f-d954-4c0f-9ae5-58a0cdd885f5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78d5500f-7cd2-4cb0-a8e9-36f51d73b9d9",
+        "name": "Magnet"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

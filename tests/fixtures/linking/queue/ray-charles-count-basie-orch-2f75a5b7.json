@@ -1,0 +1,47 @@
+{
+ "id": "2f75a5b7-dacd-48db-9f46-10cff2376317",
+ "name": "RAY CHARLES/COUNT BASIE ORCH.",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ray",
+   "charles",
+   "count",
+   "basie",
+   "orch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "cryin time 06",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "every saturday night",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "oh what a beautiful 06",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

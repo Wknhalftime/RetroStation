@@ -1,0 +1,90 @@
+{
+ "id": "88d57df8-6503-45fd-ab0a-48f0b9f31a1e",
+ "name": "DAN HICKS & THE HOT LICKS",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dan",
+   "hicks",
+   "hot",
+   "licks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:536b108a-9887-49f9-bd35-96d0840daaf0",
+      "name": "Dan Hicks and His Hot Licks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "his"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i scare myself",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "milk shakin mama",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:536b108a-9887-49f9-bd35-96d0840daaf0",
+        "name": "Dan Hicks and His Hot Licks"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "how can i miss you when",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:536b108a-9887-49f9-bd35-96d0840daaf0",
+        "name": "Dan Hicks and His Hot Licks"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

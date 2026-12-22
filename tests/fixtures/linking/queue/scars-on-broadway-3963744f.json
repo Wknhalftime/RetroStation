@@ -1,0 +1,56 @@
+{
+ "id": "3963744f-8c26-4169-80ca-d82ae0be0616",
+ "name": "SCARS ON BROADWAY",
+ "plays": 116,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "scars",
+   "on",
+   "broadway"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:66f0dcaa-1680-4ef3-9b63-8b2ac24d0b58",
+      "name": "Daron Malakian and Scars on Broadway"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "they say",
+      "acts": 1
+     },
+     {
+      "title": "world long gone",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

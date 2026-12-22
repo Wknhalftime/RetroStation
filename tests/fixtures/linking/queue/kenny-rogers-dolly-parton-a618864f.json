@@ -1,0 +1,118 @@
+{
+ "id": "a618864f-add3-4d71-8438-1e630d9fd9a3",
+ "name": "KENNY ROGERS/DOLLY PARTON",
+ "plays": 165,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kenny",
+   "rogers",
+   "dolly",
+   "parton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "artist:afb378e1-555b-471c-994f-6eb68adc9a6c",
+      "name": "Kenny Rogers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "a christmas to remember",
+      "acts": 2
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:1d543e07-d0d2-4834-a8db-d65c50c2a856",
+      "name": "Dolly Parton"
+     },
+     {
+      "key": "mbid:c3d14b41-a48d-488f-bfed-ce0597bb0b1f",
+      "name": "Kenny Rogers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "islands in the stream",
+    "acts": 1,
+    "holder": "mbid:bf0f7e29-dfe1-416c-b5c6-f9ebc19ea810",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d543e07-d0d2-4834-a8db-d65c50c2a856",
+        "name": "Dolly Parton"
+       },
+       {
+        "key": "mbid:c3d14b41-a48d-488f-bfed-ce0597bb0b1f",
+        "name": "Kenny Rogers"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "a christmas to remember",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3d14b41-a48d-488f-bfed-ce0597bb0b1f",
+        "name": "Kenny Rogers"
+       },
+       {
+        "key": "mbid:1d543e07-d0d2-4834-a8db-d65c50c2a856",
+        "name": "Dolly Parton"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

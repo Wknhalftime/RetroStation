@@ -1,0 +1,76 @@
+{
+ "id": "415c2dc0-eb0c-4c22-a09d-a4324fc4236a",
+ "name": "Starkill",
+ "plays": 59,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "starkill"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ca721310-3fd4-4242-8195-e7ff8165e445",
+      "name": "Starkill"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "death on display",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca721310-3fd4-4242-8195-e7ff8165e445",
+        "name": "Starkill"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "burn your world",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca721310-3fd4-4242-8195-e7ff8165e445",
+        "name": "Starkill"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

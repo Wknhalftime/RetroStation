@@ -1,0 +1,78 @@
+{
+ "id": "46455657-6904-4d86-8dce-580d1fc7008c",
+ "name": "Toxic Holocaust",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "toxic",
+   "holocaust"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b1c00b61-2673-458f-bba3-7470712a3b94",
+      "name": "Toxic Holocaust"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the lord of the wasteland",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b1c00b61-2673-458f-bba3-7470712a3b94",
+        "name": "Toxic Holocaust"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "wild dogs",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b1c00b61-2673-458f-bba3-7470712a3b94",
+        "name": "Toxic Holocaust"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "5b5e18f8-0768-4c6f-bfad-1107d063cbdc",
+ "name": "LUKA BLOOM",
+ "plays": 29,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:4f70e325-8e95-406e-962c-e79190c7a5bf": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "luka",
+   "bloom"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4f70e325-8e95-406e-962c-e79190c7a5bf",
+      "name": "Luka Bloom"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no matter where you go",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4f70e325-8e95-406e-962c-e79190c7a5bf",
+        "name": "Luka Bloom"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "june",
+    "acts": 1,
+    "holder": "mbid:4fcb7864-42dd-4dcf-b269-6da0d9042956",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4f70e325-8e95-406e-962c-e79190c7a5bf",
+        "name": "Luka Bloom"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

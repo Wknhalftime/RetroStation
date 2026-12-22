@@ -1,0 +1,80 @@
+{
+ "id": "b9178ce1-f92f-4130-a670-e5e9ea9d04d2",
+ "name": "JENNIFER WARNES",
+ "plays": 102,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:2f140aa6-b99b-4f79-ae33-96018af87fa3": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jennifer",
+   "warnes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2f140aa6-b99b-4f79-ae33-96018af87fa3",
+      "name": "Jennifer Warnes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "right time of the night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f140aa6-b99b-4f79-ae33-96018af87fa3",
+        "name": "Jennifer Warnes"
+       }
+      ],
+      "hits": 23
+     }
+    ]
+   },
+   {
+    "title": "first we take manhattan",
+    "acts": 1,
+    "holder": "mbid:ea4dfa26-f633-4da6-a52a-f49ea4897b58",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f140aa6-b99b-4f79-ae33-96018af87fa3",
+        "name": "Jennifer Warnes"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

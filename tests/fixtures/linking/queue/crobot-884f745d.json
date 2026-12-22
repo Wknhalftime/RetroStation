@@ -1,0 +1,64 @@
+{
+ "id": "884f745d-9714-4a95-953d-56e9431fa53f",
+ "name": "CROBOT",
+ "plays": 503,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crobot"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:52b4bc20-cf8b-494a-b2d2-aba8c5f40612",
+      "name": "Crobot"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "nowhere to hide",
+      "acts": 1
+     },
+     {
+      "title": "golden",
+      "acts": 2
+     },
+     {
+      "title": "low life",
+      "acts": 1
+     },
+     {
+      "title": "set you free",
+      "acts": 2
+     },
+     {
+      "title": "obsidian",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

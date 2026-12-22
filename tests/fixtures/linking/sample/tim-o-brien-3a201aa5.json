@@ -1,0 +1,127 @@
+{
+ "id": "3a201aa5-8233-46a9-9672-53fee070623e",
+ "name": "TIM O'BRIEN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:3bece26d-86b1-4534-a205-6e6182264eb6": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tim",
+   "obrien"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3bece26d-86b1-4534-a205-6e6182264eb6",
+      "name": "Tim O'Brien"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:3bece26d-86b1-4534-a205-6e6182264eb6",
+      "name": "Tim O’Brien"
+     },
+     {
+      "key": "mbid:f27ab860-84e3-43c4-872a-a8181192d24a",
+      "name": "Lúnasa"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "lunasa"
+     ],
+     "bystanders": [
+      "mbid:f27ab860-84e3-43c4-872a-a8181192d24a"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fair and tender ladies",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3bece26d-86b1-4534-a205-6e6182264eb6",
+        "name": "Tim O’Brien"
+       },
+       {
+        "key": "mbid:f27ab860-84e3-43c4-872a-a8181192d24a",
+        "name": "Lúnasa"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "pretty fair maid in the garden",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3bece26d-86b1-4534-a205-6e6182264eb6",
+        "name": "Tim O’Brien"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "subterranean homesick blues",
+    "acts": 1,
+    "holder": "mbid:72c536dc-7137-4477-a521-567eeb840fa8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3bece26d-86b1-4534-a205-6e6182264eb6",
+        "name": "Tim O’Brien"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

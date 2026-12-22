@@ -1,0 +1,74 @@
+{
+ "id": "a373eacc-da14-45b3-95a3-9c6ee9f75ecc",
+ "name": "P. KANTNER/JEFFERSON STARSHIP",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "p",
+   "kantner",
+   "jefferson",
+   "starship"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bfe46b8e-0c14-41c3-9ffe-c7ce3b53d226",
+      "name": "Paul Kantner"
+     },
+     {
+      "key": "mbid:4854429b-66f7-41c0-a89c-030bb7ccf958",
+      "name": "Jefferson Starship"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "have you seen the stars tonite",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bfe46b8e-0c14-41c3-9ffe-c7ce3b53d226",
+        "name": "Paul Kantner"
+       },
+       {
+        "key": "mbid:4854429b-66f7-41c0-a89c-030bb7ccf958",
+        "name": "Jefferson Starship"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

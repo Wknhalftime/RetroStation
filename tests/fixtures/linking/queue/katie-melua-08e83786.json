@@ -1,0 +1,117 @@
+{
+ "id": "08e83786-a796-424f-af26-a9c60fc370c0",
+ "name": "KATIE MELUA",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "katie",
+   "melua"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:39e32995-6515-40b2-a6f0-841524047edc",
+      "name": "Katie Melua"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blues in the night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:39e32995-6515-40b2-a6f0-841524047edc",
+        "name": "Katie Melua"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:39e32995-6515-40b2-a6f0-841524047edc",
+        "name": "Katie Melua"
+       },
+       {
+        "key": "mbid:12e07bd7-6472-4147-8e53-2670d7b1a7d3",
+        "name": "Stuttgarter Philharmoniker"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:39e32995-6515-40b2-a6f0-841524047edc",
+        "name": "Katie Melua"
+       },
+       {
+        "key": "mbid:74910d24-b454-4ac8-985b-629fb26be6ec",
+        "name": "The Unplugged Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "call off the search",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:39e32995-6515-40b2-a6f0-841524047edc",
+        "name": "Katie Melua"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:39e32995-6515-40b2-a6f0-841524047edc",
+        "name": "Katie Melua"
+       },
+       {
+        "key": "mbid:12e07bd7-6472-4147-8e53-2670d7b1a7d3",
+        "name": "Stuttgarter Philharmoniker"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

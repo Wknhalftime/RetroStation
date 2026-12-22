@@ -1,0 +1,95 @@
+{
+ "id": "df77b80b-6e14-459d-915b-15f35f5e2bea",
+ "name": "COTTON/WELLS/BELL/BRANCH",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cotton",
+   "wells",
+   "bell",
+   "branch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:02284ac3-460d-4c28-9bcd-2103ac75ede9",
+      "name": "Carey Bell"
+     },
+     {
+      "key": "mbid:c062b0c2-2b29-4550-b1c5-a427f784527c",
+      "name": "Billy Branch"
+     },
+     {
+      "key": "mbid:8a40d683-e22f-491d-9bff-5e094d212964",
+      "name": "James Cotton"
+     },
+     {
+      "key": "mbid:5f526374-0e88-4508-a8d6-7f25c16cb2d8",
+      "name": "Junior Wells"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "carey",
+      "billy",
+      "james",
+      "junior"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "broke and hungry",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:02284ac3-460d-4c28-9bcd-2103ac75ede9",
+        "name": "Carey Bell"
+       },
+       {
+        "key": "mbid:c062b0c2-2b29-4550-b1c5-a427f784527c",
+        "name": "Billy Branch"
+       },
+       {
+        "key": "mbid:8a40d683-e22f-491d-9bff-5e094d212964",
+        "name": "James Cotton"
+       },
+       {
+        "key": "mbid:5f526374-0e88-4508-a8d6-7f25c16cb2d8",
+        "name": "Junior Wells"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

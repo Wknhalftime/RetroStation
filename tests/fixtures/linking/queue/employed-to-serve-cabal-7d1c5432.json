@@ -1,0 +1,74 @@
+{
+ "id": "7d1c5432-1d7f-4fb7-b7c5-e30f142a5e37",
+ "name": "Employed To Serve/CABAL",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "employed",
+   "to",
+   "serve",
+   "cabal"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:29aaf014-dd11-4c84-9edf-0361693a2b84",
+      "name": "Employed to Serve"
+     },
+     {
+      "key": "mbid:5ec98a44-ce37-4264-abfc-0496e389538d",
+      "name": "Cabal"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "absolute onslaught",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29aaf014-dd11-4c84-9edf-0361693a2b84",
+        "name": "Employed to Serve"
+       },
+       {
+        "key": "mbid:5ec98a44-ce37-4264-abfc-0496e389538d",
+        "name": "Cabal"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

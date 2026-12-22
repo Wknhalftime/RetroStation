@@ -1,0 +1,80 @@
+{
+ "id": "c2fd129f-359b-4518-b821-497b60f20709",
+ "name": "JERRY LEE LEWIS",
+ "plays": 579,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jerry",
+   "lee",
+   "lewis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b59ac58d-036e-4bba-8112-c32a34c4575b",
+      "name": "Jerry Lee Lewis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "great balls of fire",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b59ac58d-036e-4bba-8112-c32a34c4575b",
+        "name": "Jerry Lee Lewis"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "whole lot of shakin going on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b59ac58d-036e-4bba-8112-c32a34c4575b",
+        "name": "Jerry Lee Lewis"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "490602ef-5f9f-4a86-a856-9202d226f14d",
+ "name": "MATES OF STATE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mates",
+   "of",
+   "state"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e9c97fdb-9fa0-4955-9a6c-1c43e1ac3f64",
+      "name": "Mates of State"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fraud in the 80s",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9c97fdb-9fa0-4955-9a6c-1c43e1ac3f64",
+        "name": "Mates of State"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "goods all in your head",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9c97fdb-9fa0-4955-9a6c-1c43e1ac3f64",
+        "name": "Mates of State"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

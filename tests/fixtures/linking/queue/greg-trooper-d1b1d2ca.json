@@ -1,0 +1,62 @@
+{
+ "id": "d1b1d2ca-390e-4087-bb8f-ffd1485b11ed",
+ "name": "GREG TROOPER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "greg",
+   "trooper"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ddaffd02-ebee-4b5d-98f5-155b5a892790",
+      "name": "Greg Trooper"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "apology",
+    "acts": 1,
+    "holder": "mbid:eec163e4-a013-4af0-9641-c5b2df41fff7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ddaffd02-ebee-4b5d-98f5-155b5a892790",
+        "name": "Greg Trooper"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

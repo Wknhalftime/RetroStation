@@ -1,0 +1,76 @@
+{
+ "id": "b0b44f62-878e-47df-a273-eece493b01d2",
+ "name": "BEULAH",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "beulah"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e9aca1a3-836a-4e5e-b8d4-56d20c60af5f",
+      "name": "Beulah"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a good man is easy to kill",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9aca1a3-836a-4e5e-b8d4-56d20c60af5f",
+        "name": "Beulah"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "gene autry",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9aca1a3-836a-4e5e-b8d4-56d20c60af5f",
+        "name": "Beulah"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

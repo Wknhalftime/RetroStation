@@ -1,0 +1,75 @@
+{
+ "id": "7de219b8-bace-4729-acfc-8cc47a398604",
+ "name": "GLENN YARBROUGH",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "glenn",
+   "yarbrough"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9510cfa8-6c08-452a-b701-0b02b9d46e0d",
+      "name": "Glenn Yarbrough"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "baby the rain must fall",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9510cfa8-6c08-452a-b701-0b02b9d46e0d",
+        "name": "Glenn Yarbrough"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9510cfa8-6c08-452a-b701-0b02b9d46e0d",
+        "name": "Glenn Yarbrough"
+       },
+       {
+        "key": "mbid:12985592-a6bc-4722-bd6c-509fed99feba",
+        "name": "The Limeliters"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

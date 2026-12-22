@@ -1,0 +1,78 @@
+{
+ "id": "d8eddd9f-c897-411e-81cd-db02d565aa87",
+ "name": "ROBIN GIBB",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robin",
+   "gibb"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:71bcb5be-394c-4c04-bb38-35982e8a94d3",
+      "name": "Robin Gibb"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "boys do fall in love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:71bcb5be-394c-4c04-bb38-35982e8a94d3",
+        "name": "Robin Gibb"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "oh darling",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:71bcb5be-394c-4c04-bb38-35982e8a94d3",
+        "name": "Robin Gibb"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "478607b7-ab78-4661-9936-91df587bf7ab",
+ "name": "UTAH SAINTS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "utah",
+   "saints"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6de1f94d-3d2e-40dd-a5e7-3170332a6a93",
+      "name": "Utah Saints"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "funky music",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6de1f94d-3d2e-40dd-a5e7-3170332a6a93",
+        "name": "Utah Saints"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   },
+   {
+    "title": "power to the beats",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6de1f94d-3d2e-40dd-a5e7-3170332a6a93",
+        "name": "Utah Saints"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

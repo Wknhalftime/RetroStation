@@ -1,0 +1,76 @@
+{
+ "id": "cb10a73a-c8d9-42cd-9573-29bdf746a7f7",
+ "name": "WHISKEYTOWN",
+ "plays": 184,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "whiskeytown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fdb40275-50df-4894-8481-573e86956e81",
+      "name": "Whiskeytown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont be sad",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fdb40275-50df-4894-8481-573e86956e81",
+        "name": "Whiskeytown"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "dont wanna know why",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fdb40275-50df-4894-8481-573e86956e81",
+        "name": "Whiskeytown"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

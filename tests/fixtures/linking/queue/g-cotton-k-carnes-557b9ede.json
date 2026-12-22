@@ -1,0 +1,74 @@
+{
+ "id": "557b9ede-0c69-4443-a24a-9840a351ed11",
+ "name": "G. COTTON/K. CARNES",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "g",
+   "cotton",
+   "k",
+   "carnes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:54ffc2fa-fea9-40e6-8c0b-b04d8f7f5afc",
+      "name": "Gene Cotton"
+     },
+     {
+      "key": "mbid:600c5212-a8e6-458e-bd3f-78b6fbfe329a",
+      "name": "Kim Carnes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "youre a part of me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:54ffc2fa-fea9-40e6-8c0b-b04d8f7f5afc",
+        "name": "Gene Cotton"
+       },
+       {
+        "key": "mbid:600c5212-a8e6-458e-bd3f-78b6fbfe329a",
+        "name": "Kim Carnes"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

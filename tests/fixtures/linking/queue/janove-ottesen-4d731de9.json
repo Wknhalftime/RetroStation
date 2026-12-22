@@ -1,0 +1,78 @@
+{
+ "id": "4d731de9-ac11-4e35-8a60-362c2139a796",
+ "name": "JANOVE OTTESEN",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "janove",
+   "ottesen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:436227b6-870d-4c50-ab78-73e603c91ae2",
+      "name": "Janove Ottesen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "black and white movie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:436227b6-870d-4c50-ab78-73e603c91ae2",
+        "name": "Janove Ottesen"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "this city kills",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:436227b6-870d-4c50-ab78-73e603c91ae2",
+        "name": "Janove Ottesen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

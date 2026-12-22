@@ -1,0 +1,76 @@
+{
+ "id": "4213dba5-f4b2-450d-b312-b3f4df1ea3df",
+ "name": "DISCIPLE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "disciple"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ebed31c-4984-432c-8d78-0f08a4b169a2",
+      "name": "Disciple"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "regime change",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ebed31c-4984-432c-8d78-0f08a4b169a2",
+        "name": "Disciple"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "the wait is over",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ebed31c-4984-432c-8d78-0f08a4b169a2",
+        "name": "Disciple"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

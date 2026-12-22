@@ -1,0 +1,127 @@
+{
+ "id": "5874fade-54ae-4f1f-8cad-0054eb1e06a8",
+ "name": "AMY CORREIA",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "amy",
+   "correia"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:968629f7-1936-4a61-84cd-c8d49736aba4",
+      "name": "Amy Correia"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:968629f7-1936-4a61-84cd-c8d49736aba4",
+      "name": "Amy Correia"
+     },
+     {
+      "key": "mbid:94878468-fb20-4cff-a4fd-54a35e705c05",
+      "name": "The Tinseltown Tabernacle Choir"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "tinseltown",
+      "tabernacle",
+      "choir"
+     ],
+     "bystanders": [
+      "mbid:94878468-fb20-4cff-a4fd-54a35e705c05"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "life is beautiful",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:968629f7-1936-4a61-84cd-c8d49736aba4",
+        "name": "Amy Correia"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "christmas in la",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:968629f7-1936-4a61-84cd-c8d49736aba4",
+        "name": "Amy Correia"
+       },
+       {
+        "key": "mbid:94878468-fb20-4cff-a4fd-54a35e705c05",
+        "name": "The Tinseltown Tabernacle Choir"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "fallen out of love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:968629f7-1936-4a61-84cd-c8d49736aba4",
+        "name": "Amy Correia"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

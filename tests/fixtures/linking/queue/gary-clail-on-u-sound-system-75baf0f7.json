@@ -1,0 +1,28 @@
+{
+ "id": "75baf0f7-f5de-4e19-b006-395ba7e07b3a",
+ "name": "GARY CLAIL/ON-U SOUND SYSTEM",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gary",
+   "clail",
+   "on-u",
+   "sound",
+   "system"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

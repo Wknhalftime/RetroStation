@@ -1,0 +1,62 @@
+{
+ "id": "b4b90a82-4b70-4cc7-ac3d-c45b8f71d0d2",
+ "name": "MAXINE BROWN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "maxine",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6635d23d-b809-49cb-990d-e6a2748e6a89",
+      "name": "Maxine Brown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "oh no not my baby",
+    "acts": 1,
+    "holder": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6635d23d-b809-49cb-990d-e6a2748e6a89",
+        "name": "Maxine Brown"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

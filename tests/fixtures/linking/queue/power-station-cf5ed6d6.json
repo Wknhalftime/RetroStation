@@ -1,0 +1,87 @@
+{
+ "id": "cf5ed6d6-93ba-4743-a94b-bd95d56c810e",
+ "name": "POWER STATION",
+ "plays": 302,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "power",
+   "station"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9b0534f9-8582-40b9-b34b-17aed3a638f0",
+      "name": "The Power Station"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "some like it hot",
+    "acts": 1,
+    "holder": "mbid:96b1d906-0fda-406d-beb6-19c6758998df",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9b0534f9-8582-40b9-b34b-17aed3a638f0",
+        "name": "The Power Station"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e95e4989-1e8c-40a1-80c3-b3b9f2cc86d8",
+        "name": "Power Station"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "communication",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9b0534f9-8582-40b9-b34b-17aed3a638f0",
+        "name": "The Power Station"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

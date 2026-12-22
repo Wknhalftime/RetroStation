@@ -1,0 +1,94 @@
+{
+ "id": "002dcd51-efae-43ae-9f9e-59f57ff16b05",
+ "name": "LINDA RONSTADT/ANN SAVOY",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "linda",
+   "ronstadt",
+   "ann",
+   "savoy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+      "name": "Linda Ronstadt"
+     },
+     {
+      "key": "mbid:6c5a52be-8317-4271-a02b-f9bfba39de00",
+      "name": "Ann Savoy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "walk away renee",
+    "acts": 1,
+    "holder": "mbid:0d21b01f-21f2-419b-8d98-4158ba0c0aa4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+        "name": "Linda Ronstadt"
+       },
+       {
+        "key": "mbid:6c5a52be-8317-4271-a02b-f9bfba39de00",
+        "name": "Ann Savoy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "adieu false heart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+        "name": "Linda Ronstadt"
+       },
+       {
+        "key": "mbid:6c5a52be-8317-4271-a02b-f9bfba39de00",
+        "name": "Ann Savoy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

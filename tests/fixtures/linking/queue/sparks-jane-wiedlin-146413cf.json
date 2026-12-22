@@ -1,0 +1,72 @@
+{
+ "id": "146413cf-0f71-4748-867d-65c400d5d56e",
+ "name": "SPARKS/JANE WIEDLIN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sparks",
+   "jane",
+   "wiedlin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f319b57a-a494-40f6-a467-3d196d3484e6",
+      "name": "Sparks"
+     },
+     {
+      "key": "mbid:24575690-019f-4b77-9395-eaf6bcc3d5a7",
+      "name": "Jane Wiedlin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cool places",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f319b57a-a494-40f6-a467-3d196d3484e6",
+        "name": "Sparks"
+       },
+       {
+        "key": "mbid:24575690-019f-4b77-9395-eaf6bcc3d5a7",
+        "name": "Jane Wiedlin"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

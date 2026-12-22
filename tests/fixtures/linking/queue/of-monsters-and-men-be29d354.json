@@ -1,0 +1,80 @@
+{
+ "id": "be29d354-6ada-4f17-a079-3d5d2395b777",
+ "name": "OF MONSTERS AND MEN",
+ "plays": 258,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "of",
+   "monsters",
+   "men"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9e103f85-7af7-41d7-b83b-49ba8f0c5abf",
+      "name": "Of Monsters and Men"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wolves without teeth",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9e103f85-7af7-41d7-b83b-49ba8f0c5abf",
+        "name": "Of Monsters and Men"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "mountain sound",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9e103f85-7af7-41d7-b83b-49ba8f0c5abf",
+        "name": "Of Monsters and Men"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

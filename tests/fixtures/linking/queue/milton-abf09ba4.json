@@ -1,0 +1,60 @@
+{
+ "id": "abf09ba4-18a9-4416-8a05-85e8f684331e",
+ "name": "MILTON",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "milton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8cc71f21-8bbd-4efb-aabf-8a107a1b433f",
+      "name": "Milton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in the city live",
+    "acts": 1,
+    "holder": "mbid:f46bd570-5768-462e-b84c-c7c993bbf47e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8cc71f21-8bbd-4efb-aabf-8a107a1b433f",
+        "name": "Milton"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

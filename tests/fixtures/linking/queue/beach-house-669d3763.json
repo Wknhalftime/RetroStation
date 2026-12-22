@@ -1,0 +1,78 @@
+{
+ "id": "669d3763-406f-4625-8156-976e30b00725",
+ "name": "BEACH HOUSE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "beach",
+   "house"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d5cc67b8-1cc4-453b-96e8-44487acdebea",
+      "name": "Beach House"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gila",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5cc67b8-1cc4-453b-96e8-44487acdebea",
+        "name": "Beach House"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "chariot",
+    "acts": 1,
+    "holder": "mbid:3f2a12e9-6398-42fd-b257-2f6abd4aa5fc",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5cc67b8-1cc4-453b-96e8-44487acdebea",
+        "name": "Beach House"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "e7e143f0-c6e6-4a85-b59c-b902591d76b3",
+ "name": "Nita Strauss/Alissa White Gluz",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nita",
+   "strauss",
+   "alissa",
+   "white",
+   "gluz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e73db0bc-22eb-4589-9c6b-f35ad14f5647",
+      "name": "Nita Strauss"
+     },
+     {
+      "key": "mbid:d6228c97-5b2e-47d1-8d99-06bf7484be54",
+      "name": "Alissa White‐Gluz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "the wolf you feed",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the wolf you feed",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e73db0bc-22eb-4589-9c6b-f35ad14f5647",
+        "name": "Nita Strauss"
+       },
+       {
+        "key": "mbid:d6228c97-5b2e-47d1-8d99-06bf7484be54",
+        "name": "Alissa White‐Gluz"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

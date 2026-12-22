@@ -1,0 +1,76 @@
+{
+ "id": "cc0e7fd3-892c-4fe4-9409-2de6c17bcc99",
+ "name": "Turisas",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "turisas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1cf39e0b-c595-46f7-9ea8-4d2b14843c81",
+      "name": "Turisas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no good story ever starts with drinking tea",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1cf39e0b-c595-46f7-9ea8-4d2b14843c81",
+        "name": "Turisas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "stand up and fight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1cf39e0b-c595-46f7-9ea8-4d2b14843c81",
+        "name": "Turisas"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

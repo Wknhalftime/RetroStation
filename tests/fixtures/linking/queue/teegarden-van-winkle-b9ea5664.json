@@ -1,0 +1,64 @@
+{
+ "id": "b9ea5664-a204-4c75-9320-600e0d1ec70f",
+ "name": "TEEGARDEN/VAN WINKLE",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "teegarden",
+   "van",
+   "winkle"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2b4e9b15-4a2b-4332-8415-ec3be3425b2a",
+      "name": "Teegarden & Van Winkle"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "god love and rock and roll",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2b4e9b15-4a2b-4332-8415-ec3be3425b2a",
+        "name": "Teegarden & Van Winkle"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

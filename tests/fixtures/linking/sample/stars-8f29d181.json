@@ -1,0 +1,78 @@
+{
+ "id": "8f29d181-3cd4-4abe-aa4b-a913fd6ac733",
+ "name": "STARS",
+ "plays": 9,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:5aeb21a3-4606-4a0d-8369-50c768d1e99a": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stars"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5aeb21a3-4606-4a0d-8369-50c768d1e99a",
+      "name": "Stars"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ageless beauty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5aeb21a3-4606-4a0d-8369-50c768d1e99a",
+        "name": "Stars"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   },
+   {
+    "title": "set yourself on fire",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5aeb21a3-4606-4a0d-8369-50c768d1e99a",
+        "name": "Stars"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

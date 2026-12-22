@@ -1,0 +1,136 @@
+{
+ "id": "d1feba31-2ae5-45ba-b68a-b2522276f366",
+ "name": "JAMIE FOXX",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jamie",
+   "foxx"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:15a5da16-8b89-4047-aefe-81473c97b5b2",
+      "name": "Jamie Foxx"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:15a5da16-8b89-4047-aefe-81473c97b5b2",
+      "name": "Jamie Foxx"
+     },
+     {
+      "key": "mbid:ce55e49a-32f4-4757-9849-bf04d06d5fcc",
+      "name": "T‐Pain"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "t-pain"
+     ],
+     "bystanders": [
+      "mbid:ce55e49a-32f4-4757-9849-bf04d06d5fcc"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blame it f t pain and yung joc",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:15a5da16-8b89-4047-aefe-81473c97b5b2",
+        "name": "Jamie Foxx"
+       },
+       {
+        "key": "mbid:ce55e49a-32f4-4757-9849-bf04d06d5fcc",
+        "name": "T‐Pain"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:15a5da16-8b89-4047-aefe-81473c97b5b2",
+        "name": "Jamie Foxx"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bea235a0-db63-44b1-881e-264d25791f5a",
+        "name": "Juelz Santana"
+       },
+       {
+        "key": "mbid:15a5da16-8b89-4047-aefe-81473c97b5b2",
+        "name": "Jamie Foxx"
+       },
+       {
+        "key": "mbid:ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dcad99e7-3c3e-4c78-bf8a-68203e17da48",
+        "name": "Jeezy"
+       },
+       {
+        "key": "mbid:15a5da16-8b89-4047-aefe-81473c97b5b2",
+        "name": "Jamie Foxx"
+       },
+       {
+        "key": "mbid:cc6ef26d-740b-4530-bdc6-70409a80bd34",
+        "name": "Screwww"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

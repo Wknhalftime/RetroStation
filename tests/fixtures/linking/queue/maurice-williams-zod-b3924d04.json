@@ -1,0 +1,26 @@
+{
+ "id": "b3924d04-bdfd-459c-9e9b-85cf039d6f05",
+ "name": "MAURICE WILLIAMS/ZOD",
+ "plays": 243,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "maurice",
+   "williams",
+   "zod"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

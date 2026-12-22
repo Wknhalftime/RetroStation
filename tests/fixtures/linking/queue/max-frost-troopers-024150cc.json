@@ -1,0 +1,64 @@
+{
+ "id": "024150cc-e779-4c76-8104-b7b57a5133b5",
+ "name": "MAX FROST/TROOPERS",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "max",
+   "frost",
+   "troopers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a0e47ac3-ed1a-456a-adb8-9b478d5576a8",
+      "name": "Max Frost & the Troopers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shape of things to come",
+    "acts": 1,
+    "holder": "mbid:020bfbb4-05c3-4c86-b372-17825c262094",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a0e47ac3-ed1a-456a-adb8-9b478d5576a8",
+        "name": "Max Frost & the Troopers"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

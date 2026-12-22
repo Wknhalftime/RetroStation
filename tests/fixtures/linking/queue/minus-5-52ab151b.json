@@ -1,0 +1,78 @@
+{
+ "id": "52ab151b-cbd5-4794-bc6f-49e141654c0a",
+ "name": "MINUS 5",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "minus",
+   "5"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7acfc09d-1b3b-4524-aff0-c705844109c6",
+      "name": "The Minus 5"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "retrieval of you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7acfc09d-1b3b-4524-aff0-c705844109c6",
+        "name": "The Minus 5"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "lyrical stance",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7acfc09d-1b3b-4524-aff0-c705844109c6",
+        "name": "The Minus 5"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

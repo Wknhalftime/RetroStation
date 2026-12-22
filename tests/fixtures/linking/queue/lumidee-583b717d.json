@@ -1,0 +1,132 @@
+{
+ "id": "583b717d-1eb5-4081-b89a-980e766f653e",
+ "name": "LUMIDEE",
+ "plays": 272,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lumidee"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0fc6441d-ee08-4088-8a70-1d6ed2ad5a35",
+      "name": "Lumidee"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "never leave you uh oooh",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0fc6441d-ee08-4088-8a70-1d6ed2ad5a35",
+        "name": "Lumidee"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "crashin a party",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0fc6441d-ee08-4088-8a70-1d6ed2ad5a35",
+        "name": "Lumidee"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0fc6441d-ee08-4088-8a70-1d6ed2ad5a35",
+        "name": "Lumidee"
+       },
+       {
+        "key": "mbid:812d3015-2f4c-4fa7-bd7d-30ec4beb2c82",
+        "name": "N.O.R.E."
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0fc6441d-ee08-4088-8a70-1d6ed2ad5a35",
+        "name": "Lumidee"
+       },
+       {
+        "key": "mbid:2e0d05e0-d147-46e6-be51-8ffed2a9e0da",
+        "name": "Kool Savas"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0fc6441d-ee08-4088-8a70-1d6ed2ad5a35",
+        "name": "Lumidee"
+       },
+       {
+        "key": "mbid:812d3015-2f4c-4fa7-bd7d-30ec4beb2c82",
+        "name": "N.O.R.E."
+       },
+       {
+        "key": "mbid:ad60c68b-cdb2-4f50-b907-d58925dcff83",
+        "name": "DJ Tedsmooth"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0fc6441d-ee08-4088-8a70-1d6ed2ad5a35",
+        "name": "Lumidee"
+       },
+       {
+        "key": "mbid:d6414aaa-3cef-4176-9fe7-ec693babe6f4",
+        "name": "Thundastorm"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": "7106e0a4-781a-4ba0-ab2f-c8d2fa8b9829",
+ "name": "DAVE CARTER/ TRACY GRAMMER",
+ "plays": 9,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:6680d1ff-4631-4d23-a1ac-d87c96582a0f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dave",
+   "carter",
+   "tracy",
+   "grammer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6680d1ff-4631-4d23-a1ac-d87c96582a0f",
+      "name": "Dave Carter & Tracy Grammer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "crocodile man",
+    "acts": 1,
+    "holder": "mbid:0667bf87-1c76-46e7-bb06-9e8bf8fb5ff8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6680d1ff-4631-4d23-a1ac-d87c96582a0f",
+        "name": "Dave Carter & Tracy Grammer"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "ordinary town",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6680d1ff-4631-4d23-a1ac-d87c96582a0f",
+        "name": "Dave Carter & Tracy Grammer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

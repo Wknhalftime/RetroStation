@@ -1,0 +1,78 @@
+{
+ "id": "b9eaa5a1-59f4-49e2-9ccc-48b17873dcc6",
+ "name": "COWBOY MOUTH",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cowboy",
+   "mouth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7f76ddd0-fd30-470b-918e-9fd816d98291",
+      "name": "Cowboy Mouth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "jenny says",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f76ddd0-fd30-470b-918e-9fd816d98291",
+        "name": "Cowboy Mouth"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   },
+   {
+    "title": "how do you tell someone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f76ddd0-fd30-470b-918e-9fd816d98291",
+        "name": "Cowboy Mouth"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

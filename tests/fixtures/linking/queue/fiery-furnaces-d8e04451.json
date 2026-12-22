@@ -1,0 +1,78 @@
+{
+ "id": "d8e04451-ba03-43d9-91ff-c64f92bb117a",
+ "name": "FIERY FURNACES",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fiery",
+   "furnaces"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2c916f95-f6ba-46fa-b9d8-dc0d9379f603",
+      "name": "The Fiery Furnaces"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "crystal clear",
+    "acts": 1,
+    "holder": "artist:fb511b12-d62e-40f8-a73b-a92de5206d3b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c916f95-f6ba-46fa-b9d8-dc0d9379f603",
+        "name": "The Fiery Furnaces"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "dont dance her down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c916f95-f6ba-46fa-b9d8-dc0d9379f603",
+        "name": "The Fiery Furnaces"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

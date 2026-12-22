@@ -1,0 +1,38 @@
+{
+ "id": "3575c889-0c31-4dd6-a7aa-c887fcff879b",
+ "name": "WAKE THE DEAD",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wake",
+   "dead"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "boys of ballinfad us blues",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "ripple if i knew the way",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

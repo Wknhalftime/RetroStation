@@ -1,0 +1,78 @@
+{
+ "id": "7520f5df-cb90-46f9-ba50-862ee66882cd",
+ "name": "OPERATION IVY",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "operation",
+   "ivy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:931e1d1f-6b2f-4ff8-9f70-aa537210cd46",
+      "name": "Operation Ivy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "unity",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:931e1d1f-6b2f-4ff8-9f70-aa537210cd46",
+        "name": "Operation Ivy"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   },
+   {
+    "title": "sound system",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:931e1d1f-6b2f-4ff8-9f70-aa537210cd46",
+        "name": "Operation Ivy"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

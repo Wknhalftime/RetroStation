@@ -1,0 +1,62 @@
+{
+ "id": "19c67e53-bb8e-4c78-88a9-221931e8c28b",
+ "name": "SUBURBAN LAWNS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "suburban",
+   "lawns"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f2e5a6f8-e72e-46a7-8e2e-34960339220a",
+      "name": "Suburban Lawns"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "janitor",
+    "acts": 1,
+    "holder": "mbid:f70ee0c3-8ce0-4ca6-9208-06b60bc69e27",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2e5a6f8-e72e-46a7-8e2e-34960339220a",
+        "name": "Suburban Lawns"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

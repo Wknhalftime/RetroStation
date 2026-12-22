@@ -1,0 +1,77 @@
+{
+ "id": "47122506-2b6a-4190-903d-ca1afcb9851c",
+ "name": "FIRE FROM THE GODS",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fire",
+   "from",
+   "gods"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6a366a9c-6e64-4a0f-939a-7118a699fd6e",
+      "name": "Fire From the Gods"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thousand lifetimes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6a366a9c-6e64-4a0f-939a-7118a699fd6e",
+        "name": "Fire From the Gods"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6a366a9c-6e64-4a0f-939a-7118a699fd6e",
+        "name": "Fire From the Gods"
+       },
+       {
+        "key": "mbid:abb02816-9228-465c-a354-58418fb3b503",
+        "name": "Corey Glover"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

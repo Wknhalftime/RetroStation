@@ -1,0 +1,37 @@
+{
+ "id": "6c1baa26-c09d-4a4d-9610-4f376924c6c5",
+ "name": "LONG-VIEW",
+ "plays": 53,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "long-view"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "when you sleep",
+    "acts": 1,
+    "holder": "mbid:fa7b9055-3703-473a-8a09-adf2fe031a24",
+    "hits": []
+   },
+   {
+    "title": "further",
+    "acts": 1,
+    "holder": "mbid:6c2513a5-9744-44f8-ad38-a3be6b9c95bb",
+    "hits": []
+   }
+  ]
+ }
+}

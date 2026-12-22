@@ -1,0 +1,91 @@
+{
+ "id": "92bde9c3-b524-48c7-8d7d-54fb30274ac1",
+ "name": "JUDAH & THE LION",
+ "plays": 416,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "judah",
+   "lion"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a71da6f9-655d-4029-8c1c-5dc351632734",
+      "name": "Judah & the Lion"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "take it all back",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a71da6f9-655d-4029-8c1c-5dc351632734",
+        "name": "Judah & the Lion"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a71da6f9-655d-4029-8c1c-5dc351632734",
+        "name": "Judah & the Lion"
+       },
+       {
+        "key": "mbid:c5c2f1bb-09db-429f-8f77-ed9dfe39a36b",
+        "name": "NEEDTOBREATHE"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "suit and jacket",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a71da6f9-655d-4029-8c1c-5dc351632734",
+        "name": "Judah & the Lion"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

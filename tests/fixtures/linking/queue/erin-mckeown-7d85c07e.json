@@ -1,0 +1,78 @@
+{
+ "id": "7d85c07e-e254-4610-a13e-e7ebc4b0f779",
+ "name": "ERIN MCKEOWN",
+ "plays": 53,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "erin",
+   "mckeown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3f55dbb0-8ba0-4eda-b4dd-5a9169c5d29c",
+      "name": "Erin McKeown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "to the stars",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3f55dbb0-8ba0-4eda-b4dd-5a9169c5d29c",
+        "name": "Erin McKeown"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "slung lo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3f55dbb0-8ba0-4eda-b4dd-5a9169c5d29c",
+        "name": "Erin McKeown"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

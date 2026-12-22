@@ -1,0 +1,108 @@
+{
+ "id": "55ca2658-41d2-4e17-b797-e9c570e24235",
+ "name": "ROBERT GORDON/LINK WRAY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robert",
+   "gordon",
+   "link",
+   "wray"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:259a8d5f-d323-4b1c-897a-35ffdd7922c5",
+      "name": "Robert Gordon"
+     },
+     {
+      "key": "mbid:1c1c86a2-7850-47ac-8771-ae6359bae2b7",
+      "name": "Link Wray"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the way i walk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:259a8d5f-d323-4b1c-897a-35ffdd7922c5",
+        "name": "Robert Gordon"
+       },
+       {
+        "key": "mbid:1c1c86a2-7850-47ac-8771-ae6359bae2b7",
+        "name": "Link Wray"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:259a8d5f-d323-4b1c-897a-35ffdd7922c5",
+        "name": "Robert Gordon"
+       },
+       {
+        "key": "mbid:1c1c86a2-7850-47ac-8771-ae6359bae2b7",
+        "name": "Link Wray"
+       },
+       {
+        "key": "mbid:74023430-99ac-4517-b7a6-f0cf0120a47d",
+        "name": "Chris Spedding"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:259a8d5f-d323-4b1c-897a-35ffdd7922c5",
+        "name": "Robert Gordon"
+       },
+       {
+        "key": "mbid:1c1c86a2-7850-47ac-8771-ae6359bae2b7",
+        "name": "Link Wray"
+       },
+       {
+        "key": "mbid:f1de33ff-cbb1-4f61-a81b-5136c37ae3ca",
+        "name": "The Wildcats"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

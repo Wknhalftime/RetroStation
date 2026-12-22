@@ -1,0 +1,78 @@
+{
+ "id": "4fef97f5-1ed8-4420-89c6-83166ea8c2b9",
+ "name": "CARRIE RODRIGUEZ",
+ "plays": 40,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "carrie",
+   "rodriguez"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8b71f82a-fad7-4bd3-86b9-d2cf6961c12b",
+      "name": "Carrie Rodriguez"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "seven angels on a bicycle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8b71f82a-fad7-4bd3-86b9-d2cf6961c12b",
+        "name": "Carrie Rodriguez"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "50s french movie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8b71f82a-fad7-4bd3-86b9-d2cf6961c12b",
+        "name": "Carrie Rodriguez"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

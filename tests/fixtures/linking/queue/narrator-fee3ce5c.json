@@ -1,0 +1,60 @@
+{
+ "id": "fee3ce5c-af66-4437-8bf6-e5b8d7ee4951",
+ "name": "NARRATOR",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "narrator"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a8f5f713-b2cd-45b6-aeca-42bbad35b960",
+      "name": "The Narrator"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "aurora",
+    "acts": 1,
+    "holder": "mbid:67f66c07-6e61-4026-ade5-7e782fad3a5d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a8f5f713-b2cd-45b6-aeca-42bbad35b960",
+        "name": "The Narrator"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

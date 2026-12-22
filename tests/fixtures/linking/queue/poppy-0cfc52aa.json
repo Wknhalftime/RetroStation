@@ -1,0 +1,60 @@
+{
+ "id": "0cfc52aa-bdd6-4cd2-86e5-5b514db7ca4e",
+ "name": "POPPY",
+ "plays": 1443,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "poppy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ad8190b-d2fd-46f8-a3d9-c0f55c034976",
+      "name": "Poppy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "new way out",
+      "acts": 1
+     },
+     {
+      "title": "time will tell",
+      "acts": 1
+     },
+     {
+      "title": "the cost of giving up",
+      "acts": 1
+     },
+     {
+      "title": "dying to forget",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

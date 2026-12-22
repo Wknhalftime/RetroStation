@@ -1,0 +1,151 @@
+{
+ "id": "882d7ecf-33d4-4ff6-b288-23e74cf97458",
+ "name": "BROOKE VALENTINE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brooke",
+   "valentine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:99d4a7bd-198c-4561-b87b-0cc162a43669",
+      "name": "Brooke Valentine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:99d4a7bd-198c-4561-b87b-0cc162a43669",
+      "name": "Brooke Valentine"
+     },
+     {
+      "key": "mbid:9724aa19-fdf9-49d0-9f9d-944e462e2a5c",
+      "name": "Big Boi"
+     },
+     {
+      "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+      "name": "Lil Jon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "big",
+      "boi",
+      "lil",
+      "jon"
+     ],
+     "bystanders": [
+      "mbid:9724aa19-fdf9-49d0-9f9d-944e462e2a5c",
+      "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i want you dead",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:99d4a7bd-198c-4561-b87b-0cc162a43669",
+        "name": "Brooke Valentine"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "girlfight f big boi and lil jon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:99d4a7bd-198c-4561-b87b-0cc162a43669",
+        "name": "Brooke Valentine"
+       },
+       {
+        "key": "mbid:9724aa19-fdf9-49d0-9f9d-944e462e2a5c",
+        "name": "Big Boi"
+       },
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:99d4a7bd-198c-4561-b87b-0cc162a43669",
+        "name": "Brooke Valentine"
+       },
+       {
+        "key": "mbid:aad01d32-d547-4823-b20c-9bd7990e7a63",
+        "name": "Ms. B’Havin"
+       },
+       {
+        "key": "mbid:f545eed4-cd4c-40a3-89c0-edf4d195e52e",
+        "name": "Da Brat"
+       },
+       {
+        "key": "mbid:1e882508-f664-4abb-919a-8e266f2fad63",
+        "name": "Remy Ma"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:99d4a7bd-198c-4561-b87b-0cc162a43669",
+        "name": "Brooke Valentine"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

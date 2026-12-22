@@ -1,0 +1,76 @@
+{
+ "id": "576ee6d5-a9b6-478a-80e0-f5ecf90f0c76",
+ "name": "MERAUDER",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "merauder"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:395d7f1c-a912-4d0a-adc2-4510e8a53ee0",
+      "name": "Merauder"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "besiege the masses",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:395d7f1c-a912-4d0a-adc2-4510e8a53ee0",
+        "name": "Merauder"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "master killer",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:395d7f1c-a912-4d0a-adc2-4510e8a53ee0",
+        "name": "Merauder"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

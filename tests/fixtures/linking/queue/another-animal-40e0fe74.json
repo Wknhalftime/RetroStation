@@ -1,0 +1,78 @@
+{
+ "id": "40e0fe74-6425-42f0-a359-19f23b46c46c",
+ "name": "ANOTHER ANIMAL",
+ "plays": 841,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "another",
+   "animal"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:18e523f2-a38c-4aed-acbf-91ecc2ed0252",
+      "name": "Another Animal"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "broken again",
+    "acts": 1,
+    "holder": "mbid:17e137fb-59e5-4fd7-af48-afc34995396c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:18e523f2-a38c-4aed-acbf-91ecc2ed0252",
+        "name": "Another Animal"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "amends",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:18e523f2-a38c-4aed-acbf-91ecc2ed0252",
+        "name": "Another Animal"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

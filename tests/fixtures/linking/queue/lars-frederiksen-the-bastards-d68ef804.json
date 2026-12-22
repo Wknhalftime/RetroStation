@@ -1,0 +1,70 @@
+{
+ "id": "d68ef804-8162-45f7-884e-9f9f41cc9541",
+ "name": "LARS FREDERIKSEN/THE BASTARDS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lars",
+   "frederiksen",
+   "bastards"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f3a090bf-6173-42d7-86f5-7fcdeaabfc58",
+      "name": "Lars Frederiksen and the Bastards"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "1 percent",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "dead american",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f3a090bf-6173-42d7-86f5-7fcdeaabfc58",
+        "name": "Lars Frederiksen and the Bastards"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

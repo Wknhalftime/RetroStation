@@ -1,0 +1,63 @@
+{
+ "id": "ce83660b-44da-45f1-b000-7f348efb8270",
+ "name": "Frozen Soul/Matthew K. Heafy",
+ "plays": 1,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:6aef178d-db24-4f6b-b0b7-e8e4d3a78d5a": "right",
+  "mbid:6bba25e7-c470-4917-9f6b-f8501d8caadc": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frozen",
+   "soul",
+   "matthew",
+   "k",
+   "heafy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6bba25e7-c470-4917-9f6b-f8501d8caadc",
+      "name": "Frozen Soul"
+     },
+     {
+      "key": "mbid:6aef178d-db24-4f6b-b0b7-e8e4d3a78d5a",
+      "name": "Matthew K. Heafy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "glacial domination",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

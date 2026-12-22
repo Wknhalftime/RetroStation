@@ -1,0 +1,89 @@
+{
+ "id": "944a4b59-514a-440e-8b81-849f671ba24f",
+ "name": "SPARKS",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sparks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f319b57a-a494-40f6-a467-3d196d3484e6",
+      "name": "Sparks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "perfume",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f319b57a-a494-40f6-a467-3d196d3484e6",
+        "name": "Sparks"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "aeroflot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f319b57a-a494-40f6-a467-3d196d3484e6",
+        "name": "Sparks"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5808ee6f-5023-45eb-88a6-5df814f6f5fa",
+        "name": "The Slightest Bits"
+       },
+       {
+        "key": "mbid:656acafa-6ddd-4d56-9fdf-9dc99abbf7fa",
+        "name": "Sparks"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

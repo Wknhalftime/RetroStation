@@ -1,0 +1,53 @@
+{
+ "id": "8b727d02-ef42-416a-90bf-411122dd7f6d",
+ "name": "JERRY HARRISON",
+ "plays": 43,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jerry",
+   "harrison"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "artist:3a07334d-fac1-4a9b-a886-3cfa20b35d3c",
+      "name": "Jerry Harrison: Casual Gods"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "casual",
+      "gods"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "flying under radar",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "9f8d6e91-f009-48c5-9582-4d4585827147",
+ "name": "FILTER/CRYSTAL METHOD",
+ "plays": 147,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "filter",
+   "crystal",
+   "method"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6ae51665-8261-4ae5-883f-1899651ad31b",
+      "name": "Filter"
+     },
+     {
+      "key": "mbid:aaf09f31-bb5c-43e5-9f54-bb6554c33a71",
+      "name": "The Crystal Method"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "cant you trip like i do",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "94601a80-03b3-4442-a3c0-a99609f04412",
+ "name": "GRAHAM COXON",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "graham",
+   "coxon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fb56cc34-2ab1-4621-ac18-9bf2895e5f4f",
+      "name": "Graham Coxon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "freakin out",
+    "acts": 1,
+    "holder": "mbid:38ed4923-005f-4ba0-baf7-749269dfea29",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb56cc34-2ab1-4621-ac18-9bf2895e5f4f",
+        "name": "Graham Coxon"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "5a2ed8a4-5055-4b72-8611-341cfe3486c2",
+ "name": "HOWLING BELLS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "howling",
+   "bells"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:297d747a-c027-495a-ac6b-711edffde045",
+      "name": "Howling Bells"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lets be kids",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:297d747a-c027-495a-ac6b-711edffde045",
+        "name": "Howling Bells"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "nightingale",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:297d747a-c027-495a-ac6b-711edffde045",
+        "name": "Howling Bells"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

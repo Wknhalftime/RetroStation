@@ -1,0 +1,76 @@
+{
+ "id": "1cd40bbb-75c5-42c8-ac3b-d2a82e3314c7",
+ "name": "ENTOMBED",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "entombed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:61b99cc4-06cd-4ad5-9bac-950b2daef9cc",
+      "name": "Entombed"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "left hand path",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:61b99cc4-06cd-4ad5-9bac-950b2daef9cc",
+        "name": "Entombed"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "wolverine blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:61b99cc4-06cd-4ad5-9bac-950b2daef9cc",
+        "name": "Entombed"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

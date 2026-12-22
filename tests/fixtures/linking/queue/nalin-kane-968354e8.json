@@ -1,0 +1,114 @@
+{
+ "id": "968354e8-5173-45cd-aa8a-9b5427471d1d",
+ "name": "NALIN & KANE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nalin",
+   "kane"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3fff189a-1113-4006-b5a1-31382bd16bc2",
+      "name": "Nalin & Kane"
+     },
+     {
+      "key": "mbid:31ad137b-8107-40fe-8eef-b4370b3a9cff",
+      "name": "Denis the Menace"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "denis",
+      "menace"
+     ],
+     "bystanders": [
+      "mbid:31ad137b-8107-40fe-8eef-b4370b3a9cff"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cruising",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3fff189a-1113-4006-b5a1-31382bd16bc2",
+        "name": "Nalin & Kane"
+       },
+       {
+        "key": "mbid:31ad137b-8107-40fe-8eef-b4370b3a9cff",
+        "name": "Denis the Menace"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3fff189a-1113-4006-b5a1-31382bd16bc2",
+        "name": "Nalin & Kane"
+       },
+       {
+        "key": "mbid:31ad137b-8107-40fe-8eef-b4370b3a9cff",
+        "name": "Denis the Menace"
+       },
+       {
+        "key": "mbid:4939dfab-2d9f-462a-aa12-8ff648248063",
+        "name": "Alexandra Prince"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3fff189a-1113-4006-b5a1-31382bd16bc2",
+        "name": "Nalin & Kane"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3fff189a-1113-4006-b5a1-31382bd16bc2",
+        "name": "Nalin & Kane"
+       },
+       {
+        "key": "mbid:4939dfab-2d9f-462a-aa12-8ff648248063",
+        "name": "Alexandra Prince"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

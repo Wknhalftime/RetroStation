@@ -1,0 +1,76 @@
+{
+ "id": "a1deaaaa-a921-4cad-a752-886be2afb7b6",
+ "name": "DEEPFIELD",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "deepfield"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b6061943-f8a3-442b-9900-6dc733994272",
+      "name": "Deepfield"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b6061943-f8a3-442b-9900-6dc733994272",
+        "name": "Deepfield"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "into the flood",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b6061943-f8a3-442b-9900-6dc733994272",
+        "name": "Deepfield"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

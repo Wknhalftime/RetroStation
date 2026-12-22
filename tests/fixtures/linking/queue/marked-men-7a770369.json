@@ -1,0 +1,62 @@
+{
+ "id": "7a770369-2c5a-4ee5-9a47-54822e6fc1f4",
+ "name": "MARKED MEN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marked",
+   "men"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:73065dd9-0e67-445a-b2e6-b5eed5f50243",
+      "name": "The Marked Men"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all in your head",
+    "acts": 1,
+    "holder": "mbid:22a1f4d7-81ff-4216-ac06-3387da6bc118",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:73065dd9-0e67-445a-b2e6-b5eed5f50243",
+        "name": "The Marked Men"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

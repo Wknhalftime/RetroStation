@@ -1,0 +1,26 @@
+{
+ "id": "f495fdc8-ec02-4d39-a854-3fab034c6bdc",
+ "name": "Vola/Anders Friden",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vola",
+   "anders",
+   "friden"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

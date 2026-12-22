@@ -1,0 +1,76 @@
+{
+ "id": "4bdb2953-a7df-405a-b585-299ba050cd67",
+ "name": "MANOWAR",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "manowar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:00eeed6b-5897-4359-8347-b8cd28375331",
+      "name": "Manowar"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blow your speakers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:00eeed6b-5897-4359-8347-b8cd28375331",
+        "name": "Manowar"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "all men play on 10",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:00eeed6b-5897-4359-8347-b8cd28375331",
+        "name": "Manowar"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

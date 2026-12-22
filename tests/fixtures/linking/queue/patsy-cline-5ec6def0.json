@@ -1,0 +1,78 @@
+{
+ "id": "5ec6def0-45b4-4ec5-986e-9b5a9f9da7cc",
+ "name": "PATSY CLINE",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "patsy",
+   "cline"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad82dd72-0df3-4a09-8d7a-1af9c9e80522",
+      "name": "Patsy Cline"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i fall to pieces",
+    "acts": 1,
+    "holder": "artist:d0a051b8-ada4-4a5e-a2c7-8594accb2f81",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad82dd72-0df3-4a09-8d7a-1af9c9e80522",
+        "name": "Patsy Cline"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "in care of the blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad82dd72-0df3-4a09-8d7a-1af9c9e80522",
+        "name": "Patsy Cline"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

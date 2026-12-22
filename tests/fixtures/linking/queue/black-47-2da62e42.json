@@ -1,0 +1,78 @@
+{
+ "id": "2da62e42-fc52-4223-a7c8-f113427965a1",
+ "name": "BLACK 47",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "47"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:355ac0da-ab94-48c2-badd-41f3986041cd",
+      "name": "Black 47"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "40 shades of blue",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:355ac0da-ab94-48c2-badd-41f3986041cd",
+        "name": "Black 47"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "green suede shoes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:355ac0da-ab94-48c2-badd-41f3986041cd",
+        "name": "Black 47"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

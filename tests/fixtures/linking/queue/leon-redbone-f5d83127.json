@@ -1,0 +1,68 @@
+{
+ "id": "f5d83127-84f4-42f6-831a-476b07897c42",
+ "name": "LEON REDBONE",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "leon",
+   "redbone"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:954dd6e2-ee1a-4004-a8f5-fc3ac0505a5d",
+      "name": "Leon Redbone"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "theres no place like home",
+    "acts": 1,
+    "holder": "mbid:c9e45157-2099-4353-ad25-abc4c7dc8a42",
+    "hits": []
+   },
+   {
+    "title": "seduced",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:954dd6e2-ee1a-4004-a8f5-fc3ac0505a5d",
+        "name": "Leon Redbone"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "1b4e1298-c30e-4a58-aaa5-a41aa9f8eda9",
+ "name": "PRETTY BOY FLOYD",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pretty",
+   "boy",
+   "floyd"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:43255c3f-521c-4767-b8c3-f3e3c1f8186f",
+      "name": "Pretty Boy Floyd"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "leather boyz with electric",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:43255c3f-521c-4767-b8c3-f3e3c1f8186f",
+        "name": "Pretty Boy Floyd"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

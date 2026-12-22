@@ -1,0 +1,78 @@
+{
+ "id": "4c2bb110-e40c-456a-995d-93c99358923c",
+ "name": "WARBRINGER",
+ "plays": 10,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:089708ec-2c4a-4159-a3da-2fbb8119736e": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "warbringer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:089708ec-2c4a-4159-a3da-2fbb8119736e",
+      "name": "Warbringer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a better world",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:089708ec-2c4a-4159-a3da-2fbb8119736e",
+        "name": "Warbringer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "living weapon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:089708ec-2c4a-4159-a3da-2fbb8119736e",
+        "name": "Warbringer"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

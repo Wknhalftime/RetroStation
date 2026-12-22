@@ -1,0 +1,80 @@
+{
+ "id": "ae64a158-825c-43c4-a524-b2ce2cc52a10",
+ "name": "SULLY ERNA",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:0d4c8428-9355-44db-af56-ec8523f20258": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sully",
+   "erna"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0d4c8428-9355-44db-af56-ec8523f20258",
+      "name": "Sully Erna"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "avalon",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0d4c8428-9355-44db-af56-ec8523f20258",
+        "name": "Sully Erna"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "broken road",
+    "acts": 1,
+    "holder": "mbid:6f81a7dc-be31-4498-ae95-6d994ffec614",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0d4c8428-9355-44db-af56-ec8523f20258",
+        "name": "Sully Erna"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

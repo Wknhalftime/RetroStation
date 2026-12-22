@@ -1,0 +1,74 @@
+{
+ "id": "d85f8bb0-4b32-4301-bb02-ae87ec81fc8b",
+ "name": "SICK PUPPIES",
+ "plays": 6212,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sick",
+   "puppies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:86f78011-5087-48d2-8922-c381d2eb0c40",
+      "name": "Sick Puppies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "youre going down",
+      "acts": 1
+     },
+     {
+      "title": "odd one",
+      "acts": 1
+     },
+     {
+      "title": "theres no going back",
+      "acts": 1
+     },
+     {
+      "title": "going places",
+      "acts": 1
+     },
+     {
+      "title": "gunfight",
+      "acts": 2
+     },
+     {
+      "title": "die to save you",
+      "acts": 1
+     },
+     {
+      "title": "white balloons",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "5dec638a-954d-4e41-b5a3-7995fea3aed2",
+ "name": "EVERLY BROTHERS",
+ "plays": 1614,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "everly",
+   "brothers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:091ec508-877f-4e3c-92a3-10903bbbc7ad",
+      "name": "The Everly Brothers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wake up little susie",
+    "acts": 1,
+    "holder": "mbid:5d02f264-e225-41ff-83f7-d9b1f0b1874a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:091ec508-877f-4e3c-92a3-10903bbbc7ad",
+        "name": "The Everly Brothers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "bye bye love",
+    "acts": 1,
+    "holder": "mbid:092b603f-eb4c-4958-b10e-02420de5885b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:091ec508-877f-4e3c-92a3-10903bbbc7ad",
+        "name": "The Everly Brothers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

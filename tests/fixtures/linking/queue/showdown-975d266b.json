@@ -1,0 +1,76 @@
+{
+ "id": "975d266b-3947-4b29-a2a8-4cc996ab3bd8",
+ "name": "SHOWDOWN",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "showdown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0f1c6164-8ab1-4410-a788-358d63816154",
+      "name": "The Showdown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the hammer of the gods",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f1c6164-8ab1-4410-a788-358d63816154",
+        "name": "The Showdown"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "temptation come my way",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f1c6164-8ab1-4410-a788-358d63816154",
+        "name": "The Showdown"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

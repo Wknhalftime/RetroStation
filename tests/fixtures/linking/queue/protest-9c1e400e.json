@@ -1,0 +1,60 @@
+{
+ "id": "9c1e400e-c45a-45ff-8a22-192679a0c259",
+ "name": "PROTEST",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "protest"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:156db8ff-a28b-4922-9644-6924bd764ce3",
+      "name": "The Protest"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "vicious cycle",
+    "acts": 1,
+    "holder": "mbid:823ed9ad-3412-47dc-9caf-b7be02121fcf",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:156db8ff-a28b-4922-9644-6924bd764ce3",
+        "name": "The Protest"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

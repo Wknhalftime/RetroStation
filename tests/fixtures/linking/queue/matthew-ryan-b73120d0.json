@@ -1,0 +1,91 @@
+{
+ "id": "b73120d0-76fe-4306-a694-6a5799b170c1",
+ "name": "MATTHEW RYAN",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "matthew",
+   "ryan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4a438422-be3a-4359-98de-4d1d62ae1860",
+      "name": "Matthew Ryan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the little things",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a438422-be3a-4359-98de-4d1d62ae1860",
+        "name": "Matthew Ryan"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4a438422-be3a-4359-98de-4d1d62ae1860",
+        "name": "Matthew Ryan"
+       },
+       {
+        "key": "mbid:7ba4f696-857f-413c-bd4c-9be02b076609",
+        "name": "Kevin Teel"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "return to me",
+    "acts": 1,
+    "holder": "artist:ba180391-7f08-4dec-97ac-2eeb19cdb895",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a438422-be3a-4359-98de-4d1d62ae1860",
+        "name": "Matthew Ryan"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

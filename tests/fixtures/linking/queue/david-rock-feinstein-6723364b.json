@@ -1,0 +1,78 @@
+{
+ "id": "6723364b-a177-4a50-b36a-c7f178dfb143",
+ "name": "DAVID ROCK FEINSTEIN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "rock",
+   "feinstein"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9743778e-7d66-4797-af68-72efb67ae615",
+      "name": "David “Rock” Feinstein"
+     },
+     {
+      "key": "mbid:fc4953aa-6bf4-4f1f-8e47-5ac79ca428e2",
+      "name": "Ronnie James Dio"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "ronnie",
+      "james",
+      "dio"
+     ],
+     "bystanders": [
+      "mbid:fc4953aa-6bf4-4f1f-8e47-5ac79ca428e2"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "metal will never die",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9743778e-7d66-4797-af68-72efb67ae615",
+        "name": "David “Rock” Feinstein"
+       },
+       {
+        "key": "mbid:fc4953aa-6bf4-4f1f-8e47-5ac79ca428e2",
+        "name": "Ronnie James Dio"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

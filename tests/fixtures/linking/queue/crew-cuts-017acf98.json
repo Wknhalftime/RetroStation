@@ -1,0 +1,63 @@
+{
+ "id": "017acf98-6439-4af0-806d-629df39a523c",
+ "name": "CREW-CUTS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crew-cuts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:68db4a20-974e-463a-b5e0-2b62a7590092",
+      "name": "The Crew Cuts"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "crew",
+      "cuts"
+     ],
+     "bystanders": [
+      "mbid:68db4a20-974e-463a-b5e0-2b62a7590092"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sh boom",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:68db4a20-974e-463a-b5e0-2b62a7590092",
+        "name": "The Crew Cuts"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

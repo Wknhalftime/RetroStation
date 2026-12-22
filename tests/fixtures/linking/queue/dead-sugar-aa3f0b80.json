@@ -1,0 +1,78 @@
+{
+ "id": "aa3f0b80-c4d9-490e-8ba8-dc15bcb53ee2",
+ "name": "DEAD SUGAR",
+ "plays": 261,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dead",
+   "sugar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f9e5905b-f021-4ae6-9378-fb2ea5ac402c",
+      "name": "DEAD SUGAR"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "inland the prey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f9e5905b-f021-4ae6-9378-fb2ea5ac402c",
+        "name": "DEAD SUGAR"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "coma",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f9e5905b-f021-4ae6-9378-fb2ea5ac402c",
+        "name": "DEAD SUGAR"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

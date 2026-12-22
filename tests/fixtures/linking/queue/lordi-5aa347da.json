@@ -1,0 +1,73 @@
+{
+ "id": "5aa347da-0e75-465a-968f-dfbe8576cf60",
+ "name": "LORDI",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lordi"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5b4ba6e-6e34-4669-a33b-0d813b4c3d83",
+      "name": "Lordi"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hard rock hallelujah",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5b4ba6e-6e34-4669-a33b-0d813b4c3d83",
+        "name": "Lordi"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b5b4ba6e-6e34-4669-a33b-0d813b4c3d83",
+        "name": "Lordi"
+       },
+       {
+        "key": "mbid:456685ba-73f5-4a8a-a088-eec5223302c5",
+        "name": "Bürger Lars Dietrich"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

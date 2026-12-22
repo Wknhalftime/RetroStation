@@ -1,0 +1,62 @@
+{
+ "id": "16ca6826-e845-444b-8882-3446c2b03f44",
+ "name": "EVERGREEN TERRACE",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "evergreen",
+   "terrace"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9f94e88e-cb13-48b2-8c3d-6ff1181aca80",
+      "name": "Evergreen Terrace"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "everlong",
+    "acts": 1,
+    "holder": "mbid:67f66c07-6e61-4026-ade5-7e782fad3a5d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9f94e88e-cb13-48b2-8c3d-6ff1181aca80",
+        "name": "Evergreen Terrace"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

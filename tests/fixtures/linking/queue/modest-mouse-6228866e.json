@@ -1,0 +1,58 @@
+{
+ "id": "6228866e-61da-4847-821b-0373f3326f92",
+ "name": "MODEST MOUSE",
+ "plays": 1775,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "modest",
+   "mouse"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a96ac800-bfcb-412a-8a63-0a98df600700",
+      "name": "Modest Mouse"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "float on",
+      "acts": 1
+     },
+     {
+      "title": "ocean breathes salty",
+      "acts": 1
+     },
+     {
+      "title": "the view",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

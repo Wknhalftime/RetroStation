@@ -1,0 +1,109 @@
+{
+ "id": "df7991de-6732-4e61-94ff-1ebc65d652e4",
+ "name": "SMOKEY ROBINSON/MIRACLES",
+ "plays": 2776,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "smokey",
+   "robinson",
+   "miracles"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6a4c2d34-7f7f-4f87-b17f-b5540aa840db",
+      "name": "The Miracles"
+     }
+    ],
+    "fit": {
+     "explained": [
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "the tears of a clown",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the tears of a clown",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6a4c2d34-7f7f-4f87-b17f-b5540aa840db",
+        "name": "The Miracles"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c19ff12b-058f-44a8-b245-b0efb4752925",
+        "name": "Smokey Robinson"
+       },
+       {
+        "key": "mbid:6a4c2d34-7f7f-4f87-b17f-b5540aa840db",
+        "name": "The Miracles"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "the tracks of my tears",
+    "acts": 1,
+    "holder": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6a4c2d34-7f7f-4f87-b17f-b5540aa840db",
+        "name": "The Miracles"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c19ff12b-058f-44a8-b245-b0efb4752925",
+        "name": "Smokey Robinson"
+       },
+       {
+        "key": "mbid:6a4c2d34-7f7f-4f87-b17f-b5540aa840db",
+        "name": "The Miracles"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

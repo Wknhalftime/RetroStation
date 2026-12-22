@@ -1,0 +1,78 @@
+{
+ "id": "5b38f6af-f7f5-4001-a1f1-b01a1283131b",
+ "name": "CRO-MAGS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:9ffa627f-32c2-4cb1-bfad-00cf348abc70": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cro-mags"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9ffa627f-32c2-4cb1-bfad-00cf348abc70",
+      "name": "Cro‐Mags"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wired for chaos",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9ffa627f-32c2-4cb1-bfad-00cf348abc70",
+        "name": "Cro‐Mags"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "dont tread on me",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9ffa627f-32c2-4cb1-bfad-00cf348abc70",
+        "name": "Cro‐Mags"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

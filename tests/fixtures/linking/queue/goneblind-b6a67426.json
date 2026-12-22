@@ -1,0 +1,60 @@
+{
+ "id": "b6a67426-b320-45aa-9d4e-ff7b6bd90780",
+ "name": "GONEBLIND",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "goneblind"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f9960011-2cd8-483e-9e24-85b913d774c1",
+      "name": "Goneblind"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "remnants",
+    "acts": 1,
+    "holder": "mbid:4bb4e4e4-5f66-4509-98af-62dbb90c45c5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f9960011-2cd8-483e-9e24-85b913d774c1",
+        "name": "Goneblind"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

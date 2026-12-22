@@ -1,0 +1,76 @@
+{
+ "id": "4caf36fa-5f2e-4abc-b79e-4b86b051f7df",
+ "name": "SPIRITUALIZED",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "spiritualized"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:65041e06-83d2-4987-ae52-c17a915fc82a",
+      "name": "Spiritualized"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "do it all over again",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:65041e06-83d2-4987-ae52-c17a915fc82a",
+        "name": "Spiritualized"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "stop your crying",
+    "acts": 1,
+    "holder": "artist:e1ddf791-c1ff-463e-b8c7-3b5416139830",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:65041e06-83d2-4987-ae52-c17a915fc82a",
+        "name": "Spiritualized"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

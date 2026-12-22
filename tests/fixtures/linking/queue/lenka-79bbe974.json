@@ -1,0 +1,73 @@
+{
+ "id": "79bbe974-c8e3-4534-8a86-ded25636e951",
+ "name": "LENKA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lenka"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ae9ed5e2-4caf-4b3d-9cb3-2ad626b91714",
+      "name": "Lenka"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "trouble is a friend",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ae9ed5e2-4caf-4b3d-9cb3-2ad626b91714",
+        "name": "Lenka"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ae9ed5e2-4caf-4b3d-9cb3-2ad626b91714",
+        "name": "Lenka"
+       },
+       {
+        "key": "mbid:d4c9523c-5235-427d-a859-99c0ee0b98c6",
+        "name": "Andrew Maury"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "dbdab337-7c65-42f4-b0ba-aedb69be289e",
+ "name": "LEO KOTTKE",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "leo",
+   "kottke"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1a21878d-05b1-4983-a059-7cf3abee04b7",
+      "name": "Leo Kottke"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "vaseline machine gun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a21878d-05b1-4983-a059-7cf3abee04b7",
+        "name": "Leo Kottke"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "all i have to do is dream",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a21878d-05b1-4983-a059-7cf3abee04b7",
+        "name": "Leo Kottke"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

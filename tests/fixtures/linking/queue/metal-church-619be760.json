@@ -1,0 +1,78 @@
+{
+ "id": "619be760-f65f-4b85-a0de-e4755c2b9521",
+ "name": "METAL CHURCH",
+ "plays": 52,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "metal",
+   "church"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:09830e79-cc8d-422f-ae25-6efde4320b73",
+      "name": "Metal Church"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "badlands",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:09830e79-cc8d-422f-ae25-6efde4320b73",
+        "name": "Metal Church"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "pick a god and prey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:09830e79-cc8d-422f-ae25-6efde4320b73",
+        "name": "Metal Church"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

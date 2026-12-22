@@ -1,0 +1,60 @@
+{
+ "id": "22fb086c-1cbb-4eaf-94e4-e47795641976",
+ "name": "STEVIE NICKS/TOM PETTY",
+ "plays": 446,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stevie",
+   "nicks",
+   "tom",
+   "petty"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b7f2cca2-72c6-41fb-ae33-53370fc62fe7",
+      "name": "Stevie Nicks"
+     },
+     {
+      "key": "mbid:f93dbc64-6f08-4033-bcc7-8a0bb4689849",
+      "name": "Tom Petty and the Heartbreakers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "heartbreakers"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "stop draggin my heart around",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

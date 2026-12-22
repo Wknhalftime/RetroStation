@@ -1,0 +1,72 @@
+{
+ "id": "786ae92d-2e14-4bc9-80f2-9908823c5438",
+ "name": "LOU REED & METALLICA",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lou",
+   "reed",
+   "metallica"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9d1ebcfe-4c15-4d18-95d3-d919898638a1",
+      "name": "Lou Reed"
+     },
+     {
+      "key": "mbid:65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+      "name": "Metallica"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "view",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9d1ebcfe-4c15-4d18-95d3-d919898638a1",
+        "name": "Lou Reed"
+       },
+       {
+        "key": "mbid:65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+        "name": "Metallica"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

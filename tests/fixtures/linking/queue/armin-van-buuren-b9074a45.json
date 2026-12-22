@@ -1,0 +1,77 @@
+{
+ "id": "b9074a45-577c-42e3-91a7-c4d8570aac53",
+ "name": "ARMIN VAN BUUREN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "armin",
+   "van",
+   "buuren"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:477b8c0c-c5fc-4ad2-b5b2-191f0bf2a9df",
+      "name": "Armin van Buuren"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "burned with desire",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:477b8c0c-c5fc-4ad2-b5b2-191f0bf2a9df",
+        "name": "Armin van Buuren"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:477b8c0c-c5fc-4ad2-b5b2-191f0bf2a9df",
+        "name": "Armin van Buuren"
+       },
+       {
+        "key": "mbid:d7bf93e8-0bad-4c4d-801d-f0aa58940244",
+        "name": "Justine Suissa"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

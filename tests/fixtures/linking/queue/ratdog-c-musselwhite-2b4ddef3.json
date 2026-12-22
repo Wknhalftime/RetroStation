@@ -1,0 +1,26 @@
+{
+ "id": "2b4ddef3-3eb9-4f4f-b84a-9cbe7d5f5a85",
+ "name": "RATDOG/C MUSSELWHITE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ratdog",
+   "c",
+   "musselwhite"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

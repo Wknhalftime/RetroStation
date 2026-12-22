@@ -1,0 +1,71 @@
+{
+ "id": "078c44e6-237d-4d37-ba52-b2ae424db766",
+ "name": "DOOLEY WILSON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dooley",
+   "wilson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:678ec210-3f92-4624-aede-c476037d5078",
+      "name": "Dooley Wilson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "as time goes by",
+    "acts": 1,
+    "holder": "mbid:e5963d26-01fa-40f5-b200-e0127f410a45",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:678ec210-3f92-4624-aede-c476037d5078",
+        "name": "Dooley Wilson"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3804b8cd-1dff-4aea-910c-db3710bf7a35",
+        "name": "Dooley Wilson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

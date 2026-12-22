@@ -1,0 +1,34 @@
+{
+ "id": "62ba8d99-a30f-4e3e-81e6-bd35f7370b67",
+ "name": "Burn The Priest vs The Accused",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "burn",
+   "priest",
+   "vs",
+   "accused"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "inherit the earth",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

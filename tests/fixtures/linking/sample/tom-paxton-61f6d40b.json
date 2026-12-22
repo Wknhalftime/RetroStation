@@ -1,0 +1,93 @@
+{
+ "id": "61f6d40b-111c-4a35-8e58-72b7ea690359",
+ "name": "TOM PAXTON",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:1880815f-5f43-4eba-9038-96ba0380134d": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tom",
+   "paxton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1880815f-5f43-4eba-9038-96ba0380134d",
+      "name": "Tom Paxton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cant help but wonder where",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1880815f-5f43-4eba-9038-96ba0380134d",
+        "name": "Tom Paxton"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1880815f-5f43-4eba-9038-96ba0380134d",
+        "name": "Tom Paxton"
+       },
+       {
+        "key": "mbid:94d457a5-b86b-49bd-90f1-c2e601f6da52",
+        "name": "Della Mae"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "you can eat dog food",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1880815f-5f43-4eba-9038-96ba0380134d",
+        "name": "Tom Paxton"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

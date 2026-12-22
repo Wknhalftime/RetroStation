@@ -1,0 +1,101 @@
+{
+ "id": "639e13b5-7ece-4f23-bb75-6f1578fb9cdf",
+ "name": "GWEN MCCRAE",
+ "plays": 175,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gwen",
+   "mccrae"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bd518350-09ad-4ecc-934e-11168e84227c",
+      "name": "Gwen McCrae"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rockin chair",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bd518350-09ad-4ecc-934e-11168e84227c",
+        "name": "Gwen McCrae"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bd518350-09ad-4ecc-934e-11168e84227c",
+        "name": "Gwen McCrae"
+       },
+       {
+        "key": "mbid:59e33321-b398-4bbc-8923-7a993700fa84",
+        "name": "Latimore"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bd518350-09ad-4ecc-934e-11168e84227c",
+        "name": "Gwen McCrae"
+       },
+       {
+        "key": "mbid:b2a723df-7493-4110-8386-89a5787bda52",
+        "name": "The Soulpower Allstars"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bd013a43-a262-4658-a372-b75ddba236b4",
+        "name": "George McCrae"
+       },
+       {
+        "key": "mbid:bd518350-09ad-4ecc-934e-11168e84227c",
+        "name": "Gwen McCrae"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

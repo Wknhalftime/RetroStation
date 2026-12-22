@@ -1,0 +1,78 @@
+{
+ "id": "f1f094bb-8eb8-4d61-9783-d927225c0886",
+ "name": "ART BRUT",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "art",
+   "brut"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1c89bbcc-a253-452a-9181-546eb536e06f",
+      "name": "Art Brut"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dc comics and chocolate",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c89bbcc-a253-452a-9181-546eb536e06f",
+        "name": "Art Brut"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "formed a band",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c89bbcc-a253-452a-9181-546eb536e06f",
+        "name": "Art Brut"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

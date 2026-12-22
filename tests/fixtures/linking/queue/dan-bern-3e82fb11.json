@@ -1,0 +1,107 @@
+{
+ "id": "3e82fb11-a7d8-4fe6-973d-c1b4c60916ff",
+ "name": "DAN BERN",
+ "plays": 51,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dan",
+   "bern"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f8b5b1f6-e476-4944-95bf-23b32ddf11b6",
+      "name": "Dan Bern"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "black tornado",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f8b5b1f6-e476-4944-95bf-23b32ddf11b6",
+        "name": "Dan Bern"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "alaska highway",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f8b5b1f6-e476-4944-95bf-23b32ddf11b6",
+        "name": "Dan Bern"
+       },
+       {
+        "key": "mbid:b1bff0a8-4cc0-42ea-8881-bba202ba2f91",
+        "name": "Garrin Benfield"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f8b5b1f6-e476-4944-95bf-23b32ddf11b6",
+        "name": "Dan Bern"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "estelle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f8b5b1f6-e476-4944-95bf-23b32ddf11b6",
+        "name": "Dan Bern"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

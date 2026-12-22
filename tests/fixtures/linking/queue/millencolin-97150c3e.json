@@ -1,0 +1,76 @@
+{
+ "id": "97150c3e-6340-4154-9897-4e8a3d23c765",
+ "name": "MILLENCOLIN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "millencolin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a11aacf5-fcbe-47f9-b065-75f4466c00ae",
+      "name": "Millencolin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "birdie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a11aacf5-fcbe-47f9-b065-75f4466c00ae",
+        "name": "Millencolin"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "ray",
+    "acts": 1,
+    "holder": "mbid:db3c0a20-bf05-4b30-ac22-f294aea24172",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a11aacf5-fcbe-47f9-b065-75f4466c00ae",
+        "name": "Millencolin"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

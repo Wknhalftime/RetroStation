@@ -1,0 +1,89 @@
+{
+ "id": "4fc015d3-52b7-4f53-bb28-a394a192bd01",
+ "name": "ANIMALS (E BURDON &)",
+ "plays": 186,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "animals",
+   "e",
+   "burdon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8bc09ff5-3f2f-43b8-a388-0ccc17b33ae7",
+      "name": "Eric Burdon & The Animals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "see see rider",
+    "acts": 1,
+    "holder": "mbid:01809552-4f87-45b0-afff-2c6f0730a3be",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8bc09ff5-3f2f-43b8-a388-0ccc17b33ae7",
+        "name": "Eric Burdon & The Animals"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4d8afa16-4018-4ca8-8b5e-ede8f9314562",
+        "name": "The Animals"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "san franciscan nights",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8bc09ff5-3f2f-43b8-a388-0ccc17b33ae7",
+        "name": "Eric Burdon & The Animals"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

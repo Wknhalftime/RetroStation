@@ -1,0 +1,153 @@
+{
+ "id": "50de90be-d97f-4834-b3c9-7e3b238c15a8",
+ "name": "X AMBASSADORS",
+ "plays": 159,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:298f4089-1948-44b5-b5e8-d5381f42362f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "x",
+   "ambassadors"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:298f4089-1948-44b5-b5e8-d5381f42362f",
+      "name": "X Ambassadors"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "renegades",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:298f4089-1948-44b5-b5e8-d5381f42362f",
+        "name": "X Ambassadors"
+       }
+      ],
+      "hits": 21
+     }
+    ]
+   },
+   {
+    "title": "unsteady",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:298f4089-1948-44b5-b5e8-d5381f42362f",
+        "name": "X Ambassadors"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:298f4089-1948-44b5-b5e8-d5381f42362f",
+        "name": "X Ambassadors"
+       },
+       {
+        "key": "mbid:25835693-a126-478a-944e-1303ae7a2551",
+        "name": "Elderbrook"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:298f4089-1948-44b5-b5e8-d5381f42362f",
+        "name": "X Ambassadors"
+       },
+       {
+        "key": "mbid:258fc0e2-5817-47f6-b9ec-15af9125653e",
+        "name": "Ivan Novak"
+       },
+       {
+        "key": "mbid:5352754f-6da2-4246-95aa-b2c8f6d7a875",
+        "name": "DJ Steavy"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:298f4089-1948-44b5-b5e8-d5381f42362f",
+        "name": "X Ambassadors"
+       },
+       {
+        "key": "mbid:b21df324-99d2-4314-ab66-ab5590a30cf9",
+        "name": "Jack Novak"
+       },
+       {
+        "key": "mbid:6b4a3956-3202-4e1e-be78-b210f4e944c8",
+        "name": "Stravy"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:298f4089-1948-44b5-b5e8-d5381f42362f",
+        "name": "X Ambassadors"
+       },
+       {
+        "key": "mbid:90f73d0d-3ae1-4a68-81db-500f03b69220",
+        "name": "Justin Caruso"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:298f4089-1948-44b5-b5e8-d5381f42362f",
+        "name": "X Ambassadors"
+       },
+       {
+        "key": "mbid:d07276bc-3874-4deb-8699-35c9948be0cc",
+        "name": "Tough Love"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

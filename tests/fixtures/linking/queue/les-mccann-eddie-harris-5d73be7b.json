@@ -1,0 +1,74 @@
+{
+ "id": "5d73be7b-b15b-4f94-ac18-79cdddf621fb",
+ "name": "LES MCCANN & EDDIE HARRIS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "les",
+   "mccann",
+   "eddie",
+   "harris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bc16d640-a069-42ec-a8c1-c24fd5c3d206",
+      "name": "Les McCann"
+     },
+     {
+      "key": "mbid:f9ba6d40-60f3-4c85-ac23-0bf67c3247e4",
+      "name": "Eddie Harris"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "compared to what",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc16d640-a069-42ec-a8c1-c24fd5c3d206",
+        "name": "Les McCann"
+       },
+       {
+        "key": "mbid:f9ba6d40-60f3-4c85-ac23-0bf67c3247e4",
+        "name": "Eddie Harris"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

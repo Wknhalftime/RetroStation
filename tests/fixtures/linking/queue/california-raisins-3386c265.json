@@ -1,0 +1,25 @@
+{
+ "id": "3386c265-9bb1-4c3e-9b43-0363ea6739c7",
+ "name": "CALIFORNIA RAISINS",
+ "plays": 34,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "california",
+   "raisins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

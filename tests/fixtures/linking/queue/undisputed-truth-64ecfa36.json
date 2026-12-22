@@ -1,0 +1,71 @@
+{
+ "id": "64ecfa36-4f4a-40f8-80e6-700dfd063f6a",
+ "name": "UNDISPUTED TRUTH",
+ "plays": 199,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "undisputed",
+   "truth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5e676b63-5c50-4c86-88d8-54243bba76d9",
+      "name": "The Undisputed Truth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "smiling faces sometimes",
+    "acts": 1,
+    "holder": "mbid:746916c9-fd36-44e6-823d-03185e596f58",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5e676b63-5c50-4c86-88d8-54243bba76d9",
+        "name": "The Undisputed Truth"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8a582b8a-acd4-444b-8efa-a5ee78079e5f",
+        "name": "Undisputed Truth"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

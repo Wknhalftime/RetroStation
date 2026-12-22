@@ -1,0 +1,75 @@
+{
+ "id": "bbc10067-a2f1-43e3-b940-673ccf7380df",
+ "name": "JIN",
+ "plays": 71,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7314b02b-4264-4c81-b79d-9e5a702e6270",
+      "name": "MC Jin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "mc"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "learn chinese f wyclef",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7314b02b-4264-4c81-b79d-9e5a702e6270",
+        "name": "MC Jin"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7314b02b-4264-4c81-b79d-9e5a702e6270",
+        "name": "MC Jin"
+       },
+       {
+        "key": "mbid:4f29ecd7-21a5-4c03-b9ba-d0cfe9488f8c",
+        "name": "Wyclef Jean"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

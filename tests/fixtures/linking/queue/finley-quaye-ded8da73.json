@@ -1,0 +1,149 @@
+{
+ "id": "ded8da73-5991-455b-813c-934670c6f911",
+ "name": "FINLEY QUAYE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "finley",
+   "quaye"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e6fbff56-aee6-4f80-8f6f-d8c345694074",
+      "name": "Finley Quaye"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:e6fbff56-aee6-4f80-8f6f-d8c345694074",
+      "name": "Finley Quaye"
+     },
+     {
+      "key": "mbid:a7412cd0-e0b8-4fa1-8d24-75bb92a84946",
+      "name": "William Orbit"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "william",
+      "orbit"
+     ],
+     "bystanders": [
+      "mbid:a7412cd0-e0b8-4fa1-8d24-75bb92a84946"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sunday shining",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e6fbff56-aee6-4f80-8f6f-d8c345694074",
+        "name": "Finley Quaye"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   },
+   {
+    "title": "dice f w orbit and b orton",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e6fbff56-aee6-4f80-8f6f-d8c345694074",
+        "name": "Finley Quaye"
+       },
+       {
+        "key": "mbid:a7412cd0-e0b8-4fa1-8d24-75bb92a84946",
+        "name": "William Orbit"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e6fbff56-aee6-4f80-8f6f-d8c345694074",
+        "name": "Finley Quaye"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e6fbff56-aee6-4f80-8f6f-d8c345694074",
+        "name": "Finley Quaye"
+       },
+       {
+        "key": "mbid:214d84a5-e9e5-4432-af95-8c84da7ba4c0",
+        "name": "Beth Orton"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e6fbff56-aee6-4f80-8f6f-d8c345694074",
+        "name": "Finley Quaye"
+       },
+       {
+        "key": "mbid:a7412cd0-e0b8-4fa1-8d24-75bb92a84946",
+        "name": "William Orbit"
+       },
+       {
+        "key": "mbid:214d84a5-e9e5-4432-af95-8c84da7ba4c0",
+        "name": "Beth Orton"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

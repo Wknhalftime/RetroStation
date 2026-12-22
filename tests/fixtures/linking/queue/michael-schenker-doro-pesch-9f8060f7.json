@@ -1,0 +1,98 @@
+{
+ "id": "9f8060f7-ba5f-4bc9-9cbc-ec0b2c534a9f",
+ "name": "MICHAEL SCHENKER/ DORO PESCH",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "schenker",
+   "doro",
+   "pesch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8f72ef7e-bc18-4c5d-a4ac-20a5a3a4ab33",
+      "name": "Doro Pesch"
+     },
+     {
+      "key": "mbid:2bc078c7-bf5c-4d01-b255-6588f82f2ccf",
+      "name": "Michael Schenker"
+     },
+     {
+      "key": "mbid:02f8e7b5-3ac4-4295-abb7-de33500befa7",
+      "name": "Tony Franklin"
+     },
+     {
+      "key": "mbid:f8ff414c-d443-4e7a-a5d0-53f69b5b1fc5",
+      "name": "Frankie Banali"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "tony",
+      "franklin",
+      "frankie",
+      "banali"
+     ],
+     "bystanders": [
+      "mbid:02f8e7b5-3ac4-4295-abb7-de33500befa7",
+      "mbid:f8ff414c-d443-4e7a-a5d0-53f69b5b1fc5"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "o christmas tree",
+    "acts": 1,
+    "holder": "mbid:2f9ecbed-27be-40e6-abca-6de49d50299e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8f72ef7e-bc18-4c5d-a4ac-20a5a3a4ab33",
+        "name": "Doro Pesch"
+       },
+       {
+        "key": "mbid:2bc078c7-bf5c-4d01-b255-6588f82f2ccf",
+        "name": "Michael Schenker"
+       },
+       {
+        "key": "mbid:02f8e7b5-3ac4-4295-abb7-de33500befa7",
+        "name": "Tony Franklin"
+       },
+       {
+        "key": "mbid:f8ff414c-d443-4e7a-a5d0-53f69b5b1fc5",
+        "name": "Frankie Banali"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

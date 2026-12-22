@@ -1,0 +1,68 @@
+{
+ "id": "65ee5233-9209-4828-a007-bfe6bd15a2c5",
+ "name": "Iron Reagan",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "iron",
+   "reagan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0cf888a0-0076-4b1f-8087-e2f6cdc2a7d7",
+      "name": "Iron Reagan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bleed the fifth",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0cf888a0-0076-4b1f-8087-e2f6cdc2a7d7",
+        "name": "Iron Reagan"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "fck the neighbors",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "48ddfd35-d3f9-403c-96cd-2e100a6d17d1",
+ "name": "CAGE THE ELEPHANT",
+ "plays": 3877,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cage",
+   "elephant"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b41b38d4-ef3e-4f37-8c75-cfe9af999696",
+      "name": "Cage the Elephant"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "aint no rest for the wicked",
+      "acts": 1
+     },
+     {
+      "title": "come a little closer",
+      "acts": 1
+     },
+     {
+      "title": "ready to let go",
+      "acts": 1
+     },
+     {
+      "title": "cigarette daydreams",
+      "acts": 1
+     },
+     {
+      "title": "mess around",
+      "acts": 2
+     },
+     {
+      "title": "cold cold cold",
+      "acts": 2
+     },
+     {
+      "title": "whole wide world",
+      "acts": 1
+     },
+     {
+      "title": "shake me down",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

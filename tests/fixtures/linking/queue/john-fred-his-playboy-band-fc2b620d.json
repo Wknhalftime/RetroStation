@@ -1,0 +1,68 @@
+{
+ "id": "fc2b620d-72a5-4443-a75f-c8202dab6876",
+ "name": "JOHN FRED & HIS PLAYBOY BAND",
+ "plays": 1360,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "fred",
+   "his",
+   "playboy",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:05cfb5c7-0152-41f4-a9c9-622e8f710dfa",
+      "name": "John Fred & His Playboy Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "judy in disguise with glasses",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05cfb5c7-0152-41f4-a9c9-622e8f710dfa",
+        "name": "John Fred & His Playboy Band"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "ab6f8a82-b7e4-4100-aecf-297bb199dbd5",
+ "name": "YEASAYER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "yeasayer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3feba7fa-3837-424a-b4f1-0077d217f569",
+      "name": "Yeasayer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "damaged goods",
+    "acts": 1,
+    "holder": "mbid:dc083bd6-41a3-436e-9e0a-28b4dc773820",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3feba7fa-3837-424a-b4f1-0077d217f569",
+        "name": "Yeasayer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

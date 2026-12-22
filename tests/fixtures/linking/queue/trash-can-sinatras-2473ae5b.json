@@ -1,0 +1,70 @@
+{
+ "id": "2473ae5b-ac37-46d3-b4f4-d6e0bdc325ff",
+ "name": "TRASH CAN SINATRAS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "trash",
+   "can",
+   "sinatras"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2c110f96-d36f-4b74-9715-dec205a6e088",
+      "name": "Trashcan Sinatras"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "obscurity knocks",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c110f96-d36f-4b74-9715-dec205a6e088",
+        "name": "Trashcan Sinatras"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "welcome back",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

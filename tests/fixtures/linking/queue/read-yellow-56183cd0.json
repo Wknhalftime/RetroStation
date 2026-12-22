@@ -1,0 +1,68 @@
+{
+ "id": "56183cd0-20cc-42a4-a4c8-92fba2f6a863",
+ "name": "READ YELLOW",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "read",
+   "yellow"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e1af4796-bcd1-4e33-b6a9-d9d9bfe987a1",
+      "name": "Read Yellow"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "big mouth strikes again",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "easiest part of surveillance",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e1af4796-bcd1-4e33-b6a9-d9d9bfe987a1",
+        "name": "Read Yellow"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

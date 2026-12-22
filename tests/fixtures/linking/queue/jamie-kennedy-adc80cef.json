@@ -1,0 +1,75 @@
+{
+ "id": "adc80cef-d8e8-426d-a8bb-346c624e5c46",
+ "name": "JAMIE KENNEDY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jamie",
+   "kennedy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a1e1ceb3-0ca4-462d-9db6-8f3f3b8e7988",
+      "name": "Jamie Kennedy"
+     },
+     {
+      "key": "mbid:7b227196-6e88-4234-ae50-1a3f20f09e36",
+      "name": "Stu Stone"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "stu",
+      "stone"
+     ],
+     "bystanders": [
+      "mbid:7b227196-6e88-4234-ae50-1a3f20f09e36"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rollin with saget",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1e1ceb3-0ca4-462d-9db6-8f3f3b8e7988",
+        "name": "Jamie Kennedy"
+       },
+       {
+        "key": "mbid:7b227196-6e88-4234-ae50-1a3f20f09e36",
+        "name": "Stu Stone"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

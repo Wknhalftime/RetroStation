@@ -1,0 +1,62 @@
+{
+ "id": "4dc832a4-1288-490b-9e91-08a7edeaebfe",
+ "name": "800 OCTANE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "800",
+   "octane"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6093cf80-f82f-4141-bd9a-d139d8016196",
+      "name": "800 Octane"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tina",
+    "acts": 1,
+    "holder": "mbid:e01042a8-5982-4b15-a512-d547e3cb94cf",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6093cf80-f82f-4141-bd9a-d139d8016196",
+        "name": "800 Octane"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

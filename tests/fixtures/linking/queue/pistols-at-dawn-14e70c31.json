@@ -1,0 +1,64 @@
+{
+ "id": "14e70c31-71fd-4975-b0ed-35f24bf784b9",
+ "name": "PISTOLS AT DAWN",
+ "plays": 91,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pistols",
+   "at",
+   "dawn"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2da81c93-8fe6-47f6-907d-02a42d010e3b",
+      "name": "Pistols at Dawn"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "not sorry",
+    "acts": 1,
+    "holder": "mbid:c98d40fd-f6cf-4b26-883e-eaa515ee2851",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2da81c93-8fe6-47f6-907d-02a42d010e3b",
+        "name": "Pistols at Dawn"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

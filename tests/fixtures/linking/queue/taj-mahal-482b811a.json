@@ -1,0 +1,104 @@
+{
+ "id": "482b811a-98ed-4c4a-8308-28d42e6d69ea",
+ "name": "TAJ MAHAL",
+ "plays": 77,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "taj",
+   "mahal"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4f48167c-29b8-4bde-a749-6803ce0a3922",
+      "name": "Taj Mahal"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "take a giant step",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4f48167c-29b8-4bde-a749-6803ce0a3922",
+        "name": "Taj Mahal"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e9005740-188b-4f57-bb02-a5cdafeb6a6f",
+        "name": "Rising Sons"
+       },
+       {
+        "key": "mbid:4f48167c-29b8-4bde-a749-6803ce0a3922",
+        "name": "Taj Mahal"
+       },
+       {
+        "key": "mbid:a4e2650b-938b-4b72-95bc-6e229cd34601",
+        "name": "Ry Cooder"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9127af94-581e-4d92-9369-46973408230d",
+        "name": "Taj Mahal & The International Rhythm Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "senor blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4f48167c-29b8-4bde-a749-6803ce0a3922",
+        "name": "Taj Mahal"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

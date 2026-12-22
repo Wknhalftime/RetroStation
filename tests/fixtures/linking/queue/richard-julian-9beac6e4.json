@@ -1,0 +1,78 @@
+{
+ "id": "9beac6e4-9e36-437c-92d5-6378e6a71fcf",
+ "name": "RICHARD JULIAN",
+ "plays": 145,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "richard",
+   "julian"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cc36f4ff-2d66-4b16-9ced-91125e27256d",
+      "name": "Richard Julian"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love of mine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc36f4ff-2d66-4b16-9ced-91125e27256d",
+        "name": "Richard Julian"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "cheap guitar",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc36f4ff-2d66-4b16-9ced-91125e27256d",
+        "name": "Richard Julian"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

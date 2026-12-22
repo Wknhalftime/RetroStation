@@ -1,0 +1,78 @@
+{
+ "id": "b61c7705-afc3-40f8-adfd-eb479fd473c4",
+ "name": "MADELEINE PEYROUX",
+ "plays": 352,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "madeleine",
+   "peyroux"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7f260b9c-bea7-469b-9ba8-0daec7d2c85c",
+      "name": "Madeleine Peyroux"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im all right",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f260b9c-bea7-469b-9ba8-0daec7d2c85c",
+        "name": "Madeleine Peyroux"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "dance me to the end of",
+    "acts": 1,
+    "holder": "mbid:65314b12-0e08-43fa-ba33-baaa7b874c15",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f260b9c-bea7-469b-9ba8-0daec7d2c85c",
+        "name": "Madeleine Peyroux"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

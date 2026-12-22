@@ -1,0 +1,78 @@
+{
+ "id": "eac80105-cd1e-4289-8597-d5f176f30a92",
+ "name": "Soilent Green",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "soilent",
+   "green"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:10031131-b9a0-4f2a-83bb-a7f26375efd7",
+      "name": "Soilent Green"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "antioxidant",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10031131-b9a0-4f2a-83bb-a7f26375efd7",
+        "name": "Soilent Green"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "it was just an accident",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10031131-b9a0-4f2a-83bb-a7f26375efd7",
+        "name": "Soilent Green"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

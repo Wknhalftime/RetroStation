@@ -1,0 +1,89 @@
+{
+ "id": "f7f35caf-2278-44f5-92bb-bb65b0420cd2",
+ "name": "JIMMY CASTOR BUNCH",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmy",
+   "castor",
+   "bunch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:60a6cae9-9fd2-4ec8-b890-2751f991c54b",
+      "name": "The Jimmy Castor Bunch"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "troglodyte cave man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:60a6cae9-9fd2-4ec8-b890-2751f991c54b",
+        "name": "The Jimmy Castor Bunch"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c4cdf239-e646-4339-b064-7a94f5af6583",
+        "name": "Brian Jackson"
+       },
+       {
+        "key": "mbid:77820ed3-78b0-41a1-bbce-6b8482ebfe67",
+        "name": "Kenny “Dope” Gonzalez"
+       },
+       {
+        "key": "mbid:f275d9a5-3271-436b-8c32-806ec275e23c",
+        "name": "“Little” Louie Vega"
+       },
+       {
+        "key": "mbid:8c41073b-4229-4eda-b45d-34513ed61304",
+        "name": "Omar"
+       },
+       {
+        "key": "mbid:60a6cae9-9fd2-4ec8-b890-2751f991c54b",
+        "name": "The Jimmy Castor Bunch"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "a3081268-98d8-451e-903e-867bb1ad8350",
+ "name": "VAN HELSING'S CURSE",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "van",
+   "helsings",
+   "curse"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e745e5bd-7254-4504-9e38-47d7755e5a72",
+      "name": "Van Helsing’s Curse"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tubular hell",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e745e5bd-7254-4504-9e38-47d7755e5a72",
+        "name": "Van Helsing’s Curse"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "let the pain begin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e745e5bd-7254-4504-9e38-47d7755e5a72",
+        "name": "Van Helsing’s Curse"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "id": "0e879aab-aad4-4308-a644-5678e363a9c4",
+ "name": "COOLBREEZERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "coolbreezers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:20332464-20e5-46aa-a922-8fc66f05d5d1",
+      "name": "The Coolbreezers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hello mr new year",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:20332464-20e5-46aa-a922-8fc66f05d5d1",
+        "name": "The Coolbreezers"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:20332464-20e5-46aa-a922-8fc66f05d5d1",
+        "name": "The Coolbreezers"
+       },
+       {
+        "key": "mbid:c0d204c9-0506-4a5d-a6ce-32759ba7230c",
+        "name": "Al White and Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "0e08a758-0e8d-4df7-b9b3-c64150071568",
+ "name": "MARY GAUTHIER",
+ "plays": 53,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mary",
+   "gauthier"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1efadc05-01b5-4a39-9c6f-da5c975276dd",
+      "name": "Mary Gauthier"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mercy now",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1efadc05-01b5-4a39-9c6f-da5c975276dd",
+        "name": "Mary Gauthier"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "wheel inside the wheel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1efadc05-01b5-4a39-9c6f-da5c975276dd",
+        "name": "Mary Gauthier"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

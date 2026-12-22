@@ -1,0 +1,97 @@
+{
+ "id": "d25c7fc0-6755-4f88-94d0-507d66b9dbea",
+ "name": "GRANDMASTER FLASH",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "grandmaster",
+   "flash"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7db590cd-d7e6-4b36-b4e7-e8209426b02d",
+      "name": "Grandmaster Flash"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the message",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7db590cd-d7e6-4b36-b4e7-e8209426b02d",
+        "name": "Grandmaster Flash"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1390d663-2f56-4b41-9f75-f45ba489250b",
+        "name": "Grandmaster Flash & The Furious Five"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7db590cd-d7e6-4b36-b4e7-e8209426b02d",
+        "name": "Grandmaster Flash"
+       },
+       {
+        "key": "mbid:3c9b5ce5-be16-4925-a3f4-4968fb9423ca",
+        "name": "Grandmaster Melle Mel & The Furious Five"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7db590cd-d7e6-4b36-b4e7-e8209426b02d",
+        "name": "Grandmaster Flash"
+       },
+       {
+        "key": "mbid:3dde634f-147a-4fd8-9114-0f380be4431d",
+        "name": "Rudedog"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

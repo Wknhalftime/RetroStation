@@ -1,0 +1,27 @@
+{
+ "id": "922452c0-29c5-439f-bdf2-859d339e0eaf",
+ "name": "LITTLE JUNIOR'S BLUE FLAMES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "little",
+   "juniors",
+   "blue",
+   "flames"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

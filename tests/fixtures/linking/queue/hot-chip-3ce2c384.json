@@ -1,0 +1,78 @@
+{
+ "id": "3ce2c384-7542-4010-9647-0f292b748053",
+ "name": "HOT CHIP",
+ "plays": 21,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hot",
+   "chip"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d8915e13-d67a-4aa0-9c0b-1f126af951af",
+      "name": "Hot Chip"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the warning",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d8915e13-d67a-4aa0-9c0b-1f126af951af",
+        "name": "Hot Chip"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "transmission",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d8915e13-d67a-4aa0-9c0b-1f126af951af",
+        "name": "Hot Chip"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "58f721b4-dbb5-464d-a4a2-5e2694c1478c",
+ "name": "STEEL PANTHER",
+ "plays": 42,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "steel",
+   "panther"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f82927e4-b905-4e3b-a82e-5184fbb68b29",
+      "name": "Steel Panther"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the stocking song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f82927e4-b905-4e3b-a82e-5184fbb68b29",
+        "name": "Steel Panther"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "death to all but metal",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f82927e4-b905-4e3b-a82e-5184fbb68b29",
+        "name": "Steel Panther"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "e2627977-8463-4bc6-8905-9c7aadb87a47",
+ "name": "METRIC",
+ "plays": 203,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "metric"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4449ccf6-c948-4d33-aa97-b6ad98ce4b5b",
+      "name": "Metric"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "help im alive",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4449ccf6-c948-4d33-aa97-b6ad98ce4b5b",
+        "name": "Metric"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "gold guns girls",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4449ccf6-c948-4d33-aa97-b6ad98ce4b5b",
+        "name": "Metric"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

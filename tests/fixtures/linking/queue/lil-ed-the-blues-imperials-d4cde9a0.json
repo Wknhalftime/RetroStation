@@ -1,0 +1,82 @@
+{
+ "id": "d4cde9a0-20de-403a-97ae-5747fd730992",
+ "name": "LIL' ED & THE BLUES IMPERIALS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lil",
+   "ed",
+   "blues",
+   "imperials"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c042773d-feb8-41a2-a2f1-575e159edf8e",
+      "name": "Lil’ Ed & the Blues Imperials"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bluesmobile",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c042773d-feb8-41a2-a2f1-575e159edf8e",
+        "name": "Lil’ Ed & the Blues Imperials"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "chicken gravy and biscuits",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c042773d-feb8-41a2-a2f1-575e159edf8e",
+        "name": "Lil’ Ed & the Blues Imperials"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

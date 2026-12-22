@@ -1,0 +1,76 @@
+{
+ "id": "25683d5d-9f06-4795-a906-ed053424c997",
+ "name": "BONNIE RAITT & WAS (NOT WAS)",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bonnie",
+   "raitt",
+   "was",
+   "not",
+   "was"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0f0da09c-3940-4cb5-879f-4cea28907810",
+      "name": "Bonnie Raitt"
+     },
+     {
+      "key": "mbid:8e70a186-e64b-4003-bae1-f2f93da013ce",
+      "name": "Was (Not Was)"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "baby mine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f0da09c-3940-4cb5-879f-4cea28907810",
+        "name": "Bonnie Raitt"
+       },
+       {
+        "key": "mbid:8e70a186-e64b-4003-bae1-f2f93da013ce",
+        "name": "Was (Not Was)"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

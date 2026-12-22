@@ -1,0 +1,73 @@
+{
+ "id": "eefa8dca-92fe-4796-aed7-59446eca7183",
+ "name": "BOSTICH",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bostich"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cb57932e-c57d-4b1e-b8b2-c34dbf2c302a",
+      "name": "Bostich"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "polaris",
+    "acts": 1,
+    "holder": "mbid:bbc5b66b-d037-4f26-aecf-0b129e7f876a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cb57932e-c57d-4b1e-b8b2-c34dbf2c302a",
+        "name": "Bostich"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cb57932e-c57d-4b1e-b8b2-c34dbf2c302a",
+        "name": "Bostich"
+       },
+       {
+        "key": "mbid:f556ba37-ed78-49a1-b441-b57ef01e2283",
+        "name": "Fussible"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

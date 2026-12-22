@@ -1,0 +1,79 @@
+{
+ "id": "723cb486-2428-4b8d-b3eb-b268f853508b",
+ "name": "CHARLES MINGUS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "charles",
+   "mingus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f3b8e107-abe8-4743-b6a3-4a4ee995e71f",
+      "name": "Charles Mingus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "goodbye pork pie hat",
+    "acts": 1,
+    "holder": "mbid:a6de8ef9-b1a1-4756-97aa-481bbb8a4069",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f3b8e107-abe8-4743-b6a3-4a4ee995e71f",
+        "name": "Charles Mingus"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f3b8e107-abe8-4743-b6a3-4a4ee995e71f",
+        "name": "Charles Mingus"
+       },
+       {
+        "key": "mbid:68f19808-1f7b-46d4-bd1d-71aaf0f6b267",
+        "name": "Gerry Mulligan"
+       },
+       {
+        "key": "mbid:8b1e9477-7e1c-4b02-aec1-89ddbb619858",
+        "name": "Benny Bailey"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

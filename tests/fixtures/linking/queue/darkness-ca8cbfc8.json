@@ -1,0 +1,85 @@
+{
+ "id": "ca8cbfc8-659d-446b-a6b1-7dabf15762a9",
+ "name": "DARKNESS",
+ "plays": 482,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "darkness"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:81df2271-03a1-46a3-bb30-cce187235312",
+      "name": "The Darkness"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i believe in a thing called",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:81df2271-03a1-46a3-bb30-cce187235312",
+        "name": "The Darkness"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:26e3f601-5e66-4ff9-b3c6-fffbf5381ab2",
+        "name": "Darkness"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "christmas time dont let the",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:81df2271-03a1-46a3-bb30-cce187235312",
+        "name": "The Darkness"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

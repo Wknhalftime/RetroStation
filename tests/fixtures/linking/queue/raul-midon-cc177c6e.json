@@ -1,0 +1,139 @@
+{
+ "id": "cc177c6e-08b8-411e-8de4-c01c4881c34f",
+ "name": "RAUL MIDON",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "raul",
+   "midon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9971d692-1496-40ed-829f-837013ed2f40",
+      "name": "Raul Midón"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:9971d692-1496-40ed-829f-837013ed2f40",
+      "name": "Raul Midón"
+     },
+     {
+      "key": "mbid:82eb8936-7bf6-4577-8320-a2639465206d",
+      "name": "Jason Mraz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jason",
+      "mraz"
+     ],
+     "bystanders": [
+      "mbid:82eb8936-7bf6-4577-8320-a2639465206d"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "state of mind",
+    "acts": 1,
+    "holder": "mbid:fe43fc62-2628-4177-bab6-1c741fca5dbf",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9971d692-1496-40ed-829f-837013ed2f40",
+        "name": "Raul Midón"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8fbabd07-4b2b-4f4c-add5-680429a8c44a",
+        "name": "Marcus Miller"
+       },
+       {
+        "key": "mbid:9971d692-1496-40ed-829f-837013ed2f40",
+        "name": "Raul Midón"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "keep on hoping f j mraz",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9971d692-1496-40ed-829f-837013ed2f40",
+        "name": "Raul Midón"
+       },
+       {
+        "key": "mbid:82eb8936-7bf6-4577-8320-a2639465206d",
+        "name": "Jason Mraz"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "i would do anything",
+    "acts": 1,
+    "holder": "mbid:8295ee00-0096-461d-95c7-c2263d2a4c6d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9971d692-1496-40ed-829f-837013ed2f40",
+        "name": "Raul Midón"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

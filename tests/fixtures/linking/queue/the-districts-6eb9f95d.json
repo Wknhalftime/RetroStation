@@ -1,0 +1,60 @@
+{
+ "id": "6eb9f95d-98a1-43e5-893e-0459428192e4",
+ "name": "THE DISTRICTS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "districts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d4cb6c89-d615-40e4-b78d-ae5ab1565462",
+      "name": "The Districts"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ordinary day",
+    "acts": 1,
+    "holder": "mbid:c1a61bb0-e4fe-4064-bc8d-954a2dafda79",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4cb6c89-d615-40e4-b78d-ae5ab1565462",
+        "name": "The Districts"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

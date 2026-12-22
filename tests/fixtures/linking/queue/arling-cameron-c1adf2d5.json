@@ -1,0 +1,78 @@
+{
+ "id": "c1adf2d5-53c9-4e8a-88ac-e898da4c700c",
+ "name": "ARLING & CAMERON",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "arling",
+   "cameron"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:86ecb3d5-2585-4ac6-b353-5c8342ea0852",
+      "name": "Arling & Cameron"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "voulez vous",
+    "acts": 1,
+    "holder": "mbid:d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:86ecb3d5-2585-4ac6-b353-5c8342ea0852",
+        "name": "Arling & Cameron"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "dirty robot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:86ecb3d5-2585-4ac6-b353-5c8342ea0852",
+        "name": "Arling & Cameron"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

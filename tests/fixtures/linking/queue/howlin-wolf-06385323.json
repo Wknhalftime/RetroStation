@@ -1,0 +1,78 @@
+{
+ "id": "06385323-23a4-4fc0-bd47-25d0a8860754",
+ "name": "HOWLIN' WOLF",
+ "plays": 49,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "howlin",
+   "wolf"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ca5b38c2-f39d-45a4-ad3d-daf4448846ef",
+      "name": "Howlin’ Wolf"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "smokestack lightning",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca5b38c2-f39d-45a4-ad3d-daf4448846ef",
+        "name": "Howlin’ Wolf"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "spoonful",
+    "acts": 1,
+    "holder": "mbid:828d31c5-d15a-4109-9619-ba350309834b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca5b38c2-f39d-45a4-ad3d-daf4448846ef",
+        "name": "Howlin’ Wolf"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

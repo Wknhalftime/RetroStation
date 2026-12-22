@@ -1,0 +1,80 @@
+{
+ "id": "8fd51091-9865-4b51-88c0-01fe05d486ba",
+ "name": "BARBARIANS OF CALIFORNIA",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "barbarians",
+   "of",
+   "california"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2f6cf231-c233-406a-bf30-76d0fc4cfe66",
+      "name": "The Barbarians of California"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bomb to a knife fight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f6cf231-c233-406a-bf30-76d0fc4cfe66",
+        "name": "The Barbarians of California"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "earthquake",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f6cf231-c233-406a-bf30-76d0fc4cfe66",
+        "name": "The Barbarians of California"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

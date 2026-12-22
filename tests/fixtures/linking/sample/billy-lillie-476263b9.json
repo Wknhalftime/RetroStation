@@ -1,0 +1,80 @@
+{
+ "id": "476263b9-1258-4284-bec3-7bef8613730e",
+ "name": "BILLY & LILLIE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:6d077c13-8764-44d6-8d95-181496dbaba3": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billy",
+   "lillie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6d077c13-8764-44d6-8d95-181496dbaba3",
+      "name": "Billy & Lillie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "la dee dah",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6d077c13-8764-44d6-8d95-181496dbaba3",
+        "name": "Billy & Lillie"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "lucky ladybug",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6d077c13-8764-44d6-8d95-181496dbaba3",
+        "name": "Billy & Lillie"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

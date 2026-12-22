@@ -1,0 +1,77 @@
+{
+ "id": "1a09d7e8-a7da-4a77-ab95-f2db2447d4a4",
+ "name": "ALOHA FROM HELL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "aloha",
+   "from",
+   "hell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1d30df4d-626e-43f8-96ae-94b11914fae0",
+      "name": "Aloha From Hell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont gimme that",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d30df4d-626e-43f8-96ae-94b11914fae0",
+        "name": "Aloha From Hell"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1d30df4d-626e-43f8-96ae-94b11914fae0",
+        "name": "Aloha From Hell"
+       },
+       {
+        "key": "mbid:a02646d3-e79c-4ab9-b15e-844cb0952f3e",
+        "name": "Clemens Schleiwies"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "1e37b329-092c-4c30-87b7-316b36f6c632",
+ "name": "BUTTERFLY BOUCHER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "butterfly",
+   "boucher"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cb2a2f2a-68de-4dd6-b47a-64fb680e2795",
+      "name": "Butterfly Boucher"
+     },
+     {
+      "key": "mbid:5441c29d-3602-4898-b1a1-b77fa23b8e50",
+      "name": "David Bowie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "david",
+      "bowie"
+     ],
+     "bystanders": [
+      "mbid:5441c29d-3602-4898-b1a1-b77fa23b8e50"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "changes f david bowie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cb2a2f2a-68de-4dd6-b47a-64fb680e2795",
+        "name": "Butterfly Boucher"
+       },
+       {
+        "key": "mbid:5441c29d-3602-4898-b1a1-b77fa23b8e50",
+        "name": "David Bowie"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

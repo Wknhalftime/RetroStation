@@ -1,0 +1,39 @@
+{
+ "id": "6a2ef308-a146-4a97-afe8-947114f2d44f",
+ "name": "BO DONALDSON/HEYWDS",
+ "plays": 130,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bo",
+   "donaldson",
+   "heywds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "billy dont be a hero",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "who do you think you are",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

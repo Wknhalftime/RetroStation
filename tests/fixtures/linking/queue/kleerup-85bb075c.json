@@ -1,0 +1,89 @@
+{
+ "id": "85bb075c-51e4-4758-af1a-204977944bf7",
+ "name": "KLEERUP",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kleerup"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7859f3f1-656e-4901-9194-f1d177d51524",
+      "name": "Kleerup"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "until we bleed",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7859f3f1-656e-4901-9194-f1d177d51524",
+        "name": "Kleerup"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7859f3f1-656e-4901-9194-f1d177d51524",
+        "name": "Kleerup"
+       },
+       {
+        "key": "mbid:cc7d4686-ea02-45fd-956e-94c1a322558c",
+        "name": "Lykke Li"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "thank you for nothing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7859f3f1-656e-4901-9194-f1d177d51524",
+        "name": "Kleerup"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

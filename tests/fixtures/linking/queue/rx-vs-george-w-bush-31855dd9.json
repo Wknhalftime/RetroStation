@@ -1,0 +1,28 @@
+{
+ "id": "31855dd9-bd1c-40aa-aec3-2d2ca53add42",
+ "name": "RX VS GEORGE W. BUSH",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rx",
+   "vs",
+   "george",
+   "w",
+   "bush"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

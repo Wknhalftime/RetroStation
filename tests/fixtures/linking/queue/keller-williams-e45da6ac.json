@@ -1,0 +1,78 @@
+{
+ "id": "e45da6ac-5075-40bc-9522-91948922d974",
+ "name": "KELLER WILLIAMS",
+ "plays": 29,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "keller",
+   "williams"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:536a68e9-049b-4d9f-a0d1-2630c92acc4b",
+      "name": "Keller Williams"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "freeker by the speaker",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:536a68e9-049b-4d9f-a0d1-2630c92acc4b",
+        "name": "Keller Williams"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "one hit wonder",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:536a68e9-049b-4d9f-a0d1-2630c92acc4b",
+        "name": "Keller Williams"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "914826f2-efcb-4312-8f25-99c8595c90d8",
+ "name": "LONDON GRAMMAR",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "london",
+   "grammar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4dbe08c1-b40a-43b3-ab89-210000bd8ab2",
+      "name": "London Grammar"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "metal and dust",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4dbe08c1-b40a-43b3-ab89-210000bd8ab2",
+        "name": "London Grammar"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4dbe08c1-b40a-43b3-ab89-210000bd8ab2",
+        "name": "London Grammar"
+       },
+       {
+        "key": "mbid:684b6ba1-4709-4bc8-aab9-df0ef19ce407",
+        "name": "Switch"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "50c79920-874a-453f-9109-7c7c3a0c6977",
+ "name": "HARDY",
+ "plays": 3046,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:f4fe9be1-8e34-47c8-bf16-33d1a94a235b": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hardy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:98a1e0ab-35fa-40dd-b62c-9fda46fdb061",
+      "name": "Beartooth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:f4fe9be1-8e34-47c8-bf16-33d1a94a235b",
+      "name": "HARDY"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "jack",
+      "acts": 2
+     },
+     {
+      "title": "sold out",
+      "acts": 1
+     },
+     {
+      "title": "jim bob",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

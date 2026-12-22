@@ -1,0 +1,61 @@
+{
+ "id": "9aa4efc2-48da-4719-a41c-65fbc7911266",
+ "name": "Bleed From Within/Sylosis",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:114f8840-8704-4b70-9673-904d60ecadc8": "right",
+  "mbid:385d80ab-cf87-46ed-b4c9-3ea8942993ef": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bleed",
+   "from",
+   "within",
+   "sylosis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:385d80ab-cf87-46ed-b4c9-3ea8942993ef",
+      "name": "Bleed From Within"
+     },
+     {
+      "key": "mbid:114f8840-8704-4b70-9673-904d60ecadc8",
+      "name": "Sylosis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "hands of sin",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

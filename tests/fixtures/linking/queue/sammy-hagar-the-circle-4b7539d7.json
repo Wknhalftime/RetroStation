@@ -1,0 +1,26 @@
+{
+ "id": "4b7539d7-3303-46cc-a59e-3daef4b07be7",
+ "name": "SAMMY HAGAR & THE CIRCLE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sammy",
+   "hagar",
+   "circle"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "885dcdd5-41f5-44de-aa5e-9d575dc66017",
+ "name": "LEE BRICE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lee",
+   "brice"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:48a6d065-1fda-4280-ae39-df1394d419cd",
+      "name": "Lee Brice"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hard to love",
+    "acts": 1,
+    "holder": "mbid:39b22a9e-59dd-412b-ac3c-0725c807c72b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:48a6d065-1fda-4280-ae39-df1394d419cd",
+        "name": "Lee Brice"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

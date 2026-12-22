@@ -1,0 +1,76 @@
+{
+ "id": "056a7cc4-cdc8-4412-8eed-d3cb054e05b9",
+ "name": "GOSSIP",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gossip"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0f96c38b-8e21-4571-afe0-cb11196a8acd",
+      "name": "Gossip"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "standing in the way of control",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f96c38b-8e21-4571-afe0-cb11196a8acd",
+        "name": "Gossip"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "jealous girls",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f96c38b-8e21-4571-afe0-cb11196a8acd",
+        "name": "Gossip"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

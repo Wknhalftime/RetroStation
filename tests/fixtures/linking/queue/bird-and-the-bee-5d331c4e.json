@@ -1,0 +1,78 @@
+{
+ "id": "5d331c4e-bcf3-4bc7-abdd-0edf3605f370",
+ "name": "BIRD AND THE BEE",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bird",
+   "bee"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d08b66b4-8950-439f-bd8e-2dd78dbd7a5f",
+      "name": "the bird and the bee"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "again and again",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d08b66b4-8950-439f-bd8e-2dd78dbd7a5f",
+        "name": "the bird and the bee"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "im a broken heart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d08b66b4-8950-439f-bd8e-2dd78dbd7a5f",
+        "name": "the bird and the bee"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

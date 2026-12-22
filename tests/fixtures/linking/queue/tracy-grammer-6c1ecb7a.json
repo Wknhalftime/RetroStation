@@ -1,0 +1,78 @@
+{
+ "id": "6c1ecb7a-ad29-4bc1-b07f-a03aecaf6a45",
+ "name": "TRACY GRAMMER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tracy",
+   "grammer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:23e968d6-c560-44b2-98f1-4a18896c769b",
+      "name": "Tracy Grammer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "laughlin boy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:23e968d6-c560-44b2-98f1-4a18896c769b",
+        "name": "Tracy Grammer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "hey ho",
+    "acts": 1,
+    "holder": "mbid:39b22a9e-59dd-412b-ac3c-0725c807c72b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:23e968d6-c560-44b2-98f1-4a18896c769b",
+        "name": "Tracy Grammer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

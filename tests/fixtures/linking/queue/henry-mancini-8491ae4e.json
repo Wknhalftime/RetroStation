@@ -1,0 +1,170 @@
+{
+ "id": "8491ae4e-de73-4217-8c06-1fd66ef50893",
+ "name": "HENRY MANCINI",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "henry",
+   "mancini"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:83e71a21-caf7-4e48-8ff7-6512d51e88a3",
+      "name": "Henry Mancini"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love theme from romeo and juliet",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83e71a21-caf7-4e48-8ff7-6512d51e88a3",
+        "name": "Henry Mancini"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5e476a54-90e5-4e61-8fdb-d55ecb507c85",
+        "name": "The Henry Mancini Orchestra"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:83e71a21-caf7-4e48-8ff7-6512d51e88a3",
+        "name": "Henry Mancini"
+       },
+       {
+        "key": "mbid:5e476a54-90e5-4e61-8fdb-d55ecb507c85",
+        "name": "The Henry Mancini Orchestra"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:426a1db2-f40a-41cf-90b1-88e64fd1b33b",
+        "name": "Henry Mancini his Orchestra with Chorus"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:83e71a21-caf7-4e48-8ff7-6512d51e88a3",
+        "name": "Henry Mancini"
+       },
+       {
+        "key": "mbid:5e476a54-90e5-4e61-8fdb-d55ecb507c85",
+        "name": "The Henry Mancini Orchestra"
+       },
+       {
+        "key": "mbid:bc18b140-08bc-4a35-bb3c-e56a97ab3860",
+        "name": "The Henry Mancini Chorus"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "peter gunn theme",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83e71a21-caf7-4e48-8ff7-6512d51e88a3",
+        "name": "Henry Mancini"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:23b3df04-6716-4a12-8a90-18dafa2dc47b",
+        "name": "Henry Mancini & His Orchestra"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:14ad6bcc-7279-4d95-b43c-8f9745e3f954",
+        "name": "Henry Mancini & His Orchestra and Chorus"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:83e71a21-caf7-4e48-8ff7-6512d51e88a3",
+        "name": "Henry Mancini"
+       },
+       {
+        "key": "mbid:3e4a4323-73ab-4883-b147-bde996578774",
+        "name": "Monica Mancini"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:83e71a21-caf7-4e48-8ff7-6512d51e88a3",
+        "name": "Henry Mancini"
+       },
+       {
+        "key": "mbid:5e476a54-90e5-4e61-8fdb-d55ecb507c85",
+        "name": "The Henry Mancini Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

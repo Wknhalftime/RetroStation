@@ -1,0 +1,74 @@
+{
+ "id": "4cb8caaa-1662-4120-b3b8-98053267dc99",
+ "name": "Body Count/Riley Gale",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "body",
+   "count",
+   "riley",
+   "gale"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8b12db5d-54a9-4014-9fa8-d646ac291361",
+      "name": "Body Count"
+     },
+     {
+      "key": "mbid:2cc6ccc7-8c94-4224-99d9-6348aa12883c",
+      "name": "Riley Gale"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "point the finger",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8b12db5d-54a9-4014-9fa8-d646ac291361",
+        "name": "Body Count"
+       },
+       {
+        "key": "mbid:2cc6ccc7-8c94-4224-99d9-6348aa12883c",
+        "name": "Riley Gale"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

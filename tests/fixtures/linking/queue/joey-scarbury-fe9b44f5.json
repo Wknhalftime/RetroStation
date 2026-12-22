@@ -1,0 +1,62 @@
+{
+ "id": "fe9b44f5-bbf2-49de-b72f-4ad07b4c4148",
+ "name": "JOEY SCARBURY",
+ "plays": 228,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joey",
+   "scarbury"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:15f81fb7-9fb1-4f7e-8237-e2c44b7d0646",
+      "name": "Joey Scarbury"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "theme from greatest",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:15f81fb7-9fb1-4f7e-8237-e2c44b7d0646",
+        "name": "Joey Scarbury"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

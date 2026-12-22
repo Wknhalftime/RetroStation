@@ -1,0 +1,84 @@
+{
+ "id": "8561ed6c-8cd3-4856-a40b-e86f328846a5",
+ "name": "TO THE GRAVE",
+ "plays": 56,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "to",
+   "grave"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:110963bd-56b9-40d5-b07c-7c23a9725b48",
+      "name": "To the Grave"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "limb from lamb",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:110963bd-56b9-40d5-b07c-7c23a9725b48",
+        "name": "To the Grave"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "limb of lamb",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "ecocide",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:110963bd-56b9-40d5-b07c-7c23a9725b48",
+        "name": "To the Grave"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

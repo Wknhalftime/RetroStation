@@ -1,0 +1,80 @@
+{
+ "id": "86988907-fc40-4a6e-9ab9-572c535cccd5",
+ "name": "FLASHLIGHT BROWN",
+ "plays": 119,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:0762e4c2-bfc9-4bbb-bc1c-338341ff6680": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flashlight",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0762e4c2-bfc9-4bbb-bc1c-338341ff6680",
+      "name": "Flashlight Brown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ready to roll",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0762e4c2-bfc9-4bbb-bc1c-338341ff6680",
+        "name": "Flashlight Brown"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "whoa man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0762e4c2-bfc9-4bbb-bc1c-338341ff6680",
+        "name": "Flashlight Brown"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

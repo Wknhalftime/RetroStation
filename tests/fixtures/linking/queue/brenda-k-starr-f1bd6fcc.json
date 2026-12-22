@@ -1,0 +1,64 @@
+{
+ "id": "f1bd6fcc-6879-460f-a838-ad49dc382eb2",
+ "name": "BRENDA K. STARR",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brenda",
+   "k",
+   "starr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3841d579-a5d2-477e-94b1-cd2016c1ee9d",
+      "name": "Brenda K. Starr"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i still believe",
+    "acts": 1,
+    "holder": "mbid:e5648c4a-f07c-48a8-9b58-32ac5ff092e5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3841d579-a5d2-477e-94b1-cd2016c1ee9d",
+        "name": "Brenda K. Starr"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "8b60671a-c05d-4c81-bc3e-af78ca1ae9a8",
+ "name": "Mushroomhead/Jens Kidman",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mushroomhead",
+   "jens",
+   "kidman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the dream is over",
+    "acts": 1,
+    "holder": "mbid:b665b768-0d83-4363-950c-31ed39317c15",
+    "hits": []
+   }
+  ]
+ }
+}

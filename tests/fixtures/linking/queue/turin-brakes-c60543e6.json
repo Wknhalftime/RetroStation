@@ -1,0 +1,78 @@
+{
+ "id": "c60543e6-cd57-47ae-a1ae-b5121b8c0170",
+ "name": "TURIN BRAKES",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "turin",
+   "brakes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2ecbd923-9daf-4f18-9250-e482ccec4c28",
+      "name": "Turin Brakes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pain killer summer rain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ecbd923-9daf-4f18-9250-e482ccec4c28",
+        "name": "Turin Brakes"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "self help",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ecbd923-9daf-4f18-9250-e482ccec4c28",
+        "name": "Turin Brakes"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

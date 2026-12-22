@@ -1,0 +1,82 @@
+{
+ "id": "73891ab1-458f-44ab-8b16-9dc3c98614f5",
+ "name": "SCUM OF THE EARTH",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:6cd75490-d921-4325-b634-2db232f26055": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "scum",
+   "of",
+   "earth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6cd75490-d921-4325-b634-2db232f26055",
+      "name": "Scum of the Earth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i am monster",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6cd75490-d921-4325-b634-2db232f26055",
+        "name": "Scum of the Earth"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "get your dead on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6cd75490-d921-4325-b634-2db232f26055",
+        "name": "Scum of the Earth"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

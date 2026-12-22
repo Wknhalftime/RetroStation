@@ -1,0 +1,62 @@
+{
+ "id": "5b6dded5-7f8b-4c1e-95cc-b2b9b4464128",
+ "name": "CHRIS HILLMAN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chris",
+   "hillman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:068e411c-fa59-49b6-b3cb-6cd090812dcc",
+      "name": "Chris Hillman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the water is wide",
+    "acts": 1,
+    "holder": "mbid:107d0c22-d051-4d98-8206-4e14de02132a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:068e411c-fa59-49b6-b3cb-6cd090812dcc",
+        "name": "Chris Hillman"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

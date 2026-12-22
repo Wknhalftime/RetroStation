@@ -1,0 +1,80 @@
+{
+ "id": "77f28977-b52c-42da-9f2a-e99189fd2247",
+ "name": "MEDESKI, MARTIN & WOOD",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "medeski",
+   "martin",
+   "wood"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6eed1ed9-ab02-45cd-a306-828bc1b98671",
+      "name": "Medeski, Martin & Wood"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bubblehouse",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6eed1ed9-ab02-45cd-a306-828bc1b98671",
+        "name": "Medeski, Martin & Wood"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "new planet",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6eed1ed9-ab02-45cd-a306-828bc1b98671",
+        "name": "Medeski, Martin & Wood"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

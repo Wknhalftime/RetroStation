@@ -1,0 +1,78 @@
+{
+ "id": "521116f4-ee4b-4b91-8e48-febf884e0f16",
+ "name": "ONI",
+ "plays": 34,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:556a0a0e-2a30-4e12-8b45-b118fc881769": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "oni"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:556a0a0e-2a30-4e12-8b45-b118fc881769",
+      "name": "ONI"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "losing my religion",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:556a0a0e-2a30-4e12-8b45-b118fc881769",
+        "name": "ONI"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "silhouette",
+    "acts": 1,
+    "holder": "mbid:653f3412-63c8-4bd8-bce1-a33aaf93a837",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:556a0a0e-2a30-4e12-8b45-b118fc881769",
+        "name": "ONI"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

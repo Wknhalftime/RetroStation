@@ -1,0 +1,77 @@
+{
+ "id": "e0b164fa-f41a-4294-bb40-8ffe35ea8c5e",
+ "name": "MOTHERS OF INVENTION",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mothers",
+   "of",
+   "invention"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fe98e268-4ddd-441b-95a0-b219375f9ae4",
+      "name": "The Mothers of Invention"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "trouble every day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fe98e268-4ddd-441b-95a0-b219375f9ae4",
+        "name": "The Mothers of Invention"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e20747e7-55a4-452e-8766-7b985585082d",
+        "name": "Frank Zappa"
+       },
+       {
+        "key": "mbid:fe98e268-4ddd-441b-95a0-b219375f9ae4",
+        "name": "The Mothers of Invention"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

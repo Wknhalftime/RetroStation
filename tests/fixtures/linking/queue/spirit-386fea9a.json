@@ -1,0 +1,76 @@
+{
+ "id": "386fea9a-0677-4db7-9e2e-a8a7d13ecf0b",
+ "name": "SPIRIT",
+ "plays": 66,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "spirit"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ca5db97b-ba17-4e85-a876-46065e2052b3",
+      "name": "Spirit"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i got a line on you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca5db97b-ba17-4e85-a876-46065e2052b3",
+        "name": "Spirit"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "natures way",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca5db97b-ba17-4e85-a876-46065e2052b3",
+        "name": "Spirit"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

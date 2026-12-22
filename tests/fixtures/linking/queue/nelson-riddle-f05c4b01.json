@@ -1,0 +1,71 @@
+{
+ "id": "f05c4b01-52de-4762-81cc-8f830634e8fc",
+ "name": "NELSON RIDDLE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nelson",
+   "riddle"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4308fdc4-7f8a-42f0-aaea-a8b397da5e3c",
+      "name": "Nelson Riddle"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "route 66 theme",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4308fdc4-7f8a-42f0-aaea-a8b397da5e3c",
+        "name": "Nelson Riddle"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a75df285-0e05-4d81-9939-5f86f15babf9",
+        "name": "Nelson Riddle and His Orchestra"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

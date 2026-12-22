@@ -1,0 +1,78 @@
+{
+ "id": "a2010b37-adf4-417c-a10d-1ed62edceb57",
+ "name": "DEEP DISH",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "deep",
+   "dish"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f1b1cf71-bd35-4e99-8624-24a6e15f133a",
+      "name": "Deep Dish"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "awake enough",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f1b1cf71-bd35-4e99-8624-24a6e15f133a",
+        "name": "Deep Dish"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "say hello",
+    "acts": 1,
+    "holder": "mbid:57e79d57-b795-475e-9fa2-5dd9d5513b8c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f1b1cf71-bd35-4e99-8624-24a6e15f133a",
+        "name": "Deep Dish"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

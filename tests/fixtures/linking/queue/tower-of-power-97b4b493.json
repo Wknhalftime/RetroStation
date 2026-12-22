@@ -1,0 +1,80 @@
+{
+ "id": "97b4b493-2001-4aca-9821-d6b18d75565d",
+ "name": "TOWER OF POWER",
+ "plays": 79,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tower",
+   "of",
+   "power"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6c4d81f8-8a34-4cda-9a4b-538c539b50f4",
+      "name": "Tower of Power"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "so very hard to go",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6c4d81f8-8a34-4cda-9a4b-538c539b50f4",
+        "name": "Tower of Power"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   },
+   {
+    "title": "youre still a young man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6c4d81f8-8a34-4cda-9a4b-538c539b50f4",
+        "name": "Tower of Power"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

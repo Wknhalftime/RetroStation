@@ -1,0 +1,76 @@
+{
+ "id": "d44643b6-afe9-4367-917c-860ac7fc3ccf",
+ "name": "Make Them Suffer/Courtney LaPlante",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "make",
+   "them",
+   "suffer",
+   "courtney",
+   "laplante"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b6f8cce8-cbac-48a0-b0fa-d6cc06447928",
+      "name": "Make Them Suffer"
+     },
+     {
+      "key": "mbid:bb724584-25e0-4388-b00d-c477a3c97fad",
+      "name": "Courtney LaPlante"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "contraband",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b6f8cce8-cbac-48a0-b0fa-d6cc06447928",
+        "name": "Make Them Suffer"
+       },
+       {
+        "key": "mbid:bb724584-25e0-4388-b00d-c477a3c97fad",
+        "name": "Courtney LaPlante"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

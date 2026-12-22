@@ -1,0 +1,64 @@
+{
+ "id": "9055e168-8115-4217-ad58-1e22b81a2d1c",
+ "name": "DUFF MCKAGAN'S LOADED",
+ "plays": 55,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "duff",
+   "mckagans",
+   "loaded"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:85382364-e2bc-4803-90b4-29bb3da200ce",
+      "name": "Duff McKagan’s Loaded"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dead skin",
+    "acts": 1,
+    "holder": "mbid:79d60c41-8fe0-448c-9bec-3f43c10f860a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:85382364-e2bc-4803-90b4-29bb3da200ce",
+        "name": "Duff McKagan’s Loaded"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

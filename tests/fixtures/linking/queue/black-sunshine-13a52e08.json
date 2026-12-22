@@ -1,0 +1,71 @@
+{
+ "id": "13a52e08-ef2c-4c86-a334-8a9be217455c",
+ "name": "BLACK SUNSHINE",
+ "plays": 304,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "sunshine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fee24af2-b952-411a-b7e9-dc4d5520b698",
+      "name": "Black Sunshine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "once in my life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fee24af2-b952-411a-b7e9-dc4d5520b698",
+        "name": "Black Sunshine"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3e9987b8-26e3-42ab-b6c1-ff7c6049d5be",
+        "name": "Black Sunshine"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

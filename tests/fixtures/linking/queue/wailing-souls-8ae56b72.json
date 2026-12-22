@@ -1,0 +1,91 @@
+{
+ "id": "8ae56b72-7e35-4c05-b5b5-29e3ade28a54",
+ "name": "WAILING SOULS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wailing",
+   "souls"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f28a0e2e-d469-4f9d-8080-f5548fc1a239",
+      "name": "Wailing Souls"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shark attack",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f28a0e2e-d469-4f9d-8080-f5548fc1a239",
+        "name": "Wailing Souls"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f28a0e2e-d469-4f9d-8080-f5548fc1a239",
+        "name": "Wailing Souls"
+       },
+       {
+        "key": "mbid:dad904da-8bd7-46b2-b202-f9a9ecd6bbab",
+        "name": "Alborosie"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "picky picky head",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f28a0e2e-d469-4f9d-8080-f5548fc1a239",
+        "name": "Wailing Souls"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

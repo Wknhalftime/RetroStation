@@ -1,0 +1,78 @@
+{
+ "id": "b01ad651-3672-45e7-8200-b221e8107170",
+ "name": "STEVE EARLE/V-ROYS",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "steve",
+   "earle",
+   "v-roys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ec863030-7c13-45a3-a025-a69195d3a020",
+      "name": "Steve Earle"
+     },
+     {
+      "key": "mbid:33b80dc2-8909-4c36-a406-618650e3a19d",
+      "name": "The V-Roys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in the jailhouse now",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "johnny too bad",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec863030-7c13-45a3-a025-a69195d3a020",
+        "name": "Steve Earle"
+       },
+       {
+        "key": "mbid:33b80dc2-8909-4c36-a406-618650e3a19d",
+        "name": "The V-Roys"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

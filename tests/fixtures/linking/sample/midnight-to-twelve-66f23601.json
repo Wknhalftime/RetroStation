@@ -1,0 +1,82 @@
+{
+ "id": "66f23601-6629-4aa1-ba61-34aa2d3ebc88",
+ "name": "MIDNIGHT TO TWELVE",
+ "plays": 8,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:84b970c2-83ba-4858-a826-8efb6ad51252": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "midnight",
+   "to",
+   "twelve"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:84b970c2-83ba-4858-a826-8efb6ad51252",
+      "name": "Midnight to Twelve"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "how bad",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:84b970c2-83ba-4858-a826-8efb6ad51252",
+        "name": "Midnight to Twelve"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "slam",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:84b970c2-83ba-4858-a826-8efb6ad51252",
+        "name": "Midnight to Twelve"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

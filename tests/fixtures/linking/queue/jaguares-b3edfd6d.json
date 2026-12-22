@@ -1,0 +1,107 @@
+{
+ "id": "b3edfd6d-ad9c-4e77-a9ad-f436b02341a7",
+ "name": "JAGUARES",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jaguares"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b0e59c59-a09b-420e-a6d0-f0e199de2b47",
+      "name": "Saúl Hernández"
+     },
+     {
+      "key": "mbid:ea1d54f4-45ea-413d-aef9-c2174ddf8654",
+      "name": "Jaguares"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "saul",
+      "hernandez"
+     ],
+     "bystanders": [
+      "mbid:b0e59c59-a09b-420e-a6d0-f0e199de2b47"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:ea1d54f4-45ea-413d-aef9-c2174ddf8654",
+      "name": "Jaguares"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gliding deslizandote",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b0e59c59-a09b-420e-a6d0-f0e199de2b47",
+        "name": "Saúl Hernández"
+       },
+       {
+        "key": "mbid:ea1d54f4-45ea-413d-aef9-c2174ddf8654",
+        "name": "Jaguares"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tu reino",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ea1d54f4-45ea-413d-aef9-c2174ddf8654",
+        "name": "Jaguares"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "04603c63-1179-43ea-8d17-26391757862d",
+ "name": "GERMS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "germs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:42c4b58d-2e28-41d4-bfe5-4edee68386cf",
+      "name": "Germs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lexicon devil",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:42c4b58d-2e28-41d4-bfe5-4edee68386cf",
+        "name": "Germs"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "richie daggers crime",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:42c4b58d-2e28-41d4-bfe5-4edee68386cf",
+        "name": "Germs"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

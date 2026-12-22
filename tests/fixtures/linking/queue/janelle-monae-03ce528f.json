@@ -1,0 +1,75 @@
+{
+ "id": "03ce528f-d986-4318-85dc-3cae8bf4379a",
+ "name": "JANELLE MONAE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "janelle",
+   "monae"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ee190f6b-7d98-43ec-b924-da5f8018eca0",
+      "name": "Janelle Monáe"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tightrope f big boi",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ee190f6b-7d98-43ec-b924-da5f8018eca0",
+        "name": "Janelle Monáe"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:73fdb566-a9b1-494c-9f32-51768ec9fd27",
+        "name": "OutKast"
+       },
+       {
+        "key": "mbid:ee190f6b-7d98-43ec-b924-da5f8018eca0",
+        "name": "Janelle Monáe"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

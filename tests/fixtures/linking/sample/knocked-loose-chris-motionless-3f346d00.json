@@ -1,0 +1,61 @@
+{
+ "id": "3f346d00-7a5e-43b8-9daa-634c8af6702a",
+ "name": "Knocked Loose/Chris Motionless",
+ "plays": 12,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:5eaf12c5-1f0a-4ca8-9c47-9628d27a704c": "right",
+  "mbid:9ca10859-49e2-44e3-b3d6-04c535207bc2": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "knocked",
+   "loose",
+   "chris",
+   "motionless"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9ca10859-49e2-44e3-b3d6-04c535207bc2",
+      "name": "Knocked Loose"
+     },
+     {
+      "key": "mbid:5eaf12c5-1f0a-4ca8-9c47-9628d27a704c",
+      "name": "Chris Motionless"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "slaughterhouse 2",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

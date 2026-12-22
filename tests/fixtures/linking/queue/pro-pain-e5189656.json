@@ -1,0 +1,76 @@
+{
+ "id": "e5189656-068d-4b38-8677-fef374c9e241",
+ "name": "PRO-PAIN",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pro-pain"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ee94cb90-504b-414d-9d09-1250d7d6192e",
+      "name": "Pro‐Pain"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "oceans of blood",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ee94cb90-504b-414d-9d09-1250d7d6192e",
+        "name": "Pro‐Pain"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "where we stand",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ee94cb90-504b-414d-9d09-1250d7d6192e",
+        "name": "Pro‐Pain"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "id": "81e507f0-3049-4018-9418-4cb6f29e2934",
+ "name": "JOHN HAMMOND JR.",
+ "plays": 50,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "hammond",
+   "jr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "heartattack and vine",
+    "acts": 1,
+    "holder": "mbid:c3aeb863-7b26-4388-94e8-5a240f2be21b",
+    "hits": []
+   },
+   {
+    "title": "get behind the mule",
+    "acts": 1,
+    "holder": "mbid:c3aeb863-7b26-4388-94e8-5a240f2be21b",
+    "hits": []
+   },
+   {
+    "title": "just your fool",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "spider and the fly",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "i got a woman",
+    "acts": 1,
+    "holder": "mbid:01809552-4f87-45b0-afff-2c6f0730a3be",
+    "hits": []
+   },
+   {
+    "title": "ive got love if you want it",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "slick crown vic",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "219",
+    "acts": 1,
+    "holder": "mbid:c3aeb863-7b26-4388-94e8-5a240f2be21b",
+    "hits": []
+   },
+   {
+    "title": "jockey full of bourbon",
+    "acts": 1,
+    "holder": "mbid:c3aeb863-7b26-4388-94e8-5a240f2be21b",
+    "hits": []
+   },
+   {
+    "title": "jitterbug swing",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "dont start me to talkin",
+    "acts": 1,
+    "holder": "mbid:588dea29-eea3-456b-a815-3ee04f75c8e7",
+    "hits": []
+   },
+   {
+    "title": "fools paradise",
+    "acts": 1,
+    "holder": "mbid:ba7c4a1c-aa4e-488a-92dc-be92cb6bca6b",
+    "hits": []
+   },
+   {
+    "title": "i brought the rain",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "youre so fine",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

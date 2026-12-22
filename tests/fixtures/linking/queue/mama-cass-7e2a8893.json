@@ -1,0 +1,92 @@
+{
+ "id": "7e2a8893-d2a7-4363-8751-f93ab831e9a8",
+ "name": "MAMA CASS",
+ "plays": 200,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mama",
+   "cass"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:22f74ff1-ecec-4ef2-b1f7-44fbb8139f9d",
+      "name": "Cass Elliot"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "elliot"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dream a little dream of me",
+    "acts": 1,
+    "holder": "artist:f0bf730e-8bb5-429b-bcfb-be05ef505fad",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:22f74ff1-ecec-4ef2-b1f7-44fbb8139f9d",
+        "name": "Cass Elliot"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7bb60591-46f3-4147-b692-1814a87e832e",
+        "name": "Barry Manilow"
+       },
+       {
+        "key": "mbid:22f74ff1-ecec-4ef2-b1f7-44fbb8139f9d",
+        "name": "Cass Elliot"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "its getting better",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:22f74ff1-ecec-4ef2-b1f7-44fbb8139f9d",
+        "name": "Cass Elliot"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

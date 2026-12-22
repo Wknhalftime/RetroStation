@@ -1,0 +1,62 @@
+{
+ "id": "8fd259cd-96fb-49d2-945f-f9928f014c65",
+ "name": "ALEJANDRO ESCOVEDO",
+ "plays": 169,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "alejandro",
+   "escovedo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bf103bec-70e3-45a5-9d1b-97715db04a96",
+      "name": "Alejandro Escovedo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "break this time",
+      "acts": 1
+     },
+     {
+      "title": "dear head on the wall",
+      "acts": 1
+     },
+     {
+      "title": "evitas lullaby",
+      "acts": 1
+     },
+     {
+      "title": "sacramento and polk",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

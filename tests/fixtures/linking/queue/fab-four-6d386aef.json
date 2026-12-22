@@ -1,0 +1,81 @@
+{
+ "id": "6d386aef-16fa-4ec5-af5a-1781bf97bd32",
+ "name": "FAB FOUR",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fab",
+   "four"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+      "name": "The Beatles"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:a7dc0f1f-548e-4d95-8291-c12657bbe42d",
+      "name": "The Fab Four"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "good king wenceslas",
+    "acts": 1,
+    "holder": "mbid:c1e5344e-1bff-4727-9417-a4f55e41b5ff",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a7dc0f1f-548e-4d95-8291-c12657bbe42d",
+        "name": "The Fab Four"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

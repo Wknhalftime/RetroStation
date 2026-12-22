@@ -1,0 +1,66 @@
+{
+ "id": "72ea325d-af9b-4677-9ef0-38cec2194c43",
+ "name": "WHAT MADE MILWAUKEE FAMOUS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "what",
+   "made",
+   "milwaukee",
+   "famous"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eecf3a4b-1d2e-4c54-9a60-91ff9f8894fa",
+      "name": "What Made Milwaukee Famous"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sweet lady",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eecf3a4b-1d2e-4c54-9a60-91ff9f8894fa",
+        "name": "What Made Milwaukee Famous"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

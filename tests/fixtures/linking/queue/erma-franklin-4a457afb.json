@@ -1,0 +1,75 @@
+{
+ "id": "4a457afb-9533-47b7-9ac6-21a26325b6ca",
+ "name": "ERMA FRANKLIN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "erma",
+   "franklin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ba12614-fcce-462b-8784-8dd1a92fbf2b",
+      "name": "Erma Franklin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "piece of my heart",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ba12614-fcce-462b-8784-8dd1a92fbf2b",
+        "name": "Erma Franklin"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7704eca6-6746-429d-86da-c5e13dd32209",
+        "name": "The Electric Flag"
+       },
+       {
+        "key": "mbid:4ba12614-fcce-462b-8784-8dd1a92fbf2b",
+        "name": "Erma Franklin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

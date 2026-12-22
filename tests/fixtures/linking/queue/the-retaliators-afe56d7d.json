@@ -1,0 +1,78 @@
+{
+ "id": "afe56d7d-959a-4b76-8234-7aaaa90d4474",
+ "name": "THE RETALIATORS",
+ "plays": 175,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "retaliators"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "retaliators theme 21 bullets",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5e0a448-fa87-4dad-81f7-12961946a2c7",
+        "name": "The Retaliators"
+       },
+       {
+        "key": "mbid:26f07661-e115-471d-a930-206f5c89d17c",
+        "name": "Mötley Crüe"
+       },
+       {
+        "key": "mbid:9d2fde91-4633-430d-87f0-2b9bbb7fa451",
+        "name": "Asking Alexandria"
+       },
+       {
+        "key": "mbid:d8f0f6ac-a0a7-47bd-9786-f9106d7bdd11",
+        "name": "Ice Nine Kills"
+       },
+       {
+        "key": "mbid:66baa549-ec7d-410f-88bf-d4f9bbb21890",
+        "name": "From Ashes to New"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f5e0a448-fa87-4dad-81f7-12961946a2c7",
+        "name": "The Retaliators"
+       },
+       {
+        "key": "mbid:9d2fde91-4633-430d-87f0-2b9bbb7fa451",
+        "name": "Asking Alexandria"
+       },
+       {
+        "key": "mbid:d8f0f6ac-a0a7-47bd-9786-f9106d7bdd11",
+        "name": "Ice Nine Kills"
+       },
+       {
+        "key": "mbid:66baa549-ec7d-410f-88bf-d4f9bbb21890",
+        "name": "From Ashes to New"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

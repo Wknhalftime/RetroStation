@@ -1,0 +1,84 @@
+{
+ "id": "3f7e14d2-32fc-40fe-9df2-680454c157d9",
+ "name": "TODD TERJE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "todd",
+   "terje"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a0cded3a-4ca3-4ddb-8e46-ed9037f30aea",
+      "name": "Todd Terje"
+     },
+     {
+      "key": "mbid:4ef7a9e2-2cf5-483a-8616-ef7791a98026",
+      "name": "Bryan Ferry"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "bryan",
+      "ferry"
+     ],
+     "bystanders": [
+      "mbid:4ef7a9e2-2cf5-483a-8616-ef7791a98026"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "johnny and mary f bryan ferry",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a0cded3a-4ca3-4ddb-8e46-ed9037f30aea",
+        "name": "Todd Terje"
+       },
+       {
+        "key": "mbid:4ef7a9e2-2cf5-483a-8616-ef7791a98026",
+        "name": "Bryan Ferry"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a0cded3a-4ca3-4ddb-8e46-ed9037f30aea",
+        "name": "Todd Terje"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

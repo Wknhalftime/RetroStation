@@ -1,0 +1,78 @@
+{
+ "id": "73182064-5864-47d3-9c2f-f33977b6f8f5",
+ "name": "JASON COLLETT",
+ "plays": 36,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jason",
+   "collett"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c6488dd8-0d4e-4035-bbbb-11719d2f41cd",
+      "name": "Jason Collett"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ill bring the sun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c6488dd8-0d4e-4035-bbbb-11719d2f41cd",
+        "name": "Jason Collett"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "we all lose one another",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c6488dd8-0d4e-4035-bbbb-11719d2f41cd",
+        "name": "Jason Collett"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

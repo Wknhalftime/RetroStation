@@ -1,0 +1,78 @@
+{
+ "id": "06f37bf9-3085-4266-b816-1652db9a9f52",
+ "name": "JIMMIE VAUGHAN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmie",
+   "vaughan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dac15690-cbad-4692-a6bf-3bb0ae05cfe1",
+      "name": "Jimmie Vaughan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in the middle of the night",
+    "acts": 1,
+    "holder": "mbid:231475d8-fddb-4d7d-aad9-287e59e4b4ba",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dac15690-cbad-4692-a6bf-3bb0ae05cfe1",
+        "name": "Jimmie Vaughan"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "motor head baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dac15690-cbad-4692-a6bf-3bb0ae05cfe1",
+        "name": "Jimmie Vaughan"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

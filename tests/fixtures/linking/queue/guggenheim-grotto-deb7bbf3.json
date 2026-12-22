@@ -1,0 +1,78 @@
+{
+ "id": "deb7bbf3-9598-4e08-94cb-7181c47872a9",
+ "name": "GUGGENHEIM GROTTO",
+ "plays": 43,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "guggenheim",
+   "grotto"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:640c1779-488d-4350-8ac3-38205e40e6e7",
+      "name": "The Guggenheim Grotto"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "told you so",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:640c1779-488d-4350-8ac3-38205e40e6e7",
+        "name": "The Guggenheim Grotto"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "philosophia",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:640c1779-488d-4350-8ac3-38205e40e6e7",
+        "name": "The Guggenheim Grotto"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "id": "bb29a7d6-9a65-4400-98c6-3694a54b9211",
+ "name": "PEPPERMINT HARRIS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peppermint",
+   "harris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "i got loaded",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07b8d89f-9967-4599-b301-2ecd8446d553",
+        "name": "Peppermint Harris"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:07b8d89f-9967-4599-b301-2ecd8446d553",
+        "name": "Peppermint Harris"
+       },
+       {
+        "key": "mbid:9995defb-51c3-4c22-ab31-185cabae2bfa",
+        "name": "Maxwell Davis and His All-Stars"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

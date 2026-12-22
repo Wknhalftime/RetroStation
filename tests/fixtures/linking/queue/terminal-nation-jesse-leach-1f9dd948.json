@@ -1,0 +1,74 @@
+{
+ "id": "1f9dd948-6fae-4124-924b-63f64a1ce3aa",
+ "name": "Terminal Nation/Jesse Leach",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "terminal",
+   "nation",
+   "jesse",
+   "leach"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7cfe6d06-25be-446b-b470-ef229eff7931",
+      "name": "Terminal Nation"
+     },
+     {
+      "key": "mbid:e7994e6c-9b7d-4119-9496-f77f92e040ea",
+      "name": "Jesse Leach"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "merchants of bloodshed",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7cfe6d06-25be-446b-b470-ef229eff7931",
+        "name": "Terminal Nation"
+       },
+       {
+        "key": "mbid:e7994e6c-9b7d-4119-9496-f77f92e040ea",
+        "name": "Jesse Leach"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

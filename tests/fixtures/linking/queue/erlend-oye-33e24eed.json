@@ -1,0 +1,75 @@
+{
+ "id": "33e24eed-5bab-4c0c-9f63-40294b509a84",
+ "name": "ERLEND OYE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "erlend",
+   "oye"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bdb8e865-98f6-4dd3-a8ac-74b9b7ae8abd",
+      "name": "Erlend Øye"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sudden rush",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bdb8e865-98f6-4dd3-a8ac-74b9b7ae8abd",
+        "name": "Erlend Øye"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bdb8e865-98f6-4dd3-a8ac-74b9b7ae8abd",
+        "name": "Erlend Øye"
+       },
+       {
+        "key": "mbid:59344c98-35c0-48fc-b0e9-970ce480686f",
+        "name": "Kompis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

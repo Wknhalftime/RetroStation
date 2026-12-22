@@ -1,0 +1,34 @@
+{
+ "id": "08f0fc04-fa9d-4877-8d01-25faeeb08c27",
+ "name": "Entombed vs Roky Erickson",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "entombed",
+   "vs",
+   "roky",
+   "erickson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "night of the vampire",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

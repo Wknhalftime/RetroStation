@@ -1,0 +1,59 @@
+{
+ "id": "0c9d2d07-f31d-43e3-8382-bfb0b333a596",
+ "name": "COPPER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "copper"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "turn",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2fc9a81c-4293-4078-9aa1-6a9e462dabb0",
+        "name": "Copper"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a4ed042c-e360-4ea4-82af-d178b1284aa4",
+        "name": "Copper Seven"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c52a4e16-38a3-41e5-9b41-36db0947cee6",
+        "name": "DJ Copper"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

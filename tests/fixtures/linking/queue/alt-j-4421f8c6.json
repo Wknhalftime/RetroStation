@@ -1,0 +1,115 @@
+{
+ "id": "4421f8c6-2c8b-4a29-b3ef-262b743746da",
+ "name": "ALT-J",
+ "plays": 222,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "alt-j"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fc7bbf00-fbaa-4736-986b-b3ac0266ca9b",
+      "name": "alt‐J"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in cold blood",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fc7bbf00-fbaa-4736-986b-b3ac0266ca9b",
+        "name": "alt‐J"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fc7bbf00-fbaa-4736-986b-b3ac0266ca9b",
+        "name": "alt‐J"
+       },
+       {
+        "key": "mbid:14ecd19f-7121-4192-8549-e5056241a42f",
+        "name": "Pusha T"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fc7bbf00-fbaa-4736-986b-b3ac0266ca9b",
+        "name": "alt‐J"
+       },
+       {
+        "key": "mbid:6b25f301-8144-4e5b-80b9-0b23ce6dbab7",
+        "name": "Kontra K"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "every other freckle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fc7bbf00-fbaa-4736-986b-b3ac0266ca9b",
+        "name": "alt‐J"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fc7bbf00-fbaa-4736-986b-b3ac0266ca9b",
+        "name": "alt‐J"
+       },
+       {
+        "key": "mbid:dbd2759a-2717-4984-9ede-cb0a0f4d2693",
+        "name": "Take a Daytrip"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

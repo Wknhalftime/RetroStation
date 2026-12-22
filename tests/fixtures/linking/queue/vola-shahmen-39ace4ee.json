@@ -1,0 +1,70 @@
+{
+ "id": "39ace4ee-d3bf-4cdb-84b5-031ba853f6b2",
+ "name": "VOLA/Shahmen",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vola",
+   "shahmen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fd529c0d-4a5c-479d-bbb8-601cefe2b38b",
+      "name": "VOLA"
+     },
+     {
+      "key": "mbid:1d77fa67-a69b-4da2-9acc-699d1964e78f",
+      "name": "Shahmen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "these black claws",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fd529c0d-4a5c-479d-bbb8-601cefe2b38b",
+        "name": "VOLA"
+       },
+       {
+        "key": "mbid:1d77fa67-a69b-4da2-9acc-699d1964e78f",
+        "name": "Shahmen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

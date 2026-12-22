@@ -1,0 +1,80 @@
+{
+ "id": "a25d674d-c5df-4324-af78-9bd9ad0d708c",
+ "name": "TIM EASTON",
+ "plays": 9,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:b1a5d6ef-60fb-476e-b381-c867b92f0384": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tim",
+   "easton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b1a5d6ef-60fb-476e-b381-c867b92f0384",
+      "name": "Tim Easton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "news blackout",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b1a5d6ef-60fb-476e-b381-c867b92f0384",
+        "name": "Tim Easton"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "oh people",
+    "acts": 1,
+    "holder": "mbid:f319ec6a-9290-449b-baef-4244809c487a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b1a5d6ef-60fb-476e-b381-c867b92f0384",
+        "name": "Tim Easton"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

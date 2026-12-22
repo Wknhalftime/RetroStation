@@ -1,0 +1,78 @@
+{
+ "id": "681c89ef-5a04-4c98-9883-d393a45cf9fe",
+ "name": "JJ72",
+ "plays": 4,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:fa8dd489-17e2-4d18-a195-d92fcc871d61": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jj72"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fa8dd489-17e2-4d18-a195-d92fcc871d61",
+      "name": "JJ72"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "october swimmer",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fa8dd489-17e2-4d18-a195-d92fcc871d61",
+        "name": "JJ72"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "snow",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fa8dd489-17e2-4d18-a195-d92fcc871d61",
+        "name": "JJ72"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

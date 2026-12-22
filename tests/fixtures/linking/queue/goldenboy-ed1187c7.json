@@ -1,0 +1,73 @@
+{
+ "id": "ed1187c7-befc-4f46-a7e6-0242a2909d15",
+ "name": "GOLDENBOY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "goldenboy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:49571f8d-190d-48d8-90e3-0e3ac227fe66",
+      "name": "Goldenboy"
+     },
+     {
+      "key": "mbid:03ad1736-b7c9-412a-b442-82536d63a5c4",
+      "name": "Elliott Smith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "elliott",
+      "smith"
+     ],
+     "bystanders": [
+      "mbid:03ad1736-b7c9-412a-b442-82536d63a5c4"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "summertime f elliott smith",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:49571f8d-190d-48d8-90e3-0e3ac227fe66",
+        "name": "Goldenboy"
+       },
+       {
+        "key": "mbid:03ad1736-b7c9-412a-b442-82536d63a5c4",
+        "name": "Elliott Smith"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

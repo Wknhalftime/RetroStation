@@ -1,0 +1,55 @@
+{
+ "id": "2a5b2aef-4750-4ffc-9a2d-201e2aaddde4",
+ "name": "MISS LI",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "miss",
+   "li"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "aqualung",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:608c45b4-974a-4a10-a9e7-3a9824ea7742",
+        "name": "Miss Li"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d43c0ca4-6abf-4ce3-995b-03546cf31cd6",
+        "name": "Nause"
+       },
+       {
+        "key": "mbid:608c45b4-974a-4a10-a9e7-3a9824ea7742",
+        "name": "Miss Li"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

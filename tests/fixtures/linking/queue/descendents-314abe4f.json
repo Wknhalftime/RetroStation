@@ -1,0 +1,76 @@
+{
+ "id": "314abe4f-8b30-4923-9d27-1111591c48e8",
+ "name": "DESCENDENTS",
+ "plays": 52,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "descendents"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f035837e-4117-438d-a524-cacf43500e68",
+      "name": "Descendents"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "merican",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f035837e-4117-438d-a524-cacf43500e68",
+        "name": "Descendents"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "coffee mug",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f035837e-4117-438d-a524-cacf43500e68",
+        "name": "Descendents"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

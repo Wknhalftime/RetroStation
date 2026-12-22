@@ -1,0 +1,74 @@
+{
+ "id": "5aa47acf-489e-4272-97be-a8f4748f5d6c",
+ "name": "KENNY G/L. WILLIAMS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kenny",
+   "g",
+   "l",
+   "williams"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4cd556a5-db82-43f6-8d55-99598b42da8f",
+      "name": "Kenny G"
+     },
+     {
+      "key": "mbid:2a14525d-38f9-4757-b620-cd403d857a52",
+      "name": "Lenny Williams"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont make me wait for love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4cd556a5-db82-43f6-8d55-99598b42da8f",
+        "name": "Kenny G"
+       },
+       {
+        "key": "mbid:2a14525d-38f9-4757-b620-cd403d857a52",
+        "name": "Lenny Williams"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

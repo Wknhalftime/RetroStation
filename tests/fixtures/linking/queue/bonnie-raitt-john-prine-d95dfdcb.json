@@ -1,0 +1,58 @@
+{
+ "id": "d95dfdcb-22f3-4e62-97d3-28ebbfa44603",
+ "name": "BONNIE RAITT & JOHN PRINE",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bonnie",
+   "raitt",
+   "john",
+   "prine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0f0da09c-3940-4cb5-879f-4cea28907810",
+      "name": "Bonnie Raitt"
+     },
+     {
+      "key": "mbid:e86492c1-0376-4df0-8042-8ba058c83960",
+      "name": "John Prine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "angel from montgomery live",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

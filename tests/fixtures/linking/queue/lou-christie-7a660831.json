@@ -1,0 +1,78 @@
+{
+ "id": "7a660831-f854-4204-88a7-1b58de9bd64a",
+ "name": "LOU CHRISTIE",
+ "plays": 720,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lou",
+   "christie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:725b8f2d-1018-4eee-939d-440ba179a1fa",
+      "name": "Lou Christie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lightning strikes",
+    "acts": 1,
+    "holder": "mbid:8aa5b65a-5b3c-4029-92bf-47a544356934",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:725b8f2d-1018-4eee-939d-440ba179a1fa",
+        "name": "Lou Christie"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "im gonna make you mine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:725b8f2d-1018-4eee-939d-440ba179a1fa",
+        "name": "Lou Christie"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

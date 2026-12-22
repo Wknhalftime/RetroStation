@@ -1,0 +1,78 @@
+{
+ "id": "29c2a6a7-1790-402c-a7ea-ecb424c7c234",
+ "name": "PROTEST THE HERO",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "protest",
+   "hero"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6318e724-7e6b-4e41-a35b-080065077c80",
+      "name": "Protest the Hero"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bloodmeat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6318e724-7e6b-4e41-a35b-080065077c80",
+        "name": "Protest the Hero"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "mouthpiece",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6318e724-7e6b-4e41-a35b-080065077c80",
+        "name": "Protest the Hero"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

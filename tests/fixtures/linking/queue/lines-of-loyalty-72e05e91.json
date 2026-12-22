@@ -1,0 +1,80 @@
+{
+ "id": "72e05e91-2ed4-47ae-ac49-4ef4742591d3",
+ "name": "LINES OF LOYALTY",
+ "plays": 91,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lines",
+   "of",
+   "loyalty"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4b1519fa-fc5f-47ef-8ff3-def5343cd62f",
+      "name": "Lines of Loyalty"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my addiction",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b1519fa-fc5f-47ef-8ff3-def5343cd62f",
+        "name": "Lines of Loyalty"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "hurts to be human",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b1519fa-fc5f-47ef-8ff3-def5343cd62f",
+        "name": "Lines of Loyalty"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

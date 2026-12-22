@@ -1,0 +1,62 @@
+{
+ "id": "04b3ffb1-19b6-43f0-9787-285039eb4903",
+ "name": "METAL HEARTS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "metal",
+   "hearts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0219c340-b52e-488b-82f7-7896a617c8c9",
+      "name": "Metal Hearts"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mountain song",
+    "acts": 1,
+    "holder": "mbid:e3434cc7-d348-491a-9dc8-325af3d9086d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0219c340-b52e-488b-82f7-7896a617c8c9",
+        "name": "Metal Hearts"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

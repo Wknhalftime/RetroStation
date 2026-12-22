@@ -1,0 +1,129 @@
+{
+ "id": "69cf001c-a02e-4f47-a6c1-80ead2331476",
+ "name": "ELLEFSON",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ellefson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f6c4eeb2-aab2-4abb-8232-49c5c39583aa",
+      "name": "Ellefson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:f6c4eeb2-aab2-4abb-8232-49c5c39583aa",
+      "name": "Ellefson"
+     },
+     {
+      "key": "mbid:6c0dadab-266a-4601-8394-5b8e19e90def",
+      "name": "Al Jourgensen"
+     },
+     {
+      "key": "mbid:901cc6a7-dad9-4faf-acf9-856ce11ebab7",
+      "name": "Brandon Yeagley"
+     },
+     {
+      "key": "mbid:0c1606ce-cf79-4897-9c6e-e8bb39cdb362",
+      "name": "Charlie Benante"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "al",
+      "jourgensen",
+      "brandon",
+      "yeagley",
+      "charlie",
+      "benante"
+     ],
+     "bystanders": [
+      "mbid:0c1606ce-cf79-4897-9c6e-e8bb39cdb362",
+      "mbid:6c0dadab-266a-4601-8394-5b8e19e90def",
+      "mbid:901cc6a7-dad9-4faf-acf9-856ce11ebab7"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "over now",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6c4eeb2-aab2-4abb-8232-49c5c39583aa",
+        "name": "Ellefson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "auf wiedersehen",
+    "acts": 1,
+    "holder": "mbid:b616d6f0-ec1f-4c69-8a79-12a97ece7372",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6c4eeb2-aab2-4abb-8232-49c5c39583aa",
+        "name": "Ellefson"
+       },
+       {
+        "key": "mbid:6c0dadab-266a-4601-8394-5b8e19e90def",
+        "name": "Al Jourgensen"
+       },
+       {
+        "key": "mbid:901cc6a7-dad9-4faf-acf9-856ce11ebab7",
+        "name": "Brandon Yeagley"
+       },
+       {
+        "key": "mbid:0c1606ce-cf79-4897-9c6e-e8bb39cdb362",
+        "name": "Charlie Benante"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

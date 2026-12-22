@@ -1,0 +1,60 @@
+{
+ "id": "0debb0d8-030b-45cb-9c90-d198021898e7",
+ "name": "MOE.",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "moe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5fab339d-5dd4-42b0-8d70-496a4493ed59",
+      "name": "moe."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tambourine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5fab339d-5dd4-42b0-8d70-496a4493ed59",
+        "name": "moe."
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "8a0feb10-5ccb-4889-9bf7-168e75b32d35",
+ "name": "PAGE HAMILTON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "page",
+   "hamilton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c3aa624f-9b04-4414-b3f0-1f844d165440",
+      "name": "Page Hamilton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "throwing punches",
+    "acts": 1,
+    "holder": "mbid:582fee78-d934-4603-9f5c-1729e0ca36b7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3aa624f-9b04-4414-b3f0-1f844d165440",
+        "name": "Page Hamilton"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

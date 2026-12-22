@@ -1,0 +1,64 @@
+{
+ "id": "1a6a1b05-6803-40a9-83b0-d1cf6a341efd",
+ "name": "SAMMY DAVIS, JR.",
+ "plays": 46,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sammy",
+   "davis",
+   "jr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4bc9e8c3-7eae-454f-a56c-bccf96f3926b",
+      "name": "Sammy Davis Jr."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the candy man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4bc9e8c3-7eae-454f-a56c-bccf96f3926b",
+        "name": "Sammy Davis Jr."
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

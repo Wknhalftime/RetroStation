@@ -1,0 +1,123 @@
+{
+ "id": "0e36da7a-d2c9-4b0b-8d32-41cf9db91a8d",
+ "name": "NICOLETTE LARSON",
+ "plays": 275,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nicolette",
+   "larson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a45071c0-1805-4ec6-83c4-e3f62e2916b1",
+      "name": "Nicolette Larson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:a45071c0-1805-4ec6-83c4-e3f62e2916b1",
+      "name": "Nicolette Larson"
+     },
+     {
+      "key": "mbid:cacbe57b-02d0-4d21-be86-c8a3a5ea6e1e",
+      "name": "Michael McDonald"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "michael",
+      "mcdonald"
+     ],
+     "bystanders": [
+      "mbid:cacbe57b-02d0-4d21-be86-c8a3a5ea6e1e"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lotta love",
+    "acts": 1,
+    "holder": "mbid:75167b8b-44e4-407b-9d35-effe87b223cf",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a45071c0-1805-4ec6-83c4-e3f62e2916b1",
+        "name": "Nicolette Larson"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a45071c0-1805-4ec6-83c4-e3f62e2916b1",
+        "name": "Nicolette Larson"
+       },
+       {
+        "key": "mbid:588dea29-eea3-456b-a815-3ee04f75c8e7",
+        "name": "The Doobie Brothers"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "let me go love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a45071c0-1805-4ec6-83c4-e3f62e2916b1",
+        "name": "Nicolette Larson"
+       },
+       {
+        "key": "mbid:cacbe57b-02d0-4d21-be86-c8a3a5ea6e1e",
+        "name": "Michael McDonald"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

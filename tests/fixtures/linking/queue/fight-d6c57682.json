@@ -1,0 +1,76 @@
+{
+ "id": "d6c57682-4412-49ad-a613-715c6106f279",
+ "name": "FIGHT",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fight"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e61ce7e2-f78d-4fee-ac56-ef1a784c87fa",
+      "name": "Fight"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i am alive",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e61ce7e2-f78d-4fee-ac56-ef1a784c87fa",
+        "name": "Fight"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "into the pit",
+    "acts": 1,
+    "holder": "mbid:05106775-5d45-4131-aecc-1177f813ba11",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e61ce7e2-f78d-4fee-ac56-ef1a784c87fa",
+        "name": "Fight"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

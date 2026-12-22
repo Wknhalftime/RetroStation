@@ -1,0 +1,162 @@
+{
+ "id": "d064f6e6-6bdd-4454-997d-c1836aabda4a",
+ "name": "ROBYN HITCHCOCK",
+ "plays": 48,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robyn",
+   "hitchcock"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e3dff124-6537-4937-ae0d-97916bac7288",
+      "name": "Robyn Hitchcock and the Egyptians"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "egyptians"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:0584e561-1442-46c9-9593-923c34571eb7",
+      "name": "Robyn Hitchcock"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "so you think youre in love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e3dff124-6537-4937-ae0d-97916bac7288",
+        "name": "Robyn Hitchcock and the Egyptians"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0584e561-1442-46c9-9593-923c34571eb7",
+        "name": "Robyn Hitchcock"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "adventure rocket ship",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0584e561-1442-46c9-9593-923c34571eb7",
+        "name": "Robyn Hitchcock"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0584e561-1442-46c9-9593-923c34571eb7",
+        "name": "Robyn Hitchcock"
+       },
+       {
+        "key": "mbid:3f542031-b054-454d-b57b-812fa2a81b11",
+        "name": "Yo La Tengo"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:33a87705-9323-4b64-9499-6663fc23f623",
+        "name": "Robyn Hitchcock & the Venus 3"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "let me roll it",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0584e561-1442-46c9-9593-923c34571eb7",
+        "name": "Robyn Hitchcock"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "were gonna live in the trees",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0584e561-1442-46c9-9593-923c34571eb7",
+        "name": "Robyn Hitchcock"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

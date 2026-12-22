@@ -1,0 +1,66 @@
+{
+ "id": "4b4b7994-7050-46ed-99c1-ea8ec632e9d9",
+ "name": "DAVE MATTHEWS",
+ "plays": 347,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dave",
+   "matthews"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2fa95b32-3c11-42d7-b495-12fc6be0a024",
+      "name": "Dave Matthews"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "stay or leave",
+      "acts": 1
+     },
+     {
+      "title": "dodo",
+      "acts": 1
+     },
+     {
+      "title": "gravedigger",
+      "acts": 2
+     },
+     {
+      "title": "up and away",
+      "acts": 1
+     },
+     {
+      "title": "some devil",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

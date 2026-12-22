@@ -1,0 +1,91 @@
+{
+ "id": "ba2464b0-6018-428b-8b5a-840480dfd1cc",
+ "name": "SHANNON MCNALLY",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shannon",
+   "mcnally"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0fecf18b-9461-4927-b7d7-45df236baf98",
+      "name": "Shannon McNally"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "miracle mile",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0fecf18b-9461-4927-b7d7-45df236baf98",
+        "name": "Shannon McNally"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "pale moon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0fecf18b-9461-4927-b7d7-45df236baf98",
+        "name": "Shannon McNally"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0fecf18b-9461-4927-b7d7-45df236baf98",
+        "name": "Shannon McNally"
+       },
+       {
+        "key": "mbid:65e26778-804e-47a2-9b60-6be8b851df69",
+        "name": "Neal Casal"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

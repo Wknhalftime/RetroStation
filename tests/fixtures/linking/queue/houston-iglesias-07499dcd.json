@@ -1,0 +1,57 @@
+{
+ "id": "07499dcd-10f4-4f7a-9372-8fa4ef812f90",
+ "name": "HOUSTON/IGLESIAS",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "houston",
+   "iglesias"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0307edfc-437c-4b48-8700-80680e66a228",
+      "name": "Whitney Houston"
+     },
+     {
+      "key": "mbid:35f866dc-c061-48ba-8157-cf2e0eac4857",
+      "name": "Enrique Iglesias"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "whitney",
+      "enrique"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "could i have this kiss forever",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "edf7fa7b-f90d-4b84-8279-26cac9ce680e",
+ "name": "SUBLIME WITH ROME",
+ "plays": 200,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sublime",
+   "rome"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

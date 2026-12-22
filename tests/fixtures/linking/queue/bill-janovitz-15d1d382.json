@@ -1,0 +1,87 @@
+{
+ "id": "15d1d382-8ecf-4f7f-9afd-65feb335b9d8",
+ "name": "BILL JANOVITZ",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bill",
+   "janovitz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4971b8f7-f022-46d1-9507-6da7e078dae4",
+      "name": "Bill Janovitz and Crown Victoria"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "crown",
+      "victoria"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one two three",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4971b8f7-f022-46d1-9507-6da7e078dae4",
+        "name": "Bill Janovitz and Crown Victoria"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7563dc86-3dcf-4f3f-9341-4097932376f4",
+        "name": "Bill Janovitz"
+       },
+       {
+        "key": "mbid:1bd868ce-1d1c-46f1-b774-2693e45972bf",
+        "name": "Crown Victorias"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7563dc86-3dcf-4f3f-9341-4097932376f4",
+        "name": "Bill Janovitz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

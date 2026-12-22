@@ -1,0 +1,60 @@
+{
+ "id": "57f2270b-bf9b-4b71-af8c-1f8ebcc3e495",
+ "name": "COPELAND",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "copeland"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:17be38e7-97bf-4ead-8432-ba05455b3860",
+      "name": "Copeland"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "control freak",
+    "acts": 1,
+    "holder": "mbid:73393c0d-a956-453c-8803-14ba4704511d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17be38e7-97bf-4ead-8432-ba05455b3860",
+        "name": "Copeland"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

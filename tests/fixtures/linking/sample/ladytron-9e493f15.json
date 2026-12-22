@@ -1,0 +1,78 @@
+{
+ "id": "9e493f15-a9e0-46cb-b6f5-f1c8b372812b",
+ "name": "LADYTRON",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:b45335d1-5219-4262-a44d-936aa36eeaed": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ladytron"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b45335d1-5219-4262-a44d-936aa36eeaed",
+      "name": "Ladytron"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "play girl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b45335d1-5219-4262-a44d-936aa36eeaed",
+        "name": "Ladytron"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "destroy everything you touch",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b45335d1-5219-4262-a44d-936aa36eeaed",
+        "name": "Ladytron"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

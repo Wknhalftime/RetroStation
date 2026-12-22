@@ -1,0 +1,78 @@
+{
+ "id": "4a4ee41d-e7e4-46da-89ae-7679bd32725a",
+ "name": "TIM BUCKLEY",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tim",
+   "buckley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8546949d-f46c-45ab-8391-85b26dda6b65",
+      "name": "Tim Buckley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "buzzin fly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8546949d-f46c-45ab-8391-85b26dda6b65",
+        "name": "Tim Buckley"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   },
+   {
+    "title": "morning glory",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8546949d-f46c-45ab-8391-85b26dda6b65",
+        "name": "Tim Buckley"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

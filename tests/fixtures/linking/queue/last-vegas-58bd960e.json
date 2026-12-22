@@ -1,0 +1,62 @@
+{
+ "id": "58bd960e-84da-4883-8201-b80b8170b439",
+ "name": "LAST VEGAS",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "last",
+   "vegas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:384c5d6e-32ef-4e69-9370-8b3c83e4e10e",
+      "name": "The Last Vegas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im bad",
+    "acts": 1,
+    "holder": "mbid:a4dd0e77-83b8-4e92-89b7-effb0e47fd8c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:384c5d6e-32ef-4e69-9370-8b3c83e4e10e",
+        "name": "The Last Vegas"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

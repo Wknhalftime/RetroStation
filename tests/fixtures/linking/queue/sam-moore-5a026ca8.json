@@ -1,0 +1,189 @@
+{
+ "id": "5a026ca8-53a4-4cb3-963e-c068eb1643fd",
+ "name": "SAM MOORE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sam",
+   "moore"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:286e65ff-f1f7-495c-a481-d1b6d9da390f",
+      "name": "Sam Moore"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:868114f1-906b-4926-9daa-3bb046d0ea06",
+      "name": "Sam Moore"
+     },
+     {
+      "key": "mbid:885f90ef-6bd9-409a-b2df-e165e553c68e",
+      "name": "Steve Winwood"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "steve",
+      "winwood"
+     ],
+     "bystanders": [
+      "mbid:885f90ef-6bd9-409a-b2df-e165e553c68e"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:868114f1-906b-4926-9daa-3bb046d0ea06",
+      "name": "Sam Moore"
+     },
+     {
+      "key": "mbid:70248960-cb53-4ea4-943a-edb18f7d336f",
+      "name": "Bruce Springsteen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "bruce",
+      "springsteen"
+     ],
+     "bystanders": [
+      "mbid:70248960-cb53-4ea4-943a-edb18f7d336f"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:868114f1-906b-4926-9daa-3bb046d0ea06",
+      "name": "Sam Moore"
+     },
+     {
+      "key": "mbid:4a5d70ad-89c8-47a1-afb2-4cc26471e113",
+      "name": "Fantasia"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "fantasia"
+     ],
+     "bystanders": [
+      "mbid:4a5d70ad-89c8-47a1-afb2-4cc26471e113"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "aint no love",
+    "acts": 1,
+    "holder": "mbid:3e8bd859-7d82-49e0-b267-84fc46e2bf68",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:868114f1-906b-4926-9daa-3bb046d0ea06",
+        "name": "Sam Moore"
+       },
+       {
+        "key": "mbid:885f90ef-6bd9-409a-b2df-e165e553c68e",
+        "name": "Steve Winwood"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "better to have and not need",
+    "acts": 1,
+    "holder": "mbid:2be6ae30-d220-4419-80da-2a46813ed872",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:868114f1-906b-4926-9daa-3bb046d0ea06",
+        "name": "Sam Moore"
+       },
+       {
+        "key": "mbid:70248960-cb53-4ea4-943a-edb18f7d336f",
+        "name": "Bruce Springsteen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "blame it on the rain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:868114f1-906b-4926-9daa-3bb046d0ea06",
+        "name": "Sam Moore"
+       },
+       {
+        "key": "mbid:4a5d70ad-89c8-47a1-afb2-4cc26471e113",
+        "name": "Fantasia"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

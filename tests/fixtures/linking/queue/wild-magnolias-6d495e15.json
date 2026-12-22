@@ -1,0 +1,95 @@
+{
+ "id": "6d495e15-5440-4090-a1b6-ea310caac30a",
+ "name": "WILD MAGNOLIAS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wild",
+   "magnolias"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:db0a8f0a-ddb4-4fd3-908a-ae28045f7ed4",
+      "name": "The Wild Magnolias"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "life is a carnival",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db0a8f0a-ddb4-4fd3-908a-ae28045f7ed4",
+        "name": "The Wild Magnolias"
+       },
+       {
+        "key": "mbid:a0920ae6-2968-4f92-ac14-67448452bd18",
+        "name": "Robbie Robertson"
+       },
+       {
+        "key": "mbid:392baa89-ea47-4de6-8dc0-fdac3ec85509",
+        "name": "Levon Helm"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:db0a8f0a-ddb4-4fd3-908a-ae28045f7ed4",
+        "name": "The Wild Magnolias"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "new suit",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db0a8f0a-ddb4-4fd3-908a-ae28045f7ed4",
+        "name": "The Wild Magnolias"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

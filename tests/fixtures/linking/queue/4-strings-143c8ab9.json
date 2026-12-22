@@ -1,0 +1,78 @@
+{
+ "id": "143c8ab9-c41e-4e0f-8073-35ddc0aa0d0d",
+ "name": "4 STRINGS",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "4",
+   "strings"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fa6521a7-56b5-4e56-b946-fda469becba9",
+      "name": "4 Strings"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "take me away into the night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fa6521a7-56b5-4e56-b946-fda469becba9",
+        "name": "4 Strings"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "diving",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fa6521a7-56b5-4e56-b946-fda469becba9",
+        "name": "4 Strings"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

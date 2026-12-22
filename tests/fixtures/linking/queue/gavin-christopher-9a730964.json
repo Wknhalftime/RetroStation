@@ -1,0 +1,62 @@
+{
+ "id": "9a730964-ad89-4fc1-b76e-fedc7374a2ae",
+ "name": "GAVIN CHRISTOPHER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gavin",
+   "christopher"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5ae44c6-283c-4faa-a444-2421a5fe9f87",
+      "name": "Gavin Christopher"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one step closer to you",
+    "acts": 1,
+    "holder": "mbid:e23eac42-f904-47da-8599-823ff431bea4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5ae44c6-283c-4faa-a444-2421a5fe9f87",
+        "name": "Gavin Christopher"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

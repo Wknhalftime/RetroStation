@@ -1,0 +1,31 @@
+{
+ "id": "e73f7ed2-4494-4368-a612-eb02d65f35c1",
+ "name": "TOWNCRIER",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "towncrier"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "nothing but love",
+    "acts": 1,
+    "holder": "mbid:9b0a6218-d0ad-4131-8c80-53b8f78913ee",
+    "hits": []
+   }
+  ]
+ }
+}

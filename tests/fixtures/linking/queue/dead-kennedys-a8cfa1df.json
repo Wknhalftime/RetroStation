@@ -1,0 +1,78 @@
+{
+ "id": "a8cfa1df-c711-4af1-9c44-fb523e927f11",
+ "name": "DEAD KENNEDYS",
+ "plays": 46,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dead",
+   "kennedys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:37c78aeb-d196-42b5-b991-6afb4fc9bc2e",
+      "name": "Dead Kennedys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "holiday in cambodia",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:37c78aeb-d196-42b5-b991-6afb4fc9bc2e",
+        "name": "Dead Kennedys"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "california uber alles",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:37c78aeb-d196-42b5-b991-6afb4fc9bc2e",
+        "name": "Dead Kennedys"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   }
+  ]
+ }
+}

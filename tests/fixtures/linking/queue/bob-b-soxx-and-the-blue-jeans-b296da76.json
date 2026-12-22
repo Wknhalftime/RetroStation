@@ -1,0 +1,68 @@
+{
+ "id": "b296da76-dbdd-45bd-a964-82596716cdc6",
+ "name": "BOB B. SOXX AND THE BLUE JEANS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "b",
+   "soxx",
+   "blue",
+   "jeans"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ff81d878-cc98-44d4-a823-1d7c590cf1d8",
+      "name": "Bob B. Soxx and the Blue Jeans"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "zip a dee doo dah",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ff81d878-cc98-44d4-a823-1d7c590cf1d8",
+        "name": "Bob B. Soxx and the Blue Jeans"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "ee9e78e9-2206-464d-ade3-0f6703afce63",
+ "name": "STRAWBS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "strawbs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b0444851-901f-4ab7-a725-ed045ec2be09",
+      "name": "Strawbs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "benedictus",
+    "acts": 1,
+    "holder": "mbid:5d02f264-e225-41ff-83f7-d9b1f0b1874a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b0444851-901f-4ab7-a725-ed045ec2be09",
+        "name": "Strawbs"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "autumn",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b0444851-901f-4ab7-a725-ed045ec2be09",
+        "name": "Strawbs"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "f46f7a9d-9a96-44e3-8703-ea02e5ad6bcd",
+ "name": "JOEY DEE/STARLITERS",
+ "plays": 49,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joey",
+   "dee",
+   "starliters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "peppermint twist part i",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:45b9ebd3-85bd-4e88-8d1a-52c0f60fa7c5",
+        "name": "Joey Dee"
+       },
+       {
+        "key": "mbid:58c0d873-7838-4d5b-9f8d-4abeee6753ad",
+        "name": "The Starliters"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:77a9b902-ae52-40c3-bf2e-d3f0a4544471",
+        "name": "Joey Dee & the Starliters"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

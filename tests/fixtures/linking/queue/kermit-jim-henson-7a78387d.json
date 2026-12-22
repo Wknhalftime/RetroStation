@@ -1,0 +1,33 @@
+{
+ "id": "7a78387d-f7f2-4b78-9960-59c5662fbe0f",
+ "name": "KERMIT (JIM HENSON)",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kermit",
+   "jim",
+   "henson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "rainbow connection",
+    "acts": 1,
+    "holder": "mbid:668fd73c-bf54-4310-a139-305517f05311",
+    "hits": []
+   }
+  ]
+ }
+}

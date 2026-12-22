@@ -1,0 +1,78 @@
+{
+ "id": "05cb1ab2-675f-44ff-9269-6ecbf8b51921",
+ "name": "NICOLAI DUNGER",
+ "plays": 81,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nicolai",
+   "dunger"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:41de9604-10b0-40e9-9d12-a70a4f9050b7",
+      "name": "Nicolai Dunger"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hunger",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:41de9604-10b0-40e9-9d12-a70a4f9050b7",
+        "name": "Nicolai Dunger"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "my time is now",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:41de9604-10b0-40e9-9d12-a70a4f9050b7",
+        "name": "Nicolai Dunger"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "dde5c5a4-9c53-4347-bec0-75ab55c3f546",
+ "name": "Goatwhore",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "goatwhore"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eb7c29b4-6951-4ac6-8516-4374fb51e6bc",
+      "name": "Goatwhore"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "apocalyptic havoc",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eb7c29b4-6951-4ac6-8516-4374fb51e6bc",
+        "name": "Goatwhore"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "alchemy of the black sun cult",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eb7c29b4-6951-4ac6-8516-4374fb51e6bc",
+        "name": "Goatwhore"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

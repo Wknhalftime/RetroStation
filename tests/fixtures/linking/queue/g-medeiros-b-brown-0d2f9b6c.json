@@ -1,0 +1,74 @@
+{
+ "id": "0d2f9b6c-fe24-48db-b28e-0a8cb400b454",
+ "name": "G. MEDEIROS/B. BROWN",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "g",
+   "medeiros",
+   "b",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a203c2a4-682c-4d72-bc4e-4c61a4250245",
+      "name": "Glenn Medeiros"
+     },
+     {
+      "key": "mbid:d11f9c07-0eac-4a1f-a443-19cd0f63d5f0",
+      "name": "Bobby Brown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "she aint worth it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a203c2a4-682c-4d72-bc4e-4c61a4250245",
+        "name": "Glenn Medeiros"
+       },
+       {
+        "key": "mbid:d11f9c07-0eac-4a1f-a443-19cd0f63d5f0",
+        "name": "Bobby Brown"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

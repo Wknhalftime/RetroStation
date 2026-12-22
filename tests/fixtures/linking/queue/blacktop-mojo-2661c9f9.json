@@ -1,0 +1,78 @@
+{
+ "id": "2661c9f9-8fcb-40b1-82ca-3a84e2d95560",
+ "name": "BLACKTOP MOJO",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blacktop",
+   "mojo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8653b09a-abbc-4fd7-a754-ff990b9dfc77",
+      "name": "Blacktop Mojo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cant sleep",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8653b09a-abbc-4fd7-a754-ff990b9dfc77",
+        "name": "Blacktop Mojo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "where the wind blows",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8653b09a-abbc-4fd7-a754-ff990b9dfc77",
+        "name": "Blacktop Mojo"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

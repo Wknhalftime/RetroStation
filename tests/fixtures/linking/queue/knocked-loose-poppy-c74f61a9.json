@@ -1,0 +1,26 @@
+{
+ "id": "c74f61a9-53ff-4941-9ea0-6fbd84e0165a",
+ "name": "Knocked Loose/Poppy",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "knocked",
+   "loose",
+   "poppy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

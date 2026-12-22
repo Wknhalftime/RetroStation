@@ -1,0 +1,91 @@
+{
+ "id": "59801376-de01-425c-b781-a63969c239e9",
+ "name": "POWERGLOVE",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "powerglove"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e342f708-9b62-42b9-a59a-9afff7620da0",
+      "name": "Power Glove"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:09deef08-8610-4295-9ea4-544950f45b32",
+      "name": "Powerglove"
+     },
+     {
+      "key": "mbid:27b0c2f6-b7a9-4dde-ba1d-641c39339012",
+      "name": "Tony Kakko"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "tony",
+      "kakko"
+     ],
+     "bystanders": [
+      "mbid:27b0c2f6-b7a9-4dde-ba1d-641c39339012"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "simpsons",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:09deef08-8610-4295-9ea4-544950f45b32",
+        "name": "Powerglove"
+       },
+       {
+        "key": "mbid:27b0c2f6-b7a9-4dde-ba1d-641c39339012",
+        "name": "Tony Kakko"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

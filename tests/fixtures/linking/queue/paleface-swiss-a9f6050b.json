@@ -1,0 +1,78 @@
+{
+ "id": "a9f6050b-0e54-4af1-a506-66a648951c20",
+ "name": "PALEFACE SWISS",
+ "plays": 35,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paleface",
+   "swiss"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6be0e54b-d3ff-4c17-b7e6-f82d0f624a47",
+      "name": "Paleface Swiss"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "let me sleep",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6be0e54b-d3ff-4c17-b7e6-f82d0f624a47",
+        "name": "Paleface Swiss"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "hatred",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6be0e54b-d3ff-4c17-b7e6-f82d0f624a47",
+        "name": "Paleface Swiss"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

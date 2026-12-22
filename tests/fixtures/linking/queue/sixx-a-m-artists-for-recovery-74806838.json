@@ -1,0 +1,34 @@
+{
+ "id": "74806838-23c2-4340-ac25-dcbeea6ef764",
+ "name": "SIXX:A.M./ARTISTS FOR RECOVERY",
+ "plays": 200,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sixxam",
+   "artists",
+   "for",
+   "recovery"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "maybe its time",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

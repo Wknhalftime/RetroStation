@@ -1,0 +1,68 @@
+{
+ "id": "6881d7ee-335c-4fb6-9734-411eecfa33b7",
+ "name": "I AM THE WORLD TRADE CENTER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "i",
+   "am",
+   "world",
+   "trade",
+   "center"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:083e6209-4b8e-4f6d-9712-296ad436a4ad",
+      "name": "I Am the World Trade Center"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shoot you down",
+    "acts": 1,
+    "holder": "mbid:b5fa29f1-6c22-4321-a488-b5f363b06b06",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:083e6209-4b8e-4f6d-9712-296ad436a4ad",
+        "name": "I Am the World Trade Center"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "4d1d618c-4cef-4c40-a057-6f62df25bd6e",
+ "name": "Suicidal Tendencies vs No Mercy",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "suicidal",
+   "tendencies",
+   "vs",
+   "no",
+   "mercy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "controlled by hatred",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

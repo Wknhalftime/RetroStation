@@ -1,0 +1,82 @@
+{
+ "id": "400bd925-533c-48cb-a2a6-df99fc9ef462",
+ "name": "CORINNE BAILEY RAE",
+ "plays": 204,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:bc85c6f6-6b06-44c1-8754-ef32c1e6b824": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "corinne",
+   "bailey",
+   "rae"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bc85c6f6-6b06-44c1-8754-ef32c1e6b824",
+      "name": "Corinne Bailey Rae"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "put your records on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc85c6f6-6b06-44c1-8754-ef32c1e6b824",
+        "name": "Corinne Bailey Rae"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "like a star",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc85c6f6-6b06-44c1-8754-ef32c1e6b824",
+        "name": "Corinne Bailey Rae"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "id": "248d0554-06e9-41ea-8266-6770debd19e4",
+ "name": "WAGE WAR",
+ "plays": 2460,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wage",
+   "war"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:653f3412-63c8-4bd8-bce1-a33aaf93a837",
+      "name": "Wage War"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "magnetic",
+      "acts": 2
+     },
+     {
+      "title": "blindfold",
+      "acts": 1
+     },
+     {
+      "title": "song of the swamp",
+      "acts": 1
+     },
+     {
+      "title": "prison",
+      "acts": 1
+     },
+     {
+      "title": "godspeed",
+      "acts": 2
+     },
+     {
+      "title": "god complex",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "0a170ba5-27dc-4963-8b80-da05c74e1012",
+ "name": "RUTLES",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rutles"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:33f8e407-999d-4468-a63f-b487a98444bd",
+      "name": "The Rutles"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "baby let me be",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:33f8e407-999d-4468-a63f-b487a98444bd",
+        "name": "The Rutles"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "weve arrived and to prove",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:33f8e407-999d-4468-a63f-b487a98444bd",
+        "name": "The Rutles"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "8f698bf7-d241-4d46-b6aa-4c59ee8f9c12",
+ "name": "NORTH OF GRAND",
+ "plays": 35,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "north",
+   "of",
+   "grand"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "vhs",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "four walls",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

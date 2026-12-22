@@ -1,0 +1,91 @@
+{
+ "id": "f0373f6e-6bb2-4ca8-bb5a-db7f4215f61c",
+ "name": "FAIRPORT CONVENTION",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fairport",
+   "convention"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cc60d937-e80b-4c66-8aa2-e89cb57c8b08",
+      "name": "Fairport Convention"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "who knows where the time goes",
+    "acts": 1,
+    "holder": "mbid:6f2dfabb-f0bb-4801-a392-592489a148e7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc60d937-e80b-4c66-8aa2-e89cb57c8b08",
+        "name": "Fairport Convention"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cc60d937-e80b-4c66-8aa2-e89cb57c8b08",
+        "name": "Fairport Convention"
+       },
+       {
+        "key": "mbid:c5979b4a-12c1-4e22-ae72-132f4916d428",
+        "name": "Chris While"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "percys song",
+    "acts": 1,
+    "holder": "mbid:72c536dc-7137-4477-a521-567eeb840fa8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc60d937-e80b-4c66-8aa2-e89cb57c8b08",
+        "name": "Fairport Convention"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

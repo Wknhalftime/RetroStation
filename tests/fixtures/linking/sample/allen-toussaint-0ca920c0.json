@@ -1,0 +1,93 @@
+{
+ "id": "0ca920c0-9881-4312-9847-0bc658128f11",
+ "name": "ALLEN TOUSSAINT",
+ "plays": 74,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:ec21cced-2d22-4883-9ee3-f642e6e52f58": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "allen",
+   "toussaint"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ec21cced-2d22-4883-9ee3-f642e6e52f58",
+      "name": "Allen Toussaint"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "yes we can can",
+    "acts": 1,
+    "holder": "mbid:81bac815-97c5-4723-8f0b-4d8edfad1010",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec21cced-2d22-4883-9ee3-f642e6e52f58",
+        "name": "Allen Toussaint"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba",
+        "name": "Elvis Costello"
+       },
+       {
+        "key": "mbid:ec21cced-2d22-4883-9ee3-f642e6e52f58",
+        "name": "Allen Toussaint"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tipitina and me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec21cced-2d22-4883-9ee3-f642e6e52f58",
+        "name": "Allen Toussaint"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

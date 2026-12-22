@@ -1,0 +1,78 @@
+{
+ "id": "b4e5cc9a-b5c5-423e-91a3-8e91ea108347",
+ "name": "LEE GREENWOOD",
+ "plays": 90,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lee",
+   "greenwood"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6038dd90-1ae4-40b0-b2b7-8087fcbedc03",
+      "name": "Lee Greenwood"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "god bless the usa",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6038dd90-1ae4-40b0-b2b7-8087fcbedc03",
+        "name": "Lee Greenwood"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "america the beautiful",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6038dd90-1ae4-40b0-b2b7-8087fcbedc03",
+        "name": "Lee Greenwood"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

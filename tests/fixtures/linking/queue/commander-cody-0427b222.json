@@ -1,0 +1,76 @@
+{
+ "id": "0427b222-104f-4d04-87a1-21773839fda3",
+ "name": "COMMANDER CODY",
+ "plays": 232,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "commander",
+   "cody"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2d67f7f4-1e85-4278-bac6-424e6204a8b9",
+      "name": "Commander Cody & His Lost Planet Airmen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "his",
+      "lost",
+      "planet",
+      "airmen"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hot rod lincoln",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d67f7f4-1e85-4278-bac6-424e6204a8b9",
+        "name": "Commander Cody & His Lost Planet Airmen"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:09351b98-ff1d-47d8-8f29-a7678eabb57b",
+        "name": "Commander Cody"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

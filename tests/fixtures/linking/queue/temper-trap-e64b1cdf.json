@@ -1,0 +1,78 @@
+{
+ "id": "e64b1cdf-30e7-4957-8473-7f7dd403842d",
+ "name": "TEMPER TRAP",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "temper",
+   "trap"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bb6eaced-69dd-4636-829f-9f987acc4fc3",
+      "name": "The Temper Trap"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "science of fear",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bb6eaced-69dd-4636-829f-9f987acc4fc3",
+        "name": "The Temper Trap"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "sweet disposition",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bb6eaced-69dd-4636-829f-9f987acc4fc3",
+        "name": "The Temper Trap"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

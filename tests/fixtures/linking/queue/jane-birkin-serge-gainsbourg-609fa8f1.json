@@ -1,0 +1,83 @@
+{
+ "id": "609fa8f1-f101-43b4-92c3-a2273032b898",
+ "name": "JANE BIRKIN & SERGE GAINSBOURG",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jane",
+   "birkin",
+   "serge",
+   "gainsbourg"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e4f92153-dd32-4c81-98bd-e0ad9a1b9672",
+      "name": "Jane Birkin"
+     },
+     {
+      "key": "mbid:b21ef19b-c6aa-4775-90d3-3cc3e067ce6d",
+      "name": "Serge Gainsbourg"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "je taimemoi non plus",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e4f92153-dd32-4c81-98bd-e0ad9a1b9672",
+        "name": "Jane Birkin"
+       },
+       {
+        "key": "mbid:b21ef19b-c6aa-4775-90d3-3cc3e067ce6d",
+        "name": "Serge Gainsbourg"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e4f92153-dd32-4c81-98bd-e0ad9a1b9672",
+        "name": "Jane Birkin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

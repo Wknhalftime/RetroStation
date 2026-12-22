@@ -1,0 +1,107 @@
+{
+ "id": "2d3810e7-ee32-4228-9ba0-2fdb170dcd74",
+ "name": "Z-TRIP",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "z-trip"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:03f93de6-6d62-4710-bcc7-9b3d7c3d95f5",
+      "name": "Z‐Trip"
+     },
+     {
+      "key": "mbid:415e30a0-116b-4a4f-8cbf-8d0f6406bbab",
+      "name": "Chester Bennington"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "chester",
+      "bennington"
+     ],
+     "bystanders": [
+      "mbid:415e30a0-116b-4a4f-8cbf-8d0f6406bbab"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:03f93de6-6d62-4710-bcc7-9b3d7c3d95f5",
+      "name": "Z‐Trip"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "walking dead",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03f93de6-6d62-4710-bcc7-9b3d7c3d95f5",
+        "name": "Z‐Trip"
+       },
+       {
+        "key": "mbid:415e30a0-116b-4a4f-8cbf-8d0f6406bbab",
+        "name": "Chester Bennington"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "3rd gear f ikey owens",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03f93de6-6d62-4710-bcc7-9b3d7c3d95f5",
+        "name": "Z‐Trip"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

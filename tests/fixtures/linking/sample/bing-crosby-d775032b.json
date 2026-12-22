@@ -1,0 +1,97 @@
+{
+ "id": "d775032b-c049-44a4-a4ea-dbc6ddda135a",
+ "name": "BING CROSBY",
+ "plays": 343,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bing",
+   "crosby"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+      "name": "Bing Crosby"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its beginning to look a lot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+        "name": "Bing Crosby"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "we wish you a merry christmas",
+    "acts": 1,
+    "holder": "mbid:5bac9b4f-2f1c-4d39-8d11-231d5b6650ce",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+        "name": "Bing Crosby"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b342d50e-401c-4c77-b7e4-2b3e7beaf00a",
+        "name": "Johnny Mercer"
+       },
+       {
+        "key": "mbid:b6f69ada-cb4f-4083-913f-a00f47bfbe4b",
+        "name": "Rosemary Clooney"
+       },
+       {
+        "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+        "name": "Bing Crosby"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

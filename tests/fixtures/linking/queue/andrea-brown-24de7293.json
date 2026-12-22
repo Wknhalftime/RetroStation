@@ -1,0 +1,100 @@
+{
+ "id": "24de7293-0ecb-465d-acfc-ea2794618b67",
+ "name": "ANDREA BROWN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "andrea",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:33c983db-def5-44ce-8915-eb03772cf3a2",
+      "name": "Goldtrix"
+     },
+     {
+      "key": "mbid:1f6a734f-6b42-4161-bd96-93310df16aff",
+      "name": "Andrea Brown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "goldtrix"
+     ],
+     "bystanders": [
+      "mbid:33c983db-def5-44ce-8915-eb03772cf3a2"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its love trippin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:33c983db-def5-44ce-8915-eb03772cf3a2",
+        "name": "Goldtrix"
+       },
+       {
+        "key": "mbid:1f6a734f-6b42-4161-bd96-93310df16aff",
+        "name": "Andrea Brown"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1f6a734f-6b42-4161-bd96-93310df16aff",
+        "name": "Andrea Brown"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:556ee13f-1ef3-4cf0-a11e-1c71aff962d4",
+        "name": "Kölsch"
+       },
+       {
+        "key": "mbid:33c983db-def5-44ce-8915-eb03772cf3a2",
+        "name": "Goldtrix"
+       },
+       {
+        "key": "mbid:1f6a734f-6b42-4161-bd96-93310df16aff",
+        "name": "Andrea Brown"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

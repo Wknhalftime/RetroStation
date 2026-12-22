@@ -1,0 +1,78 @@
+{
+ "id": "5c4bc751-ab94-46b1-aad1-56034a62382b",
+ "name": "9MM SOLUTION",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "9mm",
+   "solution"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2da40e3a-d3e5-475e-bc17-921ad7c12fae",
+      "name": "9MM Solution"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "visualize to terrorize",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2da40e3a-d3e5-475e-bc17-921ad7c12fae",
+        "name": "9MM Solution"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "hate this place",
+    "acts": 1,
+    "holder": "mbid:e2c00c56-8365-4160-9f40-a64682917633",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2da40e3a-d3e5-475e-bc17-921ad7c12fae",
+        "name": "9MM Solution"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

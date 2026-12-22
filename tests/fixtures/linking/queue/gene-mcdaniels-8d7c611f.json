@@ -1,0 +1,78 @@
+{
+ "id": "8d7c611f-4ac4-4449-9dbb-233fc40097a7",
+ "name": "GENE MCDANIELS",
+ "plays": 52,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gene",
+   "mcdaniels"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b43965ae-1a17-4076-917b-4815a0fce36e",
+      "name": "Gene McDaniels"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a hundred pounds of clay",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b43965ae-1a17-4076-917b-4815a0fce36e",
+        "name": "Gene McDaniels"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "tower of strength",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b43965ae-1a17-4076-917b-4815a0fce36e",
+        "name": "Gene McDaniels"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

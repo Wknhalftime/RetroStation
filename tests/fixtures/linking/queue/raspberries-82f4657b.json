@@ -1,0 +1,76 @@
+{
+ "id": "82f4657b-bdfa-4c2b-b408-25318b28148e",
+ "name": "RASPBERRIES",
+ "plays": 1219,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "raspberries"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:01b405ae-8ca2-4dbe-8a30-0587b597f598",
+      "name": "Raspberries"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "go all the way",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01b405ae-8ca2-4dbe-8a30-0587b597f598",
+        "name": "Raspberries"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "i wanna be with you",
+    "acts": 1,
+    "holder": "mbid:9dc9f4b0-a7b4-43c5-8f6b-fcd43c426a4b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01b405ae-8ca2-4dbe-8a30-0587b597f598",
+        "name": "Raspberries"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

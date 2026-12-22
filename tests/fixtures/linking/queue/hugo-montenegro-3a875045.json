@@ -1,0 +1,62 @@
+{
+ "id": "3a875045-0a80-4ff0-af81-5aa8dcd88f92",
+ "name": "HUGO MONTENEGRO",
+ "plays": 33,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hugo",
+   "montenegro"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5223d56e-a569-4b85-87d6-05ad2063f30b",
+      "name": "Hugo Montenegro"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the good the bad and the ugly",
+    "acts": 1,
+    "holder": "mbid:6b28ecf0-94e6-48bb-aa2a-5ede325b675b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5223d56e-a569-4b85-87d6-05ad2063f30b",
+        "name": "Hugo Montenegro"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

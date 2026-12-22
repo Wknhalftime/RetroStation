@@ -1,0 +1,76 @@
+{
+ "id": "3aa353b6-1f88-4098-b888-d15118ca0513",
+ "name": "FLAMINGOS",
+ "plays": 38,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flamingos"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:467c7eeb-3741-48b4-9bfb-7d6d0b2b0f83",
+      "name": "The Flamingos"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a kiss from your lips",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:467c7eeb-3741-48b4-9bfb-7d6d0b2b0f83",
+        "name": "The Flamingos"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "ill be home",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:467c7eeb-3741-48b4-9bfb-7d6d0b2b0f83",
+        "name": "The Flamingos"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

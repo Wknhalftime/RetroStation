@@ -1,0 +1,94 @@
+{
+ "id": "cdfc1175-4826-417b-8667-ba838823ff29",
+ "name": "BRIAN ENO/ JOHN CALE",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brian",
+   "eno",
+   "john",
+   "cale"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ff95eb47-41c4-4f7f-a104-cdc30f02e872",
+      "name": "Brian Eno"
+     },
+     {
+      "key": "mbid:72c090b6-a68e-4cb9-b330-85278681a714",
+      "name": "John Cale"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "been there done that",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ff95eb47-41c4-4f7f-a104-cdc30f02e872",
+        "name": "Brian Eno"
+       },
+       {
+        "key": "mbid:72c090b6-a68e-4cb9-b330-85278681a714",
+        "name": "John Cale"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "lay my love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ff95eb47-41c4-4f7f-a104-cdc30f02e872",
+        "name": "Brian Eno"
+       },
+       {
+        "key": "mbid:72c090b6-a68e-4cb9-b330-85278681a714",
+        "name": "John Cale"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

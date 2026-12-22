@@ -1,0 +1,66 @@
+{
+ "id": "270217e5-7d7c-4210-a39b-bb6b5d9e8118",
+ "name": "BOBBY CONN & GLASS GYPSIES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "conn",
+   "glass",
+   "gypsies"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d5830a8a-7202-4bd7-82e9-349c0cb67ca9",
+      "name": "Bobby Conn & The Glass Gypsies"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "we come in peace",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5830a8a-7202-4bd7-82e9-349c0cb67ca9",
+        "name": "Bobby Conn & The Glass Gypsies"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

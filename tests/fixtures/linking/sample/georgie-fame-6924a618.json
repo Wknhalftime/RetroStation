@@ -1,0 +1,80 @@
+{
+ "id": "6924a618-4027-4458-ba47-2c68a4d0a355",
+ "name": "GEORGIE FAME",
+ "plays": 42,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:17776099-2662-48e0-9a51-7e3cbe0930fa": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "georgie",
+   "fame"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:17776099-2662-48e0-9a51-7e3cbe0930fa",
+      "name": "Georgie Fame"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the ballad of bonnie and clyde",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17776099-2662-48e0-9a51-7e3cbe0930fa",
+        "name": "Georgie Fame"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "yeh yeh",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17776099-2662-48e0-9a51-7e3cbe0930fa",
+        "name": "Georgie Fame"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

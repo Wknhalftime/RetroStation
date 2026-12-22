@@ -1,0 +1,59 @@
+{
+ "id": "500b488c-7d9d-49dc-bbc5-2d9c4c5bf160",
+ "name": "KAREN O",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "karen",
+   "o"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "immigrant song f trent reznor",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:14d44067-99c2-4f77-b58b-138f0b6911fa",
+        "name": "Karen O"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:14d44067-99c2-4f77-b58b-138f0b6911fa",
+        "name": "Karen O"
+       },
+       {
+        "key": "mbid:bc880664-6751-4998-984d-ebdbff15d229",
+        "name": "Trent Reznor"
+       },
+       {
+        "key": "mbid:1fefa8b3-806b-4ab9-a066-66574b22aa16",
+        "name": "Atticus Ross"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

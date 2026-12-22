@@ -1,0 +1,78 @@
+{
+ "id": "0b5e300e-42e2-4b57-a456-34179425ca37",
+ "name": "DILLINGER FOUR",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dillinger",
+   "four"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fc6a16d9-5dfd-43b1-be98-ba49366d9f27",
+      "name": "Dillinger Four"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a jingle for the product",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fc6a16d9-5dfd-43b1-be98-ba49366d9f27",
+        "name": "Dillinger Four"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "noble stabbings",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fc6a16d9-5dfd-43b1-be98-ba49366d9f27",
+        "name": "Dillinger Four"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

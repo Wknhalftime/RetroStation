@@ -1,0 +1,80 @@
+{
+ "id": "f34ea7ec-38d8-47aa-9248-501d8070c718",
+ "name": "JOE STRUMMER",
+ "plays": 123,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "strummer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:39c1e474-647e-42ef-a157-fcfb30c2c2ff",
+      "name": "Joe Strummer & the Mescaleros"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "mescaleros"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "coma girl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:39c1e474-647e-42ef-a157-fcfb30c2c2ff",
+        "name": "Joe Strummer & the Mescaleros"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "get down moses",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:39c1e474-647e-42ef-a157-fcfb30c2c2ff",
+        "name": "Joe Strummer & the Mescaleros"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

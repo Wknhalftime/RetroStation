@@ -1,0 +1,78 @@
+{
+ "id": "586a1562-bdb8-4792-8404-f78139dd33f8",
+ "name": "BETTYE LAVETTE",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bettye",
+   "lavette"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:af558762-abed-4f46-8324-34fc51f57b2b",
+      "name": "Bettye LaVette"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "down to zero",
+    "acts": 1,
+    "holder": "mbid:fa598e78-5cc5-4a8b-a3b5-63934d4712c7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af558762-abed-4f46-8324-34fc51f57b2b",
+        "name": "Bettye LaVette"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "just say so",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af558762-abed-4f46-8324-34fc51f57b2b",
+        "name": "Bettye LaVette"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

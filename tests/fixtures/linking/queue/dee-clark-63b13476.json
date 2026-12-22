@@ -1,0 +1,78 @@
+{
+ "id": "63b13476-ae35-4097-902f-38ed6868598a",
+ "name": "DEE CLARK",
+ "plays": 133,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dee",
+   "clark"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:82d63cd7-993c-41c4-a0dd-68f54f41f708",
+      "name": "Dee Clark"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "raindrops",
+    "acts": 1,
+    "holder": "artist:2007bb4c-e2b5-454a-b0e4-8c20e104d4c9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82d63cd7-993c-41c4-a0dd-68f54f41f708",
+        "name": "Dee Clark"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "hey little girl",
+    "acts": 1,
+    "holder": "mbid:0caf9760-a755-4f14-a0ac-f669991527ab",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82d63cd7-993c-41c4-a0dd-68f54f41f708",
+        "name": "Dee Clark"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

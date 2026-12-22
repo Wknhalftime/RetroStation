@@ -1,0 +1,25 @@
+{
+ "id": "8623b134-cb40-4e69-aee2-1d105b416fed",
+ "name": "HOLLYWOOD VAMPIRES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hollywood",
+   "vampires"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

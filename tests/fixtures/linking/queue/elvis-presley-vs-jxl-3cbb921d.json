@@ -1,0 +1,60 @@
+{
+ "id": "3cbb921d-1125-4ada-938c-f02cf53e7c62",
+ "name": "ELVIS PRESLEY VS JXL",
+ "plays": 49,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "elvis",
+   "presley",
+   "vs",
+   "jxl"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "artist:e1f4f40b-98b4-4fc5-9bb4-28ac798baed7",
+      "name": "Elvis vs. JXL"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "a little less conversation",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a little less conversation",
+    "acts": 1,
+    "holder": "artist:e1f4f40b-98b4-4fc5-9bb4-28ac798baed7",
+    "hits": []
+   }
+  ]
+ }
+}

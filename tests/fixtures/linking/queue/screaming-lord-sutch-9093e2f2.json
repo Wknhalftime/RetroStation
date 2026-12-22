@@ -1,0 +1,86 @@
+{
+ "id": "9093e2f2-b2cb-406c-904f-4cdfbc3a650d",
+ "name": "SCREAMING LORD SUTCH",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "screaming",
+   "lord",
+   "sutch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e1079a78-75d4-4a1a-aef1-0be051386598",
+      "name": "Screaming Lord Sutch"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "murder in the graveyard",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e1079a78-75d4-4a1a-aef1-0be051386598",
+        "name": "Screaming Lord Sutch"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:887c170a-8b02-4ee3-8d8f-a2185e3efc9e",
+        "name": "Screaming Lord Sutch & the Savages"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e1079a78-75d4-4a1a-aef1-0be051386598",
+        "name": "Screaming Lord Sutch"
+       },
+       {
+        "key": "mbid:97bac562-96c8-406c-8dbe-0865382745b2",
+        "name": "The Undertakers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}
