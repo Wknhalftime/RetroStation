@@ -342,4 +342,6 @@ baseline with `uv run poe events-baseline` and says why.
    master in one merge and adds rulings in each phase. AUD-R105 to AUD-R108 are the artist
    model's too (the MusicBrainz client obeying Retry-After, the cache fill's adaptive waits,
    lookups that read the local MusicBrainz copy first, and the cache fill's name searches that
-   read the local search service first), so the next ruling on master is AUD-R109.
+   read the local search service first). AUD-R109 to AUD-R120 are the artist model's too (phase
+   4.3's retirements of the old artist stage and the mapping-rule table, and the always-on
+   linker), so the next ruling on master is AUD-R121.
