@@ -1,0 +1,66 @@
+{
+ "id": "80595fdb-4c9b-4be7-b5eb-401f18ee74bb",
+ "name": "FOUR TOPS",
+ "plays": 6818,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "four",
+   "tops"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0d21b01f-21f2-419b-8d98-4158ba0c0aa4",
+      "name": "Four Tops"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "reach out ill be there",
+      "acts": 1
+     },
+     {
+      "title": "its the same old song",
+      "acts": 2
+     },
+     {
+      "title": "standing in the shadows of",
+      "acts": 1
+     },
+     {
+      "title": "bernadette",
+      "acts": 2
+     },
+     {
+      "title": "walk away renee",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

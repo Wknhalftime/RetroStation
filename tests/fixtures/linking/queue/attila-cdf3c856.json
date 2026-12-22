@@ -1,0 +1,76 @@
+{
+ "id": "cdf3c856-7f7c-4bc3-9812-428d78e88c0b",
+ "name": "Attila",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "attila"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f0b1619b-6b76-4633-9a83-85b11a17ad98",
+      "name": "Attila"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "middle fingers up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f0b1619b-6b76-4633-9a83-85b11a17ad98",
+        "name": "Attila"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "handshakes with snakes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f0b1619b-6b76-4633-9a83-85b11a17ad98",
+        "name": "Attila"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

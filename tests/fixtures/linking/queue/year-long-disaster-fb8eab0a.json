@@ -1,0 +1,80 @@
+{
+ "id": "fb8eab0a-7ff3-4ef1-adba-5ea8bb241a3f",
+ "name": "YEAR LONG DISASTER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "year",
+   "long",
+   "disaster"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:85afd80f-9593-4c82-8243-9f13a405954e",
+      "name": "Year Long Disaster"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "show me your teeth",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:85afd80f-9593-4c82-8243-9f13a405954e",
+        "name": "Year Long Disaster"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "it aint luck",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:85afd80f-9593-4c82-8243-9f13a405954e",
+        "name": "Year Long Disaster"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

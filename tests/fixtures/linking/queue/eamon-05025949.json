@@ -1,0 +1,60 @@
+{
+ "id": "05025949-3bab-4d1a-b9d8-f55ff929e0ca",
+ "name": "EAMON",
+ "plays": 737,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eamon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d791111a-9fcc-4ebe-bb16-b785719a642b",
+      "name": "Eamon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i dont want you back",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d791111a-9fcc-4ebe-bb16-b785719a642b",
+        "name": "Eamon"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

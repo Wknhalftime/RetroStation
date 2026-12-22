@@ -1,0 +1,75 @@
+{
+ "id": "ba3d5aa4-0ceb-4998-88b9-b015b3bdb2dd",
+ "name": "SANFORD CLARK",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sanford",
+   "clark"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8ee299db-ebc8-4552-a391-97c7d0d086bb",
+      "name": "Sanford Clark"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the fool",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8ee299db-ebc8-4552-a391-97c7d0d086bb",
+        "name": "Sanford Clark"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8ee299db-ebc8-4552-a391-97c7d0d086bb",
+        "name": "Sanford Clark"
+       },
+       {
+        "key": "mbid:fab03be9-f5b9-486c-b050-4f06783467f7",
+        "name": "Al Casey"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

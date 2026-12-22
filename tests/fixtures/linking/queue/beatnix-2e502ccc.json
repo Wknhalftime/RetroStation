@@ -1,0 +1,24 @@
+{
+ "id": "2e502ccc-42d7-4388-af82-f6014eb43b67",
+ "name": "BEATNIX",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "beatnix"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

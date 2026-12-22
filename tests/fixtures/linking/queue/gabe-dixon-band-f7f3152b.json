@@ -1,0 +1,33 @@
+{
+ "id": "f7f3152b-9fb7-4d8e-bcf7-fc7beda142ea",
+ "name": "GABE DIXON BAND",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gabe",
+   "dixon",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "all will be well live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

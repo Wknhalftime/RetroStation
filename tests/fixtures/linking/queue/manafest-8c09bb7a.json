@@ -1,0 +1,60 @@
+{
+ "id": "8c09bb7a-802f-47bb-9754-0c3c38f577ed",
+ "name": "MANAFEST",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "manafest"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:773fe884-b13e-47cc-a2d9-603a34289796",
+      "name": "Manafest"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "learning how to be human",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:773fe884-b13e-47cc-a2d9-603a34289796",
+        "name": "Manafest"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

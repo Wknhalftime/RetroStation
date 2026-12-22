@@ -1,0 +1,26 @@
+{
+ "id": "84b782b6-1bc0-4564-b2c4-65beb9770899",
+ "name": "CYMBALS EAT GUITARS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cymbals",
+   "eat",
+   "guitars"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

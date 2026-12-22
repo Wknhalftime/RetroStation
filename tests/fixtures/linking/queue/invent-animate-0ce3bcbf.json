@@ -1,0 +1,62 @@
+{
+ "id": "0ce3bcbf-bac1-440f-bc09-cba2445d47f1",
+ "name": "INVENT ANIMATE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "invent",
+   "animate"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:af3fd27c-c59f-4eb7-9303-042ee3eef006",
+      "name": "Invent Animate"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "without a whisper",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af3fd27c-c59f-4eb7-9303-042ee3eef006",
+        "name": "Invent Animate"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

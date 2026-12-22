@@ -1,0 +1,24 @@
+{
+ "id": "1e61986c-5e54-44ec-89e7-9af232c588bb",
+ "name": "A.D.D.",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "add"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

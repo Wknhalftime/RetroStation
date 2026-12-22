@@ -1,0 +1,62 @@
+{
+ "id": "45836725-f003-4bac-83d3-a81b48d5bc59",
+ "name": "GLOOMINOUS DOOM",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gloominous",
+   "doom"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:02bf503c-7752-4625-98cd-52fdc090a0fb",
+      "name": "Gloominous Doom"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "urine trouble",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:02bf503c-7752-4625-98cd-52fdc090a0fb",
+        "name": "Gloominous Doom"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

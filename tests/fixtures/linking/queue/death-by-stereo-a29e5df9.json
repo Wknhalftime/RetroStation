@@ -1,0 +1,80 @@
+{
+ "id": "a29e5df9-9ced-4888-bf1c-ffc530a22cb8",
+ "name": "DEATH BY STEREO",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "death",
+   "by",
+   "stereo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:62c2f99c-d777-4ca5-8602-548807cfb824",
+      "name": "Death by Stereo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "entombed we collide",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:62c2f99c-d777-4ca5-8602-548807cfb824",
+        "name": "Death by Stereo"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "forget regret",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:62c2f99c-d777-4ca5-8602-548807cfb824",
+        "name": "Death by Stereo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

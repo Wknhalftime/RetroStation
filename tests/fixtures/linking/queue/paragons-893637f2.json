@@ -1,0 +1,60 @@
+{
+ "id": "893637f2-13a7-4db3-b86b-aff2d67056ff",
+ "name": "PARAGONS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paragons"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:be976b44-a297-425c-be6a-a648418b3161",
+      "name": "The Paragons"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the tide is high",
+    "acts": 1,
+    "holder": "mbid:4d2956d1-a3f7-44bb-9a41-67563e1a0c94",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:be976b44-a297-425c-be6a-a648418b3161",
+        "name": "The Paragons"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

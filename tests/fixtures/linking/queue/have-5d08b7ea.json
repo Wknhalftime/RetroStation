@@ -1,0 +1,60 @@
+{
+ "id": "5d08b7ea-3d34-4b9c-a02c-fd0697ffa73d",
+ "name": "HAVE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "have"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d48feb43-a7fa-481a-87d8-de3653480ef3",
+      "name": "The Have"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "monday through friday",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d48feb43-a7fa-481a-87d8-de3653480ef3",
+        "name": "The Have"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "id": "267d92bf-17c3-44db-a16c-c6f68399039e",
+ "name": "ROCK-A-TEENS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rock-a-teens"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f8656e00-f35c-4712-b0e1-0855764eeaa4",
+      "name": "The Rock-A-Teens"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "woo hoo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f8656e00-f35c-4712-b0e1-0855764eeaa4",
+        "name": "The Rock-A-Teens"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:73bd4796-52c3-4f08-b9d0-f9c6a4511288",
+        "name": "The Rock*A*Teens"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

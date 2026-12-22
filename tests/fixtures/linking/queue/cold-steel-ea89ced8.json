@@ -1,0 +1,78 @@
+{
+ "id": "ea89ced8-cf58-42a1-912b-82e084e2fc7a",
+ "name": "COLD STEEL",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cold",
+   "steel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d743c092-3bfb-4da6-932d-b7aa4dbf0ed7",
+      "name": "Cold Steel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blacksmith of damnation",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d743c092-3bfb-4da6-932d-b7aa4dbf0ed7",
+        "name": "Cold Steel"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "no escape",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d743c092-3bfb-4da6-932d-b7aa4dbf0ed7",
+        "name": "Cold Steel"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

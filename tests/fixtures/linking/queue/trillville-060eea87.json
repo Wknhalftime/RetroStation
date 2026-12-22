@@ -1,0 +1,133 @@
+{
+ "id": "060eea87-8ae7-47e2-bb18-84591ff4ff82",
+ "name": "TRILLVILLE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "trillville"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eaf324ca-ea0e-4f1f-8418-658b384b399a",
+      "name": "Trillville"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "neva eva f lil jon lil scrappy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eaf324ca-ea0e-4f1f-8418-658b384b399a",
+        "name": "Trillville"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eaf324ca-ea0e-4f1f-8418-658b384b399a",
+        "name": "Trillville"
+       },
+       {
+        "key": "mbid:0bc858a1-3573-4216-9423-c96dd8c72919",
+        "name": "Twista"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0bc858a1-3573-4216-9423-c96dd8c72919",
+        "name": "Twista"
+       },
+       {
+        "key": "mbid:eaf324ca-ea0e-4f1f-8418-658b384b399a",
+        "name": "Trillville"
+       },
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eaf324ca-ea0e-4f1f-8418-658b384b399a",
+        "name": "Trillville"
+       },
+       {
+        "key": "mbid:77fafce8-a32f-4d42-bdce-266bbf913cee",
+        "name": "Lil Scrappy"
+       },
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eaf324ca-ea0e-4f1f-8418-658b384b399a",
+        "name": "Trillville"
+       },
+       {
+        "key": "mbid:77fafce8-a32f-4d42-bdce-266bbf913cee",
+        "name": "Lil Scrappy"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eaf324ca-ea0e-4f1f-8418-658b384b399a",
+        "name": "Trillville"
+       },
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

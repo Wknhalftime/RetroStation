@@ -1,0 +1,74 @@
+{
+ "id": "198b9ccd-6679-4b36-8b76-4686d7ca1b1e",
+ "name": "PETER ROWAN/TONY RICE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peter",
+   "rowan",
+   "tony",
+   "rice"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1d1488a5-71c0-40ef-9b79-8451a18635ec",
+      "name": "Peter Rowan"
+     },
+     {
+      "key": "mbid:ca90a5b0-cb18-4f94-9c14-116826fcc422",
+      "name": "Tony Rice"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you were there for me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d1488a5-71c0-40ef-9b79-8451a18635ec",
+        "name": "Peter Rowan"
+       },
+       {
+        "key": "mbid:ca90a5b0-cb18-4f94-9c14-116826fcc422",
+        "name": "Tony Rice"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

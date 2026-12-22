@@ -1,0 +1,45 @@
+{
+ "id": "725ec439-ee1a-4a3a-b531-cd433b9de9e8",
+ "name": "LLOYD BANKS",
+ "plays": 93,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lloyd",
+   "banks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8a6ccf62-b8fa-46d7-87df-f2dd14e6280d",
+      "name": "Lloyd Banks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": []
+ }
+}

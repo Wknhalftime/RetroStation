@@ -1,0 +1,62 @@
+{
+ "id": "58cac31b-c076-45d0-a7ef-19c0aa89d1fc",
+ "name": "FRANKIE SMITH",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frankie",
+   "smith"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1c0ee25e-da2a-436f-991e-67573711f236",
+      "name": "Frankie Smith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "double dutch bus",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c0ee25e-da2a-436f-991e-67573711f236",
+        "name": "Frankie Smith"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

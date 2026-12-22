@@ -1,0 +1,66 @@
+{
+ "id": "8de58dce-bcc5-47bc-8848-1bf4300ded73",
+ "name": "Circle Of Dead Children",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "circle",
+   "of",
+   "dead",
+   "children"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f4b713cf-1c0c-402a-a95b-cc41cc4bac22",
+      "name": "Circle of Dead Children"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chemical goat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4b713cf-1c0c-402a-a95b-cc41cc4bac22",
+        "name": "Circle of Dead Children"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

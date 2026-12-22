@@ -1,0 +1,64 @@
+{
+ "id": "b36f454b-4b9c-4489-9834-48340ec11995",
+ "name": "R. DEAN TAYLOR",
+ "plays": 80,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "r",
+   "dean",
+   "taylor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a67b2281-f999-4a4e-93ce-3fdafbcc0d39",
+      "name": "R. Dean Taylor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "indiana wants me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a67b2281-f999-4a4e-93ce-3fdafbcc0d39",
+        "name": "R. Dean Taylor"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

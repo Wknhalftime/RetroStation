@@ -1,0 +1,103 @@
+{
+ "id": "f625392b-0f57-4f23-b3b3-dbdef1c2d4d8",
+ "name": "HEFNER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hefner"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:994a24ad-f5a5-40e5-af9e-de7ffd930871",
+      "name": "Hefner"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:03e57b38-65b7-45ba-b8ac-6fa608c060d7",
+      "name": "Hefner"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "controversy",
+    "acts": 1,
+    "holder": "mbid:070d193a-845c-479f-980e-bef15710653e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:994a24ad-f5a5-40e5-af9e-de7ffd930871",
+        "name": "Hefner"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:03e57b38-65b7-45ba-b8ac-6fa608c060d7",
+        "name": "Hefner"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "we love the city",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03e57b38-65b7-45ba-b8ac-6fa608c060d7",
+        "name": "Hefner"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

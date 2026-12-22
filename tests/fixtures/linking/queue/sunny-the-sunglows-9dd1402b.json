@@ -1,0 +1,25 @@
+{
+ "id": "9dd1402b-74f5-46ad-bedc-53f2f4c96e74",
+ "name": "SUNNY & THE SUNGLOWS",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sunny",
+   "sunglows"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

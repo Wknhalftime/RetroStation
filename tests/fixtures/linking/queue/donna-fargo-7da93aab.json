@@ -1,0 +1,62 @@
+{
+ "id": "7da93aab-43a4-4ad8-a8a3-392927796bff",
+ "name": "DONNA FARGO",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "donna",
+   "fargo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9ce777de-7e3f-40fe-8c9e-415955fc49d8",
+      "name": "Donna Fargo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "funny face",
+    "acts": 1,
+    "holder": "mbid:72186b6a-fe30-4e2a-9c31-852e23ff93af",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9ce777de-7e3f-40fe-8c9e-415955fc49d8",
+        "name": "Donna Fargo"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

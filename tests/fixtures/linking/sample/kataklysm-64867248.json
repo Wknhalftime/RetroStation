@@ -1,0 +1,58 @@
+{
+ "id": "64867248-3962-4c01-866c-864346f09867",
+ "name": "KATAKLYSM",
+ "plays": 25,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:91d51bc3-bfcc-49f2-b6c4-d6d205d6291b": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kataklysm"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:91d51bc3-bfcc-49f2-b6c4-d6d205d6291b",
+      "name": "Kataklysm"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "iron will",
+      "acts": 1
+     },
+     {
+      "title": "bringer of vengeance",
+      "acts": 1
+     },
+     {
+      "title": "as i slither",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

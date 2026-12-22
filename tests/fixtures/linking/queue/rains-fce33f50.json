@@ -1,0 +1,60 @@
+{
+ "id": "fce33f50-58cd-4e30-baa1-c567b21a6152",
+ "name": "RAINS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rains"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:26594575-f53a-40b6-87a5-1b9ed1c8fcfd",
+      "name": "Rains"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "look in my eyes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:26594575-f53a-40b6-87a5-1b9ed1c8fcfd",
+        "name": "Rains"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

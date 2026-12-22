@@ -1,0 +1,76 @@
+{
+ "id": "472ecab9-e9b5-433c-83aa-0fe09f68442d",
+ "name": "JAPANDROIDS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "japandroids"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2008d65c-31ee-4382-8960-5188523568d5",
+      "name": "Japandroids"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "midnight to morning",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2008d65c-31ee-4382-8960-5188523568d5",
+        "name": "Japandroids"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "true love and a free life of",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2008d65c-31ee-4382-8960-5188523568d5",
+        "name": "Japandroids"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

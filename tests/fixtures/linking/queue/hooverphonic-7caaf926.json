@@ -1,0 +1,66 @@
+{
+ "id": "7caaf926-de5d-4d96-a196-2cb8ef1097ca",
+ "name": "HOOVERPHONIC",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hooverphonic"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:62dc94cc-f611-4345-87cb-b914796a4a45",
+      "name": "Hooverphonic"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "2wicky",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:62dc94cc-f611-4345-87cb-b914796a4a45",
+        "name": "Hooverphonic"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "jacky cane",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

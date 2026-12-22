@@ -1,0 +1,25 @@
+{
+ "id": "5871793a-b253-4ec1-a655-55b543137883",
+ "name": "DEADMAU5/KASKADE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "deadmau5",
+   "kaskade"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

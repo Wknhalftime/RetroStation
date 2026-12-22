@@ -1,0 +1,64 @@
+{
+ "id": "daab03a5-06e4-49e1-ad88-23b2a43a2c66",
+ "name": "KING BISCUIT TIME",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "king",
+   "biscuit",
+   "time"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e6a83406-15db-4cb5-85d0-f56e4c2a5a01",
+      "name": "King Biscuit Time"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i walk the earth",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e6a83406-15db-4cb5-85d0-f56e4c2a5a01",
+        "name": "King Biscuit Time"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "d68e4040-3bb1-417a-aacc-0b3b0c589c09",
+ "name": "LEWIS TAYLOR",
+ "plays": 135,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lewis",
+   "taylor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5d825a49-c827-4965-a744-b7fff4e7768b",
+      "name": "Lewis Taylor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "stoned part 1",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5d825a49-c827-4965-a744-b7fff4e7768b",
+        "name": "Lewis Taylor"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "stop look listen to your",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5d825a49-c827-4965-a744-b7fff4e7768b",
+        "name": "Lewis Taylor"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

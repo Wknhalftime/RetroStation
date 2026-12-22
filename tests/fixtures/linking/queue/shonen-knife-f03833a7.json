@@ -1,0 +1,63 @@
+{
+ "id": "f03833a7-47ef-4386-a6a9-d5d3a657ef9a",
+ "name": "SHONEN KNIFE",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shonen",
+   "knife"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5089b746-7612-4a13-9153-33ff2560e161",
+      "name": "少年ナイフ"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "shaoniannaihu"
+     ],
+     "bystanders": [
+      "mbid:5089b746-7612-4a13-9153-33ff2560e161"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "daydream believer",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5089b746-7612-4a13-9153-33ff2560e161",
+        "name": "少年ナイフ"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

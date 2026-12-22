@@ -1,0 +1,88 @@
+{
+ "id": "712608a2-28fa-4bb4-a749-059de86be126",
+ "name": "PETER GODWIN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peter",
+   "godwin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b9716ca2-777e-43c1-bfea-c3902add23fe",
+      "name": "Peter Godwin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "images of heaven",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b9716ca2-777e-43c1-bfea-c3902add23fe",
+        "name": "Peter Godwin"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e4688542-7b26-4116-a2d0-9a98b2795728",
+        "name": "T42"
+       },
+       {
+        "key": "mbid:b9716ca2-777e-43c1-bfea-c3902add23fe",
+        "name": "Peter Godwin"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b9716ca2-777e-43c1-bfea-c3902add23fe",
+        "name": "Peter Godwin"
+       },
+       {
+        "key": "mbid:701b8000-4d8c-47a8-ab73-101372867364",
+        "name": "The Rude Awakening"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

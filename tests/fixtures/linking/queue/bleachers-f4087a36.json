@@ -1,0 +1,102 @@
+{
+ "id": "f4087a36-0e0f-4efb-a155-43af0071efed",
+ "name": "BLEACHERS",
+ "plays": 338,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bleachers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:58e235fc-f6ea-4614-9ed4-9855a5665ae1",
+      "name": "Bleachers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont take the money",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:58e235fc-f6ea-4614-9ed4-9855a5665ae1",
+        "name": "Bleachers"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:58e235fc-f6ea-4614-9ed4-9855a5665ae1",
+        "name": "Bleachers"
+       },
+       {
+        "key": "mbid:8e494408-8620-4c6a-82c2-c2ca4a1e4f12",
+        "name": "Lorde"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "i wanna get better",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:58e235fc-f6ea-4614-9ed4-9855a5665ae1",
+        "name": "Bleachers"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:58e235fc-f6ea-4614-9ed4-9855a5665ae1",
+        "name": "Bleachers"
+       },
+       {
+        "key": "mbid:396a9525-0994-4542-b480-c4587feeb476",
+        "name": "Tinashe"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

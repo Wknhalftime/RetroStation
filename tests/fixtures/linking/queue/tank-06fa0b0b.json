@@ -1,0 +1,69 @@
+{
+ "id": "06fa0b0b-73e0-4ba5-a3ef-daea8bf1ed64",
+ "name": "TANK",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tank"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9e4d93b6-0b22-4914-a3e4-efe8b8cd0378",
+      "name": "Tank"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blood guts and beer",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9e4d93b6-0b22-4914-a3e4-efe8b8cd0378",
+        "name": "Tank"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:672728fc-5582-43e2-92c7-9edb01e84801",
+        "name": "Tank"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

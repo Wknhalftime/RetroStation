@@ -1,0 +1,115 @@
+{
+ "id": "5dc7c292-9a45-45a8-a4ab-3e8f05343e1b",
+ "name": "YELLOWCARD",
+ "plays": 1390,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "yellowcard"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3630fff3-52fc-4e97-ab01-d68fd88e4135",
+      "name": "Yellowcard"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ocean avenue",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3630fff3-52fc-4e97-ab01-d68fd88e4135",
+        "name": "Yellowcard"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6e019bc6-5c23-4935-94f0-4a896631d846",
+        "name": "Jonas Brothers"
+       },
+       {
+        "key": "mbid:3630fff3-52fc-4e97-ab01-d68fd88e4135",
+        "name": "Yellowcard"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3630fff3-52fc-4e97-ab01-d68fd88e4135",
+        "name": "Yellowcard"
+       },
+       {
+        "key": "mbid:5b9d784c-33eb-4a78-a976-c97b672370fa",
+        "name": "Hammock"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a39acc4a-985e-4173-a9ed-f325f2d3bc1c",
+        "name": "Steve Aoki"
+       },
+       {
+        "key": "mbid:3630fff3-52fc-4e97-ab01-d68fd88e4135",
+        "name": "Yellowcard"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "way away",
+    "acts": 1,
+    "holder": "mbid:f70ee0c3-8ce0-4ca6-9208-06b60bc69e27",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3630fff3-52fc-4e97-ab01-d68fd88e4135",
+        "name": "Yellowcard"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

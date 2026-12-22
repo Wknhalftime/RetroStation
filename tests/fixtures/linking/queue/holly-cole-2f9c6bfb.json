@@ -1,0 +1,91 @@
+{
+ "id": "2f9c6bfb-40a8-42af-ace1-00944cab9f52",
+ "name": "HOLLY COLE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "holly",
+   "cole"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:08160a8d-d768-4664-9afa-5720196d16e9",
+      "name": "Holly Cole"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im only sleeping",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:08160a8d-d768-4664-9afa-5720196d16e9",
+        "name": "Holly Cole"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "ive just seen a face",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:08160a8d-d768-4664-9afa-5720196d16e9",
+        "name": "Holly Cole"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:938b624b-ae0e-4f14-9d37-f95bd817c285",
+        "name": "Bob Belden"
+       },
+       {
+        "key": "mbid:08160a8d-d768-4664-9afa-5720196d16e9",
+        "name": "Holly Cole"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

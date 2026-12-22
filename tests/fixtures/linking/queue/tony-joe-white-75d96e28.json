@@ -1,0 +1,64 @@
+{
+ "id": "75d96e28-e5f6-4476-b9ae-56b8a81eb22e",
+ "name": "TONY JOE WHITE",
+ "plays": 114,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tony",
+   "joe",
+   "white"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:810af667-6a1f-40df-87a9-27f726cba4f3",
+      "name": "Tony Joe White"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "polk salad annie",
+    "acts": 1,
+    "holder": "mbid:01809552-4f87-45b0-afff-2c6f0730a3be",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:810af667-6a1f-40df-87a9-27f726cba4f3",
+        "name": "Tony Joe White"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

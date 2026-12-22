@@ -1,0 +1,62 @@
+{
+ "id": "12de7c02-d9d6-4a2f-bdcb-d4c12d1880b3",
+ "name": "ALPHA 9",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "alpha",
+   "9"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:73571b2f-1cc3-4b6b-b46c-6c48856e7c2f",
+      "name": "Alpha 9"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the night is ours",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:73571b2f-1cc3-4b6b-b46c-6c48856e7c2f",
+        "name": "Alpha 9"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

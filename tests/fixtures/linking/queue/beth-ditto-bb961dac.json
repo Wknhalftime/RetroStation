@@ -1,0 +1,25 @@
+{
+ "id": "bb961dac-e883-46e3-885b-506e9e7e6556",
+ "name": "BETH DITTO",
+ "plays": 27,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "beth",
+   "ditto"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

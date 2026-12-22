@@ -1,0 +1,76 @@
+{
+ "id": "661ef7dd-cbb6-4fa6-8b3c-aca9cb76d531",
+ "name": "NIGHTWISH",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nightwish"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:00a9f935-ba93-4fc8-a33a-993abe9c936b",
+      "name": "Nightwish"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wish i had an angel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:00a9f935-ba93-4fc8-a33a-993abe9c936b",
+        "name": "Nightwish"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "nemo",
+    "acts": 1,
+    "holder": "mbid:3826a6e0-9ea5-4007-941c-25b9dd943981",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:00a9f935-ba93-4fc8-a33a-993abe9c936b",
+        "name": "Nightwish"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

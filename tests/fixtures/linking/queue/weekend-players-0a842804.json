@@ -1,0 +1,62 @@
+{
+ "id": "0a842804-49b4-462e-93c8-1ca0d27f0fd2",
+ "name": "WEEKEND PLAYERS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "weekend",
+   "players"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2140f324-55b5-4c09-87e6-d9b62c9b62ac",
+      "name": "Weekend Players"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pursuit of happiness",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2140f324-55b5-4c09-87e6-d9b62c9b62ac",
+        "name": "Weekend Players"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

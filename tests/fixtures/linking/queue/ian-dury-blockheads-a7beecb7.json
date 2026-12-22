@@ -1,0 +1,52 @@
+{
+ "id": "a7beecb7-a6e1-4e1e-9e69-d6b1e0873c21",
+ "name": "IAN DURY/BLOCKHEADS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ian",
+   "dury",
+   "blockheads"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d4675794-9ad3-48eb-bcd4-b98be183b396",
+      "name": "Ian Dury & the Blockheads"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "hit me with your rhythm stick",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

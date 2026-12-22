@@ -1,0 +1,91 @@
+{
+ "id": "e01aa13d-f10a-4554-87dd-cc896b221a4e",
+ "name": "WITHIN TEMPTATION",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "within",
+   "temptation"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eace2373-31c8-4aba-9a5c-7bce22dd140a",
+      "name": "Within Temptation"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what have you done",
+    "acts": 1,
+    "holder": "mbid:b7ffd2af-418f-4be2-bdd1-22f8b48613da",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eace2373-31c8-4aba-9a5c-7bce22dd140a",
+        "name": "Within Temptation"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "paradise what about us",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eace2373-31c8-4aba-9a5c-7bce22dd140a",
+        "name": "Within Temptation"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eace2373-31c8-4aba-9a5c-7bce22dd140a",
+        "name": "Within Temptation"
+       },
+       {
+        "key": "mbid:1fd8c24b-eaf3-4ee2-9931-b8130099d789",
+        "name": "Tarja"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

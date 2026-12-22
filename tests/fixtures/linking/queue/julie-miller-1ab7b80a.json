@@ -1,0 +1,78 @@
+{
+ "id": "1ab7b80a-0a75-44d0-bb2f-fbb0d6009e5f",
+ "name": "JULIE MILLER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "julie",
+   "miller"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fd8fbe47-d815-474b-b0cf-b21c2f87c397",
+      "name": "Julie Miller"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "broken things",
+    "acts": 1,
+    "holder": "mbid:d4659efb-b8eb-4f03-95e9-f69ce35967a9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fd8fbe47-d815-474b-b0cf-b21c2f87c397",
+        "name": "Julie Miller"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "dancing girl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fd8fbe47-d815-474b-b0cf-b21c2f87c397",
+        "name": "Julie Miller"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

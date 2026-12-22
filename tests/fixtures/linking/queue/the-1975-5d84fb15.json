@@ -1,0 +1,60 @@
+{
+ "id": "5d84fb15-edcf-4f14-9b33-e1f99a481b95",
+ "name": "THE 1975",
+ "plays": 304,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "1975"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5b6ebfe0-f72b-4902-bba9-74c8af0f1af0",
+      "name": "The 1975"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "somebody else",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5b6ebfe0-f72b-4902-bba9-74c8af0f1af0",
+        "name": "The 1975"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

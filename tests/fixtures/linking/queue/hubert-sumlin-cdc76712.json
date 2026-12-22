@@ -1,0 +1,84 @@
+{
+ "id": "cdc76712-57c5-4531-84e3-d868ecf74c04",
+ "name": "HUBERT SUMLIN",
+ "plays": 45,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hubert",
+   "sumlin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5bfa36d8-b208-400d-bfa1-8463c93c24ff",
+      "name": "Hubert Sumlin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "still a fool f keith richards",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5bfa36d8-b208-400d-bfa1-8463c93c24ff",
+        "name": "Hubert Sumlin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "walkin thru the park",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "shes into something",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5bfa36d8-b208-400d-bfa1-8463c93c24ff",
+        "name": "Hubert Sumlin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

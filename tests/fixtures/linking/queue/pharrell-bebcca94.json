@@ -1,0 +1,134 @@
+{
+ "id": "bebcca94-a3d2-4ccf-9a51-e1c6d52096ad",
+ "name": "PHARRELL",
+ "plays": 76,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pharrell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:149f91ef-1287-46da-9a8e-87fee02f1471",
+      "name": "Pharell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:149f91ef-1287-46da-9a8e-87fee02f1471",
+      "name": "Pharrell Williams"
+     },
+     {
+      "key": "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac",
+      "name": "JAŸ-Z"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "williams",
+      "jay-z"
+     ],
+     "bystanders": [
+      "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "frontin f jay z",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:149f91ef-1287-46da-9a8e-87fee02f1471",
+        "name": "Pharrell Williams"
+       },
+       {
+        "key": "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac",
+        "name": "JAŸ-Z"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:149f91ef-1287-46da-9a8e-87fee02f1471",
+        "name": "Pharrell Williams"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2e0d05e0-d147-46e6-be51-8ffed2a9e0da",
+        "name": "Kool Savas"
+       },
+       {
+        "key": "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac",
+        "name": "JAŸ-Z"
+       },
+       {
+        "key": "mbid:149f91ef-1287-46da-9a8e-87fee02f1471",
+        "name": "Pharrell Williams"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a2ad806a-9e11-4281-9ae0-272357875590",
+        "name": "Fam‐Lay"
+       },
+       {
+        "key": "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac",
+        "name": "JAŸ-Z"
+       },
+       {
+        "key": "mbid:149f91ef-1287-46da-9a8e-87fee02f1471",
+        "name": "Pharrell Williams"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

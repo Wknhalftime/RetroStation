@@ -1,0 +1,62 @@
+{
+ "id": "9f91cbeb-41d7-457f-8f29-5a46dcd99f3a",
+ "name": "FLYING TIGERS",
+ "plays": 47,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flying",
+   "tigers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ff4a5c28-b4eb-41bd-93bb-586a2d048515",
+      "name": "The Flying Tigers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hell for you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ff4a5c28-b4eb-41bd-93bb-586a2d048515",
+        "name": "The Flying Tigers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "9f1a809f-376d-4dda-8464-018394e370ae",
+ "name": "BOBBY RYDELL",
+ "plays": 87,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "rydell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:05ae3db6-4d20-4ea2-97a6-024d3f0e56c8",
+      "name": "Bobby Rydell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "forget him",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05ae3db6-4d20-4ea2-97a6-024d3f0e56c8",
+        "name": "Bobby Rydell"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "swingin school",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05ae3db6-4d20-4ea2-97a6-024d3f0e56c8",
+        "name": "Bobby Rydell"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

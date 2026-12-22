@@ -1,0 +1,78 @@
+{
+ "id": "3ddf5703-210e-44c3-9c0b-097ee1ddcbbe",
+ "name": "JACKIE WILSON",
+ "plays": 374,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jackie",
+   "wilson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f0bf4fa0-028e-452f-82d3-7d4375e105dd",
+      "name": "Jackie Wilson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "your love keeps lifting me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f0bf4fa0-028e-452f-82d3-7d4375e105dd",
+        "name": "Jackie Wilson"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "baby workout",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f0bf4fa0-028e-452f-82d3-7d4375e105dd",
+        "name": "Jackie Wilson"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

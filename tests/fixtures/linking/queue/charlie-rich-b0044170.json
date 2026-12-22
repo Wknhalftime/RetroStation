@@ -1,0 +1,78 @@
+{
+ "id": "b0044170-abb9-47f4-bc34-56b35cd9f8a4",
+ "name": "CHARLIE RICH",
+ "plays": 58,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "charlie",
+   "rich"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9fb7fe77-4e8b-4cbd-ba8f-84bcd80a24bc",
+      "name": "Charlie Rich"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the most beautiful girl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9fb7fe77-4e8b-4cbd-ba8f-84bcd80a24bc",
+        "name": "Charlie Rich"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "mohair sam",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9fb7fe77-4e8b-4cbd-ba8f-84bcd80a24bc",
+        "name": "Charlie Rich"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

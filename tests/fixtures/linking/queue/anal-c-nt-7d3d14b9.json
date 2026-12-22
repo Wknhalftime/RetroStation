@@ -1,0 +1,44 @@
+{
+ "id": "7d3d14b9-fb12-4c6d-89a6-3a1766f18e64",
+ "name": "Anal C*nt",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "anal",
+   "cnt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "311 sucks",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "i noticed that youre gay",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "theme from threes company",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

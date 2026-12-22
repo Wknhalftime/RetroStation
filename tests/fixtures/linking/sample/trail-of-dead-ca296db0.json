@@ -1,0 +1,88 @@
+{
+ "id": "ca296db0-af61-4b11-aa78-849ca515c2f6",
+ "name": "...TRAIL OF DEAD",
+ "plays": 21,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:9c1ff574-2ae4-4fea-881f-83293d0d5881": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "trail",
+   "of",
+   "dead"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9c1ff574-2ae4-4fea-881f-83293d0d5881",
+      "name": "…And You Will Know Us by the Trail of Dead"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "you",
+      "will",
+      "know",
+      "us",
+      "by"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "relative ways",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c1ff574-2ae4-4fea-881f-83293d0d5881",
+        "name": "…And You Will Know Us by the Trail of Dead"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "another morning stoner",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c1ff574-2ae4-4fea-881f-83293d0d5881",
+        "name": "…And You Will Know Us by the Trail of Dead"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

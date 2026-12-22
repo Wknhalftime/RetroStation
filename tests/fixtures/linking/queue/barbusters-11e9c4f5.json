@@ -1,0 +1,74 @@
+{
+ "id": "11e9c4f5-2a4e-4320-97bf-e55b711cc9fe",
+ "name": "BARBUSTERS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "barbusters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e9357f75-4656-4871-9212-3f8592b69529",
+      "name": "The Barbusters"
+     },
+     {
+      "key": "mbid:46e63d3b-d91b-4791-bb73-e9f638a45ea0",
+      "name": "Joan Jett & The Blackhearts"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "joan",
+      "jett",
+      "blackhearts"
+     ],
+     "bystanders": [
+      "mbid:46e63d3b-d91b-4791-bb73-e9f638a45ea0"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "light of day",
+    "acts": 1,
+    "holder": "mbid:0b5df3f3-7f4c-4ffb-9279-dbab6cd9bea5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9357f75-4656-4871-9212-3f8592b69529",
+        "name": "The Barbusters"
+       },
+       {
+        "key": "mbid:46e63d3b-d91b-4791-bb73-e9f638a45ea0",
+        "name": "Joan Jett & The Blackhearts"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "2d1ed374-5098-4825-a55e-0bbc5e610be3",
+ "name": "GHOST MACHINE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ghost",
+   "machine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b2a5769e-69a3-4763-bc50-20716e1026d6",
+      "name": "Ghost Machine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "siesta loca",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b2a5769e-69a3-4763-bc50-20716e1026d6",
+        "name": "Ghost Machine"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

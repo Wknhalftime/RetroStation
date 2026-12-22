@@ -1,0 +1,73 @@
+{
+ "id": "fa521968-5326-4b8e-bf27-e73079756315",
+ "name": "PRELUDE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "prelude"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:46e8c3f4-bcc5-48cf-ade6-cc071f194428",
+      "name": "Prelude"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "after the goldrush",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:46e8c3f4-bcc5-48cf-ade6-cc071f194428",
+        "name": "Prelude"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9a7c1015-cf1d-4e71-a8a4-2d1280c32a74",
+        "name": "RnG"
+       },
+       {
+        "key": "mbid:46e8c3f4-bcc5-48cf-ade6-cc071f194428",
+        "name": "Prelude"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

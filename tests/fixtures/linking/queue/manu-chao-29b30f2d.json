@@ -1,0 +1,117 @@
+{
+ "id": "29b30f2d-c5f6-4e8e-9f5d-27e90072aa8a",
+ "name": "MANU CHAO",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "manu",
+   "chao"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7570a0dd-5a67-401b-b19a-261eee01a284",
+      "name": "Manu Chao"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "me gustas tu",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7570a0dd-5a67-401b-b19a-261eee01a284",
+        "name": "Manu Chao"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6b37c90e-5077-4097-988f-d64f2eb42f63",
+        "name": "Fermín Muguruza"
+       },
+       {
+        "key": "mbid:7570a0dd-5a67-401b-b19a-261eee01a284",
+        "name": "Manu Chao"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7570a0dd-5a67-401b-b19a-261eee01a284",
+        "name": "Manu Chao"
+       },
+       {
+        "key": "mbid:587cf54a-8aed-47fa-8ed8-dd7a58bee5a2",
+        "name": "Esseks"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7570a0dd-5a67-401b-b19a-261eee01a284",
+        "name": "Manu Chao"
+       },
+       {
+        "key": "mbid:dbc097da-186f-4bae-897c-bbe7a26ef2a1",
+        "name": "speedup trends"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "bongo bong",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7570a0dd-5a67-401b-b19a-261eee01a284",
+        "name": "Manu Chao"
+       }
+      ],
+      "hits": 21
+     }
+    ]
+   }
+  ]
+ }
+}

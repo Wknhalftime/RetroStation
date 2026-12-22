@@ -1,0 +1,31 @@
+{
+ "id": "01194646-dd83-403d-99c5-868cb7956931",
+ "name": "TEMPEREDCAST",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "temperedcast"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "coming down",
+    "acts": 1,
+    "holder": "mbid:7e8571b1-7c5a-4739-bc51-73d422ee9d74",
+    "hits": []
+   }
+  ]
+ }
+}

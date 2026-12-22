@@ -1,0 +1,64 @@
+{
+ "id": "e844dedf-6518-4548-94b2-3faa5b8016db",
+ "name": "FOUR JACKS AND A JILL",
+ "plays": 47,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "four",
+   "jacks",
+   "jill"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5468ad28-2273-4763-9ece-8b22a6424127",
+      "name": "Four Jacks and a Jill"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "master jack",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5468ad28-2273-4763-9ece-8b22a6424127",
+        "name": "Four Jacks and a Jill"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

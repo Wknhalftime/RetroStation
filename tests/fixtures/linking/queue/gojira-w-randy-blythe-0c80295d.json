@@ -1,0 +1,34 @@
+{
+ "id": "0c80295d-fb4b-4177-9706-123d7c68aa5b",
+ "name": "Gojira w/ Randy Blythe",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gojira",
+   "w",
+   "randy",
+   "blythe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "adoration for none",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

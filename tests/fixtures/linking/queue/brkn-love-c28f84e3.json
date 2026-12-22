@@ -1,0 +1,78 @@
+{
+ "id": "c28f84e3-4853-4155-827f-81e61774c8a3",
+ "name": "BRKN LOVE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brkn",
+   "love"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:15ce85b1-fbd2-4a24-9518-f07fe093910d",
+      "name": "BRKN LOVE"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shot down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:15ce85b1-fbd2-4a24-9518-f07fe093910d",
+        "name": "BRKN LOVE"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "under the knife",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:15ce85b1-fbd2-4a24-9518-f07fe093910d",
+        "name": "BRKN LOVE"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "id": "26d792e4-0e56-4c87-86ae-4554d6d9f13c",
+ "name": "PRODUCT G&B",
+ "plays": 45,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "product",
+   "g",
+   "b"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "dirty dancing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:69f6711d-bc7e-4e3b-ab49-20e055e136b4",
+        "name": "The Product G&B"
+       },
+       {
+        "key": "mbid:9a3bf45c-347d-4630-894d-7cf3e8e0b632",
+        "name": "Santana"
+       },
+       {
+        "key": "mbid:4f29ecd7-21a5-4c03-b9ba-d0cfe9488f8c",
+        "name": "Wyclef Jean"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:69f6711d-bc7e-4e3b-ab49-20e055e136b4",
+        "name": "The Product G&B"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:69f6711d-bc7e-4e3b-ab49-20e055e136b4",
+        "name": "The Product G&B"
+       },
+       {
+        "key": "mbid:f7fda030-0ba1-42e9-a385-3deebc939bc9",
+        "name": "Carlos Santana"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

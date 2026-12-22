@@ -1,0 +1,76 @@
+{
+ "id": "4b5deb10-f8f0-4d50-b1fd-68e444143ae2",
+ "name": "BRONX",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bronx"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:66ca7462-753c-48d0-9fe7-80d4b0897d18",
+      "name": "The Bronx"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "white guilt",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66ca7462-753c-48d0-9fe7-80d4b0897d18",
+        "name": "The Bronx"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "historys stranglers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66ca7462-753c-48d0-9fe7-80d4b0897d18",
+        "name": "The Bronx"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

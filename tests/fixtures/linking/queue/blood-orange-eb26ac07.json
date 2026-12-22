@@ -1,0 +1,94 @@
+{
+ "id": "eb26ac07-01a4-4705-a20c-96ad71b7c2fa",
+ "name": "BLOOD ORANGE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blood",
+   "orange"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3d254f1e-7d18-431b-baeb-68e57695dfdb",
+      "name": "Blood Orange"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:3d254f1e-7d18-431b-baeb-68e57695dfdb",
+      "name": "Blood Orange"
+     },
+     {
+      "key": "mbid:d8f43dc5-4613-48ac-8c23-a62b82f8c67a",
+      "name": "Caroline Polachek"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "caroline",
+      "polachek"
+     ],
+     "bystanders": [
+      "mbid:d8f43dc5-4613-48ac-8c23-a62b82f8c67a"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chosen",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3d254f1e-7d18-431b-baeb-68e57695dfdb",
+        "name": "Blood Orange"
+       },
+       {
+        "key": "mbid:d8f43dc5-4613-48ac-8c23-a62b82f8c67a",
+        "name": "Caroline Polachek"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

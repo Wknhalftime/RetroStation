@@ -1,0 +1,78 @@
+{
+ "id": "4e624a2a-b1bc-4a58-a9b7-979e1dad6ea6",
+ "name": "ROGER MILLER",
+ "plays": 56,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "roger",
+   "miller"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:102045e3-577c-4b10-b01b-424b7e461094",
+      "name": "Roger Miller"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "king of the road",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:102045e3-577c-4b10-b01b-424b7e461094",
+        "name": "Roger Miller"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "dang me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:102045e3-577c-4b10-b01b-424b7e461094",
+        "name": "Roger Miller"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

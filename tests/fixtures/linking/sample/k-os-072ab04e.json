@@ -1,0 +1,78 @@
+{
+ "id": "072ab04e-a9b6-4a36-a970-b863114c1373",
+ "name": "K-OS",
+ "plays": 7,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:3dfb71a2-2e06-4a69-8839-3e1fc07e92ea": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "k-os"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3dfb71a2-2e06-4a69-8839-3e1fc07e92ea",
+      "name": "k‐os"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "b boy stance",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3dfb71a2-2e06-4a69-8839-3e1fc07e92ea",
+        "name": "k‐os"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "superstarr pt zero",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3dfb71a2-2e06-4a69-8839-3e1fc07e92ea",
+        "name": "k‐os"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

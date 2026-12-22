@@ -1,0 +1,60 @@
+{
+ "id": "b7d8c358-0b07-4f8f-856a-360b7db22041",
+ "name": "HIPSWAY",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hipsway"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b3694fe1-fc16-4f2e-bc1c-9187d8ea2358",
+      "name": "Hipsway"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "honeythief",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b3694fe1-fc16-4f2e-bc1c-9187d8ea2358",
+        "name": "Hipsway"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "id": "82e3936b-84e0-4f12-81a3-baeb648d1b7a",
+ "name": "LLOYD",
+ "plays": 58,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lloyd"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8a6ccf62-b8fa-46d7-87df-f2dd14e6280d",
+      "name": "Lloyd Banks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "banks"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "southside f ashanti",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a6ccf62-b8fa-46d7-87df-f2dd14e6280d",
+        "name": "Lloyd Banks"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8e68819d-71be-4e7d-b41d-f1df81b01d3f",
+        "name": "50 Cent"
+       },
+       {
+        "key": "mbid:45d21b70-e139-4ff9-b487-3c003fa7af0b",
+        "name": "Tony Yayo"
+       },
+       {
+        "key": "mbid:8a6ccf62-b8fa-46d7-87df-f2dd14e6280d",
+        "name": "Lloyd Banks"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e9296a90-9c59-4657-9165-1f1b5319de00",
+        "name": "Lloyd"
+       },
+       {
+        "key": "mbid:a47ed6d5-480e-428c-8ce9-d7a6a571e857",
+        "name": "Ashanti"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e9296a90-9c59-4657-9165-1f1b5319de00",
+        "name": "Lloyd"
+       },
+       {
+        "key": "mbid:a47ed6d5-480e-428c-8ce9-d7a6a571e857",
+        "name": "Ashanti"
+       },
+       {
+        "key": "mbid:7d0b6027-8132-4417-8c4c-ef0bbf9161c0",
+        "name": "Scarface"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e9296a90-9c59-4657-9165-1f1b5319de00",
+        "name": "Lloyd"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3a212655-d7d5-4570-9d31-4b7b1ef02629",
+        "name": "G‐Unit"
+       },
+       {
+        "key": "mbid:45d21b70-e139-4ff9-b487-3c003fa7af0b",
+        "name": "Tony Yayo"
+       },
+       {
+        "key": "mbid:8a6ccf62-b8fa-46d7-87df-f2dd14e6280d",
+        "name": "Lloyd Banks"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8167d73f-335b-410a-8e56-ea9afccfa542",
+        "name": "DJ Whoo Kid"
+       },
+       {
+        "key": "mbid:8a6ccf62-b8fa-46d7-87df-f2dd14e6280d",
+        "name": "Lloyd Banks"
+       },
+       {
+        "key": "mbid:f90e8b26-9e52-4669-a5c9-e28529c47894",
+        "name": "Snoop Dogg"
+       },
+       {
+        "key": "mbid:405528df-2632-4730-80fc-83e775a97651",
+        "name": "Nate Dogg"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d2299099-e617-46dd-b013-ba0b4c72bc63",
+        "name": "Fabolous"
+       },
+       {
+        "key": "mbid:8a6ccf62-b8fa-46d7-87df-f2dd14e6280d",
+        "name": "Lloyd Banks"
+       },
+       {
+        "key": "mbid:d642aa48-79ef-4837-b8df-72ae8a4ecf52",
+        "name": "Southside"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

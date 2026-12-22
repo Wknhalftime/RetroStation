@@ -1,0 +1,62 @@
+{
+ "id": "6984f3b8-efc1-45bf-926d-234878a9e3de",
+ "name": "HILLTOP HOODS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hilltop",
+   "hoods"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:16e1fb95-6d1c-45a3-aad8-d3bcd7e06aac",
+      "name": "Hilltop Hoods"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chase that feeling",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:16e1fb95-6d1c-45a3-aad8-d3bcd7e06aac",
+        "name": "Hilltop Hoods"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

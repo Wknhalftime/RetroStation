@@ -1,0 +1,74 @@
+{
+ "id": "162520d8-59d0-44c7-8f1b-8128e41d5bc9",
+ "name": "THROUGH THE DARKNESS",
+ "plays": 121,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "through",
+   "darkness"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:82b8d4f3-0fdf-4758-bddd-a1edc1c875dd",
+      "name": "Through Darkness"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wonderwall",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "it could be yours",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82b8d4f3-0fdf-4758-bddd-a1edc1c875dd",
+        "name": "Through Darkness"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "say something",
+    "acts": 1,
+    "holder": "mbid:a2accb58-6099-4cb5-a3c8-f6332f364db5",
+    "hits": []
+   }
+  ]
+ }
+}

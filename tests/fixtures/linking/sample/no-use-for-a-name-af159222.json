@@ -1,0 +1,84 @@
+{
+ "id": "af159222-c288-4552-a953-47e3334a5e52",
+ "name": "NO USE FOR A NAME",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:d7bd0fad-2f06-4936-89ad-60c5b6ada3c1": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "no",
+   "use",
+   "for",
+   "name"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d7bd0fad-2f06-4936-89ad-60c5b6ada3c1",
+      "name": "No Use for a Name"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dumb reminders",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d7bd0fad-2f06-4936-89ad-60c5b6ada3c1",
+        "name": "No Use for a Name"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "for fiona",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d7bd0fad-2f06-4936-89ad-60c5b6ada3c1",
+        "name": "No Use for a Name"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

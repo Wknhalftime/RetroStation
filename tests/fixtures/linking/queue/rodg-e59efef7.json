@@ -1,0 +1,60 @@
+{
+ "id": "e59efef7-1083-4529-b166-6769d253e5c7",
+ "name": "RODG",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rodg"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:39d0bbaa-ce24-4b9b-b8bb-33384d3228f1",
+      "name": "Rodg"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wired",
+    "acts": 1,
+    "holder": "mbid:52b9e109-44a0-45eb-a197-226c4abab232",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:39d0bbaa-ce24-4b9b-b8bb-33384d3228f1",
+        "name": "Rodg"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

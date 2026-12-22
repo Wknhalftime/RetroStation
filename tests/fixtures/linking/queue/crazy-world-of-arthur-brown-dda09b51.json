@@ -1,0 +1,28 @@
+{
+ "id": "dda09b51-f514-402d-9e90-c07956e692cb",
+ "name": "CRAZY WORLD OF ARTHUR BROWN",
+ "plays": 99,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crazy",
+   "world",
+   "of",
+   "arthur",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

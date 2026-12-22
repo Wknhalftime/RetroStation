@@ -1,0 +1,62 @@
+{
+ "id": "a24d4667-70d3-4491-ac80-187149aad226",
+ "name": "IGGY & THE STOOGES",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "iggy",
+   "stooges"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1253e5e9-eaa7-4ce6-81b8-09725e8cee43",
+      "name": "Iggy and The Stooges"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little electric chair",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1253e5e9-eaa7-4ce6-81b8-09725e8cee43",
+        "name": "Iggy and The Stooges"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

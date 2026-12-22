@@ -1,0 +1,65 @@
+{
+ "id": "39aff8ac-456a-49e8-8232-8547d6abe243",
+ "name": "AKIM",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "akim"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b9986c6e-8db4-4d76-8421-b39a0128d052",
+      "name": "AKIM & The Teddy Vann Production Company"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "teddy",
+      "vann",
+      "production",
+      "company"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "santa claus is a black man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b9986c6e-8db4-4d76-8421-b39a0128d052",
+        "name": "AKIM & The Teddy Vann Production Company"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

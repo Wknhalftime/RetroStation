@@ -1,0 +1,62 @@
+{
+ "id": "85b3383d-c738-4fff-8c67-6b9efb973403",
+ "name": "MIIKE SNOW",
+ "plays": 159,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "miike",
+   "snow"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:753a1564-aaef-4d39-bc68-4a8d5e328cf7",
+      "name": "Miike Snow"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "genghis khan",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:753a1564-aaef-4d39-bc68-4a8d5e328cf7",
+        "name": "Miike Snow"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

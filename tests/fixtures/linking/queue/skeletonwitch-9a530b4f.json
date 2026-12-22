@@ -1,0 +1,76 @@
+{
+ "id": "9a530b4f-6142-41b5-8c0e-273a83227276",
+ "name": "Skeletonwitch",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "skeletonwitch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:99b3468f-ade6-45b9-b3b8-edbcfd9d553a",
+      "name": "Skeletonwitch"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "repulsive salvation",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:99b3468f-ade6-45b9-b3b8-edbcfd9d553a",
+        "name": "Skeletonwitch"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "i am of death hell has arrived",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:99b3468f-ade6-45b9-b3b8-edbcfd9d553a",
+        "name": "Skeletonwitch"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

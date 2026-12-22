@@ -1,0 +1,128 @@
+{
+ "id": "70014e66-add1-4cf0-b0cb-40607076151b",
+ "name": "KANYE WEST",
+ "plays": 275,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:164f0d73-1234-4e2c-8743-d77bf2191051": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kanye",
+   "west"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:164f0d73-1234-4e2c-8743-d77bf2191051",
+      "name": "Kanye West"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all falls down f s johnson",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:164f0d73-1234-4e2c-8743-d77bf2191051",
+        "name": "Ye"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:164f0d73-1234-4e2c-8743-d77bf2191051",
+        "name": "Ye"
+       },
+       {
+        "key": "mbid:16eb7e6c-2eb8-400c-97d5-33891fa3303e",
+        "name": "Syleena Johnson"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:75a72702-a5ef-4513-bca5-c5b944903546",
+        "name": "John Legend"
+       },
+       {
+        "key": "mbid:164f0d73-1234-4e2c-8743-d77bf2191051",
+        "name": "Ye"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:164f0d73-1234-4e2c-8743-d77bf2191051",
+        "name": "Ye"
+       },
+       {
+        "key": "mbid:e8414012-4a1c-4ad4-be5e-fc55294e28cc",
+        "name": "Lauryn Hill"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0eb17834-1d29-47ef-a422-9dc68d73c5e4",
+        "name": "Kanye West Tribute Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "through the wire",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:164f0d73-1234-4e2c-8743-d77bf2191051",
+        "name": "Ye"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

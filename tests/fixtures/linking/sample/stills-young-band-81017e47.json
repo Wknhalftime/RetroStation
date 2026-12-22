@@ -1,0 +1,80 @@
+{
+ "id": "81017e47-45c3-46e1-8890-c93c4a8b5bbe",
+ "name": "STILLS-YOUNG BAND",
+ "plays": 36,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:fcacc57a-e0ae-481c-a83c-5ce3e45892f4": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stills-young",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fcacc57a-e0ae-481c-a83c-5ce3e45892f4",
+      "name": "The Stills–Young Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "long may you run",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fcacc57a-e0ae-481c-a83c-5ce3e45892f4",
+        "name": "The Stills–Young Band"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "let it shine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fcacc57a-e0ae-481c-a83c-5ce3e45892f4",
+        "name": "The Stills–Young Band"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

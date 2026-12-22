@@ -1,0 +1,119 @@
+{
+ "id": "afe2bc9d-6d19-47e9-9c31-5db0d0107753",
+ "name": "STAN GETZ",
+ "plays": 31,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:8f2422ab-0ec6-4c92-80c4-afe9622fab32": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stan",
+   "getz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+      "name": "Stan Getz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the girl from ipanema",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+        "name": "Stan Getz"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "corcovado",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+        "name": "Stan Getz"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+        "name": "Stan Getz"
+       },
+       {
+        "key": "mbid:8d08cabf-03a3-4f38-a815-8197a0984f19",
+        "name": "Astrud Gilberto"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+        "name": "Stan Getz"
+       },
+       {
+        "key": "mbid:286ec4c2-b5ca-4f85-b331-280a6d73dd14",
+        "name": "João Gilberto"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+        "name": "Stan Getz"
+       },
+       {
+        "key": "mbid:c23280a8-abc8-4435-ab44-43762ce0c89c",
+        "name": "Laurindo Almeida"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

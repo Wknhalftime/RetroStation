@@ -1,0 +1,68 @@
+{
+ "id": "5974d4ba-c8a4-4cd3-9019-90bab68168d1",
+ "name": "HOTEL LIGHTS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hotel",
+   "lights"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:76350524-7f09-4d9d-9a46-279b7ea4031b",
+      "name": "Hotel Lights"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "2 am slow golden hit",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "i am a train",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:76350524-7f09-4d9d-9a46-279b7ea4031b",
+        "name": "Hotel Lights"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "4d5d3397-9d2b-42a0-a367-fead2ff261ef",
+ "name": "GRANT-LEE PHILLIPS",
+ "plays": 59,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "grant-lee",
+   "phillips"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4a270f03-7db8-41c8-85fb-df86b3d48e31",
+      "name": "Grant‐Lee Phillips"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love my way",
+    "acts": 1,
+    "holder": "mbid:9f930ddf-be2f-4de5-a39f-7ae47305752e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a270f03-7db8-41c8-85fb-df86b3d48e31",
+        "name": "Grant‐Lee Phillips"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "lily a passion",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a270f03-7db8-41c8-85fb-df86b3d48e31",
+        "name": "Grant‐Lee Phillips"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

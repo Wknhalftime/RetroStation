@@ -1,0 +1,64 @@
+{
+ "id": "a0a029b0-8a0f-43a4-a802-1e8605bc6c41",
+ "name": "DEE JAY AND THE RUNAWAYS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dee",
+   "jay",
+   "runaways"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b3d4bacc-7283-4ab5-b038-6024be41481f",
+      "name": "Dee Jay & The Runaways"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "peter rabbit",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b3d4bacc-7283-4ab5-b038-6024be41481f",
+        "name": "Dee Jay & The Runaways"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "57c04aa3-c423-4e84-b0f3-95e2f6116a51",
+ "name": "VIOLENCE TO VEGAS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "violence",
+   "to",
+   "vegas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

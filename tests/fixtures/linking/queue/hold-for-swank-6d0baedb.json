@@ -1,0 +1,51 @@
+{
+ "id": "6d0baedb-a46a-4faa-9643-09056d3a00e1",
+ "name": "HOLD FOR SWANK",
+ "plays": 33,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hold",
+   "for",
+   "swank"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "little chi girl",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "hard to say im sorry get away",
+    "acts": 1,
+    "holder": "mbid:3f5be744-e867-42fb-8913-5fd69e4099b5",
+    "hits": []
+   },
+   {
+    "title": "this is not a reggae song",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "this old honky tonk",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

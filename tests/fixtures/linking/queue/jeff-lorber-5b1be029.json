@@ -1,0 +1,84 @@
+{
+ "id": "5b1be029-6d67-4f36-a765-cb2e05a42cfa",
+ "name": "JEFF LORBER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jeff",
+   "lorber"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:22f5e7bb-1ac9-4c8f-935c-3e10c36b955d",
+      "name": "Jeff Lorber"
+     },
+     {
+      "key": "mbid:2258c0cf-77d7-4ddd-9440-f36e3c7a5e22",
+      "name": "Karyn White"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "karyn",
+      "white"
+     ],
+     "bystanders": [
+      "mbid:2258c0cf-77d7-4ddd-9440-f36e3c7a5e22"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "facts of love f karyn white",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:22f5e7bb-1ac9-4c8f-935c-3e10c36b955d",
+        "name": "Jeff Lorber"
+       },
+       {
+        "key": "mbid:2258c0cf-77d7-4ddd-9440-f36e3c7a5e22",
+        "name": "Karyn White"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:22f5e7bb-1ac9-4c8f-935c-3e10c36b955d",
+        "name": "Jeff Lorber"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

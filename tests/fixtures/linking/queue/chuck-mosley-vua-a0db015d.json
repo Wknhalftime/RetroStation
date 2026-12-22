@@ -1,0 +1,60 @@
+{
+ "id": "a0db015d-0e96-4f84-beb6-3b1b54ff768d",
+ "name": "CHUCK MOSLEY & VUA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chuck",
+   "mosley",
+   "vua"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the enabler",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:324b4c3f-e14f-4206-8c87-c18739d7ac5e",
+        "name": "Chuck Mosley and VUA"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:324b4c3f-e14f-4206-8c87-c18739d7ac5e",
+        "name": "Chuck Mosley and VUA"
+       },
+       {
+        "key": "mbid:adfa9d07-123c-4dc8-b1bb-99282b166b60",
+        "name": "Jonathan Davis"
+       },
+       {
+        "key": "mbid:66ac10d4-37cc-4b84-91dd-4863e3dc9a32",
+        "name": "John 5"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

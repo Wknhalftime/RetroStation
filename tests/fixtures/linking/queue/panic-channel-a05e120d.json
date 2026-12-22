@@ -1,0 +1,78 @@
+{
+ "id": "a05e120d-3f88-4f64-9440-e445a1685b66",
+ "name": "PANIC CHANNEL",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "panic",
+   "channel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ab5659c-aa39-479e-8920-92eaa98999fe",
+      "name": "The Panic Channel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "why cry",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ab5659c-aa39-479e-8920-92eaa98999fe",
+        "name": "The Panic Channel"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "bloody mary",
+    "acts": 1,
+    "holder": "mbid:650e7db6-b795-4eb5-a702-5ea2fc46c848",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ab5659c-aa39-479e-8920-92eaa98999fe",
+        "name": "The Panic Channel"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "48a88936-8e09-4805-afab-94fd9566fa9e",
+ "name": "OUR LUNAR ACTIVITIES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "our",
+   "lunar",
+   "activities"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:297ee0ec-e12f-4304-8703-21ad10121f34",
+      "name": "Our Lunar Activities"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "break my fall",
+    "acts": 1,
+    "holder": "mbid:854a1807-025b-42a8-ba8c-2a39717f1d25",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:297ee0ec-e12f-4304-8703-21ad10121f34",
+        "name": "Our Lunar Activities"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

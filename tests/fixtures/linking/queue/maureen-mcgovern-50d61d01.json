@@ -1,0 +1,62 @@
+{
+ "id": "50d61d01-e842-45d7-85db-0849e5f06511",
+ "name": "MAUREEN MCGOVERN",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "maureen",
+   "mcgovern"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:db3ed2cd-ede2-472e-ae20-b4aeae16e5f8",
+      "name": "Maureen McGovern"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the morning after",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db3ed2cd-ede2-472e-ae20-b4aeae16e5f8",
+        "name": "Maureen McGovern"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

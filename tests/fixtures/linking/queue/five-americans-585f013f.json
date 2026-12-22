@@ -1,0 +1,78 @@
+{
+ "id": "585f013f-e5c2-452e-93b5-ccc71a10d3b8",
+ "name": "FIVE AMERICANS",
+ "plays": 77,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "five",
+   "americans"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:19ce9c2c-b685-49cb-afed-f6b6ed720646",
+      "name": "The Five Americans"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "western union",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:19ce9c2c-b685-49cb-afed-f6b6ed720646",
+        "name": "The Five Americans"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "zip code",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:19ce9c2c-b685-49cb-afed-f6b6ed720646",
+        "name": "The Five Americans"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "b667a85b-9515-41db-9a28-4655615024aa",
+ "name": "CANNIBAL/HEADHUNTERS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cannibal",
+   "headhunters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:80d0f59f-3364-422d-99da-6aadb411da02",
+      "name": "Cannibal & the Headhunters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "land of 1000 dances",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:80d0f59f-3364-422d-99da-6aadb411da02",
+        "name": "Cannibal & the Headhunters"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

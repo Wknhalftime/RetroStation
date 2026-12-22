@@ -1,0 +1,33 @@
+{
+ "id": "b2f6d80b-d6ff-4866-8303-387e1d65800e",
+ "name": "CREED/ROBBY KRIEGER",
+ "plays": 320,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "creed",
+   "robby",
+   "krieger"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "riders on the storm",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

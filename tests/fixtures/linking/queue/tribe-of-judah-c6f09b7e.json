@@ -1,0 +1,64 @@
+{
+ "id": "c6f09b7e-db1c-42fd-985d-cf99870a45d8",
+ "name": "TRIBE OF JUDAH",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tribe",
+   "of",
+   "judah"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f56e8b75-55e8-4e75-a447-1afb9114f676",
+      "name": "Tribe of Judah"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thanks for nothing",
+    "acts": 1,
+    "holder": "mbid:c48ff56b-0a0e-453c-be56-741d47c33056",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f56e8b75-55e8-4e75-a447-1afb9114f676",
+        "name": "Tribe of Judah"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

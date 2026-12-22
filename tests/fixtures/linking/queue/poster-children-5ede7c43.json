@@ -1,0 +1,78 @@
+{
+ "id": "5ede7c43-8d62-403e-968f-50bda2faf227",
+ "name": "POSTER CHILDREN",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "poster",
+   "children"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:050f867a-ed04-4a38-9f6e-b9bf84ca664b",
+      "name": "Poster Children"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "western springs",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:050f867a-ed04-4a38-9f6e-b9bf84ca664b",
+        "name": "Poster Children"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "clampdown",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:050f867a-ed04-4a38-9f6e-b9bf84ca664b",
+        "name": "Poster Children"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

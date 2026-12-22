@@ -1,0 +1,73 @@
+{
+ "id": "379d45ca-fa40-4745-a567-b8c6d6292f62",
+ "name": "MYNT",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mynt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:965d0cca-b60e-42ac-be33-4b41247261e9",
+      "name": "Mynt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "how did you know",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:965d0cca-b60e-42ac-be33-4b41247261e9",
+        "name": "Mynt"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:965d0cca-b60e-42ac-be33-4b41247261e9",
+        "name": "Mynt"
+       },
+       {
+        "key": "mbid:0d46a2b2-f85c-4271-8ade-2c33d5b2c56b",
+        "name": "Kim Sozzi"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

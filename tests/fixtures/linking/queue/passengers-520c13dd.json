@@ -1,0 +1,82 @@
+{
+ "id": "520c13dd-3c34-447b-9e03-76e2a4a2302a",
+ "name": "PASSENGERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "passengers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:705076ef-a0c5-472f-bebd-3e72174fcaf4",
+      "name": "Luciano Pavarotti"
+     },
+     {
+      "key": "mbid:e110c11f-1c94-4471-a350-c38f46b29389",
+      "name": "Passengers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "luciano",
+      "pavarotti"
+     ],
+     "bystanders": [
+      "mbid:705076ef-a0c5-472f-bebd-3e72174fcaf4"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "miss sarajevo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:705076ef-a0c5-472f-bebd-3e72174fcaf4",
+        "name": "Luciano Pavarotti"
+       },
+       {
+        "key": "mbid:e110c11f-1c94-4471-a350-c38f46b29389",
+        "name": "Passengers"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e110c11f-1c94-4471-a350-c38f46b29389",
+        "name": "Passengers"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

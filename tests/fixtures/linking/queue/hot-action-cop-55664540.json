@@ -1,0 +1,64 @@
+{
+ "id": "55664540-d182-4412-8ff7-d07cda69720d",
+ "name": "HOT ACTION COP",
+ "plays": 74,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hot",
+   "action",
+   "cop"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6c7f4f4-fbe9-45a9-b175-94aad407bcfe",
+      "name": "Hot Action Cop"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fever for the flava",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6c7f4f4-fbe9-45a9-b175-94aad407bcfe",
+        "name": "Hot Action Cop"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

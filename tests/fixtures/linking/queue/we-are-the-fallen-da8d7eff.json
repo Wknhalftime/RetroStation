@@ -1,0 +1,77 @@
+{
+ "id": "da8d7eff-4cf2-4370-b129-6e8e0a09e2c5",
+ "name": "WE ARE THE FALLEN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "we",
+   "are",
+   "fallen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ffafc8e1-1190-4b9e-a406-203f70e2ec11",
+      "name": "We Are the Fallen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bury me alive",
+    "acts": 1,
+    "holder": "mbid:854a1807-025b-42a8-ba8c-2a39717f1d25",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ffafc8e1-1190-4b9e-a406-203f70e2ec11",
+        "name": "We Are the Fallen"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
+        "name": "Evanescence"
+       },
+       {
+        "key": "mbid:ffafc8e1-1190-4b9e-a406-203f70e2ec11",
+        "name": "We Are the Fallen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

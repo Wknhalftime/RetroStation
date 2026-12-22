@@ -1,0 +1,80 @@
+{
+ "id": "ebf17c05-5593-49be-846c-dc1bde9f4a9e",
+ "name": "FLESH FOR LULU",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flesh",
+   "for",
+   "lulu"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dc17118a-9e18-4bec-9d87-f8c7d1c53d35",
+      "name": "Flesh for Lulu"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i go crazy",
+    "acts": 1,
+    "holder": "artist:e81b0025-af6a-4dee-80da-3c3c952b38b7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc17118a-9e18-4bec-9d87-f8c7d1c53d35",
+        "name": "Flesh for Lulu"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "postcards from paradise",
+    "acts": 1,
+    "holder": "mbid:300c4c73-33ac-4255-9d57-4e32627f5e13",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc17118a-9e18-4bec-9d87-f8c7d1c53d35",
+        "name": "Flesh for Lulu"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "id": "7a9acd62-21e4-4b9e-acaf-f573fbcd6372",
+ "name": "MANCHESTER ORCHESTRA",
+ "plays": 107,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "manchester",
+   "orchestra"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dd91eb4b-6d08-4c14-9eb2-197a02a35f6c",
+      "name": "Manchester Orchestra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ive got friends",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dd91eb4b-6d08-4c14-9eb2-197a02a35f6c",
+        "name": "Manchester Orchestra"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   },
+   {
+    "title": "the ocean acoustic",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

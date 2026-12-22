@@ -1,0 +1,94 @@
+{
+ "id": "b0a008a4-c1d5-491c-a08a-8a59025a0233",
+ "name": "LARRY ELGART",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "larry",
+   "elgart"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:38117266-0fe1-4602-b70d-f4baf0af15ac",
+      "name": "Larry Elgart & His Manhattan Swing Orchestra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "his",
+      "manhattan",
+      "swing",
+      "orchestra"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hooked on swing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:38117266-0fe1-4602-b70d-f4baf0af15ac",
+        "name": "Larry Elgart & His Manhattan Swing Orchestra"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0a8ffe06-7a76-4bfd-bae6-8841b9ce1949",
+        "name": "Larry Elgart and His Hooked on Swing Orchestra"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5e2b5a57-605a-41ce-b332-f7c8bef66442",
+        "name": "Larry Elgart & His Orchestra"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:78748edd-d45f-4328-938c-6ef49061e33e",
+        "name": "The Larry Elgart Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "334d61e9-746d-4928-b5a1-4a21e34c0980",
+ "name": "BOB DYLAN/THE BAND",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "dylan",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "all along the watchtower lv",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "rainy day women 12 and 35 lv",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

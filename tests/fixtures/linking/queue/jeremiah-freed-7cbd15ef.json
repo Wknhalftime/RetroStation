@@ -1,0 +1,25 @@
+{
+ "id": "7cbd15ef-e298-4777-9529-5c00b6c9561b",
+ "name": "JEREMIAH FREED",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jeremiah",
+   "freed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

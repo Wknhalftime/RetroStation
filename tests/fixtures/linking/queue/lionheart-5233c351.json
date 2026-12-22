@@ -1,0 +1,73 @@
+{
+ "id": "5233c351-dec8-46b3-9adc-1a2dd0dc20a1",
+ "name": "LIONHEART",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lionheart"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2ea5d465-fc1b-4517-b4d7-c58a0bdacc7c",
+      "name": "Lionheart"
+     },
+     {
+      "key": "mbid:d3b74632-6524-44c4-8671-84692b3643f0",
+      "name": "Matt Honeycutt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "matt",
+      "honeycutt"
+     ],
+     "bystanders": [
+      "mbid:d3b74632-6524-44c4-8671-84692b3643f0"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chewing through the leash",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ea5d465-fc1b-4517-b4d7-c58a0bdacc7c",
+        "name": "Lionheart"
+       },
+       {
+        "key": "mbid:d3b74632-6524-44c4-8671-84692b3643f0",
+        "name": "Matt Honeycutt"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

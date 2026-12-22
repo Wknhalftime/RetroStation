@@ -1,0 +1,62 @@
+{
+ "id": "9b26c18f-422d-4118-b5ba-2da1370e36af",
+ "name": "CRAZY ELEPHANT",
+ "plays": 456,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crazy",
+   "elephant"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ef2fdc23-2d3e-4b5e-bb12-3020919a05f6",
+      "name": "Crazy Elephant"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gimme gimme good lovin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef2fdc23-2d3e-4b5e-bb12-3020919a05f6",
+        "name": "Crazy Elephant"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

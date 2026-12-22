@@ -1,0 +1,76 @@
+{
+ "id": "fd784dd3-11d7-4d02-9f5e-52aafd8438d0",
+ "name": "Sodom",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sodom"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2251718f-7b5c-4a92-9267-895125c594d3",
+      "name": "Sodom"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bombenhagel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2251718f-7b5c-4a92-9267-895125c594d3",
+        "name": "Sodom"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "conjuration",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2251718f-7b5c-4a92-9267-895125c594d3",
+        "name": "Sodom"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

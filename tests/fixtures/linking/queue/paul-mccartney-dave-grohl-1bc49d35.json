@@ -1,0 +1,75 @@
+{
+ "id": "1bc49d35-81ea-4afb-8643-5d1a6e923fcc",
+ "name": "PAUL MCCARTNEY/DAVE GROHL",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "mccartney",
+   "dave",
+   "grohl"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "cut me some slack",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+        "name": "Paul McCartney"
+       },
+       {
+        "key": "mbid:4d5f891d-9bce-45ae-ad86-912dd27252fa",
+        "name": "Dave Grohl"
+       },
+       {
+        "key": "mbid:ac05e29f-0561-4445-bb26-5562d2389531",
+        "name": "Krist Novoselic"
+       },
+       {
+        "key": "mbid:3da65013-dfdd-40c7-b9c7-e4c829862c66",
+        "name": "Pat Smear"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+        "name": "Paul McCartney"
+       },
+       {
+        "key": "mbid:4d5f891d-9bce-45ae-ad86-912dd27252fa",
+        "name": "Dave Grohl"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "i saw her standing there",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "id": "d0063bf2-7d8b-49e8-b130-ef008c6cefd7",
+ "name": "POPS STAPLES",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pops",
+   "staples"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b70b23f2-a310-4f08-8ec2-a45d3cc27bc1",
+      "name": "Roebuck “Pops” Staples"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "roebuck"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:f2903be0-79a7-4334-8cc5-e45309482a97",
+      "name": "George Jones"
+     },
+     {
+      "key": "mbid:b70b23f2-a310-4f08-8ec2-a45d3cc27bc1",
+      "name": "Roebuck “Pops” Staples"
+     },
+     {
+      "key": "mbid:04f57a2d-2449-400e-8fff-5b1c5af9560b",
+      "name": "Mavis Staples"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "george",
+      "jones",
+      "roebuck",
+      "mavis",
+      "staples"
+     ],
+     "bystanders": [
+      "mbid:04f57a2d-2449-400e-8fff-5b1c5af9560b",
+      "mbid:f2903be0-79a7-4334-8cc5-e45309482a97"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "father father",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b70b23f2-a310-4f08-8ec2-a45d3cc27bc1",
+        "name": "Roebuck “Pops” Staples"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "will the circle be unbroken",
+    "acts": 1,
+    "holder": "mbid:5464e20c-7dcb-4a3e-9b25-13bb959fadc9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2903be0-79a7-4334-8cc5-e45309482a97",
+        "name": "George Jones"
+       },
+       {
+        "key": "mbid:b70b23f2-a310-4f08-8ec2-a45d3cc27bc1",
+        "name": "Roebuck “Pops” Staples"
+       },
+       {
+        "key": "mbid:04f57a2d-2449-400e-8fff-5b1c5af9560b",
+        "name": "Mavis Staples"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b70b23f2-a310-4f08-8ec2-a45d3cc27bc1",
+        "name": "Roebuck “Pops” Staples"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "gotta serve somebody",
+    "acts": 1,
+    "holder": "mbid:72c536dc-7137-4477-a521-567eeb840fa8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b70b23f2-a310-4f08-8ec2-a45d3cc27bc1",
+        "name": "Roebuck “Pops” Staples"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

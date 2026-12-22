@@ -1,0 +1,76 @@
+{
+ "id": "2890833a-4698-43c0-859c-01bbbe6dd950",
+ "name": "Suffocation",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "suffocation"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5db9f569-cadd-4f8b-b460-d4031b0b3716",
+      "name": "Suffocation"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "as grace descends",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5db9f569-cadd-4f8b-b460-d4031b0b3716",
+        "name": "Suffocation"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "infecting the crypts",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5db9f569-cadd-4f8b-b460-d4031b0b3716",
+        "name": "Suffocation"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

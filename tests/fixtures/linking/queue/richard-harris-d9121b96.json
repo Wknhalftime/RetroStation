@@ -1,0 +1,71 @@
+{
+ "id": "d9121b96-e840-456e-bf09-1bee84f8514b",
+ "name": "RICHARD HARRIS",
+ "plays": 48,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "richard",
+   "harris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9a976838-8e77-4065-bdbb-748d17ad773b",
+      "name": "Richard Harris"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "macarthur park",
+    "acts": 1,
+    "holder": "mbid:b60527cc-54f3-4bbe-a01b-dcf34c95ae14",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9a976838-8e77-4065-bdbb-748d17ad773b",
+        "name": "Richard Harris"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5d658402-f119-41a3-98bf-f084358da0ac",
+        "name": "Richard Harris"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

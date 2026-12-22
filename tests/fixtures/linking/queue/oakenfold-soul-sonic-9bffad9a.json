@@ -1,0 +1,33 @@
+{
+ "id": "9bffad9a-9c94-4530-8dcb-fac6bdf44db3",
+ "name": "OAKENFOLD/SOUL SONIC",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "oakenfold",
+   "soul",
+   "sonic"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "planet rock remix",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "0289375a-5861-43ee-a85e-f992b5baf852",
+ "name": "IDA MARIA",
+ "plays": 65,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ida",
+   "maria"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eb5f1f04-0174-4534-996f-e8d944ed2a77",
+      "name": "Ida Maria"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i like you so much better",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eb5f1f04-0174-4534-996f-e8d944ed2a77",
+        "name": "Ida Maria"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

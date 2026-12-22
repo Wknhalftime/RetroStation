@@ -1,0 +1,76 @@
+{
+ "id": "ac78b034-6920-4b70-89d4-073ebcfeba85",
+ "name": "CRAMPS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cramps"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:96c1edac-1011-4cb8-882c-27248de35071",
+      "name": "The Cramps"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "human fly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:96c1edac-1011-4cb8-882c-27248de35071",
+        "name": "The Cramps"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "goo goo muck",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:96c1edac-1011-4cb8-882c-27248de35071",
+        "name": "The Cramps"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   }
+  ]
+ }
+}

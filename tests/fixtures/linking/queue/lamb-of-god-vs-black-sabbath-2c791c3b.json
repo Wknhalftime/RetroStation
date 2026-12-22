@@ -1,0 +1,29 @@
+{
+ "id": "2c791c3b-7528-48cf-861c-00eb4cdcd647",
+ "name": "Lamb Of God vs Black Sabbath",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lamb",
+   "of",
+   "god",
+   "vs",
+   "black",
+   "sabbath"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

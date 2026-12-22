@@ -1,0 +1,34 @@
+{
+ "id": "918cbdfb-6f1b-457d-8dfa-da025a2247a8",
+ "name": "Left To Suffer/Zelli",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "left",
+   "to",
+   "suffer",
+   "zelli"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "lost in the dark",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

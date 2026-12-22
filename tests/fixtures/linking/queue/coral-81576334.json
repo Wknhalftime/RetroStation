@@ -1,0 +1,89 @@
+{
+ "id": "81576334-1c8f-4055-9323-536d5d6b352b",
+ "name": "CORAL",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "coral"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3b1c66fb-98ad-417f-b01e-49baf37f06a3",
+      "name": "The Coral"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dreaming of you",
+    "acts": 1,
+    "holder": "mbid:03746227-c9f9-4b3b-b2c6-9b31f79564f7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3b1c66fb-98ad-417f-b01e-49baf37f06a3",
+        "name": "The Coral"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bdc343bd-1c45-4a5d-b956-c4429f3dbba5",
+        "name": "Blossoms"
+       },
+       {
+        "key": "mbid:3b1c66fb-98ad-417f-b01e-49baf37f06a3",
+        "name": "The Coral"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "in the morning",
+    "acts": 1,
+    "holder": "mbid:985c709c-7771-4de3-9024-7bda29ebe3f9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3b1c66fb-98ad-417f-b01e-49baf37f06a3",
+        "name": "The Coral"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

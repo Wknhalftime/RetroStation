@@ -1,0 +1,60 @@
+{
+ "id": "d679fadc-3cef-44c4-a4bd-852bef4962c0",
+ "name": "ESQUIRES",
+ "plays": 46,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "esquires"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5ab1b730-4bd4-4e7d-ab0e-fe75b2816c0b",
+      "name": "The Esquires"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get on up",
+    "acts": 1,
+    "holder": "mbid:ed7e12c4-0c08-477c-bd64-5eaa96b9f853",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5ab1b730-4bd4-4e7d-ab0e-fe75b2816c0b",
+        "name": "The Esquires"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "id": "d8530886-f8a8-45cd-94b4-60d385f7ff98",
+ "name": "MONSTER TRUCK",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "monster",
+   "truck"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "dont tell me how to live",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5fdbd21b-cdf7-4368-ad58-48b1fd49721a",
+        "name": "Monster Truck"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ad0ecd8b-805e-406e-82cb-5b00c3a3a29e",
+        "name": "Kid Rock"
+       },
+       {
+        "key": "mbid:5fdbd21b-cdf7-4368-ad58-48b1fd49721a",
+        "name": "Monster Truck"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

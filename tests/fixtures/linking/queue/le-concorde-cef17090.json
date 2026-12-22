@@ -1,0 +1,78 @@
+{
+ "id": "cef17090-322b-45d1-adcf-a5fa43255d4e",
+ "name": "LE CONCORDE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "le",
+   "concorde"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7b78e634-b64e-4207-bc0c-b68fbd6dab52",
+      "name": "Le Concorde"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little stabs at happiness",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7b78e634-b64e-4207-bc0c-b68fbd6dab52",
+        "name": "Le Concorde"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "people mover",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7b78e634-b64e-4207-bc0c-b68fbd6dab52",
+        "name": "Le Concorde"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "7f47b4fa-5c3c-4e63-8788-cb92a0902b0a",
+ "name": "GORE.",
+ "plays": 36,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gore"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f5d4e4ae-90b8-4b30-aa74-a9bf36170bd4",
+      "name": "Gore."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sepsis",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5d4e4ae-90b8-4b30-aa74-a9bf36170bd4",
+        "name": "Gore."
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "lead me to the slaughter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5d4e4ae-90b8-4b30-aa74-a9bf36170bd4",
+        "name": "Gore."
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "cfb953a8-c3d2-4b16-a0ab-11c4bef369b7",
+ "name": "JOHN KONGOS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "kongos"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0093cf21-ed2e-446d-921c-e716e05bdfe5",
+      "name": "John Kongos"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hes gonna step on you again",
+    "acts": 1,
+    "holder": "mbid:ea3ac97c-5202-4269-a743-7bcf952f02c6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0093cf21-ed2e-446d-921c-e716e05bdfe5",
+        "name": "John Kongos"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

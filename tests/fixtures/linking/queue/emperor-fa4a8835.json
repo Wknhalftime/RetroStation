@@ -1,0 +1,76 @@
+{
+ "id": "fa4a8835-64ce-4613-b5d9-598aba957972",
+ "name": "Emperor",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "emperor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d9951785-7906-4daf-9a60-21753bf64aa9",
+      "name": "Emperor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i am the black wizards",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d9951785-7906-4daf-9a60-21753bf64aa9",
+        "name": "Emperor"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "inno a satana",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d9951785-7906-4daf-9a60-21753bf64aa9",
+        "name": "Emperor"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

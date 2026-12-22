@@ -1,0 +1,78 @@
+{
+ "id": "b001e6d4-f1c6-4d68-854a-d526b1c3652f",
+ "name": "TAME IMPALA",
+ "plays": 33,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tame",
+   "impala"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+      "name": "Tame Impala"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "elephant",
+    "acts": 1,
+    "holder": "mbid:2119beb8-6ac5-4f21-82a4-b831c90c0024",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "name": "Tame Impala"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "the less i know the better",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "name": "Tame Impala"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

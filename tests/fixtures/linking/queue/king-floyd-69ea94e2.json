@@ -1,0 +1,83 @@
+{
+ "id": "69ea94e2-0aac-447e-8e6d-e8abf9e8876c",
+ "name": "KING FLOYD",
+ "plays": 56,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "king",
+   "floyd"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e2cee2ab-790e-46c8-b979-2f651f1708bd",
+      "name": "King Floyd"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "groove me",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e2cee2ab-790e-46c8-b979-2f651f1708bd",
+        "name": "King Floyd"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b904d624-9e05-4398-8f4f-88fbcf022f79",
+        "name": "Barry White"
+       },
+       {
+        "key": "mbid:ac9a487a-d9d2-4f27-bb23-0f4686488345",
+        "name": "Lil Wayne"
+       },
+       {
+        "key": "mbid:698ff525-ff51-4206-8f08-60a7458aab24",
+        "name": "Swizz Beatz"
+       },
+       {
+        "key": "mbid:e2cee2ab-790e-46c8-b979-2f651f1708bd",
+        "name": "King Floyd"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

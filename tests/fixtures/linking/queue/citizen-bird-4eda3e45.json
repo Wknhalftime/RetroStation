@@ -1,0 +1,25 @@
+{
+ "id": "4eda3e45-8dcb-4dd5-8cb9-c0b5152f309f",
+ "name": "CITIZEN BIRD",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "citizen",
+   "bird"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

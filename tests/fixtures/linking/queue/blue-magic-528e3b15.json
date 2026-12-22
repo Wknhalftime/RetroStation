@@ -1,0 +1,71 @@
+{
+ "id": "528e3b15-cc4e-4384-8a0f-e9977acabcb2",
+ "name": "BLUE MAGIC",
+ "plays": 67,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blue",
+   "magic"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:45d17b84-de97-4027-ad7c-4650c8cbf1da",
+      "name": "Blue Magic"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sideshow",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:45d17b84-de97-4027-ad7c-4650c8cbf1da",
+        "name": "Blue Magic"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:95576379-8d00-426a-97b4-5c575696e1da",
+        "name": "Blue Magic"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

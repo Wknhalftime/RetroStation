@@ -1,0 +1,60 @@
+{
+ "id": "c4a6b1d8-2053-4c2b-b1c4-2288668aa436",
+ "name": "DROID",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "droid"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:88eacfeb-912e-4e5d-9474-e62616a21783",
+      "name": "Droid"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the resurrection",
+    "acts": 1,
+    "holder": "mbid:d6d9ec73-d0dd-4066-944c-20d4a6d6c7c7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:88eacfeb-912e-4e5d-9474-e62616a21783",
+        "name": "Droid"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "2ddcc65c-3dbf-4ee4-b6d2-fb477ed8ff5e",
+ "name": "SAM COOKE",
+ "plays": 2096,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sam",
+   "cooke"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6c8fd0be-d961-454c-aee0-4366a6dbc993",
+      "name": "Sam Cooke"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chain gang",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6c8fd0be-d961-454c-aee0-4366a6dbc993",
+        "name": "Sam Cooke"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "wonderful world",
+    "acts": 1,
+    "holder": "mbid:fc9ec2b3-b44a-4dad-8bc3-ff3738ee02ae",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6c8fd0be-d961-454c-aee0-4366a6dbc993",
+        "name": "Sam Cooke"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

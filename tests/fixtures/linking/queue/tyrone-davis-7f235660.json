@@ -1,0 +1,78 @@
+{
+ "id": "7f235660-a270-446b-8810-cd5334b6d90a",
+ "name": "TYRONE DAVIS",
+ "plays": 119,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tyrone",
+   "davis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c48ab37a-e9ee-491c-b370-e4cb8061ebb7",
+      "name": "Tyrone Davis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "turn back the hands of time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c48ab37a-e9ee-491c-b370-e4cb8061ebb7",
+        "name": "Tyrone Davis"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "can i change my mind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c48ab37a-e9ee-491c-b370-e4cb8061ebb7",
+        "name": "Tyrone Davis"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   }
+  ]
+ }
+}

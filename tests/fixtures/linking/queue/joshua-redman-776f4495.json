@@ -1,0 +1,62 @@
+{
+ "id": "776f4495-9d69-4d5e-b3cf-03a2cf17b06e",
+ "name": "JOSHUA REDMAN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joshua",
+   "redman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b00a17c3-72b2-4e39-96f9-770ba6cf4573",
+      "name": "Joshua Redman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i got you i feel good",
+    "acts": 1,
+    "holder": "mbid:20ff3303-4fe2-4a47-a1b6-291e26aa3438",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b00a17c3-72b2-4e39-96f9-770ba6cf4573",
+        "name": "Joshua Redman"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

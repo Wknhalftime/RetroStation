@@ -1,0 +1,62 @@
+{
+ "id": "868de8ec-4ab1-4e60-961a-22290575ba3a",
+ "name": "TOBY LIGHTMAN",
+ "plays": 46,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "toby",
+   "lightman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0fb05811-89b1-4dfd-8ac4-42bedd2bfd8e",
+      "name": "Toby Lightman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "devils and angels",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0fb05811-89b1-4dfd-8ac4-42bedd2bfd8e",
+        "name": "Toby Lightman"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

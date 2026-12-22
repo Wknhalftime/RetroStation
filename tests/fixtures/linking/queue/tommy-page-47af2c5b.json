@@ -1,0 +1,62 @@
+{
+ "id": "47af2c5b-9745-44e7-b992-9e995dfbf8c1",
+ "name": "TOMMY PAGE",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tommy",
+   "page"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:95a27c93-5672-477e-831e-016dc1d02e73",
+      "name": "Tommy Page"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ill be your everything",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:95a27c93-5672-477e-831e-016dc1d02e73",
+        "name": "Tommy Page"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

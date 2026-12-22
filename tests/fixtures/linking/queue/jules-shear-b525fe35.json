@@ -1,0 +1,78 @@
+{
+ "id": "b525fe35-ee5e-49fa-9806-378c98c59f53",
+ "name": "JULES SHEAR",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jules",
+   "shear"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3b88a652-36b2-4158-bec5-9d6fee5ef655",
+      "name": "Jules Shear"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "accustomed to the clearness",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3b88a652-36b2-4158-bec5-9d6fee5ef655",
+        "name": "Jules Shear"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "listen to what she says",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3b88a652-36b2-4158-bec5-9d6fee5ef655",
+        "name": "Jules Shear"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

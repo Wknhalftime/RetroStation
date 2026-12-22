@@ -1,0 +1,62 @@
+{
+ "id": "4dbde23b-e87c-49f9-a645-cf8034b1bb56",
+ "name": "MATT NATHANSON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "matt",
+   "nathanson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e28dbf43-a2d9-4651-908f-1879ad67d30e",
+      "name": "Matt Nathanson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thunder road",
+    "acts": 1,
+    "holder": "mbid:70248960-cb53-4ea4-943a-edb18f7d336f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e28dbf43-a2d9-4651-908f-1879ad67d30e",
+        "name": "Matt Nathanson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

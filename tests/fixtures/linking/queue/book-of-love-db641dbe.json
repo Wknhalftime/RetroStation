@@ -1,0 +1,80 @@
+{
+ "id": "db641dbe-0e8d-4a62-b07f-3af5f166e624",
+ "name": "BOOK OF LOVE",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "book",
+   "of",
+   "love"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:874b3a85-db6e-49f2-b8bf-747ca5c10d27",
+      "name": "Book of Love"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i touch roses",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:874b3a85-db6e-49f2-b8bf-747ca5c10d27",
+        "name": "Book of Love"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "boy",
+    "acts": 1,
+    "holder": "mbid:680d9f43-3287-4f16-a9ab-b5904746f745",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:874b3a85-db6e-49f2-b8bf-747ca5c10d27",
+        "name": "Book of Love"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

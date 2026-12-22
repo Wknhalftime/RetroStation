@@ -1,0 +1,25 @@
+{
+ "id": "c1ccd2b6-2eb1-4efe-8c96-51c5e4a13bc0",
+ "name": "JIVE JONES",
+ "plays": 43,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jive",
+   "jones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

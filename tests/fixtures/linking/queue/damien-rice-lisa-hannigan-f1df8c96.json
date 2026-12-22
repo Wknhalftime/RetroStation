@@ -1,0 +1,74 @@
+{
+ "id": "f1df8c96-35b7-4edd-af6f-c5fde434d873",
+ "name": "DAMIEN RICE/ LISA HANNIGAN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "damien",
+   "rice",
+   "lisa",
+   "hannigan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2119beb8-6ac5-4f21-82a4-b831c90c0024",
+      "name": "Damien Rice"
+     },
+     {
+      "key": "mbid:8d0d65cf-3d01-4110-bf36-7e1aa27b68f2",
+      "name": "Lisa Hannigan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "unplayed piano",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2119beb8-6ac5-4f21-82a4-b831c90c0024",
+        "name": "Damien Rice"
+       },
+       {
+        "key": "mbid:8d0d65cf-3d01-4110-bf36-7e1aa27b68f2",
+        "name": "Lisa Hannigan"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

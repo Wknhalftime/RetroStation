@@ -1,0 +1,105 @@
+{
+ "id": "b084513a-0ab4-4059-9b48-6685ee2132e0",
+ "name": "VINCE GUARALDI",
+ "plays": 117,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vince",
+   "guaraldi"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:05b5488d-7141-4b21-819b-d4713abf2a98",
+      "name": "Vince Guaraldi"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "linus and lucy",
+    "acts": 1,
+    "holder": "artist:fd6b45fa-1ab7-4a6c-9239-b1d1891fbd58",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05b5488d-7141-4b21-819b-d4713abf2a98",
+        "name": "Vince Guaraldi"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:744b52c8-509b-4451-abfd-a17d18d4bd1d",
+        "name": "Vince Guaraldi Trio"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c7938568-2d42-417f-ad96-0d792e0faa62",
+        "name": "Vince Guaraldi Quartet"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "o tannenbaum",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05b5488d-7141-4b21-819b-d4713abf2a98",
+        "name": "Vince Guaraldi"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:744b52c8-509b-4451-abfd-a17d18d4bd1d",
+        "name": "Vince Guaraldi Trio"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "b943b1a1-a175-4fa4-917d-1e7419e55844",
+ "name": "WALKING CONCERT",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "walking",
+   "concert"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4c389eff-203d-4566-9a75-71a4a1170243",
+      "name": "Walking Concert"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "whats your new thing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c389eff-203d-4566-9a75-71a4a1170243",
+        "name": "Walking Concert"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "audrey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c389eff-203d-4566-9a75-71a4a1170243",
+        "name": "Walking Concert"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

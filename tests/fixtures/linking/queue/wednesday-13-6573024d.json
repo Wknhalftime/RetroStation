@@ -1,0 +1,78 @@
+{
+ "id": "6573024d-7a5c-42b6-9b93-5269699ce3b1",
+ "name": "WEDNESDAY 13",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wednesday",
+   "13"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f4d306f3-e82b-4186-9cca-4e8806db21f8",
+      "name": "Wednesday 13"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "when the devil commands",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4d306f3-e82b-4186-9cca-4e8806db21f8",
+        "name": "Wednesday 13"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "i walked with a zombie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4d306f3-e82b-4186-9cca-4e8806db21f8",
+        "name": "Wednesday 13"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

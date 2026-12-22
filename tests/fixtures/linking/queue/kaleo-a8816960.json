@@ -1,0 +1,76 @@
+{
+ "id": "a8816960-aff8-450b-886d-2274c0624d76",
+ "name": "KALEO",
+ "plays": 325,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kaleo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:260072fb-48e5-4653-9d17-b22e39e84d9c",
+      "name": "Kaleo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "break my baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:260072fb-48e5-4653-9d17-b22e39e84d9c",
+        "name": "Kaleo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "way down we go",
+    "acts": 1,
+    "holder": "mbid:61dedf14-34cf-41ff-af89-68d66faf3860",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:260072fb-48e5-4653-9d17-b22e39e84d9c",
+        "name": "Kaleo"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

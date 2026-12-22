@@ -1,0 +1,60 @@
+{
+ "id": "44fb3241-0629-400c-87e0-ff8c36c12a6c",
+ "name": "STANDS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stands"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0452a81f-537a-403d-a8bc-ab7921439bcb",
+      "name": "The Stands"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "outside your door",
+    "acts": 1,
+    "holder": "mbid:1d543e07-d0d2-4834-a8db-d65c50c2a856",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0452a81f-537a-403d-a8bc-ab7921439bcb",
+        "name": "The Stands"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "dcf131d4-6bb8-431e-9f60-f297137189de",
+ "name": "CHASTITY BELT",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chastity",
+   "belt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:944267d5-c0f0-4f4e-b3f2-7987d25d0441",
+      "name": "Chastity Belt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "caught in a lie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:944267d5-c0f0-4f4e-b3f2-7987d25d0441",
+        "name": "Chastity Belt"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "different now",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:944267d5-c0f0-4f4e-b3f2-7987d25d0441",
+        "name": "Chastity Belt"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

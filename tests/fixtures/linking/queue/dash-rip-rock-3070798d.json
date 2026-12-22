@@ -1,0 +1,64 @@
+{
+ "id": "3070798d-2101-4146-87ec-39716d4f0c2a",
+ "name": "DASH RIP ROCK",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dash",
+   "rip",
+   "rock"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fed971db-e87c-488d-99ca-8953ab5599ca",
+      "name": "Dash Rip Rock"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lets go smoke some pot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fed971db-e87c-488d-99ca-8953ab5599ca",
+        "name": "Dash Rip Rock"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

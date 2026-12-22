@@ -1,0 +1,82 @@
+{
+ "id": "414e72f4-89ed-4354-9729-914927a0f13a",
+ "name": "OLD & IN THE WAY",
+ "plays": 4,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:e3a2d328-2dbb-45d7-b9b5-548c7804f04f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "old",
+   "in",
+   "way"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e3a2d328-2dbb-45d7-b9b5-548c7804f04f",
+      "name": "Old & In the Way"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pig in a pen",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e3a2d328-2dbb-45d7-b9b5-548c7804f04f",
+        "name": "Old & In the Way"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "the hobo song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e3a2d328-2dbb-45d7-b9b5-548c7804f04f",
+        "name": "Old & In the Way"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

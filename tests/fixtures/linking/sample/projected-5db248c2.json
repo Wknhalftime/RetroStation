@@ -1,0 +1,78 @@
+{
+ "id": "5db248c2-3cf9-4ba9-a712-9bd70f161c40",
+ "name": "PROJECTED",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ba337bba-9629-4b5e-9489-b87130dd21d9": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "projected"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ba337bba-9629-4b5e-9489-b87130dd21d9",
+      "name": "Projected"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hypoxia",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba337bba-9629-4b5e-9489-b87130dd21d9",
+        "name": "Projected"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "reload",
+    "acts": 1,
+    "holder": "mbid:c995a379-60b9-404b-bd97-a7e2de0751d3",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba337bba-9629-4b5e-9489-b87130dd21d9",
+        "name": "Projected"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "0dcf461c-d708-45d9-9616-8862a8448663",
+ "name": "K. KANE/K. WELCH/F. KAPLIN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "k",
+   "kane",
+   "k",
+   "welch",
+   "f",
+   "kaplin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c25dfbdb-975e-4076-aafc-ba834f2ffb9a",
+      "name": "Kieran Kane"
+     },
+     {
+      "key": "mbid:8126e010-e4ad-48a7-98dd-8a8ab3c459fe",
+      "name": "Kevin Welch"
+     },
+     {
+      "key": "mbid:32ab130b-9a48-4d0a-a821-6bf4d6c0c9c3",
+      "name": "Fats Kaplin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "heaven now",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c25dfbdb-975e-4076-aafc-ba834f2ffb9a",
+        "name": "Kieran Kane"
+       },
+       {
+        "key": "mbid:8126e010-e4ad-48a7-98dd-8a8ab3c459fe",
+        "name": "Kevin Welch"
+       },
+       {
+        "key": "mbid:32ab130b-9a48-4d0a-a821-6bf4d6c0c9c3",
+        "name": "Fats Kaplin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "postcard from mexico",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c25dfbdb-975e-4076-aafc-ba834f2ffb9a",
+        "name": "Kieran Kane"
+       },
+       {
+        "key": "mbid:8126e010-e4ad-48a7-98dd-8a8ab3c459fe",
+        "name": "Kevin Welch"
+       },
+       {
+        "key": "mbid:32ab130b-9a48-4d0a-a821-6bf4d6c0c9c3",
+        "name": "Fats Kaplin"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

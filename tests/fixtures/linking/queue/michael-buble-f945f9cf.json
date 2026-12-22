@@ -1,0 +1,68 @@
+{
+ "id": "f945f9cf-8c76-4966-9ff1-8bedc4b1a88e",
+ "name": "MICHAEL BUBLE",
+ "plays": 46,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "buble"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:611700cf-27f0-4dc9-ae80-c513a767853e",
+      "name": "Michael Bublé"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "white christmas 11",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "its beginning to look a lot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:611700cf-27f0-4dc9-ae80-c513a767853e",
+        "name": "Michael Bublé"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "4ab2a76d-680e-4b7a-85f0-d39b1919c8ad",
+ "name": "DR. JOHN & THE LOWER 911",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dr",
+   "john",
+   "lower",
+   "911"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ecaca7ba-dd5c-4684-9c54-a267364a1034",
+      "name": "Dr. John and the Lower 911"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "clean water",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ecaca7ba-dd5c-4684-9c54-a267364a1034",
+        "name": "Dr. John and the Lower 911"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "wade hurricane suite iv",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ecaca7ba-dd5c-4684-9c54-a267364a1034",
+        "name": "Dr. John and the Lower 911"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

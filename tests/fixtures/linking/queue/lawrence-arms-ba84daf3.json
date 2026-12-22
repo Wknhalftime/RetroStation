@@ -1,0 +1,68 @@
+{
+ "id": "ba84daf3-580a-4cc0-8254-335480f4be19",
+ "name": "LAWRENCE ARMS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lawrence",
+   "arms"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e7edc301-cd55-41ce-b3d8-c3f83cd90a60",
+      "name": "The Lawrence Arms"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "are you there margaret its",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "porno and snuff films",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e7edc301-cd55-41ce-b3d8-c3f83cd90a60",
+        "name": "The Lawrence Arms"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

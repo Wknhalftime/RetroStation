@@ -1,0 +1,127 @@
+{
+ "id": "003bf0e0-e27b-4ca4-8c2c-d8bb91ccea7a",
+ "name": "SAGE FRANCIS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:c8fc1732-d191-4a29-a33a-410f98eff13b": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sage",
+   "francis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c8fc1732-d191-4a29-a33a-410f98eff13b",
+      "name": "Sage Francis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "slow down gandhi",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8fc1732-d191-4a29-a33a-410f98eff13b",
+        "name": "Sage Francis"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   },
+   {
+    "title": "sea lion",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8fc1732-d191-4a29-a33a-410f98eff13b",
+        "name": "Sage Francis"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c8fc1732-d191-4a29-a33a-410f98eff13b",
+        "name": "Sage Francis"
+       },
+       {
+        "key": "mbid:eb51090c-662a-47a1-967c-c63292d9831a",
+        "name": "Will Oldham"
+       },
+       {
+        "key": "mbid:5a839afc-95d4-491c-9fb6-0a691bfe8afd",
+        "name": "Alias"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c8fc1732-d191-4a29-a33a-410f98eff13b",
+        "name": "Sage Francis"
+       },
+       {
+        "key": "mbid:eb51090c-662a-47a1-967c-c63292d9831a",
+        "name": "Will Oldham"
+       },
+       {
+        "key": "mbid:756cf672-d4ae-4470-a3af-a43d776a211d",
+        "name": "Saul Williams"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c8fc1732-d191-4a29-a33a-410f98eff13b",
+        "name": "Sage Francis"
+       },
+       {
+        "key": "mbid:eb51090c-662a-47a1-967c-c63292d9831a",
+        "name": "Will Oldham"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

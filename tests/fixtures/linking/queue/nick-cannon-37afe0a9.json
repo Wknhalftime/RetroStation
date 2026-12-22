@@ -1,0 +1,113 @@
+{
+ "id": "37afe0a9-5249-4600-8b8e-130c7dbea00b",
+ "name": "NICK CANNON",
+ "plays": 285,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nick",
+   "cannon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6215935-98cf-464d-93bb-cc5fd58518bd",
+      "name": "Nick Cannon"
+     },
+     {
+      "key": "mbid:c2d25856-a09a-4d15-b404-77dd19c19e63",
+      "name": "R. Kelly"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "r",
+      "kelly"
+     ],
+     "bystanders": [
+      "mbid:c2d25856-a09a-4d15-b404-77dd19c19e63"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gigolo f r kelly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6215935-98cf-464d-93bb-cc5fd58518bd",
+        "name": "Nick Cannon"
+       },
+       {
+        "key": "mbid:c2d25856-a09a-4d15-b404-77dd19c19e63",
+        "name": "R. Kelly"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d6215935-98cf-464d-93bb-cc5fd58518bd",
+        "name": "Nick Cannon"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "feelin freaky f b2k",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6215935-98cf-464d-93bb-cc5fd58518bd",
+        "name": "Nick Cannon"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d6215935-98cf-464d-93bb-cc5fd58518bd",
+        "name": "Nick Cannon"
+       },
+       {
+        "key": "mbid:e50519c1-6940-40fe-b920-f73f522005e2",
+        "name": "B2K"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "5ceacff4-a0ec-4a15-89b0-af485d7eda25",
+ "name": "AMITY LANE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "amity",
+   "lane"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4c1a15a8-84ba-4445-ac5a-a23b5ba199e4",
+      "name": "Amity Lane"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "drown you out",
+    "acts": 1,
+    "holder": "mbid:79d60c41-8fe0-448c-9bec-3f43c10f860a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c1a15a8-84ba-4445-ac5a-a23b5ba199e4",
+        "name": "Amity Lane"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

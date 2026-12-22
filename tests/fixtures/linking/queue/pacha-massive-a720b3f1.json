@@ -1,0 +1,25 @@
+{
+ "id": "a720b3f1-7ac6-4708-b7e8-6273e7e7fd16",
+ "name": "PACHA MASSIVE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pacha",
+   "massive"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

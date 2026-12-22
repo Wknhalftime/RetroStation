@@ -1,0 +1,74 @@
+{
+ "id": "9de9d2e9-2b17-411f-9cb0-1284c656911f",
+ "name": "TONY BENNETT/MICHAEL BUBLE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tony",
+   "bennett",
+   "michael",
+   "buble"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8be0594f-8c13-46bb-ab06-f93ffba5c776",
+      "name": "Tony Bennett"
+     },
+     {
+      "key": "mbid:611700cf-27f0-4dc9-ae80-c513a767853e",
+      "name": "Michael Bublé"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "just in time",
+    "acts": 1,
+    "holder": "mbid:8be0594f-8c13-46bb-ab06-f93ffba5c776",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8be0594f-8c13-46bb-ab06-f93ffba5c776",
+        "name": "Tony Bennett"
+       },
+       {
+        "key": "mbid:611700cf-27f0-4dc9-ae80-c513a767853e",
+        "name": "Michael Bublé"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

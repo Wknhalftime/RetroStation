@@ -1,0 +1,91 @@
+{
+ "id": "d2df55e6-4f45-449e-8910-f6874e07ba09",
+ "name": "GLASS ANIMALS",
+ "plays": 146,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "glass",
+   "animals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:20395131-fbde-43ce-b141-b700cfdae99c",
+      "name": "Glass Animals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gooey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:20395131-fbde-43ce-b141-b700cfdae99c",
+        "name": "Glass Animals"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:20395131-fbde-43ce-b141-b700cfdae99c",
+        "name": "Glass Animals"
+       },
+       {
+        "key": "mbid:5f4d3cac-4307-45cd-b628-2ca51460b8ac",
+        "name": "Chester Watson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "life itself",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:20395131-fbde-43ce-b141-b700cfdae99c",
+        "name": "Glass Animals"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

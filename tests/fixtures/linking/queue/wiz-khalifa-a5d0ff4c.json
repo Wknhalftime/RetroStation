@@ -1,0 +1,128 @@
+{
+ "id": "a5d0ff4c-8d5e-4b32-839e-cade57938813",
+ "name": "WIZ KHALIFA",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wiz",
+   "khalifa"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f5dfa020-ad69-41cd-b3d4-fd7af0414e94",
+      "name": "Wiz Khalifa"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:f5dfa020-ad69-41cd-b3d4-fd7af0414e94",
+      "name": "Wiz Khalifa"
+     },
+     {
+      "key": "mbid:525f1f1c-03f0-4bc8-8dfd-e7521f87631b",
+      "name": "Charlie Puth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "charlie",
+      "puth"
+     ],
+     "bystanders": [
+      "mbid:525f1f1c-03f0-4bc8-8dfd-e7521f87631b"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "see you again f charlie puth",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5dfa020-ad69-41cd-b3d4-fd7af0414e94",
+        "name": "Wiz Khalifa"
+       },
+       {
+        "key": "mbid:525f1f1c-03f0-4bc8-8dfd-e7521f87631b",
+        "name": "Charlie Puth"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7efb54cc-da7f-4ae2-908f-441f465f0727",
+        "name": "Nick G"
+       },
+       {
+        "key": "mbid:f5dfa020-ad69-41cd-b3d4-fd7af0414e94",
+        "name": "Wiz Khalifa"
+       },
+       {
+        "key": "mbid:525f1f1c-03f0-4bc8-8dfd-e7521f87631b",
+        "name": "Charlie Puth"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f5dfa020-ad69-41cd-b3d4-fd7af0414e94",
+        "name": "Wiz Khalifa"
+       },
+       {
+        "key": "mbid:ce09ea31-3d4a-4487-a797-e315175457a0",
+        "name": "Tyga"
+       },
+       {
+        "key": "mbid:c234fa42-e6a6-443e-937e-2f4b073538a3",
+        "name": "Chris Brown"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

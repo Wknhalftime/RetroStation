@@ -1,0 +1,89 @@
+{
+ "id": "4c24de6e-2ec2-4a69-838f-171148856bb6",
+ "name": "PAT METHENY/D. BOWIE",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pat",
+   "metheny",
+   "d",
+   "bowie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5441c29d-3602-4898-b1a1-b77fa23b8e50",
+      "name": "David Bowie"
+     },
+     {
+      "key": "mbid:66a7f1f8-0ad6-4e3a-9346-a643e2739a8c",
+      "name": "Pat Metheny Group"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "group"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "this is not america",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5441c29d-3602-4898-b1a1-b77fa23b8e50",
+        "name": "David Bowie"
+       },
+       {
+        "key": "mbid:66a7f1f8-0ad6-4e3a-9346-a643e2739a8c",
+        "name": "Pat Metheny Group"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5441c29d-3602-4898-b1a1-b77fa23b8e50",
+        "name": "David Bowie"
+       },
+       {
+        "key": "mbid:7daac7f9-8fcc-485f-a14f-f8091d98cf25",
+        "name": "Pat Metheny"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

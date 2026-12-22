@@ -1,0 +1,80 @@
+{
+ "id": "0f2d20b1-84c9-41f0-a2dd-71f8f116a8eb",
+ "name": "COLD WAR KIDS",
+ "plays": 505,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cold",
+   "war",
+   "kids"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0741b30d-e15b-4a8c-b2e5-8834a03d6116",
+      "name": "Cold War Kids"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love is mystical",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0741b30d-e15b-4a8c-b2e5-8834a03d6116",
+        "name": "Cold War Kids"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "first",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0741b30d-e15b-4a8c-b2e5-8834a03d6116",
+        "name": "Cold War Kids"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

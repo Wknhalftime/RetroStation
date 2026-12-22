@@ -1,0 +1,138 @@
+{
+ "id": "860e7067-b0ea-4ce9-821b-ea3885971aeb",
+ "name": "LEON RUSSELL",
+ "plays": 41,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "leon",
+   "russell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d4cc0ed5-0f76-4188-9e14-2a23ca12188a",
+      "name": "Leon Russell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tight rope",
+    "acts": 1,
+    "holder": "mbid:6fea1339-260c-40fe-bb7a-ace5c8438955",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4cc0ed5-0f76-4188-9e14-2a23ca12188a",
+        "name": "Leon Russell"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d4cc0ed5-0f76-4188-9e14-2a23ca12188a",
+        "name": "Leon Russell"
+       },
+       {
+        "key": "mbid:00aab979-da36-4efd-9086-e409cda07f9c",
+        "name": "The Gap Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "delta lady",
+    "acts": 1,
+    "holder": "mbid:32f2d6bd-c22b-42cf-a7bc-0c4b48cd2bcb",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4cc0ed5-0f76-4188-9e14-2a23ca12188a",
+        "name": "Leon Russell"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d4cc0ed5-0f76-4188-9e14-2a23ca12188a",
+        "name": "Leon Russell"
+       },
+       {
+        "key": "mbid:00aab979-da36-4efd-9086-e409cda07f9c",
+        "name": "The Gap Band"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e33e1ccf-a3b9-4449-a66a-0091e8f55a60",
+        "name": "Tedeschi Trucks Band"
+       },
+       {
+        "key": "mbid:d4cc0ed5-0f76-4188-9e14-2a23ca12188a",
+        "name": "Leon Russell"
+       },
+       {
+        "key": "mbid:87181c7f-988d-445e-8da6-df2e3c175dee",
+        "name": "John Bell"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d4cc0ed5-0f76-4188-9e14-2a23ca12188a",
+        "name": "Leon Russell"
+       },
+       {
+        "key": "mbid:144ef525-85e9-40c3-8335-02c32d0861f3",
+        "name": "John Mayer"
+       },
+       {
+        "key": "mbid:1c33f309-ba93-42a1-a3bb-0fabc0ee9709",
+        "name": "Paul Shaffer and the Hall of Fame Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

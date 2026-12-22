@@ -1,0 +1,84 @@
+{
+ "id": "b2b1fe1e-89d9-4d04-8ab0-f5ed04954189",
+ "name": "TWILIGHT SINGERS",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "twilight",
+   "singers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:53a4de34-35ca-4ad0-aa4b-67382435ed69",
+      "name": "The Twilight Singers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "teenage wrist band",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "esta noche",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:53a4de34-35ca-4ad0-aa4b-67382435ed69",
+        "name": "The Twilight Singers"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "live with me",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:53a4de34-35ca-4ad0-aa4b-67382435ed69",
+        "name": "The Twilight Singers"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

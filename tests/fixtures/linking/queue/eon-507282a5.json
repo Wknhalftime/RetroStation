@@ -1,0 +1,77 @@
+{
+ "id": "507282a5-320a-4910-b21d-611354988ffe",
+ "name": "EON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bfc46b7d-b0de-42e5-aaa0-eb792f034245",
+      "name": "Eon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "spice",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bfc46b7d-b0de-42e5-aaa0-eb792f034245",
+        "name": "Eon"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1592a0a6-c7aa-40d7-aa2d-2e3026bb85fa",
+        "name": "20 Fingers"
+       },
+       {
+        "key": "mbid:125ec42a-7229-4250-afc5-e057484327fe",
+        "name": "[unknown]"
+       },
+       {
+        "key": "mbid:bfc46b7d-b0de-42e5-aaa0-eb792f034245",
+        "name": "Eon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

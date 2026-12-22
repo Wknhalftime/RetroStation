@@ -1,0 +1,32 @@
+{
+ "id": "a0d278a2-5dff-4d14-abc3-d98b7d116057",
+ "name": "FIELDY'S DREAM",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fieldys",
+   "dream"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "just for now",
+    "acts": 1,
+    "holder": "mbid:d339efbb-77b9-4147-ba9e-59f2f24550b2",
+    "hits": []
+   }
+  ]
+ }
+}

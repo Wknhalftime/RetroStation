@@ -1,0 +1,131 @@
+{
+ "id": "f19ec449-0976-4693-8bf5-798c33e50e4d",
+ "name": "ODESZA",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "odesza"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2e222fce-02ae-4221-b1c6-3c3242b423b6",
+      "name": "ODESZA"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:2e222fce-02ae-4221-b1c6-3c3242b423b6",
+      "name": "ODESZA"
+     },
+     {
+      "key": "mbid:a02745f9-5685-46fc-8e49-5348ccb0a3b4",
+      "name": "Zyra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "zyra"
+     ],
+     "bystanders": [
+      "mbid:a02745f9-5685-46fc-8e49-5348ccb0a3b4"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "late night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2e222fce-02ae-4221-b1c6-3c3242b423b6",
+        "name": "ODESZA"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "its only f zyra",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2e222fce-02ae-4221-b1c6-3c3242b423b6",
+        "name": "ODESZA"
+       },
+       {
+        "key": "mbid:a02745f9-5685-46fc-8e49-5348ccb0a3b4",
+        "name": "Zyra"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2e222fce-02ae-4221-b1c6-3c3242b423b6",
+        "name": "ODESZA"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "kusanagi",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2e222fce-02ae-4221-b1c6-3c3242b423b6",
+        "name": "ODESZA"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

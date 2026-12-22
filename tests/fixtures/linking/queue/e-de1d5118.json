@@ -1,0 +1,50 @@
+{
+ "id": "de1d5118-971d-4fe4-ac4c-fd277cfd358e",
+ "name": "E",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "e"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7459c406-2de6-4746-a5a0-940c62c09ec8",
+      "name": "Everything"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hello cruel world",
+    "acts": 1,
+    "holder": "artist:e3f989d4-3d26-4c33-bfa0-ea2f378aa0a3",
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "98f2386b-551e-4d03-96fe-46147353016d",
+ "name": "CHANTERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chanters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:266daa5d-f847-48cd-925a-32740671644f",
+      "name": "The Chanters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no no no",
+    "acts": 1,
+    "holder": "mbid:7249b899-8db8-43e7-9e6e-22f1e736024e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:266daa5d-f847-48cd-925a-32740671644f",
+        "name": "The Chanters"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "c35d2cc2-2fc1-4ff3-984a-0c4510a64bf2",
+ "name": "SHERYL CROW/ERIC CLAPTON",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sheryl",
+   "crow",
+   "eric",
+   "clapton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

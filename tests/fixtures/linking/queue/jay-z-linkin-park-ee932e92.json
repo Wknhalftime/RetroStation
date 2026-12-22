@@ -1,0 +1,129 @@
+{
+ "id": "ee932e92-33ab-448e-9f29-d0d22ddec794",
+ "name": "JAY-Z & LINKIN PARK",
+ "plays": 280,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jay-z",
+   "linkin",
+   "park"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f59c5520-5f46-4d2c-b2c4-822eabf53419",
+      "name": "Linkin Park"
+     },
+     {
+      "key": "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac",
+      "name": "JAŸ-Z"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "numb encore",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f59c5520-5f46-4d2c-b2c4-822eabf53419",
+        "name": "Linkin Park"
+       },
+       {
+        "key": "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac",
+        "name": "JAŸ-Z"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5f6ab597-f57a-40da-be9e-adad48708203",
+        "name": "Dr. Dre"
+       },
+       {
+        "key": "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac",
+        "name": "JAŸ-Z"
+       },
+       {
+        "key": "mbid:b95ce3ff-3d05-4e87-9e01-c97b66af13d4",
+        "name": "Eminem"
+       },
+       {
+        "key": "mbid:8e68819d-71be-4e7d-b41d-f1df81b01d3f",
+        "name": "50 Cent"
+       },
+       {
+        "key": "mbid:f59c5520-5f46-4d2c-b2c4-822eabf53419",
+        "name": "Linkin Park"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "points of auth 99 problems o",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "dirt off your shoulder lying",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "jigga what faint",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f59c5520-5f46-4d2c-b2c4-822eabf53419",
+        "name": "Linkin Park"
+       },
+       {
+        "key": "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac",
+        "name": "JAŸ-Z"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

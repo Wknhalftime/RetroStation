@@ -1,0 +1,78 @@
+{
+ "id": "7c16d9ce-c549-49c7-a511-e9b55d8046b1",
+ "name": "Anaal Nathrakh",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "anaal",
+   "nathrakh"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9bf82496-9d7b-43ac-b3ee-076c90ada9d7",
+      "name": "Anaal Nathrakh"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "endarkenment",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9bf82496-9d7b-43ac-b3ee-076c90ada9d7",
+        "name": "Anaal Nathrakh"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "forward",
+    "acts": 1,
+    "holder": "mbid:b8ce9934-9ad5-4817-940c-44277703b0db",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9bf82496-9d7b-43ac-b3ee-076c90ada9d7",
+        "name": "Anaal Nathrakh"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

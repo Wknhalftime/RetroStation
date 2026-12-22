@@ -1,0 +1,91 @@
+{
+ "id": "2b8b837f-cb30-443c-b9cb-f01c099314dc",
+ "name": "JOHN SCOFIELD",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "scofield"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+      "name": "John Scofield"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i dont need no doctor",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+        "name": "John Scofield"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+        "name": "John Scofield"
+       },
+       {
+        "key": "mbid:8a81edd9-6f62-4ac7-afee-17dc0fec5fe7",
+        "name": "John Mayer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "night time is the right time",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+        "name": "John Scofield"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

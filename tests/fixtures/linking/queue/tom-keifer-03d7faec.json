@@ -1,0 +1,97 @@
+{
+ "id": "03d7faec-8cac-4ac5-aeff-889a8baa7550",
+ "name": "TOM KEIFER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tom",
+   "keifer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4a138e60-128c-40d8-a789-02e5b4f6ad2d",
+      "name": "Tom Keifer"
+     },
+     {
+      "key": "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd",
+      "name": "Lzzy Hale"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "lzzy",
+      "hale"
+     ],
+     "bystanders": [
+      "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nobodys fool f lzzy hale",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a138e60-128c-40d8-a789-02e5b4f6ad2d",
+        "name": "Tom Keifer"
+       },
+       {
+        "key": "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd",
+        "name": "Lzzy Hale"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4a138e60-128c-40d8-a789-02e5b4f6ad2d",
+        "name": "Tom Keifer"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fd0f52d8-b923-4394-94fe-6ebbdba283ab",
+        "name": "Alex Williams"
+       },
+       {
+        "key": "mbid:4a138e60-128c-40d8-a789-02e5b4f6ad2d",
+        "name": "Tom Keifer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

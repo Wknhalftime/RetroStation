@@ -1,0 +1,78 @@
+{
+ "id": "3ba48700-4f93-498d-b83f-fcb8cc2ccad7",
+ "name": "BURNING BRIDES",
+ "plays": 143,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "burning",
+   "brides"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2ff40dad-c709-448b-8cdc-787ef916d33e",
+      "name": "Burning Brides"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "arctic snow",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ff40dad-c709-448b-8cdc-787ef916d33e",
+        "name": "Burning Brides"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "heart full of black",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ff40dad-c709-448b-8cdc-787ef916d33e",
+        "name": "Burning Brides"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

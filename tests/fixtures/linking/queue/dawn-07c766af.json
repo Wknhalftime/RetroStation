@@ -1,0 +1,124 @@
+{
+ "id": "07c766af-e760-465e-9877-212c3b8bda6f",
+ "name": "DAWN",
+ "plays": 1398,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dawn"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:db0bffb2-d6fd-47af-8b3a-d1f1af905096",
+      "name": "Tony Orlando & Dawn"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "tony",
+      "orlando"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "knock three times",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db0bffb2-d6fd-47af-8b3a-d1f1af905096",
+        "name": "Tony Orlando & Dawn"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0530d440-b119-4b96-9892-2dade4ceea40",
+        "name": "The Dawn"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:93c66937-ac49-4068-b378-a1d2a4d093a1",
+        "name": "P.M. Dawn"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d54d92ca-bf64-4730-bc86-32624e04747d",
+        "name": "Dawn"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tie a yellow ribbon round",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db0bffb2-d6fd-47af-8b3a-d1f1af905096",
+        "name": "Tony Orlando & Dawn"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:33ea3f80-a3e3-4281-ac5d-d5e6bb238ed9",
+        "name": "Dawn"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b6849a3a-6d84-4af1-95eb-f9b64783848a",
+        "name": "Dawn"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

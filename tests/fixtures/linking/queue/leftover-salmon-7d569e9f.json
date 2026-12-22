@@ -1,0 +1,78 @@
+{
+ "id": "7d569e9f-5365-4830-89a6-420a4fa9fce4",
+ "name": "LEFTOVER SALMON",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "leftover",
+   "salmon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3020be1d-3c41-4e42-911b-ca5e96489300",
+      "name": "Leftover Salmon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "alfalfas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3020be1d-3c41-4e42-911b-ca5e96489300",
+        "name": "Leftover Salmon"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "woody guthrie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3020be1d-3c41-4e42-911b-ca5e96489300",
+        "name": "Leftover Salmon"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

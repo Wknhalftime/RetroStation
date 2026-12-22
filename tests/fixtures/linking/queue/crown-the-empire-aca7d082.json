@@ -1,0 +1,62 @@
+{
+ "id": "aca7d082-4a1b-4ecf-8109-99cac0e7c4c8",
+ "name": "CROWN THE EMPIRE",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crown",
+   "empire"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5cf3bae7-166f-44c2-b48f-63ddea9d4fb2",
+      "name": "Crown the Empire"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "20 20",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5cf3bae7-166f-44c2-b48f-63ddea9d4fb2",
+        "name": "Crown the Empire"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

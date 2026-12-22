@@ -1,0 +1,71 @@
+{
+ "id": "0db30b2d-7d99-4bd6-8960-29515ef349d9",
+ "name": "MERRILEE RUSH",
+ "plays": 608,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "merrilee",
+   "rush"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9c2dcb84-4327-4010-b1e4-cd2c5cd0f2ef",
+      "name": "Merrilee Rush"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "angel of the morning",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c2dcb84-4327-4010-b1e4-cd2c5cd0f2ef",
+        "name": "Merrilee Rush"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4b5c75da-1001-4011-bf12-defedbe562f2",
+        "name": "Merrilee Rush and the Turnabouts"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

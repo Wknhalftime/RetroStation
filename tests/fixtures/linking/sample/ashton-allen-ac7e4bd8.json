@@ -1,0 +1,80 @@
+{
+ "id": "ac7e4bd8-0d0d-419d-8055-218ae2dec64d",
+ "name": "ASHTON ALLEN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:87a7dfab-52b2-4a18-8b2d-3a022210e129": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ashton",
+   "allen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:87a7dfab-52b2-4a18-8b2d-3a022210e129",
+      "name": "Ashton Allen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "center of the universe",
+    "acts": 1,
+    "holder": "mbid:03017402-d7ba-4a4b-a794-5c3bc6e7e3b1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:87a7dfab-52b2-4a18-8b2d-3a022210e129",
+        "name": "Ashton Allen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "something to say",
+    "acts": 1,
+    "holder": "mbid:f70ee0c3-8ce0-4ca6-9208-06b60bc69e27",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:87a7dfab-52b2-4a18-8b2d-3a022210e129",
+        "name": "Ashton Allen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

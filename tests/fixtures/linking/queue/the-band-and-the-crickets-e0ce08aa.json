@@ -1,0 +1,25 @@
+{
+ "id": "e0ce08aa-8782-4248-87e6-1cc75d0740e5",
+ "name": "THE BAND AND THE CRICKETS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "band",
+   "crickets"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "987ad9cd-1d41-44bb-a138-08db50da99f2",
+ "name": "DALE & GRACE",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dale",
+   "grace"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1be3fa94-16a5-43bd-8371-3bdf042899f1",
+      "name": "Dale & Grace"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im leaving it up to you",
+    "acts": 1,
+    "holder": "mbid:1ac3366a-a0e9-4a55-8f6e-796fce32a3b2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1be3fa94-16a5-43bd-8371-3bdf042899f1",
+        "name": "Dale & Grace"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

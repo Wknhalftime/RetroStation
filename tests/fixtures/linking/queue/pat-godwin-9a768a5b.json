@@ -1,0 +1,38 @@
+{
+ "id": "9a768a5b-f126-4863-99d1-6b9c98ed1bfc",
+ "name": "PAT GODWIN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pat",
+   "godwin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "grandpa got worked over by",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "jingle bell punk",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

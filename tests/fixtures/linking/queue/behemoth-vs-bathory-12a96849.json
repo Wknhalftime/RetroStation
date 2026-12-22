@@ -1,0 +1,33 @@
+{
+ "id": "12a96849-73ac-4537-aada-354d1cff3d5d",
+ "name": "Behemoth vs Bathory",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "behemoth",
+   "vs",
+   "bathory"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the return of darkness and evil ft sakis tolis",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "f2622b73-8611-4dc3-bcbb-596c05a1ed80",
+ "name": "BILL FRISELL",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bill",
+   "frisell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a21318db-f228-4a4d-8bce-6947a62985a5",
+      "name": "Bill Frisell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "baba drame",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a21318db-f228-4a4d-8bce-6947a62985a5",
+        "name": "Bill Frisell"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:22fe7b6f-af38-458e-87bd-8971e7a2912e",
+        "name": "McCoy Tyner"
+       },
+       {
+        "key": "mbid:a21318db-f228-4a4d-8bce-6947a62985a5",
+        "name": "Bill Frisell"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a21318db-f228-4a4d-8bce-6947a62985a5",
+        "name": "Bill Frisell"
+       },
+       {
+        "key": "mbid:2f97f8ef-1bd6-439e-b725-c65081d12d86",
+        "name": "Jason Moran"
+       },
+       {
+        "key": "mbid:80341f8d-808e-4b2e-a029-661b224577dd",
+        "name": "Kenny Wollesen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

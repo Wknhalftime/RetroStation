@@ -1,0 +1,58 @@
+{
+ "id": "133c34ef-a95e-4b90-8e1f-6f0a6aeb250d",
+ "name": "GEORGE MICHAEL/ELTON JOHN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "george",
+   "michael",
+   "elton",
+   "john"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b83bc61f-8451-4a5d-8b8e-7e9ed295e822",
+      "name": "Elton John"
+     },
+     {
+      "key": "mbid:ccb8f30e-4d71-40c4-8b1d-846dafe73e2c",
+      "name": "George Michael"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "dont let the sun go down",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

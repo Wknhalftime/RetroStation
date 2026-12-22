@@ -1,0 +1,76 @@
+{
+ "id": "1ac23862-667b-4511-8826-c413889adafe",
+ "name": "STEREOLAB",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stereolab"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f1df0431-9250-4ec8-95d8-f19ce7cf7fb6",
+      "name": "Stereolab"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "interlock",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f1df0431-9250-4ec8-95d8-f19ce7cf7fb6",
+        "name": "Stereolab"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "excursions into oh a oh",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f1df0431-9250-4ec8-95d8-f19ce7cf7fb6",
+        "name": "Stereolab"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "8bd888f8-39f2-4690-88fb-ab200864b71b",
+ "name": "WALKER BROTHERS",
+ "plays": 38,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "walker",
+   "brothers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:45433c63-c874-47e9-a761-c20963d47fa7",
+      "name": "The Walker Brothers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the sun aint gonna shine",
+    "acts": 1,
+    "holder": "mbid:bfcc6d75-a6a5-4bc6-8282-47aec8531818",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:45433c63-c874-47e9-a761-c20963d47fa7",
+        "name": "The Walker Brothers"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:720df570-c435-4be5-a755-357d9fd98bc8",
+        "name": "The Walker Brothers"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f0bf5bf4-ed12-430e-8339-5e5e39dd4482",
+        "name": "Walker Brothers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "make it easy on yourself",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:45433c63-c874-47e9-a761-c20963d47fa7",
+        "name": "The Walker Brothers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

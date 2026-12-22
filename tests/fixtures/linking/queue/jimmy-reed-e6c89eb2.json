@@ -1,0 +1,78 @@
+{
+ "id": "e6c89eb2-3745-4b01-8641-64101a004605",
+ "name": "JIMMY REED",
+ "plays": 21,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmy",
+   "reed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:018d8a5e-76c7-450d-a0a1-a97f8c26466f",
+      "name": "Jimmy Reed"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bright lights big city",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:018d8a5e-76c7-450d-a0a1-a97f8c26466f",
+        "name": "Jimmy Reed"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "take out some insurance",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:018d8a5e-76c7-450d-a0a1-a97f8c26466f",
+        "name": "Jimmy Reed"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

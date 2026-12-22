@@ -1,0 +1,80 @@
+{
+ "id": "a6ed195a-3367-43df-ae52-b9b3bfece4e5",
+ "name": "GIRLS IN HAWAII",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "girls",
+   "in",
+   "hawaii"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ca470d02-5eba-4050-a7f7-f3ab3474656c",
+      "name": "Girls in Hawaii"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "time to forgive the winter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca470d02-5eba-4050-a7f7-f3ab3474656c",
+        "name": "Girls in Hawaii"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "flavor",
+    "acts": 1,
+    "holder": "mbid:c0b2500e-0cef-4130-869d-732b23ed9df5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ca470d02-5eba-4050-a7f7-f3ab3474656c",
+        "name": "Girls in Hawaii"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

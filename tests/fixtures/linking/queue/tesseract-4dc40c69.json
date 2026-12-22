@@ -1,0 +1,60 @@
+{
+ "id": "4dc40c69-cd5f-43a7-9c34-07cd449f2060",
+ "name": "TesseracT",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tesseract"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f1ec4765-e5da-4591-8b50-a8ff9627dda8",
+      "name": "TesseracT"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "messenger",
+    "acts": 1,
+    "holder": "mbid:52b9e109-44a0-45eb-a197-226c4abab232",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f1ec4765-e5da-4591-8b50-a8ff9627dda8",
+        "name": "TesseracT"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

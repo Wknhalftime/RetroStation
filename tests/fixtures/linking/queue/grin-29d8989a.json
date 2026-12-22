@@ -1,0 +1,67 @@
+{
+ "id": "29d8989a-7f25-422a-85b0-6e675173f1e6",
+ "name": "GRIN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "grin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "white lies",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1ef6bc8-2644-4b6d-aa21-27b630acf751",
+        "name": "Nils Lofgren"
+       },
+       {
+        "key": "mbid:f4098b44-63f8-40fd-aed4-b2c8ea935641",
+        "name": "Grin"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f4098b44-63f8-40fd-aed4-b2c8ea935641",
+        "name": "Grin"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bafb6947-0109-4a81-8eec-384748712bc6",
+        "name": "Grin"
+       },
+       {
+        "key": "mbid:a1ef6bc8-2644-4b6d-aa21-27b630acf751",
+        "name": "Nils Lofgren"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

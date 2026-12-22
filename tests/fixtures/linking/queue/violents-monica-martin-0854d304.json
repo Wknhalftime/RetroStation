@@ -1,0 +1,56 @@
+{
+ "id": "0854d304-cf65-4f90-a2da-359a83e14fc1",
+ "name": "VIOLENTS & MONICA MARTIN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "violents",
+   "monica",
+   "martin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "how it left",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1710349f-6ae4-494a-ae0f-f6acebe82624",
+        "name": "Violents"
+       },
+       {
+        "key": "mbid:bb1d641d-a76e-4c8e-907e-e9de012fe435",
+        "name": "Monica Martin"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:43a7b104-4cde-441e-817a-b5bf7a54cf8c",
+        "name": "Violents & Monica Martin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

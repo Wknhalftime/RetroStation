@@ -1,0 +1,37 @@
+{
+ "id": "a06737ea-b1c3-4065-835e-af603dd2b14b",
+ "name": "EDISUN",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "edisun"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "wide awake riot in this town",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "to die for show me what",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

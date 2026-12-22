@@ -1,0 +1,73 @@
+{
+ "id": "45ac2d4b-ff35-496d-ad64-99d304cc2f2a",
+ "name": "IGLESIAS/ROSS",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "iglesias",
+   "ross"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3be4099e-f180-4038-af84-ae18a09eab02",
+      "name": "Julio Iglesias"
+     },
+     {
+      "key": "mbid:60d41417-feda-4734-bbbf-7dcc30e08a83",
+      "name": "Diana Ross"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "julio",
+      "diana"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all of you",
+    "acts": 1,
+    "holder": "mbid:e25216bf-b0ac-4bd3-bc5a-1f82a7d0274f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3be4099e-f180-4038-af84-ae18a09eab02",
+        "name": "Julio Iglesias"
+       },
+       {
+        "key": "mbid:60d41417-feda-4734-bbbf-7dcc30e08a83",
+        "name": "Diana Ross"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "4ed91df8-9f00-4f57-858b-3aee6974e385",
+ "name": "PATRICIA BARBER",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "patricia",
+   "barber"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3e078819-a36c-4e5c-93e1-9b21eb17796d",
+      "name": "Patricia Barber"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the beat goes on",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3e078819-a36c-4e5c-93e1-9b21eb17796d",
+        "name": "Patricia Barber"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "shes a lady",
+    "acts": 1,
+    "holder": "mbid:57c6f649-6cde-48a7-8114-2a200247601a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3e078819-a36c-4e5c-93e1-9b21eb17796d",
+        "name": "Patricia Barber"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

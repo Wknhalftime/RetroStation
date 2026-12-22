@@ -1,0 +1,76 @@
+{
+ "id": "1af10915-bcf8-495a-8452-309d950e2c85",
+ "name": "VANDALS",
+ "plays": 75,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vandals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f54fc7c3-3a40-4f26-83cf-328d9b097e93",
+      "name": "The Vandals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my first christmas as a woman",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f54fc7c3-3a40-4f26-83cf-328d9b097e93",
+        "name": "The Vandals"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "jackass",
+    "acts": 1,
+    "holder": "mbid:084308bd-1654-436f-ba03-df6697104e19",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f54fc7c3-3a40-4f26-83cf-328d9b097e93",
+        "name": "The Vandals"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

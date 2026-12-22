@@ -1,0 +1,87 @@
+{
+ "id": "ae947967-a32a-412f-aa64-beacfa7ab964",
+ "name": "JULIET",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "juliet"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5c8e059d-c861-4990-bab2-114567479d81",
+      "name": "Juliet"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "avalon",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c8e059d-c861-4990-bab2-114567479d81",
+        "name": "Juliet"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:60269825-8146-4ade-b88b-ec897ba21cee",
+        "name": "Juliet"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6377782b-35cd-4d25-bb20-553d9ae47346",
+        "name": "Juliet"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:740704b4-027f-4cdc-a426-7834fc853ece",
+        "name": "Juliet"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "08bd452f-7d0c-4dbf-b53e-708a674c6da5",
+ "name": "STAPLE SINGERS/MARTY STUART",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "staple",
+   "singers",
+   "marty",
+   "stuart"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

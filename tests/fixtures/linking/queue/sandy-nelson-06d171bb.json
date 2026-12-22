@@ -1,0 +1,78 @@
+{
+ "id": "06d171bb-7640-4f70-9012-33c3a2af8c0d",
+ "name": "SANDY NELSON",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sandy",
+   "nelson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4c7cea51-862b-433a-82d8-7361ed266d9e",
+      "name": "Sandy Nelson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "teen beat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c7cea51-862b-433a-82d8-7361ed266d9e",
+        "name": "Sandy Nelson"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "let there be drums",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c7cea51-862b-433a-82d8-7361ed266d9e",
+        "name": "Sandy Nelson"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

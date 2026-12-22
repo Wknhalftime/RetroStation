@@ -1,0 +1,35 @@
+{
+ "id": "850b0359-c5a0-463e-9d57-c06d6c7f200e",
+ "name": "Full Metal Orchestra vs Slayer",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "full",
+   "metal",
+   "orchestra",
+   "vs",
+   "slayer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "raining blood live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "4112ee1b-872a-41a6-ad39-421964deb23c",
+ "name": "JULIETA VENEGAS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "julieta",
+   "venegas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:601f8530-9009-4f73-94fb-a355b4497b70",
+      "name": "Julieta Venegas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "me voy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:601f8530-9009-4f73-94fb-a355b4497b70",
+        "name": "Julieta Venegas"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:601f8530-9009-4f73-94fb-a355b4497b70",
+        "name": "Julieta Venegas"
+       },
+       {
+        "key": "mbid:3dfc43f4-3778-410c-823a-f223224d71b9",
+        "name": "Orquesta de Baja California"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

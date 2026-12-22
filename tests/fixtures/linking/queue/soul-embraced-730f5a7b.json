@@ -1,0 +1,62 @@
+{
+ "id": "730f5a7b-695f-42f9-ab98-12cb65caa818",
+ "name": "Soul Embraced",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "soul",
+   "embraced"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9575ca2e-5131-4651-a833-b9a0a12bf745",
+      "name": "Soul Embraced"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the hero",
+    "acts": 1,
+    "holder": "mbid:5b687684-ad34-4a9f-b425-0e7aa81fbd38",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9575ca2e-5131-4651-a833-b9a0a12bf745",
+        "name": "Soul Embraced"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

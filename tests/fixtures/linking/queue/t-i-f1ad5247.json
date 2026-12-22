@@ -1,0 +1,62 @@
+{
+ "id": "f1ad5247-b4a4-46ee-a4dd-753743eb4c10",
+ "name": "T.I.",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ti"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f7ba7fbe-c6bd-4ac0-bee9-c25c558d7d62",
+      "name": "T.I."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "24s",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "bring em out",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "lets get away",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

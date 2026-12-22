@@ -1,0 +1,64 @@
+{
+ "id": "348c7867-906d-4622-8ede-c0f14f733fd2",
+ "name": "BRIGHTBLACK MORNING LIGHT",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brightblack",
+   "morning",
+   "light"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7d5ab287-fa89-4ff7-894a-5e4afb1b1c9f",
+      "name": "Brightblack Morning Light"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "friend of time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7d5ab287-fa89-4ff7-894a-5e4afb1b1c9f",
+        "name": "Brightblack Morning Light"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "id": "4ec95ada-45d1-4c2b-9264-9cdd8db6a2ac",
+ "name": "EDDIE KENDRICKS",
+ "plays": 513,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:cf3ea6e9-c856-4737-a988-6b64cc9f2bf2": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eddie",
+   "kendricks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cf3ea6e9-c856-4737-a988-6b64cc9f2bf2",
+      "name": "Eddie Kendricks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "keep on truckin",
+    "acts": 1,
+    "holder": "artist:fd679387-8898-434b-bb35-d975c135d26d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf3ea6e9-c856-4737-a988-6b64cc9f2bf2",
+        "name": "Eddie Kendricks"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "boogie down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf3ea6e9-c856-4737-a988-6b64cc9f2bf2",
+        "name": "Eddie Kendricks"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1c4ac6de-3520-4651-ae5b-e06896a11abd",
+        "name": "Dennis Edwards"
+       },
+       {
+        "key": "mbid:cf3ea6e9-c856-4737-a988-6b64cc9f2bf2",
+        "name": "Eddie Kendricks"
+       },
+       {
+        "key": "mbid:3d2ac089-fdc8-4381-a4b5-fcdc7fc36590",
+        "name": "David Ruffin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

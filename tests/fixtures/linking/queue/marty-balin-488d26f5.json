@@ -1,0 +1,78 @@
+{
+ "id": "488d26f5-cb2b-4423-bb27-85e951188aa9",
+ "name": "MARTY BALIN",
+ "plays": 76,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marty",
+   "balin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dd0fffb5-de0e-4a4a-a279-e4c52a76f516",
+      "name": "Marty Balin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hearts",
+    "acts": 1,
+    "holder": "mbid:c1d4f2ba-cf39-460c-9528-6b827d3417a1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dd0fffb5-de0e-4a4a-a279-e4c52a76f516",
+        "name": "Marty Balin"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "atlanta lady",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dd0fffb5-de0e-4a4a-a279-e4c52a76f516",
+        "name": "Marty Balin"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

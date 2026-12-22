@@ -1,0 +1,76 @@
+{
+ "id": "87bc6412-dc30-49bd-8497-b35b62cbd3b6",
+ "name": "CRESTS",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crests"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:64d6ed01-67bc-492c-89e2-b29f0d2fcb1c",
+      "name": "The Crests"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "16 candles",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:64d6ed01-67bc-492c-89e2-b29f0d2fcb1c",
+        "name": "The Crests"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "the angels listened in",
+    "acts": 1,
+    "holder": "mbid:1ac3366a-a0e9-4a55-8f6e-796fce32a3b2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:64d6ed01-67bc-492c-89e2-b29f0d2fcb1c",
+        "name": "The Crests"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

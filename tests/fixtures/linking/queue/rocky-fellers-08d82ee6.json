@@ -1,0 +1,62 @@
+{
+ "id": "08d82ee6-07da-45cb-bf8e-7bbe7b3adef7",
+ "name": "ROCKY FELLERS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rocky",
+   "fellers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aaeaeb4c-2794-4450-9abb-10511770fe0f",
+      "name": "The Rocky Fellers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "killer joe",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aaeaeb4c-2794-4450-9abb-10511770fe0f",
+        "name": "The Rocky Fellers"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

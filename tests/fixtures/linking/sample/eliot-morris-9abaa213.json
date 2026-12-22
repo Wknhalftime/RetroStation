@@ -1,0 +1,80 @@
+{
+ "id": "9abaa213-0629-4eb3-b49c-149c6e7e51a4",
+ "name": "ELIOT MORRIS",
+ "plays": 14,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:cb9dff08-5d97-4a3a-ba92-c8bfc49b158a": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eliot",
+   "morris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cb9dff08-5d97-4a3a-ba92-c8bfc49b158a",
+      "name": "Eliot Morris"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "balancing the world",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cb9dff08-5d97-4a3a-ba92-c8bfc49b158a",
+        "name": "Eliot Morris"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the infancy of us",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cb9dff08-5d97-4a3a-ba92-c8bfc49b158a",
+        "name": "Eliot Morris"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

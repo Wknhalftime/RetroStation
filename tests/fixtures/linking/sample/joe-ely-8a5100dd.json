@@ -1,0 +1,123 @@
+{
+ "id": "8a5100dd-d0ae-439f-a313-1ff1e99ee871",
+ "name": "JOE ELY",
+ "plays": 12,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:4682ba8c-e15d-4543-9747-c72860392c76": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "ely"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4682ba8c-e15d-4543-9747-c72860392c76",
+      "name": "Joe Ely"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the road goes on forever",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4682ba8c-e15d-4543-9747-c72860392c76",
+        "name": "Joe Ely"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c81d48a8-5c86-4160-b3d4-1275e7ba3212",
+        "name": "Robert Earl Keen"
+       },
+       {
+        "key": "mbid:4682ba8c-e15d-4543-9747-c72860392c76",
+        "name": "Joe Ely"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "all just to get to you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4682ba8c-e15d-4543-9747-c72860392c76",
+        "name": "Joe Ely"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:70248960-cb53-4ea4-943a-edb18f7d336f",
+        "name": "Bruce Springsteen"
+       },
+       {
+        "key": "mbid:4682ba8c-e15d-4543-9747-c72860392c76",
+        "name": "Joe Ely"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:70248960-cb53-4ea4-943a-edb18f7d336f",
+        "name": "Bruce Springsteen"
+       },
+       {
+        "key": "mbid:d6652e7b-33fe-49ef-8336-4c863b4f996f",
+        "name": "The E Street Band"
+       },
+       {
+        "key": "mbid:4682ba8c-e15d-4543-9747-c72860392c76",
+        "name": "Joe Ely"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

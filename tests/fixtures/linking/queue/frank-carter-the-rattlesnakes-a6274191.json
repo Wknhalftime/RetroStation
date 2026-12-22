@@ -1,0 +1,64 @@
+{
+ "id": "a6274191-4758-4d2d-a50c-658ffe1ffbfa",
+ "name": "FRANK CARTER/THE RATTLESNAKES",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frank",
+   "carter",
+   "rattlesnakes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2808f2b4-65f3-4f26-b937-a6fbb41825c2",
+      "name": "Frank Carter & the Rattlesnakes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "american spirit",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2808f2b4-65f3-4f26-b937-a6fbb41825c2",
+        "name": "Frank Carter & the Rattlesnakes"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

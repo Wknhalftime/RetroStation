@@ -1,0 +1,85 @@
+{
+ "id": "353150ea-7c7f-4eab-bba8-d0daa843110b",
+ "name": "RAPTURE",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rapture"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3697647f-1839-479e-98a1-9ad39004d923",
+      "name": "The Rapture"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "house of jealous lovers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3697647f-1839-479e-98a1-9ad39004d923",
+        "name": "The Rapture"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:99073816-3b97-40ef-81f7-04aa52e53a69",
+        "name": "Rapture"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "sister savior",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3697647f-1839-479e-98a1-9ad39004d923",
+        "name": "The Rapture"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

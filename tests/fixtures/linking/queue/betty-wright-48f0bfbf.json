@@ -1,0 +1,62 @@
+{
+ "id": "48f0bfbf-0931-4647-adb7-0d44109e8889",
+ "name": "BETTY WRIGHT",
+ "plays": 35,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "betty",
+   "wright"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eed5f159-4858-4464-93c3-fc2da3796446",
+      "name": "Betty Wright"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "clean up woman",
+    "acts": 1,
+    "holder": "mbid:e9c832b0-384b-4ee6-aec0-111372784aac",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eed5f159-4858-4464-93c3-fc2da3796446",
+        "name": "Betty Wright"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

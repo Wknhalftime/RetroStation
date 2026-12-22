@@ -1,0 +1,62 @@
+{
+ "id": "08064f39-b935-4ee8-aca5-7477d2a18ba8",
+ "name": "SEVENTH VOID",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "seventh",
+   "void"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7692f019-0b1a-4b6c-a9e3-d7ed6ac853fb",
+      "name": "Seventh Void"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "heaven is gone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7692f019-0b1a-4b6c-a9e3-d7ed6ac853fb",
+        "name": "Seventh Void"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

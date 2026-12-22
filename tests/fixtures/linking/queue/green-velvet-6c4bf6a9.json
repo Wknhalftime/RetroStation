@@ -1,0 +1,62 @@
+{
+ "id": "6c4bf6a9-114e-4ed2-9fd3-a2348dacd189",
+ "name": "GREEN VELVET",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "green",
+   "velvet"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e425b041-c28a-4ae8-9d5c-997890433cd4",
+      "name": "Green Velvet"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "la la land",
+    "acts": 1,
+    "holder": "mbid:eec163e4-a013-4af0-9641-c5b2df41fff7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e425b041-c28a-4ae8-9d5c-997890433cd4",
+        "name": "Green Velvet"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

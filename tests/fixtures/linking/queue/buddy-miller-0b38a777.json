@@ -1,0 +1,87 @@
+{
+ "id": "0b38a777-6efd-438b-b524-c405e6b55680",
+ "name": "BUDDY MILLER",
+ "plays": 39,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "buddy",
+   "miller"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ae9156f5-1ed4-4c42-828b-fe1f7b1876a7",
+      "name": "Buddy Miller"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "worry too much",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ae9156f5-1ed4-4c42-828b-fe1f7b1876a7",
+        "name": "Buddy Miller"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "when it comes to you",
+    "acts": 1,
+    "holder": "mbid:614e3804-7d34-41ba-857f-811bad7c2b7a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ae9156f5-1ed4-4c42-828b-fe1f7b1876a7",
+        "name": "Buddy Miller"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:445fcaaa-1bc8-45a3-80f2-626c99f85690",
+        "name": "Buddy & Julie Miller"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

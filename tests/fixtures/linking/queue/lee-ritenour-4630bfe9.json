@@ -1,0 +1,75 @@
+{
+ "id": "4630bfe9-d4fc-44a5-97be-ee3e8aa429e9",
+ "name": "LEE RITENOUR",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lee",
+   "ritenour"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0c361ea5-98c6-4947-900b-201833f2dd84",
+      "name": "Lee Ritenour"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "is it you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0c361ea5-98c6-4947-900b-201833f2dd84",
+        "name": "Lee Ritenour"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0c361ea5-98c6-4947-900b-201833f2dd84",
+        "name": "Lee Ritenour"
+       },
+       {
+        "key": "mbid:04456b86-d064-4643-a57f-df9ef42a46d9",
+        "name": "David Walter Foster"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

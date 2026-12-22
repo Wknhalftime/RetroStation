@@ -1,0 +1,89 @@
+{
+ "id": "426ed6c0-6bf8-4bbd-abdb-852fba947130",
+ "name": "PRESETS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "presets"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f5b8ea5f-c269-45dd-9936-1fedf3c56851",
+      "name": "The Presets"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "this boys in love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5b8ea5f-c269-45dd-9936-1fedf3c56851",
+        "name": "The Presets"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f5b8ea5f-c269-45dd-9936-1fedf3c56851",
+        "name": "The Presets"
+       },
+       {
+        "key": "mbid:58efbf65-b06f-44bf-9ea4-a815421e3a68",
+        "name": "Meg Washington"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "if i know you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5b8ea5f-c269-45dd-9936-1fedf3c56851",
+        "name": "The Presets"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

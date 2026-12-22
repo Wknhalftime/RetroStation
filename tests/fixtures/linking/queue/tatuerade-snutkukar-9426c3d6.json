@@ -1,0 +1,62 @@
+{
+ "id": "9426c3d6-b366-4763-87d0-554e2dd4d96f",
+ "name": "Tatuerade Snutkukar",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tatuerade",
+   "snutkukar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fa33eca6-a639-4cb8-be8a-bcdeb5268dda",
+      "name": "Tatuerade Snutkukar"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "raggarnisse",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fa33eca6-a639-4cb8-be8a-bcdeb5268dda",
+        "name": "Tatuerade Snutkukar"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

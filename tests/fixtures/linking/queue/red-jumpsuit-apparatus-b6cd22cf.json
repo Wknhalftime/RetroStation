@@ -1,0 +1,80 @@
+{
+ "id": "b6cd22cf-1187-4882-91d7-9b883b231550",
+ "name": "RED JUMPSUIT APPARATUS",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "red",
+   "jumpsuit",
+   "apparatus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f0e820ab-f31a-400d-9c5e-8be1c8c38726",
+      "name": "The Red Jumpsuit Apparatus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you better pray",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f0e820ab-f31a-400d-9c5e-8be1c8c38726",
+        "name": "The Red Jumpsuit Apparatus"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "reap",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f0e820ab-f31a-400d-9c5e-8be1c8c38726",
+        "name": "The Red Jumpsuit Apparatus"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

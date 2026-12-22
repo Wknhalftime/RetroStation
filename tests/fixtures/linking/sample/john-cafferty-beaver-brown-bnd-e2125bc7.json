@@ -1,0 +1,91 @@
+{
+ "id": "e2125bc7-d773-4aea-a9b0-442540824afd",
+ "name": "JOHN CAFFERTY/BEAVER BROWN BND",
+ "plays": 1074,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:3f0b02ae-bc83-4417-ab1d-055b23d829fe": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "cafferty",
+   "beaver",
+   "brown",
+   "bnd"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3f0b02ae-bc83-4417-ab1d-055b23d829fe",
+      "name": "John Cafferty & the Beaver Brown Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": false,
+     "fuzzy": true,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "on the dark side",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "on the dark side",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3f0b02ae-bc83-4417-ab1d-055b23d829fe",
+        "name": "John Cafferty & the Beaver Brown Band"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "c i t y",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3f0b02ae-bc83-4417-ab1d-055b23d829fe",
+        "name": "John Cafferty & the Beaver Brown Band"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

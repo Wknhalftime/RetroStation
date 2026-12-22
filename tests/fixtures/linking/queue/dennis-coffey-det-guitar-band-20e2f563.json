@@ -1,0 +1,35 @@
+{
+ "id": "20e2f563-b88e-40c6-9f0f-f81696143c73",
+ "name": "DENNIS COFFEY/DET. GUITAR BAND",
+ "plays": 167,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dennis",
+   "coffey",
+   "det",
+   "guitar",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "scorpio",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

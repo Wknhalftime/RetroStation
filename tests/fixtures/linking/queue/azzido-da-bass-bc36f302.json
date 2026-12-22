@@ -1,0 +1,64 @@
+{
+ "id": "bc36f302-f8aa-4336-961a-83e84b8a76da",
+ "name": "AZZIDO DA BASS",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "azzido",
+   "da",
+   "bass"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bd4acb17-b9df-4f42-87cf-39d08af79a8d",
+      "name": "Azzido da Bass"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dooms night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bd4acb17-b9df-4f42-87cf-39d08af79a8d",
+        "name": "Azzido da Bass"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

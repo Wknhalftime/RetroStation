@@ -1,0 +1,26 @@
+{
+ "id": "98d67292-ae92-4e82-8c3a-64a2954831dc",
+ "name": "Attila/Will Ramos",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "attila",
+   "will",
+   "ramos"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

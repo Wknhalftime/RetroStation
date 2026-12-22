@@ -1,0 +1,84 @@
+{
+ "id": "443492cd-b8bd-4112-935c-43a1a8ccfea4",
+ "name": "COZY COLE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cozy",
+   "cole"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7fc949db-cc94-4196-ac79-245471930008",
+      "name": "Cozy Cole"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "topsy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7fc949db-cc94-4196-ac79-245471930008",
+        "name": "Cozy Cole"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3b869a6e-0b0d-478a-a1f7-fe572e0f9de7",
+        "name": "Cozy Cole and His Orchestra"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7fc949db-cc94-4196-ac79-245471930008",
+        "name": "Cozy Cole"
+       },
+       {
+        "key": "mbid:e28c0b26-3bdb-45dc-b4f5-f309c7c35ec4",
+        "name": "Ben Webster"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

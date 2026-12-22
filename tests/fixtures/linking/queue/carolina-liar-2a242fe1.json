@@ -1,0 +1,62 @@
+{
+ "id": "2a242fe1-6075-4c1f-844d-12ae21c9ed60",
+ "name": "CAROLINA LIAR",
+ "plays": 40,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "carolina",
+   "liar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8a4bd6ab-acd4-4f1b-b1c6-bee1cee43fff",
+      "name": "Carolina Liar"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im not over",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a4bd6ab-acd4-4f1b-b1c6-bee1cee43fff",
+        "name": "Carolina Liar"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

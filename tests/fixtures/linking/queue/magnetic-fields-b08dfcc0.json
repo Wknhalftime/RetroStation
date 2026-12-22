@@ -1,0 +1,62 @@
+{
+ "id": "b08dfcc0-5bed-4795-871f-68b8ffc64ac3",
+ "name": "MAGNETIC FIELDS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "magnetic",
+   "fields"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3ff72a59-f39d-411d-9f93-2d4a86413013",
+      "name": "The Magnetic Fields"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i dont believe you",
+    "acts": 1,
+    "holder": "mbid:72c536dc-7137-4477-a521-567eeb840fa8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3ff72a59-f39d-411d-9f93-2d4a86413013",
+        "name": "The Magnetic Fields"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

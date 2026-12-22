@@ -1,0 +1,62 @@
+{
+ "id": "801369aa-264f-4b99-b025-96a850744894",
+ "name": "MONGO SANTAMARIA",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mongo",
+   "santamaria"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:915f84de-eac2-4e78-99ad-9ab6e2c50af6",
+      "name": "Mongo Santamaría"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "watermelon man",
+    "acts": 1,
+    "holder": "mbid:27613b78-1b9d-4ec3-9db5-fa0743465fdd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:915f84de-eac2-4e78-99ad-9ab6e2c50af6",
+        "name": "Mongo Santamaría"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

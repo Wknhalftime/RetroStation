@@ -1,0 +1,78 @@
+{
+ "id": "414f6f3e-4219-40f6-b55c-405b882622b8",
+ "name": "KAISER CHIEFS",
+ "plays": 171,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kaiser",
+   "chiefs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:90218af4-4d58-4821-8d41-2ee295ebbe21",
+      "name": "Kaiser Chiefs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i predict a riot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:90218af4-4d58-4821-8d41-2ee295ebbe21",
+        "name": "Kaiser Chiefs"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "ruby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:90218af4-4d58-4821-8d41-2ee295ebbe21",
+        "name": "Kaiser Chiefs"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

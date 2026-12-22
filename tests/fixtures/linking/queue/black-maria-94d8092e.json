@@ -1,0 +1,87 @@
+{
+ "id": "94d8092e-1561-4bc7-9933-f19fe672ede0",
+ "name": "BLACK MARIA",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "maria"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d383559c-4014-4cbf-9897-e526dd93a13a",
+      "name": "The Black Maria"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "waking up with wolves",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d383559c-4014-4cbf-9897-e526dd93a13a",
+        "name": "The Black Maria"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "betrayal",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d383559c-4014-4cbf-9897-e526dd93a13a",
+        "name": "The Black Maria"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6bdc68c4-739a-4236-8c73-6a3ed68c2167",
+        "name": "Black Maria"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

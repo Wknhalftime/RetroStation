@@ -1,0 +1,64 @@
+{
+ "id": "e1aa714f-1d1a-4be1-805d-a8a9e5780f2a",
+ "name": "DOGS OF NEPTUNE",
+ "plays": 40,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dogs",
+   "of",
+   "neptune"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cf3b0a5e-8896-4d97-8ea9-6764aa1f3992",
+      "name": "Dogs of Neptune"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "extinction of hope",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf3b0a5e-8896-4d97-8ea9-6764aa1f3992",
+        "name": "Dogs of Neptune"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

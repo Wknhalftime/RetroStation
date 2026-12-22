@@ -1,0 +1,78 @@
+{
+ "id": "d4c7e80a-86b7-46f2-9bbe-2b5e0b1b0cd9",
+ "name": "LIGHT THE TORCH",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "light",
+   "torch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e35d3678-25e6-48e3-a40d-3059b9831bf3",
+      "name": "Light the Torch"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wilting in the light",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e35d3678-25e6-48e3-a40d-3059b9831bf3",
+        "name": "Light the Torch"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the safety of disbelief",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e35d3678-25e6-48e3-a40d-3059b9831bf3",
+        "name": "Light the Torch"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

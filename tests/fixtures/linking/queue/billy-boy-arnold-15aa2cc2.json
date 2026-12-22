@@ -1,0 +1,77 @@
+{
+ "id": "15aa2cc2-328a-44ad-854a-708656622dd5",
+ "name": "BILLY BOY ARNOLD",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billy",
+   "boy",
+   "arnold"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c67fa84e-f846-4f49-b0b2-3c2d2ceeb773",
+      "name": "Billy Boy Arnold"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i aint got you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c67fa84e-f846-4f49-b0b2-3c2d2ceeb773",
+        "name": "Billy Boy Arnold"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ce0a5b20-7485-4074-85c8-bdb6a3668d12",
+        "name": "The Blasters"
+       },
+       {
+        "key": "mbid:c67fa84e-f846-4f49-b0b2-3c2d2ceeb773",
+        "name": "Billy Boy Arnold"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

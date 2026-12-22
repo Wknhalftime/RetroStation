@@ -1,0 +1,55 @@
+{
+ "id": "9656d5b7-7e33-421c-9e3e-13042e83a594",
+ "name": "SERGIO MENDES",
+ "plays": 71,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:491d8124-42e9-43f0-a828-e4a40c59e5ba": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sergio",
+   "mendes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:491d8124-42e9-43f0-a828-e4a40c59e5ba",
+      "name": "Sérgio Mendes & Brasil ’66"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "brasil",
+      "66"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "mas que nada",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

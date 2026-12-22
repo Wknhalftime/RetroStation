@@ -1,0 +1,143 @@
+{
+ "id": "e423d7c4-9ba2-4496-bc40-11412c7d1b64",
+ "name": "JADAKISS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jadakiss"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:83735edd-f2a3-41d0-a31d-652bc3cadb3e",
+      "name": "Jadakiss"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:83735edd-f2a3-41d0-a31d-652bc3cadb3e",
+      "name": "Jadakiss"
+     },
+     {
+      "key": "mbid:af7f5e8e-ac05-4d55-b860-a4dc72c78e66",
+      "name": "Anthony Hamilton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "anthony",
+      "hamilton"
+     ],
+     "bystanders": [
+      "mbid:af7f5e8e-ac05-4d55-b860-a4dc72c78e66"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "why f anthony hamilton",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83735edd-f2a3-41d0-a31d-652bc3cadb3e",
+        "name": "Jadakiss"
+       },
+       {
+        "key": "mbid:af7f5e8e-ac05-4d55-b860-a4dc72c78e66",
+        "name": "Anthony Hamilton"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:83735edd-f2a3-41d0-a31d-652bc3cadb3e",
+        "name": "Jadakiss"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:83735edd-f2a3-41d0-a31d-652bc3cadb3e",
+        "name": "Jadakiss"
+       },
+       {
+        "key": "mbid:2e0d05e0-d147-46e6-be51-8ffed2a9e0da",
+        "name": "Kool Savas"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:83735edd-f2a3-41d0-a31d-652bc3cadb3e",
+        "name": "Jadakiss"
+       },
+       {
+        "key": "mbid:382f1005-e9ab-4684-afd4-0bdae4ee37f2",
+        "name": "2Pac"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c0a1179b-b14a-4d68-a3c1-1fdab16ed602",
+        "name": "Common"
+       },
+       {
+        "key": "mbid:83735edd-f2a3-41d0-a31d-652bc3cadb3e",
+        "name": "Jadakiss"
+       },
+       {
+        "key": "mbid:cfbc0924-0035-4d6c-8197-f024653af823",
+        "name": "Nas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

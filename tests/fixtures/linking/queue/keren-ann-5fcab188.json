@@ -1,0 +1,78 @@
+{
+ "id": "5fcab188-1645-4247-b6b0-1c3a6ca76f1e",
+ "name": "KEREN ANN",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "keren",
+   "ann"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8bb436cd-8fbf-48c6-9fc8-a172c27e24ba",
+      "name": "Keren Ann"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "greatest you can find",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8bb436cd-8fbf-48c6-9fc8-a172c27e24ba",
+        "name": "Keren Ann"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "for you and i",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8bb436cd-8fbf-48c6-9fc8-a172c27e24ba",
+        "name": "Keren Ann"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

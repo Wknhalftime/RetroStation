@@ -1,0 +1,78 @@
+{
+ "id": "f681b047-e9b6-4a68-a879-b6a483ee11a3",
+ "name": "GREG LASWELL",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "greg",
+   "laswell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:999fa2c4-d978-4c7d-8201-c746cbd5b23b",
+      "name": "Greg Laswell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sing theresa says",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:999fa2c4-d978-4c7d-8201-c746cbd5b23b",
+        "name": "Greg Laswell"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "worthwhile",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:999fa2c4-d978-4c7d-8201-c746cbd5b23b",
+        "name": "Greg Laswell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

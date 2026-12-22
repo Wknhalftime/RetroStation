@@ -1,0 +1,76 @@
+{
+ "id": "6e2ecc48-9082-4913-9d53-3e58242c778b",
+ "name": "HORRORPOPS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "horrorpops"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e000d76b-afff-4286-a5fd-7ea6405cb80f",
+      "name": "HorrorPops"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "julia",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e000d76b-afff-4286-a5fd-7ea6405cb80f",
+        "name": "HorrorPops"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "where they wander",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e000d76b-afff-4286-a5fd-7ea6405cb80f",
+        "name": "HorrorPops"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

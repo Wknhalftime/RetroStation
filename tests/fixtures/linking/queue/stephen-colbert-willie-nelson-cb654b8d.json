@@ -1,0 +1,74 @@
+{
+ "id": "cb654b8d-3699-47f4-937e-3f4b02b219e3",
+ "name": "STEPHEN COLBERT/WILLIE NELSON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stephen",
+   "colbert",
+   "willie",
+   "nelson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5b7c47b7-fcad-450f-bf63-48e2c43fc4e2",
+      "name": "Stephen Colbert"
+     },
+     {
+      "key": "mbid:668fd73c-bf54-4310-a139-305517f05311",
+      "name": "Willie Nelson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little dealer boy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5b7c47b7-fcad-450f-bf63-48e2c43fc4e2",
+        "name": "Stephen Colbert"
+       },
+       {
+        "key": "mbid:668fd73c-bf54-4310-a139-305517f05311",
+        "name": "Willie Nelson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

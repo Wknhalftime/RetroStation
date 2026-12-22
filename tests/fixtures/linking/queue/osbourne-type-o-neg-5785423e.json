@@ -1,0 +1,34 @@
+{
+ "id": "5785423e-9968-4fa6-9ccc-5fed30ce5a09",
+ "name": "OSBOURNE/TYPE O NEG.",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "osbourne",
+   "type",
+   "o",
+   "neg"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "pictures of matchstick men",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

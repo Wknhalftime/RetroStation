@@ -1,0 +1,69 @@
+{
+ "id": "ec29facc-a576-4b93-b738-3a0fcc01d7d5",
+ "name": "OPUS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "opus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ade789e-c133-43f3-8a92-ec69a30acb85",
+      "name": "Opus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "live is life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ade789e-c133-43f3-8a92-ec69a30acb85",
+        "name": "Opus"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8d884652-b268-42fc-b3bd-ac453d310db8",
+        "name": "Opus."
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

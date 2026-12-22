@@ -1,0 +1,76 @@
+{
+ "id": "4e0a19a0-2370-4bf3-b4d3-d23cfb4267cd",
+ "name": "MAMMALS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mammals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5a2c6fa5-4a45-4761-8672-797a601e5a20",
+      "name": "The Mammals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "follow me to carthage",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5a2c6fa5-4a45-4761-8672-797a601e5a20",
+        "name": "The Mammals"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "come as you are",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5a2c6fa5-4a45-4761-8672-797a601e5a20",
+        "name": "The Mammals"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

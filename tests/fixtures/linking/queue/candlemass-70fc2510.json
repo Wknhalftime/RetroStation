@@ -1,0 +1,60 @@
+{
+ "id": "70fc2510-1f50-48c6-aac8-dc746ac110b4",
+ "name": "CANDLEMASS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "candlemass"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7dba6614-d0bd-4950-8b7b-841b31c413c2",
+      "name": "Candlemass"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bewitched",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7dba6614-d0bd-4950-8b7b-841b31c413c2",
+        "name": "Candlemass"
+       }
+      ],
+      "hits": 21
+     }
+    ]
+   }
+  ]
+ }
+}

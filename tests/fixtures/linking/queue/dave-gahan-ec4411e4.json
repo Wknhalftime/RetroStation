@@ -1,0 +1,78 @@
+{
+ "id": "ec4411e4-4da6-4c18-9573-b65d0c85f328",
+ "name": "DAVE GAHAN",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dave",
+   "gahan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d547b148-cf1f-421b-9464-ce7411ba44b8",
+      "name": "Dave Gahan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dirty sticky floors",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d547b148-cf1f-421b-9464-ce7411ba44b8",
+        "name": "Dave Gahan"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "bottle living",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d547b148-cf1f-421b-9464-ce7411ba44b8",
+        "name": "Dave Gahan"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   }
+  ]
+ }
+}

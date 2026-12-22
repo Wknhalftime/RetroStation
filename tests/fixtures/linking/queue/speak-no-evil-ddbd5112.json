@@ -1,0 +1,80 @@
+{
+ "id": "ddbd5112-f688-46d2-9f68-1f74d0f3362c",
+ "name": "SPEAK NO EVIL",
+ "plays": 283,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "speak",
+   "no",
+   "evil"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2b29c61d-84ba-449b-8a87-6afcad173c88",
+      "name": "Speak No Evil"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "15 live my life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2b29c61d-84ba-449b-8a87-6afcad173c88",
+        "name": "Speak No Evil"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "downside",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2b29c61d-84ba-449b-8a87-6afcad173c88",
+        "name": "Speak No Evil"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "ae32d3b6-22c9-41b3-9a29-2ea96a9a96b0",
+ "name": "LEBLANC & CARR",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "leblanc",
+   "carr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

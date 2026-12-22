@@ -1,0 +1,25 @@
+{
+ "id": "c2d931f0-b54b-4287-95d3-ad200b33d112",
+ "name": "ACOUSTIC JUNCTION",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "acoustic",
+   "junction"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

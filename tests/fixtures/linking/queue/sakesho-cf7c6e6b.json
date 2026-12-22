@@ -1,0 +1,66 @@
+{
+ "id": "cf7c6e6b-81f3-42f8-b24d-95e3de1edbe0",
+ "name": "SAKESHO",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sakesho"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:726f5679-8851-446d-aa60-f1f20f41d2b6",
+      "name": "Sakésho"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bwa moudong",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:726f5679-8851-446d-aa60-f1f20f41d2b6",
+        "name": "Sakésho"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "isos mood",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "3e006ab1-5cde-4c3b-bdff-6f09bf98e918",
+ "name": "STARDEATH & THE WHITE DWARFS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stardeath",
+   "white",
+   "dwarfs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c4b951c5-5b51-400d-95a1-2c63aa353655",
+      "name": "Stardeath and White Dwarfs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "new heat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c4b951c5-5b51-400d-95a1-2c63aa353655",
+        "name": "Stardeath and White Dwarfs"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

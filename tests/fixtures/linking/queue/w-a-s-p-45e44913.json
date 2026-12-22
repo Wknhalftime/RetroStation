@@ -1,0 +1,43 @@
+{
+ "id": "45e44913-cada-43fc-a4f3-23eae7e244ab",
+ "name": "W.A.S.P.",
+ "plays": 57,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wasp"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "blind in texas",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "i wanna be somebody",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "wild child live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "3b97879c-829e-40fb-955a-a324ac5ca484",
+ "name": "COWSILLS",
+ "plays": 724,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:f7110fde-4fb1-49bf-ab2f-fd6640ae6b28": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cowsills"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f7110fde-4fb1-49bf-ab2f-fd6640ae6b28",
+      "name": "The Cowsills"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the rain the park and other",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f7110fde-4fb1-49bf-ab2f-fd6640ae6b28",
+        "name": "The Cowsills"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "hair",
+    "acts": 1,
+    "holder": "mbid:650e7db6-b795-4eb5-a702-5ea2fc46c848",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f7110fde-4fb1-49bf-ab2f-fd6640ae6b28",
+        "name": "The Cowsills"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   }
+  ]
+ }
+}

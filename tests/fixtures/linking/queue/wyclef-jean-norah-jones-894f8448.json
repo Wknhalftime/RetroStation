@@ -1,0 +1,74 @@
+{
+ "id": "894f8448-9b47-43bd-b891-e489ee365c3d",
+ "name": "WYCLEF JEAN/NORAH JONES",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wyclef",
+   "jean",
+   "norah",
+   "jones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4f29ecd7-21a5-4c03-b9ba-d0cfe9488f8c",
+      "name": "Wyclef Jean"
+     },
+     {
+      "key": "mbid:985c709c-7771-4de3-9024-7bda29ebe3f9",
+      "name": "Norah Jones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "any other day",
+    "acts": 1,
+    "holder": "mbid:5dcdb5eb-cb72-4e6e-9e63-b7bace604965",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4f29ecd7-21a5-4c03-b9ba-d0cfe9488f8c",
+        "name": "Wyclef Jean"
+       },
+       {
+        "key": "mbid:985c709c-7771-4de3-9024-7bda29ebe3f9",
+        "name": "Norah Jones"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

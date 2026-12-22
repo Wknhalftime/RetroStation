@@ -1,0 +1,78 @@
+{
+ "id": "5805d912-ae05-4d16-afe1-9ca01a6facb1",
+ "name": "FENTON ROBINSON",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fenton",
+   "robinson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1b943e67-ed8d-4b5c-b86c-45cc3095c77e",
+      "name": "Fenton Robinson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "going to chicago",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1b943e67-ed8d-4b5c-b86c-45cc3095c77e",
+        "name": "Fenton Robinson"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "i hear some blues downstairs",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1b943e67-ed8d-4b5c-b86c-45cc3095c77e",
+        "name": "Fenton Robinson"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "1808bd09-9415-402e-8e87-6a13594b0edb",
+ "name": "WONDER STUFF",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wonder",
+   "stuff"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:323c9a5b-ca01-49ad-be39-046223a0c9ae",
+      "name": "The Wonder Stuff"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont let me down gently",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:323c9a5b-ca01-49ad-be39-046223a0c9ae",
+        "name": "The Wonder Stuff"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   },
+   {
+    "title": "radio ass kiss",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:323c9a5b-ca01-49ad-be39-046223a0c9ae",
+        "name": "The Wonder Stuff"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

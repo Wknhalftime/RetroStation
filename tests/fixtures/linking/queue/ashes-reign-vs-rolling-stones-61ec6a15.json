@@ -1,0 +1,35 @@
+{
+ "id": "61ec6a15-f8dc-4ca5-aff4-273dacede289",
+ "name": "Ashes Reign vs Rolling Stones",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ashes",
+   "reign",
+   "vs",
+   "rolling",
+   "stones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "paint it thrash paint it black",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

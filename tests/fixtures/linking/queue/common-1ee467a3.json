@@ -1,0 +1,73 @@
+{
+ "id": "1ee467a3-1e71-4d0d-9892-45be10e88472",
+ "name": "COMMON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "common"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c0a1179b-b14a-4d68-a3c1-1fdab16ed602",
+      "name": "Common"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the corner",
+    "acts": 1,
+    "holder": "mbid:777a21a8-0d0f-4cf3-86b4-65bc0eba5649",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c0a1179b-b14a-4d68-a3c1-1fdab16ed602",
+        "name": "Common"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c0a1179b-b14a-4d68-a3c1-1fdab16ed602",
+        "name": "Common"
+       },
+       {
+        "key": "mbid:9457a08d-a2d0-4f2d-9876-b8870612d54f",
+        "name": "The Last Poets"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "6cbb11c3-1281-44cf-836f-a2172842e7bb",
+ "name": "MONIQUE POWELL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "monique",
+   "powell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "rock it",
+    "acts": 1,
+    "holder": "artist:293e2097-9557-4114-92a3-f4825e086022",
+    "hits": []
+   }
+  ]
+ }
+}

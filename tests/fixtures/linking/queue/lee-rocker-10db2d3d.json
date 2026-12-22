@@ -1,0 +1,78 @@
+{
+ "id": "10db2d3d-7f45-42d1-9355-bb1ec8dd1413",
+ "name": "LEE ROCKER",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lee",
+   "rocker"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b02e3802-9d68-4f29-8fa6-8115c1cfe911",
+      "name": "Lee Rocker"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "say when",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b02e3802-9d68-4f29-8fa6-8115c1cfe911",
+        "name": "Lee Rocker"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "lost on the highway",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b02e3802-9d68-4f29-8fa6-8115c1cfe911",
+        "name": "Lee Rocker"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

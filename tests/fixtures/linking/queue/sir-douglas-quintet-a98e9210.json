@@ -1,0 +1,93 @@
+{
+ "id": "a98e9210-cf9b-4ebf-8697-7e25583d8855",
+ "name": "SIR DOUGLAS QUINTET",
+ "plays": 39,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sir",
+   "douglas",
+   "quintet"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b2b3eed6-d9b2-4d1a-bf9b-0160e401720e",
+      "name": "Sir Douglas Quintet"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shes about a mover",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b2b3eed6-d9b2-4d1a-bf9b-0160e401720e",
+        "name": "Sir Douglas Quintet"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "mendocino",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b2b3eed6-d9b2-4d1a-bf9b-0160e401720e",
+        "name": "Sir Douglas Quintet"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b4745bd1-5db8-4523-8986-e09e3c1f3127",
+        "name": "Doug Sahm"
+       },
+       {
+        "key": "mbid:b2b3eed6-d9b2-4d1a-bf9b-0160e401720e",
+        "name": "Sir Douglas Quintet"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

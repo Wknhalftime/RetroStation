@@ -1,0 +1,87 @@
+{
+ "id": "08c1a1fb-8df2-456b-a37e-47d37585672d",
+ "name": "JACE EVERETT",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jace",
+   "everett"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6c04cad1-bcb0-4542-a04a-14d4a7114ab2",
+      "name": "Jace Everett"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bad things",
+    "acts": 1,
+    "holder": "mbid:1921c28c-ec61-4725-8e35-38dd656f7923",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6c04cad1-bcb0-4542-a04a-14d4a7114ab2",
+        "name": "Jace Everett"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6c04cad1-bcb0-4542-a04a-14d4a7114ab2",
+        "name": "Jace Everett"
+       },
+       {
+        "key": "mbid:87a64c8f-eb03-459b-b45e-41b9d7e892d2",
+        "name": "Mark Franklin"
+       },
+       {
+        "key": "mbid:cacf3824-aee3-4b5e-854a-c203cf6fa96a",
+        "name": "Nigel Champion"
+       },
+       {
+        "key": "mbid:374e5dca-45ce-48ca-9526-10d3cf6170a4",
+        "name": "St. Martin's Symphony of Los Angeles"
+       },
+       {
+        "key": "mbid:bbf9b167-d079-4f15-bc6c-33e71a23edb8",
+        "name": "Adam Hamilton"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

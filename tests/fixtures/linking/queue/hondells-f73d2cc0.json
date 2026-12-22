@@ -1,0 +1,60 @@
+{
+ "id": "f73d2cc0-926c-4d12-8578-833d94235c18",
+ "name": "HONDELLS",
+ "plays": 264,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hondells"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:85e0def7-feb3-4737-9e74-c45dfe1bbec6",
+      "name": "The Hondells"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little honda",
+    "acts": 1,
+    "holder": "mbid:ebfc1398-8d96-47e3-82c3-f782abcdb13d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:85e0def7-feb3-4737-9e74-c45dfe1bbec6",
+        "name": "The Hondells"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

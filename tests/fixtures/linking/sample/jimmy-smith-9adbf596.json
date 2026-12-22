@@ -1,0 +1,80 @@
+{
+ "id": "9adbf596-8630-4ce7-a25e-9e0dc9151b27",
+ "name": "JIMMY SMITH",
+ "plays": 25,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:4f8a0d9b-5777-40da-b29a-e9753d5ae693": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmy",
+   "smith"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4f8a0d9b-5777-40da-b29a-e9753d5ae693",
+      "name": "Jimmy Smith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "only in it for the money",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4f8a0d9b-5777-40da-b29a-e9753d5ae693",
+        "name": "Jimmy Smith"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "blues in the night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4f8a0d9b-5777-40da-b29a-e9753d5ae693",
+        "name": "Jimmy Smith"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

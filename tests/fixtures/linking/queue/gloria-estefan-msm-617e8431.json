@@ -1,0 +1,88 @@
+{
+ "id": "617e8431-1eb6-4c98-a2f7-0037fa79685d",
+ "name": "GLORIA ESTEFAN/MSM",
+ "plays": 1314,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gloria",
+   "estefan",
+   "msm"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:becd8cc6-a453-4183-af88-dedaaec859a6",
+      "name": "Gloria Estefan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "get on your feet",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "conga",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "rhythm is gonna get you",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "words get in the way",
+    "acts": 1,
+    "holder": "mbid:72b3b981-92b7-4b5c-8a83-35717358b76e",
+    "hits": []
+   },
+   {
+    "title": "cant stay away from you",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "falling in love uh oh",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "get on your feet",
+    "acts": 1,
+    "holder": "mbid:becd8cc6-a453-4183-af88-dedaaec859a6",
+    "hits": []
+   }
+  ]
+ }
+}

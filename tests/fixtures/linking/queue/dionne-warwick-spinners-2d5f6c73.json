@@ -1,0 +1,85 @@
+{
+ "id": "2d5f6c73-9696-4d49-8ee6-424a09f757d7",
+ "name": "DIONNE WARWICK & SPINNERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dionne",
+   "warwick",
+   "spinners"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6784ee31-6d79-4a37-9e1f-01d6ef31940e",
+      "name": "Dionne Warwick"
+     },
+     {
+      "key": "mbid:fd2b6371-5b61-4068-8baa-9c333c97dfd7",
+      "name": "The Spinners"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "then came you",
+    "acts": 1,
+    "holder": "mbid:610081dc-2d5f-43e6-95a0-331b55c32701",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6784ee31-6d79-4a37-9e1f-01d6ef31940e",
+        "name": "Dionne Warwick"
+       },
+       {
+        "key": "mbid:fd2b6371-5b61-4068-8baa-9c333c97dfd7",
+        "name": "The Spinners"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6784ee31-6d79-4a37-9e1f-01d6ef31940e",
+        "name": "Dionne Warwick"
+       },
+       {
+        "key": "mbid:bcf11a16-0cfc-420c-89ca-b5febdbfdce5",
+        "name": "Detroit Spinners"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

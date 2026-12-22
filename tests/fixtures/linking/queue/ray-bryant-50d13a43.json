@@ -1,0 +1,95 @@
+{
+ "id": "50d13a43-860f-4bdf-a33f-484c9039357c",
+ "name": "RAY BRYANT",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ray",
+   "bryant"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4c52f633-3da4-4b60-9527-db5fa681e3a3",
+      "name": "The Ray Bryant Combo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "combo"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "madison time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c52f633-3da4-4b60-9527-db5fa681e3a3",
+        "name": "The Ray Bryant Combo"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7feee525-a8ff-4a59-85f6-2b5190ea3e38",
+        "name": "Ray Bryant"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4c52f633-3da4-4b60-9527-db5fa681e3a3",
+        "name": "The Ray Bryant Combo"
+       },
+       {
+        "key": "mbid:36622d80-7c64-41e3-a205-ef910322cca2",
+        "name": "Eddie Morrison"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:254ed291-2e63-4daa-ab69-93759bbd3f63",
+        "name": "Ray Bryant Trio"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

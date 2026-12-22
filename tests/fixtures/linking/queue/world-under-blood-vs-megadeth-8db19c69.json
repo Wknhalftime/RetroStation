@@ -1,0 +1,35 @@
+{
+ "id": "8db19c69-38de-409b-8faa-ec456f2ab089",
+ "name": "World Under Blood vs Megadeth",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "world",
+   "under",
+   "blood",
+   "vs",
+   "megadeth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "wake up dead",
+    "acts": 1,
+    "holder": "mbid:a9044915-8be3-4c7e-b11f-9e2d2ea0a91e",
+    "hits": []
+   }
+  ]
+ }
+}

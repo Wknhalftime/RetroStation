@@ -1,0 +1,110 @@
+{
+ "id": "a06cac43-c29e-49d3-a514-29a0668df12a",
+ "name": "COPS",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cops"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4035f854-00f1-43c7-b90b-41b0b541f8ee",
+      "name": "The Cops"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "foxtrot yankee",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4035f854-00f1-43c7-b90b-41b0b541f8ee",
+        "name": "The Cops"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "controller",
+    "acts": 1,
+    "holder": "mbid:e43b7e0e-0927-4a66-8cd4-8a6bfb162bd8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4035f854-00f1-43c7-b90b-41b0b541f8ee",
+        "name": "The Cops"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6a0af3a4-faa9-4412-9a3d-4a85befe6da4",
+        "name": "The Cops"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "rising sons",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4035f854-00f1-43c7-b90b-41b0b541f8ee",
+        "name": "The Cops"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6a0af3a4-faa9-4412-9a3d-4a85befe6da4",
+        "name": "The Cops"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

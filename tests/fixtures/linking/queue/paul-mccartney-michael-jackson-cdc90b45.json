@@ -1,0 +1,74 @@
+{
+ "id": "cdc90b45-ac18-4b8f-a79c-e85619a76684",
+ "name": "PAUL MCCARTNEY/MICHAEL JACKSON",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "mccartney",
+   "michael",
+   "jackson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+      "name": "Paul McCartney"
+     },
+     {
+      "key": "mbid:f27ec8db-af05-4f36-916e-3d57f91ecf5e",
+      "name": "Michael Jackson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "say say say remix",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+        "name": "Paul McCartney"
+       },
+       {
+        "key": "mbid:f27ec8db-af05-4f36-916e-3d57f91ecf5e",
+        "name": "Michael Jackson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

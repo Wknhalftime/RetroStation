@@ -1,0 +1,60 @@
+{
+ "id": "2da43c9e-3cd1-4ba1-af23-cb3bc5a0369f",
+ "name": "THE VIRGINMARYS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "virginmarys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:47035a1e-7137-4c92-9a74-88647d021efd",
+      "name": "The Virginmarys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "just a ride",
+    "acts": 1,
+    "holder": "mbid:d94f79b0-c690-4a60-9a45-a37a11b78051",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:47035a1e-7137-4c92-9a74-88647d021efd",
+        "name": "The Virginmarys"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

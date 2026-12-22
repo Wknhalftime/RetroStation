@@ -1,0 +1,120 @@
+{
+ "id": "58214928-0572-4ad8-9587-c043e976b137",
+ "name": "KMC",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kmc"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1d706d34-042a-44a2-be8c-aa2f9f9c99f5",
+      "name": "KMC"
+     },
+     {
+      "key": "mbid:8942e6c6-4b16-49d8-b26e-50de863d6507",
+      "name": "Sandy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "sandy"
+     ],
+     "bystanders": [
+      "mbid:8942e6c6-4b16-49d8-b26e-50de863d6507"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get better",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d706d34-042a-44a2-be8c-aa2f9f9c99f5",
+        "name": "KMC"
+       },
+       {
+        "key": "mbid:8942e6c6-4b16-49d8-b26e-50de863d6507",
+        "name": "Sandy"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1d706d34-042a-44a2-be8c-aa2f9f9c99f5",
+        "name": "KMC"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1d706d34-042a-44a2-be8c-aa2f9f9c99f5",
+        "name": "KMC"
+       },
+       {
+        "key": "mbid:09ade7bd-1f27-4643-bfe5-6c21b5b99e65",
+        "name": "Sandy"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1d706d34-042a-44a2-be8c-aa2f9f9c99f5",
+        "name": "KMC"
+       },
+       {
+        "key": "mbid:54e6b4e4-e3b8-4409-b2c0-c2f82b7ebd7a",
+        "name": "Sandy"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ae5d9a74-3d37-460f-812b-68a82635e847",
+        "name": "KMC"
+       },
+       {
+        "key": "mbid:54e6b4e4-e3b8-4409-b2c0-c2f82b7ebd7a",
+        "name": "Sandy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

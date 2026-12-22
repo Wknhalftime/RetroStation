@@ -1,0 +1,51 @@
+{
+ "id": "97b2c5f1-f74b-4bec-90d2-7bd06c0b2cd5",
+ "name": "DAVID FOSTER",
+ "plays": 62,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "foster"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "love theme from st elmos fire",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:04456b86-d064-4643-a57f-df9ef42a46d9",
+        "name": "David Walter Foster"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d0b289f5-0e0d-4141-91a0-95606454c0f2",
+        "name": "David Foster"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

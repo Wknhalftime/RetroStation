@@ -1,0 +1,80 @@
+{
+ "id": "445fb722-a00e-44d6-83f7-20eca4cb8b2a",
+ "name": "OFF WITH THEIR HEADS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "off",
+   "their",
+   "heads"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:552eb96a-7e91-439d-82d2-099804b75939",
+      "name": "Off With Their Heads"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i am you",
+    "acts": 1,
+    "holder": "mbid:73fe4a37-6860-4bb5-b3ec-0d0c367900ea",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:552eb96a-7e91-439d-82d2-099804b75939",
+        "name": "Off With Their Heads"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "keep falling down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:552eb96a-7e91-439d-82d2-099804b75939",
+        "name": "Off With Their Heads"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

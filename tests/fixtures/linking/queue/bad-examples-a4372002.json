@@ -1,0 +1,62 @@
+{
+ "id": "a4372002-eb58-4348-a307-9db9472d7200",
+ "name": "BAD EXAMPLES",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bad",
+   "examples"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cfc767bb-710d-48ba-b170-a8c035e961fb",
+      "name": "The Bad Examples"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "not dead yet",
+    "acts": 1,
+    "holder": "mbid:d2b83114-af3e-4397-b570-10d81f1dd650",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cfc767bb-710d-48ba-b170-a8c035e961fb",
+        "name": "The Bad Examples"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

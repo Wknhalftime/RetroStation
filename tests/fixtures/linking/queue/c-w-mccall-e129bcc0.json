@@ -1,0 +1,75 @@
+{
+ "id": "e129bcc0-6476-46b3-903d-06afd0595fbd",
+ "name": "C.W. MCCALL",
+ "plays": 138,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cw",
+   "mccall"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:07a7e7d3-910c-472e-92b2-a3a69f95a504",
+      "name": "C.W. McCall"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "convoy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07a7e7d3-910c-472e-92b2-a3a69f95a504",
+        "name": "C.W. McCall"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:922a18b1-0aba-4868-8f38-2aa4f324fe16",
+        "name": "Mannheim Steamroller"
+       },
+       {
+        "key": "mbid:07a7e7d3-910c-472e-92b2-a3a69f95a504",
+        "name": "C.W. McCall"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

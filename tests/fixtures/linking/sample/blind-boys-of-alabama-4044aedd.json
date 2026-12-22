@@ -1,0 +1,234 @@
+{
+ "id": "4044aedd-bd87-486f-8ffb-da3983c9d38f",
+ "name": "BLIND BOYS OF ALABAMA",
+ "plays": 39,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:2f76bd85-ba19-4d80-9bb7-4555abe463c5": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blind",
+   "boys",
+   "of",
+   "alabama"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2f76bd85-ba19-4d80-9bb7-4555abe463c5",
+      "name": "The Blind Boys of Alabama"
+     },
+     {
+      "key": "mbid:04f57a2d-2449-400e-8fff-5b1c5af9560b",
+      "name": "Mavis Staples"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "mavis",
+      "staples"
+     ],
+     "bystanders": [
+      "mbid:04f57a2d-2449-400e-8fff-5b1c5af9560b"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:2f76bd85-ba19-4d80-9bb7-4555abe463c5",
+      "name": "The Blind Boys of Alabama"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:2f76bd85-ba19-4d80-9bb7-4555abe463c5",
+      "name": "The Blind Boys of Alabama"
+     },
+     {
+      "key": "mbid:84683370-5eae-418b-acd8-883ac028a8a0",
+      "name": "George Clinton"
+     },
+     {
+      "key": "mbid:1bfae567-61d5-4dbc-b368-198e547fe729",
+      "name": "Robert Randolph"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "george",
+      "clinton",
+      "robert",
+      "randolph"
+     ],
+     "bystanders": [
+      "mbid:1bfae567-61d5-4dbc-b368-198e547fe729",
+      "mbid:84683370-5eae-418b-acd8-883ac028a8a0"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "born in bethlehem",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f76bd85-ba19-4d80-9bb7-4555abe463c5",
+        "name": "The Blind Boys of Alabama"
+       },
+       {
+        "key": "mbid:04f57a2d-2449-400e-8fff-5b1c5af9560b",
+        "name": "Mavis Staples"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "go tell it on the mountain",
+    "acts": 1,
+    "holder": "mbid:1d543e07-d0d2-4834-a8db-d65c50c2a856",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f76bd85-ba19-4d80-9bb7-4555abe463c5",
+        "name": "The Blind Boys of Alabama"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2f76bd85-ba19-4d80-9bb7-4555abe463c5",
+        "name": "The Blind Boys of Alabama"
+       },
+       {
+        "key": "mbid:c3aeb863-7b26-4388-94e8-5a240f2be21b",
+        "name": "Tom Waits"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "away in a manger",
+    "acts": 1,
+    "holder": "artist:773ef12c-294f-430d-8eeb-ebb205a72bf9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f76bd85-ba19-4d80-9bb7-4555abe463c5",
+        "name": "The Blind Boys of Alabama"
+       },
+       {
+        "key": "mbid:84683370-5eae-418b-acd8-883ac028a8a0",
+        "name": "George Clinton"
+       },
+       {
+        "key": "mbid:1bfae567-61d5-4dbc-b368-198e547fe729",
+        "name": "Robert Randolph"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "give a man a home",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f76bd85-ba19-4d80-9bb7-4555abe463c5",
+        "name": "The Blind Boys of Alabama"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1582a5b8-538e-45e7-9ae4-4099439a0e79",
+        "name": "Ben Harper"
+       },
+       {
+        "key": "mbid:2f76bd85-ba19-4d80-9bb7-4555abe463c5",
+        "name": "The Blind Boys of Alabama"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:63ef369f-5a88-4a95-ae58-7803160b08b7",
+        "name": "Ben Harper & The Innocent Criminals"
+       },
+       {
+        "key": "mbid:2f76bd85-ba19-4d80-9bb7-4555abe463c5",
+        "name": "The Blind Boys of Alabama"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

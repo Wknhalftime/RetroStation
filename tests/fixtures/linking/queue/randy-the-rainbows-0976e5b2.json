@@ -1,0 +1,62 @@
+{
+ "id": "0976e5b2-4aea-4fbe-acdb-a647f8ad3b01",
+ "name": "RANDY & THE RAINBOWS",
+ "plays": 40,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "randy",
+   "rainbows"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2960d079-748e-40bf-9f20-e67b67423811",
+      "name": "Randy & the Rainbows"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "denise",
+    "acts": 1,
+    "holder": "mbid:0f82d6b5-12fb-4569-b047-a00194f572a7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2960d079-748e-40bf-9f20-e67b67423811",
+        "name": "Randy & the Rainbows"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

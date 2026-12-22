@@ -1,0 +1,80 @@
+{
+ "id": "0fadae75-6590-4fd2-af01-a964434b30d3",
+ "name": "SLAVE TO THE SYSTEM",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slave",
+   "to",
+   "system"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9c0f6619-a65d-4b64-9e2c-a9028c9c705b",
+      "name": "Slave to the System"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "stigmata",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c0f6619-a65d-4b64-9e2c-a9028c9c705b",
+        "name": "Slave to the System"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "abyss",
+    "acts": 1,
+    "holder": "mbid:dbdcd7c9-21a1-4acb-a15d-219499fce8dc",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c0f6619-a65d-4b64-9e2c-a9028c9c705b",
+        "name": "Slave to the System"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "5c2889c7-55e1-4180-808c-bb6157da1101",
+ "name": "MATTHEWS SOUTHERN  COMFORT",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "matthews",
+   "southern",
+   "comfort"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dcc682d6-f7cb-4863-8a34-aaea25d84e2f",
+      "name": "Matthews’ Southern Comfort"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "woodstock",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcc682d6-f7cb-4863-8a34-aaea25d84e2f",
+        "name": "Matthews’ Southern Comfort"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

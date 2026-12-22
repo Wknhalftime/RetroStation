@@ -1,0 +1,60 @@
+{
+ "id": "e6bc64f7-d828-4797-9222-5eaec732e728",
+ "name": "HOMBRES",
+ "plays": 40,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hombres"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4f481574-be13-4d84-812e-22bcb995f0bf",
+      "name": "The Hombres"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "let it out let it all hang",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4f481574-be13-4d84-812e-22bcb995f0bf",
+        "name": "The Hombres"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

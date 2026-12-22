@@ -1,0 +1,78 @@
+{
+ "id": "5f4b7a46-2e6f-4d95-a1a6-44b0aa6727c7",
+ "name": "JAY & THE TECHNIQUES",
+ "plays": 657,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jay",
+   "techniques"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5dceb072-899e-4be1-adb3-a9b47dc4edef",
+      "name": "Jay and the Techniques"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "apples peaches pumpkin pie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5dceb072-899e-4be1-adb3-a9b47dc4edef",
+        "name": "Jay and the Techniques"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "keep the ball rollin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5dceb072-899e-4be1-adb3-a9b47dc4edef",
+        "name": "Jay and the Techniques"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

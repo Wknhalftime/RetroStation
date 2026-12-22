@@ -1,0 +1,33 @@
+{
+ "id": "63950d45-6152-436d-87e0-fb1ad07d6f4e",
+ "name": "BT / MIKE DOUGHTY",
+ "plays": 726,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bt",
+   "mike",
+   "doughty"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "never gonna come back down",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

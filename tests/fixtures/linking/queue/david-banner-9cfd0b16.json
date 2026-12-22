@@ -1,0 +1,122 @@
+{
+ "id": "9cfd0b16-829e-47a4-b82f-9b06984acba9",
+ "name": "DAVID BANNER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "banner"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c0cc5d77-937d-4296-a349-0a09d733fbfb",
+      "name": "David Banner"
+     },
+     {
+      "key": "mbid:981d39fc-bd00-4cc6-ac67-6410f8b89098",
+      "name": "Lil’ Flip"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "lil",
+      "flip"
+     ],
+     "bystanders": [
+      "mbid:981d39fc-bd00-4cc6-ac67-6410f8b89098"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "like a pimp",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c0cc5d77-937d-4296-a349-0a09d733fbfb",
+        "name": "David Banner"
+       },
+       {
+        "key": "mbid:981d39fc-bd00-4cc6-ac67-6410f8b89098",
+        "name": "Lil’ Flip"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c0cc5d77-937d-4296-a349-0a09d733fbfb",
+        "name": "David Banner"
+       },
+       {
+        "key": "mbid:0bc858a1-3573-4216-9423-c96dd8c72919",
+        "name": "Twista"
+       },
+       {
+        "key": "mbid:10a9ff92-9637-4498-afea-7044b2ab0dc0",
+        "name": "Busta Rhymes"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c0cc5d77-937d-4296-a349-0a09d733fbfb",
+        "name": "David Banner"
+       },
+       {
+        "key": "mbid:0bc858a1-3573-4216-9423-c96dd8c72919",
+        "name": "Twista"
+       },
+       {
+        "key": "mbid:10a9ff92-9637-4498-afea-7044b2ab0dc0",
+        "name": "Busta Rhymes"
+       },
+       {
+        "key": "mbid:8e68819d-71be-4e7d-b41d-f1df81b01d3f",
+        "name": "50 Cent"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c0cc5d77-937d-4296-a349-0a09d733fbfb",
+        "name": "David Banner"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

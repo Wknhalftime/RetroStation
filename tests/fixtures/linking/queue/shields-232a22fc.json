@@ -1,0 +1,69 @@
+{
+ "id": "232a22fc-bef9-453a-98e6-c1d29d701966",
+ "name": "SHIELDS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shields"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a448557d-7bd7-48c5-b836-33c6e6ee2e63",
+      "name": "The Shields"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you cheated",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a448557d-7bd7-48c5-b836-33c6e6ee2e63",
+        "name": "The Shields"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:62c6a189-6a38-4ff1-8175-e577b361cf92",
+        "name": "The Shields"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

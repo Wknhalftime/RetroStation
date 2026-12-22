@@ -1,0 +1,78 @@
+{
+ "id": "bfbf9561-8fa6-460c-a96a-e5018372b4e0",
+ "name": "ROCKY VOTOLATO",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rocky",
+   "votolato"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:05010b18-ba21-46dc-be6d-615d90170b8e",
+      "name": "Rocky Votolato"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "uppers arent necessary",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05010b18-ba21-46dc-be6d-615d90170b8e",
+        "name": "Rocky Votolato"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "white daisy passing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05010b18-ba21-46dc-be6d-615d90170b8e",
+        "name": "Rocky Votolato"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

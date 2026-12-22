@@ -1,0 +1,59 @@
+{
+ "id": "a9a1bde1-5318-458d-8713-76b86a1896cb",
+ "name": "ROBBIE PATTON",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robbie",
+   "patton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "dont give it up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c7c6fc3e-4e50-4c43-b0c4-f18a66a1b3c0",
+        "name": "Bob Welch"
+       },
+       {
+        "key": "mbid:926a00d3-2dad-4153-a61f-8a256bfcf8c6",
+        "name": "Robbie Patton"
+       },
+       {
+        "key": "mbid:21551f7d-93f2-4cb7-ba71-7f260058e923",
+        "name": "Christine McVie"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:926a00d3-2dad-4153-a61f-8a256bfcf8c6",
+        "name": "Robbie Patton"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

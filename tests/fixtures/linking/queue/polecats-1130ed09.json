@@ -1,0 +1,60 @@
+{
+ "id": "1130ed09-53be-4f0b-82a1-cc7168e46c45",
+ "name": "POLECATS",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "polecats"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:663d6cd0-b275-41a4-a581-4bb3cb878eb9",
+      "name": "Polecats"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "make a circuit with me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:663d6cd0-b275-41a4-a581-4bb3cb878eb9",
+        "name": "Polecats"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

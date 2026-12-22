@@ -1,0 +1,76 @@
+{
+ "id": "349a80ba-5739-4a02-adc0-c5be35eecfe8",
+ "name": "BEATALLICA",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "beatallica"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8602561b-caa1-4ef7-9501-a4159b3a41c3",
+      "name": "Beatallica"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hero of the day tripper",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8602561b-caa1-4ef7-9501-a4159b3a41c3",
+        "name": "Beatallica"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "sandman",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8602561b-caa1-4ef7-9501-a4159b3a41c3",
+        "name": "Beatallica"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

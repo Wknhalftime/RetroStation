@@ -1,0 +1,80 @@
+{
+ "id": "a6ff4549-95f2-4f1c-afdd-044030ebb5d7",
+ "name": "DAVE CLARK FIVE",
+ "plays": 1887,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dave",
+   "clark",
+   "five"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6da6a053-618f-4f17-aea1-c8075bd8cc2d",
+      "name": "The Dave Clark Five"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "because",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6da6a053-618f-4f17-aea1-c8075bd8cc2d",
+        "name": "The Dave Clark Five"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "catch us if you can",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6da6a053-618f-4f17-aea1-c8075bd8cc2d",
+        "name": "The Dave Clark Five"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

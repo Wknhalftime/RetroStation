@@ -1,0 +1,71 @@
+{
+ "id": "9cb073b0-e692-465c-b541-17117a6b3128",
+ "name": "WE FIVE",
+ "plays": 566,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "we",
+   "five"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fd9e2877-c8a2-4572-80c1-144fe5f39ba0",
+      "name": "We Five"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you were on my mind",
+    "acts": 1,
+    "holder": "mbid:b9ffd0e7-7f95-46db-bc1c-8094d459f084",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fd9e2877-c8a2-4572-80c1-144fe5f39ba0",
+        "name": "We Five"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cdbb5048-3fcf-4769-ada6-55fc2e2d6dcd",
+        "name": "We Five"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

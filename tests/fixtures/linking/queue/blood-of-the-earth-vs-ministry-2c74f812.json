@@ -1,0 +1,41 @@
+{
+ "id": "2c74f812-68d0-4b9c-900d-1baaf1d9b16e",
+ "name": "Blood Of The Earth vs Ministry",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blood",
+   "of",
+   "earth",
+   "vs",
+   "ministry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "filth pig",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "filth pig ministry cover",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

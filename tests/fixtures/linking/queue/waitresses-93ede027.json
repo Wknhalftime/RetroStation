@@ -1,0 +1,89 @@
+{
+ "id": "93ede027-48ca-47f2-ad88-768bad746330",
+ "name": "WAITRESSES",
+ "plays": 49,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "waitresses"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8acd46ce-3c10-402e-9ede-676b31c837cb",
+      "name": "The Waitresses"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "christmas wrapping",
+    "acts": 1,
+    "holder": "mbid:9d98662f-48d3-4243-9bf8-36b697458ffc",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8acd46ce-3c10-402e-9ede-676b31c837cb",
+        "name": "The Waitresses"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "i know what boys like",
+    "acts": 1,
+    "holder": "mbid:73fe8b5f-3baa-41ab-b3e3-1e5f99baf84c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8acd46ce-3c10-402e-9ede-676b31c837cb",
+        "name": "The Waitresses"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:01a74543-7f0b-4ddf-b5ed-136c17f6c857",
+        "name": "Teri Bristol"
+       },
+       {
+        "key": "mbid:8acd46ce-3c10-402e-9ede-676b31c837cb",
+        "name": "The Waitresses"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "1f644db1-8edc-433e-af5a-ef784565214c",
+ "name": "BRAZILIAN GIRLS",
+ "plays": 55,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brazilian",
+   "girls"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8b2350de-b682-4fe7-ad8f-4508d7b6c697",
+      "name": "Brazilian Girls"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all about us",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8b2350de-b682-4fe7-ad8f-4508d7b6c697",
+        "name": "Brazilian Girls"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "lazy lover",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8b2350de-b682-4fe7-ad8f-4508d7b6c697",
+        "name": "Brazilian Girls"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

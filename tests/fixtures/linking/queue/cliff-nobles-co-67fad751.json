@@ -1,0 +1,64 @@
+{
+ "id": "67fad751-0f3f-4a23-863b-befe3e2ea0f8",
+ "name": "CLIFF NOBLES & CO.",
+ "plays": 159,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cliff",
+   "nobles",
+   "co"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6ac96ca-0cf8-4e1a-a043-43a666eadf40",
+      "name": "Cliff Nobles & Co."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the horse",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6ac96ca-0cf8-4e1a-a043-43a666eadf40",
+        "name": "Cliff Nobles & Co."
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

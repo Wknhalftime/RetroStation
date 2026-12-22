@@ -1,0 +1,71 @@
+{
+ "id": "a1c0b296-9b53-4f64-8178-195dadc91757",
+ "name": "SLY/FAMILY STONE W/ WILL.I.AM",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sly",
+   "family",
+   "stone",
+   "w",
+   "william"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b7ec4c54-1f93-4bf2-957f-7b9921ab84ea",
+      "name": "Sly & the Family Stone"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "dance to the music",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dance to the music",
+    "acts": 1,
+    "holder": "mbid:b7ec4c54-1f93-4bf2-957f-7b9921ab84ea",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7ec4c54-1f93-4bf2-957f-7b9921ab84ea",
+        "name": "Sly & the Family Stone"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "0ff6c9a1-bcce-4d49-8fe3-5b70fd98d3dd",
+ "name": "STONE FURY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stone",
+   "fury"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3d6dd167-4a89-4fd6-9464-5fee4d8fa5b3",
+      "name": "Stone Fury"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "break down the walls",
+    "acts": 1,
+    "holder": "mbid:9d2fde91-4633-430d-87f0-2b9bbb7fa451",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3d6dd167-4a89-4fd6-9464-5fee4d8fa5b3",
+        "name": "Stone Fury"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

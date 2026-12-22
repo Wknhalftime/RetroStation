@@ -1,0 +1,62 @@
+{
+ "id": "0f309ba4-dfbf-4b10-ac5b-9fedc7a3654e",
+ "name": "WAR TAPES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "war",
+   "tapes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8a37727b-b28f-43dd-8758-c07ec1a3d30c",
+      "name": "War Tapes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dreaming of you",
+    "acts": 1,
+    "holder": "mbid:03746227-c9f9-4b3b-b2c6-9b31f79564f7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a37727b-b28f-43dd-8758-c07ec1a3d30c",
+        "name": "War Tapes"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

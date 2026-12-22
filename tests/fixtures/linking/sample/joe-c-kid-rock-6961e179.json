@@ -1,0 +1,61 @@
+{
+ "id": "6961e179-0b15-4d48-8558-3066d50884c1",
+ "name": "JOE C. / KID ROCK",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:2f2164a8-f50c-48d9-8aa7-81e1c1cb2fd4": "right",
+  "mbid:ad0ecd8b-805e-406e-82cb-5b00c3a3a29e": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "c",
+   "kid",
+   "rock"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2f2164a8-f50c-48d9-8aa7-81e1c1cb2fd4",
+      "name": "Joe C."
+     },
+     {
+      "key": "mbid:ad0ecd8b-805e-406e-82cb-5b00c3a3a29e",
+      "name": "Kid Rock"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "kyles moms a big fat bch",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

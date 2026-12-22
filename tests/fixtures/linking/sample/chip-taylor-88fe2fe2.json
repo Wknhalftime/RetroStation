@@ -1,0 +1,80 @@
+{
+ "id": "88fe2fe2-58d9-42bc-935e-0c3acfbcff7f",
+ "name": "CHIP TAYLOR",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:df66124c-0c71-40ca-b5c1-0992c1f57f39": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chip",
+   "taylor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:df66124c-0c71-40ca-b5c1-0992c1f57f39",
+      "name": "Chip Taylor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i dont believe in that",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:df66124c-0c71-40ca-b5c1-0992c1f57f39",
+        "name": "Chip Taylor"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "red red rose",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:df66124c-0c71-40ca-b5c1-0992c1f57f39",
+        "name": "Chip Taylor"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

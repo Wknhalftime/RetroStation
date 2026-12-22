@@ -1,0 +1,62 @@
+{
+ "id": "2a76842d-63cc-43b9-aea3-4647dbb13b68",
+ "name": "TOMMY SPARKS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tommy",
+   "sparks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e4aff60c-0591-4173-837d-d17e956c1546",
+      "name": "Tommy Sparks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shes got me dancing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e4aff60c-0591-4173-837d-d17e956c1546",
+        "name": "Tommy Sparks"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "d58d8c78-f239-400e-a4ec-955b62c2146e",
+ "name": "PONI-TAILS",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "poni-tails"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3b3b8842-717a-4b07-89a5-d1873e0351f3",
+      "name": "The Poni-Tails"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "born too late",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3b3b8842-717a-4b07-89a5-d1873e0351f3",
+        "name": "The Poni-Tails"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   }
+  ]
+ }
+}

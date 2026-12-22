@@ -1,0 +1,62 @@
+{
+ "id": "9ccd660a-f111-40f3-9637-5989e761cc25",
+ "name": "THE RECORD COMPANY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "record",
+   "company"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:609295c8-5587-4c22-b354-a40e71ddcf62",
+      "name": "The Record Company"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "off the ground",
+    "acts": 1,
+    "holder": "mbid:45a0f21b-f688-40b2-935a-2a314f06020d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:609295c8-5587-4c22-b354-a40e71ddcf62",
+        "name": "The Record Company"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

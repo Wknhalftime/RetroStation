@@ -1,0 +1,75 @@
+{
+ "id": "0a61b5e4-0df4-4119-bc4c-55f061cbac56",
+ "name": "SAMANTHA SANG",
+ "plays": 286,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "samantha",
+   "sang"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:649a89f1-9e64-44d3-997a-5c1c45e8dd52",
+      "name": "Samantha Sang"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "emotion",
+    "acts": 1,
+    "holder": "mbid:a796b92e-c137-4895-9c89-10f900617a4f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:649a89f1-9e64-44d3-997a-5c1c45e8dd52",
+        "name": "Samantha Sang"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:649a89f1-9e64-44d3-997a-5c1c45e8dd52",
+        "name": "Samantha Sang"
+       },
+       {
+        "key": "mbid:bf0f7e29-dfe1-416c-b5c6-f9ebc19ea810",
+        "name": "Bee Gees"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

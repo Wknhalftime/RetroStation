@@ -1,0 +1,26 @@
+{
+ "id": "6da09223-97d4-4226-bbef-6f3886e9ae66",
+ "name": "MIGHTY DUB KATZ",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mighty",
+   "dub",
+   "katz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

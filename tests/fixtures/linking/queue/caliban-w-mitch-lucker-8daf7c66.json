@@ -1,0 +1,34 @@
+{
+ "id": "8daf7c66-3bff-405f-9498-aaef6c10d4a3",
+ "name": "Caliban w/ Mitch Lucker",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "caliban",
+   "w",
+   "mitch",
+   "lucker"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "we are the many",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

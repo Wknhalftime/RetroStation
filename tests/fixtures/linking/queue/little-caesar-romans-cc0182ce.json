@@ -1,0 +1,64 @@
+{
+ "id": "cc0182ce-9642-4f77-ae16-cbfdc718d633",
+ "name": "LITTLE CAESAR/ROMANS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "little",
+   "caesar",
+   "romans"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ff23e04-27c7-4588-81b5-509dfb04d9b3",
+      "name": "Little Caesar & The Romans"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "those oldies but goodies",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ff23e04-27c7-4588-81b5-509dfb04d9b3",
+        "name": "Little Caesar & The Romans"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

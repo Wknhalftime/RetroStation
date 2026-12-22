@@ -1,0 +1,74 @@
+{
+ "id": "9405ac17-7e44-48fe-b2fb-0c33c6f34a47",
+ "name": "ROB ZOMBIE/GHASTLY O",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rob",
+   "zombie",
+   "ghastly",
+   "o"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c995a379-60b9-404b-bd97-a7e2de0751d3",
+      "name": "Rob Zombie"
+     },
+     {
+      "key": "mbid:e27e789b-bd86-49dd-baa7-7d7ee51e16df",
+      "name": "The Ghastly Ones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "halloween she get so mean",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c995a379-60b9-404b-bd97-a7e2de0751d3",
+        "name": "Rob Zombie"
+       },
+       {
+        "key": "mbid:e27e789b-bd86-49dd-baa7-7d7ee51e16df",
+        "name": "The Ghastly Ones"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

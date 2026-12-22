@@ -1,0 +1,64 @@
+{
+ "id": "09581f58-2b29-40cd-8b5b-eb3b8cbc5b14",
+ "name": "BOB MCFADDEN AND DOR",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "mcfadden",
+   "dor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5eafddb-04c9-4ef2-90e5-3f705e87209b",
+      "name": "Bob McFadden & Dor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the mummy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5eafddb-04c9-4ef2-90e5-3f705e87209b",
+        "name": "Bob McFadden & Dor"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

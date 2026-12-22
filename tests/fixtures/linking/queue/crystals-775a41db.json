@@ -1,0 +1,85 @@
+{
+ "id": "775a41db-849d-47bb-ac39-99d493d5093f",
+ "name": "CRYSTALS",
+ "plays": 553,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crystals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c68ea4b4-85ae-481e-8345-959f6cfc1fdc",
+      "name": "The Crystals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "then he kissed me",
+    "acts": 1,
+    "holder": "mbid:3d6e4b6d-2700-458c-9722-9021965a8164",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c68ea4b4-85ae-481e-8345-959f6cfc1fdc",
+        "name": "The Crystals"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c84a5c5b-50eb-4b30-887d-3b7c1790765a",
+        "name": "Crystals"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "da doo ron ron when he",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c68ea4b4-85ae-481e-8345-959f6cfc1fdc",
+        "name": "The Crystals"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

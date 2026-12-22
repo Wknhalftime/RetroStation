@@ -1,0 +1,80 @@
+{
+ "id": "73d8df7a-5420-4575-be1c-51dcdd1cfc87",
+ "name": "SAM PREKOP",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:33175dbe-db6c-4f0b-a4c6-9addcd403186": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sam",
+   "prekop"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:33175dbe-db6c-4f0b-a4c6-9addcd403186",
+      "name": "Sam Prekop"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "two dedications",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:33175dbe-db6c-4f0b-a4c6-9addcd403186",
+        "name": "Sam Prekop"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "dot eye",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:33175dbe-db6c-4f0b-a4c6-9addcd403186",
+        "name": "Sam Prekop"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

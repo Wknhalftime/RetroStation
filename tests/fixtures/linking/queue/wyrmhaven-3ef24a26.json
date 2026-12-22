@@ -1,0 +1,66 @@
+{
+ "id": "3ef24a26-7ef0-499e-9f9c-095b71a740f3",
+ "name": "Wyrmhaven",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wyrmhaven"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:09c4cb9c-7982-4d4c-879f-841707599672",
+      "name": "Wyrmhaven"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "morning star",
+    "acts": 1,
+    "holder": "mbid:dc083bd6-41a3-436e-9e0a-28b4dc773820",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:09c4cb9c-7982-4d4c-879f-841707599672",
+        "name": "Wyrmhaven"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "sacred grove",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

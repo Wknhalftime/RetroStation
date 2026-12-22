@@ -1,0 +1,62 @@
+{
+ "id": "1d4ee0bc-e1de-49bd-8565-39b0b7601f83",
+ "name": "Mental Cruelty",
+ "plays": 38,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mental",
+   "cruelty"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dcd8adcd-ade8-4cf5-871b-ca9eca7b2712",
+      "name": "Mental Cruelty"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ride of the valkyries",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcd8adcd-ade8-4cf5-871b-ca9eca7b2712",
+        "name": "Mental Cruelty"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

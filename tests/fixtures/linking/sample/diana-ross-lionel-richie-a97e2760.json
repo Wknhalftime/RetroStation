@@ -1,0 +1,61 @@
+{
+ "id": "a97e2760-d5a8-4514-988b-6785e8bdd7b3",
+ "name": "DIANA ROSS & LIONEL RICHIE",
+ "plays": 125,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:3cb25fb2-5547-4b05-adec-1a5e37830d46": "right",
+  "mbid:60d41417-feda-4734-bbbf-7dcc30e08a83": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "diana",
+   "ross",
+   "lionel",
+   "richie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3cb25fb2-5547-4b05-adec-1a5e37830d46",
+      "name": "Lionel Richie"
+     },
+     {
+      "key": "mbid:60d41417-feda-4734-bbbf-7dcc30e08a83",
+      "name": "Diana Ross"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "endless love",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

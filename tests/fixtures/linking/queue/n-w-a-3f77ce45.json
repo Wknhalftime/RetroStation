@@ -1,0 +1,37 @@
+{
+ "id": "3f77ce45-2d68-4a7d-a7c9-17c50a23bd05",
+ "name": "N.W.A.",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nwa"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "straight outta compton",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "dopeman",
+    "acts": 1,
+    "holder": "mbid:e54e065f-0ce6-4779-9a9a-afd7b997471f",
+    "hits": []
+   }
+  ]
+ }
+}

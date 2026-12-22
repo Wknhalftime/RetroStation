@@ -1,0 +1,73 @@
+{
+ "id": "d7550ace-09d9-4f1d-92ac-b66d62bf1f86",
+ "name": "ZIGO",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "zigo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:61532f11-d269-4ad0-a835-636e7112031f",
+      "name": "Zigo"
+     },
+     {
+      "key": "mbid:0f7374c1-e0bf-488a-9443-9de3714dceac",
+      "name": "Joan Rochette"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "joan",
+      "rochette"
+     ],
+     "bystanders": [
+      "mbid:0f7374c1-e0bf-488a-9443-9de3714dceac"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sleigh ride f joan rochette",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:61532f11-d269-4ad0-a835-636e7112031f",
+        "name": "Zigo"
+       },
+       {
+        "key": "mbid:0f7374c1-e0bf-488a-9443-9de3714dceac",
+        "name": "Joan Rochette"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

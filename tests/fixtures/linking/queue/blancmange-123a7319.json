@@ -1,0 +1,76 @@
+{
+ "id": "123a7319-7817-4305-9be9-10813c20a007",
+ "name": "BLANCMANGE",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blancmange"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:115930ad-f040-4689-b9ef-0da94dcb63e8",
+      "name": "Blancmange"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "living on the ceiling",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:115930ad-f040-4689-b9ef-0da94dcb63e8",
+        "name": "Blancmange"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "blind vision",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:115930ad-f040-4689-b9ef-0da94dcb63e8",
+        "name": "Blancmange"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "2ce36a0b-f416-47d7-b8a4-b20175ab3859",
+ "name": "Falling In Reverse/Corey Taylor/Serj Tankian",
+ "plays": 82,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "falling",
+   "in",
+   "reverse",
+   "corey",
+   "taylor",
+   "serj",
+   "tankian"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e56ab1ae-1cfa-4d0e-b33b-af31bff677c7",
+      "name": "Falling in Reverse"
+     },
+     {
+      "key": "mbid:15e02679-7a5f-4dd2-850c-5aa6e49d0878",
+      "name": "Corey Taylor"
+     },
+     {
+      "key": "mbid:e471b63c-c3b5-4f62-a971-cd0b2273838f",
+      "name": "Serj Tankian"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "joseph",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e56ab1ae-1cfa-4d0e-b33b-af31bff677c7",
+        "name": "Falling in Reverse"
+       },
+       {
+        "key": "mbid:15e02679-7a5f-4dd2-850c-5aa6e49d0878",
+        "name": "Corey Taylor"
+       },
+       {
+        "key": "mbid:e471b63c-c3b5-4f62-a971-cd0b2273838f",
+        "name": "Serj Tankian"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

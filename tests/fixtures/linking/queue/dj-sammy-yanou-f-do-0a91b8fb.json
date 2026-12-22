@@ -1,0 +1,28 @@
+{
+ "id": "0a91b8fb-ac65-48cc-93ab-30c22dc93ad7",
+ "name": "DJ SAMMY & YANOU F/DO",
+ "plays": 2317,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dj",
+   "sammy",
+   "yanou",
+   "f",
+   "do"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "0d6555b2-2a71-4e0a-8605-c801e0a3db2d",
+ "name": "JESSIE HILL",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jessie",
+   "hill"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d4834145-2ba1-4f6e-803c-50cb1b1ed116",
+      "name": "Jessie Hill"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ooh poo pah doo part ii",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4834145-2ba1-4f6e-803c-50cb1b1ed116",
+        "name": "Jessie Hill"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8348a463-8f7f-4a6b-85b4-d092cc922a44",
+        "name": "Jessie Hill"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

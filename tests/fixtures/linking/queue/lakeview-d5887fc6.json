@@ -1,0 +1,72 @@
+{
+ "id": "d5887fc6-940a-44eb-b68d-ebafc32fce7e",
+ "name": "LAKEVIEW",
+ "plays": 48,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lakeview"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:82c0bfc1-5b8a-44a3-981f-87448604d181",
+      "name": "Lakeview"
+     },
+     {
+      "key": "mbid:cd7df2ab-c974-4438-b440-baf38332d7aa",
+      "name": "Gideon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "gideon"
+     ],
+     "bystanders": [
+      "mbid:cd7df2ab-c974-4438-b440-baf38332d7aa"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "money where your mouth is",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82c0bfc1-5b8a-44a3-981f-87448604d181",
+        "name": "Lakeview"
+       },
+       {
+        "key": "mbid:cd7df2ab-c974-4438-b440-baf38332d7aa",
+        "name": "Gideon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "641cf957-6e17-45db-983f-eac22ce9432c",
+ "name": "DADDY DEWDROP",
+ "plays": 151,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "daddy",
+   "dewdrop"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f33acee8-e97e-4c3f-8e1c-ec13a92dfc10",
+      "name": "Daddy Dewdrop"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chick a boom dont ya jes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f33acee8-e97e-4c3f-8e1c-ec13a92dfc10",
+        "name": "Daddy Dewdrop"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

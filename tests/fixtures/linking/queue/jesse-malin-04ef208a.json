@@ -1,0 +1,78 @@
+{
+ "id": "04ef208a-ad65-4b7b-a242-bed0354e87af",
+ "name": "JESSE MALIN",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jesse",
+   "malin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:db0fc330-1fa1-43f8-a33f-33eaf6a97d78",
+      "name": "Jesse Malin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "queen of the underworld",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db0fc330-1fa1-43f8-a33f-33eaf6a97d78",
+        "name": "Jesse Malin"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "almost grown",
+    "acts": 1,
+    "holder": "mbid:592a3b6d-c42b-4567-99c9-ecf63bd66499",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db0fc330-1fa1-43f8-a33f-33eaf6a97d78",
+        "name": "Jesse Malin"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

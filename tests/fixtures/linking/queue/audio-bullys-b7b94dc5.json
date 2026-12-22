@@ -1,0 +1,78 @@
+{
+ "id": "b7b94dc5-50a3-4bc8-ade0-510f577cd079",
+ "name": "AUDIO BULLYS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "audio",
+   "bullys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5dd0da33-5161-4378-8fca-aecf5840097e",
+      "name": "Audio Bullys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "take you there",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5dd0da33-5161-4378-8fca-aecf5840097e",
+        "name": "Audio Bullys"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the things",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5dd0da33-5161-4378-8fca-aecf5840097e",
+        "name": "Audio Bullys"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

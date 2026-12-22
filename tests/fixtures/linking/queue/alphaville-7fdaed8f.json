@@ -1,0 +1,89 @@
+{
+ "id": "7fdaed8f-d932-4253-97a0-92b3b4d49d17",
+ "name": "ALPHAVILLE",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "alphaville"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:31aa6f87-8d00-4ae9-a5cc-6d7eeea109d2",
+      "name": "Alphaville"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "big in japan",
+    "acts": 1,
+    "holder": "mbid:c3aeb863-7b26-4388-94e8-5a240f2be21b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:31aa6f87-8d00-4ae9-a5cc-6d7eeea109d2",
+        "name": "Alphaville"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "summer rain",
+    "acts": 1,
+    "holder": "mbid:83ae615f-b54a-4a80-8ab0-1de96820dd80",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:31aa6f87-8d00-4ae9-a5cc-6d7eeea109d2",
+        "name": "Alphaville"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:31aa6f87-8d00-4ae9-a5cc-6d7eeea109d2",
+        "name": "Alphaville"
+       },
+       {
+        "key": "mbid:8cca6de3-a9b1-43ca-8f1e-9af926eb5132",
+        "name": "Deutsches Filmorchester Babelsberg"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

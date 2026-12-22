@@ -1,0 +1,64 @@
+{
+ "id": "46680eeb-aa34-4f03-ae50-7620c9861fc3",
+ "name": "ALIVE & KICKING",
+ "plays": 225,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "alive",
+   "kicking"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a3dc65be-156c-454e-b9b9-3d16d22d4050",
+      "name": "Alive ’n Kickin’"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": true,
+     "leftovers": [
+      "n"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tighter tighter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a3dc65be-156c-454e-b9b9-3d16d22d4050",
+        "name": "Alive ’n Kickin’"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

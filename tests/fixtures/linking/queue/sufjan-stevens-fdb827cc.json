@@ -1,0 +1,78 @@
+{
+ "id": "fdb827cc-70d3-490c-824c-b1fcd980cf9e",
+ "name": "SUFJAN STEVENS",
+ "plays": 98,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sufjan",
+   "stevens"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:01d3c51b-9b98-418a-8d8e-37f6fab59d8c",
+      "name": "Sufjan Stevens"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what goes on",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01d3c51b-9b98-418a-8d8e-37f6fab59d8c",
+        "name": "Sufjan Stevens"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "get behind me santa",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01d3c51b-9b98-418a-8d8e-37f6fab59d8c",
+        "name": "Sufjan Stevens"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "bb0e64aa-0e52-40b1-aa32-ae022e1c098f",
+ "name": "MAN MADE MACHINE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "man",
+   "made",
+   "machine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

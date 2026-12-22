@@ -1,0 +1,62 @@
+{
+ "id": "20f82c37-4ba8-4488-8d20-0e20d070a847",
+ "name": "CITY SLEEPS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "city",
+   "sleeps"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:330cc5de-1742-443d-963f-3e41a2222a80",
+      "name": "City Sleeps"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "prototype",
+    "acts": 1,
+    "holder": "mbid:73fdb566-a9b1-494c-9f32-51768ec9fd27",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:330cc5de-1742-443d-963f-3e41a2222a80",
+        "name": "City Sleeps"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

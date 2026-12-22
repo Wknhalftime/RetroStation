@@ -1,0 +1,62 @@
+{
+ "id": "070f9e9a-e408-4262-82e5-1f560851a741",
+ "name": "TOSHI REAGON",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "toshi",
+   "reagon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5781efb-929d-4aef-86f3-5cb034759a3f",
+      "name": "Toshi Reagon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "just what i needed",
+    "acts": 1,
+    "holder": "mbid:092b603f-eb4c-4958-b10e-02420de5885b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5781efb-929d-4aef-86f3-5cb034759a3f",
+        "name": "Toshi Reagon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

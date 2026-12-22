@@ -1,0 +1,78 @@
+{
+ "id": "cddaba9b-da77-471c-a8f1-b7cb0b2ab6c2",
+ "name": "FREDDY CANNON",
+ "plays": 297,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "freddy",
+   "cannon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:48c723b1-5044-4063-a934-b6a7602181b1",
+      "name": "Freddy Cannon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "palisades park",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:48c723b1-5044-4063-a934-b6a7602181b1",
+        "name": "Freddy Cannon"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "abigail beecher",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:48c723b1-5044-4063-a934-b6a7602181b1",
+        "name": "Freddy Cannon"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

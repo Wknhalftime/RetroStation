@@ -1,0 +1,79 @@
+{
+ "id": "e5780ea5-10a0-4cfc-970d-3ab28d16de21",
+ "name": "BLONDIE/DOORS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blondie",
+   "doors"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4d2956d1-a3f7-44bb-9a41-67563e1a0c94",
+      "name": "Blondie"
+     },
+     {
+      "key": "mbid:9efff43b-3b29-4082-824e-bc82f646f93d",
+      "name": "The Doors"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rapture riders",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4d2956d1-a3f7-44bb-9a41-67563e1a0c94",
+        "name": "Blondie"
+       },
+       {
+        "key": "mbid:9efff43b-3b29-4082-824e-bc82f646f93d",
+        "name": "The Doors"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4d2956d1-a3f7-44bb-9a41-67563e1a0c94",
+        "name": "Blondie"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

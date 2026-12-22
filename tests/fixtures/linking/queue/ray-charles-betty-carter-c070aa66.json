@@ -1,0 +1,27 @@
+{
+ "id": "c070aa66-d8b3-4221-884d-90f2ec8d6c98",
+ "name": "RAY CHARLES/BETTY CARTER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ray",
+   "charles",
+   "betty",
+   "carter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

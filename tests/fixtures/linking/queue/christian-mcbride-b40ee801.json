@@ -1,0 +1,71 @@
+{
+ "id": "b40ee801-59af-471b-a2ad-0f4aa3adf13c",
+ "name": "CHRISTIAN MCBRIDE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "christian",
+   "mcbride"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6035000d-b53b-4b01-b5a0-a7572c34e806",
+      "name": "Christian McBride"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "aja",
+    "acts": 1,
+    "holder": "mbid:e01c3376-15fa-40d7-b747-5f219bdefdd7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6035000d-b53b-4b01-b5a0-a7572c34e806",
+        "name": "Christian McBride"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3e17bfa0-1e33-4d00-ab0b-f343bf6accc5",
+        "name": "Christian McBride Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

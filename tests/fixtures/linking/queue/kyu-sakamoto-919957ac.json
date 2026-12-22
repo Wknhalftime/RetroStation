@@ -1,0 +1,63 @@
+{
+ "id": "919957ac-1098-4c54-99d2-07a0d70422cc",
+ "name": "KYU SAKAMOTO",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kyu",
+   "sakamoto"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ec79fc88-5258-48c5-8a58-c06419911e01",
+      "name": "坂本九"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "banbenjiu"
+     ],
+     "bystanders": [
+      "mbid:ec79fc88-5258-48c5-8a58-c06419911e01"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sukiyaki",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec79fc88-5258-48c5-8a58-c06419911e01",
+        "name": "坂本九"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

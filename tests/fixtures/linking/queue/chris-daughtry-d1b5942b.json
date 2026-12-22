@@ -1,0 +1,25 @@
+{
+ "id": "d1b5942b-5f78-453a-b7bd-c20c0b50270b",
+ "name": "CHRIS DAUGHTRY",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chris",
+   "daughtry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

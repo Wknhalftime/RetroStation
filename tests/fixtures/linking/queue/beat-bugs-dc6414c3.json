@@ -1,0 +1,121 @@
+{
+ "id": "dc6414c3-3506-4f50-8463-76386436b3af",
+ "name": "BEAT BUGS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "beat",
+   "bugs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0e4ea06e-2e6c-48fb-9034-dc93bda3112a",
+      "name": "The Beat Bugs"
+     },
+     {
+      "key": "mbid:6c8b9855-ba8b-48f9-ac1d-42167f7f7b18",
+      "name": "The Shins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "shins"
+     ],
+     "bystanders": [
+      "mbid:6c8b9855-ba8b-48f9-ac1d-42167f7f7b18"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:0e4ea06e-2e6c-48fb-9034-dc93bda3112a",
+      "name": "The Beat Bugs"
+     },
+     {
+      "key": "mbid:2f548675-008d-4332-876c-108b0c7ab9c5",
+      "name": "Sia"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "sia"
+     ],
+     "bystanders": [
+      "mbid:2f548675-008d-4332-876c-108b0c7ab9c5"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the word f shins",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0e4ea06e-2e6c-48fb-9034-dc93bda3112a",
+        "name": "The Beat Bugs"
+       },
+       {
+        "key": "mbid:6c8b9855-ba8b-48f9-ac1d-42167f7f7b18",
+        "name": "The Shins"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "blackbird f sia",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0e4ea06e-2e6c-48fb-9034-dc93bda3112a",
+        "name": "The Beat Bugs"
+       },
+       {
+        "key": "mbid:2f548675-008d-4332-876c-108b0c7ab9c5",
+        "name": "Sia"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

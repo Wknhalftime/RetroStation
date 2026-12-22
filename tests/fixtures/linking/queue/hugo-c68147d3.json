@@ -1,0 +1,99 @@
+{
+ "id": "c68147d3-5522-435a-bc1c-ed37d3589d81",
+ "name": "HUGO",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hugo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:266dcea9-a345-4c0a-aea5-a16a34a7131b",
+      "name": "Hugo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "99 problems",
+    "acts": 1,
+    "holder": "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:266dcea9-a345-4c0a-aea5-a16a34a7131b",
+        "name": "Hugo"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0888d575-d310-4da6-94e4-4b22dd4b2a80",
+        "name": "Shultz & The I.C."
+       },
+       {
+        "key": "mbid:266dcea9-a345-4c0a-aea5-a16a34a7131b",
+        "name": "Hugo"
+       },
+       {
+        "key": "mbid:f82bcf78-5b69-4622-a5ef-73800768d9ac",
+        "name": "JAŸ-Z"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:21f39bff-fdec-4424-8ad7-86207565d571",
+        "name": "Hugo Wolf"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:266dcea9-a345-4c0a-aea5-a16a34a7131b",
+        "name": "Hugo"
+       },
+       {
+        "key": "mbid:25ed9229-ebc8-4f73-9347-66b621240523",
+        "name": "JPOD"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

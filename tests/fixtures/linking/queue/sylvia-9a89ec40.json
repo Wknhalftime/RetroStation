@@ -1,0 +1,80 @@
+{
+ "id": "9a89ec40-1a0b-446d-b41f-1cf7338bb4f5",
+ "name": "SYLVIA",
+ "plays": 105,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sylvia"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8fac43da-1553-4b36-a77c-344726f3a674",
+      "name": "Sylvia Robinson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "robinson"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pillow talk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8fac43da-1553-4b36-a77c-344726f3a674",
+        "name": "Sylvia Robinson"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:47e5e2ec-7a3f-4dca-ab11-0e99362acbe4",
+        "name": "Sylvia"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:92e54433-9770-4198-8547-9a4635d750cf",
+        "name": "Sylvia"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

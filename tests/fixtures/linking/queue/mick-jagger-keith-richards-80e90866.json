@@ -1,0 +1,34 @@
+{
+ "id": "80e90866-3479-4b5d-b838-3d084b983e93",
+ "name": "MICK JAGGER/KEITH RICHARDS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mick",
+   "jagger",
+   "keith",
+   "richards"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "salt of the earth live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "0135d1b2-e60e-46a8-b707-62b390293bc7",
+ "name": "DAVID JOHANSEN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "johansen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3cb2ba2a-81f9-49b6-8e9d-71dcf5fb56cc",
+      "name": "David Johansen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "funky but chic",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3cb2ba2a-81f9-49b6-8e9d-71dcf5fb56cc",
+        "name": "David Johansen"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   }
+  ]
+ }
+}

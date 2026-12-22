@@ -1,0 +1,95 @@
+{
+ "id": "932c33c6-3614-4ce0-aa87-bab43bbf30ac",
+ "name": "DAVID FORD",
+ "plays": 73,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "ford"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0ac9107b-d659-4030-82d8-93772a6ce487",
+      "name": "David Ford"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i dont care what you call me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0ac9107b-d659-4030-82d8-93772a6ce487",
+        "name": "David Ford"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "state of the union",
+    "acts": 1,
+    "holder": "mbid:606bf117-494f-4864-891f-09d63ff6aa4b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0ac9107b-d659-4030-82d8-93772a6ce487",
+        "name": "David Ford"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0ac9107b-d659-4030-82d8-93772a6ce487",
+        "name": "David Ford"
+       },
+       {
+        "key": "mbid:f52e7937-8237-477a-9ec5-f4fa0cb7a124",
+        "name": "Millionaire"
+       },
+       {
+        "key": "mbid:430c128b-9559-4a9e-8d18-43240ee67f74",
+        "name": "The Victorian English Gentlemens Club"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

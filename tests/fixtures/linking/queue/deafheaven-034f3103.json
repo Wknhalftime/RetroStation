@@ -1,0 +1,76 @@
+{
+ "id": "034f3103-920c-4cfb-bdbd-1206535ad38c",
+ "name": "DEAFHEAVEN",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "deafheaven"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f4ccf6c5-ad41-4f8f-bb9e-6e2c6ad23302",
+      "name": "Deafheaven"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "magnolia",
+    "acts": 1,
+    "holder": "mbid:4b0be624-6b87-47e8-bbf0-588a2c6c0439",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4ccf6c5-ad41-4f8f-bb9e-6e2c6ad23302",
+        "name": "Deafheaven"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "brought to the water",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4ccf6c5-ad41-4f8f-bb9e-6e2c6ad23302",
+        "name": "Deafheaven"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

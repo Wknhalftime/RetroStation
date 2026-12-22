@@ -1,0 +1,74 @@
+{
+ "id": "1790d9a5-2a64-4e55-9853-d26652ea3246",
+ "name": "LINDA RONSTADT/JAMES INGRAM",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "linda",
+   "ronstadt",
+   "james",
+   "ingram"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+      "name": "Linda Ronstadt"
+     },
+     {
+      "key": "mbid:1c9d555e-d20a-46d9-93a3-bf7e0d263ece",
+      "name": "James Ingram"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "somewhere out there",
+    "acts": 1,
+    "holder": "mbid:78661da3-894c-4947-a34b-fb7edf585d9b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+        "name": "Linda Ronstadt"
+       },
+       {
+        "key": "mbid:1c9d555e-d20a-46d9-93a3-bf7e0d263ece",
+        "name": "James Ingram"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

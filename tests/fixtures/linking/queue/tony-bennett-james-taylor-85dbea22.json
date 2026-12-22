@@ -1,0 +1,74 @@
+{
+ "id": "85dbea22-39cb-457e-b0f7-52f910c6fdb0",
+ "name": "TONY BENNETT/JAMES TAYLOR",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tony",
+   "bennett",
+   "james",
+   "taylor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8be0594f-8c13-46bb-ab06-f93ffba5c776",
+      "name": "Tony Bennett"
+     },
+     {
+      "key": "mbid:107d0c22-d051-4d98-8206-4e14de02132a",
+      "name": "James Taylor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "put on a happy face",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8be0594f-8c13-46bb-ab06-f93ffba5c776",
+        "name": "Tony Bennett"
+       },
+       {
+        "key": "mbid:107d0c22-d051-4d98-8206-4e14de02132a",
+        "name": "James Taylor"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

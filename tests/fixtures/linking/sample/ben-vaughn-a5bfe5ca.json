@@ -1,0 +1,80 @@
+{
+ "id": "a5bfe5ca-b9af-4659-84b5-f5210bfca17e",
+ "name": "BEN VAUGHN",
+ "plays": 47,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:d7a2fd5e-783a-4d5c-893d-4d3fbf249812": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ben",
+   "vaughn"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d7a2fd5e-783a-4d5c-893d-4d3fbf249812",
+      "name": "Ben Vaughn"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blues from nowhere",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d7a2fd5e-783a-4d5c-893d-4d3fbf249812",
+        "name": "Ben Vaughn"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "brushfire",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d7a2fd5e-783a-4d5c-893d-4d3fbf249812",
+        "name": "Ben Vaughn"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

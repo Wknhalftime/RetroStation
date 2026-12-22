@@ -1,0 +1,106 @@
+{
+ "id": "204f9123-f87e-401c-9664-d51c27f82736",
+ "name": "PUBLIC SERVICE BROADCASTING",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "public",
+   "service",
+   "broadcasting"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:93834e82-3a0b-4ec2-a2e4-6eca0a497e6d",
+      "name": "Public Service Broadcasting"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "progress f tracyanne campbell",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:93834e82-3a0b-4ec2-a2e4-6eca0a497e6d",
+        "name": "Public Service Broadcasting"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:93834e82-3a0b-4ec2-a2e4-6eca0a497e6d",
+        "name": "Public Service Broadcasting"
+       },
+       {
+        "key": "mbid:4b10d405-48cb-4bf3-b7d0-98b509428f41",
+        "name": "Tracyanne Campbell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "they gave me a lamp",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:93834e82-3a0b-4ec2-a2e4-6eca0a497e6d",
+        "name": "Public Service Broadcasting"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:93834e82-3a0b-4ec2-a2e4-6eca0a497e6d",
+        "name": "Public Service Broadcasting"
+       },
+       {
+        "key": "mbid:c874cf9c-e925-4a76-956c-824a1110526b",
+        "name": "Haiku Salut"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "453d8d9e-8253-46bf-aaf4-e3213cccf25e",
+ "name": "KLEZMATICS",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "klezmatics"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:af6c7228-bcc2-42a5-9129-42071bacd43e",
+      "name": "The Klezmatics"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mermaids avenue",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af6c7228-bcc2-42a5-9129-42071bacd43e",
+        "name": "The Klezmatics"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "gonna get through this world",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af6c7228-bcc2-42a5-9129-42071bacd43e",
+        "name": "The Klezmatics"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

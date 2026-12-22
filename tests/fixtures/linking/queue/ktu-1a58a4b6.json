@@ -1,0 +1,60 @@
+{
+ "id": "1a58a4b6-f3fc-4944-84a0-bd9c06432168",
+ "name": "KTU",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ktu"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:810169c1-d636-42f4-afa5-f3dde3fda1c0",
+      "name": "KTU"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "absinthe",
+    "acts": 1,
+    "holder": "mbid:214d84a5-e9e5-4432-af95-8c84da7ba4c0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:810169c1-d636-42f4-afa5-f3dde3fda1c0",
+        "name": "KTU"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

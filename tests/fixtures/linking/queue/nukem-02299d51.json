@@ -1,0 +1,76 @@
+{
+ "id": "02299d51-9e69-450e-aa06-2ba2f6a85cfb",
+ "name": "Nukem",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nukem"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8ab24b93-0df4-42ed-a184-7524dc5f3891",
+      "name": "Nukem"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tactics of terror",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8ab24b93-0df4-42ed-a184-7524dc5f3891",
+        "name": "Nukem"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "torture murder mutilate",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8ab24b93-0df4-42ed-a184-7524dc5f3891",
+        "name": "Nukem"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

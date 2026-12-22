@@ -1,0 +1,98 @@
+{
+ "id": "60f710e2-6a1f-4659-a151-5b7d85cce166",
+ "name": "PIL",
+ "plays": 35,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pil"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:68950696-ee9a-49b2-a8c2-d1d6c19355cc",
+      "name": "Public Image Ltd"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "public",
+      "image",
+      "ltd"
+     ],
+     "bystanders": [
+      "mbid:68950696-ee9a-49b2-a8c2-d1d6c19355cc"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "seattle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:68950696-ee9a-49b2-a8c2-d1d6c19355cc",
+        "name": "Public Image Ltd"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "this is not a love song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:68950696-ee9a-49b2-a8c2-d1d6c19355cc",
+        "name": "Public Image Ltd"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0a6eb8ac-43e2-4f51-8c2f-b978b96fa8ed",
+        "name": "Paco Pil"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a18b5556-4feb-47c9-afbb-a64c633d8bad",
+        "name": "Pil"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

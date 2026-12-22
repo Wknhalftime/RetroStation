@@ -1,0 +1,78 @@
+{
+ "id": "736cf8c9-ee6e-4695-8ec3-ab579f0fa78b",
+ "name": "JAMIE CULLUM",
+ "plays": 167,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jamie",
+   "cullum"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b10806de-2198-4313-af6a-13df4acb912f",
+      "name": "Jamie Cullum"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "get your way",
+      "acts": 1
+     },
+     {
+      "title": "all at sea",
+      "acts": 1
+     },
+     {
+      "title": "london skies",
+      "acts": 1
+     },
+     {
+      "title": "wind cries mary",
+      "acts": 1
+     },
+     {
+      "title": "twentysomething",
+      "acts": 1
+     },
+     {
+      "title": "i get a kick out of you",
+      "acts": 2
+     },
+     {
+      "title": "oh god",
+      "acts": 1
+     },
+     {
+      "title": "singin in the rain",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

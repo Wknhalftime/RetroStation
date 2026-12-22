@@ -1,0 +1,139 @@
+{
+ "id": "73087063-3587-49a5-b031-3690f3dea7f1",
+ "name": "EASY STAR ALL-STARS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "easy",
+   "star",
+   "all-stars"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0cee95e3-a61d-4cd1-a39c-75464a05b606",
+      "name": "Easy Star All-Stars"
+     },
+     {
+      "key": "mbid:29730ee3-e1c7-4e28-9ccd-3a0e6b0e8103",
+      "name": "Toots & The Maytals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "toots",
+      "maytals"
+     ],
+     "bystanders": [
+      "mbid:29730ee3-e1c7-4e28-9ccd-3a0e6b0e8103"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:0cee95e3-a61d-4cd1-a39c-75464a05b606",
+      "name": "Easy Star All-Stars"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "let down f toots and the maytals",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0cee95e3-a61d-4cd1-a39c-75464a05b606",
+        "name": "Easy Star All-Stars"
+       },
+       {
+        "key": "mbid:29730ee3-e1c7-4e28-9ccd-3a0e6b0e8103",
+        "name": "Toots & The Maytals"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0cee95e3-a61d-4cd1-a39c-75464a05b606",
+        "name": "Easy Star All-Stars"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "money f gary pine and dollarman",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0cee95e3-a61d-4cd1-a39c-75464a05b606",
+        "name": "Easy Star All-Stars"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0cee95e3-a61d-4cd1-a39c-75464a05b606",
+        "name": "Easy Star All-Stars"
+       },
+       {
+        "key": "mbid:5871b8a4-c00f-4546-bf3b-c4297e51dd1a",
+        "name": "Gary Pine"
+       },
+       {
+        "key": "mbid:70c5f4d1-53f8-4847-8559-65dc4043eae5",
+        "name": "Dollarman"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

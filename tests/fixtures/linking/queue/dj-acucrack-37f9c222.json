@@ -1,0 +1,75 @@
+{
+ "id": "37f9c222-11f7-4b16-b30b-269fcef0f453",
+ "name": "DJ ACUCRACK",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dj",
+   "acucrack"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c4af78f1-2e9b-4c1d-a11c-172ebf833fd7",
+      "name": "DJ? Acucrack"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "so to speak",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c4af78f1-2e9b-4c1d-a11c-172ebf833fd7",
+        "name": "DJ? Acucrack"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c4af78f1-2e9b-4c1d-a11c-172ebf833fd7",
+        "name": "DJ? Acucrack"
+       },
+       {
+        "key": "mbid:6bd8a28a-590a-4d63-9a89-ea939da73035",
+        "name": "Toni Halliday"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

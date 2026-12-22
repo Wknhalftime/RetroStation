@@ -1,0 +1,113 @@
+{
+ "id": "e664481c-04f1-47c2-b4d6-45fd3e0f035d",
+ "name": "WAYLON JENNINGS",
+ "plays": 21,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "waylon",
+   "jennings"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1a46826b-4d73-4e04-8590-f36c9d832f9e",
+      "name": "Waylon Jennings"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "theme from the dukes of",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a46826b-4d73-4e04-8590-f36c9d832f9e",
+        "name": "Waylon Jennings"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "are you sure hank done it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a46826b-4d73-4e04-8590-f36c9d832f9e",
+        "name": "Waylon Jennings"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1a46826b-4d73-4e04-8590-f36c9d832f9e",
+        "name": "Waylon Jennings"
+       },
+       {
+        "key": "mbid:1d8010a0-b642-4c8f-9c8d-8dc66b7bb81a",
+        "name": "Hank Williams, Jr."
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1a46826b-4d73-4e04-8590-f36c9d832f9e",
+        "name": "Waylon Jennings"
+       },
+       {
+        "key": "mbid:668fd73c-bf54-4310-a139-305517f05311",
+        "name": "Willie Nelson"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:45716fc0-8e06-4143-a47b-327a7906ffb4",
+        "name": "Waylon Jennings & Willie Nelson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

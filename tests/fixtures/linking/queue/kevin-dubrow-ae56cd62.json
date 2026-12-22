@@ -1,0 +1,92 @@
+{
+ "id": "ae56cd62-4934-4601-9aa2-7e18aa704de8",
+ "name": "KEVIN DUBROW",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kevin",
+   "dubrow"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1bd46e69-72af-4fae-9c67-c9b83f77e99f",
+      "name": "Kevin DuBrow"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "welcome to the jungle",
+    "acts": 1,
+    "holder": "mbid:eeb1195b-f213-4ce1-b28c-8565211f8e43",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1bd46e69-72af-4fae-9c67-c9b83f77e99f",
+        "name": "Kevin DuBrow"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1bd46e69-72af-4fae-9c67-c9b83f77e99f",
+        "name": "Kevin DuBrow"
+       },
+       {
+        "key": "mbid:57727779-9d33-40f8-afe5-74e955e845a5",
+        "name": "Tracii Guns"
+       },
+       {
+        "key": "mbid:d3f83561-cab4-4930-a5b1-18145c34ccff",
+        "name": "Gilby Clarke"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d3f83561-cab4-4930-a5b1-18145c34ccff",
+        "name": "Gilby Clarke"
+       },
+       {
+        "key": "mbid:1bd46e69-72af-4fae-9c67-c9b83f77e99f",
+        "name": "Kevin DuBrow"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

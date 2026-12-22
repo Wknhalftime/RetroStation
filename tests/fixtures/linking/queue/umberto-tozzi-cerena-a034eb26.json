@@ -1,0 +1,26 @@
+{
+ "id": "a034eb26-37a0-4695-b6e3-0fb865187f2e",
+ "name": "UMBERTO TOZZI/CERENA",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "umberto",
+   "tozzi",
+   "cerena"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

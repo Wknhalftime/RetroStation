@@ -1,0 +1,60 @@
+{
+ "id": "31329606-cc43-41b1-ad14-1dd2b0a9bc42",
+ "name": "Kilgore",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kilgore"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fdce027b-dad8-4a88-92fc-001d8588dae3",
+      "name": "Kilgore"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "steamroller",
+    "acts": 1,
+    "holder": "mbid:107d0c22-d051-4d98-8206-4e14de02132a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fdce027b-dad8-4a88-92fc-001d8588dae3",
+        "name": "Kilgore"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

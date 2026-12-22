@@ -1,0 +1,82 @@
+{
+ "id": "2b99a520-03ca-4b5a-b8f9-96d54414d1c3",
+ "name": "PAUL BUTTERFIELD BLUES BAND",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "butterfield",
+   "blues",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:20dcf3aa-c313-4f24-acd4-461327a76a73",
+      "name": "The Paul Butterfield Blues Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "born in chicago",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:20dcf3aa-c313-4f24-acd4-461327a76a73",
+        "name": "The Paul Butterfield Blues Band"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "blues with a feeling",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:20dcf3aa-c313-4f24-acd4-461327a76a73",
+        "name": "The Paul Butterfield Blues Band"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "4cfa281b-e6cd-4a49-8018-7d30f53185d2",
+ "name": "GENERATION X",
+ "plays": 7,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:4c141ecd-23f9-4881-9a8c-27e7e7af708c": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "generation",
+   "x"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4c141ecd-23f9-4881-9a8c-27e7e7af708c",
+      "name": "Generation X"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ready steady go",
+    "acts": 1,
+    "holder": "mbid:b7c8b4be-833b-4545-bfa2-87d09e61282f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c141ecd-23f9-4881-9a8c-27e7e7af708c",
+        "name": "Generation X"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "one hundred punks",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c141ecd-23f9-4881-9a8c-27e7e7af708c",
+        "name": "Generation X"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "aa2ea402-5218-4d57-91b4-4a465b2fd922",
+ "name": "NOFX",
+ "plays": 30,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:dcaa4f81-bfb7-44eb-8594-4e74f004b6e4": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nofx"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dcaa4f81-bfb7-44eb-8594-4e74f004b6e4",
+      "name": "NOFX"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bottles to the ground",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcaa4f81-bfb7-44eb-8594-4e74f004b6e4",
+        "name": "NOFX"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "franco un american",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcaa4f81-bfb7-44eb-8594-4e74f004b6e4",
+        "name": "NOFX"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

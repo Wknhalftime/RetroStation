@@ -1,0 +1,78 @@
+{
+ "id": "76b5ef29-15ac-4257-8c6d-d0b162fc8473",
+ "name": "MAJOR LANCE",
+ "plays": 55,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "major",
+   "lance"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3f8b614b-cfc5-463e-a3f1-c6efdb26b443",
+      "name": "Major Lance"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "um um um um um um",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3f8b614b-cfc5-463e-a3f1-c6efdb26b443",
+        "name": "Major Lance"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "the monkey time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3f8b614b-cfc5-463e-a3f1-c6efdb26b443",
+        "name": "Major Lance"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

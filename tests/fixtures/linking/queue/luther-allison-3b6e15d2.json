@@ -1,0 +1,78 @@
+{
+ "id": "3b6e15d2-6190-4835-a012-ba15f00d5bdf",
+ "name": "LUTHER ALLISON",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "luther",
+   "allison"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:11cb567e-ecac-4226-8944-f862440e8bca",
+      "name": "Luther Allison"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "soul fixin man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:11cb567e-ecac-4226-8944-f862440e8bca",
+        "name": "Luther Allison"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "low down and dirty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:11cb567e-ecac-4226-8944-f862440e8bca",
+        "name": "Luther Allison"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

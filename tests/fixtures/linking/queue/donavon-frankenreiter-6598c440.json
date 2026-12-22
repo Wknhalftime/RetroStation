@@ -1,0 +1,78 @@
+{
+ "id": "6598c440-a5c0-4ab4-b260-78d25112f677",
+ "name": "DONAVON FRANKENREITER",
+ "plays": 31,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "donavon",
+   "frankenreiter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cf66ee44-360b-445e-bfb8-e20e69325742",
+      "name": "Donavon Frankenreiter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "move by yourself",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf66ee44-360b-445e-bfb8-e20e69325742",
+        "name": "Donavon Frankenreiter"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "girl like you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf66ee44-360b-445e-bfb8-e20e69325742",
+        "name": "Donavon Frankenreiter"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

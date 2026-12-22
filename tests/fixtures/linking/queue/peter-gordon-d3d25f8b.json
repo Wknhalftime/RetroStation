@@ -1,0 +1,78 @@
+{
+ "id": "d3d25f8b-238f-4772-90e2-457bca44f888",
+ "name": "PETER & GORDON",
+ "plays": 671,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peter",
+   "gordon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cf1573d6-b9e3-4e93-ae74-7c18886acf06",
+      "name": "Peter & Gordon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i go to pieces",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf1573d6-b9e3-4e93-ae74-7c18886acf06",
+        "name": "Peter & Gordon"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   },
+   {
+    "title": "a world without love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cf1573d6-b9e3-4e93-ae74-7c18886acf06",
+        "name": "Peter & Gordon"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

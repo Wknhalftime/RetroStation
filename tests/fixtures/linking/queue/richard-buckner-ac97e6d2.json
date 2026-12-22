@@ -1,0 +1,78 @@
+{
+ "id": "ac97e6d2-c0d4-4241-86ff-69f428710fa7",
+ "name": "RICHARD BUCKNER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "richard",
+   "buckner"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fec02932-60cd-46ee-a70c-05c07905ae77",
+      "name": "Richard Buckner"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "town",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fec02932-60cd-46ee-a70c-05c07905ae77",
+        "name": "Richard Buckner"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "a chance counsel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fec02932-60cd-46ee-a70c-05c07905ae77",
+        "name": "Richard Buckner"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

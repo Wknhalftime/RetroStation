@@ -1,0 +1,58 @@
+{
+ "id": "5c37d1f0-c31b-4eee-aea0-bf2a02658774",
+ "name": "PEABO BRYSON/ROBERTA FLACK",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peabo",
+   "bryson",
+   "roberta",
+   "flack"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5298bbcb-7330-49bf-a780-2d757f10a20a",
+      "name": "Roberta Flack"
+     },
+     {
+      "key": "mbid:b8170690-3a95-42e4-adef-afc9576ed90c",
+      "name": "Peabo Bryson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "tonight i celebrate my love",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

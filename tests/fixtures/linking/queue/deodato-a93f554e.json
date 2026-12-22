@@ -1,0 +1,62 @@
+{
+ "id": "a93f554e-bd93-4a46-9975-dfbab41e136f",
+ "name": "DEODATO",
+ "plays": 122,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "deodato"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4b6d948c-372d-44e0-ba09-a649cc0e5c76",
+      "name": "Eumir Deodato"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "eumir"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "also sprach zarathustra",
+    "acts": 1,
+    "holder": "mbid:01809552-4f87-45b0-afff-2c6f0730a3be",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b6d948c-372d-44e0-ba09-a649cc0e5c76",
+        "name": "Eumir Deodato"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

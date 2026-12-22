@@ -1,0 +1,73 @@
+{
+ "id": "6c80f1a4-7cb4-44a3-a4c2-fb5c10f3b985",
+ "name": "SEEYOUSPACECOWBOY",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "seeyouspacecowboy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5544d5e5-6260-4658-b4b6-d94638876b81",
+      "name": "SeeYouSpaceCowboy"
+     },
+     {
+      "key": "mbid:bb724584-25e0-4388-b00d-c477a3c97fad",
+      "name": "Courtney LaPlante"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "courtney",
+      "laplante"
+     ],
+     "bystanders": [
+      "mbid:bb724584-25e0-4388-b00d-c477a3c97fad"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "to the dance f c laplante",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5544d5e5-6260-4658-b4b6-d94638876b81",
+        "name": "SeeYouSpaceCowboy"
+       },
+       {
+        "key": "mbid:bb724584-25e0-4388-b00d-c477a3c97fad",
+        "name": "Courtney LaPlante"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

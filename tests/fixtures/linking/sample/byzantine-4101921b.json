@@ -1,0 +1,54 @@
+{
+ "id": "4101921b-806f-4998-afec-f5eed9f13784",
+ "name": "BYZANTINE",
+ "plays": 25,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:c7c34822-0676-41a3-a6ed-85da8c778f55": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "byzantine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c7c34822-0676-41a3-a6ed-85da8c778f55",
+      "name": "Byzantine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "a curious lot",
+      "acts": 1
+     },
+     {
+      "title": "justinian code",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

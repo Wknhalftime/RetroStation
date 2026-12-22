@@ -1,0 +1,68 @@
+{
+ "id": "8a737e6f-d35a-44a9-a8a0-67b32a7b2adc",
+ "name": "SPENCER DICKINSON",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "spencer",
+   "dickinson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:74a84f1b-2574-4e8e-a60b-2099f8610e96",
+      "name": "Spencer Dickinson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "body my only friend",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "thats a drag",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:74a84f1b-2574-4e8e-a60b-2099f8610e96",
+        "name": "Spencer Dickinson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

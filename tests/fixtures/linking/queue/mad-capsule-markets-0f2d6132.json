@@ -1,0 +1,64 @@
+{
+ "id": "0f2d6132-8eed-4a4f-9107-4281395bbea5",
+ "name": "MAD CAPSULE MARKETS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mad",
+   "capsule",
+   "markets"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e93424ae-bf3b-426a-952f-cb89bde5db0c",
+      "name": "THE MAD CAPSULE MARKETS"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pulse",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e93424ae-bf3b-426a-952f-cb89bde5db0c",
+        "name": "THE MAD CAPSULE MARKETS"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

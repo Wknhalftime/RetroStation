@@ -1,0 +1,62 @@
+{
+ "id": "593a7647-66b5-402d-aec3-a6054b93e4e2",
+ "name": "EMMA BUNTON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "emma",
+   "bunton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:71b03238-e53d-4e1e-9b3a-6ce1dcdf2894",
+      "name": "Emma Bunton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "free me",
+    "acts": 1,
+    "holder": "mbid:67f66c07-6e61-4026-ade5-7e782fad3a5d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:71b03238-e53d-4e1e-9b3a-6ce1dcdf2894",
+        "name": "Emma Bunton"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

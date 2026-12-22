@@ -1,0 +1,61 @@
+{
+ "id": "2be4036f-7c90-4e84-8ca2-a200fe329fe0",
+ "name": "Type O Negative vs Black Sabbath",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "type",
+   "o",
+   "negative",
+   "vs",
+   "black",
+   "sabbath"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+      "name": "Black Sabbath"
+     }
+    ],
+    "fit": {
+     "explained": [
+      4,
+      5
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "black sabbath",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "black sabbath",
+    "acts": 1,
+    "holder": "mbid:5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+    "hits": []
+   }
+  ]
+ }
+}

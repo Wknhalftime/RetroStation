@@ -1,0 +1,38 @@
+{
+ "id": "1f6d2508-5feb-4064-8bec-dfb45c933638",
+ "name": "DOWN THE SUN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "down",
+   "sun"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "enslaved",
+    "acts": 1,
+    "holder": "mbid:26f07661-e115-471d-a930-206f5c89d17c",
+    "hits": []
+   },
+   {
+    "title": "medicated",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

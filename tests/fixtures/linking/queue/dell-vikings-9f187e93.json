@@ -1,0 +1,89 @@
+{
+ "id": "9f187e93-91fa-4efc-bc31-6dc1e6f89c39",
+ "name": "DELL-VIKINGS",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dell-vikings"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0a010003-f404-4094-96e5-3dd37dfefab1",
+      "name": "The Del‐Vikings"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": true,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "come go with me",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0a010003-f404-4094-96e5-3dd37dfefab1",
+        "name": "The Del‐Vikings"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "whispering bells",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0a010003-f404-4094-96e5-3dd37dfefab1",
+        "name": "The Del‐Vikings"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0a010003-f404-4094-96e5-3dd37dfefab1",
+        "name": "The Del‐Vikings"
+       },
+       {
+        "key": "mbid:608c53cc-8579-431a-aee0-b650cabec40b",
+        "name": "Corinthian “Kripp” Johnson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

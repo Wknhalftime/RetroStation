@@ -1,0 +1,78 @@
+{
+ "id": "890e31e9-18c9-4909-bb5a-e4b305964d03",
+ "name": "KELLEY STOLTZ",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kelley",
+   "stoltz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c4c8675e-f8dc-4313-b430-8fbc83d8aafc",
+      "name": "Kelley Stoltz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wave goodbye",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c4c8675e-f8dc-4313-b430-8fbc83d8aafc",
+        "name": "Kelley Stoltz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "birdies singing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c4c8675e-f8dc-4313-b430-8fbc83d8aafc",
+        "name": "Kelley Stoltz"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

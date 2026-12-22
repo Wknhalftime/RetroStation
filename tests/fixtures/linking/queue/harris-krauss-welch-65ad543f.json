@@ -1,0 +1,33 @@
+{
+ "id": "65ad543f-8695-4584-8aff-4653ed4d1812",
+ "name": "HARRIS/KRAUSS/WELCH",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "harris",
+   "krauss",
+   "welch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "didnt leave nobody but the",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "id": "26cd6c8a-f0ac-48f1-90aa-deb9eda54fda",
+ "name": "STEVE FORBERT/ROUGH SQUIRRELS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "steve",
+   "forbert",
+   "rough",
+   "squirrels"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a654e633-16f1-4cba-807f-7e54f8c53fa7",
+      "name": "Steve Forbert and The Rough Squirrels"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one after 909",
+    "acts": 1,
+    "holder": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a654e633-16f1-4cba-807f-7e54f8c53fa7",
+        "name": "Steve Forbert and The Rough Squirrels"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

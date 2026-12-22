@@ -1,0 +1,64 @@
+{
+ "id": "2cec201f-171f-49d7-8151-6ccb948cac88",
+ "name": "MOTION CITY SOUNDTRACK",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "motion",
+   "city",
+   "soundtrack"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:190e78ac-8f44-4bf1-a4ff-95ed9376ad9e",
+      "name": "Motion City Soundtrack"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the future freaks me out",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:190e78ac-8f44-4bf1-a4ff-95ed9376ad9e",
+        "name": "Motion City Soundtrack"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

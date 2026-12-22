@@ -1,0 +1,78 @@
+{
+ "id": "15ccd684-f96f-4b48-b306-6468b91fc6eb",
+ "name": "ZACK DE LA ROCHA/DJ SHADOW",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "zack",
+   "de",
+   "la",
+   "rocha",
+   "dj",
+   "shadow"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aa659468-db56-41c9-b6fe-61f4bb2ef1a6",
+      "name": "Zack de la Rocha"
+     },
+     {
+      "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+      "name": "DJ Shadow"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "march of death",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aa659468-db56-41c9-b6fe-61f4bb2ef1a6",
+        "name": "Zack de la Rocha"
+       },
+       {
+        "key": "mbid:efa2c11a-1a35-4b60-bc1b-66d37de88511",
+        "name": "DJ Shadow"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "d6dee8f4-1424-4506-930b-0f58e114b49c",
+ "name": "STING/ERIC CLAPTON",
+ "plays": 49,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sting",
+   "eric",
+   "clapton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7944ed53-2a58-4035-9b93-140a71e41c34",
+      "name": "Sting"
+     },
+     {
+      "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+      "name": "Eric Clapton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its probably me",
+    "acts": 1,
+    "holder": "mbid:7944ed53-2a58-4035-9b93-140a71e41c34",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7944ed53-2a58-4035-9b93-140a71e41c34",
+        "name": "Sting"
+       },
+       {
+        "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+        "name": "Eric Clapton"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "324e4706-3bd6-4c00-b6b6-a8da142a3551",
+ "name": "CLARENCE FROGMAN HENRY",
+ "plays": 34,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "clarence",
+   "frogman",
+   "henry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9eaafbd4-0315-4126-8310-fd83141ff08f",
+      "name": "Clarence “Frogman” Henry"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "but i do",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9eaafbd4-0315-4126-8310-fd83141ff08f",
+        "name": "Clarence “Frogman” Henry"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "aint got no home",
+    "acts": 1,
+    "holder": "mbid:8c90ad8c-9150-4c51-a1eb-342232e99d06",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9eaafbd4-0315-4126-8310-fd83141ff08f",
+        "name": "Clarence “Frogman” Henry"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

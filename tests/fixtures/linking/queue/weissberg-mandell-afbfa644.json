@@ -1,0 +1,73 @@
+{
+ "id": "afbfa644-e6b2-47cb-a6cc-dd2bd518a0cf",
+ "name": "WEISSBERG/MANDELL",
+ "plays": 43,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "weissberg",
+   "mandell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d757ffe9-0c22-4a28-9c62-3975b4f44b02",
+      "name": "Eric Weissberg"
+     },
+     {
+      "key": "mbid:5f156d32-c2a7-4870-a52a-7606327e7c81",
+      "name": "Steve Mandell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "eric",
+      "steve"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dueling banjos",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d757ffe9-0c22-4a28-9c62-3975b4f44b02",
+        "name": "Eric Weissberg"
+       },
+       {
+        "key": "mbid:5f156d32-c2a7-4870-a52a-7606327e7c81",
+        "name": "Steve Mandell"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

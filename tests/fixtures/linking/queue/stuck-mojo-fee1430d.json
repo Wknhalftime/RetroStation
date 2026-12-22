@@ -1,0 +1,78 @@
+{
+ "id": "fee1430d-9c13-48dd-97cd-0a809cbec78c",
+ "name": "Stuck Mojo",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stuck",
+   "mojo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1fca058f-7e3c-4855-a492-dfdbb39b9333",
+      "name": "Stuck Mojo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "15 minutes of fame",
+    "acts": 1,
+    "holder": "mbid:1c3c7d51-4679-476c-8cb0-580a35da018b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1fca058f-7e3c-4855-a492-dfdbb39b9333",
+        "name": "Stuck Mojo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "rising",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1fca058f-7e3c-4855-a492-dfdbb39b9333",
+        "name": "Stuck Mojo"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

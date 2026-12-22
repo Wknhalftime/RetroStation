@@ -1,0 +1,26 @@
+{
+ "id": "133ed983-6665-4d19-a13f-befd70f2e97a",
+ "name": "SUPREMES/FOUR TOPS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "supremes",
+   "four",
+   "tops"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "f0dad704-c3c7-47d3-bb7b-ab7e6613a3eb",
+ "name": "METHADONES",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "methadones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ef0a870a-6c92-4db6-a32a-09150e1dcf61",
+      "name": "The Methadones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "say goodbye to your generation",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef0a870a-6c92-4db6-a32a-09150e1dcf61",
+        "name": "The Methadones"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "bored of television",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef0a870a-6c92-4db6-a32a-09150e1dcf61",
+        "name": "The Methadones"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

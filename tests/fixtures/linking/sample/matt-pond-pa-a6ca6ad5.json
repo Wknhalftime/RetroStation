@@ -1,0 +1,82 @@
+{
+ "id": "a6ca6ad5-6d0f-4589-92f8-3f6112a719c3",
+ "name": "MATT POND PA",
+ "plays": 25,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:d4a9be59-13e5-481b-8c68-833c5c1fd458": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "matt",
+   "pond",
+   "pa"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d4a9be59-13e5-481b-8c68-833c5c1fd458",
+      "name": "matt pond PA"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "so much trouble",
+    "acts": 1,
+    "holder": "mbid:bc01f01c-a401-40d8-9472-b377ac33af05",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4a9be59-13e5-481b-8c68-833c5c1fd458",
+        "name": "matt pond PA"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "snow day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4a9be59-13e5-481b-8c68-833c5c1fd458",
+        "name": "matt pond PA"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

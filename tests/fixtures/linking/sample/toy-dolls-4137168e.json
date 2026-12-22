@@ -1,0 +1,89 @@
+{
+ "id": "4137168e-a787-4fe3-bead-2fdbf9bd6573",
+ "name": "TOY DOLLS",
+ "plays": 17,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:c1c10a2a-241a-403a-a020-61545f31d374": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "toy",
+   "dolls"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c1c10a2a-241a-403a-a020-61545f31d374",
+      "name": "The Toy Dolls"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nellie the elephant",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c1c10a2a-241a-403a-a020-61545f31d374",
+        "name": "The Toy Dolls"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "poor davey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c1c10a2a-241a-403a-a020-61545f31d374",
+        "name": "The Toy Dolls"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7dee548e-5f80-4634-bf25-69ef2d012790",
+        "name": "Olga"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

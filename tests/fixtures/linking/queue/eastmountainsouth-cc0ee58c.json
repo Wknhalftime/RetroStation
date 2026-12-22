@@ -1,0 +1,76 @@
+{
+ "id": "cc0ee58c-aeb7-4e64-b410-2e525a3124d1",
+ "name": "EASTMOUNTAINSOUTH",
+ "plays": 130,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eastmountainsouth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c14e2a70-0877-464d-be6d-72c103f3bfd4",
+      "name": "Eastmountainsouth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you dance",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c14e2a70-0877-464d-be6d-72c103f3bfd4",
+        "name": "Eastmountainsouth"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "rain come down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c14e2a70-0877-464d-be6d-72c103f3bfd4",
+        "name": "Eastmountainsouth"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

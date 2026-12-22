@@ -1,0 +1,76 @@
+{
+ "id": "1b298e20-75f2-4549-a0b2-432394130d46",
+ "name": "DEPARTURE",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "departure"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:be39fc72-da2a-4864-8ed2-d181cb714af1",
+      "name": "The Departure"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "be my enemy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:be39fc72-da2a-4864-8ed2-d181cb714af1",
+        "name": "The Departure"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "all mapped out",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:be39fc72-da2a-4864-8ed2-d181cb714af1",
+        "name": "The Departure"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

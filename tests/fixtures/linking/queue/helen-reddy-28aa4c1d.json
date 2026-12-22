@@ -1,0 +1,78 @@
+{
+ "id": "28aa4c1d-0158-4e94-808a-c9b4b85cb570",
+ "name": "HELEN REDDY",
+ "plays": 266,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "helen",
+   "reddy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0f4681f3-1d4d-4463-8a68-eaa60d6d6865",
+      "name": "Helen Reddy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "angie baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f4681f3-1d4d-4463-8a68-eaa60d6d6865",
+        "name": "Helen Reddy"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "i am woman",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f4681f3-1d4d-4463-8a68-eaa60d6d6865",
+        "name": "Helen Reddy"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

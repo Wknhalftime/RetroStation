@@ -1,0 +1,78 @@
+{
+ "id": "1716caf5-bc2b-4231-aa21-79856a9693f8",
+ "name": "OTTMAR LIEBERT",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ottmar",
+   "liebert"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:40476880-65b5-4bf3-a8f7-16f168e5815c",
+      "name": "Ottmar Liebert"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "les roses disphahan",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:40476880-65b5-4bf3-a8f7-16f168e5815c",
+        "name": "Ottmar Liebert"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the longest night",
+    "acts": 1,
+    "holder": "mbid:bf0f7e29-dfe1-416c-b5c6-f9ebc19ea810",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:40476880-65b5-4bf3-a8f7-16f168e5815c",
+        "name": "Ottmar Liebert"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "b731567c-1604-4f00-b11d-b75c35bc977b",
+ "name": "JOHN FRUSCIANTE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "frusciante"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f1571db1-c672-4a54-a2cf-aaa329f26f0b",
+      "name": "John Frusciante"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "song to sing when im lonely",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f1571db1-c672-4a54-a2cf-aaa329f26f0b",
+        "name": "John Frusciante"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "going inside",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f1571db1-c672-4a54-a2cf-aaa329f26f0b",
+        "name": "John Frusciante"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

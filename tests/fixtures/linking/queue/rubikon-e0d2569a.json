@@ -1,0 +1,76 @@
+{
+ "id": "e0d2569a-29a3-40ed-ade2-b56c520ff8d3",
+ "name": "RUBIKON",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rubikon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eacb8e91-8ec3-4b5b-999a-dc368d337b23",
+      "name": "Rubikon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lose it all",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eacb8e91-8ec3-4b5b-999a-dc368d337b23",
+        "name": "Rubikon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "live that lie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eacb8e91-8ec3-4b5b-999a-dc368d337b23",
+        "name": "Rubikon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

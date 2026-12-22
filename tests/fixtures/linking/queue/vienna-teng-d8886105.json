@@ -1,0 +1,78 @@
+{
+ "id": "d8886105-ce80-4e30-8f6e-d0657a42b197",
+ "name": "VIENNA TENG",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vienna",
+   "teng"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ffbfc446-f717-4c63-9103-587defe6cf8a",
+      "name": "Vienna Teng"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pontchartrain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ffbfc446-f717-4c63-9103-587defe6cf8a",
+        "name": "Vienna Teng"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "whatever you want",
+    "acts": 1,
+    "holder": "mbid:511562a6-c381-44df-9bc4-27be779716b8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ffbfc446-f717-4c63-9103-587defe6cf8a",
+        "name": "Vienna Teng"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

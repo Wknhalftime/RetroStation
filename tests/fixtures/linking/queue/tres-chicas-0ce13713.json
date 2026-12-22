@@ -1,0 +1,78 @@
+{
+ "id": "0ce13713-f0f5-4e0b-8d84-d73a7d827879",
+ "name": "TRES CHICAS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tres",
+   "chicas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a5435959-6813-411d-9d9d-03a3c3e6751c",
+      "name": "Tres Chicas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "drop me down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a5435959-6813-411d-9d9d-03a3c3e6751c",
+        "name": "Tres Chicas"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "stone love song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a5435959-6813-411d-9d9d-03a3c3e6751c",
+        "name": "Tres Chicas"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

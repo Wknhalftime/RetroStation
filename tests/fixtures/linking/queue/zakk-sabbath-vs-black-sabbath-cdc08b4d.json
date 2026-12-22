@@ -1,0 +1,66 @@
+{
+ "id": "cdc08b4d-7f4e-4bce-8387-8661a1512838",
+ "name": "Zakk Sabbath vs Black Sabbath",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "zakk",
+   "sabbath",
+   "vs",
+   "black",
+   "sabbath"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+      "name": "Black Sabbath"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "fairies wear boots",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fairies wear boots",
+    "acts": 1,
+    "holder": "mbid:5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+    "hits": []
+   },
+   {
+    "title": "under the sun",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

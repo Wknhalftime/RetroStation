@@ -1,0 +1,76 @@
+{
+ "id": "16e1db20-a001-4c04-bf50-cf1697daa4be",
+ "name": "UNSEEN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "unseen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f4eea5a3-5ce5-4b3a-82ef-884c797b391f",
+      "name": "The Unseen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "waste of time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4eea5a3-5ce5-4b3a-82ef-884c797b391f",
+        "name": "The Unseen"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "we are all that we have",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4eea5a3-5ce5-4b3a-82ef-884c797b391f",
+        "name": "The Unseen"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

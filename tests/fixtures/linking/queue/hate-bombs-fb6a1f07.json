@@ -1,0 +1,62 @@
+{
+ "id": "fb6a1f07-409c-42b8-a372-c7e60675bfec",
+ "name": "HATE BOMBS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hate",
+   "bombs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3213b999-bca4-407e-8c83-7df0476e329a",
+      "name": "The Hate Bombs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hunt you down",
+    "acts": 1,
+    "holder": "mbid:6e650a01-6489-4dc8-85e1-8ec809dd72a2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3213b999-bca4-407e-8c83-7df0476e329a",
+        "name": "The Hate Bombs"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

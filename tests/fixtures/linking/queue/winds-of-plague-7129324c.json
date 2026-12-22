@@ -1,0 +1,80 @@
+{
+ "id": "7129324c-a93d-45e1-b769-c3dc966e2c06",
+ "name": "Winds Of Plague",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "winds",
+   "of",
+   "plague"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:37661f69-2801-409e-847d-3c8b58d2ad0a",
+      "name": "Winds of Plague"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "drop the match",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:37661f69-2801-409e-847d-3c8b58d2ad0a",
+        "name": "Winds of Plague"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "soldiers of doomsday",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:37661f69-2801-409e-847d-3c8b58d2ad0a",
+        "name": "Winds of Plague"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

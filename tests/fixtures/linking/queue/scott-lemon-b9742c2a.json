@@ -1,0 +1,38 @@
+{
+ "id": "b9742c2a-6169-4e83-b4d5-8f7689108f23",
+ "name": "SCOTT LEMON",
+ "plays": 52,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "scott",
+   "lemon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "8820",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "brighter day",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

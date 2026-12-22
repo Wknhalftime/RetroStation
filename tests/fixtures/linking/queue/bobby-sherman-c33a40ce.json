@@ -1,0 +1,84 @@
+{
+ "id": "c33a40ce-ebd8-4140-8b5a-026e2b332e38",
+ "name": "BOBBY SHERMAN",
+ "plays": 79,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "sherman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cb56afea-5648-4173-b1b7-762288492997",
+      "name": "Bobby Sherman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little woman",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cb56afea-5648-4173-b1b7-762288492997",
+        "name": "Bobby Sherman"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   },
+   {
+    "title": "julie do you love me",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "easy come easy go",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cb56afea-5648-4173-b1b7-762288492997",
+        "name": "Bobby Sherman"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

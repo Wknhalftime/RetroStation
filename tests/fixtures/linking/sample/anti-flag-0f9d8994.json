@@ -1,0 +1,78 @@
+{
+ "id": "0f9d8994-31a9-41c1-9429-ea98f6edea73",
+ "name": "ANTI-FLAG",
+ "plays": 13,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:b88f21a7-a1b9-48fd-bbc4-ae758026f17f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "anti-flag"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b88f21a7-a1b9-48fd-bbc4-ae758026f17f",
+      "name": "Anti‐Flag"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "turncoat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b88f21a7-a1b9-48fd-bbc4-ae758026f17f",
+        "name": "Anti‐Flag"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   },
+   {
+    "title": "post war breakout",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b88f21a7-a1b9-48fd-bbc4-ae758026f17f",
+        "name": "Anti‐Flag"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

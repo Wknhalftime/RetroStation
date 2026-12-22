@@ -1,0 +1,62 @@
+{
+ "id": "44ce0151-d9ce-4539-9911-d00be77ad7e4",
+ "name": "MARK EITZEL",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mark",
+   "eitzel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:80b694db-8f5e-485f-b589-17d7853140b0",
+      "name": "Mark Eitzel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "move on up",
+    "acts": 1,
+    "holder": "mbid:23228f18-01d5-493e-94ce-cfcde82a8db2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:80b694db-8f5e-485f-b589-17d7853140b0",
+        "name": "Mark Eitzel"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

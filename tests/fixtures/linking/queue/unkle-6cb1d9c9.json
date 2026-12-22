@@ -1,0 +1,89 @@
+{
+ "id": "6cb1d9c9-9441-4042-8f44-80423e65b317",
+ "name": "UNKLE",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "unkle"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6648391e-7890-4f6c-b939-976f215195d3",
+      "name": "UNKLE"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "safe in mind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6648391e-7890-4f6c-b939-976f215195d3",
+        "name": "UNKLE"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6648391e-7890-4f6c-b939-976f215195d3",
+        "name": "UNKLE"
+       },
+       {
+        "key": "mbid:5d39821b-83ad-4c9a-bbaa-2ae32ab0f7b8",
+        "name": "Dillinja"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "in a state",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6648391e-7890-4f6c-b939-976f215195d3",
+        "name": "UNKLE"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

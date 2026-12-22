@@ -1,0 +1,75 @@
+{
+ "id": "2ce078b3-d466-40ed-9c35-032161af9f5f",
+ "name": "ROY HARGROVE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "roy",
+   "hargrove"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8cdf780e-b909-4d25-9060-e552e95b3414",
+      "name": "Roy Hargrove"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "invitation",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8cdf780e-b909-4d25-9060-e552e95b3414",
+        "name": "Roy Hargrove"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8cdf780e-b909-4d25-9060-e552e95b3414",
+        "name": "Roy Hargrove"
+       },
+       {
+        "key": "mbid:1390dc2e-7b23-41b8-bc45-1d037161fdff",
+        "name": "Mulgrew Miller"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

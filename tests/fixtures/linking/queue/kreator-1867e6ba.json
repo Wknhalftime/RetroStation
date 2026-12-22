@@ -1,0 +1,87 @@
+{
+ "id": "1867e6ba-7230-41f0-955b-fabfadaec7fb",
+ "name": "KREATOR",
+ "plays": 57,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kreator"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:39822e8d-f24e-4f07-b51b-28b22e59fbdb",
+      "name": "Kreator"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "seven serpents",
+      "acts": 1
+     },
+     {
+      "title": "krushers of the world",
+      "acts": 1
+     },
+     {
+      "title": "satanic anarchy",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:39822e8d-f24e-4f07-b51b-28b22e59fbdb",
+      "name": "Kreator"
+     },
+     {
+      "key": "mbid:80ccbf0d-66eb-4c70-b89e-c08dc601a0de",
+      "name": "Hiraes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "hiraes"
+     ],
+     "bystanders": [
+      "mbid:80ccbf0d-66eb-4c70-b89e-c08dc601a0de"
+     ]
+    },
+    "library_titles": [
+     {
+      "title": "tranenpalast",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

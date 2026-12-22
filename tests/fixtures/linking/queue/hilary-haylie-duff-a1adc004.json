@@ -1,0 +1,74 @@
+{
+ "id": "a1adc004-a4db-46e0-ad92-9270d46c4ea9",
+ "name": "HILARY & HAYLIE DUFF",
+ "plays": 98,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hilary",
+   "haylie",
+   "duff"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bfaf9b70-d1fd-4d3e-b730-3e67e6f8f9bb",
+      "name": "Hilary Duff"
+     },
+     {
+      "key": "mbid:4bedb142-545a-441f-a284-22f0c744108f",
+      "name": "Haylie Duff"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "duff"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "our lips are sealed",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bfaf9b70-d1fd-4d3e-b730-3e67e6f8f9bb",
+        "name": "Hilary Duff"
+       },
+       {
+        "key": "mbid:4bedb142-545a-441f-a284-22f0c744108f",
+        "name": "Haylie Duff"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

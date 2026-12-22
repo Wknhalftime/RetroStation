@@ -1,0 +1,78 @@
+{
+ "id": "3e18d12d-ec08-445f-ad41-88108f7c6994",
+ "name": "Crypta",
+ "plays": 51,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:3b5bc4eb-d60e-406c-a5e4-f08197d4c9de": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crypta"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3b5bc4eb-d60e-406c-a5e4-f08197d4c9de",
+      "name": "Crypta"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a portrait of decay",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3b5bc4eb-d60e-406c-a5e4-f08197d4c9de",
+        "name": "Crypta"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "dark night of the soul",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3b5bc4eb-d60e-406c-a5e4-f08197d4c9de",
+        "name": "Crypta"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

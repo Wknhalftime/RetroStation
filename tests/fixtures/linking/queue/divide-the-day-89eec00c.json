@@ -1,0 +1,78 @@
+{
+ "id": "89eec00c-af81-417b-82fb-1dae4f2bf15e",
+ "name": "DIVIDE THE DAY",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "divide",
+   "day"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9df8afd8-eec6-4bcc-a7e3-ebc0265331ec",
+      "name": "Divide the Day"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "let it roll",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9df8afd8-eec6-4bcc-a7e3-ebc0265331ec",
+        "name": "Divide the Day"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "one night stand",
+    "acts": 1,
+    "holder": "mbid:0743b15a-3c32-48c8-ad58-cb325350befa",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9df8afd8-eec6-4bcc-a7e3-ebc0265331ec",
+        "name": "Divide the Day"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

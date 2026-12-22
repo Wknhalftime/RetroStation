@@ -1,0 +1,58 @@
+{
+ "id": "aa9ed40f-ebbc-47c0-80a0-165e5bc7b806",
+ "name": "BRING ME THE HORIZON/YUNGBLUD",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bring",
+   "me",
+   "horizon",
+   "yungblud"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:074e3847-f67f-49f9-81f1-8c8cea147e8e",
+      "name": "Bring Me the Horizon"
+     },
+     {
+      "key": "mbid:97529a9e-4b5a-4a9c-9c08-c42401d1c268",
+      "name": "YUNGBLUD"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "obey",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

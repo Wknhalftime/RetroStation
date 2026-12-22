@@ -1,0 +1,47 @@
+{
+ "id": "3458d208-4880-4a9c-beb5-a7a604a4872b",
+ "name": "BRIDGE TO GRACE",
+ "plays": 75,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bridge",
+   "to",
+   "grace"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f1936a28-33a7-4d4b-85e4-df383eba6ba3",
+      "name": "Bridge to Grace"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": []
+ }
+}

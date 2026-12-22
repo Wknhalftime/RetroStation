@@ -1,0 +1,87 @@
+{
+ "id": "2886d158-8d61-4753-9250-79c1ebb7b66d",
+ "name": "REAL LIFE",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "real",
+   "life"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dd90dbb1-296a-4675-84ae-4e1c613ca69d",
+      "name": "Real Life"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "send me an angel",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dd90dbb1-296a-4675-84ae-4e1c613ca69d",
+        "name": "Real Life"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "god tonight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dd90dbb1-296a-4675-84ae-4e1c613ca69d",
+        "name": "Real Life"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2a9db464-dca2-42f0-bfea-f6599699e2d4",
+        "name": "Real Life"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

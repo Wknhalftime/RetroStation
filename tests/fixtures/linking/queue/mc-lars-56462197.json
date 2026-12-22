@@ -1,0 +1,75 @@
+{
+ "id": "56462197-7fe9-4f70-9942-8f45b8a965b7",
+ "name": "MC LARS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mc",
+   "lars"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fdf0d5e1-e773-4740-a50f-a032c96c63d3",
+      "name": "MC Lars"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hot topic is not punk rock",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fdf0d5e1-e773-4740-a50f-a032c96c63d3",
+        "name": "MC Lars"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fdf0d5e1-e773-4740-a50f-a032c96c63d3",
+        "name": "MC Lars"
+       },
+       {
+        "key": "mbid:0fc0b0e8-9e40-432d-973e-a184b7be01e1",
+        "name": "The Matches"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "713781ec-2948-4eaa-8608-ffd37a17ee24",
+ "name": "THE XX",
+ "plays": 357,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "xx"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5c2ea1c-4bde-4f4d-bd0b-47b200bf99d6",
+      "name": "The xx"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "on hold",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5c2ea1c-4bde-4f4d-bd0b-47b200bf99d6",
+        "name": "The xx"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "lips",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5c2ea1c-4bde-4f4d-bd0b-47b200bf99d6",
+        "name": "The xx"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

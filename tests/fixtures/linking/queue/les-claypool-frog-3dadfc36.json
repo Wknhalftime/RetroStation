@@ -1,0 +1,66 @@
+{
+ "id": "3dadfc36-5d73-47e3-9432-183870ef1eee",
+ "name": "LES CLAYPOOL/FROG ..",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "les",
+   "claypool",
+   "frog"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e61eedbd-3c87-4d26-a35f-e24e36a0302f",
+      "name": "The Les Claypool Frog Brigade"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "brigade"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shine on you crazy diamond",
+    "acts": 1,
+    "holder": "mbid:83d91898-7763-47d7-b03b-b92132375c47",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e61eedbd-3c87-4d26-a35f-e24e36a0302f",
+        "name": "The Les Claypool Frog Brigade"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

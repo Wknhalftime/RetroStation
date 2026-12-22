@@ -1,0 +1,52 @@
+{
+ "id": "a1cebcdf-6b11-4464-90f0-19bfeacccb62",
+ "name": "PRIESTESS",
+ "plays": 181,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "priestess"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:35075097-7ce7-4719-b03c-c539ef61d574",
+      "name": "Priestess"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "talk to her",
+      "acts": 1
+     },
+     {
+      "title": "lay down",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

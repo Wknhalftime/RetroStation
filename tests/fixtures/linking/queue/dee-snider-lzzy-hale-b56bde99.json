@@ -1,0 +1,74 @@
+{
+ "id": "b56bde99-bf94-47eb-9ba6-b2e5ee627b0a",
+ "name": "DEE SNIDER & LZZY HALE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dee",
+   "snider",
+   "lzzy",
+   "hale"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:80c4f609-e9e6-440d-aa8d-252224ef4d92",
+      "name": "Dee Snider"
+     },
+     {
+      "key": "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd",
+      "name": "Lzzy Hale"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the magic of christmas day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:80c4f609-e9e6-440d-aa8d-252224ef4d92",
+        "name": "Dee Snider"
+       },
+       {
+        "key": "mbid:e430c9c5-b096-450d-b322-a85be6d5f0bd",
+        "name": "Lzzy Hale"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

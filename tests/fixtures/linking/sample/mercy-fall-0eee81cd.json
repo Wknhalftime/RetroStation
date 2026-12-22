@@ -1,0 +1,80 @@
+{
+ "id": "0eee81cd-2a11-4cec-8b12-68186ec7d3f0",
+ "name": "MERCY FALL",
+ "plays": 4,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:d0f878f6-b71c-40d2-a779-4450db6ae9cc": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mercy",
+   "fall"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d0f878f6-b71c-40d2-a779-4450db6ae9cc",
+      "name": "Mercy Fall"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i got life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d0f878f6-b71c-40d2-a779-4450db6ae9cc",
+        "name": "Mercy Fall"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "insurmountable",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d0f878f6-b71c-40d2-a779-4450db6ae9cc",
+        "name": "Mercy Fall"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "d4f59b56-e6a6-4616-971b-b35c5fbc16ae",
+ "name": "SNOOKS EAGLIN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "snooks",
+   "eaglin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8d722779-d25a-493c-a324-c21fb9024e1b",
+      "name": "Snooks Eaglin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "country boy down in new",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8d722779-d25a-493c-a324-c21fb9024e1b",
+        "name": "Snooks Eaglin"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9f61b1d2-ff98-44b0-a3f4-bbe82e6f61c4",
+        "name": "Snooks Eaglin & Boogie Bill Webb"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

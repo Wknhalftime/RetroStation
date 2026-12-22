@@ -1,0 +1,80 @@
+{
+ "id": "163f35d5-568c-4155-9be2-f2883a5bd93f",
+ "name": "JOE TEX",
+ "plays": 163,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:bb25e0ba-fd11-4d2a-8ec3-f5674f67c874": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "tex"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bb25e0ba-fd11-4d2a-8ec3-f5674f67c874",
+      "name": "Joe Tex"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i gotcha",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bb25e0ba-fd11-4d2a-8ec3-f5674f67c874",
+        "name": "Joe Tex"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "aint gonna bump no more",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bb25e0ba-fd11-4d2a-8ec3-f5674f67c874",
+        "name": "Joe Tex"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

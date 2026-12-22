@@ -1,0 +1,75 @@
+{
+ "id": "9d4bbb26-4294-4fc6-bec6-e9fda8af86f9",
+ "name": "OTIS CLAY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "otis",
+   "clay"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:566c5190-cbec-41d0-822d-883f6ac61695",
+      "name": "Otis Clay"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "trying to live my life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:566c5190-cbec-41d0-822d-883f6ac61695",
+        "name": "Otis Clay"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:566c5190-cbec-41d0-822d-883f6ac61695",
+        "name": "Otis Clay"
+       },
+       {
+        "key": "mbid:ac9c180a-6284-4ac7-a89f-1c26f580dbdf",
+        "name": "P-Nut"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

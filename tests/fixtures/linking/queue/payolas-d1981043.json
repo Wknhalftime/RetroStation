@@ -1,0 +1,60 @@
+{
+ "id": "d1981043-bc79-42e3-a4a2-40902bf3b5f3",
+ "name": "PAYOLAS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "payolas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:97508483-cc77-4e57-80c7-e423e2a6f83c",
+      "name": "Payola$"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": true,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "eyes of a stranger",
+    "acts": 1,
+    "holder": "mbid:deeea939-7f89-4762-b09f-79269cd70d3b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97508483-cc77-4e57-80c7-e423e2a6f83c",
+        "name": "Payola$"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

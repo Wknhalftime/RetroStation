@@ -1,0 +1,105 @@
+{
+ "id": "66a96b23-a50e-4313-b2f4-af3cc058fffc",
+ "name": "LOUDON WAINWRIGHT III",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "loudon",
+   "wainwright",
+   "iii"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:78e46ae5-9bfd-433b-be3f-19e993d67ecc",
+      "name": "Rufus Wainwright"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "rufus"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "one man guy",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:3ddc1fe4-0abb-4af0-9392-e36720386842",
+      "name": "Loudon Wainwright III"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dead skunk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3ddc1fe4-0abb-4af0-9392-e36720386842",
+        "name": "Loudon Wainwright III"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   },
+   {
+    "title": "bicentennial",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3ddc1fe4-0abb-4af0-9392-e36720386842",
+        "name": "Loudon Wainwright III"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

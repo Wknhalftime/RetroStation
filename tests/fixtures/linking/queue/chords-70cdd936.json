@@ -1,0 +1,69 @@
+{
+ "id": "70cdd936-acbf-4a3f-beaa-41f50e0ea0ba",
+ "name": "CHORDS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chords"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7554c207-1e57-459f-8453-967f9f15fa11",
+      "name": "The Chords"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sh boom",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7554c207-1e57-459f-8453-967f9f15fa11",
+        "name": "The Chords"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c37b0a84-3eaf-4495-99f0-5a8158698864",
+        "name": "The Chords"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

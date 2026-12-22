@@ -1,0 +1,153 @@
+{
+ "id": "3b8531b9-afe9-4544-add7-9e065385a8e1",
+ "name": "SOUTHSIDE JOHNNY/ASBURY JUKES",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "southside",
+   "johnny",
+   "asbury",
+   "jukes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f826b4d1-2dc3-4c4f-ba70-69b472320338",
+      "name": "Southside Johnny"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "its been a long time",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:d7bc97fb-4bd3-453b-98a1-9081f89c52f0",
+      "name": "Southside Johnny & The Asbury Jukes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i dont want to go home",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d7bc97fb-4bd3-453b-98a1-9081f89c52f0",
+        "name": "Southside Johnny & The Asbury Jukes"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d7bc97fb-4bd3-453b-98a1-9081f89c52f0",
+        "name": "Southside Johnny & The Asbury Jukes"
+       },
+       {
+        "key": "mbid:70248960-cb53-4ea4-943a-edb18f7d336f",
+        "name": "Bruce Springsteen"
+       },
+       {
+        "key": "mbid:d6652e7b-33fe-49ef-8336-4c863b4f996f",
+        "name": "The E Street Band"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d7bc97fb-4bd3-453b-98a1-9081f89c52f0",
+        "name": "Southside Johnny & The Asbury Jukes"
+       },
+       {
+        "key": "mbid:70248960-cb53-4ea4-943a-edb18f7d336f",
+        "name": "Bruce Springsteen"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "this time its for real",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d7bc97fb-4bd3-453b-98a1-9081f89c52f0",
+        "name": "Southside Johnny & The Asbury Jukes"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d7bc97fb-4bd3-453b-98a1-9081f89c52f0",
+        "name": "Southside Johnny & The Asbury Jukes"
+       },
+       {
+        "key": "mbid:70248960-cb53-4ea4-943a-edb18f7d336f",
+        "name": "Bruce Springsteen"
+       },
+       {
+        "key": "mbid:d6652e7b-33fe-49ef-8336-4c863b4f996f",
+        "name": "The E Street Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

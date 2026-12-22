@@ -1,0 +1,78 @@
+{
+ "id": "64507de3-b9f0-46e6-a443-0d19339458be",
+ "name": "JACKIE DESHANNON",
+ "plays": 994,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jackie",
+   "deshannon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:194e5e92-0f2d-4d81-b5b9-c5f18d9edd59",
+      "name": "Jackie DeShannon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "put a little love in",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:194e5e92-0f2d-4d81-b5b9-c5f18d9edd59",
+        "name": "Jackie DeShannon"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "what the world needs now",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:194e5e92-0f2d-4d81-b5b9-c5f18d9edd59",
+        "name": "Jackie DeShannon"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

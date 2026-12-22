@@ -1,0 +1,76 @@
+{
+ "id": "0bff63ec-816f-47ea-804a-ddf00a09a84e",
+ "name": "PORTOBELLA",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "portobella"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6c6c3937-a8ef-4ae7-acbe-d0ed6b7acbaf",
+      "name": "Portobella"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "viva la difference",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6c6c3937-a8ef-4ae7-acbe-d0ed6b7acbaf",
+        "name": "Portobella"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "covered in punk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6c6c3937-a8ef-4ae7-acbe-d0ed6b7acbaf",
+        "name": "Portobella"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

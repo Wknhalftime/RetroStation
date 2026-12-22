@@ -1,0 +1,60 @@
+{
+ "id": "669c5e48-6fd8-4d70-bdfe-541dda585959",
+ "name": "ADULT",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "adult"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ee4833d6-d338-4977-8842-85530515d0fa",
+      "name": "ADULT."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hold your breath",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ee4833d6-d338-4977-8842-85530515d0fa",
+        "name": "ADULT."
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

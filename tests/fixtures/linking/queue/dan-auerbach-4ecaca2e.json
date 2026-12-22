@@ -1,0 +1,62 @@
+{
+ "id": "4ecaca2e-c0dd-4e3f-ba3a-5db784eceda6",
+ "name": "DAN AUERBACH",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dan",
+   "auerbach"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fa4f4b89-3ddc-4e97-88fa-0e30121f986a",
+      "name": "Dan Auerbach"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shine on me",
+    "acts": 1,
+    "holder": "mbid:6f81a7dc-be31-4498-ae95-6d994ffec614",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fa4f4b89-3ddc-4e97-88fa-0e30121f986a",
+        "name": "Dan Auerbach"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

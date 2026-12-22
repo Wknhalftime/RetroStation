@@ -1,0 +1,82 @@
+{
+ "id": "ba662cbf-27f9-4159-a538-3c7c4b2e9781",
+ "name": "ROLLING BLACKOUTS C.F.",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rolling",
+   "blackouts",
+   "cf"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:65e668e9-9cd1-4809-b7e7-26439732e1eb",
+      "name": "Rolling Blackouts Coastal Fever"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "coastal",
+      "fever"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "french press",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:65e668e9-9cd1-4809-b7e7-26439732e1eb",
+        "name": "Rolling Blackouts Coastal Fever"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "sick bug",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:65e668e9-9cd1-4809-b7e7-26439732e1eb",
+        "name": "Rolling Blackouts Coastal Fever"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "bbcf9410-3bfb-4b45-ad5b-23f59e6d7c57",
+ "name": "DIRTY EPICS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dirty",
+   "epics"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:10d5baa2-9eb1-488e-8bc1-13e6d9b79c91",
+      "name": "Dirty Epics"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the cure",
+    "acts": 1,
+    "holder": "mbid:ac8a45f8-5520-4463-9fda-f63f8844cb50",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10d5baa2-9eb1-488e-8bc1-13e6d9b79c91",
+        "name": "Dirty Epics"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

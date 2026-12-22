@@ -1,0 +1,60 @@
+{
+ "id": "0c435a76-7c2c-4eab-9610-ac80cf5e39e0",
+ "name": "IRVING",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "irving"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4dbdc50c-62db-4a2a-8df9-7c92bd13ca3b",
+      "name": "Irving"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "situation",
+    "acts": 1,
+    "holder": "mbid:ac2d1c91-3667-46aa-9fe7-170ca7fce9e2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4dbdc50c-62db-4a2a-8df9-7c92bd13ca3b",
+        "name": "Irving"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

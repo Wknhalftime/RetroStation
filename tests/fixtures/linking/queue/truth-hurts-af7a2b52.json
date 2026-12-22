@@ -1,0 +1,83 @@
+{
+ "id": "af7a2b52-8817-4cbe-bf9f-ead5f71d9470",
+ "name": "TRUTH HURTS",
+ "plays": 78,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "truth",
+   "hurts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c42d7b98-e57f-4ff2-86f2-bc77b51d3c1e",
+      "name": "Truth Hurts"
+     },
+     {
+      "key": "mbid:2792b097-0b1d-4c50-97f6-f7f097f86438",
+      "name": "Rakim"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "rakim"
+     ],
+     "bystanders": [
+      "mbid:2792b097-0b1d-4c50-97f6-f7f097f86438"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "addictive f rakim",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c42d7b98-e57f-4ff2-86f2-bc77b51d3c1e",
+        "name": "Truth Hurts"
+       },
+       {
+        "key": "mbid:2792b097-0b1d-4c50-97f6-f7f097f86438",
+        "name": "Rakim"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c42d7b98-e57f-4ff2-86f2-bc77b51d3c1e",
+        "name": "Truth Hurts"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

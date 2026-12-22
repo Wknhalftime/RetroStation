@@ -1,0 +1,60 @@
+{
+ "id": "3a3cb516-8eed-4ed1-99bc-53b92650b407",
+ "name": "Disfear",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "disfear"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d5480c73-1990-4cc5-9b06-a3bc0482e9de",
+      "name": "Disfear"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get it off",
+    "acts": 1,
+    "holder": "mbid:af84073d-3b6d-4390-9d3f-bf65a91c824f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5480c73-1990-4cc5-9b06-a3bc0482e9de",
+        "name": "Disfear"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

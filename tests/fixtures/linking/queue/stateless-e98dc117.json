@@ -1,0 +1,60 @@
+{
+ "id": "e98dc117-1a51-4f7a-a44c-1106486bc528",
+ "name": "STATELESS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stateless"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4a180f59-6f6e-4fb5-92eb-473d075f7032",
+      "name": "Stateless"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "exit",
+    "acts": 1,
+    "holder": "mbid:a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a180f59-6f6e-4fb5-92eb-473d075f7032",
+        "name": "Stateless"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

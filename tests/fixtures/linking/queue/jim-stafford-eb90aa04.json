@@ -1,0 +1,78 @@
+{
+ "id": "eb90aa04-a6a2-4d85-bb19-6912900b7213",
+ "name": "JIM STAFFORD",
+ "plays": 200,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jim",
+   "stafford"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1e8071ac-3b84-4fc1-8ee5-a438a26879f7",
+      "name": "Jim Stafford"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "spiders and snakes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1e8071ac-3b84-4fc1-8ee5-a438a26879f7",
+        "name": "Jim Stafford"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "wildwood weed",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1e8071ac-3b84-4fc1-8ee5-a438a26879f7",
+        "name": "Jim Stafford"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

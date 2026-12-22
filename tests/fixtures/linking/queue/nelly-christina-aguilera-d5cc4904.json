@@ -1,0 +1,72 @@
+{
+ "id": "d5cc4904-81a2-4791-ba0c-88cd93ecc86d",
+ "name": "NELLY/CHRISTINA AGUILERA",
+ "plays": 210,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nelly",
+   "christina",
+   "aguilera"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:811900b2-68fc-4d41-8bad-69b7a1f4d628",
+      "name": "Nelly"
+     },
+     {
+      "key": "mbid:b202beb7-99bd-47e7-8b72-195c8d72ebdd",
+      "name": "Christina Aguilera"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tilt ya head back",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:811900b2-68fc-4d41-8bad-69b7a1f4d628",
+        "name": "Nelly"
+       },
+       {
+        "key": "mbid:b202beb7-99bd-47e7-8b72-195c8d72ebdd",
+        "name": "Christina Aguilera"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

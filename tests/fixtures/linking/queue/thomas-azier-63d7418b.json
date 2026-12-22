@@ -1,0 +1,55 @@
+{
+ "id": "63d7418b-f9b8-4e64-b50c-7d02fa6de196",
+ "name": "THOMAS AZIER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thomas",
+   "azier"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "gold",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4530ecde-c11f-4a75-901f-e4ea87e8669c",
+        "name": "Thomas Azier"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fdb236bf-8cf2-4d32-80ee-e263a46fa6c7",
+        "name": "Ill.Skillz"
+       },
+       {
+        "key": "mbid:4530ecde-c11f-4a75-901f-e4ea87e8669c",
+        "name": "Thomas Azier"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

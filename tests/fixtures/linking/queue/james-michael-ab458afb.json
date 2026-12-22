@@ -1,0 +1,123 @@
+{
+ "id": "ab458afb-a8f8-4c90-bd52-b3153716971a",
+ "name": "JAMES MICHAEL",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "james",
+   "michael"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:02d0e9fc-8276-4c4d-b76e-00a73c477b18",
+      "name": "James Michael"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "inhale",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:02d0e9fc-8276-4c4d-b76e-00a73c477b18",
+        "name": "James Michael"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "january",
+    "acts": 1,
+    "holder": "mbid:87fc1871-b74e-4bf5-a00d-8a89c288008b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:02d0e9fc-8276-4c4d-b76e-00a73c477b18",
+        "name": "James Michael"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1e076d32-abdf-4a90-bb26-999664666c58",
+        "name": "William Lewis"
+       },
+       {
+        "key": "mbid:8a9d5b0b-07df-4c7e-90aa-b4127dd346b7",
+        "name": "Rodne Brown"
+       },
+       {
+        "key": "mbid:e83f789a-515b-4914-9102-a0054e31d000",
+        "name": "James Archie Worley"
+       },
+       {
+        "key": "mbid:4ff6208a-5265-4a64-9f97-b35e873e5f1c",
+        "name": "Michael Hendrick"
+       },
+       {
+        "key": "mbid:c517c2c1-28e0-42a7-b7d2-5973ac36cea1",
+        "name": "William Berges"
+       },
+       {
+        "key": "mbid:0c6b085a-2932-41af-b285-4ddae1c86e26",
+        "name": "Peter Coleman-Wright"
+       },
+       {
+        "key": "mbid:a25cd60f-200c-46b9-99d2-f9700c1aed58",
+        "name": "Richard Crist"
+       },
+       {
+        "key": "mbid:edbf9ab0-3e02-43c2-bb57-e01264c6bca1",
+        "name": "Concert Chorale of New York"
+       },
+       {
+        "key": "mbid:90beafae-f155-464a-87ab-6bd2d67e3c10",
+        "name": "American Symphony Orchestra"
+       },
+       {
+        "key": "mbid:6c120ada-1307-4b59-9efc-54320a3b9c83",
+        "name": "Leon Botstein"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

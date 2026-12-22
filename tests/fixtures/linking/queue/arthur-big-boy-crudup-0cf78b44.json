@@ -1,0 +1,66 @@
+{
+ "id": "0cf78b44-f6d5-4aea-a5b5-54a410a83382",
+ "name": "ARTHUR 'BIG BOY' CRUDUP",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "arthur",
+   "big",
+   "boy",
+   "crudup"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8d835405-44cb-49ea-b223-d5f91e109b22",
+      "name": "Arthur “Big Boy” Crudup"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thats all right",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8d835405-44cb-49ea-b223-d5f91e109b22",
+        "name": "Arthur “Big Boy” Crudup"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

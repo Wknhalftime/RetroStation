@@ -1,0 +1,219 @@
+{
+ "id": "76892ffb-29a4-4fa2-9906-fc7905ecb830",
+ "name": "CREEDENCE CLEARWATER REVIVAL",
+ "plays": 19517,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "creedence",
+   "clearwater",
+   "revival"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:109958eb-a335-4c5e-907e-597ff4c6af46",
+      "name": "Creedence Clearwater Revival"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "bad moon rising",
+      "acts": 1
+     },
+     {
+      "title": "have you ever seen the rain",
+      "acts": 2
+     },
+     {
+      "title": "lookin out my back door",
+      "acts": 2
+     },
+     {
+      "title": "up around the bend",
+      "acts": 1
+     },
+     {
+      "title": "travelin band",
+      "acts": 1
+     },
+     {
+      "title": "run through the jungle",
+      "acts": 1
+     },
+     {
+      "title": "long as i can see the light",
+      "acts": 2
+     },
+     {
+      "title": "cotton fields",
+      "acts": 2
+     },
+     {
+      "title": "commotion",
+      "acts": 2
+     },
+     {
+      "title": "the midnight special",
+      "acts": 1
+     },
+     {
+      "title": "ramble tamble",
+      "acts": 1
+     },
+     {
+      "title": "ooby dooby",
+      "acts": 2
+     },
+     {
+      "title": "wrote a song for everyone",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:44c48a1b-defd-4222-bee6-03f9ee9a7be9",
+      "name": "Creedence Clearwater Revisited"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "revisited"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "lookin out my back door",
+      "acts": 2
+     },
+     {
+      "title": "suzie q",
+      "acts": 1
+     },
+     {
+      "title": "long as i can see the light",
+      "acts": 2
+     },
+     {
+      "title": "cotton fields",
+      "acts": 2
+     },
+     {
+      "title": "commotion",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bad moon rising",
+    "acts": 1,
+    "holder": "mbid:109958eb-a335-4c5e-907e-597ff4c6af46",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:109958eb-a335-4c5e-907e-597ff4c6af46",
+        "name": "Creedence Clearwater Revival"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:44c48a1b-defd-4222-bee6-03f9ee9a7be9",
+        "name": "Creedence Clearwater Revisited"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "have you ever seen the rain",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:109958eb-a335-4c5e-907e-597ff4c6af46",
+        "name": "Creedence Clearwater Revival"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:44c48a1b-defd-4222-bee6-03f9ee9a7be9",
+        "name": "Creedence Clearwater Revisited"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dcbd0596-7d54-48c2-8644-5d21d81d9bac",
+        "name": "Creedence Clearwater Revived"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:179c21f6-8922-4d90-9b4a-23d857deb524",
+        "name": "Outliers"
+       },
+       {
+        "key": "mbid:c3649208-0ebe-449b-b1d7-4bd6c560f109",
+        "name": "John Fogerty"
+       },
+       {
+        "key": "mbid:109958eb-a335-4c5e-907e-597ff4c6af46",
+        "name": "Creedence Clearwater Revival"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "23934aa8-6f3e-4657-8eae-2fb84bb9203b",
+ "name": "ROGERS/CARNES/INGRAM",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rogers",
+   "carnes",
+   "ingram"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

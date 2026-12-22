@@ -1,0 +1,66 @@
+{
+ "id": "8d1144f8-1846-4e5e-b932-8ddd3e8d9ae3",
+ "name": "LEGENDARY SHACK SHAKERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "legendary",
+   "shack",
+   "shakers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7802f51b-2fbe-4287-ad93-4c3d596b50b6",
+      "name": "Th’ Legendary Shack*Shakers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "th"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cb song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7802f51b-2fbe-4287-ad93-4c3d596b50b6",
+        "name": "Th’ Legendary Shack*Shakers"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

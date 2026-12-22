@@ -1,0 +1,95 @@
+{
+ "id": "7da1c246-89ff-4b29-b683-73870ef586fc",
+ "name": "DAVID CROSBY",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "crosby"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e90f9815-221d-4e10-8675-e75c07988113",
+      "name": "David Crosby"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "music is love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e90f9815-221d-4e10-8675-e75c07988113",
+        "name": "David Crosby"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e90f9815-221d-4e10-8675-e75c07988113",
+        "name": "David Crosby"
+       },
+       {
+        "key": "mbid:2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624",
+        "name": "Graham Nash"
+       },
+       {
+        "key": "mbid:75167b8b-44e4-407b-9d35-effe87b223cf",
+        "name": "Neil Young"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "thousand roads",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e90f9815-221d-4e10-8675-e75c07988113",
+        "name": "David Crosby"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

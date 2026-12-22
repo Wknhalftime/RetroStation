@@ -1,0 +1,95 @@
+{
+ "id": "a0bd79f5-4a2a-4680-aa51-f975236f658d",
+ "name": "DEATH FROM ABOVE 1979",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "death",
+   "from",
+   "above",
+   "1979"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:92dc699f-fcbc-4278-afbe-40b5ad060a55",
+      "name": "Death From Above 1979"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "trainwreck",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:92dc699f-fcbc-4278-afbe-40b5ad060a55",
+        "name": "Death From Above 1979"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "black history month",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:92dc699f-fcbc-4278-afbe-40b5ad060a55",
+        "name": "Death From Above 1979"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:92dc699f-fcbc-4278-afbe-40b5ad060a55",
+        "name": "Death From Above 1979"
+       },
+       {
+        "key": "mbid:6d394418-a565-4c16-9dec-f5a89e213cde",
+        "name": "Owen Pallett"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

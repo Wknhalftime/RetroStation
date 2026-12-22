@@ -1,0 +1,78 @@
+{
+ "id": "81892277-90ea-49eb-b791-f10ecdc169b4",
+ "name": "LUKA STATE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "luka",
+   "state"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:815d4818-2b00-4f21-b82b-c9d8b0bec7d4",
+      "name": "The Luka State"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bring this all together",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:815d4818-2b00-4f21-b82b-c9d8b0bec7d4",
+        "name": "The Luka State"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "oxygen thief",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:815d4818-2b00-4f21-b82b-c9d8b0bec7d4",
+        "name": "The Luka State"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

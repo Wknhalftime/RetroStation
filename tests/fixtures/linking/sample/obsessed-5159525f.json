@@ -1,0 +1,78 @@
+{
+ "id": "5159525f-c13a-4814-b9fb-81ca289052e2",
+ "name": "OBSESSED",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:aa043c18-c0a0-4cbe-bda0-8541f1fe59bd": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "obsessed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aa043c18-c0a0-4cbe-bda0-8541f1fe59bd",
+      "name": "The Obsessed"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "concrete cancer",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aa043c18-c0a0-4cbe-bda0-8541f1fe59bd",
+        "name": "The Obsessed"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "realize a dream",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aa043c18-c0a0-4cbe-bda0-8541f1fe59bd",
+        "name": "The Obsessed"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

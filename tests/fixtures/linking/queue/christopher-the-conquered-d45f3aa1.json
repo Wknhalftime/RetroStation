@@ -1,0 +1,62 @@
+{
+ "id": "d45f3aa1-7ab2-4b8f-9375-ccfe2d4b6ea6",
+ "name": "CHRISTOPHER THE CONQUERED",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "christopher",
+   "conquered"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2388d790-c6a5-4a09-b407-0b8b41dfda57",
+      "name": "Christopher the Conquered"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im giving up on rock and roll",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2388d790-c6a5-4a09-b407-0b8b41dfda57",
+        "name": "Christopher the Conquered"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

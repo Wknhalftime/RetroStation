@@ -1,0 +1,78 @@
+{
+ "id": "75bb0d14-44af-4619-a3c6-90789b560ae0",
+ "name": "HOODOO GURUS",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hoodoo",
+   "gurus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ce382524-3f9b-461a-9202-60041105741c",
+      "name": "Hoodoo Gurus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "come anytime",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ce382524-3f9b-461a-9202-60041105741c",
+        "name": "Hoodoo Gurus"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "whats my scene",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ce382524-3f9b-461a-9202-60041105741c",
+        "name": "Hoodoo Gurus"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "f5c8d7bb-9024-40dd-9a9f-0cf826329b42",
+ "name": "SYLVAN ESSO",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sylvan",
+   "esso"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c4593b34-2a94-4e44-ae10-4a0f4c0b4da8",
+      "name": "Sylvan Esso"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "die young",
+    "acts": 1,
+    "holder": "mbid:5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c4593b34-2a94-4e44-ae10-4a0f4c0b4da8",
+        "name": "Sylvan Esso"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "the glow",
+    "acts": 1,
+    "holder": "mbid:0f0da09c-3940-4cb5-879f-4cea28907810",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c4593b34-2a94-4e44-ae10-4a0f4c0b4da8",
+        "name": "Sylvan Esso"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

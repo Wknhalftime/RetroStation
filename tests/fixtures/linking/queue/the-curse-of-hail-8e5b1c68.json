@@ -1,0 +1,33 @@
+{
+ "id": "8e5b1c68-2668-4aec-84c3-2bc47301ee74",
+ "name": "THE CURSE OF HAIL",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "curse",
+   "of",
+   "hail"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "ruin",
+    "acts": 1,
+    "holder": "mbid:298909e4-ebcb-47b8-95e9-cc53b087fc65",
+    "hits": []
+   }
+  ]
+ }
+}

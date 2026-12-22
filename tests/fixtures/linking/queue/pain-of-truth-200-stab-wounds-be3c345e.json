@@ -1,0 +1,35 @@
+{
+ "id": "be3c345e-3047-4472-a0fb-c00dc239ae3f",
+ "name": "Pain of Truth-200 Stab Wounds",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pain",
+   "of",
+   "truth-200",
+   "stab",
+   "wounds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "actin up",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

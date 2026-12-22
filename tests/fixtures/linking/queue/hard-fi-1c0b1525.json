@@ -1,0 +1,76 @@
+{
+ "id": "1c0b1525-ad30-4315-a0df-e11894e3161b",
+ "name": "HARD-FI",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hard-fi"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:46d18823-6a15-49ee-8376-c5f7a49530a6",
+      "name": "Hard‐Fi"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cash machine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:46d18823-6a15-49ee-8376-c5f7a49530a6",
+        "name": "Hard‐Fi"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "seven nation army",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:46d18823-6a15-49ee-8376-c5f7a49530a6",
+        "name": "Hard‐Fi"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

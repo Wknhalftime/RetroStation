@@ -1,0 +1,122 @@
+{
+ "id": "e41316fa-ec58-4989-8341-40ad24c4f80d",
+ "name": "PETER BJORN AND JOHN",
+ "plays": 163,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peter",
+   "bjorn",
+   "john"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:32a83250-7e26-422d-b9ac-f4564343e9ce",
+      "name": "Peter Bjorn and John"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "young folks",
+    "acts": 1,
+    "holder": "mbid:c1aa2ec9-53e7-4d90-8d36-bac75832e986",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:32a83250-7e26-422d-b9ac-f4564343e9ce",
+        "name": "Peter Bjorn and John"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "nothing to worry about",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:32a83250-7e26-422d-b9ac-f4564343e9ce",
+        "name": "Peter Bjorn and John"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:32a83250-7e26-422d-b9ac-f4564343e9ce",
+        "name": "Peter Bjorn and John"
+       },
+       {
+        "key": "mbid:e34e41f2-f480-45d3-8190-a3ce5ab34fab",
+        "name": "Wale"
+       },
+       {
+        "key": "mbid:1f8e7e6f-fb43-4121-83c6-f4c9992b7036",
+        "name": "Rhymefest"
+       },
+       {
+        "key": "mbid:b9692402-8b5e-4d30-807f-1fda7db397b3",
+        "name": "Young Chris"
+       },
+       {
+        "key": "mbid:b7e6c7b4-b9be-4452-9fe2-fd0ae2483ee1",
+        "name": "The Kickdrums"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e34e41f2-f480-45d3-8190-a3ce5ab34fab",
+        "name": "Wale"
+       },
+       {
+        "key": "mbid:48513f24-37d5-423f-b9b7-2b712af7f50d",
+        "name": "9th Wonder"
+       },
+       {
+        "key": "mbid:32a83250-7e26-422d-b9ac-f4564343e9ce",
+        "name": "Peter Bjorn and John"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "c413a518-6037-4006-b705-f1478f183c83",
+ "name": "J MASCIS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "j",
+   "mascis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fa39a9d8-378d-43ed-981e-db5901a5665b",
+      "name": "J Mascis + The Fog"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "fog"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "whered you go",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fa39a9d8-378d-43ed-981e-db5901a5665b",
+        "name": "J Mascis + The Fog"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "tell the truth",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fa39a9d8-378d-43ed-981e-db5901a5665b",
+        "name": "J Mascis + The Fog"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

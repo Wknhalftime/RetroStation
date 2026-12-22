@@ -1,0 +1,78 @@
+{
+ "id": "19d0a9a3-847b-4101-8913-a758430caac8",
+ "name": "LOU RAWLS",
+ "plays": 152,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lou",
+   "rawls"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c8bd802a-6e4a-41a4-95fa-2c1ee33f65a5",
+      "name": "Lou Rawls"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "youll never find another love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8bd802a-6e4a-41a4-95fa-2c1ee33f65a5",
+        "name": "Lou Rawls"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "love is a hurtin thing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8bd802a-6e4a-41a4-95fa-2c1ee33f65a5",
+        "name": "Lou Rawls"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

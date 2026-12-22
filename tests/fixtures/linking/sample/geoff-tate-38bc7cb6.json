@@ -1,0 +1,86 @@
+{
+ "id": "38bc7cb6-3a64-478d-8aa7-f6ebd9d18eed",
+ "name": "GEOFF TATE",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:8382718b-c4e2-4200-8667-5b845b5da6ac": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "geoff",
+   "tate"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8382718b-c4e2-4200-8667-5b845b5da6ac",
+      "name": "Geoff Tate"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "grain of faith",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8382718b-c4e2-4200-8667-5b845b5da6ac",
+        "name": "Geoff Tate"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "killing words",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "off the tv",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8382718b-c4e2-4200-8667-5b845b5da6ac",
+        "name": "Geoff Tate"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

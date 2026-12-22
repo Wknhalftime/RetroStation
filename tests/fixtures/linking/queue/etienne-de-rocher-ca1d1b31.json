@@ -1,0 +1,64 @@
+{
+ "id": "ca1d1b31-c788-4e1e-b475-3e700b42589d",
+ "name": "ETIENNE DE ROCHER",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "etienne",
+   "de",
+   "rocher"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5356ebae-5e2d-49d2-b68b-6826cbdcd7f7",
+      "name": "Etienne de Rocher"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "juniper rose",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5356ebae-5e2d-49d2-b68b-6826cbdcd7f7",
+        "name": "Etienne de Rocher"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "4a5c3334-5f38-4ddc-8244-f2f3b727ced1",
+ "name": "CLASSIXX",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:efd54131-7dba-4dac-ba44-8c8eebe4f000": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "classixx"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:efd54131-7dba-4dac-ba44-8c8eebe4f000",
+      "name": "Classixx"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pure distraction",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:efd54131-7dba-4dac-ba44-8c8eebe4f000",
+        "name": "Classixx"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "grecian summer",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:efd54131-7dba-4dac-ba44-8c8eebe4f000",
+        "name": "Classixx"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

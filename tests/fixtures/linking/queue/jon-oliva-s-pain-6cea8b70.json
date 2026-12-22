@@ -1,0 +1,64 @@
+{
+ "id": "6cea8b70-ecc1-4708-a75d-766ac569a91c",
+ "name": "JON OLIVA'S PAIN",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jon",
+   "olivas",
+   "pain"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:21841be8-4246-4b7d-b3ab-f9b4e065a3fd",
+      "name": "Jon Oliva’s Pain"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "living on the edge",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21841be8-4246-4b7d-b3ab-f9b4e065a3fd",
+        "name": "Jon Oliva’s Pain"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

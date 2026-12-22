@@ -1,0 +1,78 @@
+{
+ "id": "2ca5224f-fc10-4171-8c5a-ba23de1edaef",
+ "name": "RICHARD CHEESE",
+ "plays": 48,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "richard",
+   "cheese"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:858db18f-1e09-4f0d-96d3-c15d28762c15",
+      "name": "Richard Cheese"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "down with the sickness",
+    "acts": 1,
+    "holder": "mbid:4bb4e4e4-5f66-4509-98af-62dbb90c45c5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:858db18f-1e09-4f0d-96d3-c15d28762c15",
+        "name": "Richard Cheese"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "last resort",
+    "acts": 1,
+    "holder": "mbid:c5eb9407-caeb-4303-b383-6929aa94021c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:858db18f-1e09-4f0d-96d3-c15d28762c15",
+        "name": "Richard Cheese"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

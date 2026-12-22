@@ -1,0 +1,69 @@
+{
+ "id": "70352f0c-8930-49a4-9269-f2e3908e8850",
+ "name": "FIREBALLS",
+ "plays": 96,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fireballs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:742ac24e-d1cd-48c5-8a4b-684fd3d84ddb",
+      "name": "The Fireballs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bottle of wine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:742ac24e-d1cd-48c5-8a4b-684fd3d84ddb",
+        "name": "The Fireballs"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a617c12d-f1af-4ecc-bc47-f20bab3078a8",
+        "name": "Jimmy Gilmer & The Fireballs"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

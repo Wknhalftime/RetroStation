@@ -1,0 +1,62 @@
+{
+ "id": "daa93605-770f-4670-9587-26ce94087803",
+ "name": "RANDY VANWARMER",
+ "plays": 102,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "randy",
+   "vanwarmer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0da3a5cc-babe-4438-b4f5-f754d0a1ca26",
+      "name": "Randy VanWarmer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "just when i needed you most",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0da3a5cc-babe-4438-b4f5-f754d0a1ca26",
+        "name": "Randy VanWarmer"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

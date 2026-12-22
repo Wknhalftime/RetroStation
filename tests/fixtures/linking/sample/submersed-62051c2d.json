@@ -1,0 +1,66 @@
+{
+ "id": "62051c2d-062e-4e57-9b85-10785d7ccb4e",
+ "name": "SUBMERSED",
+ "plays": 1912,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:e2dd8fde-edea-4782-8635-056914451252": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "submersed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e2dd8fde-edea-4782-8635-056914451252",
+      "name": "Submersed"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "in due time",
+      "acts": 2
+     },
+     {
+      "title": "better think again",
+      "acts": 1
+     },
+     {
+      "title": "divide the hate",
+      "acts": 1
+     },
+     {
+      "title": "piano song",
+      "acts": 1
+     },
+     {
+      "title": "you run",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

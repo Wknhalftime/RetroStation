@@ -1,0 +1,78 @@
+{
+ "id": "3f06ea86-0ace-46bc-a997-b78ef601208f",
+ "name": "GASLIGHT ANTHEM",
+ "plays": 161,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gaslight",
+   "anthem"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f208f09e-b5b3-4b06-87cd-f7230fae17e3",
+      "name": "The Gaslight Anthem"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "45",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f208f09e-b5b3-4b06-87cd-f7230fae17e3",
+        "name": "The Gaslight Anthem"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the 59 sound",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f208f09e-b5b3-4b06-87cd-f7230fae17e3",
+        "name": "The Gaslight Anthem"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

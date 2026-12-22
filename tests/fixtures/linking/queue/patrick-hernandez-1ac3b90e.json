@@ -1,0 +1,62 @@
+{
+ "id": "1ac3b90e-8768-4663-b788-957dfaecdd2f",
+ "name": "PATRICK HERNANDEZ",
+ "plays": 149,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "patrick",
+   "hernandez"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:77cc643d-8e35-45e0-ae52-a8cf1e38f87a",
+      "name": "Patrick Hernandez"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "born to be alive",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:77cc643d-8e35-45e0-ae52-a8cf1e38f87a",
+        "name": "Patrick Hernandez"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

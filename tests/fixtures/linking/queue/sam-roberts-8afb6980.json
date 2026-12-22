@@ -1,0 +1,109 @@
+{
+ "id": "8afb6980-efe6-4b53-a700-b26dfcb43191",
+ "name": "SAM ROBERTS",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sam",
+   "roberts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c8a1771b-4526-4183-b066-120676990d74",
+      "name": "Sam Roberts"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bridge to nowhere",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8a1771b-4526-4183-b066-120676990d74",
+        "name": "Sam Roberts"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0fb31c49-b0b4-45aa-8b61-0e9a2cba2cb6",
+        "name": "Sam Roberts Band"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c8a1771b-4526-4183-b066-120676990d74",
+        "name": "Sam Roberts"
+       },
+       {
+        "key": "mbid:7e915503-cc34-43fa-a6d7-986ff909d5e9",
+        "name": "Kathleen Edwards"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "brother down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8a1771b-4526-4183-b066-120676990d74",
+        "name": "Sam Roberts"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0fb31c49-b0b4-45aa-8b61-0e9a2cba2cb6",
+        "name": "Sam Roberts Band"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

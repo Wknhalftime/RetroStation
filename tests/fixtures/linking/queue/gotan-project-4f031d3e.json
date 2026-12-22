@@ -1,0 +1,78 @@
+{
+ "id": "4f031d3e-976b-461f-a363-16f2977f8b08",
+ "name": "GOTAN PROJECT",
+ "plays": 21,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gotan",
+   "project"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:66cc244d-6f96-4668-a6e9-0f9cd5acc940",
+      "name": "Gotan Project"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "paris texas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66cc244d-6f96-4668-a6e9-0f9cd5acc940",
+        "name": "Gotan Project"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "lunatico",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66cc244d-6f96-4668-a6e9-0f9cd5acc940",
+        "name": "Gotan Project"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

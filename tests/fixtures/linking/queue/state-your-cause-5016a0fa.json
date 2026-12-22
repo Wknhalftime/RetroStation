@@ -1,0 +1,26 @@
+{
+ "id": "5016a0fa-a93a-4ea7-a851-2a3d1b64ed47",
+ "name": "STATE YOUR CAUSE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "state",
+   "your",
+   "cause"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

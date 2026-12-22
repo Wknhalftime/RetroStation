@@ -1,0 +1,121 @@
+{
+ "id": "d680844a-bf19-4a96-9a45-4bfd0524168c",
+ "name": "DAMIAN MARLEY",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "damian",
+   "marley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cbfb9bcd-c5a0-4d7c-865f-2c641c171e1c",
+      "name": "Damian “Jr. Gong” Marley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:cbfb9bcd-c5a0-4d7c-865f-2c641c171e1c",
+      "name": "Damian “Jr. Gong” Marley"
+     },
+     {
+      "key": "mbid:99298e13-87d6-4f0c-9334-d327d73f83c0",
+      "name": "Stephen Marley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jr",
+      "gong",
+      "stephen",
+      "marley"
+     ],
+     "bystanders": [
+      "mbid:99298e13-87d6-4f0c-9334-d327d73f83c0"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all night",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbfb9bcd-c5a0-4d7c-865f-2c641c171e1c",
+        "name": "Damian “Jr. Gong” Marley"
+       },
+       {
+        "key": "mbid:99298e13-87d6-4f0c-9334-d327d73f83c0",
+        "name": "Stephen Marley"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cbfb9bcd-c5a0-4d7c-865f-2c641c171e1c",
+        "name": "Damian “Jr. Gong” Marley"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "welcome to jamrock",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbfb9bcd-c5a0-4d7c-865f-2c641c171e1c",
+        "name": "Damian “Jr. Gong” Marley"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

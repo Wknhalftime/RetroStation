@@ -1,0 +1,62 @@
+{
+ "id": "cffdf0b9-28e0-4bc9-8cf5-6d7cebc206c3",
+ "name": "WORKHORSE MOVEMENT",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "workhorse",
+   "movement"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1bce5b64-3aa5-49b5-973c-a9c55e9d5d9f",
+      "name": "The Workhorse Movement"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "keep the sabbath dream alive",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1bce5b64-3aa5-49b5-973c-a9c55e9d5d9f",
+        "name": "The Workhorse Movement"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

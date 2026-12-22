@@ -1,0 +1,88 @@
+{
+ "id": "4848c7eb-a672-4904-a6ca-a2121581c143",
+ "name": "PRETTY GIRLS MAKE GRAVES",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pretty",
+   "girls",
+   "make",
+   "graves"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b2274e6d-10e8-4068-9dd2-eb55d4a144b5",
+      "name": "Pretty Girls Make Graves"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all medicated geniuses",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b2274e6d-10e8-4068-9dd2-eb55d4a144b5",
+        "name": "Pretty Girls Make Graves"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "something biggerbrighter",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "speakers push the air",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b2274e6d-10e8-4068-9dd2-eb55d4a144b5",
+        "name": "Pretty Girls Make Graves"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

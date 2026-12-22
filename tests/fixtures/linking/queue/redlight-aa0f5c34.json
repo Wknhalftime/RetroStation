@@ -1,0 +1,60 @@
+{
+ "id": "aa0f5c34-db5c-4d72-8893-737db4526faa",
+ "name": "REDLIGHT",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "redlight"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8a71cd02-aa86-473e-9760-cf262c39429a",
+      "name": "Redlight"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blood moon",
+    "acts": 1,
+    "holder": "mbid:c3c3cc71-0282-4353-9326-9147dcfffb7f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a71cd02-aa86-473e-9760-cf262c39429a",
+        "name": "Redlight"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

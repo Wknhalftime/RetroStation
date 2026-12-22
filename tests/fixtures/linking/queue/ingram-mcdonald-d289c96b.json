@@ -1,0 +1,73 @@
+{
+ "id": "d289c96b-a210-4d44-a65b-9e7e0a6a6491",
+ "name": "INGRAM/MCDONALD",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ingram",
+   "mcdonald"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1c9d555e-d20a-46d9-93a3-bf7e0d263ece",
+      "name": "James Ingram"
+     },
+     {
+      "key": "mbid:cacbe57b-02d0-4d21-be86-c8a3a5ea6e1e",
+      "name": "Michael McDonald"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "james",
+      "michael"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "yah mo be there",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c9d555e-d20a-46d9-93a3-bf7e0d263ece",
+        "name": "James Ingram"
+       },
+       {
+        "key": "mbid:cacbe57b-02d0-4d21-be86-c8a3a5ea6e1e",
+        "name": "Michael McDonald"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

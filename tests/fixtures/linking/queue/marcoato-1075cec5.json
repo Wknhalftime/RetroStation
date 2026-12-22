@@ -1,0 +1,24 @@
+{
+ "id": "1075cec5-045f-4cef-852c-0c0d80b1338e",
+ "name": "MARCOATO",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marcoato"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

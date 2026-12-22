@@ -1,0 +1,80 @@
+{
+ "id": "691db3a1-dfff-4401-b7c5-5da88ff727ef",
+ "name": "CHOPPA",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "choppa"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "choppa style f master p",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1eecb620-3a36-417e-af65-f74789412ccf",
+        "name": "Choppa"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1eecb620-3a36-417e-af65-f74789412ccf",
+        "name": "Choppa"
+       },
+       {
+        "key": "mbid:81d597e3-5960-478a-990e-b023bd4dc86a",
+        "name": "DJ JMK"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1eecb620-3a36-417e-af65-f74789412ccf",
+        "name": "Choppa"
+       },
+       {
+        "key": "mbid:a5bd836d-8d8f-48a5-b0b7-dbb18b3264dd",
+        "name": "Master P"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1eecb620-3a36-417e-af65-f74789412ccf",
+        "name": "Choppa"
+       },
+       {
+        "key": "mbid:70da7b78-cbe7-4e00-a456-91139432ab26",
+        "name": "Lisa Amos"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

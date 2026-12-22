@@ -1,0 +1,80 @@
+{
+ "id": "5bf1c577-aed2-470d-9ba6-3b600e47eb89",
+ "name": "I AM KLOOT",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "i",
+   "am",
+   "kloot"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7bd92ac9-6b2e-4e88-812a-60499ec60a9d",
+      "name": "I Am Kloot"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "from your favorite sky",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7bd92ac9-6b2e-4e88-812a-60499ec60a9d",
+        "name": "I Am Kloot"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "life in a day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7bd92ac9-6b2e-4e88-812a-60499ec60a9d",
+        "name": "I Am Kloot"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

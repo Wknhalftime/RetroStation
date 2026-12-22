@@ -1,0 +1,76 @@
+{
+ "id": "b3ddd1cf-7923-42a2-8bd0-130b128cd8fe",
+ "name": "WHIPLASH",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "whiplash"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2dbf26b5-541a-49f9-9f45-833b9c06b1a9",
+      "name": "Whiplash"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "message in blood",
+    "acts": 1,
+    "holder": "mbid:541f16f5-ad7a-428e-af89-9fa1b16d3c9c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2dbf26b5-541a-49f9-9f45-833b9c06b1a9",
+        "name": "Whiplash"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "nailed to the cross",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2dbf26b5-541a-49f9-9f45-833b9c06b1a9",
+        "name": "Whiplash"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

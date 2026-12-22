@@ -1,0 +1,80 @@
+{
+ "id": "d97221ba-1af7-4526-8e17-4e4646ff1fe2",
+ "name": "OAK RIDGE BOYS",
+ "plays": 82,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "oak",
+   "ridge",
+   "boys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1089f50b-10c3-47ef-8b21-b0b899c827d8",
+      "name": "The Oak Ridge Boys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "elvira",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1089f50b-10c3-47ef-8b21-b0b899c827d8",
+        "name": "The Oak Ridge Boys"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "bobbie sue",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1089f50b-10c3-47ef-8b21-b0b899c827d8",
+        "name": "The Oak Ridge Boys"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": "c9fbc117-303d-4b21-ba4d-d0b83987e7dc",
+ "name": "Igorrr/Scott Ian",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "igorrr",
+   "scott",
+   "ian"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aec46991-e896-4c1f-80cc-aed97b0cdc73",
+      "name": "Igorrr"
+     },
+     {
+      "key": "mbid:40b0dfb0-d7e7-4a92-b0fa-12ed9af54993",
+      "name": "Scott Ian"
+     },
+     {
+      "key": "mbid:b616d6f0-ec1f-4c69-8a79-12a97ece7372",
+      "name": "Anthrax"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "anthrax"
+     ],
+     "bystanders": [
+      "mbid:b616d6f0-ec1f-4c69-8a79-12a97ece7372"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mustard mucous",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aec46991-e896-4c1f-80cc-aed97b0cdc73",
+        "name": "Igorrr"
+       },
+       {
+        "key": "mbid:40b0dfb0-d7e7-4a92-b0fa-12ed9af54993",
+        "name": "Scott Ian"
+       },
+       {
+        "key": "mbid:b616d6f0-ec1f-4c69-8a79-12a97ece7372",
+        "name": "Anthrax"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

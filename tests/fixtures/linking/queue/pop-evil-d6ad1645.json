@@ -1,0 +1,130 @@
+{
+ "id": "d6ad1645-7073-47ef-bd19-16880181d2b9",
+ "name": "POP EVIL",
+ "plays": 12523,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pop",
+   "evil"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8e3ce660-79ed-4072-bd3d-e8db7a409946",
+      "name": "Pop Evil"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "footsteps",
+      "acts": 2
+     },
+     {
+      "title": "deal with the devil",
+      "acts": 2
+     },
+     {
+      "title": "torn to pieces",
+      "acts": 2
+     },
+     {
+      "title": "what remains",
+      "acts": 1
+     },
+     {
+      "title": "survivor",
+      "acts": 2
+     },
+     {
+      "title": "trenches",
+      "acts": 2
+     },
+     {
+      "title": "paranoid crash and burn",
+      "acts": 1
+     },
+     {
+      "title": "waking lions",
+      "acts": 1
+     },
+     {
+      "title": "wishful thinking",
+      "acts": 2
+     },
+     {
+      "title": "work",
+      "acts": 2
+     },
+     {
+      "title": "ways to get high",
+      "acts": 1
+     },
+     {
+      "title": "if only for now",
+      "acts": 1
+     },
+     {
+      "title": "100 in a 55",
+      "acts": 1
+     },
+     {
+      "title": "be legendary",
+      "acts": 1
+     },
+     {
+      "title": "bosss daughter",
+      "acts": 1
+     },
+     {
+      "title": "a crime to remember",
+      "acts": 1
+     },
+     {
+      "title": "monster you made",
+      "acts": 1
+     },
+     {
+      "title": "purple",
+      "acts": 1
+     },
+     {
+      "title": "another romeo and juliet",
+      "acts": 1
+     },
+     {
+      "title": "colors bleed",
+      "acts": 1
+     },
+     {
+      "title": "stepping stone",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

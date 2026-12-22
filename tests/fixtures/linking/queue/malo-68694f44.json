@@ -1,0 +1,60 @@
+{
+ "id": "68694f44-f998-414b-b7c3-959225c2cd90",
+ "name": "MALO",
+ "plays": 40,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "malo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4c08bf15-3362-4388-825c-8a8d3c3f4730",
+      "name": "Malo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "suavecito",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c08bf15-3362-4388-825c-8a8d3c3f4730",
+        "name": "Malo"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

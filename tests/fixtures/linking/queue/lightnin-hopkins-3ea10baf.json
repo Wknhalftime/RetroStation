@@ -1,0 +1,25 @@
+{
+ "id": "3ea10baf-3b89-49c0-9918-37720db307ac",
+ "name": "LIGHTNIN HOPKINS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lightnin",
+   "hopkins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

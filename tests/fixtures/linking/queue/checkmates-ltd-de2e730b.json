@@ -1,0 +1,55 @@
+{
+ "id": "de2e730b-d628-40d6-a63e-dc88f4a1372f",
+ "name": "CHECKMATES, LTD",
+ "plays": 53,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "checkmates",
+   "ltd"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "black pearl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5bdf466b-79f0-47ce-9881-684b7b5c6632",
+        "name": "Sonny Charles"
+       },
+       {
+        "key": "mbid:99f90441-2018-48db-9e06-b707fe15a3a6",
+        "name": "The Checkmates, Ltd."
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:99f90441-2018-48db-9e06-b707fe15a3a6",
+        "name": "The Checkmates, Ltd."
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

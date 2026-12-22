@@ -1,0 +1,61 @@
+{
+ "id": "4eeb8e3d-4880-444b-ac44-6bf2c31600b2",
+ "name": "Ice Nine Kills/Corpsegrinder",
+ "plays": 4,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:2ded9132-ec61-4b79-9275-b3e0e534a5d5": "right",
+  "mbid:d8f0f6ac-a0a7-47bd-9786-f9106d7bdd11": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ice",
+   "nine",
+   "kills",
+   "corpsegrinder"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d8f0f6ac-a0a7-47bd-9786-f9106d7bdd11",
+      "name": "Ice Nine Kills"
+     },
+     {
+      "key": "mbid:2ded9132-ec61-4b79-9275-b3e0e534a5d5",
+      "name": "Corpsegrinder"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "take your pick",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

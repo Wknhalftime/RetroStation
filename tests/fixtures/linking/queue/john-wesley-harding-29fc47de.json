@@ -1,0 +1,80 @@
+{
+ "id": "29fc47de-48d0-4468-a332-d8c33bbac34f",
+ "name": "JOHN WESLEY HARDING",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "wesley",
+   "harding"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dfede066-7c79-4cda-bacb-59035ca5f6c1",
+      "name": "John Wesley Harding"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im wrong about everything",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfede066-7c79-4cda-bacb-59035ca5f6c1",
+        "name": "John Wesley Harding"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "negative love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfede066-7c79-4cda-bacb-59035ca5f6c1",
+        "name": "John Wesley Harding"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

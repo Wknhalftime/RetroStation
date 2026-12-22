@@ -1,0 +1,54 @@
+{
+ "id": "409c3a64-feff-42f0-af82-0f7c69db8edc",
+ "name": "FRAMING HANLEY",
+ "plays": 162,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "framing",
+   "hanley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7f616512-e114-433f-86c1-4c8fe9f7fe2c",
+      "name": "Framing Hanley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "lollipop",
+      "acts": 2
+     },
+     {
+      "title": "built for sin",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

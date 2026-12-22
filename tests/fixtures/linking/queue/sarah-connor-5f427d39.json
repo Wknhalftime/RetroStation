@@ -1,0 +1,25 @@
+{
+ "id": "5f427d39-80c0-4c18-9358-ca17af691608",
+ "name": "SARAH CONNOR",
+ "plays": 396,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sarah",
+   "connor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

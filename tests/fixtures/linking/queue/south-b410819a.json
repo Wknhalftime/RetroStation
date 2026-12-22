@@ -1,0 +1,89 @@
+{
+ "id": "b410819a-f82e-465c-b6d8-8f707e17a16e",
+ "name": "SOUTH",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "south"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e331d119-3314-49f0-a860-0e640f8b156b",
+      "name": "South"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "paint the silence",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e331d119-3314-49f0-a860-0e640f8b156b",
+        "name": "South"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e331d119-3314-49f0-a860-0e640f8b156b",
+        "name": "South"
+       },
+       {
+        "key": "mbid:6648391e-7890-4f6c-b939-976f215195d3",
+        "name": "UNKLE"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "too much too soon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e331d119-3314-49f0-a860-0e640f8b156b",
+        "name": "South"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

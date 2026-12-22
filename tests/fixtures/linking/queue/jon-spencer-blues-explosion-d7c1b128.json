@@ -1,0 +1,27 @@
+{
+ "id": "d7c1b128-38ad-47d5-ab5b-5b644025388f",
+ "name": "JON SPENCER BLUES EXPLOSION",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jon",
+   "spencer",
+   "blues",
+   "explosion"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

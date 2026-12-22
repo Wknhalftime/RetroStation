@@ -1,0 +1,89 @@
+{
+ "id": "a5d6e448-611c-42be-9dfd-f30fa56767c1",
+ "name": "MYLO",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mylo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a066b730-3809-4b39-a091-2297d40b51db",
+      "name": "Mylo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "valley of the dolls",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a066b730-3809-4b39-a091-2297d40b51db",
+        "name": "Mylo"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   },
+   {
+    "title": "muscle car f freeform five",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a066b730-3809-4b39-a091-2297d40b51db",
+        "name": "Mylo"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a066b730-3809-4b39-a091-2297d40b51db",
+        "name": "Mylo"
+       },
+       {
+        "key": "mbid:c0bbc0ad-9fee-42fe-9419-89a72881afde",
+        "name": "Freeform Five"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

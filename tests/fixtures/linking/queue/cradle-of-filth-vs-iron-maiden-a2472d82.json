@@ -1,0 +1,61 @@
+{
+ "id": "a2472d82-b2b3-4283-8dea-93950a1227d0",
+ "name": "Cradle Of Filth vs Iron Maiden",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cradle",
+   "of",
+   "filth",
+   "vs",
+   "iron",
+   "maiden"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ca891d65-d9b0-4258-89f7-e6ba29d83767",
+      "name": "Iron Maiden"
+     }
+    ],
+    "fit": {
+     "explained": [
+      4,
+      5
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "hallowed be thy name",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hallowed be thy name",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "7f75da58-7824-438d-a856-f06d296ba862",
+ "name": "PATTY & THE EMBLEMS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "patty",
+   "emblems"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a9111778-8cf7-413f-919c-793e4eb46487",
+      "name": "Patty & the Emblems"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mixed up shook up girl",
+    "acts": 1,
+    "holder": "mbid:1c2938ae-37df-44a7-8630-be2cb1d357e0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a9111778-8cf7-413f-919c-793e4eb46487",
+        "name": "Patty & the Emblems"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

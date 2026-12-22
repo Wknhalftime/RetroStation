@@ -1,0 +1,78 @@
+{
+ "id": "475ab3f5-7051-46f8-9bd1-7d36a89bcbee",
+ "name": "Vader",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:db859a53-b7ca-4892-bcda-5ef78d2c891f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vader"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:db859a53-b7ca-4892-bcda-5ef78d2c891f",
+      "name": "Vader"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "as the fallen rise",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db859a53-b7ca-4892-bcda-5ef78d2c891f",
+        "name": "Vader"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "privilege of the gods",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db859a53-b7ca-4892-bcda-5ef78d2c891f",
+        "name": "Vader"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

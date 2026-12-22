@@ -1,0 +1,78 @@
+{
+ "id": "913f06cf-7603-48bf-afc9-6ac06a1d62eb",
+ "name": "CUT COPY",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cut",
+   "copy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:caaba574-dfbc-4681-8e56-19b5150897d2",
+      "name": "Cut Copy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "saturdays",
+    "acts": 1,
+    "holder": "mbid:8456e9f7-debf-4579-a86c-33a325a35d2d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:caaba574-dfbc-4681-8e56-19b5150897d2",
+        "name": "Cut Copy"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "lights and music",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:caaba574-dfbc-4681-8e56-19b5150897d2",
+        "name": "Cut Copy"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   }
+  ]
+ }
+}

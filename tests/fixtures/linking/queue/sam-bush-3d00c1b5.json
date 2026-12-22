@@ -1,0 +1,99 @@
+{
+ "id": "3d00c1b5-8e46-4bc0-82d7-adde41afaff4",
+ "name": "SAM BUSH",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sam",
+   "bush"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c233d833-81d9-4feb-b70c-7ffe86200f7b",
+      "name": "Sam Bush"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "memphis in the meantime",
+    "acts": 1,
+    "holder": "mbid:e78202c9-7717-435c-9aac-dd5ebc4e64d5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c233d833-81d9-4feb-b70c-7ffe86200f7b",
+        "name": "Sam Bush"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "sailin shoes",
+    "acts": 1,
+    "holder": "mbid:9b106beb-12b5-4525-8025-42e295a2b90a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c233d833-81d9-4feb-b70c-7ffe86200f7b",
+        "name": "Sam Bush"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9b106beb-12b5-4525-8025-42e295a2b90a",
+        "name": "Little Feat"
+       },
+       {
+        "key": "mbid:35ef61ca-43db-4772-ba27-0489e9ebcb69",
+        "name": "Emmylou Harris"
+       },
+       {
+        "key": "mbid:c233d833-81d9-4feb-b70c-7ffe86200f7b",
+        "name": "Sam Bush"
+       },
+       {
+        "key": "mbid:e1a889b7-5e45-447f-baa0-b9c6cbc0d39f",
+        "name": "Béla Fleck"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

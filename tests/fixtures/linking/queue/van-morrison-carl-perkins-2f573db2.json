@@ -1,0 +1,74 @@
+{
+ "id": "2f573db2-db1f-4abf-9236-c3e6acd98b28",
+ "name": "VAN MORRISON & CARL PERKINS",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "van",
+   "morrison",
+   "carl",
+   "perkins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a41ac10f-0a56-4672-9161-b83f9b223559",
+      "name": "Van Morrison"
+     },
+     {
+      "key": "mbid:068bd7ab-c38e-4fae-8ed2-cb0c153ed68f",
+      "name": "Carl Perkins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sittin on top of the world",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a41ac10f-0a56-4672-9161-b83f9b223559",
+        "name": "Van Morrison"
+       },
+       {
+        "key": "mbid:068bd7ab-c38e-4fae-8ed2-cb0c153ed68f",
+        "name": "Carl Perkins"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

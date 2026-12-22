@@ -1,0 +1,98 @@
+{
+ "id": "a4cd5dfc-65fb-45d5-84a9-b1529cefc7f6",
+ "name": "BRADY BUNCH",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:157f5157-5ad1-4055-bbf5-91998e2e015c": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brady",
+   "bunch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:157f5157-5ad1-4055-bbf5-91998e2e015c",
+      "name": "The Brady Bunch"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its a sunshine day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:157f5157-5ad1-4055-bbf5-91998e2e015c",
+        "name": "The Brady Bunch"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:921e77c4-76c0-4e7b-8e32-a861b1f63363",
+        "name": "The Original Brady Bunch Kids"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "keep on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:157f5157-5ad1-4055-bbf5-91998e2e015c",
+        "name": "The Brady Bunch"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:921e77c4-76c0-4e7b-8e32-a861b1f63363",
+        "name": "The Original Brady Bunch Kids"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

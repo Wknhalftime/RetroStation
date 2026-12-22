@@ -1,0 +1,64 @@
+{
+ "id": "c25f0f20-ebcf-4286-bbeb-2dffd62f1940",
+ "name": "SWINGING BLUE JEANS",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "swinging",
+   "blue",
+   "jeans"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f200e1a5-43c6-42e1-a715-d9742d6559ef",
+      "name": "The Swinging Blue Jeans"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hippy hippy shake",
+    "acts": 1,
+    "holder": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f200e1a5-43c6-42e1-a715-d9742d6559ef",
+        "name": "The Swinging Blue Jeans"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

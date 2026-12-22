@@ -1,0 +1,62 @@
+{
+ "id": "577c4a1c-b07a-4a6d-9ed5-c5bfb509a166",
+ "name": "EDWARD BEAR",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "edward",
+   "bear"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e89e31e5-66e0-4073-a5b9-2d99928c498d",
+      "name": "Edward Bear"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "last song",
+    "acts": 1,
+    "holder": "mbid:09885b8e-f235-4b80-a02a-055539493173",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e89e31e5-66e0-4073-a5b9-2d99928c498d",
+        "name": "Edward Bear"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "be9747fd-8ee2-4cda-b728-b9ced31fa9ce",
+ "name": "WOODY GUTHRIE",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "woody",
+   "guthrie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cbd827e1-4e38-427e-a436-642683433732",
+      "name": "Woody Guthrie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hard traveling",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbd827e1-4e38-427e-a436-642683433732",
+        "name": "Woody Guthrie"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "do re mi",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbd827e1-4e38-427e-a436-642683433732",
+        "name": "Woody Guthrie"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

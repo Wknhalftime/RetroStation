@@ -1,0 +1,77 @@
+{
+ "id": "e2b44ec9-c16e-4b85-8c81-4f318d583912",
+ "name": "DISCIPLES OF VERITY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "disciples",
+   "of",
+   "verity"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d656a1df-80a6-4124-b783-25fe12f65449",
+      "name": "Disciples of Verity"
+     },
+     {
+      "key": "mbid:36c90160-4af0-4252-b803-02c0066a5c42",
+      "name": "Morgan Rose"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "morgan",
+      "rose"
+     ],
+     "bystanders": [
+      "mbid:36c90160-4af0-4252-b803-02c0066a5c42"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the flow",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d656a1df-80a6-4124-b783-25fe12f65449",
+        "name": "Disciples of Verity"
+       },
+       {
+        "key": "mbid:36c90160-4af0-4252-b803-02c0066a5c42",
+        "name": "Morgan Rose"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

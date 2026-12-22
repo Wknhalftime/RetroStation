@@ -1,0 +1,97 @@
+{
+ "id": "1e991d61-c51b-4d1b-aaa5-24dc3ba29a80",
+ "name": "QUINCY JONES/JAMES INGRAM",
+ "plays": 31,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:1c9d555e-d20a-46d9-93a3-bf7e0d263ece": "right",
+  "mbid:5803c81e-739a-4057-9a5c-cf84e55db630": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "quincy",
+   "jones",
+   "james",
+   "ingram"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5803c81e-739a-4057-9a5c-cf84e55db630",
+      "name": "Quincy Jones"
+     },
+     {
+      "key": "mbid:1c9d555e-d20a-46d9-93a3-bf7e0d263ece",
+      "name": "James Ingram"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "just once",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5803c81e-739a-4057-9a5c-cf84e55db630",
+        "name": "Quincy Jones"
+       },
+       {
+        "key": "mbid:1c9d555e-d20a-46d9-93a3-bf7e0d263ece",
+        "name": "James Ingram"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "one hundred ways",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c9d555e-d20a-46d9-93a3-bf7e0d263ece",
+        "name": "James Ingram"
+       },
+       {
+        "key": "mbid:5803c81e-739a-4057-9a5c-cf84e55db630",
+        "name": "Quincy Jones"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "b7fcfa85-e10c-411f-9f90-cf602af06bdd",
+ "name": "RDM/COLDPLAY",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rdm",
+   "coldplay"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+      "name": "Coldplay"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "clocks",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "clocks",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

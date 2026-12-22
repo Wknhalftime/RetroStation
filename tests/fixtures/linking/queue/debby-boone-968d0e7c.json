@@ -1,0 +1,62 @@
+{
+ "id": "968d0e7c-afcf-4987-87d6-9309886378d5",
+ "name": "DEBBY BOONE",
+ "plays": 52,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "debby",
+   "boone"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:31e28f7f-8b87-4003-99eb-e15b058e96d9",
+      "name": "Debby Boone"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you light up my life",
+    "acts": 1,
+    "holder": "mbid:9092d8e1-9b38-4372-a96d-000b8561a8bc",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:31e28f7f-8b87-4003-99eb-e15b058e96d9",
+        "name": "Debby Boone"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

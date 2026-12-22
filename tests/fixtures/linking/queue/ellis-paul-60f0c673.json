@@ -1,0 +1,78 @@
+{
+ "id": "60f0c673-b766-417b-bea1-713a60878a60",
+ "name": "ELLIS PAUL",
+ "plays": 23,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ellis",
+   "paul"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b8f15e09-d79b-4b35-a183-7c6821f4bd5b",
+      "name": "Ellis Paul"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the world aint slowin down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b8f15e09-d79b-4b35-a183-7c6821f4bd5b",
+        "name": "Ellis Paul"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "sweet mistakes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b8f15e09-d79b-4b35-a183-7c6821f4bd5b",
+        "name": "Ellis Paul"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

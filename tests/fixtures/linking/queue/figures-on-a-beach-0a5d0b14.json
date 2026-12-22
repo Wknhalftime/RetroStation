@@ -1,0 +1,64 @@
+{
+ "id": "0a5d0b14-7014-45ed-a0f5-a1f7ec5d1e24",
+ "name": "FIGURES ON A BEACH",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "figures",
+   "on",
+   "beach"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ef7288e3-cbe3-4d18-bc58-9b278fdd1f07",
+      "name": "Figures on a Beach"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "accidentally 4th street",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef7288e3-cbe3-4d18-bc58-9b278fdd1f07",
+        "name": "Figures on a Beach"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

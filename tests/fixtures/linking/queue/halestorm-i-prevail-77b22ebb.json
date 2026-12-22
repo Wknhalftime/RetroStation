@@ -1,0 +1,72 @@
+{
+ "id": "77b22ebb-18f7-403b-8224-bdb201508741",
+ "name": "HALESTORM/I PREVAIL",
+ "plays": 1129,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "halestorm",
+   "i",
+   "prevail"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eaed2193-e026-493b-ac57-113360407b06",
+      "name": "Halestorm"
+     },
+     {
+      "key": "mbid:1921c28c-ec61-4725-8e35-38dd656f7923",
+      "name": "I Prevail"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "can u see me in the dark",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eaed2193-e026-493b-ac57-113360407b06",
+        "name": "Halestorm"
+       },
+       {
+        "key": "mbid:1921c28c-ec61-4725-8e35-38dd656f7923",
+        "name": "I Prevail"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

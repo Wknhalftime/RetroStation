@@ -1,0 +1,76 @@
+{
+ "id": "3b71fd58-fe47-4133-aeb2-051b3d4f77ca",
+ "name": "PRIMUS",
+ "plays": 4621,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "primus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2",
+      "name": "Primus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "wynonas big brown beaver",
+      "acts": 1
+     },
+     {
+      "title": "my name is mud",
+      "acts": 1
+     },
+     {
+      "title": "jerry was a race car driver",
+      "acts": 1
+     },
+     {
+      "title": "too many puppies",
+      "acts": 1
+     },
+     {
+      "title": "john the fisherman",
+      "acts": 1
+     },
+     {
+      "title": "tommy the cat",
+      "acts": 1
+     },
+     {
+      "title": "mary the ice cube",
+      "acts": 1
+     },
+     {
+      "title": "those damned blue collar",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

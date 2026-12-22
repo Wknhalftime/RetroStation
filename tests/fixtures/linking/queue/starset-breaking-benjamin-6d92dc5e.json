@@ -1,0 +1,72 @@
+{
+ "id": "6d92dc5e-8f3c-473f-bf19-fc5e453f50d7",
+ "name": "STARSET/BREAKING BENJAMIN",
+ "plays": 843,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "starset",
+   "breaking",
+   "benjamin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:edf078bd-ab50-477a-9e3d-f4c0c1d3470b",
+      "name": "STARSET"
+     },
+     {
+      "key": "mbid:854a1807-025b-42a8-ba8c-2a39717f1d25",
+      "name": "Breaking Benjamin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "waiting on the sky to change",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:edf078bd-ab50-477a-9e3d-f4c0c1d3470b",
+        "name": "STARSET"
+       },
+       {
+        "key": "mbid:854a1807-025b-42a8-ba8c-2a39717f1d25",
+        "name": "Breaking Benjamin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

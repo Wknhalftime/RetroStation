@@ -1,0 +1,76 @@
+{
+ "id": "7a748781-5846-4c7f-8404-940f1581fb89",
+ "name": "MECO",
+ "plays": 157,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "meco"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:420f0b7c-29da-45f5-a365-fce07fb59c25",
+      "name": "Meco"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "star wars theme cantina band",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:420f0b7c-29da-45f5-a365-fce07fb59c25",
+        "name": "Meco"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "empire strikes back",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:420f0b7c-29da-45f5-a365-fce07fb59c25",
+        "name": "Meco"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

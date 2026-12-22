@@ -1,0 +1,63 @@
+{
+ "id": "aa43e643-faae-48dd-a59c-471edf680921",
+ "name": "(SANDY) ALEX G",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sandy",
+   "alex",
+   "g"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7df4c4de-3181-4a69-bd36-9d663970cebb",
+      "name": "Alex G"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "proud",
+    "acts": 1,
+    "holder": "mbid:34895ebd-1bcf-4a26-9fa6-90f0de85c600",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7df4c4de-3181-4a69-bd36-9d663970cebb",
+        "name": "Alex G"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

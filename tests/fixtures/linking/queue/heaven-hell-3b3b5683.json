@@ -1,0 +1,78 @@
+{
+ "id": "3b3b5683-1b52-48b4-b518-4804d244deb8",
+ "name": "HEAVEN & HELL",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "heaven",
+   "hell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:484a1d40-0fb9-4768-acff-b570cedaacb4",
+      "name": "Heaven & Hell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bible black",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:484a1d40-0fb9-4768-acff-b570cedaacb4",
+        "name": "Heaven & Hell"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "atom and evil",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:484a1d40-0fb9-4768-acff-b570cedaacb4",
+        "name": "Heaven & Hell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

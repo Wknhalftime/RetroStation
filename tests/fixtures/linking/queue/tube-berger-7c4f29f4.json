@@ -1,0 +1,75 @@
+{
+ "id": "7c4f29f4-7647-4426-a41c-0c93523893c0",
+ "name": "TUBE & BERGER",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tube",
+   "berger"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bfbaa549-1504-417c-a045-16d984f3d586",
+      "name": "Tube & Berger"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "straight ahead f c hynde",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bfbaa549-1504-417c-a045-16d984f3d586",
+        "name": "Tube & Berger"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bfbaa549-1504-417c-a045-16d984f3d586",
+        "name": "Tube & Berger"
+       },
+       {
+        "key": "mbid:a5d79c54-81c3-4a73-af6a-ad5c143d3f21",
+        "name": "Chrissie Hynde"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "id": "f024acc5-3e6b-416d-aa70-4f2b72f679c8",
+ "name": "AL JOHNSON",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "al",
+   "johnson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:69d8df64-f2cf-48ad-b90f-dfe74f6a3fe3",
+      "name": "Al Johnson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "carnival time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:69d8df64-f2cf-48ad-b90f-dfe74f6a3fe3",
+        "name": "Al Johnson"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4ac31ed7-811c-493d-a924-c1d26cfa2c47",
+        "name": "Al Johnson"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:69d8df64-f2cf-48ad-b90f-dfe74f6a3fe3",
+        "name": "Al Johnson"
+       },
+       {
+        "key": "mbid:bfd5544a-e324-41c4-ade6-fa51501c2287",
+        "name": "Antoine Batiste and His Soul Apostles"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cabbdf87-5cb2-4f3c-be65-254655c87508",
+        "name": "Galactic"
+       },
+       {
+        "key": "mbid:69d8df64-f2cf-48ad-b90f-dfe74f6a3fe3",
+        "name": "Al Johnson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

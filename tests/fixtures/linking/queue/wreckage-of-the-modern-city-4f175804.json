@@ -1,0 +1,72 @@
+{
+ "id": "4f175804-a005-41ee-9989-d84af5edb146",
+ "name": "WRECKAGE OF THE MODERN CITY",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wreckage",
+   "of",
+   "modern",
+   "city"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a116edf1-b517-49ea-aae8-3e82a80feeb9",
+      "name": "Wreckage Of A Modern City"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mindtrap",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a116edf1-b517-49ea-aae8-3e82a80feeb9",
+        "name": "Wreckage Of A Modern City"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "no time",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

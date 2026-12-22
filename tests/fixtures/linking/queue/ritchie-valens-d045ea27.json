@@ -1,0 +1,78 @@
+{
+ "id": "d045ea27-45fe-4037-be6a-9578bdbae6bc",
+ "name": "RITCHIE VALENS",
+ "plays": 530,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ritchie",
+   "valens"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5222714d-21ee-4061-87f7-c749f1586790",
+      "name": "Ritchie Valens"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "donna",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5222714d-21ee-4061-87f7-c749f1586790",
+        "name": "Ritchie Valens"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "come on lets go",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5222714d-21ee-4061-87f7-c749f1586790",
+        "name": "Ritchie Valens"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "a21aa35b-52c5-42fb-b87d-902b611b340f",
+ "name": "LIVING SACRIFICE",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "living",
+   "sacrifice"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:41529641-c7f0-40c2-80f9-eedc971b1a63",
+      "name": "Living Sacrifice"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rules of engagement",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:41529641-c7f0-40c2-80f9-eedc971b1a63",
+        "name": "Living Sacrifice"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "symbiotic",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:41529641-c7f0-40c2-80f9-eedc971b1a63",
+        "name": "Living Sacrifice"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "7afafa4c-e16a-4dfa-b419-ed900a67dc32",
+ "name": "LONNIE BROOKS",
+ "plays": 57,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lonnie",
+   "brooks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b23aba18-7411-4f81-8f4c-2944f544fb74",
+      "name": "Lonnie Brooks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sweet home chicago",
+    "acts": 1,
+    "holder": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b23aba18-7411-4f81-8f4c-2944f544fb74",
+        "name": "Lonnie Brooks"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "like father like son",
+    "acts": 1,
+    "holder": "mbid:18e9bfd5-db23-4bc1-be0f-5710e5d656e4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b23aba18-7411-4f81-8f4c-2944f544fb74",
+        "name": "Lonnie Brooks"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

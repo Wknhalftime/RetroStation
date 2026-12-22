@@ -1,0 +1,76 @@
+{
+ "id": "218a6995-eba1-42b2-bf52-dc814e4b7d05",
+ "name": "DESTROPHY",
+ "plays": 485,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "destrophy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:acb29d48-7a01-4706-9381-fa07ab10a087",
+      "name": "Destrophy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the way of your world",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:acb29d48-7a01-4706-9381-fa07ab10a087",
+        "name": "Destrophy"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "damned",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:acb29d48-7a01-4706-9381-fa07ab10a087",
+        "name": "Destrophy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "e845d28c-aeb4-418a-aeeb-43282666b41c",
+ "name": "TWIN METHOD",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "twin",
+   "method"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e2650876-e8d4-41d7-ae15-9c1a32a7f4d9",
+      "name": "Twin Method"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "flawless",
+    "acts": 1,
+    "holder": "mbid:d60b3cac-e434-469d-8965-ead164d82a3e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e2650876-e8d4-41d7-ae15-9c1a32a7f4d9",
+        "name": "Twin Method"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

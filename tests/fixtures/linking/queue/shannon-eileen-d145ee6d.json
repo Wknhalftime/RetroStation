@@ -1,0 +1,62 @@
+{
+ "id": "d145ee6d-449d-44ad-9835-2e41f235a113",
+ "name": "SHANNON EILEEN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shannon",
+   "eileen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4e18bcbb-a6ff-4eb1-9c3c-3d0bf52e7d63",
+      "name": "Shannon Eileen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "trigger finger",
+    "acts": 1,
+    "holder": "mbid:194b377a-5a97-4b9d-8ffe-5865702b8bd5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4e18bcbb-a6ff-4eb1-9c3c-3d0bf52e7d63",
+        "name": "Shannon Eileen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

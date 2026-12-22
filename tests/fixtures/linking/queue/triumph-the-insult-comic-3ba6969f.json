@@ -1,0 +1,82 @@
+{
+ "id": "3ba6969f-4cab-4324-b725-de0ee1e1f3d6",
+ "name": "TRIUMPH THE INSULT COMIC",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "triumph",
+   "insult",
+   "comic"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eb0e52ec-cc95-49df-8033-ce2b1d701466",
+      "name": "Triumph the Insult Comic Dog"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "dog"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i keed",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eb0e52ec-cc95-49df-8033-ce2b1d701466",
+        "name": "Triumph the Insult Comic Dog"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "call to std hotline",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eb0e52ec-cc95-49df-8033-ce2b1d701466",
+        "name": "Triumph the Insult Comic Dog"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

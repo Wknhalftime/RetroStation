@@ -1,0 +1,86 @@
+{
+ "id": "16b7dddb-09da-4eff-90e8-2580d7b9005b",
+ "name": "ROBERT ELLIS ORRALL",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robert",
+   "ellis",
+   "orrall"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c8b0f8cf-37b7-499d-8a09-f435b2ee7e3c",
+      "name": "Robert Ellis Orrall"
+     },
+     {
+      "key": "mbid:57e1d966-6e70-4307-a704-4b0aaa8459fb",
+      "name": "Carlene Carter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "carlene",
+      "carter"
+     ],
+     "bystanders": [
+      "mbid:57e1d966-6e70-4307-a704-4b0aaa8459fb"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i couldnt say no",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8b0f8cf-37b7-499d-8a09-f435b2ee7e3c",
+        "name": "Robert Ellis Orrall"
+       },
+       {
+        "key": "mbid:57e1d966-6e70-4307-a704-4b0aaa8459fb",
+        "name": "Carlene Carter"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c8b0f8cf-37b7-499d-8a09-f435b2ee7e3c",
+        "name": "Robert Ellis Orrall"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

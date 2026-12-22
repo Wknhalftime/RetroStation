@@ -1,0 +1,40 @@
+{
+ "id": "6402bdfb-fc15-4fa7-8bb9-8cb5d94a2aa0",
+ "name": "P. DIDDY & THE BAD BOY..",
+ "plays": 1735,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "p",
+   "diddy",
+   "bad",
+   "boy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "i need a girl pt1",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "i need a girl pt2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

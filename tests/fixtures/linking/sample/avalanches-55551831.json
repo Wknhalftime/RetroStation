@@ -1,0 +1,78 @@
+{
+ "id": "55551831-d1b9-4906-8b69-23f746df93ac",
+ "name": "AVALANCHES",
+ "plays": 51,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:a6623d39-2d8e-4f70-8242-0a9553b91e50": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "avalanches"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a6623d39-2d8e-4f70-8242-0a9553b91e50",
+      "name": "The Avalanches"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "frontier psychiatrist",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a6623d39-2d8e-4f70-8242-0a9553b91e50",
+        "name": "The Avalanches"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   },
+   {
+    "title": "since i left you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a6623d39-2d8e-4f70-8242-0a9553b91e50",
+        "name": "The Avalanches"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": "926e1625-720f-4fd1-9bdf-85a0939e4757",
+ "name": "J. FRANK WILSON",
+ "plays": 344,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "j",
+   "frank",
+   "wilson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:185e96fd-a8c1-4c30-a7b1-63913cfdc499",
+      "name": "J. Frank Wilson and the Cavaliers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "cavaliers"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "last kiss",
+    "acts": 1,
+    "holder": "mbid:83b9cbe7-9857-49e2-ab8e-b57b01038103",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:185e96fd-a8c1-4c30-a7b1-63913cfdc499",
+        "name": "J. Frank Wilson and the Cavaliers"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a071b522-2766-4129-8cf8-3e60f6ef0bec",
+        "name": "J. Frank Wilson"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d8392f05-fb39-402e-8e21-913f2b27b5c6",
+        "name": "Frank Wilson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

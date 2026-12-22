@@ -1,0 +1,80 @@
+{
+ "id": "703e563a-be38-41c7-a6d0-139d4ce3c642",
+ "name": "LILITH CZAR",
+ "plays": 9,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:d6950596-359a-4825-a7d5-710f87886c7b": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lilith",
+   "czar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6950596-359a-4825-a7d5-710f87886c7b",
+      "name": "Lilith Czar"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "anarchy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6950596-359a-4825-a7d5-710f87886c7b",
+        "name": "Lilith Czar"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "edge of madness",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6950596-359a-4825-a7d5-710f87886c7b",
+        "name": "Lilith Czar"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

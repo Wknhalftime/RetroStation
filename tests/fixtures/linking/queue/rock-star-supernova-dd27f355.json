@@ -1,0 +1,64 @@
+{
+ "id": "dd27f355-c7d9-41be-b445-cda9fed0cc21",
+ "name": "ROCK STAR SUPERNOVA",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rock",
+   "star",
+   "supernova"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dda55cb5-21b1-4450-bb21-d5b0ad35b6a2",
+      "name": "Rock Star Supernova"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "be yourself and 5 other",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dda55cb5-21b1-4450-bb21-d5b0ad35b6a2",
+        "name": "Rock Star Supernova"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

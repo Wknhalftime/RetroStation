@@ -1,0 +1,76 @@
+{
+ "id": "ae9989b3-498b-4150-b28b-55d6af3fc2c9",
+ "name": "BRAD",
+ "plays": 39,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brad"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:edbaa513-b8d3-4e8f-b81f-ef640b8ad128",
+      "name": "Brad"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the day brings",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:edbaa513-b8d3-4e8f-b81f-ef640b8ad128",
+        "name": "Brad"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "shinin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:edbaa513-b8d3-4e8f-b81f-ef640b8ad128",
+        "name": "Brad"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

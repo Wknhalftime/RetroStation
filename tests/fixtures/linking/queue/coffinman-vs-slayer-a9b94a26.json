@@ -1,0 +1,33 @@
+{
+ "id": "a9b94a26-d96c-4278-a631-23f89d633089",
+ "name": "Coffinman vs Slayer",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "coffinman",
+   "vs",
+   "slayer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "epidemic",
+    "acts": 1,
+    "holder": "mbid:bdacc37b-8633-4bf8-9dd5-4662ee651aec",
+    "hits": []
+   }
+  ]
+ }
+}

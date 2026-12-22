@@ -1,0 +1,34 @@
+{
+ "id": "ce92fbed-bc22-4f17-8e0a-9593e152b4e1",
+ "name": "ERIC CLAPTON/BUDDY GUY",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eric",
+   "clapton",
+   "buddy",
+   "guy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "hoochie coochie man live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

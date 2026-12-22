@@ -1,0 +1,86 @@
+{
+ "id": "68dc08dc-2fc4-4627-a210-37d644fea84b",
+ "name": "PURSUIT OF HAPPINESS",
+ "plays": 39,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pursuit",
+   "of",
+   "happiness"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b7bda9f5-041c-410b-8177-47880e1fbb41",
+      "name": "The Pursuit of Happiness"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im an adult now",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "shes so young",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7bda9f5-041c-410b-8177-47880e1fbb41",
+        "name": "The Pursuit of Happiness"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "hard to laugh",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7bda9f5-041c-410b-8177-47880e1fbb41",
+        "name": "The Pursuit of Happiness"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

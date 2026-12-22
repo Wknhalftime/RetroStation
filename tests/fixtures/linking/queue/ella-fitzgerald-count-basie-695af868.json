@@ -1,0 +1,34 @@
+{
+ "id": "695af868-37bf-4ad0-8803-ebc7c6d1a420",
+ "name": "ELLA FITZGERALD/COUNT BASIE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ella",
+   "fitzgerald",
+   "count",
+   "basie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "on the sunny side of the st",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

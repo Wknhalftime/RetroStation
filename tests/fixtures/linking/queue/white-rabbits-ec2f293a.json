@@ -1,0 +1,78 @@
+{
+ "id": "ec2f293a-08e0-4e67-be4b-dd24fac7155c",
+ "name": "WHITE RABBITS",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "white",
+   "rabbits"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d794450f-e4a8-43f6-9883-12bb67874119",
+      "name": "White Rabbits"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "percussion gun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d794450f-e4a8-43f6-9883-12bb67874119",
+        "name": "White Rabbits"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "they done wrong",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d794450f-e4a8-43f6-9883-12bb67874119",
+        "name": "White Rabbits"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

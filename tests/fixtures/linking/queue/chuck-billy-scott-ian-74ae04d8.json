@@ -1,0 +1,27 @@
+{
+ "id": "74ae04d8-0275-4d2a-a074-cbc86e8c430b",
+ "name": "CHUCK BILLY/SCOTT IAN",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chuck",
+   "billy",
+   "scott",
+   "ian"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

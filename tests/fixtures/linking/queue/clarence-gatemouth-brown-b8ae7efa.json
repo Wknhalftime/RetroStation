@@ -1,0 +1,80 @@
+{
+ "id": "b8ae7efa-52a2-4963-bbbb-fd63d89b0177",
+ "name": "CLARENCE 'GATEMOUTH' BROWN",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "clarence",
+   "gatemouth",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:039e3952-2f73-49f4-86fe-7aaee4a89a17",
+      "name": "Clarence “Gatemouth” Brown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dixie chicken",
+    "acts": 1,
+    "holder": "mbid:9b106beb-12b5-4525-8025-42e295a2b90a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:039e3952-2f73-49f4-86fe-7aaee4a89a17",
+        "name": "Clarence “Gatemouth” Brown"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "frosty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:039e3952-2f73-49f4-86fe-7aaee4a89a17",
+        "name": "Clarence “Gatemouth” Brown"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

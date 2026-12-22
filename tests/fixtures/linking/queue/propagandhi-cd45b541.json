@@ -1,0 +1,66 @@
+{
+ "id": "cd45b541-b3da-4f5b-8dd1-57a016256f68",
+ "name": "PROPAGANDHI",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "propagandhi"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cc546218-cc08-4ae9-9592-ac1596c1470d",
+      "name": "Propagandhi"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "night letters",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc546218-cc08-4ae9-9592-ac1596c1470d",
+        "name": "Propagandhi"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "humane meat the flensing",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

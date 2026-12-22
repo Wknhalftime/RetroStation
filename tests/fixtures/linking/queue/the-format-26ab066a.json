@@ -1,0 +1,76 @@
+{
+ "id": "26ab066a-4513-4a6a-92b6-5af42291f737",
+ "name": "THE FORMAT",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "format"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:81b07a2a-cdf0-4c5e-a68c-8d910e1f0ea6",
+      "name": "The Format"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the compromise",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:81b07a2a-cdf0-4c5e-a68c-8d910e1f0ea6",
+        "name": "The Format"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "im actual",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:81b07a2a-cdf0-4c5e-a68c-8d910e1f0ea6",
+        "name": "The Format"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "8897a60b-115d-4bd1-b225-b5bd5dacf1cf",
+ "name": "GODS OF BLITZ",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gods",
+   "of",
+   "blitz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1c47a36e-5a1a-409b-a3bd-3ab6e049f63e",
+      "name": "Gods of Blitz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "new wave wipe out",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c47a36e-5a1a-409b-a3bd-3ab6e049f63e",
+        "name": "Gods of Blitz"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "psychology",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c47a36e-5a1a-409b-a3bd-3ab6e049f63e",
+        "name": "Gods of Blitz"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

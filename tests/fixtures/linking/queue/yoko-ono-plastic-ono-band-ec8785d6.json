@@ -1,0 +1,35 @@
+{
+ "id": "ec8785d6-a24b-4cda-afc4-fa9e37447389",
+ "name": "YOKO ONO PLASTIC ONO BAND",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "yoko",
+   "ono",
+   "plastic",
+   "ono",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "money live 69",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

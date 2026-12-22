@@ -1,0 +1,78 @@
+{
+ "id": "b2a40e4a-bd79-4e97-a246-22d83edffc9d",
+ "name": "BOSTON MANOR",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "boston",
+   "manor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cd584ea0-0fc5-412b-8598-0244c4025af6",
+      "name": "Boston Manor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "container",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cd584ea0-0fc5-412b-8598-0244c4025af6",
+        "name": "Boston Manor"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "dissolve",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cd584ea0-0fc5-412b-8598-0244c4025af6",
+        "name": "Boston Manor"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "2fb75fc4-f578-404c-b29e-18d826632618",
+ "name": "TONY BENNETT/PAUL MCCARTNEY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tony",
+   "bennett",
+   "paul",
+   "mccartney"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8be0594f-8c13-46bb-ab06-f93ffba5c776",
+      "name": "Tony Bennett"
+     },
+     {
+      "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+      "name": "Paul McCartney"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the very thought of you",
+    "acts": 1,
+    "holder": "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8be0594f-8c13-46bb-ab06-f93ffba5c776",
+        "name": "Tony Bennett"
+       },
+       {
+        "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+        "name": "Paul McCartney"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "89d0f034-58f7-4e3f-a50a-4e18d7fcf91f",
+ "name": "MUDDY WATERS",
+ "plays": 209,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "muddy",
+   "waters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f86f1f07-d182-45ce-ae93-ef610880ca72",
+      "name": "Muddy Waters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mannish boy",
+    "acts": 1,
+    "holder": "mbid:b071f9fa-14b0-4217-8e97-eb41da73f598",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f86f1f07-d182-45ce-ae93-ef610880ca72",
+        "name": "Muddy Waters"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "got my mojo working",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f86f1f07-d182-45ce-ae93-ef610880ca72",
+        "name": "Muddy Waters"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

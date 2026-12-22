@@ -1,0 +1,48 @@
+{
+ "id": "3a44add9-c8ba-4d1e-8630-b6219a178c78",
+ "name": "BEN HARPER/BLIND BOYS OF ALA.",
+ "plays": 43,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ben",
+   "harper",
+   "blind",
+   "boys",
+   "of",
+   "ala"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "wicked man",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "well well well",
+    "acts": 1,
+    "holder": "mbid:4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+    "hits": []
+   },
+   {
+    "title": "church house steps",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

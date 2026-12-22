@@ -1,0 +1,80 @@
+{
+ "id": "83d2aeb0-92e4-4161-b548-ca2f1d4ddc96",
+ "name": "KRIS DELMHORST",
+ "plays": 10,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:67f50b10-79fb-487d-a6a0-1e8cc51e622b": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kris",
+   "delmhorst"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:67f50b10-79fb-487d-a6a0-1e8cc51e622b",
+      "name": "Kris Delmhorst"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "light of the light",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:67f50b10-79fb-487d-a6a0-1e8cc51e622b",
+        "name": "Kris Delmhorst"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "everything is music",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:67f50b10-79fb-487d-a6a0-1e8cc51e622b",
+        "name": "Kris Delmhorst"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

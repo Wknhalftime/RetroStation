@@ -1,0 +1,33 @@
+{
+ "id": "15b64797-5e4f-4b55-929e-a587a27571e6",
+ "name": "CHAIRMEN OF THE BOARD",
+ "plays": 201,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chairmen",
+   "of",
+   "board"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "give me just a little moretime",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

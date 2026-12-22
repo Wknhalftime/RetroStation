@@ -1,0 +1,76 @@
+{
+ "id": "50c9c592-9a86-423c-a281-82184756d3a5",
+ "name": "JAWBREAKER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jawbreaker"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ec88cdc3-0517-4951-b5ef-7323e7316db0",
+      "name": "Jawbreaker"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fireman",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec88cdc3-0517-4951-b5ef-7323e7316db0",
+        "name": "Jawbreaker"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "boxcar",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec88cdc3-0517-4951-b5ef-7323e7316db0",
+        "name": "Jawbreaker"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

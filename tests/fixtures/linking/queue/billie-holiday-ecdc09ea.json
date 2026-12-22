@@ -1,0 +1,84 @@
+{
+ "id": "ecdc09ea-c24a-4a14-8b49-b482f53cf5c6",
+ "name": "BILLIE HOLIDAY",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billie",
+   "holiday"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d59c4cda-11d9-48db-8bfe-b557ee602aed",
+      "name": "Billie Holiday"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what a little moonlight can do",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d59c4cda-11d9-48db-8bfe-b557ee602aed",
+        "name": "Billie Holiday"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "ive got my love to keep me",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "god bless the child",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d59c4cda-11d9-48db-8bfe-b557ee602aed",
+        "name": "Billie Holiday"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "id": "9413900e-6268-4be8-9b2e-bed2d90636be",
+ "name": "Saltwound/Mugshot",
+ "plays": 42,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "saltwound",
+   "mugshot"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3c2df807-3ccd-45e1-bc54-19fe174f7171",
+      "name": "Saltwound"
+     },
+     {
+      "key": "mbid:55d19528-7101-4b01-979a-f00f3ef23359",
+      "name": "Mugshot"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pound of flesh",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3c2df807-3ccd-45e1-bc54-19fe174f7171",
+        "name": "Saltwound"
+       },
+       {
+        "key": "mbid:55d19528-7101-4b01-979a-f00f3ef23359",
+        "name": "Mugshot"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

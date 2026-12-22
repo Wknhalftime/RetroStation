@@ -1,0 +1,74 @@
+{
+ "id": "cf31d2e4-e52e-45d2-aed9-a0f0c82dd2ed",
+ "name": "MAVIS STAPLES & BILLY PRESTON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mavis",
+   "staples",
+   "billy",
+   "preston"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:04f57a2d-2449-400e-8fff-5b1c5af9560b",
+      "name": "Mavis Staples"
+     },
+     {
+      "key": "mbid:8a7cf497-dc5c-4523-932d-3fcbc9a69d38",
+      "name": "Billy Preston"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thats enough",
+    "acts": 1,
+    "holder": "mbid:4c7e7a22-a85b-4cbd-b16e-5b8f063840c6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:04f57a2d-2449-400e-8fff-5b1c5af9560b",
+        "name": "Mavis Staples"
+       },
+       {
+        "key": "mbid:8a7cf497-dc5c-4523-932d-3fcbc9a69d38",
+        "name": "Billy Preston"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

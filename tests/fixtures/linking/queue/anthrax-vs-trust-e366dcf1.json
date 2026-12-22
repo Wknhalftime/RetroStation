@@ -1,0 +1,57 @@
+{
+ "id": "e366dcf1-cc83-4b37-9b1c-59219adbd8c3",
+ "name": "Anthrax vs Trust",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "anthrax",
+   "vs",
+   "trust"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b616d6f0-ec1f-4c69-8a79-12a97ece7372",
+      "name": "Anthrax"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "antisocial",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "antisocial",
+    "acts": 1,
+    "holder": "mbid:b616d6f0-ec1f-4c69-8a79-12a97ece7372",
+    "hits": []
+   }
+  ]
+ }
+}

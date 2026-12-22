@@ -1,0 +1,62 @@
+{
+ "id": "5e4a4874-5f9d-40fc-b2cc-34a122ebb919",
+ "name": "JOHNNY RIVERS",
+ "plays": 7370,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "rivers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:83ae615f-b54a-4a80-8ab0-1de96820dd80",
+      "name": "Johnny Rivers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "baby i need your lovin",
+      "acts": 1
+     },
+     {
+      "title": "poor side of town",
+      "acts": 2
+     },
+     {
+      "title": "summer rain",
+      "acts": 1
+     },
+     {
+      "title": "seventh son",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

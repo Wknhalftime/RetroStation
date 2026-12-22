@@ -1,0 +1,78 @@
+{
+ "id": "f7ea5efb-e767-40d2-81cc-adbb8dea5fe6",
+ "name": "NEW MEDICINE",
+ "plays": 54,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "new",
+   "medicine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1cd048f5-6144-457d-b8e0-bd7dbea2d9e6",
+      "name": "New Medicine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "laid",
+    "acts": 1,
+    "holder": "mbid:a2accb58-6099-4cb5-a3c8-f6332f364db5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1cd048f5-6144-457d-b8e0-bd7dbea2d9e6",
+        "name": "New Medicine"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "race you to the bottom",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1cd048f5-6144-457d-b8e0-bd7dbea2d9e6",
+        "name": "New Medicine"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

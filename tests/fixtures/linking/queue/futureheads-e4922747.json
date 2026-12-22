@@ -1,0 +1,89 @@
+{
+ "id": "e4922747-4487-4eb1-a8f3-a4023715bce5",
+ "name": "FUTUREHEADS",
+ "plays": 31,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "futureheads"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0cf9d983-aecf-4d57-9e94-fde2beac014f",
+      "name": "The Futureheads"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "decent days and nights",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0cf9d983-aecf-4d57-9e94-fde2beac014f",
+        "name": "The Futureheads"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   },
+   {
+    "title": "skip to the end",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0cf9d983-aecf-4d57-9e94-fde2beac014f",
+        "name": "The Futureheads"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0cf9d983-aecf-4d57-9e94-fde2beac014f",
+        "name": "The Futureheads"
+       },
+       {
+        "key": "mbid:a9ae7a19-be18-4737-8eb1-af560eb177de",
+        "name": "Field Music"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

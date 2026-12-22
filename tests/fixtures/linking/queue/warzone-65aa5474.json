@@ -1,0 +1,76 @@
+{
+ "id": "65aa5474-daa3-4134-ae67-43394063e986",
+ "name": "Warzone",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "warzone"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:496da466-68e9-4cbb-9e86-cbb57eda861a",
+      "name": "Warzone"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "as one",
+    "acts": 1,
+    "holder": "mbid:8a7cf497-dc5c-4523-932d-3fcbc9a69d38",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:496da466-68e9-4cbb-9e86-cbb57eda861a",
+        "name": "Warzone"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "dont forget the struggle dont forget the streets",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:496da466-68e9-4cbb-9e86-cbb57eda861a",
+        "name": "Warzone"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "e0fcb819-6dc7-4a97-b885-3f0c53b8522f",
+ "name": "Blood Incantation",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blood",
+   "incantation"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a5f0f298-776a-4909-bc09-4fd56a680542",
+      "name": "Blood Incantation"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the message tablet i",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a5f0f298-776a-4909-bc09-4fd56a680542",
+        "name": "Blood Incantation"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "the message tablet iii",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a5f0f298-776a-4909-bc09-4fd56a680542",
+        "name": "Blood Incantation"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

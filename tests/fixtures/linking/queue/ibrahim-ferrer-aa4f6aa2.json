@@ -1,0 +1,62 @@
+{
+ "id": "aa4f6aa2-b271-482b-aaac-0f3c26a3fcfd",
+ "name": "IBRAHIM FERRER",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ibrahim",
+   "ferrer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a61930ae-dfe3-4574-bc5b-b0fa8d8efb62",
+      "name": "Ibrahim Ferrer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "buenos hermanos",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a61930ae-dfe3-4574-bc5b-b0fa8d8efb62",
+        "name": "Ibrahim Ferrer"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

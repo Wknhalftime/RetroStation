@@ -1,0 +1,75 @@
+{
+ "id": "6562f1a6-0fac-4b75-a5fc-1d8d69180d86",
+ "name": "ROY HEAD",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "roy",
+   "head"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5a90e775-0cbc-41e9-9987-496f3de44b84",
+      "name": "Roy Head"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "treat her right",
+    "acts": 1,
+    "holder": "mbid:1b69a7bc-7563-4aaf-a859-8b6050a7a0f2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5a90e775-0cbc-41e9-9987-496f3de44b84",
+        "name": "Roy Head"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5a90e775-0cbc-41e9-9987-496f3de44b84",
+        "name": "Roy Head"
+       },
+       {
+        "key": "mbid:3abecfbe-5218-48b7-ab8d-fd18a9c383e8",
+        "name": "The Traits"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

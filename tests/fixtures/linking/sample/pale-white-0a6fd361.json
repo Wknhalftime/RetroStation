@@ -1,0 +1,80 @@
+{
+ "id": "0a6fd361-7ec1-4e99-ae37-ac3571921a9a",
+ "name": "PALE WHITE",
+ "plays": 9,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:3facb371-a3d0-4848-b7dc-d41e5d54ebda": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pale",
+   "white"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3facb371-a3d0-4848-b7dc-d41e5d54ebda",
+      "name": "The Pale White"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "reaction",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3facb371-a3d0-4848-b7dc-d41e5d54ebda",
+        "name": "The Pale White"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "turn it around",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3facb371-a3d0-4848-b7dc-d41e5d54ebda",
+        "name": "The Pale White"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "994e33e0-7003-4643-a2b1-9cedb43ffb16",
+ "name": "3 INCHES OF BLOOD",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "3",
+   "inches",
+   "of",
+   "blood"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ba85753c-671a-409e-b813-1e3be41e2a2e",
+      "name": "3 Inches of Blood"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "deadly sinners",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba85753c-671a-409e-b813-1e3be41e2a2e",
+        "name": "3 Inches of Blood"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "night marauders",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba85753c-671a-409e-b813-1e3be41e2a2e",
+        "name": "3 Inches of Blood"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

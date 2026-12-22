@@ -1,0 +1,46 @@
+{
+ "id": "c24f7769-ea3e-4ddf-a6b5-666c61618bd9",
+ "name": "CORNELIUS BR/SISTER ROSE",
+ "plays": 1990,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cornelius",
+   "br",
+   "sister",
+   "rose"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "too late to turn back now",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "treat her like a lady",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "dont ever be lonely a poor",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

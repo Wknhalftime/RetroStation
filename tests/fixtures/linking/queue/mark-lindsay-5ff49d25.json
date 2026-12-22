@@ -1,0 +1,75 @@
+{
+ "id": "5ff49d25-541d-4e30-b7f9-c1c8c7ded3cf",
+ "name": "MARK LINDSAY",
+ "plays": 113,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mark",
+   "lindsay"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ffd22b66-ef54-41e7-9993-635e4392755b",
+      "name": "Mark Lindsay"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "silver bird",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ffd22b66-ef54-41e7-9993-635e4392755b",
+        "name": "Mark Lindsay"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bc93695c-db89-457c-bb66-a4f4a6584e45",
+        "name": "Paul Revere"
+       },
+       {
+        "key": "mbid:ffd22b66-ef54-41e7-9993-635e4392755b",
+        "name": "Mark Lindsay"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "053335ca-4d38-4d23-b97d-f2d1ab8f3142",
+ "name": "Merciless",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "merciless"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f12601f1-ef9d-4e4f-ad51-1328c90ec370",
+      "name": "Merciless"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:44cbf08f-1ed2-4b5d-a389-855a50f3236e",
+      "name": "Merciless"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "crionics",
+    "acts": 1,
+    "holder": "mbid:bdacc37b-8633-4bf8-9dd5-4662ee651aec",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:44cbf08f-1ed2-4b5d-a389-855a50f3236e",
+        "name": "Merciless"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

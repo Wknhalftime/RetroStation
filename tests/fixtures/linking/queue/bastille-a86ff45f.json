@@ -1,0 +1,76 @@
+{
+ "id": "a86ff45f-b06f-437f-8cd1-2e003dd1c0f6",
+ "name": "BASTILLE",
+ "plays": 230,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bastille"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7808accb-6395-4b25-858c-678bbb73896b",
+      "name": "Bastille"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pompeii",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7808accb-6395-4b25-858c-678bbb73896b",
+        "name": "Bastille"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "good grief",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7808accb-6395-4b25-858c-678bbb73896b",
+        "name": "Bastille"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

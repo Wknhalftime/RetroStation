@@ -1,0 +1,74 @@
+{
+ "id": "6085fe7d-52aa-403d-ab76-3d0669a4a090",
+ "name": "Body Count/Max Cavalera",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "body",
+   "count",
+   "max",
+   "cavalera"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8b12db5d-54a9-4014-9fa8-d646ac291361",
+      "name": "Body Count"
+     },
+     {
+      "key": "mbid:5970bee1-1713-4970-be17-a801b863a273",
+      "name": "Max Cavalera"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all love is lost",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8b12db5d-54a9-4014-9fa8-d646ac291361",
+        "name": "Body Count"
+       },
+       {
+        "key": "mbid:5970bee1-1713-4970-be17-a801b863a273",
+        "name": "Max Cavalera"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

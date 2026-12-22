@@ -1,0 +1,62 @@
+{
+ "id": "55641197-c45f-45f0-bc17-c18a581a1a64",
+ "name": "HOLLYWOOD ARGYLES",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hollywood",
+   "argyles"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0da9b97f-c91f-4fd2-b038-779f290dccf2",
+      "name": "The Hollywood Argyles"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "alley oop",
+    "acts": 1,
+    "holder": "mbid:abc08d4f-4e3c-4b5a-b1e8-d324cd6a2f92",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0da9b97f-c91f-4fd2-b038-779f290dccf2",
+        "name": "The Hollywood Argyles"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

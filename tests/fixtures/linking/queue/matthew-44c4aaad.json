@@ -1,0 +1,60 @@
+{
+ "id": "44c4aaad-1a93-4ce3-bc71-e2dcc18a5685",
+ "name": "MATTHEW",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "matthew"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:26c5a882-6383-4fd5-ac3c-e9a322aea690",
+      "name": "Matthew"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "everybody down",
+    "acts": 1,
+    "holder": "mbid:f10177e4-b7f7-4e63-92b6-c805c6cc54d6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:26c5a882-6383-4fd5-ac3c-e9a322aea690",
+        "name": "Matthew"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

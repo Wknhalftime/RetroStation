@@ -1,0 +1,78 @@
+{
+ "id": "c14cc2fe-7bbc-4916-bbe3-004ef176656a",
+ "name": "BEAT FARMERS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "beat",
+   "farmers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fa5d4d6f-bfca-4412-869e-def05b4974bb",
+      "name": "The Beat Farmers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "happy boy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fa5d4d6f-bfca-4412-869e-def05b4974bb",
+        "name": "The Beat Farmers"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "lost weekend",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fa5d4d6f-bfca-4412-869e-def05b4974bb",
+        "name": "The Beat Farmers"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

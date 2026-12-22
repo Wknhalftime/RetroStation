@@ -1,0 +1,36 @@
+{
+ "id": "ad139aef-6dde-4c00-be27-4ac81761f54f",
+ "name": "NINE INCH NAILS VS RAY PARKER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nine",
+   "inch",
+   "nails",
+   "vs",
+   "ray",
+   "parker"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the ghost that feeds",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

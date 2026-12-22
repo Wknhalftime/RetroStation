@@ -1,0 +1,124 @@
+{
+ "id": "a3a3f4cd-9646-47cf-9986-dbff0c336176",
+ "name": "DELANEY & BONNIE",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "delaney",
+   "bonnie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1d0e964a-2b91-4dd9-8100-a5a184870382",
+      "name": "Delaney & Bonnie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "comin home",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d0e964a-2b91-4dd9-8100-a5a184870382",
+        "name": "Delaney & Bonnie"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1d0e964a-2b91-4dd9-8100-a5a184870382",
+        "name": "Delaney & Bonnie"
+       },
+       {
+        "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+        "name": "Eric Clapton"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1d0e964a-2b91-4dd9-8100-a5a184870382",
+        "name": "Delaney & Bonnie"
+       },
+       {
+        "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+        "name": "Eric Clapton"
+       },
+       {
+        "key": "mbid:42a8f507-8412-4611-854f-926571049fa0",
+        "name": "George Harrison"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "only you know and i knowlive",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d0e964a-2b91-4dd9-8100-a5a184870382",
+        "name": "Delaney & Bonnie"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "when the battle is over",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d0e964a-2b91-4dd9-8100-a5a184870382",
+        "name": "Delaney & Bonnie"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

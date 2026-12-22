@@ -1,0 +1,80 @@
+{
+ "id": "ebe09fb9-b16a-492c-8c30-759ed2952448",
+ "name": "Cattle Decapitation",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:0bfb489b-7da8-4b28-b144-eee7599ed1e9": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cattle",
+   "decapitation"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0bfb489b-7da8-4b28-b144-eee7599ed1e9",
+      "name": "Cattle Decapitation"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bring back the plague",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0bfb489b-7da8-4b28-b144-eee7599ed1e9",
+        "name": "Cattle Decapitation"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "forced gender reassignment",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0bfb489b-7da8-4b28-b144-eee7599ed1e9",
+        "name": "Cattle Decapitation"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

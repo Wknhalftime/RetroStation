@@ -1,0 +1,72 @@
+{
+ "id": "925b0571-01df-40bb-95fa-c5afca3e7a4c",
+ "name": "MARTY CASEY & LOVEHAMMERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marty",
+   "casey",
+   "lovehammers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:949b13be-c8d4-4e5c-97a6-79dfe8ccaf44",
+      "name": "Marty Casey"
+     },
+     {
+      "key": "mbid:328f07ff-1c2a-4c55-8de0-d5f44f63205d",
+      "name": "Lovehammers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "trees",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:949b13be-c8d4-4e5c-97a6-79dfe8ccaf44",
+        "name": "Marty Casey"
+       },
+       {
+        "key": "mbid:328f07ff-1c2a-4c55-8de0-d5f44f63205d",
+        "name": "Lovehammers"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

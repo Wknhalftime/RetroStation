@@ -1,0 +1,78 @@
+{
+ "id": "3221eee1-1689-4f45-9b0b-95ee93553cfe",
+ "name": "GREG BROWN",
+ "plays": 60,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "greg",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8d5521d6-473d-4da0-b68d-553d4188619d",
+      "name": "Greg Brown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "joy tears",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8d5521d6-473d-4da0-b68d-553d4188619d",
+        "name": "Greg Brown"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "cept you and me babe",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8d5521d6-473d-4da0-b68d-553d4188619d",
+        "name": "Greg Brown"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

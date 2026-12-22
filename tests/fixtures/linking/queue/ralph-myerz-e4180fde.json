@@ -1,0 +1,75 @@
+{
+ "id": "e4180fde-d9f9-4f8e-bde1-9bf84cdf60b7",
+ "name": "RALPH MYERZ",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ralph",
+   "myerz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ab67c63-535b-4f92-869b-a42d54c5e91d",
+      "name": "Ralph Myerz and the Jack Herren Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jack",
+      "herren",
+      "band"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nikita",
+    "acts": 1,
+    "holder": "mbid:b83bc61f-8451-4a5d-8b8e-7e9ed295e822",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ab67c63-535b-4f92-869b-a42d54c5e91d",
+        "name": "Ralph Myerz and the Jack Herren Band"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:018cba0a-004c-457d-a0a7-b559750cbb9e",
+        "name": "Ralph Myerz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

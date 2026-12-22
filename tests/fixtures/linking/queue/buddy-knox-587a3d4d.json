@@ -1,0 +1,108 @@
+{
+ "id": "587a3d4d-ee54-4cdd-82ec-f0979d970bfb",
+ "name": "BUDDY KNOX",
+ "plays": 31,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "buddy",
+   "knox"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0c45bbe7-f4d5-4d84-a382-4c1f132176e1",
+      "name": "Buddy Knox"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "party doll",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0c45bbe7-f4d5-4d84-a382-4c1f132176e1",
+        "name": "Buddy Knox"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "rock your little baby to sleep",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0c45bbe7-f4d5-4d84-a382-4c1f132176e1",
+        "name": "Buddy Knox"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0c45bbe7-f4d5-4d84-a382-4c1f132176e1",
+        "name": "Buddy Knox"
+       },
+       {
+        "key": "mbid:47ebab18-48dd-4ff3-afd6-3fbc490e3b51",
+        "name": "Jimmy Bowen"
+       },
+       {
+        "key": "mbid:6cab539c-6b12-4582-b6e1-575cf1c37cd7",
+        "name": "The Rhythm Orchids"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0c45bbe7-f4d5-4d84-a382-4c1f132176e1",
+        "name": "Buddy Knox"
+       },
+       {
+        "key": "mbid:6cab539c-6b12-4582-b6e1-575cf1c37cd7",
+        "name": "The Rhythm Orchids"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

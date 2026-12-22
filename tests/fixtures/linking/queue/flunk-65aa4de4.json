@@ -1,0 +1,76 @@
+{
+ "id": "65aa4de4-4d44-4609-af0c-67f0ce0d2253",
+ "name": "FLUNK",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flunk"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:101e0102-841f-4858-972b-edf716ee67c9",
+      "name": "Flunk"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "play",
+    "acts": 1,
+    "holder": "mbid:f0602f55-1770-483d-89bd-4bae0d0ac086",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:101e0102-841f-4858-972b-edf716ee67c9",
+        "name": "Flunk"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "everything is ending here",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:101e0102-841f-4858-972b-edf716ee67c9",
+        "name": "Flunk"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

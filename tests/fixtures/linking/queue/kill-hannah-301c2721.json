@@ -1,0 +1,78 @@
+{
+ "id": "301c2721-8709-4037-b058-9d47695ea9bd",
+ "name": "KILL HANNAH",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kill",
+   "hannah"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:de030dcd-36e3-425e-9201-0d5be10769f1",
+      "name": "Kill Hannah"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "kennedy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:de030dcd-36e3-425e-9201-0d5be10769f1",
+        "name": "Kill Hannah"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "10 more minutes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:de030dcd-36e3-425e-9201-0d5be10769f1",
+        "name": "Kill Hannah"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

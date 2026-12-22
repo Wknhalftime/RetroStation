@@ -1,0 +1,64 @@
+{
+ "id": "217f000c-3b01-4a43-9d43-93ef3052631e",
+ "name": "MEGA CITY FOUR",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mega",
+   "city",
+   "four"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f6dfad95-fe3a-4dc3-8cc2-77397c28bc13",
+      "name": "Mega City Four"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a hard days night",
+    "acts": 1,
+    "holder": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6dfad95-fe3a-4dc3-8cc2-77397c28bc13",
+        "name": "Mega City Four"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

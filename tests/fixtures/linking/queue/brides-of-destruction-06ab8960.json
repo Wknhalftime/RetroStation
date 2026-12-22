@@ -1,0 +1,80 @@
+{
+ "id": "06ab8960-1a5b-4268-832d-8885bfa88951",
+ "name": "BRIDES OF DESTRUCTION",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brides",
+   "of",
+   "destruction"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:387ae7c0-187a-45b8-9eca-72c389f003e4",
+      "name": "Brides of Destruction"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i got a gun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:387ae7c0-187a-45b8-9eca-72c389f003e4",
+        "name": "Brides of Destruction"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "shut the fk up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:387ae7c0-187a-45b8-9eca-72c389f003e4",
+        "name": "Brides of Destruction"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

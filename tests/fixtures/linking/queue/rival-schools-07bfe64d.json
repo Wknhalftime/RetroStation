@@ -1,0 +1,78 @@
+{
+ "id": "07bfe64d-7e75-4d7e-9b8a-1b4225595980",
+ "name": "RIVAL SCHOOLS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rival",
+   "schools"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c661021c-3a9f-49d2-948a-c7f357cb1c87",
+      "name": "Rival Schools"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "travel by telephone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c661021c-3a9f-49d2-948a-c7f357cb1c87",
+        "name": "Rival Schools"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "undercovers on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c661021c-3a9f-49d2-948a-c7f357cb1c87",
+        "name": "Rival Schools"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

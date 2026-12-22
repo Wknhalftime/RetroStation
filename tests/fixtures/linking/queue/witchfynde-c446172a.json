@@ -1,0 +1,60 @@
+{
+ "id": "c446172a-9e8e-4ee0-bdae-0bf97c45760a",
+ "name": "WITCHFYNDE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "witchfynde"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:287ec8d9-5f9a-40e0-89ee-0e2013f1f536",
+      "name": "Witchfynde"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "give em hell",
+    "acts": 1,
+    "holder": "mbid:e5bbd189-e10f-423c-9952-39be674e9423",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:287ec8d9-5f9a-40e0-89ee-0e2013f1f536",
+        "name": "Witchfynde"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

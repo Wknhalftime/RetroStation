@@ -1,0 +1,78 @@
+{
+ "id": "b957254d-1db6-4692-b325-e19364d2bbc2",
+ "name": "SLEEPY JACKSON",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sleepy",
+   "jackson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:87220a16-c8f0-4d68-a58e-1bae5c67c7d2",
+      "name": "The Sleepy Jackson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "vampire racecourse",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:87220a16-c8f0-4d68-a58e-1bae5c67c7d2",
+        "name": "The Sleepy Jackson"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "devil was in my yard",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:87220a16-c8f0-4d68-a58e-1bae5c67c7d2",
+        "name": "The Sleepy Jackson"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

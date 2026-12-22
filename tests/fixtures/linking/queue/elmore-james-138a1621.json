@@ -1,0 +1,78 @@
+{
+ "id": "138a1621-5747-410b-9967-424b37f1da42",
+ "name": "ELMORE JAMES",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "elmore",
+   "james"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6fbd2cfb-5f9c-497c-8e06-3c6668367681",
+      "name": "Elmore James"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shake your money maker",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6fbd2cfb-5f9c-497c-8e06-3c6668367681",
+        "name": "Elmore James"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "it hurts me too",
+    "acts": 1,
+    "holder": "mbid:280ddd36-ac7d-4446-8689-a548d6f3458e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6fbd2cfb-5f9c-497c-8e06-3c6668367681",
+        "name": "Elmore James"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

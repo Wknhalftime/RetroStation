@@ -1,0 +1,78 @@
+{
+ "id": "55b32357-82b6-4185-892c-f87c6836333e",
+ "name": "PETER CASE",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peter",
+   "case"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a92e8183-60d5-45d7-9eaf-8dc5d0aa8ca1",
+      "name": "Peter Case"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "on the way downtown",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a92e8183-60d5-45d7-9eaf-8dc5d0aa8ca1",
+        "name": "Peter Case"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "put down the gun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a92e8183-60d5-45d7-9eaf-8dc5d0aa8ca1",
+        "name": "Peter Case"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

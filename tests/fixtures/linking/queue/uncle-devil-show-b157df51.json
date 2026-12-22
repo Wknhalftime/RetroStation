@@ -1,0 +1,64 @@
+{
+ "id": "b157df51-c3c2-4b04-a046-571bb882bf57",
+ "name": "UNCLE DEVIL SHOW",
+ "plays": 44,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "uncle",
+   "devil",
+   "show"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7dfd5d41-ae71-40a8-ba38-9c43daf901ee",
+      "name": "The Uncle Devil Show"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "she cuts her own fringe",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7dfd5d41-ae71-40a8-ba38-9c43daf901ee",
+        "name": "The Uncle Devil Show"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

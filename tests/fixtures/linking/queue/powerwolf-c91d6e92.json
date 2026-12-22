@@ -1,0 +1,76 @@
+{
+ "id": "c91d6e92-fbd3-4361-8337-b032130872f0",
+ "name": "POWERWOLF",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "powerwolf"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3ef77bdc-b1ce-4e44-aa4b-acfa763c5284",
+      "name": "Powerwolf"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "1589",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3ef77bdc-b1ce-4e44-aa4b-acfa763c5284",
+        "name": "Powerwolf"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "night of the werewolves",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3ef77bdc-b1ce-4e44-aa4b-acfa763c5284",
+        "name": "Powerwolf"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "5b93926b-0d3f-45c2-8bde-774121ae32be",
+ "name": "SYLOSIS",
+ "plays": 20,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:114f8840-8704-4b70-9673-904d60ecadc8": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sylosis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:114f8840-8704-4b70-9673-904d60ecadc8",
+      "name": "Sylosis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lacerations",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:114f8840-8704-4b70-9673-904d60ecadc8",
+        "name": "Sylosis"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the new flesh",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:114f8840-8704-4b70-9673-904d60ecadc8",
+        "name": "Sylosis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

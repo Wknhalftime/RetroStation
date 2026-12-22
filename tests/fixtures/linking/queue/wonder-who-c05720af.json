@@ -1,0 +1,62 @@
+{
+ "id": "c05720af-4470-4256-9d4d-77aca3f12689",
+ "name": "WONDER WHO?",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wonder",
+   "who"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:75874408-e5a8-4bdd-94cf-3dfc8ce1acdc",
+      "name": "The Wonder Who?"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont think twice",
+    "acts": 1,
+    "holder": "mbid:45d7e6e8-c5bf-4c59-a79e-c7bb2e9b2cc9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:75874408-e5a8-4bdd-94cf-3dfc8ce1acdc",
+        "name": "The Wonder Who?"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "078687a2-b282-4da3-b550-2c7256329c3e",
+ "name": "JIMMY CLANTON",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmy",
+   "clanton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5e05e09-cae4-47c5-b0b5-6dfcb5e35186",
+      "name": "Jimmy Clanton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "venus in blue jeans",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5e05e09-cae4-47c5-b0b5-6dfcb5e35186",
+        "name": "Jimmy Clanton"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "just a dream",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5e05e09-cae4-47c5-b0b5-6dfcb5e35186",
+        "name": "Jimmy Clanton"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

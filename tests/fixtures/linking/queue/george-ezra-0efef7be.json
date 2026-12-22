@@ -1,0 +1,78 @@
+{
+ "id": "0efef7be-b8f1-4615-8f9d-c5ad06ca033d",
+ "name": "GEORGE EZRA",
+ "plays": 43,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "george",
+   "ezra"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2c5e2a98-d9ea-46b5-9618-d9bb4863a920",
+      "name": "George Ezra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blame it on me",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c5e2a98-d9ea-46b5-9618-d9bb4863a920",
+        "name": "George Ezra"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "budapest",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c5e2a98-d9ea-46b5-9618-d9bb4863a920",
+        "name": "George Ezra"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   }
+  ]
+ }
+}

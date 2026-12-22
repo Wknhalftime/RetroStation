@@ -1,0 +1,78 @@
+{
+ "id": "bb730c23-b1c5-4d06-a366-c8a92b819caf",
+ "name": "STREET DOGS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "street",
+   "dogs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7cf785c5-0b1b-45d0-a851-f820af381ce3",
+      "name": "Street Dogs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "guns",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7cf785c5-0b1b-45d0-a851-f820af381ce3",
+        "name": "Street Dogs"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "rebel song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7cf785c5-0b1b-45d0-a851-f820af381ce3",
+        "name": "Street Dogs"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

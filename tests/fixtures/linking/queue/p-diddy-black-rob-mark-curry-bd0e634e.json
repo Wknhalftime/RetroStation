@@ -1,0 +1,85 @@
+{
+ "id": "bd0e634e-8beb-43c4-aaba-0cbb447532ee",
+ "name": "P. DIDDY/BLACK ROB/MARK CURRY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "p",
+   "diddy",
+   "black",
+   "rob",
+   "mark",
+   "curry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cabb4fcf-4067-4ba5-908d-76ee66fcf0c6",
+      "name": "Diddy"
+     },
+     {
+      "key": "mbid:ecbe0f51-b540-498e-907d-bfaf2fdb75b0",
+      "name": "Black Rob"
+     },
+     {
+      "key": "mbid:56836c4b-b5b9-467c-bdc9-3159a07e9a15",
+      "name": "Mark Curry"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bad boy for life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cabb4fcf-4067-4ba5-908d-76ee66fcf0c6",
+        "name": "Diddy"
+       },
+       {
+        "key": "mbid:ecbe0f51-b540-498e-907d-bfaf2fdb75b0",
+        "name": "Black Rob"
+       },
+       {
+        "key": "mbid:56836c4b-b5b9-467c-bdc9-3159a07e9a15",
+        "name": "Mark Curry"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   }
+  ]
+ }
+}

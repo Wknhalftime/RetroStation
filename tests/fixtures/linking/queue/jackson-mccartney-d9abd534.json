@@ -1,0 +1,57 @@
+{
+ "id": "d9abd534-a25a-4ed1-b358-cd70861c5f33",
+ "name": "JACKSON/MCCARTNEY",
+ "plays": 165,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jackson",
+   "mccartney"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f27ec8db-af05-4f36-916e-3d57f91ecf5e",
+      "name": "Michael Jackson"
+     },
+     {
+      "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+      "name": "Paul McCartney"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "michael",
+      "paul"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "the girl is mine",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

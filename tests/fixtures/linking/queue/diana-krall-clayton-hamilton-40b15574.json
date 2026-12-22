@@ -1,0 +1,75 @@
+{
+ "id": "40b15574-1da4-4332-bbdd-fc784c7adfd3",
+ "name": "DIANA KRALL/CLAYTON-HAMILTON..",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "diana",
+   "krall",
+   "clayton-hamilton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:67d2cb7a-9ddb-4a7f-82bf-5a2d1a038e98",
+      "name": "Diana Krall"
+     },
+     {
+      "key": "mbid:6a9c7444-7fee-4479-99b5-792b79091894",
+      "name": "The Clayton–Hamilton Jazz Orchestra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jazz",
+      "orchestra"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "let it snow",
+    "acts": 1,
+    "holder": "mbid:b42eca0f-9381-43db-badb-1cba080a7dc2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:67d2cb7a-9ddb-4a7f-82bf-5a2d1a038e98",
+        "name": "Diana Krall"
+       },
+       {
+        "key": "mbid:6a9c7444-7fee-4479-99b5-792b79091894",
+        "name": "The Clayton–Hamilton Jazz Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

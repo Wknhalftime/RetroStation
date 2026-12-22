@@ -1,0 +1,62 @@
+{
+ "id": "ee24a4ce-49ca-49c9-9ecb-36d1e37fad70",
+ "name": "DELTRON 3030",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "deltron",
+   "3030"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ce886f30-8b8f-4cc8-b854-3749291350fd",
+      "name": "Deltron 3030"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "positive contact",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ce886f30-8b8f-4cc8-b854-3749291350fd",
+        "name": "Deltron 3030"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

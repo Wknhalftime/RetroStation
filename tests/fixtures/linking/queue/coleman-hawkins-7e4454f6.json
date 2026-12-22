@@ -1,0 +1,62 @@
+{
+ "id": "7e4454f6-df5f-4a41-99a9-49010166ed05",
+ "name": "COLEMAN HAWKINS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "coleman",
+   "hawkins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5c8cb181-38fe-4300-8153-650b2ed0258f",
+      "name": "Coleman Hawkins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "body and soul",
+    "acts": 1,
+    "holder": "artist:c1b4e2e0-3643-41dc-85e6-f957ffb0bc0a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c8cb181-38fe-4300-8153-650b2ed0258f",
+        "name": "Coleman Hawkins"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

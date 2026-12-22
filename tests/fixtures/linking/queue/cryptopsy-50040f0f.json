@@ -1,0 +1,76 @@
+{
+ "id": "50040f0f-2b01-45eb-a2de-da19ce9d1fdd",
+ "name": "Cryptopsy",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cryptopsy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:756af95c-8793-4546-a93f-f3581b5b1c8d",
+      "name": "Cryptopsy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dead and dripping",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:756af95c-8793-4546-a93f-f3581b5b1c8d",
+        "name": "Cryptopsy"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "crown of horns",
+    "acts": 1,
+    "holder": "mbid:6b335658-22c8-485d-93de-0bc29a1d0349",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:756af95c-8793-4546-a93f-f3581b5b1c8d",
+        "name": "Cryptopsy"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

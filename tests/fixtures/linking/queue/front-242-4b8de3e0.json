@@ -1,0 +1,78 @@
+{
+ "id": "4b8de3e0-a9d0-40e3-ae3c-0cb90d596596",
+ "name": "FRONT 242",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "front",
+   "242"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8fb6c00f-61d8-4f27-98f9-53e1ba481626",
+      "name": "Front 242"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "headhunter",
+    "acts": 1,
+    "holder": "mbid:19710493-0b3e-42de-bbff-eaf7b11b5c75",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8fb6c00f-61d8-4f27-98f9-53e1ba481626",
+        "name": "Front 242"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "welcome to paradise",
+    "acts": 1,
+    "holder": "mbid:084308bd-1654-436f-ba03-df6697104e19",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8fb6c00f-61d8-4f27-98f9-53e1ba481626",
+        "name": "Front 242"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

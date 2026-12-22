@@ -1,0 +1,80 @@
+{
+ "id": "f364ed0b-77bb-4804-ab31-1f114d2708f2",
+ "name": "Thrown Into Exile",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thrown",
+   "into",
+   "exile"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:13084dba-589e-4252-bc2d-7b8a7e75dc73",
+      "name": "Thrown Into Exile"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "behind the veil",
+    "acts": 1,
+    "holder": "mbid:2e0fffcf-0ed2-4661-9c38-f67be9cca9b0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:13084dba-589e-4252-bc2d-7b8a7e75dc73",
+        "name": "Thrown Into Exile"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "desolation",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:13084dba-589e-4252-bc2d-7b8a7e75dc73",
+        "name": "Thrown Into Exile"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "3e4199c6-437b-41db-8145-2c8230955a7d",
+ "name": "TEST YOUR REFLEX",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "test",
+   "your",
+   "reflex"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b4aabca9-9495-4af2-934a-3979fe73f86d",
+      "name": "Wildling"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "wildling"
+     ],
+     "bystanders": [
+      "mbid:b4aabca9-9495-4af2-934a-3979fe73f86d"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pieces of the sun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b4aabca9-9495-4af2-934a-3979fe73f86d",
+        "name": "Wildling"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

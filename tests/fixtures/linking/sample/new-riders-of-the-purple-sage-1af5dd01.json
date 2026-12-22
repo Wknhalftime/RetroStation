@@ -1,0 +1,86 @@
+{
+ "id": "1af5dd01-60b1-4d13-88cd-9c2a16f6f992",
+ "name": "NEW RIDERS OF THE PURPLE SAGE",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:64c8fe79-1f93-483f-aace-b6a6e379e7d2": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "new",
+   "riders",
+   "of",
+   "purple",
+   "sage"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:64c8fe79-1f93-483f-aace-b6a6e379e7d2",
+      "name": "New Riders of the Purple Sage"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "glendale train",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:64c8fe79-1f93-483f-aace-b6a6e379e7d2",
+        "name": "New Riders of the Purple Sage"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "portland woman",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:64c8fe79-1f93-483f-aace-b6a6e379e7d2",
+        "name": "New Riders of the Purple Sage"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

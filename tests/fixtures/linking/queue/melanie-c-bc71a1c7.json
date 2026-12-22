@@ -1,0 +1,75 @@
+{
+ "id": "bc71a1c7-795a-47a4-9d9a-287e033a70df",
+ "name": "MELANIE C",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "melanie",
+   "c"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:25b509ef-48ad-461b-a0bc-94cdddb8c919",
+      "name": "Melanie C"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "never be the same again",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:25b509ef-48ad-461b-a0bc-94cdddb8c919",
+        "name": "Melanie C"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:25b509ef-48ad-461b-a0bc-94cdddb8c919",
+        "name": "Melanie C"
+       },
+       {
+        "key": "mbid:42645d41-cb2b-43d9-8996-8ee4b637e7d1",
+        "name": "Lisa “Left Eye” Lopes"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

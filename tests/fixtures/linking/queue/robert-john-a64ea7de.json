@@ -1,0 +1,78 @@
+{
+ "id": "a64ea7de-9964-44ad-a2da-a42ccacefa3c",
+ "name": "ROBERT JOHN",
+ "plays": 244,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robert",
+   "john"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:71bbeb3b-cfca-4755-8d15-aa810aea8b3a",
+      "name": "Robert John"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the lion sleeps tonight",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:71bbeb3b-cfca-4755-8d15-aa810aea8b3a",
+        "name": "Robert John"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "hey there lonely girl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:71bbeb3b-cfca-4755-8d15-aa810aea8b3a",
+        "name": "Robert John"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

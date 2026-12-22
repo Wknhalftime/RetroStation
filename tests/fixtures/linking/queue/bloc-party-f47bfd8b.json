@@ -1,0 +1,78 @@
+{
+ "id": "f47bfd8b-bd2f-4254-a385-de26d9ec5b3c",
+ "name": "BLOC PARTY",
+ "plays": 42,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bloc",
+   "party"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8c538f11-c141-4588-8ecb-931083524186",
+      "name": "Bloc Party"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "banquet",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8c538f11-c141-4588-8ecb-931083524186",
+        "name": "Bloc Party"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "i still remember",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8c538f11-c141-4588-8ecb-931083524186",
+        "name": "Bloc Party"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

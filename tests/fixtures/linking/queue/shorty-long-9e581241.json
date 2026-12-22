@@ -1,0 +1,65 @@
+{
+ "id": "9e581241-bc9b-4eb2-94f1-1b29c19653ce",
+ "name": "SHORTY LONG",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shorty",
+   "long"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d7a71f71-751d-4c3c-a7ec-d13db83f2ae5",
+      "name": "Frederic Earl ‘Shorty’ Long"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "frederic",
+      "earl"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "here comes the judge",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d7a71f71-751d-4c3c-a7ec-d13db83f2ae5",
+        "name": "Frederic Earl ‘Shorty’ Long"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

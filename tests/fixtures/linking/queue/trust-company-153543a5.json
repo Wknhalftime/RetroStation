@@ -1,0 +1,62 @@
+{
+ "id": "153543a5-b2dd-45f8-849d-6acb9a34e490",
+ "name": "TRUST COMPANY",
+ "plays": 4539,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "trust",
+   "company"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6ae8c8fe-143b-4386-882e-eb23a331f318",
+      "name": "TRUSTcompany"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "running from me",
+      "acts": 1
+     },
+     {
+      "title": "hover",
+      "acts": 2
+     },
+     {
+      "title": "deeper into you",
+      "acts": 1
+     },
+     {
+      "title": "drop to zero",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "492626ce-057a-4825-b4b6-524d3c0611b9",
+ "name": "GEORGE MARTIN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "george",
+   "martin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:61c81797-b7d3-4c01-b0d7-6b970dec450c",
+      "name": "George Martin Orchestra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "orchestra"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i am the walrus",
+    "acts": 1,
+    "holder": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:61c81797-b7d3-4c01-b0d7-6b970dec450c",
+        "name": "George Martin Orchestra"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

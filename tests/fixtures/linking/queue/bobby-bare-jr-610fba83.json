@@ -1,0 +1,52 @@
+{
+ "id": "610fba83-50f4-4ca6-bd18-912a65b2c2f5",
+ "name": "BOBBY BARE JR",
+ "plays": 59,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "bare",
+   "jr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the heart bionic",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:04bc9ee0-a1f6-48f9-8f72-e6cacc14e06d",
+        "name": "Bobby Bare Jr.'s Young Criminals' Starvation League"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:692bcdfa-c1ce-4556-8506-2bf8d259eccd",
+        "name": "Bobby Bare, Jr."
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "id": "9de307ee-2084-4ea4-8b57-17d2f5e1b1c8",
+ "name": "ALL GOOD THINGS",
+ "plays": 814,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "all",
+   "good",
+   "things"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b141c415-4203-409c-8b82-96b834e3d38c",
+      "name": "All Good Things"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:b141c415-4203-409c-8b82-96b834e3d38c",
+      "name": "All Good Things"
+     },
+     {
+      "key": "mbid:4ca3ba1c-f3dc-4b11-acab-801d67b4194c",
+      "name": "Craig Mabbitt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "craig",
+      "mabbitt"
+     ],
+     "bystanders": [
+      "mbid:4ca3ba1c-f3dc-4b11-acab-801d67b4194c"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "for the glory",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b141c415-4203-409c-8b82-96b834e3d38c",
+        "name": "All Good Things"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b141c415-4203-409c-8b82-96b834e3d38c",
+        "name": "All Good Things"
+       },
+       {
+        "key": "mbid:2609d786-3f53-494c-bb2a-93cf642f8d08",
+        "name": "Johnny 3 Tears"
+       },
+       {
+        "key": "mbid:5b8af950-6125-43b0-908d-abc6fe96d34a",
+        "name": "Charlie Scene"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b141c415-4203-409c-8b82-96b834e3d38c",
+        "name": "All Good Things"
+       },
+       {
+        "key": "mbid:321fdfbb-426b-43f7-8295-fa9aca6348d9",
+        "name": "Hollywood Undead"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the comeback f craig mabbitt",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b141c415-4203-409c-8b82-96b834e3d38c",
+        "name": "All Good Things"
+       },
+       {
+        "key": "mbid:4ca3ba1c-f3dc-4b11-acab-801d67b4194c",
+        "name": "Craig Mabbitt"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "are you coming home silent",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b141c415-4203-409c-8b82-96b834e3d38c",
+        "name": "All Good Things"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

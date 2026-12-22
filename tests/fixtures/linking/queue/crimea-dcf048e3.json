@@ -1,0 +1,76 @@
+{
+ "id": "dcf048e3-0cf6-4747-9440-cca4c6a8d1ae",
+ "name": "CRIMEA",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crimea"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:56e576a2-b7c9-4c59-abad-4085a0deacb9",
+      "name": "The Crimea"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "white russian galaxy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:56e576a2-b7c9-4c59-abad-4085a0deacb9",
+        "name": "The Crimea"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "bombay sapphire coma",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:56e576a2-b7c9-4c59-abad-4085a0deacb9",
+        "name": "The Crimea"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

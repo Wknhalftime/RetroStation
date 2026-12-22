@@ -1,0 +1,116 @@
+{
+ "id": "384fec5d-c171-47d0-b7ae-ab4854ae6b51",
+ "name": "BOB WEIR",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "weir"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0f9b5bdb-9e99-40c1-8311-5164cb8871a1",
+      "name": "Bob Weir and Wolf Bros."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "wolf",
+      "bros"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mexicali blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f9b5bdb-9e99-40c1-8311-5164cb8871a1",
+        "name": "Bob Weir and Wolf Bros."
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c8a63580-9e6b-4852-bf93-c09760035e76",
+        "name": "Bob Weir"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "one more saturday night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f9b5bdb-9e99-40c1-8311-5164cb8871a1",
+        "name": "Bob Weir and Wolf Bros."
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c8a63580-9e6b-4852-bf93-c09760035e76",
+        "name": "Bob Weir"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f9d7b811-f2be-4d62-a6f1-a55ec19c4b07",
+        "name": "Bill Kreutzmann’s Billy & The Kids"
+       },
+       {
+        "key": "mbid:c8a63580-9e6b-4852-bf93-c09760035e76",
+        "name": "Bob Weir"
+       },
+       {
+        "key": "mbid:915e673d-eff5-479a-a917-2fecfc26dc2e",
+        "name": "Mickey Hart"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

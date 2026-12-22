@@ -1,0 +1,64 @@
+{
+ "id": "bf28c65e-aaf9-4210-b0fe-709880becc7b",
+ "name": "CIGARETTES AFTER SEX",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cigarettes",
+   "after",
+   "sex"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:34557d8f-ee4a-44ab-ae6e-49bb8ac604d0",
+      "name": "Cigarettes After Sex"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "apocalypse",
+    "acts": 1,
+    "holder": "mbid:196c671b-b305-4504-8e9e-975f1c3e8a7e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:34557d8f-ee4a-44ab-ae6e-49bb8ac604d0",
+        "name": "Cigarettes After Sex"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "385d1643-fb67-4b14-832a-0493e99ce303",
+ "name": "BRIDGES ABLAZE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bridges",
+   "ablaze"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3a7677f5-9eef-450b-91a9-a2fbe6b75cca",
+      "name": "Bridges Ablaze"
+     },
+     {
+      "key": "mbid:0a27667d-2402-4f23-bbb9-3a5c17581992",
+      "name": "Whether, I"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "whether",
+      "i"
+     ],
+     "bystanders": [
+      "mbid:0a27667d-2402-4f23-bbb9-3a5c17581992"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "break f whether i",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3a7677f5-9eef-450b-91a9-a2fbe6b75cca",
+        "name": "Bridges Ablaze"
+       },
+       {
+        "key": "mbid:0a27667d-2402-4f23-bbb9-3a5c17581992",
+        "name": "Whether, I"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

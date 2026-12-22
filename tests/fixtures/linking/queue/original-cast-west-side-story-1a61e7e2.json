@@ -1,0 +1,28 @@
+{
+ "id": "1a61e7e2-523f-43ec-8020-427111e37a44",
+ "name": "ORIGINAL CAST/WEST SIDE STORY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "original",
+   "cast",
+   "west",
+   "side",
+   "story"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

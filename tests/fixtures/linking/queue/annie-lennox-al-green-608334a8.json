@@ -1,0 +1,74 @@
+{
+ "id": "608334a8-5000-481e-87da-a68da3f2b98e",
+ "name": "ANNIE LENNOX/AL GREEN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "annie",
+   "lennox",
+   "al",
+   "green"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3e30aebd-0557-4cfd-8fb9-3945afa5d72b",
+      "name": "Annie Lennox"
+     },
+     {
+      "key": "mbid:fb7272ba-f130-4f0a-934d-6eeea4c18c9a",
+      "name": "Al Green"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "put a little love in your",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3e30aebd-0557-4cfd-8fb9-3945afa5d72b",
+        "name": "Annie Lennox"
+       },
+       {
+        "key": "mbid:fb7272ba-f130-4f0a-934d-6eeea4c18c9a",
+        "name": "Al Green"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

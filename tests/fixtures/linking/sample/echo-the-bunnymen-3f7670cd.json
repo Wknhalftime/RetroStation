@@ -1,0 +1,80 @@
+{
+ "id": "3f7670cd-89c4-4624-b35a-0a472c5c561f",
+ "name": "ECHO & THE BUNNYMEN",
+ "plays": 380,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ccd4879c-5e88-4385-b131-bf65296bf245": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "echo",
+   "bunnymen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ccd4879c-5e88-4385-b131-bf65296bf245",
+      "name": "Echo & the Bunnymen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lips like sugar",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ccd4879c-5e88-4385-b131-bf65296bf245",
+        "name": "Echo & the Bunnymen"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "people are strange",
+    "acts": 1,
+    "holder": "mbid:9efff43b-3b29-4082-824e-bc82f646f93d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ccd4879c-5e88-4385-b131-bf65296bf245",
+        "name": "Echo & the Bunnymen"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "8aac4aaa-af8f-4971-b2b9-3a9da3246bf2",
+ "name": "NOUVELLE VAGUE",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nouvelle",
+   "vague"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b017a7ae-e5ee-4675-bb13-c83346134971",
+      "name": "Nouvelle Vague"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i melt with you",
+    "acts": 1,
+    "holder": "mbid:78605d0c-7454-456d-934c-51eb46122566",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b017a7ae-e5ee-4675-bb13-c83346134971",
+        "name": "Nouvelle Vague"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "heart of glass",
+    "acts": 1,
+    "holder": "mbid:4d2956d1-a3f7-44bb-9a41-67563e1a0c94",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b017a7ae-e5ee-4675-bb13-c83346134971",
+        "name": "Nouvelle Vague"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

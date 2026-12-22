@@ -1,0 +1,68 @@
+{
+ "id": "b5f10f05-bec9-4245-bd70-9ee49c427f36",
+ "name": "RISE ABOVE",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rise",
+   "above"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "rise above chuck d h rollins",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "tv party henry rollins",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "thirsty and miserable lemmy",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "jealous again nick oliveri",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "revenge tom araya",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "six pack mike patton",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "room 13 corey taylor",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

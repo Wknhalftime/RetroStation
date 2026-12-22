@@ -1,0 +1,78 @@
+{
+ "id": "65b94a6d-3e42-4b94-bfe8-6f40ca5b1191",
+ "name": "DICKIE GOODMAN",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dickie",
+   "goodman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9f48852e-1644-4d4d-8b66-62c67d36cfe2",
+      "name": "Dickie Goodman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mr jaws",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9f48852e-1644-4d4d-8b66-62c67d36cfe2",
+        "name": "Dickie Goodman"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "energy crisis 74",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9f48852e-1644-4d4d-8b66-62c67d36cfe2",
+        "name": "Dickie Goodman"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

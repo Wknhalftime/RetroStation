@@ -1,0 +1,76 @@
+{
+ "id": "f09b6fb7-69e9-45f6-a84b-222572a89964",
+ "name": "SWORD",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sword"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:40dc452a-6b63-4b7e-a106-062739155866",
+      "name": "The Sword"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tres brujas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:40dc452a-6b63-4b7e-a106-062739155866",
+        "name": "The Sword"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "cheap sunglasses",
+    "acts": 1,
+    "holder": "mbid:a81259a0-a2f5-464b-866e-71220f2739f1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:40dc452a-6b63-4b7e-a106-062739155866",
+        "name": "The Sword"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

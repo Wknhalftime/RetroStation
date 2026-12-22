@@ -1,0 +1,39 @@
+{
+  "thresholds": {
+    "title_lead": 1,
+    "common_acts": 3,
+    "shortlist": 10,
+    "near_miss": 0.85,
+    "name_max_len": 30
+  },
+  "date": "2026-12-22",
+  "precision": {
+    "sampled_links": 266,
+    "wrong": 0,
+    "unlabelled": 0
+  },
+  "coverage": {
+    "linked_plays": 398221,
+    "queue_plays": 558725,
+    "share": 0.7127316658463466
+  },
+  "sources": {
+    "anchor": 216,
+    "library_title": 27,
+    "musicbrainz_title": 1462,
+    "name": 1483,
+    "rare_title": 39
+  },
+  "wrong_links": [],
+  "named": {
+    "passed": 11,
+    "failed": []
+  },
+  "gate": {
+    "passed": true,
+    "max_wrong": 5,
+    "min_coverage": 0.7,
+    "min_sample": 200,
+    "random_links": 200
+  }
+}

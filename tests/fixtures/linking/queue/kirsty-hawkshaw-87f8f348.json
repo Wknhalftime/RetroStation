@@ -1,0 +1,62 @@
+{
+ "id": "87f8f348-7ed3-45b0-afb0-f431e1a4ac28",
+ "name": "KIRSTY HAWKSHAW",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kirsty",
+   "hawkshaw"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1fb15a78-f73c-4583-8090-ea5e6cfd7e16",
+      "name": "Kirsty Hawkshaw"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fine day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1fb15a78-f73c-4583-8090-ea5e6cfd7e16",
+        "name": "Kirsty Hawkshaw"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

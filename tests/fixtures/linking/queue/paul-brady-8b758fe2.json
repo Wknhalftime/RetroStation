@@ -1,0 +1,110 @@
+{
+ "id": "8b758fe2-e2ac-400a-8309-9d6ffb9a57f8",
+ "name": "PAUL BRADY",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "brady"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:acaf8e9d-3b29-4bcc-9f8a-761e6d2deca7",
+      "name": "Paul Brady"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:acaf8e9d-3b29-4bcc-9f8a-761e6d2deca7",
+      "name": "Paul Brady"
+     },
+     {
+      "key": "mbid:a201fa9d-5896-423d-b629-327228c62a7c",
+      "name": "Rodney Crowell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "rodney",
+      "crowell"
+     ],
+     "bystanders": [
+      "mbid:a201fa9d-5896-423d-b629-327228c62a7c"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the world is what you make it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:acaf8e9d-3b29-4bcc-9f8a-761e6d2deca7",
+        "name": "Paul Brady"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "40 shades of green",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:acaf8e9d-3b29-4bcc-9f8a-761e6d2deca7",
+        "name": "Paul Brady"
+       },
+       {
+        "key": "mbid:a201fa9d-5896-423d-b629-327228c62a7c",
+        "name": "Rodney Crowell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "4c85d776-476f-42f5-9690-f5d8791f4d58",
+ "name": "BOBBY KING/ TERRY EVANS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "king",
+   "terry",
+   "evans"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dd891d52-e0f1-4671-93d6-7be3ab19f3b9",
+      "name": "Bobby King"
+     },
+     {
+      "key": "mbid:d78d8e42-0035-4c86-ad07-903051114544",
+      "name": "Terry Evans"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "just a little bit",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dd891d52-e0f1-4671-93d6-7be3ab19f3b9",
+        "name": "Bobby King"
+       },
+       {
+        "key": "mbid:d78d8e42-0035-4c86-ad07-903051114544",
+        "name": "Terry Evans"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

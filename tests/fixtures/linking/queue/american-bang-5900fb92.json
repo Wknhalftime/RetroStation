@@ -1,0 +1,78 @@
+{
+ "id": "5900fb92-a4e5-4600-ac35-e4c832ba1c81",
+ "name": "AMERICAN BANG",
+ "plays": 54,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "american",
+   "bang"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:64e04566-3e71-4dd7-9632-8e6143365cd1",
+      "name": "American Bang"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wild and young",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:64e04566-3e71-4dd7-9632-8e6143365cd1",
+        "name": "American Bang"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "whiskey walk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:64e04566-3e71-4dd7-9632-8e6143365cd1",
+        "name": "American Bang"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

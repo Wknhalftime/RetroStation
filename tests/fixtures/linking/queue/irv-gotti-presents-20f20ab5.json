@@ -1,0 +1,33 @@
+{
+ "id": "20f20ab5-2927-4f25-ba73-4e63fe6c3144",
+ "name": "IRV GOTTI PRESENTS...",
+ "plays": 133,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "irv",
+   "gotti",
+   "presents"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "down 4 u",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

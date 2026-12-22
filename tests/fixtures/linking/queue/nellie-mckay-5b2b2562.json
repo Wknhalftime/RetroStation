@@ -1,0 +1,84 @@
+{
+ "id": "5b2b2562-d2d1-4de2-9d26-a0423e736269",
+ "name": "NELLIE MCKAY",
+ "plays": 77,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nellie",
+   "mckay"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:881cf2b4-bada-4cd6-8563-c827d997fb66",
+      "name": "Nellie McKay"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "beecharmer",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "david",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:881cf2b4-bada-4cd6-8563-c827d997fb66",
+        "name": "Nellie McKay"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "the dog song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:881cf2b4-bada-4cd6-8563-c827d997fb66",
+        "name": "Nellie McKay"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

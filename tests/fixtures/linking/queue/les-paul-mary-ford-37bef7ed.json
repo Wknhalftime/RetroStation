@@ -1,0 +1,79 @@
+{
+ "id": "37bef7ed-5b6a-4792-addf-b35c3df3e3c7",
+ "name": "LES PAUL/MARY FORD",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "les",
+   "paul",
+   "mary",
+   "ford"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7ee21fe4-f337-4a74-aebf-a69fc91809c5",
+      "name": "Les Paul & Mary Ford"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "how high the moon",
+    "acts": 1,
+    "holder": "artist:d888ef6b-a806-45a1-9bb2-4839a42e5458",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ee21fe4-f337-4a74-aebf-a69fc91809c5",
+        "name": "Les Paul & Mary Ford"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f671ebd2-917d-466f-b7bc-07c60e4d8990",
+        "name": "Les Paul"
+       },
+       {
+        "key": "mbid:c8e82599-5c11-4a73-ae88-6b4f2cc6e7e8",
+        "name": "Mary Ford"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "90891241-d210-403e-8135-8f608b217f93",
+ "name": "WEDNESDAY",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wednesday"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9af01d07-8f6e-4651-bdcb-38efae021af7",
+      "name": "Wednesday"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "last kiss",
+    "acts": 1,
+    "holder": "mbid:83b9cbe7-9857-49e2-ab8e-b57b01038103",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9af01d07-8f6e-4651-bdcb-38efae021af7",
+        "name": "Wednesday"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

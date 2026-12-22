@@ -1,0 +1,97 @@
+{
+ "id": "180e7296-d956-4ff2-a4d2-0640cf0dd620",
+ "name": "JANIS JOPLIN/BIG BROTHER",
+ "plays": 136,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "janis",
+   "joplin",
+   "big",
+   "brother"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3cf5a3be-25ef-4408-98fe-e66fee536be1",
+      "name": "Big Brother & the Holding Company"
+     },
+     {
+      "key": "mbid:76c9a186-75bd-436a-85c0-823e3efddb7f",
+      "name": "Janis Joplin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "holding",
+      "company"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "piece of my heart",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3cf5a3be-25ef-4408-98fe-e66fee536be1",
+        "name": "Big Brother & the Holding Company"
+       },
+       {
+        "key": "mbid:76c9a186-75bd-436a-85c0-823e3efddb7f",
+        "name": "Janis Joplin"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "bye bye baby",
+    "acts": 1,
+    "holder": "mbid:79239441-bfd5-4981-a70c-55c3f15c1287",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:76c9a186-75bd-436a-85c0-823e3efddb7f",
+        "name": "Janis Joplin"
+       },
+       {
+        "key": "mbid:3cf5a3be-25ef-4408-98fe-e66fee536be1",
+        "name": "Big Brother & the Holding Company"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "e1d68f38-a831-417d-865f-f8191fcb880a",
+ "name": "Misfire/Rob Dukes",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "misfire",
+   "rob",
+   "dukes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

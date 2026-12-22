@@ -1,0 +1,70 @@
+{
+ "id": "4fc210e5-fb73-49a8-a662-154518014782",
+ "name": "PeelingFlesh/Embryectomy",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peelingflesh",
+   "embryectomy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e02e390d-a9bb-457a-a22d-4c00f9131575",
+      "name": "PeelingFlesh"
+     },
+     {
+      "key": "mbid:2dc0b610-060d-4729-8f1c-ba1331e1779c",
+      "name": "Embryectomy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "autistimus prime",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e02e390d-a9bb-457a-a22d-4c00f9131575",
+        "name": "PeelingFlesh"
+       },
+       {
+        "key": "mbid:2dc0b610-060d-4729-8f1c-ba1331e1779c",
+        "name": "Embryectomy"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

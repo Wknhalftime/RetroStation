@@ -1,0 +1,78 @@
+{
+ "id": "4504f343-85df-4e2a-b2e5-471e051d052e",
+ "name": "LOVED ONES",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "loved",
+   "ones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:70378383-e5ff-4e08-8770-820e5c602b6e",
+      "name": "The Loved Ones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "100k",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:70378383-e5ff-4e08-8770-820e5c602b6e",
+        "name": "The Loved Ones"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "pretty good year",
+    "acts": 1,
+    "holder": "mbid:c0b2500e-0cef-4130-869d-732b23ed9df5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:70378383-e5ff-4e08-8770-820e5c602b6e",
+        "name": "The Loved Ones"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

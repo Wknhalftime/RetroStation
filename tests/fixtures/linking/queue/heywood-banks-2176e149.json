@@ -1,0 +1,78 @@
+{
+ "id": "2176e149-efc4-4eea-83a2-7a75ba5420de",
+ "name": "HEYWOOD BANKS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "heywood",
+   "banks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1c3150c0-95c2-44e1-9278-8b55d1a10373",
+      "name": "Heywood Banks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "diddly squat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c3150c0-95c2-44e1-9278-8b55d1a10373",
+        "name": "Heywood Banks"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "good morning bluebird",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c3150c0-95c2-44e1-9278-8b55d1a10373",
+        "name": "Heywood Banks"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "07996533-7c86-4485-b619-e34fa7036e4a",
+ "name": "BEAUTIFUL PEOPLE",
+ "plays": 101,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "beautiful",
+   "people"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cbea5918-de6b-4822-bfad-cf9135b64437",
+      "name": "Beautiful People"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "if 60s was 90s",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbea5918-de6b-4822-bfad-cf9135b64437",
+        "name": "Beautiful People"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "rilly groovy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbea5918-de6b-4822-bfad-cf9135b64437",
+        "name": "Beautiful People"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cbea5918-de6b-4822-bfad-cf9135b64437",
+        "name": "Beautiful People"
+       },
+       {
+        "key": "mbid:06fb1c8b-566e-4cb2-985b-b467c90781d4",
+        "name": "Jimi Hendrix"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

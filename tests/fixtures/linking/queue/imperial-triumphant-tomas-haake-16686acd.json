@@ -1,0 +1,74 @@
+{
+ "id": "16686acd-f613-40ac-bc0c-56c6d81bd805",
+ "name": "Imperial Triumphant/Tomas Haake",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "imperial",
+   "triumphant",
+   "tomas",
+   "haake"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d475788f-837d-4f96-9eec-2f5e32d7d163",
+      "name": "Imperial Triumphant"
+     },
+     {
+      "key": "mbid:ef299841-3978-4d92-993e-4448b622b535",
+      "name": "Tomas Haake"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lexington delirium",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d475788f-837d-4f96-9eec-2f5e32d7d163",
+        "name": "Imperial Triumphant"
+       },
+       {
+        "key": "mbid:ef299841-3978-4d92-993e-4448b622b535",
+        "name": "Tomas Haake"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

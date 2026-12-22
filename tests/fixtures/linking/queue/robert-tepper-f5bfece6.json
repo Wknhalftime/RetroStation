@@ -1,0 +1,88 @@
+{
+ "id": "f5bfece6-4da2-4f2e-b16a-40aba03489a9",
+ "name": "ROBERT TEPPER",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robert",
+   "tepper"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d92b4252-e1dd-422d-a795-4ef9385c2bcd",
+      "name": "Robert Tepper"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no easy way out",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d92b4252-e1dd-422d-a795-4ef9385c2bcd",
+        "name": "Robert Tepper"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0cc12212-7d90-4649-9819-30a39cd6a45f",
+        "name": "ARENA"
+       },
+       {
+        "key": "mbid:d92b4252-e1dd-422d-a795-4ef9385c2bcd",
+        "name": "Robert Tepper"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ae8c01c0-678f-4c2b-ba81-66379591deba",
+        "name": "Arena"
+       },
+       {
+        "key": "mbid:d92b4252-e1dd-422d-a795-4ef9385c2bcd",
+        "name": "Robert Tepper"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "0fd39328-1702-4304-af28-d069be30268d",
+ "name": "HOLD STEADY",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hold",
+   "steady"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4883523d-fc0e-4d0d-802c-91379e767083",
+      "name": "The Hold Steady"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chips ahoy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4883523d-fc0e-4d0d-802c-91379e767083",
+        "name": "The Hold Steady"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "first night",
+    "acts": 1,
+    "holder": "mbid:55ef024a-6cc0-49ed-8ce2-2e12193c0f46",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4883523d-fc0e-4d0d-802c-91379e767083",
+        "name": "The Hold Steady"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

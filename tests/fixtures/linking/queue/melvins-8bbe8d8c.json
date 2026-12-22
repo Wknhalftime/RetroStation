@@ -1,0 +1,76 @@
+{
+ "id": "8bbe8d8c-bfc6-4411-89e3-125300692f94",
+ "name": "MELVINS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "melvins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9ccfbc94-a4f4-42f7-b6f5-d903ab77cccb",
+      "name": "Melvins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "honey bucket",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9ccfbc94-a4f4-42f7-b6f5-d903ab77cccb",
+        "name": "Melvins"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "queen",
+    "acts": 1,
+    "holder": "mbid:5f8dfb7a-3cf6-47a1-a361-eb3b187f09f6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9ccfbc94-a4f4-42f7-b6f5-d903ab77cccb",
+        "name": "Melvins"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

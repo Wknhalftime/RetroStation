@@ -1,0 +1,135 @@
+{
+ "id": "f61d4d5c-10b8-4292-bcaa-5d2e7a8494c7",
+ "name": "HONEYDRIPPERS",
+ "plays": 82,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "honeydrippers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:10c058a2-41e6-4f64-8cdd-fa3c7f2be9c0",
+      "name": "The Honeydrippers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sea of love",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10c058a2-41e6-4f64-8cdd-fa3c7f2be9c0",
+        "name": "The Honeydrippers"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bd53f9a7-8be9-46b0-bf7d-1deea3cb57bc",
+        "name": "Robert Plant"
+       },
+       {
+        "key": "mbid:10c058a2-41e6-4f64-8cdd-fa3c7f2be9c0",
+        "name": "The Honeydrippers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "rockin at midnight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10c058a2-41e6-4f64-8cdd-fa3c7f2be9c0",
+        "name": "The Honeydrippers"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:10c058a2-41e6-4f64-8cdd-fa3c7f2be9c0",
+        "name": "The Honeydrippers"
+       },
+       {
+        "key": "mbid:8b26558a-1073-45cf-b9a2-233703654ffb",
+        "name": "David Coverdale"
+       },
+       {
+        "key": "mbid:519774a4-3b18-4042-b8c0-927845a616c9",
+        "name": "Jimmy Page"
+       },
+       {
+        "key": "mbid:bd53f9a7-8be9-46b0-bf7d-1deea3cb57bc",
+        "name": "Robert Plant"
+       },
+       {
+        "key": "mbid:678d88b2-87b0-403b-b63d-5da7465aecc3",
+        "name": "Led Zeppelin"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:10c058a2-41e6-4f64-8cdd-fa3c7f2be9c0",
+        "name": "The Honeydrippers"
+       },
+       {
+        "key": "mbid:519774a4-3b18-4042-b8c0-927845a616c9",
+        "name": "Jimmy Page"
+       },
+       {
+        "key": "mbid:bd53f9a7-8be9-46b0-bf7d-1deea3cb57bc",
+        "name": "Robert Plant"
+       },
+       {
+        "key": "mbid:678d88b2-87b0-403b-b63d-5da7465aecc3",
+        "name": "Led Zeppelin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "dfc28029-453e-4f05-b803-323137b545e3",
+ "name": "FAT SAM",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fat",
+   "sam"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "kick it",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "queen bee bitch",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "soul people",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

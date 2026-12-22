@@ -1,0 +1,78 @@
+{
+ "id": "6dd79670-1685-457c-9b65-14a59b8adeea",
+ "name": "ALLAN SHERMAN",
+ "plays": 41,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "allan",
+   "sherman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c8abe225-1f22-4c1e-a644-4d86c33d43f7",
+      "name": "Allan Sherman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "12 gifts of christmas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8abe225-1f22-4c1e-a644-4d86c33d43f7",
+        "name": "Allan Sherman"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "hello mudduh hello fadduh",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8abe225-1f22-4c1e-a644-4d86c33d43f7",
+        "name": "Allan Sherman"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

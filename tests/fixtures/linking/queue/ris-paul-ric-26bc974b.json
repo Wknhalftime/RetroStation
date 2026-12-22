@@ -1,0 +1,64 @@
+{
+ "id": "26bc974b-aa0b-4cc9-8429-eabe4535d71f",
+ "name": "RIS PAUL RIC",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ris",
+   "paul",
+   "ric"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ae5b2f52-0ffb-4df8-9b73-0ec99c3a8aa6",
+      "name": "Ris Paul Ric"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "run up wild on me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ae5b2f52-0ffb-4df8-9b73-0ec99c3a8aa6",
+        "name": "Ris Paul Ric"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

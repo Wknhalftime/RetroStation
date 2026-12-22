@@ -1,0 +1,78 @@
+{
+ "id": "b66df962-79ab-437a-90a4-ec39be6daed9",
+ "name": "Crypt Sermon",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crypt",
+   "sermon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7e166d62-ff82-43f5-a2e7-c4cb6b71751c",
+      "name": "Crypt Sermon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "glimmers in the underworld",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7e166d62-ff82-43f5-a2e7-c4cb6b71751c",
+        "name": "Crypt Sermon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "christ is dead",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7e166d62-ff82-43f5-a2e7-c4cb6b71751c",
+        "name": "Crypt Sermon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

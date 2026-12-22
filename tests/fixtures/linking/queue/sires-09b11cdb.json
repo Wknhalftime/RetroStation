@@ -1,0 +1,37 @@
+{
+ "id": "09b11cdb-4b51-4ddd-a8b3-6ea9f9e8c7b6",
+ "name": "SIRES",
+ "plays": 43,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sires"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "turn it up",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "shes into me",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

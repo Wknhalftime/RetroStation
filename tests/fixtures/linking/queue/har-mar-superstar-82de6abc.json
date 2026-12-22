@@ -1,0 +1,64 @@
+{
+ "id": "82de6abc-225c-47c9-b2d9-84ba7911d893",
+ "name": "HAR MAR SUPERSTAR",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "har",
+   "mar",
+   "superstar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5739643e-3037-4349-8ceb-73e337158f2c",
+      "name": "Har Mar Superstar"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dui",
+    "acts": 1,
+    "holder": "mbid:23a03e33-a603-404e-bcbf-2c00159d7067",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5739643e-3037-4349-8ceb-73e337158f2c",
+        "name": "Har Mar Superstar"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

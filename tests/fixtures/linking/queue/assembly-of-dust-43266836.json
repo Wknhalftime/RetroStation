@@ -1,0 +1,80 @@
+{
+ "id": "43266836-8bf9-4a40-9497-54cebbf093a8",
+ "name": "ASSEMBLY OF DUST",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "assembly",
+   "of",
+   "dust"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:39c0c0ab-528f-4484-b25b-3a553b96f83c",
+      "name": "Assembly of Dust"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "man with a plan",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:39c0c0ab-528f-4484-b25b-3a553b96f83c",
+        "name": "Assembly of Dust"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "roads",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:39c0c0ab-528f-4484-b25b-3a553b96f83c",
+        "name": "Assembly of Dust"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

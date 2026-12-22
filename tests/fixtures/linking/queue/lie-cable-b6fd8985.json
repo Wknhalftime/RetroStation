@@ -1,0 +1,70 @@
+{
+ "id": "b6fd8985-8f1b-47e3-bb76-9d39fc5e73f1",
+ "name": "LIE/Cable",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lie",
+   "cable"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f8d073ef-aa96-4144-8fec-9a03be12bac4",
+      "name": "Lie"
+     },
+     {
+      "key": "mbid:0663e9bd-ad18-44ec-a15c-442aa64e25e3",
+      "name": "cable"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mal de ojo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f8d073ef-aa96-4144-8fec-9a03be12bac4",
+        "name": "Lie"
+       },
+       {
+        "key": "mbid:0663e9bd-ad18-44ec-a15c-442aa64e25e3",
+        "name": "cable"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "226e69ef-6aea-4f57-b945-d69b0cb57835",
+ "name": "REDEYE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "redeye"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:27895f8b-e883-4739-8854-16261a14dbc6",
+      "name": "Redeye"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "games",
+    "acts": 1,
+    "holder": "mbid:27a8ce8c-4e41-4a56-ba65-3a82662c9af9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:27895f8b-e883-4739-8854-16261a14dbc6",
+        "name": "Redeye"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

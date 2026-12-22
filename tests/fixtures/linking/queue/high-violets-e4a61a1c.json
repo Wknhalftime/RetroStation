@@ -1,0 +1,78 @@
+{
+ "id": "e4a61a1c-a571-4d4a-b856-254d3368850c",
+ "name": "HIGH VIOLETS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "high",
+   "violets"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:45576ad4-2c90-4a87-b82d-56cac95273aa",
+      "name": "The High Violets"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sun baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:45576ad4-2c90-4a87-b82d-56cac95273aa",
+        "name": "The High Violets"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "want you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:45576ad4-2c90-4a87-b82d-56cac95273aa",
+        "name": "The High Violets"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

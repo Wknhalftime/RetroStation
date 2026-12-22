@@ -1,0 +1,60 @@
+{
+ "id": "ead6b8b6-8b12-401b-a1ba-603e68c177c0",
+ "name": "Carnivore",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "carnivore"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1759d584-9919-4578-a106-51f2fa817076",
+      "name": "Carnivore"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "god is dead",
+    "acts": 1,
+    "holder": "mbid:5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1759d584-9919-4578-a106-51f2fa817076",
+        "name": "Carnivore"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

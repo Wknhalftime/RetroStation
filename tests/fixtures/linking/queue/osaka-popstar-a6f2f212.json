@@ -1,0 +1,62 @@
+{
+ "id": "a6f2f212-5e30-44f2-8f6b-f46500d8b52f",
+ "name": "OSAKA POPSTAR",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "osaka",
+   "popstar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eda846b6-5a72-40ee-9067-0632de2711a3",
+      "name": "Osaka Popstar"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wicked world",
+    "acts": 1,
+    "holder": "mbid:d9a2f1e6-6429-41ce-9d32-9a66188fb39c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eda846b6-5a72-40ee-9067-0632de2711a3",
+        "name": "Osaka Popstar"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

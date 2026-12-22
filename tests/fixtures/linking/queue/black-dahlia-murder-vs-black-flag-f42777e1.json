@@ -1,0 +1,36 @@
+{
+ "id": "f42777e1-a70c-4179-919e-70fc2c80e04f",
+ "name": "Black Dahlia Murder vs Black Flag",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "dahlia",
+   "murder",
+   "vs",
+   "black",
+   "flag"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "ive heard it before",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

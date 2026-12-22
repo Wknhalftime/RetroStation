@@ -1,0 +1,60 @@
+{
+ "id": "ff98035c-1fbb-4659-aed3-67b67b8ed82d",
+ "name": "ZOROASTER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "zoroaster"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:44f53ec7-57d3-46f2-a45a-8fc3e5908ed7",
+      "name": "Zoroaster"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "black hole",
+    "acts": 1,
+    "holder": "mbid:444d1ba9-8000-49f6-9729-32aba0d9950c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:44f53ec7-57d3-46f2-a45a-8fc3e5908ed7",
+        "name": "Zoroaster"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

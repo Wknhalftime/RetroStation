@@ -1,0 +1,62 @@
+{
+ "id": "945b3276-7a8e-45a1-b243-1c31f4dd6a4b",
+ "name": "TOMMY JAMES & SHONDELLS",
+ "plays": 7169,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:a13c01e2-7739-4b25-af65-38e2fcb560e2": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tommy",
+   "james",
+   "shondells"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a13c01e2-7739-4b25-af65-38e2fcb560e2",
+      "name": "Tommy James & the Shondells"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "mony mony",
+      "acts": 2
+     },
+     {
+      "title": "i think were alone now",
+      "acts": 2
+     },
+     {
+      "title": "mirage",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

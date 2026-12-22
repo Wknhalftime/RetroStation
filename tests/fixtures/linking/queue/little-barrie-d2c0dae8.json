@@ -1,0 +1,62 @@
+{
+ "id": "d2c0dae8-5613-46ed-a895-e6832c1a283b",
+ "name": "LITTLE BARRIE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "little",
+   "barrie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e78332e1-629b-43ba-ae27-f60abab2f893",
+      "name": "Little Barrie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "burned out",
+    "acts": 1,
+    "holder": "mbid:52b9e109-44a0-45eb-a197-226c4abab232",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e78332e1-629b-43ba-ae27-f60abab2f893",
+        "name": "Little Barrie"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

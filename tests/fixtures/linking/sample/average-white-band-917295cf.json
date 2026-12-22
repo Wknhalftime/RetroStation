@@ -1,0 +1,82 @@
+{
+ "id": "917295cf-6023-4c4b-9b5a-78b07732aee2",
+ "name": "AVERAGE WHITE BAND",
+ "plays": 640,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:fb776bca-6139-4ff5-8d5e-5decd029cb96": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "average",
+   "white",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fb776bca-6139-4ff5-8d5e-5decd029cb96",
+      "name": "Average White Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pick up the pieces",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb776bca-6139-4ff5-8d5e-5decd029cb96",
+        "name": "Average White Band"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "cut the cake",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb776bca-6139-4ff5-8d5e-5decd029cb96",
+        "name": "Average White Band"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

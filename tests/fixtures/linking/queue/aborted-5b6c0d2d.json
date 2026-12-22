@@ -1,0 +1,76 @@
+{
+ "id": "5b6c0d2d-14ac-41fc-b41a-bd46bf3d1dd9",
+ "name": "Aborted",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "aborted"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5e13f1c0-6648-430d-92e8-6435119b0036",
+      "name": "Aborted"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dead wreckoning",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5e13f1c0-6648-430d-92e8-6435119b0036",
+        "name": "Aborted"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "death cult",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5e13f1c0-6648-430d-92e8-6435119b0036",
+        "name": "Aborted"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

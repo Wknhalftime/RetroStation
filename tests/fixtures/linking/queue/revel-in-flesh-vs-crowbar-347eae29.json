@@ -1,0 +1,35 @@
+{
+ "id": "347eae29-abde-4a14-b2e8-f2475bedae1c",
+ "name": "Revel In Flesh vs Crowbar",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "revel",
+   "in",
+   "flesh",
+   "vs",
+   "crowbar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "all i had i gave",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

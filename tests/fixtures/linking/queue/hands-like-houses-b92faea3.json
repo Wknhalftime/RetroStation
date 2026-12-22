@@ -1,0 +1,26 @@
+{
+ "id": "b92faea3-5a12-49cf-ad10-8b8dd6063dc2",
+ "name": "HANDS LIKE HOUSES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hands",
+   "like",
+   "houses"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

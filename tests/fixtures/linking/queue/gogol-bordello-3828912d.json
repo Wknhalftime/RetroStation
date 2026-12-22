@@ -1,0 +1,78 @@
+{
+ "id": "3828912d-d3f6-4d02-87c0-6e1680cac38a",
+ "name": "GOGOL BORDELLO",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gogol",
+   "bordello"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f47fc54d-b334-4321-8218-00c5b11d4dd1",
+      "name": "Gogol Bordello"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "start wearing purple",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f47fc54d-b334-4321-8218-00c5b11d4dd1",
+        "name": "Gogol Bordello"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "60 revolutions",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f47fc54d-b334-4321-8218-00c5b11d4dd1",
+        "name": "Gogol Bordello"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

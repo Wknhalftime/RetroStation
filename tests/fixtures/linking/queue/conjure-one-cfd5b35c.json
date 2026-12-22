@@ -1,0 +1,74 @@
+{
+ "id": "cfd5b35c-538f-463a-bdb7-07e05906e3ee",
+ "name": "CONJURE ONE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "conjure",
+   "one"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:734f6784-413d-4779-a81b-1a10f5e2a1a3",
+      "name": "Conjure One"
+     },
+     {
+      "key": "mbid:72ae540c-514f-4c05-b05d-e6297e0ce4da",
+      "name": "Poe"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "poe"
+     ],
+     "bystanders": [
+      "mbid:72ae540c-514f-4c05-b05d-e6297e0ce4da"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "make a wish",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:734f6784-413d-4779-a81b-1a10f5e2a1a3",
+        "name": "Conjure One"
+       },
+       {
+        "key": "mbid:72ae540c-514f-4c05-b05d-e6297e0ce4da",
+        "name": "Poe"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

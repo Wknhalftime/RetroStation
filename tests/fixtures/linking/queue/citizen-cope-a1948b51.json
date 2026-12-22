@@ -1,0 +1,86 @@
+{
+ "id": "a1948b51-4af5-4530-8a0c-193e9a732522",
+ "name": "CITIZEN COPE",
+ "plays": 374,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "citizen",
+   "cope"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9b21f670-8359-4e11-be1d-bf75b649a719",
+      "name": "Citizen Cope"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "back together",
+      "acts": 2
+     },
+     {
+      "title": "brother lee",
+      "acts": 1
+     },
+     {
+      "title": "bullet and a target",
+      "acts": 1
+     },
+     {
+      "title": "sons gonna rise",
+      "acts": 1
+     },
+     {
+      "title": "all dressed up",
+      "acts": 1
+     },
+     {
+      "title": "more than it seems",
+      "acts": 1
+     },
+     {
+      "title": "somehow",
+      "acts": 1
+     },
+     {
+      "title": "john lennon",
+      "acts": 1
+     },
+     {
+      "title": "every waking moment",
+      "acts": 1
+     },
+     {
+      "title": "my way home",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

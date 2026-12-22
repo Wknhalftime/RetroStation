@@ -1,0 +1,38 @@
+{
+ "id": "b45e4820-a2ea-4223-9aa0-80e45d7071e1",
+ "name": "WENDY COLONNA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wendy",
+   "colonna"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "does it satisfy",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "may day",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

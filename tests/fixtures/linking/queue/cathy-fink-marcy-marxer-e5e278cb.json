@@ -1,0 +1,57 @@
+{
+ "id": "e5e278cb-ad00-40c1-bcd8-d25259bfadec",
+ "name": "CATHY FINK/MARCY MARXER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cathy",
+   "fink",
+   "marcy",
+   "marxer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "orange cocoa cake",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e2c1f24b-03e3-4935-ab6a-82aee56c0c1a",
+        "name": "Cathy Fink"
+       },
+       {
+        "key": "mbid:2f35fb55-8f24-4a8d-9d36-84ef9968754c",
+        "name": "Marcy Marxer"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:88bfd88a-a94e-4ce8-b57d-0bda5363b35a",
+        "name": "Cathy Fink and Marcy Marxer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

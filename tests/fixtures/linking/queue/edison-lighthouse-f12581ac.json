@@ -1,0 +1,62 @@
+{
+ "id": "f12581ac-b9ca-44ea-8da0-dc75b11475bd",
+ "name": "EDISON LIGHTHOUSE",
+ "plays": 873,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "edison",
+   "lighthouse"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5528ebce-9a4e-4e16-8e75-211e475928d6",
+      "name": "Edison Lighthouse"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love grows where my",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5528ebce-9a4e-4e16-8e75-211e475928d6",
+        "name": "Edison Lighthouse"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

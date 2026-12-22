@@ -1,0 +1,73 @@
+{
+ "id": "c214187c-63c8-43fa-a901-974b4ea18b1e",
+ "name": "Eluveitie",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eluveitie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8000598a-5edb-401c-8e6d-36b167feaf38",
+      "name": "Eluveitie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the call of the mountains",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8000598a-5edb-401c-8e6d-36b167feaf38",
+        "name": "Eluveitie"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8000598a-5edb-401c-8e6d-36b167feaf38",
+        "name": "Eluveitie"
+       },
+       {
+        "key": "mbid:74c9efc4-16b7-4a5a-9824-89089f851c4d",
+        "name": "Маша \"Scream\" Арихипова"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

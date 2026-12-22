@@ -1,0 +1,59 @@
+{
+ "id": "9fb35092-ae36-490f-b186-0624a1f85e89",
+ "name": "MICKY DOLENZ",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "micky",
+   "dolenz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "good morning good morning",
+    "acts": 1,
+    "holder": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e97b6d05-3020-48e2-ac8b-29b71add512b",
+        "name": "Micky Dolenz"
+       },
+       {
+        "key": "mbid:98ca8059-9f4d-44c6-abf8-fd4f023d6d97",
+        "name": "Christian Nesmith"
+       },
+       {
+        "key": "mbid:ad027752-7bfb-4f8c-9881-d01e96e82ff4",
+        "name": "Circe Link"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e97b6d05-3020-48e2-ac8b-29b71add512b",
+        "name": "Micky Dolenz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

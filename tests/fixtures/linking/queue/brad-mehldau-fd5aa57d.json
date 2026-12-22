@@ -1,0 +1,32 @@
+{
+ "id": "fd5aa57d-5318-42be-a99d-5f8c957beee2",
+ "name": "BRAD MEHLDAU",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brad",
+   "mehldau"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "still crazy after all these",
+    "acts": 1,
+    "holder": "mbid:05517043-ff78-4988-9c22-88c68588ebb9",
+    "hits": []
+   }
+  ]
+ }
+}

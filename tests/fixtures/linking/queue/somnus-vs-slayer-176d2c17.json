@@ -1,0 +1,57 @@
+{
+ "id": "176d2c17-de22-46d9-b570-fc4099819f6c",
+ "name": "Somnus vs Slayer",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "somnus",
+   "vs",
+   "slayer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bdacc37b-8633-4bf8-9dd5-4662ee651aec",
+      "name": "Slayer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "seasons in the abyss",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "seasons in the abyss",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

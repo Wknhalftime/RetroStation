@@ -1,0 +1,92 @@
+{
+ "id": "0d0d1e1e-b739-4595-a4f0-b73824b39e6b",
+ "name": "SLASH F/MYLES KENNEDY",
+ "plays": 536,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slash",
+   "f",
+   "myles",
+   "kennedy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7ce51ba7-91f4-46aa-a030-1e22aaa7510d",
+      "name": "Slash featuring Myles Kennedy and the Conspirators"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "conspirators"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "driving rain",
+      "acts": 1
+     },
+     {
+      "title": "mind your manners",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the river is rising",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ce51ba7-91f4-46aa-a030-1e22aaa7510d",
+        "name": "Slash featuring Myles Kennedy and the Conspirators"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "driving rain",
+    "acts": 1,
+    "holder": "mbid:7ce51ba7-91f4-46aa-a030-1e22aaa7510d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ce51ba7-91f4-46aa-a030-1e22aaa7510d",
+        "name": "Slash featuring Myles Kennedy and the Conspirators"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": "816f0179-b43c-46d5-bab8-5ff7472827cf",
+ "name": "CROOKED STILL",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crooked",
+   "still"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4c3ebc7c-020e-4d9d-a5df-264c72025ee2",
+      "name": "Crooked Still"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cant you hear me callin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c3ebc7c-020e-4d9d-a5df-264c72025ee2",
+        "name": "Crooked Still"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "oxford town cumberland gap",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "aint no grave",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c3ebc7c-020e-4d9d-a5df-264c72025ee2",
+        "name": "Crooked Still"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

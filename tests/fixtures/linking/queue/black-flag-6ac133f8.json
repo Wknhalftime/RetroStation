@@ -1,0 +1,78 @@
+{
+ "id": "6ac133f8-b93e-4cdf-9738-b1b0324c77d0",
+ "name": "BLACK FLAG",
+ "plays": 34,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "flag"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9941a936-196a-4a62-ae53-a69cbc33f20e",
+      "name": "Black Flag"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tv party",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9941a936-196a-4a62-ae53-a69cbc33f20e",
+        "name": "Black Flag"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "my war",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9941a936-196a-4a62-ae53-a69cbc33f20e",
+        "name": "Black Flag"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

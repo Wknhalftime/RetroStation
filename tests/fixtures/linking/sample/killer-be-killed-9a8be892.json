@@ -1,0 +1,82 @@
+{
+ "id": "9a8be892-1101-442d-9d35-0d9bfc542a6b",
+ "name": "Killer Be Killed",
+ "plays": 4,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ace678cd-7e04-4844-9971-8e71bb3fc5e3": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "killer",
+   "be",
+   "killed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ace678cd-7e04-4844-9971-8e71bb3fc5e3",
+      "name": "Killer Be Killed"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "deconstructing self destruction",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ace678cd-7e04-4844-9971-8e71bb3fc5e3",
+        "name": "Killer Be Killed"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "dream gone bad",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ace678cd-7e04-4844-9971-8e71bb3fc5e3",
+        "name": "Killer Be Killed"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

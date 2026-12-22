@@ -1,0 +1,75 @@
+{
+ "id": "cd2c1c3e-e19a-40dd-a0dd-8466c66028f7",
+ "name": "PAROV STELAR",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "parov",
+   "stelar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fe1a873d-2000-4789-a895-4187fe756203",
+      "name": "Parov Stelar"
+     },
+     {
+      "key": "mbid:e3e21a5c-3cce-4162-9db4-228aff5921c1",
+      "name": "Gabriella Hänninen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "gabriella",
+      "hanninen"
+     ],
+     "bystanders": [
+      "mbid:e3e21a5c-3cce-4162-9db4-228aff5921c1"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "good bye emily",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fe1a873d-2000-4789-a895-4187fe756203",
+        "name": "Parov Stelar"
+       },
+       {
+        "key": "mbid:e3e21a5c-3cce-4162-9db4-228aff5921c1",
+        "name": "Gabriella Hänninen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

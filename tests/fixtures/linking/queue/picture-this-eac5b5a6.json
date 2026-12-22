@@ -1,0 +1,62 @@
+{
+ "id": "eac5b5a6-8900-429a-aac1-ac533c6cd256",
+ "name": "PICTURE THIS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "picture",
+   "this"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7ee64b1b-23d4-41bd-9857-5cce6e08ed62",
+      "name": "Picture This"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "take my hand",
+    "acts": 1,
+    "holder": "mbid:d1353a0c-26fb-4318-a116-defde9c7c9ad",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ee64b1b-23d4-41bd-9857-5cce6e08ed62",
+        "name": "Picture This"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

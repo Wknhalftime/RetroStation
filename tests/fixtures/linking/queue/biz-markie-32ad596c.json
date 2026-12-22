@@ -1,0 +1,62 @@
+{
+ "id": "32ad596c-08fb-4b46-8065-25f30420c83c",
+ "name": "BIZ MARKIE",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "biz",
+   "markie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:48b48175-5ffd-49a2-88e2-ca84118544ca",
+      "name": "Biz Markie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "just a friend",
+    "acts": 1,
+    "holder": "mbid:f236134b-7ebb-4ba8-b155-1791193d05ec",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:48b48175-5ffd-49a2-88e2-ca84118544ca",
+        "name": "Biz Markie"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

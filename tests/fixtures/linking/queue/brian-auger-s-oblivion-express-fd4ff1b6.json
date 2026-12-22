@@ -1,0 +1,79 @@
+{
+ "id": "fd4ff1b6-1b66-4aa5-bfdf-4f672e03c95c",
+ "name": "BRIAN AUGER'S OBLIVION EXPRESS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brian",
+   "augers",
+   "oblivion",
+   "express"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:623a98fb-9e9c-4646-ad6e-6b22103867e3",
+      "name": "Brian Auger’s Oblivion Express"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "happiness is just around",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:623a98fb-9e9c-4646-ad6e-6b22103867e3",
+        "name": "Brian Auger’s Oblivion Express"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:623a98fb-9e9c-4646-ad6e-6b22103867e3",
+        "name": "Brian Auger’s Oblivion Express"
+       },
+       {
+        "key": "mbid:cde05af9-065c-455f-beb3-a7bde78c646b",
+        "name": "Alex Ligertwood"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

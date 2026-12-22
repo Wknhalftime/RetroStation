@@ -1,0 +1,99 @@
+{
+ "id": "380cb69e-c409-442a-94a5-c66a264d48db",
+ "name": "JIMMY CHAMBERLIN COMPLEX",
+ "plays": 83,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmy",
+   "chamberlin",
+   "complex"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:81ea2ba0-705b-4869-8010-04d63444e8c4",
+      "name": "Jimmy Chamberlin Complex"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lokicat",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "cranes of prey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:81ea2ba0-705b-4869-8010-04d63444e8c4",
+        "name": "Jimmy Chamberlin Complex"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "love is real",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:81ea2ba0-705b-4869-8010-04d63444e8c4",
+        "name": "Jimmy Chamberlin Complex"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:81ea2ba0-705b-4869-8010-04d63444e8c4",
+        "name": "Jimmy Chamberlin Complex"
+       },
+       {
+        "key": "mbid:0cd8acc6-59b7-450b-a202-661092391a79",
+        "name": "Rob Dickinson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

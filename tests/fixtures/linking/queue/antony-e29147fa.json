@@ -1,0 +1,62 @@
+{
+ "id": "e29147fa-26ca-4568-88a2-db6d0c3ba29c",
+ "name": "ANTONY",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "antony"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:91b67275-db2c-4fc2-b51f-82978aeb5c41",
+      "name": "ANOHNI"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "anohni"
+     ],
+     "bystanders": [
+      "mbid:91b67275-db2c-4fc2-b51f-82978aeb5c41"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "if it be your will",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:91b67275-db2c-4fc2-b51f-82978aeb5c41",
+        "name": "ANOHNI"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

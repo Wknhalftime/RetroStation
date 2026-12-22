@@ -1,0 +1,78 @@
+{
+ "id": "f149e276-04ce-4f44-9a3d-cbd486d58104",
+ "name": "MICHAEL HEDGES",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "hedges"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fbaba2b0-3a6f-41b1-9ecd-f89c1a666e99",
+      "name": "Michael Hedges"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ragamuffin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fbaba2b0-3a6f-41b1-9ecd-f89c1a666e99",
+        "name": "Michael Hedges"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "aerial boundaries",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fbaba2b0-3a6f-41b1-9ecd-f89c1a666e99",
+        "name": "Michael Hedges"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

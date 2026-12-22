@@ -1,0 +1,34 @@
+{
+ "id": "4939444e-ce66-4b89-bb8a-0909b50e406a",
+ "name": "DETROIT GRAND PU BAH",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "detroit",
+   "grand",
+   "pu",
+   "bah"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "we can make sandwiches",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

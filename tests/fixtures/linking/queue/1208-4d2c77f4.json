@@ -1,0 +1,60 @@
+{
+ "id": "4d2c77f4-366f-4b4c-994c-efe18d65c3bb",
+ "name": "1208",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "1208"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d4e58ad8-500d-433d-b0ff-ee8fd3459ad9",
+      "name": "1208"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fall apart",
+    "acts": 1,
+    "holder": "mbid:2a63d0e8-dbce-4ae9-898a-3e6da6c5d2fc",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4e58ad8-500d-433d-b0ff-ee8fd3459ad9",
+        "name": "1208"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

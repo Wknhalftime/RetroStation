@@ -1,0 +1,74 @@
+{
+ "id": "fd3be4c3-1766-41e9-bb9a-1207fecb2a31",
+ "name": "KENNY ROGERS/SHEENA EASTON",
+ "plays": 36,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kenny",
+   "rogers",
+   "sheena",
+   "easton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7b004920-b04e-4ff2-b2e5-55d8f1cc0522",
+      "name": "Sheena Easton"
+     },
+     {
+      "key": "mbid:c3d14b41-a48d-488f-bfed-ce0597bb0b1f",
+      "name": "Kenny Rogers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "weve got tonight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7b004920-b04e-4ff2-b2e5-55d8f1cc0522",
+        "name": "Sheena Easton"
+       },
+       {
+        "key": "mbid:c3d14b41-a48d-488f-bfed-ce0597bb0b1f",
+        "name": "Kenny Rogers"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

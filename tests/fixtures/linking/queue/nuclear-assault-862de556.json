@@ -1,0 +1,78 @@
+{
+ "id": "862de556-d051-4272-a311-e28991b01f54",
+ "name": "NUCLEAR ASSAULT",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nuclear",
+   "assault"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ffd3ac37-4d0a-42a1-a41e-e160cf60dca5",
+      "name": "Nuclear Assault"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "critical mass",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ffd3ac37-4d0a-42a1-a41e-e160cf60dca5",
+        "name": "Nuclear Assault"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "betrayal",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ffd3ac37-4d0a-42a1-a41e-e160cf60dca5",
+        "name": "Nuclear Assault"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

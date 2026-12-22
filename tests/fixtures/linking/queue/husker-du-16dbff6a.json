@@ -1,0 +1,78 @@
+{
+ "id": "16dbff6a-7e5a-4abd-87d2-3cc71835f791",
+ "name": "HUSKER DU",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "husker",
+   "du"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5c4c90a4-539f-4101-83cf-301bc6a94e06",
+      "name": "Hüsker Dü"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "makes no sense at all",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c4c90a4-539f-4101-83cf-301bc6a94e06",
+        "name": "Hüsker Dü"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "dont want to know if you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c4c90a4-539f-4101-83cf-301bc6a94e06",
+        "name": "Hüsker Dü"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

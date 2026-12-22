@@ -1,0 +1,192 @@
+{
+ "id": "bba45622-6cbd-4252-b089-b4360a30b4ff",
+ "name": "MARQUES HOUSTON",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marques",
+   "houston"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:94df7b45-d847-4ed4-8606-0cbe6e5a5573",
+      "name": "Marques Houston"
+     },
+     {
+      "key": "mbid:fb75bc76-a50b-4d3a-b060-63092a4c6bbf",
+      "name": "Jermaine Dupri"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jermaine",
+      "dupri"
+     ],
+     "bystanders": [
+      "mbid:fb75bc76-a50b-4d3a-b060-63092a4c6bbf"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:94df7b45-d847-4ed4-8606-0cbe6e5a5573",
+      "name": "Marques Houston"
+     },
+     {
+      "key": "mbid:02e81a75-461f-4b9d-b635-9cc916cef9c0",
+      "name": "Joe Budden"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "joe",
+      "budden"
+     ],
+     "bystanders": [
+      "mbid:02e81a75-461f-4b9d-b635-9cc916cef9c0"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pop that booty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:94df7b45-d847-4ed4-8606-0cbe6e5a5573",
+        "name": "Marques Houston"
+       },
+       {
+        "key": "mbid:fb75bc76-a50b-4d3a-b060-63092a4c6bbf",
+        "name": "Jermaine Dupri"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:94df7b45-d847-4ed4-8606-0cbe6e5a5573",
+        "name": "Marques Houston"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "clubbin f j budden and pied pip",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:94df7b45-d847-4ed4-8606-0cbe6e5a5573",
+        "name": "Marques Houston"
+       },
+       {
+        "key": "mbid:02e81a75-461f-4b9d-b635-9cc916cef9c0",
+        "name": "Joe Budden"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:94df7b45-d847-4ed4-8606-0cbe6e5a5573",
+        "name": "Marques Houston"
+       },
+       {
+        "key": "mbid:02e81a75-461f-4b9d-b635-9cc916cef9c0",
+        "name": "Joe Budden"
+       },
+       {
+        "key": "mbid:2e0d05e0-d147-46e6-be51-8ffed2a9e0da",
+        "name": "Kool Savas"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:94df7b45-d847-4ed4-8606-0cbe6e5a5573",
+        "name": "Marques Houston"
+       },
+       {
+        "key": "mbid:02e81a75-461f-4b9d-b635-9cc916cef9c0",
+        "name": "Joe Budden"
+       },
+       {
+        "key": "mbid:31424ace-6e99-4322-8ef8-66dafa32cfac",
+        "name": "The Pied Piper"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:94df7b45-d847-4ed4-8606-0cbe6e5a5573",
+        "name": "Marques Houston"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:94df7b45-d847-4ed4-8606-0cbe6e5a5573",
+        "name": "Marques Houston"
+       },
+       {
+        "key": "mbid:02e81a75-461f-4b9d-b635-9cc916cef9c0",
+        "name": "Joe Budden"
+       },
+       {
+        "key": "mbid:c2d25856-a09a-4d15-b404-77dd19c19e63",
+        "name": "R. Kelly"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

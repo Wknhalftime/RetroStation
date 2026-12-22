@@ -1,0 +1,66 @@
+{
+ "id": "69e4d7a9-0367-4059-8193-d24b582c6fe1",
+ "name": "HALFLOVES",
+ "plays": 38,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "halfloves"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ed68508c-df6b-4fb3-83f2-b7cd58a08efd",
+      "name": "Halfloves"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wrong songs",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "small hours",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ed68508c-df6b-4fb3-83f2-b7cd58a08efd",
+        "name": "Halfloves"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

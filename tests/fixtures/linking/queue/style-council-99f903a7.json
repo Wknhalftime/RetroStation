@@ -1,0 +1,78 @@
+{
+ "id": "99f903a7-f25a-491c-92f9-f84f8aca0363",
+ "name": "STYLE COUNCIL",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "style",
+   "council"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:34e56f20-ddda-48c9-a4bb-6bb12df57de0",
+      "name": "The Style Council"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my ever changing moods",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:34e56f20-ddda-48c9-a4bb-6bb12df57de0",
+        "name": "The Style Council"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "youre the best thing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:34e56f20-ddda-48c9-a4bb-6bb12df57de0",
+        "name": "The Style Council"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

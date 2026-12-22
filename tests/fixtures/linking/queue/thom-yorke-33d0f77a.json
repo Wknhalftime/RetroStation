@@ -1,0 +1,78 @@
+{
+ "id": "33d0f77a-b2f4-46fb-b5a6-5838fe786af3",
+ "name": "THOM YORKE",
+ "plays": 65,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thom",
+   "yorke"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8ed2e0b3-aa4c-4e13-bec3-dc7393ed4d6b",
+      "name": "Thom Yorke"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "harrowdown hill",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8ed2e0b3-aa4c-4e13-bec3-dc7393ed4d6b",
+        "name": "Thom Yorke"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   },
+   {
+    "title": "black swan",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8ed2e0b3-aa4c-4e13-bec3-dc7393ed4d6b",
+        "name": "Thom Yorke"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

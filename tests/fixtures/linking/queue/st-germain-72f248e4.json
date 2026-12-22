@@ -1,0 +1,78 @@
+{
+ "id": "72f248e4-133f-4edc-a11d-9cc772b91f1e",
+ "name": "ST. GERMAIN",
+ "plays": 41,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "st",
+   "germain"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9a04dc8c-82f1-457a-a25a-3ff19e1b471e",
+      "name": "St Germain"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sure thing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9a04dc8c-82f1-457a-a25a-3ff19e1b471e",
+        "name": "St Germain"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   },
+   {
+    "title": "rose rouge",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9a04dc8c-82f1-457a-a25a-3ff19e1b471e",
+        "name": "St Germain"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "id": "8535c149-084d-4dc1-a57c-f536aae92838",
+ "name": "COREY TAYLOR/DAVE GROHL",
+ "plays": 184,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "corey",
+   "taylor",
+   "dave",
+   "grohl"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "from can to cant",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:15e02679-7a5f-4dd2-850c-5aa6e49d0878",
+        "name": "Corey Taylor"
+       },
+       {
+        "key": "mbid:4d5f891d-9bce-45ae-ad86-912dd27252fa",
+        "name": "Dave Grohl"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:15e02679-7a5f-4dd2-850c-5aa6e49d0878",
+        "name": "Corey Taylor"
+       },
+       {
+        "key": "mbid:4d5f891d-9bce-45ae-ad86-912dd27252fa",
+        "name": "Dave Grohl"
+       },
+       {
+        "key": "mbid:5049f967-6912-46de-be58-73b4b5e9af19",
+        "name": "Rick Nielsen"
+       },
+       {
+        "key": "mbid:e91b25fd-9dc0-472a-b828-fb2b620f0b9d",
+        "name": "Scott Reeder"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

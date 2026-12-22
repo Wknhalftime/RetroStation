@@ -1,0 +1,87 @@
+{
+ "id": "d9772c5b-d904-4ace-b44c-04e6118030b8",
+ "name": "LUSH",
+ "plays": 10,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:697801d1-68b2-4413-a7e4-0ef507d21cc1": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lush"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:697801d1-68b2-4413-a7e4-0ef507d21cc1",
+      "name": "Lush"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ladykillers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:697801d1-68b2-4413-a7e4-0ef507d21cc1",
+        "name": "Lush"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "for love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:697801d1-68b2-4413-a7e4-0ef507d21cc1",
+        "name": "Lush"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8dd80dfd-6f0e-4756-8959-57f22d8505bf",
+        "name": "Connie Lush"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

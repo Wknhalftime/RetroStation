@@ -1,0 +1,60 @@
+{
+ "id": "5724962c-8a6c-458e-857a-a27b969b86db",
+ "name": "Discharge",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "discharge"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0c9bfbdc-4e64-497d-bf80-5c891e6766a3",
+      "name": "Discharge"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "protest and survive",
+    "acts": 1,
+    "holder": "mbid:b616d6f0-ec1f-4c69-8a79-12a97ece7372",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0c9bfbdc-4e64-497d-bf80-5c891e6766a3",
+        "name": "Discharge"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

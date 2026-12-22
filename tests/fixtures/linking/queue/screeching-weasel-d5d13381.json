@@ -1,0 +1,62 @@
+{
+ "id": "d5d13381-937c-47a0-a428-0b3b95089152",
+ "name": "SCREECHING WEASEL",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "screeching",
+   "weasel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e4a135d0-1948-4620-bc07-b0217d09ccc1",
+      "name": "Screeching Weasel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cool kids",
+    "acts": 1,
+    "holder": "mbid:afd55c72-d123-4237-9818-fa3ce634b3dd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e4a135d0-1948-4620-bc07-b0217d09ccc1",
+        "name": "Screeching Weasel"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

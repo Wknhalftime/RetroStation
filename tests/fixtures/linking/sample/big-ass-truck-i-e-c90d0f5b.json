@@ -1,0 +1,84 @@
+{
+ "id": "c90d0f5b-8a2e-4d6a-9792-c8d0494a87f0",
+ "name": "BIG ASS TRUCK I.E.",
+ "plays": 96,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:b0caf649-6cbb-4279-a511-d5b5a0a31a93": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "big",
+   "ass",
+   "truck",
+   "ie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b0caf649-6cbb-4279-a511-d5b5a0a31a93",
+      "name": "BIG ASS TRUCK I.E."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dragging meat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b0caf649-6cbb-4279-a511-d5b5a0a31a93",
+        "name": "BIG ASS TRUCK I.E."
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "beef",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b0caf649-6cbb-4279-a511-d5b5a0a31a93",
+        "name": "BIG ASS TRUCK I.E."
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

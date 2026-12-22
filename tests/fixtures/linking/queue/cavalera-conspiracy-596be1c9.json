@@ -1,0 +1,90 @@
+{
+ "id": "596be1c9-2674-4cf3-a686-3e664a848288",
+ "name": "CAVALERA CONSPIRACY",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cavalera",
+   "conspiracy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5bd1060b-8608-4817-93ca-207f7c828e2f",
+      "name": "Cavalera Conspiracy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bonzai kamikaze",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "bestial devastation re recorded",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "must kill",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5bd1060b-8608-4817-93ca-207f7c828e2f",
+        "name": "Cavalera Conspiracy"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "inflikted",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5bd1060b-8608-4817-93ca-207f7c828e2f",
+        "name": "Cavalera Conspiracy"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

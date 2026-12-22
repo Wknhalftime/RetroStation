@@ -1,0 +1,84 @@
+{
+ "id": "544e5a2e-0405-483a-b8d1-63ec0e33006f",
+ "name": "Pig Destroyer",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pig",
+   "destroyer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5c0d3974-33d5-4f7a-bebc-8f50c057927e",
+      "name": "Pig Destroyer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pretty in casts",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c0d3974-33d5-4f7a-bebc-8f50c057927e",
+        "name": "Pig Destroyer"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "hymn task master",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "the diplomat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c0d3974-33d5-4f7a-bebc-8f50c057927e",
+        "name": "Pig Destroyer"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

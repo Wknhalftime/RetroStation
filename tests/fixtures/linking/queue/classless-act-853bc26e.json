@@ -1,0 +1,81 @@
+{
+ "id": "853bc26e-2a9a-47e8-b44f-6e4818ebc58b",
+ "name": "CLASSLESS ACT",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "classless",
+   "act"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f2da81ec-1c76-483a-9cf3-8b2d1ac704ac",
+      "name": "Classless Act"
+     },
+     {
+      "key": "mbid:ce39ec95-5476-4c65-a862-fec96ff851ec",
+      "name": "Vince Neil"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "vince",
+      "neil"
+     ],
+     "bystanders": [
+      "mbid:ce39ec95-5476-4c65-a862-fec96ff851ec"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its the most wonderful time",
+    "acts": 1,
+    "holder": "mbid:3b709eac-a251-4cc8-8259-4b379c4b9331",
+    "hits": []
+   },
+   {
+    "title": "classless act f vince neil",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2da81ec-1c76-483a-9cf3-8b2d1ac704ac",
+        "name": "Classless Act"
+       },
+       {
+        "key": "mbid:ce39ec95-5476-4c65-a862-fec96ff851ec",
+        "name": "Vince Neil"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "id": "859cbafe-2f3d-4766-885e-591b8da47cd2",
+ "name": "CHARLIE DANIELS",
+ "plays": 42,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "charlie",
+   "daniels"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:35885131-9d16-40cb-9289-e18997a8b77c",
+      "name": "The Charlie Daniels Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "band"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "uneasy rider",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:35885131-9d16-40cb-9289-e18997a8b77c",
+        "name": "The Charlie Daniels Band"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:80d9e8d6-839d-4ac7-8216-09b58f58b8b2",
+        "name": "Charlie Daniels"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

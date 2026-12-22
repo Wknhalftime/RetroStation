@@ -1,0 +1,62 @@
+{
+ "id": "dfd7ef93-c1e7-4e43-b2ba-3d10ec63ff40",
+ "name": "STORY ONE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "story",
+   "one"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:48c2f714-f06a-4387-90b4-90c4ea11864f",
+      "name": "Story One"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "coming up",
+    "acts": 1,
+    "holder": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:48c2f714-f06a-4387-90b4-90c4ea11864f",
+        "name": "Story One"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

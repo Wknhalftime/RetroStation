@@ -1,0 +1,61 @@
+{
+ "id": "62096827-aa2a-45a2-a78f-23e5fa6e25c6",
+ "name": "Frozen Soul/Gerard Way",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:53dc88bd-cdcb-440d-81aa-51a40ef07848": "right",
+  "mbid:6bba25e7-c470-4917-9f6b-f8501d8caadc": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frozen",
+   "soul",
+   "gerard",
+   "way"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6bba25e7-c470-4917-9f6b-f8501d8caadc",
+      "name": "Frozen Soul"
+     },
+     {
+      "key": "mbid:53dc88bd-cdcb-440d-81aa-51a40ef07848",
+      "name": "Gerard Way"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "no place of warmth",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "id": "22929f57-e3b8-4b13-96bb-8463c94f4905",
+ "name": "DELERIUM",
+ "plays": 220,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "delerium"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4279aba0-1bde-40a9-8fb2-c63d165dc554",
+      "name": "Delerium"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:4279aba0-1bde-40a9-8fb2-c63d165dc554",
+      "name": "Delerium"
+     },
+     {
+      "key": "mbid:3fbcd2d3-3d78-470f-9e47-8f4d66da2474",
+      "name": "Matthew Sweet"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "matthew",
+      "sweet"
+     ],
+     "bystanders": [
+      "mbid:3fbcd2d3-3d78-470f-9e47-8f4d66da2474"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "silence f sarah mclachlan",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4279aba0-1bde-40a9-8fb2-c63d165dc554",
+        "name": "Delerium"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "daylight f matthew sweet",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4279aba0-1bde-40a9-8fb2-c63d165dc554",
+        "name": "Delerium"
+       },
+       {
+        "key": "mbid:3fbcd2d3-3d78-470f-9e47-8f4d66da2474",
+        "name": "Matthew Sweet"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4279aba0-1bde-40a9-8fb2-c63d165dc554",
+        "name": "Delerium"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "tectonic shift",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4279aba0-1bde-40a9-8fb2-c63d165dc554",
+        "name": "Delerium"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

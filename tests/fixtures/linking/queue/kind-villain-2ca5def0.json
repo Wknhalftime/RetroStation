@@ -1,0 +1,32 @@
+{
+ "id": "2ca5def0-7d55-4cc3-9fb4-cb4a72a07992",
+ "name": "KIND VILLAIN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kind",
+   "villain"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "hold on me",
+    "acts": 1,
+    "holder": "mbid:ab5a7a60-1b71-4e5b-b622-e0ae2ce84c32",
+    "hits": []
+   }
+  ]
+ }
+}

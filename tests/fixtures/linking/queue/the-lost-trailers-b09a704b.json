@@ -1,0 +1,32 @@
+{
+ "id": "b09a704b-3422-40c3-a022-f4b11979608c",
+ "name": "THE LOST TRAILERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lost",
+   "trailers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "chicken fried",
+    "acts": 1,
+    "holder": "mbid:507226f4-0842-4f43-950e-81a7017230ec",
+    "hits": []
+   }
+  ]
+ }
+}

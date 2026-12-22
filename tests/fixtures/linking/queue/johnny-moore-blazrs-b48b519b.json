@@ -1,0 +1,26 @@
+{
+ "id": "b48b519b-aa5c-44ba-9caf-4f3a7d343b9a",
+ "name": "JOHNNY MOORE/BLAZRS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "moore",
+   "blazrs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

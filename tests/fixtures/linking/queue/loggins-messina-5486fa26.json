@@ -1,0 +1,141 @@
+{
+ "id": "5486fa26-5512-4aa2-a218-3ca44bd66597",
+ "name": "LOGGINS & MESSINA",
+ "plays": 2819,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "loggins",
+   "messina"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aef6e491-3121-4048-b035-4704a9ce0716",
+      "name": "Loggins & Messina"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "your mama dont dance",
+      "acts": 2
+     },
+     {
+      "title": "dannys song",
+      "acts": 2
+     },
+     {
+      "title": "angry eyes",
+      "acts": 1
+     },
+     {
+      "title": "house at pooh corner",
+      "acts": 2
+     },
+     {
+      "title": "vahevala",
+      "acts": 1
+     },
+     {
+      "title": "watching the river run",
+      "acts": 2
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "artist:b5f6997f-0b54-476f-a6d5-32ce7431ef38",
+      "name": "Jim Messina"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jim"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "watching the river run",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "your mama dont dance",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aef6e491-3121-4048-b035-4704a9ce0716",
+        "name": "Loggins & Messina"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:15042d2b-2d4c-4451-a96a-6f547642de13",
+        "name": "Kenny Loggins"
+       },
+       {
+        "key": "mbid:a04d3ca8-78e2-4f71-825c-c5c1e9d8b77b",
+        "name": "Jim Messina"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "my music",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aef6e491-3121-4048-b035-4704a9ce0716",
+        "name": "Loggins & Messina"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

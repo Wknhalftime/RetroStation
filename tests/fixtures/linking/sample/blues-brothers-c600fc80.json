@@ -1,0 +1,98 @@
+{
+ "id": "c600fc80-55c4-4dfc-b7df-6c23d5eacd73",
+ "name": "BLUES BROTHERS",
+ "plays": 50,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:7252abc2-dfc8-4aa6-889f-2d168b265403": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blues",
+   "brothers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7252abc2-dfc8-4aa6-889f-2d168b265403",
+      "name": "Blues Brothers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "soul man",
+    "acts": 1,
+    "holder": "mbid:f1d7f1fd-8883-47e9-ad2b-e9ec9ff61aac",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7252abc2-dfc8-4aa6-889f-2d168b265403",
+        "name": "Blues Brothers"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:165d17a9-c8aa-41bf-9db2-adefce5cefd9",
+        "name": "T.P.H. Productions"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fcd7aa10-eb1d-4486-8d54-7a734969ce90",
+        "name": "The Blues Brothers Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "whos making love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7252abc2-dfc8-4aa6-889f-2d168b265403",
+        "name": "Blues Brothers"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

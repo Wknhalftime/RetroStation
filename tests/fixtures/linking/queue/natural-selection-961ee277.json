@@ -1,0 +1,75 @@
+{
+ "id": "961ee277-9434-46ff-addc-858e829aea0e",
+ "name": "NATURAL SELECTION",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "natural",
+   "selection"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:491462a4-da38-4693-90dc-113bb9ebe668",
+      "name": "Natural Selection"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "do anything f niki haris",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:491462a4-da38-4693-90dc-113bb9ebe668",
+        "name": "Natural Selection"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:491462a4-da38-4693-90dc-113bb9ebe668",
+        "name": "Natural Selection"
+       },
+       {
+        "key": "mbid:7c1b19e3-df73-4e96-a9fc-c9b7e86cde24",
+        "name": "Niki Haris"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

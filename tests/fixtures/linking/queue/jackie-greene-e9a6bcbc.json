@@ -1,0 +1,91 @@
+{
+ "id": "e9a6bcbc-a63c-4dab-905e-7eee41e7fd1e",
+ "name": "JACKIE GREENE",
+ "plays": 118,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jackie",
+   "greene"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a1a053b3-cad1-43c2-8234-29367a9a42a3",
+      "name": "Jackie Greene"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im so gone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1a053b3-cad1-43c2-8234-29367a9a42a3",
+        "name": "Jackie Greene"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:96fa47fc-6175-45c9-9686-7a3362671137",
+        "name": "Anders Osborne"
+       },
+       {
+        "key": "mbid:a1a053b3-cad1-43c2-8234-29367a9a42a3",
+        "name": "Jackie Greene"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "when youre walking away",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1a053b3-cad1-43c2-8234-29367a9a42a3",
+        "name": "Jackie Greene"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

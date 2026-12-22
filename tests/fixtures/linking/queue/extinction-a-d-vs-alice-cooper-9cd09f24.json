@@ -1,0 +1,60 @@
+{
+ "id": "9cd09f24-d0d0-4a1f-820b-36cba60baaef",
+ "name": "Extinction A.D. vs Alice Cooper",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "extinction",
+   "ad",
+   "vs",
+   "alice",
+   "cooper"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ee58c59f-8e7f-4430-b8ca-236c4d3745ae",
+      "name": "Alice Cooper"
+     }
+    ],
+    "fit": {
+     "explained": [
+      3,
+      4
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "feed my frankenstein",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "feed my frankenstein",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

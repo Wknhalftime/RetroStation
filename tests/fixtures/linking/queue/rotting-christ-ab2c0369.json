@@ -1,0 +1,62 @@
+{
+ "id": "ab2c0369-8b5c-4cce-a5a7-bd9643dda86c",
+ "name": "Rotting Christ",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rotting",
+   "christ"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2d576cfe-7669-4af0-a66a-86c8362f47c5",
+      "name": "Rotting Christ"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "quintessence",
+    "acts": 1,
+    "holder": "mbid:bc5e2ad6-0a4a-4d90-b911-e9a7e6861727",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d576cfe-7669-4af0-a66a-86c8362f47c5",
+        "name": "Rotting Christ"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

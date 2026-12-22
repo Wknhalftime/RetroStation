@@ -1,0 +1,78 @@
+{
+ "id": "9ce7a4c7-105c-4d13-a326-017d55220179",
+ "name": "EYE EMPIRE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eye",
+   "empire"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a8725457-f1fe-40e9-af81-f9c19c90e92d",
+      "name": "Eye Empire"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i pray",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a8725457-f1fe-40e9-af81-f9c19c90e92d",
+        "name": "Eye Empire"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "more than fate",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a8725457-f1fe-40e9-af81-f9c19c90e92d",
+        "name": "Eye Empire"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

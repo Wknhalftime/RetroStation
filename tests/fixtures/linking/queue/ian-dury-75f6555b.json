@@ -1,0 +1,140 @@
+{
+ "id": "75f6555b-cd01-4f93-bdd5-1dfc5f2b5f51",
+ "name": "IAN DURY",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ian",
+   "dury"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d4675794-9ad3-48eb-bcd4-b98be183b396",
+      "name": "Ian Dury & the Blockheads"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "blockheads"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sex and drugs and rock and roll",
+    "acts": 1,
+    "holder": "mbid:74390d37-22d9-469f-8909-9704345319dd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4675794-9ad3-48eb-bcd4-b98be183b396",
+        "name": "Ian Dury & the Blockheads"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3d5c6889-2471-43c4-b853-08fc5fda810a",
+        "name": "Ian Dury"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a3d5a6bf-c86d-44d3-969b-f345620009c6",
+        "name": "Nick Lowe"
+       },
+       {
+        "key": "mbid:d4675794-9ad3-48eb-bcd4-b98be183b396",
+        "name": "Ian Dury & the Blockheads"
+       },
+       {
+        "key": "mbid:0ffb6573-a98e-412e-aa01-0a580e9d8b06",
+        "name": "Elvis Costello & The Attractions"
+       },
+       {
+        "key": "mbid:9814dd73-5352-4bd3-9567-c132c6aba1ee",
+        "name": "Larry Wallis"
+       },
+       {
+        "key": "mbid:b80f2162-c04e-400d-bc5f-124eacbd9fd2",
+        "name": "Wreckless Eric"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d4675794-9ad3-48eb-bcd4-b98be183b396",
+        "name": "Ian Dury & the Blockheads"
+       },
+       {
+        "key": "mbid:c2ee3fed-2f9d-42bf-b524-a19cee50d616",
+        "name": "忌野清志郎"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "reasons to be cheerful pt 3",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d4675794-9ad3-48eb-bcd4-b98be183b396",
+        "name": "Ian Dury & the Blockheads"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d4675794-9ad3-48eb-bcd4-b98be183b396",
+        "name": "Ian Dury & the Blockheads"
+       },
+       {
+        "key": "mbid:6a4736b5-8960-4512-98ec-dbbb87447ede",
+        "name": "In Flagranti"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

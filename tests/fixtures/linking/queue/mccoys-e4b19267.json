@@ -1,0 +1,85 @@
+{
+ "id": "e4b19267-eb0c-4dfe-93a7-185f52b96fda",
+ "name": "MCCOYS",
+ "plays": 773,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mccoys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad8d84ea-a0dc-4871-a618-17304c2d9980",
+      "name": "The McCoys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hang on sloopy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad8d84ea-a0dc-4871-a618-17304c2d9980",
+        "name": "The McCoys"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:95234d50-bac0-4af1-8c59-187c4bbe32db",
+        "name": "The McCoys"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "come on lets go",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad8d84ea-a0dc-4871-a618-17304c2d9980",
+        "name": "The McCoys"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

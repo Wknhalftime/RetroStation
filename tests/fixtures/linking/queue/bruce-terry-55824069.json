@@ -1,0 +1,62 @@
+{
+ "id": "55824069-20d9-4fc2-af0a-234bdaf5ecf4",
+ "name": "BRUCE & TERRY",
+ "plays": 55,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bruce",
+   "terry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4472b809-dff7-413c-94ca-c498052c62dc",
+      "name": "Bruce & Terry"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "summer means fun",
+    "acts": 1,
+    "holder": "mbid:b02cc1b7-35ef-4804-9678-e95085e106ae",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4472b809-dff7-413c-94ca-c498052c62dc",
+        "name": "Bruce & Terry"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

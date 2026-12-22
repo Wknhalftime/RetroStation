@@ -1,0 +1,78 @@
+{
+ "id": "c1088c38-32ec-462b-b67f-77f5f9346959",
+ "name": "GENE CHANDLER",
+ "plays": 294,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gene",
+   "chandler"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:89ac1a98-98f0-473c-96ef-e6f7cb0944ae",
+      "name": "Gene Chandler"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "duke of earl",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:89ac1a98-98f0-473c-96ef-e6f7cb0944ae",
+        "name": "Gene Chandler"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "groovy situation",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:89ac1a98-98f0-473c-96ef-e6f7cb0944ae",
+        "name": "Gene Chandler"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

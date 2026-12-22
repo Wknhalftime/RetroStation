@@ -1,0 +1,62 @@
+{
+ "id": "d2e53a3a-7557-4fc1-8b2d-b3f0fe29545b",
+ "name": "DANNY O'KEEFE",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "danny",
+   "okeefe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0073c699-8759-494c-a9b3-655ddf353f15",
+      "name": "Danny O’Keefe"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "good time charlies got the",
+    "acts": 1,
+    "holder": "mbid:01809552-4f87-45b0-afff-2c6f0730a3be",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0073c699-8759-494c-a9b3-655ddf353f15",
+        "name": "Danny O’Keefe"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

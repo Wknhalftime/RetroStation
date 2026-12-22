@@ -1,0 +1,66 @@
+{
+ "id": "5fabbff0-0733-4214-9bb9-418941af1ef4",
+ "name": "HERB ALPERT & TIJUANA BRASS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "herb",
+   "alpert",
+   "tijuana",
+   "brass"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:012ef4f9-2d35-4000-86e5-bc761f87dab9",
+      "name": "Herb Alpert & the Tijuana Brass"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "desafinado",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:012ef4f9-2d35-4000-86e5-bc761f87dab9",
+        "name": "Herb Alpert & the Tijuana Brass"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

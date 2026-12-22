@@ -1,0 +1,25 @@
+{
+ "id": "b70bce50-3d6b-4ec4-8262-f8c3c4bacdf3",
+ "name": "BRAVE THE ROYALS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brave",
+   "royals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

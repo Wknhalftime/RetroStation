@@ -1,0 +1,77 @@
+{
+ "id": "c9beca27-6e1a-4764-8d25-fb203e538b50",
+ "name": "BILLY J. KRAMER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billy",
+   "j",
+   "kramer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:86d312b4-3081-4a47-9679-10e9660886bc",
+      "name": "Billy J. Kramer"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ill keep you satisfied",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:86d312b4-3081-4a47-9679-10e9660886bc",
+        "name": "Billy J. Kramer"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:86d312b4-3081-4a47-9679-10e9660886bc",
+        "name": "Billy J. Kramer"
+       },
+       {
+        "key": "mbid:49a8883c-3b93-45a3-821a-f53b9d4610bb",
+        "name": "The Dakotas"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

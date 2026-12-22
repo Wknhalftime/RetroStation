@@ -1,0 +1,123 @@
+{
+ "id": "9079b3cb-1576-49fa-a86a-aa14ad31f72f",
+ "name": "OUTLAWS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:e1a01561-204f-49aa-8e9d-12d5d39564e1": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "outlaws"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:60f063f4-0ad9-4070-9801-3cf017728c44",
+      "name": "Outlawz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:e1a01561-204f-49aa-8e9d-12d5d39564e1",
+      "name": "Outlaws"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ghost riders in the sky",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e1a01561-204f-49aa-8e9d-12d5d39564e1",
+        "name": "Outlaws"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "green grass and high tides",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e1a01561-204f-49aa-8e9d-12d5d39564e1",
+        "name": "Outlaws"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a25b9b2c-bb90-4a27-8a1a-33457026cd86",
+        "name": "The Outlaws"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f33ea451-53c8-4d48-afc7-3e5857f01d42",
+        "name": "The Outlaws"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:16f0cc43-269a-4981-bcc0-da3d0981ed6d",
+        "name": "The Outlaws"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

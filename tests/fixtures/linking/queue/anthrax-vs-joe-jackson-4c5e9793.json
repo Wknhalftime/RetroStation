@@ -1,0 +1,34 @@
+{
+ "id": "4c5e9793-dfa7-4c01-a4ec-546b4bd290af",
+ "name": "Anthrax vs Joe Jackson",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "anthrax",
+   "vs",
+   "joe",
+   "jackson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "got the time",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

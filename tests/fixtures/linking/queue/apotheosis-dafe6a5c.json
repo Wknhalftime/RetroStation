@@ -1,0 +1,73 @@
+{
+ "id": "dafe6a5c-af83-429e-be23-9f45977df029",
+ "name": "APOTHEOSIS",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "apotheosis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5e69fd38-b8b5-49a1-8a19-36ce4e2ad51d",
+      "name": "Apotheosis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "o fortuna",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5e69fd38-b8b5-49a1-8a19-36ce4e2ad51d",
+        "name": "Apotheosis"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5e69fd38-b8b5-49a1-8a19-36ce4e2ad51d",
+        "name": "Apotheosis"
+       },
+       {
+        "key": "mbid:d3ef4b53-701e-411f-96c1-a336cf721553",
+        "name": "Patrick Samoy"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

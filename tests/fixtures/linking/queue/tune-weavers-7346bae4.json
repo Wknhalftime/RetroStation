@@ -1,0 +1,53 @@
+{
+ "id": "7346bae4-ecb9-4f8d-95bf-bc06ed065fe0",
+ "name": "TUNE WEAVERS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tune",
+   "weavers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:68902ad9-e9b5-4174-97cb-52db4c2858f2",
+      "name": "Margo Sylvia & The Tuneweavers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "margo",
+      "sylvia"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "merry merry christmas baby",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

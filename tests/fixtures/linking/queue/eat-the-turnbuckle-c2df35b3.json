@@ -1,0 +1,78 @@
+{
+ "id": "c2df35b3-189d-4a94-91a1-6654992d808c",
+ "name": "Eat The Turnbuckle",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eat",
+   "turnbuckle"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:49655332-da34-47f3-b463-576533a0039e",
+      "name": "Eat the Turnbuckle"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get the tables",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:49655332-da34-47f3-b463-576533a0039e",
+        "name": "Eat the Turnbuckle"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "suplex city",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:49655332-da34-47f3-b463-576533a0039e",
+        "name": "Eat the Turnbuckle"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

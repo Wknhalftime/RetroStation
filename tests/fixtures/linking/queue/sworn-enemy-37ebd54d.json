@@ -1,0 +1,78 @@
+{
+ "id": "37ebd54d-9550-4bc2-af00-09893db07460",
+ "name": "SWORN ENEMY",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sworn",
+   "enemy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aedccf2a-665d-4ddb-b704-fe4c8e0b465f",
+      "name": "Sworn Enemy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sworn enemy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aedccf2a-665d-4ddb-b704-fe4c8e0b465f",
+        "name": "Sworn Enemy"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "scared of the unknown",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aedccf2a-665d-4ddb-b704-fe4c8e0b465f",
+        "name": "Sworn Enemy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

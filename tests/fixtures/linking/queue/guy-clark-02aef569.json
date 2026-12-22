@@ -1,0 +1,104 @@
+{
+ "id": "02aef569-9d76-4f76-9f79-d723fb72541c",
+ "name": "GUY CLARK",
+ "plays": 49,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "guy",
+   "clark"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e885f72e-4617-46de-9454-5485061f29b3",
+      "name": "Guy Clark"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "walkin man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e885f72e-4617-46de-9454-5485061f29b3",
+        "name": "Guy Clark"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "desperados waiting for a train",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e885f72e-4617-46de-9454-5485061f29b3",
+        "name": "Guy Clark"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e885f72e-4617-46de-9454-5485061f29b3",
+        "name": "Guy Clark"
+       },
+       {
+        "key": "mbid:a201fa9d-5896-423d-b629-327228c62a7c",
+        "name": "Rodney Crowell"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d67d1a21-6e45-4dd6-aef0-0191ba3796e0",
+        "name": "Townes Van Zandt"
+       },
+       {
+        "key": "mbid:e885f72e-4617-46de-9454-5485061f29b3",
+        "name": "Guy Clark"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "711db65d-ee21-42b0-8aeb-4880d4f7718e",
+ "name": "SACRED REICH",
+ "plays": 23,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sacred",
+   "reich"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:05ada461-fa66-4c15-a1c1-206fda754d18",
+      "name": "Sacred Reich"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the american way",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05ada461-fa66-4c15-a1c1-206fda754d18",
+        "name": "Sacred Reich"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "whos to blame",
+    "acts": 1,
+    "holder": "mbid:b62f2a5d-ee82-482f-a10d-536c929edfff",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05ada461-fa66-4c15-a1c1-206fda754d18",
+        "name": "Sacred Reich"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

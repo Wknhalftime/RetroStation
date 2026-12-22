@@ -1,0 +1,26 @@
+{
+ "id": "8c57d26e-e7a7-4665-9f75-cd0e239d8176",
+ "name": "SMALL TOWN TITANS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "small",
+   "town",
+   "titans"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

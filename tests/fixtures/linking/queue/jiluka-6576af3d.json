@@ -1,0 +1,31 @@
+{
+ "id": "6576af3d-2e1b-454d-b4fe-3b59b5bbc1a0",
+ "name": "Jiluka",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jiluka"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "venom",
+    "acts": 1,
+    "holder": "mbid:d530dbf9-69b1-404f-98f2-0431104f5a1e",
+    "hits": []
+   }
+  ]
+ }
+}

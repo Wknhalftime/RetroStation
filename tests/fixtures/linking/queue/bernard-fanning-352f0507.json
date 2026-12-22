@@ -1,0 +1,91 @@
+{
+ "id": "352f0507-f045-4b4b-a9c7-dcc018466b77",
+ "name": "BERNARD FANNING",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bernard",
+   "fanning"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:33237971-3157-4da5-8e7f-1494e9a85521",
+      "name": "Bernard Fanning"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thrill is gone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:33237971-3157-4da5-8e7f-1494e9a85521",
+        "name": "Bernard Fanning"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "wish you well",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:33237971-3157-4da5-8e7f-1494e9a85521",
+        "name": "Bernard Fanning"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:90fbaa1e-a466-4135-833c-ff96438b3b21",
+        "name": "Baker Boy"
+       },
+       {
+        "key": "mbid:33237971-3157-4da5-8e7f-1494e9a85521",
+        "name": "Bernard Fanning"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

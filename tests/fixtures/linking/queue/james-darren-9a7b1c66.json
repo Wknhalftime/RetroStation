@@ -1,0 +1,78 @@
+{
+ "id": "9a7b1c66-3150-44bf-ad82-38d9e178a4f9",
+ "name": "JAMES DARREN",
+ "plays": 39,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "james",
+   "darren"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dc296d4e-5bc5-482e-92b2-7eb2ad8804c7",
+      "name": "James Darren"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "goodbye cruel world",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc296d4e-5bc5-482e-92b2-7eb2ad8804c7",
+        "name": "James Darren"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "her royal majesty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc296d4e-5bc5-482e-92b2-7eb2ad8804c7",
+        "name": "James Darren"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

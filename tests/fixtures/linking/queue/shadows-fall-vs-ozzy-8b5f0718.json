@@ -1,0 +1,34 @@
+{
+ "id": "8b5f0718-f264-4c09-a16b-e1e218a00616",
+ "name": "Shadows Fall vs Ozzy",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shadows",
+   "fall",
+   "vs",
+   "ozzy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "bark at the moon",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

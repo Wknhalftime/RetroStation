@@ -1,0 +1,86 @@
+{
+ "id": "539d1184-b319-48ea-842b-c07e52064d5a",
+ "name": "JETS TO BRAZIL",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jets",
+   "to",
+   "brazil"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:675ec992-a8e4-41f8-b28b-1aad0c8a9ad1",
+      "name": "Jets to Brazil"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "william tell overide",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "disgrace",
+    "acts": 1,
+    "holder": "mbid:52b9e109-44a0-45eb-a197-226c4abab232",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:675ec992-a8e4-41f8-b28b-1aad0c8a9ad1",
+        "name": "Jets to Brazil"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "perfecting loneliness",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:675ec992-a8e4-41f8-b28b-1aad0c8a9ad1",
+        "name": "Jets to Brazil"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "bd45a536-0376-4362-b652-eeb49da1483c",
+ "name": "SEARCHERS",
+ "plays": 723,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "searchers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a9399880-5587-457c-bc87-8c81fcf57cb1",
+      "name": "The Searchers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love potion number nine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a9399880-5587-457c-bc87-8c81fcf57cb1",
+        "name": "The Searchers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "needles and pins",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a9399880-5587-457c-bc87-8c81fcf57cb1",
+        "name": "The Searchers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

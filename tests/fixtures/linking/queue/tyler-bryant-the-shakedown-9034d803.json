@@ -1,0 +1,64 @@
+{
+ "id": "9034d803-e6ef-40db-bcf9-ec97031f853f",
+ "name": "TYLER BRYANT & THE SHAKEDOWN",
+ "plays": 155,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tyler",
+   "bryant",
+   "shakedown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a5995226-6e87-4390-b73a-2e56366f0f5e",
+      "name": "Tyler Bryant & The Shakedown"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "loaded dice and buried money",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a5995226-6e87-4390-b73a-2e56366f0f5e",
+        "name": "Tyler Bryant & The Shakedown"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

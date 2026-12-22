@@ -1,0 +1,78 @@
+{
+ "id": "868a29ea-564c-48e7-ace1-609210514295",
+ "name": "SLIGHTLY STOOPID",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slightly",
+   "stoopid"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2c7e21ad-9b16-42df-9f9b-d583ce70a88a",
+      "name": "Slightly Stoopid"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sweet honey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c7e21ad-9b16-42df-9f9b-d583ce70a88a",
+        "name": "Slightly Stoopid"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "2 am",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c7e21ad-9b16-42df-9f9b-d583ce70a88a",
+        "name": "Slightly Stoopid"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

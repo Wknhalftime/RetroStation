@@ -1,0 +1,78 @@
+{
+ "id": "75cbc97d-8842-41fe-833e-fa8589c80cd5",
+ "name": "CANDI STATON",
+ "plays": 60,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "candi",
+   "staton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6afcc957-d742-41c6-ad0b-31b2f1967353",
+      "name": "Candi Staton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "young hearts run free",
+    "acts": 1,
+    "holder": "mbid:5caf18ba-44db-44d4-a6a3-828970a685f4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6afcc957-d742-41c6-ad0b-31b2f1967353",
+        "name": "Candi Staton"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "you dont have far to go",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6afcc957-d742-41c6-ad0b-31b2f1967353",
+        "name": "Candi Staton"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "0b4270db-25ae-4064-8054-8c7faf577599",
+ "name": "PATTI AUSTIN/JAMES INGRAM",
+ "plays": 50,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "patti",
+   "austin",
+   "james",
+   "ingram"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e58ae396-5050-4640-a5d1-8826b5c4ba13",
+      "name": "Patti Austin"
+     },
+     {
+      "key": "mbid:1c9d555e-d20a-46d9-93a3-bf7e0d263ece",
+      "name": "James Ingram"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "baby come to me",
+    "acts": 1,
+    "holder": "mbid:e1235abf-1fab-40a5-833a-057968d90e48",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e58ae396-5050-4640-a5d1-8826b5c4ba13",
+        "name": "Patti Austin"
+       },
+       {
+        "key": "mbid:1c9d555e-d20a-46d9-93a3-bf7e0d263ece",
+        "name": "James Ingram"
+       }
+      ],
+      "hits": 23
+     }
+    ]
+   }
+  ]
+ }
+}

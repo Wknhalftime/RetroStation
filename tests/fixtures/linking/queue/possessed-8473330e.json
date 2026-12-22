@@ -1,0 +1,60 @@
+{
+ "id": "8473330e-df55-41b3-9deb-a3b9308bedcf",
+ "name": "Possessed",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "possessed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:709e937c-496d-4b7f-9219-d5eb9d8b2e2f",
+      "name": "Possessed"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the exorcist",
+    "acts": 1,
+    "holder": "mbid:5bd1060b-8608-4817-93ca-207f7c828e2f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:709e937c-496d-4b7f-9219-d5eb9d8b2e2f",
+        "name": "Possessed"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

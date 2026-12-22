@@ -1,0 +1,76 @@
+{
+ "id": "a24584d1-b0c7-4a3e-b514-2162e7977346",
+ "name": "OMD",
+ "plays": 3776,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "omd"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6d072aa8-c851-49c5-92f9-cbca05f4bed9",
+      "name": "Orchestral Manoeuvres in the Dark"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "so in love",
+    "acts": 1,
+    "holder": "mbid:295ba06a-d49d-4867-b15c-66ccef993f48",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6d072aa8-c851-49c5-92f9-cbca05f4bed9",
+        "name": "Orchestral Manoeuvres in the Dark"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "forever live and die",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6d072aa8-c851-49c5-92f9-cbca05f4bed9",
+        "name": "Orchestral Manoeuvres in the Dark"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "d204c7ea-bc59-42b6-bfc6-82b1c0ec69c8",
+ "name": "NINO TEMPO/APRIL STEVENS",
+ "plays": 29,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nino",
+   "tempo",
+   "april",
+   "stevens"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e47f0478-9335-418a-8cbc-3bb9ffa74563",
+      "name": "Nino Tempo & April Stevens"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "deep purple",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e47f0478-9335-418a-8cbc-3bb9ffa74563",
+        "name": "Nino Tempo & April Stevens"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0120f495-bb32-47d5-b67a-a12c147fe2f2",
+        "name": "Nino Tempo"
+       },
+       {
+        "key": "mbid:22b22a01-39fe-41e8-8574-3ba8fceb30ea",
+        "name": "April Stevens"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

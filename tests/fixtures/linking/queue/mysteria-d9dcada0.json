@@ -1,0 +1,31 @@
+{
+ "id": "d9dcada0-af7d-4c39-a6d7-4290bd21a52d",
+ "name": "MYSTERIA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mysteria"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "close to heaven",
+    "acts": 1,
+    "holder": "mbid:854a1807-025b-42a8-ba8c-2a39717f1d25",
+    "hits": []
+   }
+  ]
+ }
+}

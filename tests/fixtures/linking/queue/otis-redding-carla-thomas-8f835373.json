@@ -1,0 +1,74 @@
+{
+ "id": "8f835373-e457-48b9-a885-cb8118784039",
+ "name": "OTIS REDDING/CARLA THOMAS",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "otis",
+   "redding",
+   "carla",
+   "thomas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:82b1f5fd-cd31-41a9-b5d4-7e33f0eb9751",
+      "name": "Otis Redding"
+     },
+     {
+      "key": "mbid:66e2a444-5303-4cdf-b20f-d377ecf465ed",
+      "name": "Carla Thomas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lovey dovey",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82b1f5fd-cd31-41a9-b5d4-7e33f0eb9751",
+        "name": "Otis Redding"
+       },
+       {
+        "key": "mbid:66e2a444-5303-4cdf-b20f-d377ecf465ed",
+        "name": "Carla Thomas"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "21807c82-458c-44b2-a32a-ba9ccf52927c",
+ "name": "AMBOY DUKES",
+ "plays": 40,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "amboy",
+   "dukes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1a03f20c-26dd-4c26-bbe8-426e05ea46d5",
+      "name": "The Amboy Dukes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "journey to the center of the",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a03f20c-26dd-4c26-bbe8-426e05ea46d5",
+        "name": "The Amboy Dukes"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e491fae8-3a5a-438e-8368-925753fb41a1",
+        "name": "Ted Nugent"
+       },
+       {
+        "key": "mbid:1a03f20c-26dd-4c26-bbe8-426e05ea46d5",
+        "name": "The Amboy Dukes"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

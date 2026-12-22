@@ -1,0 +1,91 @@
+{
+ "id": "6e7cabb8-6676-47a2-adfc-dfd23162735a",
+ "name": "OVTLIER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ovtlier"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bb9f3afe-2f7a-4433-9c28-39a027b608c8",
+      "name": "Outlier"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:bb9f3afe-2f7a-4433-9c28-39a027b608c8",
+      "name": "Outlier"
+     },
+     {
+      "key": "mbid:5eaf12c5-1f0a-4ca8-9c47-9628d27a704c",
+      "name": "Chris Motionless"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": true,
+     "leftovers": [
+      "chris",
+      "motionless"
+     ],
+     "bystanders": [
+      "mbid:5eaf12c5-1f0a-4ca8-9c47-9628d27a704c"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "warriors f chris motionless",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bb9f3afe-2f7a-4433-9c28-39a027b608c8",
+        "name": "Outlier"
+       },
+       {
+        "key": "mbid:5eaf12c5-1f0a-4ca8-9c47-9628d27a704c",
+        "name": "Chris Motionless"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

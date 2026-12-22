@@ -1,0 +1,91 @@
+{
+ "id": "a352c854-bda5-46b7-b21e-7610ae2efd97",
+ "name": "PHIL OCHS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "phil",
+   "ochs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:80cd255d-995c-47f1-a5bc-cc34669a37a0",
+      "name": "Phil Ochs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i aint marching anymore",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:80cd255d-995c-47f1-a5bc-cc34669a37a0",
+        "name": "Phil Ochs"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+        "name": "John Lennon"
+       },
+       {
+        "key": "mbid:80cd255d-995c-47f1-a5bc-cc34669a37a0",
+        "name": "Phil Ochs"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "power and the glory",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:80cd255d-995c-47f1-a5bc-cc34669a37a0",
+        "name": "Phil Ochs"
+       }
+      ],
+      "hits": 21
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": "301a96bd-b50c-450f-951f-8c1d3a98fc24",
+ "name": "POPPY, AMY LEE, C. LAPLANTE",
+ "plays": 999,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "poppy",
+   "amy",
+   "lee",
+   "c",
+   "laplante"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ad8190b-d2fd-46f8-a3d9-c0f55c034976",
+      "name": "Poppy"
+     },
+     {
+      "key": "mbid:7ee89158-3446-4044-bb88-0dcc4d4cd6c0",
+      "name": "Amy Lee"
+     },
+     {
+      "key": "mbid:bb724584-25e0-4388-b00d-c477a3c97fad",
+      "name": "Courtney LaPlante"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "end of you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ad8190b-d2fd-46f8-a3d9-c0f55c034976",
+        "name": "Poppy"
+       },
+       {
+        "key": "mbid:7ee89158-3446-4044-bb88-0dcc4d4cd6c0",
+        "name": "Amy Lee"
+       },
+       {
+        "key": "mbid:bb724584-25e0-4388-b00d-c477a3c97fad",
+        "name": "Courtney LaPlante"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

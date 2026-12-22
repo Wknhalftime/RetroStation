@@ -1,0 +1,78 @@
+{
+ "id": "be3f2b47-3a5a-4fd3-8411-f5060acd6d95",
+ "name": "SHAM 69",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sham",
+   "69"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:33235ed4-d5bd-42cd-b77c-de646c36c8c6",
+      "name": "Sham 69"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hersham boys",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:33235ed4-d5bd-42cd-b77c-de646c36c8c6",
+        "name": "Sham 69"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "if the kids are united",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:33235ed4-d5bd-42cd-b77c-de646c36c8c6",
+        "name": "Sham 69"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "03d64090-e031-4262-8b8f-9d3a3041332e",
+ "name": "JUDITH OWEN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "judith",
+   "owen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c178b908-c00b-439c-a666-741e0ce81df9",
+      "name": "Judith Owen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "walking on the moon",
+    "acts": 1,
+    "holder": "mbid:9e0e2b01-41db-4008-bd8b-988977d6019a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c178b908-c00b-439c-a666-741e0ce81df9",
+        "name": "Judith Owen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

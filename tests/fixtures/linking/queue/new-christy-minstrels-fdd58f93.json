@@ -1,0 +1,26 @@
+{
+ "id": "fdd58f93-a271-4a42-8423-7a9916d3afbf",
+ "name": "NEW CHRISTY MINSTRELS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "new",
+   "christy",
+   "minstrels"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

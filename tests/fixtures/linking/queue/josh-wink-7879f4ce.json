@@ -1,0 +1,74 @@
+{
+ "id": "7879f4ce-f3a8-4cf9-a9c6-a7a73ca94e3c",
+ "name": "JOSH WINK",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "josh",
+   "wink"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:996a7ed9-d3ae-4a09-819d-c864e7056b47",
+      "name": "Wink"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "higher state of consciousness",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:996a7ed9-d3ae-4a09-819d-c864e7056b47",
+        "name": "Wink"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:996a7ed9-d3ae-4a09-819d-c864e7056b47",
+        "name": "Wink"
+       },
+       {
+        "key": "mbid:58acc9f3-594a-4db7-bf1d-ac0f62cb2df2",
+        "name": "Lil’ Louis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

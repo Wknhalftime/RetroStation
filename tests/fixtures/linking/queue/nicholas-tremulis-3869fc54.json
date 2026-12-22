@@ -1,0 +1,74 @@
+{
+ "id": "3869fc54-9d8d-4fd0-baa6-949940475725",
+ "name": "NICHOLAS TREMULIS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nicholas",
+   "tremulis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:71270573-3741-41da-84b8-66a8916c55d5",
+      "name": "Nicholas Tremulis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mama rhumba",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "river of love",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:71270573-3741-41da-84b8-66a8916c55d5",
+        "name": "Nicholas Tremulis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "heartbeat getting stronger",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

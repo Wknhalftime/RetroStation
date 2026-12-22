@@ -1,0 +1,74 @@
+{
+ "id": "4f1581ae-b494-47f8-b5eb-63b3f10f3600",
+ "name": "G. PARKER/N. HENDRYX",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "g",
+   "parker",
+   "n",
+   "hendryx"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f9227504-4fa5-44ee-b205-5301a1f86936",
+      "name": "Graham Parker"
+     },
+     {
+      "key": "mbid:af78c8ec-0d33-4082-98f5-23281b65b109",
+      "name": "Nona Hendryx"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "soul christmas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f9227504-4fa5-44ee-b205-5301a1f86936",
+        "name": "Graham Parker"
+       },
+       {
+        "key": "mbid:af78c8ec-0d33-4082-98f5-23281b65b109",
+        "name": "Nona Hendryx"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

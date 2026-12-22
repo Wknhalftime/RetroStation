@@ -1,0 +1,66 @@
+{
+ "id": "fb4e40c1-1b49-4731-ae89-25f5d678b6aa",
+ "name": "SUPREME BEINGS OF LEISURE",
+ "plays": 129,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "supreme",
+   "beings",
+   "of",
+   "leisure"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1b483425-4f02-4599-a31c-9b5c132e0a7a",
+      "name": "Supreme Beings of Leisure"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "never the same",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1b483425-4f02-4599-a31c-9b5c132e0a7a",
+        "name": "Supreme Beings of Leisure"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

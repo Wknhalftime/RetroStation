@@ -1,0 +1,35 @@
+{
+ "id": "02e934a8-d61e-4849-ad18-17946a2ccc0c",
+ "name": "Black Cap Miner vs Megadeth",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "cap",
+   "miner",
+   "vs",
+   "megadeth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the conjuring ft chris poland",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

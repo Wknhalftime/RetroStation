@@ -1,0 +1,108 @@
+{
+ "id": "43c146b0-ea95-4384-904b-b000e68baa7a",
+ "name": "BOB WELCH",
+ "plays": 440,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "welch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c7c6fc3e-4e50-4c43-b0c4-f18a66a1b3c0",
+      "name": "Bob Welch"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sentimental lady",
+    "acts": 1,
+    "holder": "mbid:bd13909f-1c29-4c27-a874-d4aaf27c5b1a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c7c6fc3e-4e50-4c43-b0c4-f18a66a1b3c0",
+        "name": "Bob Welch"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c7c6fc3e-4e50-4c43-b0c4-f18a66a1b3c0",
+        "name": "Bob Welch"
+       },
+       {
+        "key": "mbid:5191f332-8c44-4775-a070-d517cf7e5ecb",
+        "name": "Mick Fleetwood"
+       },
+       {
+        "key": "mbid:21551f7d-93f2-4cb7-ba71-7f260058e923",
+        "name": "Christine McVie"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "ebony eyes",
+    "acts": 1,
+    "holder": "mbid:1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c7c6fc3e-4e50-4c43-b0c4-f18a66a1b3c0",
+        "name": "Bob Welch"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c7c6fc3e-4e50-4c43-b0c4-f18a66a1b3c0",
+        "name": "Bob Welch"
+       },
+       {
+        "key": "mbid:b7f2cca2-72c6-41fb-ae33-53370fc62fe7",
+        "name": "Stevie Nicks"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "63a856ac-d69d-4bfd-8978-14346fc73715",
+ "name": "VOODOO GLOW SKULLS",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "voodoo",
+   "glow",
+   "skulls"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2ac08359-7091-479a-a397-6eac56683218",
+      "name": "Voodoo Glow Skulls"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "drop in",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ac08359-7091-479a-a397-6eac56683218",
+        "name": "Voodoo Glow Skulls"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "feliz navidad",
+    "acts": 1,
+    "holder": "mbid:847e8a0c-cc20-4213-9e16-975515c2a926",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ac08359-7091-479a-a397-6eac56683218",
+        "name": "Voodoo Glow Skulls"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

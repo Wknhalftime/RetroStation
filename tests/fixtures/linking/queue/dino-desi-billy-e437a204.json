@@ -1,0 +1,64 @@
+{
+ "id": "e437a204-3c5b-4c8f-8a65-a39e254fa852",
+ "name": "DINO, DESI & BILLY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dino",
+   "desi",
+   "billy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2a600df4-3355-454a-92ee-87ebe2de2391",
+      "name": "Dino, Desi & Billy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im a fool",
+    "acts": 1,
+    "holder": "mbid:f6acd23a-56fd-439e-a69a-99af379d4411",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2a600df4-3355-454a-92ee-87ebe2de2391",
+        "name": "Dino, Desi & Billy"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

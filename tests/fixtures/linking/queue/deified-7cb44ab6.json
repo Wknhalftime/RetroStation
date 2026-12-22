@@ -1,0 +1,31 @@
+{
+ "id": "7cb44ab6-6ed3-4e9f-a77a-1849c2909c9d",
+ "name": "DEIFIED",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "deified"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "cauterize",
+    "acts": 1,
+    "holder": "mbid:a06adf47-5d72-43ce-ad0b-d1e92707f133",
+    "hits": []
+   }
+  ]
+ }
+}

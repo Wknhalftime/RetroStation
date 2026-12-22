@@ -1,0 +1,73 @@
+{
+ "id": "93581190-aa95-47f5-8600-cfc37d9506db",
+ "name": "WARWICK/MATHIS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "warwick",
+   "mathis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:48896dee-a985-424d-9849-84802f7e79c9",
+      "name": "Johnny Mathis"
+     },
+     {
+      "key": "mbid:6784ee31-6d79-4a37-9e1f-01d6ef31940e",
+      "name": "Dionne Warwick"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "johnny",
+      "dionne"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "friends in love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:48896dee-a985-424d-9849-84802f7e79c9",
+        "name": "Johnny Mathis"
+       },
+       {
+        "key": "mbid:6784ee31-6d79-4a37-9e1f-01d6ef31940e",
+        "name": "Dionne Warwick"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "22807f74-0e0b-4480-bf22-bbbd36c423bc",
+ "name": "BRITISH SEA POWER",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "british",
+   "sea",
+   "power"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8830afec-83b3-4213-aad0-f6377f1d73ac",
+      "name": "Sea Power"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bad bohemian",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8830afec-83b3-4213-aad0-f6377f1d73ac",
+        "name": "Sea Power"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "fear of drowning",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8830afec-83b3-4213-aad0-f6377f1d73ac",
+        "name": "Sea Power"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

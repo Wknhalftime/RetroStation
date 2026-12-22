@@ -1,0 +1,39 @@
+{
+ "id": "677a987f-4369-4c29-83ef-319184babfad",
+ "name": "NICHOLAS TREMULIS ORCHESTRA",
+ "plays": 33,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nicholas",
+   "tremulis",
+   "orchestra"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "youre famous baby",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "hellbound train",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

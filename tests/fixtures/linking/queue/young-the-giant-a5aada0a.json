@@ -1,0 +1,78 @@
+{
+ "id": "a5aada0a-2e32-44e4-951a-d081236d72ca",
+ "name": "YOUNG THE GIANT",
+ "plays": 63,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "young",
+   "giant"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7fe96b15-5608-430e-ad25-77a01353c5d9",
+      "name": "Young the Giant"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my body",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7fe96b15-5608-430e-ad25-77a01353c5d9",
+        "name": "Young the Giant"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "cough syrup",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7fe96b15-5608-430e-ad25-77a01353c5d9",
+        "name": "Young the Giant"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

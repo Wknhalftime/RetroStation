@@ -1,0 +1,80 @@
+{
+ "id": "6e150b39-89a9-4dde-bcde-c89be05bfbc6",
+ "name": "BOBBY BLAND",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "bland"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:66ebc271-6a26-4fe7-848b-f217da119d92",
+      "name": "Bobby “Blue” Bland"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "blue"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "farther up the road",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66ebc271-6a26-4fe7-848b-f217da119d92",
+        "name": "Bobby “Blue” Bland"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "stormy monday blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66ebc271-6a26-4fe7-848b-f217da119d92",
+        "name": "Bobby “Blue” Bland"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

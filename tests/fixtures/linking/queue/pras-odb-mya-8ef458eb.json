@@ -1,0 +1,86 @@
+{
+ "id": "8ef458eb-5f31-452d-9e4a-39913ddc08ca",
+ "name": "PRAS/ODB/MYA",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pras",
+   "odb",
+   "mya"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f607e1fd-4ae2-41c1-912d-4ad6e9eec279",
+      "name": "Pras Michel"
+     },
+     {
+      "key": "mbid:d50548a0-3cfd-4d7a-964b-0aef6545d819",
+      "name": "Ol’ Dirty Bastard"
+     },
+     {
+      "key": "mbid:7c5e39c3-7645-4e37-968d-a4e45cd38c5d",
+      "name": "Mýa"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "michel",
+      "ol",
+      "dirty",
+      "bastard"
+     ],
+     "bystanders": [
+      "mbid:d50548a0-3cfd-4d7a-964b-0aef6545d819"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ghetto supastar",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f607e1fd-4ae2-41c1-912d-4ad6e9eec279",
+        "name": "Pras Michel"
+       },
+       {
+        "key": "mbid:d50548a0-3cfd-4d7a-964b-0aef6545d819",
+        "name": "Ol’ Dirty Bastard"
+       },
+       {
+        "key": "mbid:7c5e39c3-7645-4e37-968d-a4e45cd38c5d",
+        "name": "Mýa"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

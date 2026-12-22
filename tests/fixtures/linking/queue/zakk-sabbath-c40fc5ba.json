@@ -1,0 +1,113 @@
+{
+ "id": "c40fc5ba-e0c7-4eeb-a9c0-45c40d110a7b",
+ "name": "ZAKK SABBATH",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "zakk",
+   "sabbath"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+      "name": "Black Sabbath"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "black"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "fairies wear boots",
+      "acts": 1
+     },
+     {
+      "title": "the wizard",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:8564e236-ef8d-4867-a6bc-cdee1072e654",
+      "name": "Zakk Sabbath"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fairies wear boots",
+    "acts": 1,
+    "holder": "mbid:5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8564e236-ef8d-4867-a6bc-cdee1072e654",
+        "name": "Zakk Sabbath"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "jack the stripper",
+    "acts": 1,
+    "holder": "mbid:5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+    "hits": []
+   },
+   {
+    "title": "the wizard",
+    "acts": 1,
+    "holder": "mbid:5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8564e236-ef8d-4867-a6bc-cdee1072e654",
+        "name": "Zakk Sabbath"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

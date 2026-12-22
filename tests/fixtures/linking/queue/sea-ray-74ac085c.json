@@ -1,0 +1,62 @@
+{
+ "id": "74ac085c-ae6c-4ebb-8c52-07f23507516c",
+ "name": "SEA RAY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sea",
+   "ray"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:18be2c34-8ec5-42e4-a0f3-4024cbe5fd44",
+      "name": "Sea Ray"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "quiver",
+    "acts": 1,
+    "holder": "mbid:183e636e-d41c-43fe-a428-8a034eb20c7b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:18be2c34-8ec5-42e4-a0f3-4024cbe5fd44",
+        "name": "Sea Ray"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

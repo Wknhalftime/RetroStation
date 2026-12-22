@@ -1,0 +1,73 @@
+{
+ "id": "01d33aaf-c2ee-4ffb-a423-4edf2cf74ac8",
+ "name": "DOMINOES",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dominoes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:162c7c0e-ca66-498e-a8b1-ce44ae47ab7f",
+      "name": "Billy Ward and His Dominoes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "billy",
+      "ward",
+      "his"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sixty minute man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:162c7c0e-ca66-498e-a8b1-ce44ae47ab7f",
+        "name": "Billy Ward and His Dominoes"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:aa533680-1452-4260-ac3c-91f6546c8234",
+        "name": "The Dominoes"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

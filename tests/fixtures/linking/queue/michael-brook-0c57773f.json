@@ -1,0 +1,78 @@
+{
+ "id": "0c57773f-eaf7-403c-92a7-58ba1705f137",
+ "name": "MICHAEL BROOK",
+ "plays": 38,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michael",
+   "brook"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:24189c1e-b69f-4420-be4d-7b12f74194c2",
+      "name": "Michael Brook"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "light star",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:24189c1e-b69f-4420-be4d-7b12f74194c2",
+        "name": "Michael Brook"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "silverized",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:24189c1e-b69f-4420-be4d-7b12f74194c2",
+        "name": "Michael Brook"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

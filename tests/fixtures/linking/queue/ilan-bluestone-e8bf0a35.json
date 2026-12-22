@@ -1,0 +1,76 @@
+{
+ "id": "e8bf0a35-28a9-4b9c-b9db-7aed9742ad24",
+ "name": "ILAN BLUESTONE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ilan",
+   "bluestone"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d313ecf6-9256-41cd-9923-82f7a510357c",
+      "name": "ilan Bluestone"
+     },
+     {
+      "key": "mbid:734d3638-9b9d-4aee-aa33-e18e21c2b2bb",
+      "name": "Giuseppe de Luca"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "giuseppe",
+      "de",
+      "luca"
+     ],
+     "bystanders": [
+      "mbid:734d3638-9b9d-4aee-aa33-e18e21c2b2bb"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "frozen ground f g de luca",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d313ecf6-9256-41cd-9923-82f7a510357c",
+        "name": "ilan Bluestone"
+       },
+       {
+        "key": "mbid:734d3638-9b9d-4aee-aa33-e18e21c2b2bb",
+        "name": "Giuseppe de Luca"
+       }
+      ],
+      "hits": 21
+     }
+    ]
+   }
+  ]
+ }
+}

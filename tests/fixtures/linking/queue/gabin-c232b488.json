@@ -1,0 +1,147 @@
+{
+ "id": "c232b488-ac0b-430a-9df5-20aac4e56d70",
+ "name": "GABIN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gabin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:271083cd-6c9d-467a-89ef-d324aca2109d",
+      "name": "Gabin"
+     },
+     {
+      "key": "mbid:cf54914a-cc09-445c-a70e-99b9504bef45",
+      "name": "Jho Jenkins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jho",
+      "jenkins"
+     ],
+     "bystanders": [
+      "mbid:cf54914a-cc09-445c-a70e-99b9504bef45"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:271083cd-6c9d-467a-89ef-d324aca2109d",
+      "name": "Gabin"
+     },
+     {
+      "key": "mbid:43826bcf-2c17-4bf5-92cf-671c184e215f",
+      "name": "Dee Dee Bridgewater"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "dee",
+      "dee",
+      "bridgewater"
+     ],
+     "bystanders": [
+      "mbid:43826bcf-2c17-4bf5-92cf-671c184e215f"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its gonna be f jho jenkins",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:271083cd-6c9d-467a-89ef-d324aca2109d",
+        "name": "Gabin"
+       },
+       {
+        "key": "mbid:cf54914a-cc09-445c-a70e-99b9504bef45",
+        "name": "Jho Jenkins"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "into my soul",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:271083cd-6c9d-467a-89ef-d324aca2109d",
+        "name": "Gabin"
+       },
+       {
+        "key": "mbid:43826bcf-2c17-4bf5-92cf-671c184e215f",
+        "name": "Dee Dee Bridgewater"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:271083cd-6c9d-467a-89ef-d324aca2109d",
+        "name": "Gabin"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:271083cd-6c9d-467a-89ef-d324aca2109d",
+        "name": "Gabin"
+       },
+       {
+        "key": "mbid:43826bcf-2c17-4bf5-92cf-671c184e215f",
+        "name": "Dee Dee Bridgewater"
+       },
+       {
+        "key": "mbid:e390d54f-92f0-4039-9dd3-e8eac130b4c0",
+        "name": "Nicola Conte"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "476a308c-f020-48f5-be1d-eadc69d5757c",
+ "name": "THY WILL BE DONE",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thy",
+   "will",
+   "be",
+   "done"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4c0592af-e801-421e-9629-2e57b13c9e55",
+      "name": "Thy Will Be Done"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "encore abomination",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c0592af-e801-421e-9629-2e57b13c9e55",
+        "name": "Thy Will Be Done"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "and fire will fall",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c0592af-e801-421e-9629-2e57b13c9e55",
+        "name": "Thy Will Be Done"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

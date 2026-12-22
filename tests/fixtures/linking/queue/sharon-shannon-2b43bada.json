@@ -1,0 +1,75 @@
+{
+ "id": "2b43bada-b079-41b4-8404-7b2a9b519dff",
+ "name": "SHARON SHANNON",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sharon",
+   "shannon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:107bbb89-98a3-406d-bf03-ba7d09c6a6f0",
+      "name": "Sharon Shannon"
+     },
+     {
+      "key": "mbid:88527d26-7496-47c5-8358-ebdb1868a90f",
+      "name": "Jackson Browne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jackson",
+      "browne"
+     ],
+     "bystanders": [
+      "mbid:88527d26-7496-47c5-8358-ebdb1868a90f"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a man of constant sorrow",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:107bbb89-98a3-406d-bf03-ba7d09c6a6f0",
+        "name": "Sharon Shannon"
+       },
+       {
+        "key": "mbid:88527d26-7496-47c5-8358-ebdb1868a90f",
+        "name": "Jackson Browne"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

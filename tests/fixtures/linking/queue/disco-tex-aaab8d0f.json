@@ -1,0 +1,65 @@
+{
+ "id": "aaab8d0f-6d4b-45c2-bf44-bdee55978f19",
+ "name": "DISCO TEX",
+ "plays": 53,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "disco",
+   "tex"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3cf294ed-9ec6-42bf-9c98-6d186310217d",
+      "name": "Disco Tex and His Sex‐O‐Lettes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "his",
+      "sex-o-lettes"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get dancin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3cf294ed-9ec6-42bf-9c98-6d186310217d",
+        "name": "Disco Tex and His Sex‐O‐Lettes"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "e52cd48d-a394-4c20-94ce-2ec522b57182",
+ "name": "JUNIOR BOYS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "junior",
+   "boys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:86a064f9-3ed4-4621-b29d-d05442c6b1ae",
+      "name": "Junior Boys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hazel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:86a064f9-3ed4-4621-b29d-d05442c6b1ae",
+        "name": "Junior Boys"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "in the morning",
+    "acts": 1,
+    "holder": "mbid:985c709c-7771-4de3-9024-7bda29ebe3f9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:86a064f9-3ed4-4621-b29d-d05442c6b1ae",
+        "name": "Junior Boys"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:86a064f9-3ed4-4621-b29d-d05442c6b1ae",
+        "name": "Junior Boys"
+       },
+       {
+        "key": "mbid:7138147f-3d17-48e4-a5b0-99125e5ae190",
+        "name": "Andi Toma"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d83c714c-9260-4db4-8d1b-b5334b67018a",
+        "name": "Junior Kimbrough & The Soul Blues Boys"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "a7251a8c-6536-4bbe-8ab5-a98d88fa25b5",
+ "name": "TAJ MAHAL/TOUMANI DIABATE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "taj",
+   "mahal",
+   "toumani",
+   "diabate"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4f48167c-29b8-4bde-a749-6803ce0a3922",
+      "name": "Taj Mahal"
+     },
+     {
+      "key": "mbid:b96ba7e7-d882-409a-9825-ed3d6dbb437d",
+      "name": "Toumani Diabaté"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "queen bee",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4f48167c-29b8-4bde-a749-6803ce0a3922",
+        "name": "Taj Mahal"
+       },
+       {
+        "key": "mbid:b96ba7e7-d882-409a-9825-ed3d6dbb437d",
+        "name": "Toumani Diabaté"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

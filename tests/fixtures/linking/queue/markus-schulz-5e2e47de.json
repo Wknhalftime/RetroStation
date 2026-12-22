@@ -1,0 +1,62 @@
+{
+ "id": "5e2e47de-b4d6-432c-9c2a-7639afbed73f",
+ "name": "MARKUS SCHULZ",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "markus",
+   "schulz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:62558a6c-cbb1-4bee-a843-d07d187ddf55",
+      "name": "Markus Schulz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the new world",
+    "acts": 1,
+    "holder": "mbid:ddd553d4-977e-416c-8f57-e4b72c0fc746",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:62558a6c-cbb1-4bee-a843-d07d187ddf55",
+        "name": "Markus Schulz"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

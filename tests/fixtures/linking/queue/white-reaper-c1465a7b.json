@@ -1,0 +1,78 @@
+{
+ "id": "c1465a7b-bb45-4ee9-bc55-27b155281061",
+ "name": "WHITE REAPER",
+ "plays": 154,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "white",
+   "reaper"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:614ae988-c23c-4cf9-bb60-d6d756793005",
+      "name": "White Reaper"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fog machine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:614ae988-c23c-4cf9-bb60-d6d756793005",
+        "name": "White Reaper"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "might be right",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:614ae988-c23c-4cf9-bb60-d6d756793005",
+        "name": "White Reaper"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

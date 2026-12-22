@@ -1,0 +1,73 @@
+{
+ "id": "804d6df6-4249-469a-ac15-d3ce3b4ce415",
+ "name": "DALMINJO",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dalminjo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dd2bbdfb-a0f2-43a2-8007-7964ecae2baa",
+      "name": "Dalminjo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love affair",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dd2bbdfb-a0f2-43a2-8007-7964ecae2baa",
+        "name": "Dalminjo"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dd2bbdfb-a0f2-43a2-8007-7964ecae2baa",
+        "name": "Dalminjo"
+       },
+       {
+        "key": "mbid:b9f6762d-b1ce-4fa9-b818-38369845ea33",
+        "name": "Hilde Drange"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

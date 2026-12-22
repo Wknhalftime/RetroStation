@@ -1,0 +1,116 @@
+{
+ "id": "e3812477-6008-4a13-be1a-6c1b52650057",
+ "name": "JELLYBEAN",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jellybean"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5aac15d2-a7d1-4cb9-9327-feba978461d2",
+      "name": "Jellybean"
+     },
+     {
+      "key": "mbid:a97989eb-fd49-4b0b-9e4c-227e17c7f4c3",
+      "name": "Elisa Fiorillo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "elisa",
+      "fiorillo"
+     ],
+     "bystanders": [
+      "mbid:a97989eb-fd49-4b0b-9e4c-227e17c7f4c3"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:5aac15d2-a7d1-4cb9-9327-feba978461d2",
+      "name": "Jellybean"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "who found who",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5aac15d2-a7d1-4cb9-9327-feba978461d2",
+        "name": "Jellybean"
+       },
+       {
+        "key": "mbid:a97989eb-fd49-4b0b-9e4c-227e17c7f4c3",
+        "name": "Elisa Fiorillo"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5aac15d2-a7d1-4cb9-9327-feba978461d2",
+        "name": "Jellybean"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "sidewalk talk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5aac15d2-a7d1-4cb9-9327-feba978461d2",
+        "name": "Jellybean"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

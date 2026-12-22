@@ -1,0 +1,74 @@
+{
+ "id": "7ece3088-959f-4bda-aa82-957163435d49",
+ "name": "DJ X",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dj",
+   "x"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aac2f8a0-7adb-434f-a48c-119bd69e4f6b",
+      "name": "DJ X"
+     },
+     {
+      "key": "mbid:2cb649f7-aefa-435c-b653-f4d5cb15b03b",
+      "name": "Plummet"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "plummet"
+     ],
+     "bystanders": [
+      "mbid:2cb649f7-aefa-435c-b653-f4d5cb15b03b"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cherish the day f plummet",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aac2f8a0-7adb-434f-a48c-119bd69e4f6b",
+        "name": "DJ X"
+       },
+       {
+        "key": "mbid:2cb649f7-aefa-435c-b653-f4d5cb15b03b",
+        "name": "Plummet"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

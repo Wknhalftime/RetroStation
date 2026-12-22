@@ -1,0 +1,62 @@
+{
+ "id": "c1da87b9-195d-4b6d-835f-a3ff99e5ef32",
+ "name": "STRIP MIND",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "strip",
+   "mind"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e8f63325-c460-46b6-a371-3a329bc6c77b",
+      "name": "Strip Mind"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "o christmas tree",
+    "acts": 1,
+    "holder": "mbid:2f9ecbed-27be-40e6-abca-6de49d50299e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e8f63325-c460-46b6-a371-3a329bc6c77b",
+        "name": "Strip Mind"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

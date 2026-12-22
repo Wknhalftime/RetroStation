@@ -1,0 +1,78 @@
+{
+ "id": "4d3c54ea-83f0-43ea-b4e1-20972690f998",
+ "name": "PRETTY THINGS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pretty",
+   "things"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:07deede6-db1d-4ede-b19e-5d46df592841",
+      "name": "The Pretty Things"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get the picture",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07deede6-db1d-4ede-b19e-5d46df592841",
+        "name": "The Pretty Things"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "rosalyn",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07deede6-db1d-4ede-b19e-5d46df592841",
+        "name": "The Pretty Things"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

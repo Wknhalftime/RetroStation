@@ -1,0 +1,56 @@
+{
+ "id": "4099a214-2e69-4b0c-92e9-31bd84599d95",
+ "name": "SALT-N-PEPA/EN VOGUE",
+ "plays": 889,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "salt-n-pepa",
+   "en",
+   "vogue"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:26bcd35d-56a3-4e4d-8ad7-7bc5787c3af1",
+      "name": "Salt‐N‐Pepa"
+     },
+     {
+      "key": "mbid:9a883a69-436b-4d17-9ffd-122a9bf4419a",
+      "name": "En Vogue"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "whatta man",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

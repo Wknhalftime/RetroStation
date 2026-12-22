@@ -1,0 +1,26 @@
+{
+ "id": "bf064ede-0f72-4bb8-864b-98497f1caa29",
+ "name": "Wisdom In Chains",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wisdom",
+   "in",
+   "chains"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "7f22ce07-1daa-4439-8cf7-675564e021b8",
+ "name": "FLOGGING MOLLY",
+ "plays": 81,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flogging",
+   "molly"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c3694ddc-f7e5-40dd-9fad-90d11a2c50fa",
+      "name": "Flogging Molly"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "drunken lullabies",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3694ddc-f7e5-40dd-9fad-90d11a2c50fa",
+        "name": "Flogging Molly"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "seven deadly sins",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3694ddc-f7e5-40dd-9fad-90d11a2c50fa",
+        "name": "Flogging Molly"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

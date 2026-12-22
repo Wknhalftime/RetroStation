@@ -1,0 +1,140 @@
+{
+ "id": "90842bd1-f8af-4829-8cf2-ee845a0c1697",
+ "name": "DAVID LINDLEY",
+ "plays": 12,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:b3dcdff7-ddde-46bd-9527-684b8e8c0fc6": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "lindley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b3dcdff7-ddde-46bd-9527-684b8e8c0fc6",
+      "name": "David Lindley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mercury blues",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b3dcdff7-ddde-46bd-9527-684b8e8c0fc6",
+        "name": "David Lindley"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a4e2650b-938b-4b72-95bc-6e229cd34601",
+        "name": "Ry Cooder"
+       },
+       {
+        "key": "mbid:b3dcdff7-ddde-46bd-9527-684b8e8c0fc6",
+        "name": "David Lindley"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a4e2650b-938b-4b72-95bc-6e229cd34601",
+        "name": "Ry Cooder"
+       },
+       {
+        "key": "mbid:b3dcdff7-ddde-46bd-9527-684b8e8c0fc6",
+        "name": "David Lindley"
+       },
+       {
+        "key": "mbid:8481b31d-6d23-476f-bec3-c22c5d11761b",
+        "name": "Joachim Cooder"
+       },
+       {
+        "key": "mbid:47675f00-a2fd-4b3d-aef6-435fbc8bc48e",
+        "name": "Rosanne Lindley"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:88527d26-7496-47c5-8358-ebdb1868a90f",
+        "name": "Jackson Browne"
+       },
+       {
+        "key": "mbid:b3dcdff7-ddde-46bd-9527-684b8e8c0fc6",
+        "name": "David Lindley"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b3dcdff7-ddde-46bd-9527-684b8e8c0fc6",
+        "name": "David Lindley"
+       },
+       {
+        "key": "mbid:e08b8270-b8a2-4efc-bf2c-105da36a3dfb",
+        "name": "Hani Naser"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "quarter of a man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b3dcdff7-ddde-46bd-9527-684b8e8c0fc6",
+        "name": "David Lindley"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

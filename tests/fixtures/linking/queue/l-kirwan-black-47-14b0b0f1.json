@@ -1,0 +1,74 @@
+{
+ "id": "14b0b0f1-26b1-46a9-8920-9200eea3e772",
+ "name": "L. KIRWAN/BLACK 47",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "l",
+   "kirwan",
+   "black",
+   "47"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eaac42f4-3ae8-42a1-8a03-c15d4c242361",
+      "name": "Larry Kirwan"
+     },
+     {
+      "key": "mbid:355ac0da-ab94-48c2-badd-41f3986041cd",
+      "name": "Black 47"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i aint marchin anymore",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eaac42f4-3ae8-42a1-8a03-c15d4c242361",
+        "name": "Larry Kirwan"
+       },
+       {
+        "key": "mbid:355ac0da-ab94-48c2-badd-41f3986041cd",
+        "name": "Black 47"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

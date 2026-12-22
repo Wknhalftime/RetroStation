@@ -1,0 +1,76 @@
+{
+ "id": "2f3b16f7-b75f-44a1-99aa-52421da47f4e",
+ "name": "FALL",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fall"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d5da1841-9bc8-4813-9f89-11098090148e",
+      "name": "The Fall"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bingo master",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5da1841-9bc8-4813-9f89-11098090148e",
+        "name": "The Fall"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "contraflow",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5da1841-9bc8-4813-9f89-11098090148e",
+        "name": "The Fall"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

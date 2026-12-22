@@ -1,0 +1,60 @@
+{
+ "id": "e5aa5fc5-cc88-436e-9e48-f3826a921c8d",
+ "name": "LAGUARDIA",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "laguardia"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f2ccc3f7-c72e-4e02-87d0-8aef1a9f43ba",
+      "name": "Laguardia"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "holy ghost",
+    "acts": 1,
+    "holder": "mbid:52b4bc20-cf8b-494a-b2d2-aba8c5f40612",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2ccc3f7-c72e-4e02-87d0-8aef1a9f43ba",
+        "name": "Laguardia"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

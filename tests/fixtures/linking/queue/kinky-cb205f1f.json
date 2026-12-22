@@ -1,0 +1,76 @@
+{
+ "id": "cb205f1f-75a6-4301-bbb6-36bf31812d39",
+ "name": "KINKY",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kinky"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:21042d7e-4622-45f0-b1a0-a6dfa458a2e3",
+      "name": "Kinky"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "monday killer",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21042d7e-4622-45f0-b1a0-a6dfa458a2e3",
+        "name": "Kinky"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the headphonist",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21042d7e-4622-45f0-b1a0-a6dfa458a2e3",
+        "name": "Kinky"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

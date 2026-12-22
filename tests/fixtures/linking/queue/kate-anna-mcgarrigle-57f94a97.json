@@ -1,0 +1,76 @@
+{
+ "id": "57f94a97-902d-4b3a-9251-6577a40a2e63",
+ "name": "KATE & ANNA MCGARRIGLE",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kate",
+   "anna",
+   "mcgarrigle"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c773cf10-e516-49a3-ab11-0ac3e8efeb22",
+      "name": "Kate & Anna McGarrigle"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rebel jesus",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "seven joys of mary",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c773cf10-e516-49a3-ab11-0ac3e8efeb22",
+        "name": "Kate & Anna McGarrigle"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "some children see him",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

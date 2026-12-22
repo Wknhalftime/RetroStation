@@ -1,0 +1,62 @@
+{
+ "id": "5e6d708a-6651-4457-a0f0-e9dfcb5cfcec",
+ "name": "CROOKED X",
+ "plays": 27,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crooked",
+   "x"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f2971533-f6db-454c-aae4-5847de699807",
+      "name": "Crooked X"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rock n roll dream",
+    "acts": 1,
+    "holder": "mbid:66c662b6-6e2f-4930-8610-912e24c63ed1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2971533-f6db-454c-aae4-5847de699807",
+        "name": "Crooked X"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

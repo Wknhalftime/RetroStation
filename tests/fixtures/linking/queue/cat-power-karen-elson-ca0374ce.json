@@ -1,0 +1,74 @@
+{
+ "id": "ca0374ce-e860-4ece-8e43-185c1abf3661",
+ "name": "CAT POWER & KAREN ELSON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cat",
+   "power",
+   "karen",
+   "elson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:05755bf1-380c-487f-983f-d1a02401fa28",
+      "name": "Cat Power"
+     },
+     {
+      "key": "mbid:3780151c-8a94-4fd3-96d4-a9bcea866444",
+      "name": "Karen Elson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i love you me either",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05755bf1-380c-487f-983f-d1a02401fa28",
+        "name": "Cat Power"
+       },
+       {
+        "key": "mbid:3780151c-8a94-4fd3-96d4-a9bcea866444",
+        "name": "Karen Elson"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

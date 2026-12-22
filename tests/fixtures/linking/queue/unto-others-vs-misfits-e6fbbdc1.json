@@ -1,0 +1,27 @@
+{
+ "id": "e6fbbdc1-c452-4e4d-b0ae-c15415e62efc",
+ "name": "Unto Others vs Misfits",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "unto",
+   "others",
+   "vs",
+   "misfits"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

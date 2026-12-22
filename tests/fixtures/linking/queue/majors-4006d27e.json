@@ -1,0 +1,78 @@
+{
+ "id": "4006d27e-f454-46a6-b896-d6fcb22c4a8d",
+ "name": "MAJORS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "majors"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:377249f2-6fb7-4d89-9f4d-14d7c237e992",
+      "name": "The Majors"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a wonderful dream",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:377249f2-6fb7-4d89-9f4d-14d7c237e992",
+        "name": "The Majors"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:07071ae3-04b8-42e8-9278-e75f6e7b3350",
+        "name": "The Majors"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a5ab0df4-e933-43fa-b7cb-13732ad38cf9",
+        "name": "The IIT E-Majors"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

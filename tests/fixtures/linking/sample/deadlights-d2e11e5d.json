@@ -1,0 +1,87 @@
+{
+ "id": "d2e11e5d-4361-4e3c-8a95-b8c078333d28",
+ "name": "DEADLIGHTS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:a4b0cb59-c002-4ace-bdbd-8bf877ac56ee": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "deadlights"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a4b0cb59-c002-4ace-bdbd-8bf877ac56ee",
+      "name": "The Deadlights"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "amplifier",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a4b0cb59-c002-4ace-bdbd-8bf877ac56ee",
+        "name": "The Deadlights"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9d37248b-972f-474a-8700-9d16d5049ef7",
+        "name": "Deadlights"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "sweet oblivion",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a4b0cb59-c002-4ace-bdbd-8bf877ac56ee",
+        "name": "The Deadlights"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "e68e07f8-f547-414a-a199-0fff4f221ff4",
+ "name": "JEB LOY NICHOLS",
+ "plays": 64,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jeb",
+   "loy",
+   "nichols"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1b4c4778-43a4-4983-9439-bb201bf84055",
+      "name": "Jeb Loy Nichols"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "heaven right here",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1b4c4778-43a4-4983-9439-bb201bf84055",
+        "name": "Jeb Loy Nichols"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "as the rain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1b4c4778-43a4-4983-9439-bb201bf84055",
+        "name": "Jeb Loy Nichols"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

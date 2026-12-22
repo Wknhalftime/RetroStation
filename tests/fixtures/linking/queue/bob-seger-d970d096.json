@@ -1,0 +1,129 @@
+{
+ "id": "d970d096-cd23-4e92-a03b-b477bce60bb0",
+ "name": "BOB SEGER",
+ "plays": 11431,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bob",
+   "seger"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4382b934-64c3-47ac-98db-65f26d845c48",
+      "name": "Bob Seger"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:aeea3060-05ba-4dda-8c92-3dc899e24ce8",
+      "name": "Bob Seger & the Silver Bullet Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "silver",
+      "bullet",
+      "band"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "old time rock and roll",
+      "acts": 1
+     },
+     {
+      "title": "night moves",
+      "acts": 2
+     },
+     {
+      "title": "against the wind",
+      "acts": 1
+     },
+     {
+      "title": "hollywood nights",
+      "acts": 1
+     },
+     {
+      "title": "still the same",
+      "acts": 1
+     },
+     {
+      "title": "mainstreet",
+      "acts": 1
+     },
+     {
+      "title": "weve got tonite",
+      "acts": 1
+     },
+     {
+      "title": "fire lake",
+      "acts": 1
+     },
+     {
+      "title": "youll accompny me",
+      "acts": 1
+     },
+     {
+      "title": "rock and roll never forgets",
+      "acts": 1
+     },
+     {
+      "title": "roll me away",
+      "acts": 1
+     },
+     {
+      "title": "the fire down below",
+      "acts": 1
+     },
+     {
+      "title": "aint got no money",
+      "acts": 1
+     },
+     {
+      "title": "her strut",
+      "acts": 1
+     },
+     {
+      "title": "shinin brightly",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

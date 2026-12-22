@@ -1,0 +1,60 @@
+{
+ "id": "041290a7-0c7d-4946-8b67-b0b4e08b75e5",
+ "name": "GARAGELAND",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "garageland"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:50d14de8-d225-491b-864a-2b1eb9cb0a8e",
+      "name": "Garageland"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "kiss it all goodbye",
+    "acts": 1,
+    "holder": "mbid:ff460a70-fdf4-4aa2-b021-8a04da76d88e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:50d14de8-d225-491b-864a-2b1eb9cb0a8e",
+        "name": "Garageland"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

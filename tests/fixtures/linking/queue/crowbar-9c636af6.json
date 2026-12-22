@@ -1,0 +1,82 @@
+{
+ "id": "9c636af6-2ddc-4928-a933-268bd6d581e0",
+ "name": "CROWBAR",
+ "plays": 27,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "crowbar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:04fc15f9-2555-4699-9215-2ee6c84a2346",
+      "name": "Crowbar"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the cemetary angels",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "planets collide",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:04fc15f9-2555-4699-9215-2ee6c84a2346",
+        "name": "Crowbar"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "repulsive in its splendid beauty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:04fc15f9-2555-4699-9215-2ee6c84a2346",
+        "name": "Crowbar"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

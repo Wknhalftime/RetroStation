@@ -1,0 +1,76 @@
+{
+ "id": "6aa47b1a-b891-4eac-aaea-64ee1bb95d89",
+ "name": "MARVELETTES",
+ "plays": 387,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marvelettes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:faca5707-ce1a-4276-a5bc-a4061bfb33d2",
+      "name": "The Marvelettes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "please mr postman",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:faca5707-ce1a-4276-a5bc-a4061bfb33d2",
+        "name": "The Marvelettes"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "beechwood 4 5789",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:faca5707-ce1a-4276-a5bc-a4061bfb33d2",
+        "name": "The Marvelettes"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

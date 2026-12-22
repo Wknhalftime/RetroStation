@@ -1,0 +1,62 @@
+{
+ "id": "bb6eb76d-e73d-4b20-a106-eb33e49a2831",
+ "name": "MARCIA GRIFFITHS",
+ "plays": 136,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marcia",
+   "griffiths"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f7fb3771-3dc1-4b7b-b144-7f0a43fa1422",
+      "name": "Marcia Griffiths"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "electric boogie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f7fb3771-3dc1-4b7b-b144-7f0a43fa1422",
+        "name": "Marcia Griffiths"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

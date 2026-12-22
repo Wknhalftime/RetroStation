@@ -1,0 +1,76 @@
+{
+ "id": "ae514e69-1dfb-4844-b474-95e3f369429f",
+ "name": "ALEX DA KID & JOSEPH ANGEL",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "alex",
+   "da",
+   "kid",
+   "joseph",
+   "angel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0d40af7f-9b4f-4c42-9e5a-c827315dd240",
+      "name": "Alex da Kid"
+     },
+     {
+      "key": "mbid:84dcf9b5-e200-44d3-888d-f5599a63c0fe",
+      "name": "Joseph Angel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "american funeral",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0d40af7f-9b4f-4c42-9e5a-c827315dd240",
+        "name": "Alex da Kid"
+       },
+       {
+        "key": "mbid:84dcf9b5-e200-44d3-888d-f5599a63c0fe",
+        "name": "Joseph Angel"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": "1f9566de-7750-42be-a4e3-23ede0d144aa",
+ "name": "JOE SOUTH",
+ "plays": 658,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "south"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:399fc572-6f08-4dee-b5fc-213c8a4d050b",
+      "name": "Joe South"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "games people play",
+    "acts": 1,
+    "holder": "mbid:f98711e5-06f7-43ed-8239-da0f61a9c460",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:399fc572-6f08-4dee-b5fc-213c8a4d050b",
+        "name": "Joe South"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "walk a mile in my shoes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:399fc572-6f08-4dee-b5fc-213c8a4d050b",
+        "name": "Joe South"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0254ae5f-2456-4fdf-9fab-24871f77ec34",
+        "name": "Joe South & The Believers"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

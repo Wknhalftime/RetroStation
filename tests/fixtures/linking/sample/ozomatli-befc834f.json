@@ -1,0 +1,78 @@
+{
+ "id": "befc834f-69ba-4622-bd51-a4135f72779a",
+ "name": "OZOMATLI",
+ "plays": 120,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:7e54639b-ee66-4452-a612-918d4c3c73c4": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ozomatli"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7e54639b-ee66-4452-a612-918d4c3c73c4",
+      "name": "Ozomatli"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "who discovered america",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7e54639b-ee66-4452-a612-918d4c3c73c4",
+        "name": "Ozomatli"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "cumbia de los muertos",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7e54639b-ee66-4452-a612-918d4c3c73c4",
+        "name": "Ozomatli"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "81489b23-4587-4185-b747-1c9c86b307ce",
+ "name": "BILL CONTI",
+ "plays": 126,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bill",
+   "conti"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:631e2d6a-16ac-4c49-89ac-987dc81e60e9",
+      "name": "Bill Conti"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gonna fly now",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:631e2d6a-16ac-4c49-89ac-987dc81e60e9",
+        "name": "Bill Conti"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:631e2d6a-16ac-4c49-89ac-987dc81e60e9",
+        "name": "Bill Conti"
+       },
+       {
+        "key": "mbid:b33bb962-0f0b-477c-9288-87bda29f3932",
+        "name": "Carol Connors"
+       },
+       {
+        "key": "mbid:1d53fb5c-fd15-497b-9983-70eb326f8f2a",
+        "name": "Ayn Robbins"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:631e2d6a-16ac-4c49-89ac-987dc81e60e9",
+        "name": "Bill Conti"
+       },
+       {
+        "key": "mbid:f131ffe6-347b-462b-bd78-4f9d998510fa",
+        "name": "DeEtta Little"
+       },
+       {
+        "key": "mbid:0c638504-a82d-4e77-b137-ae31f2047b23",
+        "name": "Nelson Pigford"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

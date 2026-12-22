@@ -1,0 +1,95 @@
+{
+ "id": "5f96507f-2c19-4a22-8102-c008f0e524d3",
+ "name": "JONATHAN TYLER/NORTHERN LIGHTS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jonathan",
+   "tyler",
+   "northern",
+   "lights"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6ef4a49d-a4b0-4caf-9965-15e20d27b251",
+      "name": "Jonathan Tyler & The Northern Lights"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gypsy woman",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6ef4a49d-a4b0-4caf-9965-15e20d27b251",
+        "name": "Jonathan Tyler & The Northern Lights"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:580a44a4-1480-43bc-a17c-206768c309df",
+        "name": "Jonathan Tyler"
+       },
+       {
+        "key": "mbid:af901f5c-ff64-459b-8b0f-143cda6ffe74",
+        "name": "The Northern Lights"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "pardon me",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6ef4a49d-a4b0-4caf-9965-15e20d27b251",
+        "name": "Jonathan Tyler & The Northern Lights"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

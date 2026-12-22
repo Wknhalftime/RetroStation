@@ -1,0 +1,86 @@
+{
+ "id": "20cab507-3f58-4aaa-91cd-357a1f8e1529",
+ "name": "THREE 6 MAFIA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "three",
+   "6",
+   "mafia"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a8754ac4-a85e-4f48-a81f-eecd482570ef",
+      "name": "Three 6 Mafia"
+     },
+     {
+      "key": "mbid:981d39fc-bd00-4cc6-ac67-6410f8b89098",
+      "name": "Lil’ Flip"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "lil",
+      "flip"
+     ],
+     "bystanders": [
+      "mbid:981d39fc-bd00-4cc6-ac67-6410f8b89098"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ridin spinners",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a8754ac4-a85e-4f48-a81f-eecd482570ef",
+        "name": "Three 6 Mafia"
+       },
+       {
+        "key": "mbid:981d39fc-bd00-4cc6-ac67-6410f8b89098",
+        "name": "Lil’ Flip"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a8754ac4-a85e-4f48-a81f-eecd482570ef",
+        "name": "Three 6 Mafia"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

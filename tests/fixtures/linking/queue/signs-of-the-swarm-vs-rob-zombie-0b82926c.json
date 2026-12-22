@@ -1,0 +1,61 @@
+{
+ "id": "0b82926c-7fbc-407d-a0c0-080726de18b0",
+ "name": "Signs Of The Swarm vs Rob Zombie",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "signs",
+   "of",
+   "swarm",
+   "vs",
+   "rob",
+   "zombie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c995a379-60b9-404b-bd97-a7e2de0751d3",
+      "name": "Rob Zombie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      4,
+      5
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "dragula",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dragula",
+    "acts": 1,
+    "holder": "mbid:c995a379-60b9-404b-bd97-a7e2de0751d3",
+    "hits": []
+   }
+  ]
+ }
+}

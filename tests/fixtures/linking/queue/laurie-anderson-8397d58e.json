@@ -1,0 +1,78 @@
+{
+ "id": "8397d58e-acfb-462d-933e-cd1f4875b247",
+ "name": "LAURIE ANDERSON",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "laurie",
+   "anderson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:86809b51-cbe2-45f1-804a-e66eed635dea",
+      "name": "Laurie Anderson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "babydoll",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:86809b51-cbe2-45f1-804a-e66eed635dea",
+        "name": "Laurie Anderson"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "excellent birds",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:86809b51-cbe2-45f1-804a-e66eed635dea",
+        "name": "Laurie Anderson"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "id": "14e0b4d2-e082-4c75-a399-780992c1add3",
+ "name": "GRACE POTTER",
+ "plays": 83,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "grace",
+   "potter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9501a1d0-04a2-47ee-828d-9d016c315bb7",
+      "name": "Grace Potter & the Nocturnals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "nocturnals"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "toothbrush and my table",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "50fdc8a0-7b64-4083-8eab-1a5890f7526d",
+ "name": "FORMATION",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "formation"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:160dd3d0-79ea-4e13-b14c-cdc0b6ae0f99",
+      "name": "FRMTN"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "frmtn"
+     ],
+     "bystanders": [
+      "mbid:160dd3d0-79ea-4e13-b14c-cdc0b6ae0f99"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "drugs",
+    "acts": 1,
+    "holder": "mbid:c1c4dcd3-78c4-44d8-9ad4-072facd11c82",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:160dd3d0-79ea-4e13-b14c-cdc0b6ae0f99",
+        "name": "FRMTN"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

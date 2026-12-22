@@ -1,0 +1,60 @@
+{
+ "id": "76b0d222-4bdd-4f5c-8930-53fe64fdf2fb",
+ "name": "EXCELLENTS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "excellents"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0b9d71e9-d75b-404e-9ae3-54717ba5af7a",
+      "name": "The Excellents"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "coney island baby",
+    "acts": 1,
+    "holder": "mbid:9d1ebcfe-4c15-4d18-95d3-d919898638a1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0b9d71e9-d75b-404e-9ae3-54717ba5af7a",
+        "name": "The Excellents"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

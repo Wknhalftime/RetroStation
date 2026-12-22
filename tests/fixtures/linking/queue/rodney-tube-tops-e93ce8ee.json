@@ -1,0 +1,64 @@
+{
+ "id": "e93ce8ee-2c94-49aa-baae-3e2e3a113f25",
+ "name": "RODNEY & TUBE TOPS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rodney",
+   "tube",
+   "tops"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:55c24ef0-82ad-4bd4-8b97-739690d43612",
+      "name": "Rodney & The Tube Tops"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i hate the 90s",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:55c24ef0-82ad-4bd4-8b97-739690d43612",
+        "name": "Rodney & The Tube Tops"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

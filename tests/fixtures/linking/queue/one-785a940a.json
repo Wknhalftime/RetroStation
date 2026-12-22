@@ -1,0 +1,50 @@
+{
+ "id": "785a940a-25fb-46e0-ad55-54f133d4738a",
+ "name": "ONE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "one"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "control freak",
+    "acts": 1,
+    "holder": "mbid:73393c0d-a956-453c-8803-14ba4704511d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:049e6730-5b0f-4866-9f2b-1d1d0fdb2802",
+        "name": "One"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:75d72176-cf31-4d63-98d0-80703e8049d6",
+        "name": "Greater Than One"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

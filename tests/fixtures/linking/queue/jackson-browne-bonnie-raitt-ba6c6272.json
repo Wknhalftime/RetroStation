@@ -1,0 +1,74 @@
+{
+ "id": "ba6c6272-a4e2-4c5f-82c5-883bc975a370",
+ "name": "JACKSON BROWNE & BONNIE RAITT",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jackson",
+   "browne",
+   "bonnie",
+   "raitt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:88527d26-7496-47c5-8358-ebdb1868a90f",
+      "name": "Jackson Browne"
+     },
+     {
+      "key": "mbid:0f0da09c-3940-4cb5-879f-4cea28907810",
+      "name": "Bonnie Raitt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "kisses sweeter than wine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:88527d26-7496-47c5-8358-ebdb1868a90f",
+        "name": "Jackson Browne"
+       },
+       {
+        "key": "mbid:0f0da09c-3940-4cb5-879f-4cea28907810",
+        "name": "Bonnie Raitt"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

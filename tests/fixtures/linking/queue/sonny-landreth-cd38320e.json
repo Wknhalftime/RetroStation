@@ -1,0 +1,90 @@
+{
+ "id": "cd38320e-712a-4748-8547-81e42c0ff24c",
+ "name": "SONNY LANDRETH",
+ "plays": 49,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sonny",
+   "landreth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5ce64ed9-3015-4910-a2bb-1cd5c933de38",
+      "name": "Sonny Landreth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "louisiana",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5ce64ed9-3015-4910-a2bb-1cd5c933de38",
+        "name": "Sonny Landreth"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "gone pecan live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "congo square live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "new landlord",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5ce64ed9-3015-4910-a2bb-1cd5c933de38",
+        "name": "Sonny Landreth"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

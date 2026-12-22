@@ -1,0 +1,78 @@
+{
+ "id": "69058d9d-9b8c-49d5-ad89-cd3b1cb8f3ed",
+ "name": "Creeping Death",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "creeping",
+   "death"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0be00607-ce75-41cb-b1c9-033f192739be",
+      "name": "Creeping Death"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bloodlust contamination",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0be00607-ce75-41cb-b1c9-033f192739be",
+        "name": "Creeping Death"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "ripping through flesh",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0be00607-ce75-41cb-b1c9-033f192739be",
+        "name": "Creeping Death"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

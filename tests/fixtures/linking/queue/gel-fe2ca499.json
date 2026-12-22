@@ -1,0 +1,60 @@
+{
+ "id": "fe2ca499-e8f0-48c4-b231-f48c6cdb8aef",
+ "name": "GEL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f6492b78-579c-4f92-8404-6c9535b6c99d",
+      "name": "GEL"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "persona",
+    "acts": 1,
+    "holder": "mbid:86e327de-29fc-4372-836a-7df1b660ec76",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6492b78-579c-4f92-8404-6c9535b6c99d",
+        "name": "GEL"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

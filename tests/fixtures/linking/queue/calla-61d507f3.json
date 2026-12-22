@@ -1,0 +1,76 @@
+{
+ "id": "61d507f3-eea3-41b1-a654-ba550ef18b2a",
+ "name": "CALLA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "calla"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c1741e51-aa6b-43db-af02-e0901a49db49",
+      "name": "Calla"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "simone",
+    "acts": 1,
+    "holder": "mbid:ba7c4a1c-aa4e-488a-92dc-be92cb6bca6b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c1741e51-aa6b-43db-af02-e0901a49db49",
+        "name": "Calla"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "strangler",
+    "acts": 1,
+    "holder": "mbid:d8d1b067-78bb-4db7-8f91-db2ff9a83ee5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c1741e51-aa6b-43db-af02-e0901a49db49",
+        "name": "Calla"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

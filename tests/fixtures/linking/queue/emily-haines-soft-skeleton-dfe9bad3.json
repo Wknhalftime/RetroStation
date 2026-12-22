@@ -1,0 +1,82 @@
+{
+ "id": "dfe9bad3-92ec-46a9-837e-77ae6df841e3",
+ "name": "EMILY HAINES & SOFT SKELETON",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "emily",
+   "haines",
+   "soft",
+   "skeleton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:435c1b0e-e85d-49bb-bb68-f3fe4f7efaa8",
+      "name": "Emily Haines & The Soft Skeleton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "our hell",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:435c1b0e-e85d-49bb-bb68-f3fe4f7efaa8",
+        "name": "Emily Haines & The Soft Skeleton"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "mostly waving",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:435c1b0e-e85d-49bb-bb68-f3fe4f7efaa8",
+        "name": "Emily Haines & The Soft Skeleton"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

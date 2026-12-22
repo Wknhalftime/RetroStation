@@ -1,0 +1,78 @@
+{
+ "id": "0d61c88c-3627-4343-b1f5-87ff00071e8a",
+ "name": "ASOBI SEKSU",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "asobi",
+   "seksu"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cc433a77-176b-4d02-857b-2bfb68b3219c",
+      "name": "Asobi Seksu"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "walk on the moon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc433a77-176b-4d02-857b-2bfb68b3219c",
+        "name": "Asobi Seksu"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "im happy but you dont like",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc433a77-176b-4d02-857b-2bfb68b3219c",
+        "name": "Asobi Seksu"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "ed7012ec-3934-48a0-8464-1813a9de94f0",
+ "name": "OTIS REDDING",
+ "plays": 1819,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "otis",
+   "redding"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:82b1f5fd-cd31-41a9-b5d4-7e33f0eb9751",
+      "name": "Otis Redding"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sittin on the dock of the",
+    "acts": 1,
+    "holder": "mbid:e8bee5d1-a3a5-4c1a-ada4-f1ca22101e84",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82b1f5fd-cd31-41a9-b5d4-7e33f0eb9751",
+        "name": "Otis Redding"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "try a little tenderness",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:82b1f5fd-cd31-41a9-b5d4-7e33f0eb9751",
+        "name": "Otis Redding"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

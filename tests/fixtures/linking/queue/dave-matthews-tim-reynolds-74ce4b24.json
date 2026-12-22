@@ -1,0 +1,129 @@
+{
+ "id": "74ce4b24-2a5f-4082-ac35-c6107e9adebf",
+ "name": "DAVE MATTHEWS/TIM REYNOLDS",
+ "plays": 51,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dave",
+   "matthews",
+   "tim",
+   "reynolds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:07e748f1-075e-428d-85dc-ce3be434e906",
+      "name": "Dave Matthews Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "band"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "tripping billies",
+      "acts": 1
+     },
+     {
+      "title": "crash into me",
+      "acts": 2
+     },
+     {
+      "title": "what would you say",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:9c92d62c-1d8b-404e-8766-e4d9300486e5",
+      "name": "Dave Matthews & Tim Reynolds"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tripping billies",
+    "acts": 1,
+    "holder": "mbid:07e748f1-075e-428d-85dc-ce3be434e906",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c92d62c-1d8b-404e-8766-e4d9300486e5",
+        "name": "Dave Matthews & Tim Reynolds"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:07e748f1-075e-428d-85dc-ce3be434e906",
+        "name": "Dave Matthews Band"
+       },
+       {
+        "key": "mbid:4ebefe60-3a9b-42a6-a5c5-27b85b76583f",
+        "name": "Tim Reynolds"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "typical situation",
+    "acts": 1,
+    "holder": "mbid:07e748f1-075e-428d-85dc-ce3be434e906",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c92d62c-1d8b-404e-8766-e4d9300486e5",
+        "name": "Dave Matthews & Tim Reynolds"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "7e6f7cd8-de8e-45d3-ac9f-e11176a0ed52",
+ "name": "PINBACK",
+ "plays": 27,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pinback"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1f16a425-2606-4137-a6b7-234b6dabe037",
+      "name": "Pinback"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "afk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1f16a425-2606-4137-a6b7-234b6dabe037",
+        "name": "Pinback"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "fortress",
+    "acts": 1,
+    "holder": "mbid:60a23fda-a440-4ab9-a344-7dfdd2ed341a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1f16a425-2606-4137-a6b7-234b6dabe037",
+        "name": "Pinback"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

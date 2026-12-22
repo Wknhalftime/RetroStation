@@ -1,0 +1,62 @@
+{
+ "id": "c9faffa8-65bd-4542-90e0-a3e22ccb2419",
+ "name": "MORRIS ALBERT",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "morris",
+   "albert"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fb09fcfb-8bba-4efb-8b23-332fba448fc1",
+      "name": "Morris Albert"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "feelings",
+    "acts": 1,
+    "holder": "mbid:23a03e33-a603-404e-bcbf-2c00159d7067",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb09fcfb-8bba-4efb-8b23-332fba448fc1",
+        "name": "Morris Albert"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

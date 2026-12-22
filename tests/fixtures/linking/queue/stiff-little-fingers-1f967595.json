@@ -1,0 +1,80 @@
+{
+ "id": "1f967595-f5b4-41de-ac7f-3b6addb12e51",
+ "name": "STIFF LITTLE FINGERS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stiff",
+   "little",
+   "fingers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:022865bc-84c9-4002-b6c1-d5fc6e12b7d8",
+      "name": "Stiff Little Fingers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "alternative ulster",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:022865bc-84c9-4002-b6c1-d5fc6e12b7d8",
+        "name": "Stiff Little Fingers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "suspect device",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:022865bc-84c9-4002-b6c1-d5fc6e12b7d8",
+        "name": "Stiff Little Fingers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

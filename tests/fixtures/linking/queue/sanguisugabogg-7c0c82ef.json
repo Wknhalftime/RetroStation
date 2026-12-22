@@ -1,0 +1,123 @@
+{
+ "id": "7c0c82ef-d524-4819-9cac-026337929023",
+ "name": "Sanguisugabogg",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sanguisugabogg"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fae4dcff-5687-4ed2-a3f3-df6bd0506432",
+      "name": "Sanguisugabogg"
+     },
+     {
+      "key": "mbid:47a9a488-a721-4d0e-88bc-2452701fb9c9",
+      "name": "Defeated Sanity"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "defeated",
+      "sanity"
+     ],
+     "bystanders": [
+      "mbid:47a9a488-a721-4d0e-88bc-2452701fb9c9"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:fae4dcff-5687-4ed2-a3f3-df6bd0506432",
+      "name": "Sanguisugabogg"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "abhorrent contraception",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fae4dcff-5687-4ed2-a3f3-df6bd0506432",
+        "name": "Sanguisugabogg"
+       },
+       {
+        "key": "mbid:47a9a488-a721-4d0e-88bc-2452701fb9c9",
+        "name": "Defeated Sanity"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "dragged by a truck",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fae4dcff-5687-4ed2-a3f3-df6bd0506432",
+        "name": "Sanguisugabogg"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "pissed",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fae4dcff-5687-4ed2-a3f3-df6bd0506432",
+        "name": "Sanguisugabogg"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "06553194-ad7e-46c5-857e-f79624f74e88",
+ "name": "RAUL MALO",
+ "plays": 53,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "raul",
+   "malo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a9ab6062-6a41-4206-aaaa-09eee3ee9126",
+      "name": "Raul Malo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "every little thing about you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a9ab6062-6a41-4206-aaaa-09eee3ee9126",
+        "name": "Raul Malo"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "youre only lonely",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a9ab6062-6a41-4206-aaaa-09eee3ee9126",
+        "name": "Raul Malo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "c7ecffe2-67d2-4b73-8e1f-ed2ccc85fdbc",
+ "name": "SILVERSTEIN",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "silverstein"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d89de379-665d-425c-b2e9-41b95d1edb36",
+      "name": "Silverstein"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ultraviolet",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d89de379-665d-425c-b2e9-41b95d1edb36",
+        "name": "Silverstein"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "infinite f aaron gillespie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d89de379-665d-425c-b2e9-41b95d1edb36",
+        "name": "Silverstein"
+       },
+       {
+        "key": "mbid:0c3db5f8-372a-4825-9e31-decf2d176333",
+        "name": "Aaron Gillespie"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d89de379-665d-425c-b2e9-41b95d1edb36",
+        "name": "Silverstein"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

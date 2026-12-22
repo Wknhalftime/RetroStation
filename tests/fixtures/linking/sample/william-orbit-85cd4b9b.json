@@ -1,0 +1,93 @@
+{
+ "id": "85cd4b9b-33ea-4600-ae19-72e037163fef",
+ "name": "WILLIAM ORBIT",
+ "plays": 188,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:a7412cd0-e0b8-4fa1-8d24-75bb92a84946": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "william",
+   "orbit"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a7412cd0-e0b8-4fa1-8d24-75bb92a84946",
+      "name": "William Orbit"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "water from a vine leaf",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a7412cd0-e0b8-4fa1-8d24-75bb92a84946",
+        "name": "William Orbit"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:214d84a5-e9e5-4432-af95-8c84da7ba4c0",
+        "name": "Beth Orton"
+       },
+       {
+        "key": "mbid:a7412cd0-e0b8-4fa1-8d24-75bb92a84946",
+        "name": "William Orbit"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "colours from nowhere",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a7412cd0-e0b8-4fa1-8d24-75bb92a84946",
+        "name": "William Orbit"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

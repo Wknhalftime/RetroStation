@@ -1,0 +1,78 @@
+{
+ "id": "438e8514-fdfb-4aac-a312-b95cf3061fec",
+ "name": "JUD NEWCOMB",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jud",
+   "newcomb"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7a27e973-3580-4d86-bef0-9af428e8c1e4",
+      "name": "Jud Newcomb"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "baby lets break the rules",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7a27e973-3580-4d86-bef0-9af428e8c1e4",
+        "name": "Jud Newcomb"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "damaged goods",
+    "acts": 1,
+    "holder": "mbid:dc083bd6-41a3-436e-9e0a-28b4dc773820",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7a27e973-3580-4d86-bef0-9af428e8c1e4",
+        "name": "Jud Newcomb"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

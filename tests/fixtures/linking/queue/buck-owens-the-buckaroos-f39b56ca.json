@@ -1,0 +1,72 @@
+{
+ "id": "f39b56ca-2d05-4381-b861-196005ed931f",
+ "name": "BUCK OWENS & THE BUCKAROOS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "buck",
+   "owens",
+   "buckaroos"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:13cb0fb4-7f7f-4116-a282-905c675c39ef",
+      "name": "Buck Owens"
+     },
+     {
+      "key": "mbid:7f06d419-4b14-452b-8334-616a9533e856",
+      "name": "The Buckaroos"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i wouldnt live in new york",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:13cb0fb4-7f7f-4116-a282-905c675c39ef",
+        "name": "Buck Owens"
+       },
+       {
+        "key": "mbid:7f06d419-4b14-452b-8334-616a9533e856",
+        "name": "The Buckaroos"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

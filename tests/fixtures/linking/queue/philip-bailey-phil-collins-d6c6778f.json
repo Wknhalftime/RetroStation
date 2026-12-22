@@ -1,0 +1,103 @@
+{
+ "id": "d6c6778f-660c-41d6-bb60-33957e52fca9",
+ "name": "PHILIP BAILEY/PHIL COLLINS",
+ "plays": 1775,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "philip",
+   "bailey",
+   "phil",
+   "collins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f4b25300-be93-49bc-9d44-15f9de480f50",
+      "name": "Philip Bailey"
+     },
+     {
+      "key": "mbid:401c3991-b76b-499d-8082-9f2df958ef78",
+      "name": "Phil Collins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "easy lover",
+      "acts": 2
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:401c3991-b76b-499d-8082-9f2df958ef78",
+      "name": "Phil Collins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "easy lover",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "easy lover",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4b25300-be93-49bc-9d44-15f9de480f50",
+        "name": "Philip Bailey"
+       },
+       {
+        "key": "mbid:401c3991-b76b-499d-8082-9f2df958ef78",
+        "name": "Phil Collins"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

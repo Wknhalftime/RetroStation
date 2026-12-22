@@ -1,0 +1,32 @@
+{
+ "id": "dd758906-f15b-4e9e-b93f-865ef8b25be9",
+ "name": "ISAAC JAMES",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "isaac",
+   "james"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "hey",
+    "acts": 1,
+    "holder": "mbid:8bfac288-ccc5-448d-9573-c33ea2aa5c30",
+    "hits": []
+   }
+  ]
+ }
+}

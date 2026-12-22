@@ -1,0 +1,130 @@
+{
+ "id": "437a6887-f203-4f30-aa35-ea019c2d6823",
+ "name": "LADYSMITH BLACK MAMBAZO",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ladysmith",
+   "black",
+   "mambazo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c1982570-8efb-4cf7-bb5b-c9c026c0e8f4",
+      "name": "Ladysmith Black Mambazo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:05517043-ff78-4988-9c22-88c68588ebb9",
+      "name": "Paul Simon"
+     },
+     {
+      "key": "mbid:c1982570-8efb-4cf7-bb5b-c9c026c0e8f4",
+      "name": "Ladysmith Black Mambazo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "paul",
+      "simon"
+     ],
+     "bystanders": [
+      "mbid:05517043-ff78-4988-9c22-88c68588ebb9"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "homeless",
+    "acts": 1,
+    "holder": "mbid:05517043-ff78-4988-9c22-88c68588ebb9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c1982570-8efb-4cf7-bb5b-c9c026c0e8f4",
+        "name": "Ladysmith Black Mambazo"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "diamonds on the soles of her",
+    "acts": 1,
+    "holder": "mbid:05517043-ff78-4988-9c22-88c68588ebb9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05517043-ff78-4988-9c22-88c68588ebb9",
+        "name": "Paul Simon"
+       },
+       {
+        "key": "mbid:c1982570-8efb-4cf7-bb5b-c9c026c0e8f4",
+        "name": "Ladysmith Black Mambazo"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c1982570-8efb-4cf7-bb5b-c9c026c0e8f4",
+        "name": "Ladysmith Black Mambazo"
+       },
+       {
+        "key": "mbid:b3ae82c2-e60b-4551-a76d-6620f1b456aa",
+        "name": "Melissa Etheridge"
+       },
+       {
+        "key": "mbid:a9f0fc9f-13a0-47aa-a7c3-f2d78013f7b6",
+        "name": "Joe McBride"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

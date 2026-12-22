@@ -1,0 +1,78 @@
+{
+ "id": "72939c98-6bbe-433c-9fba-f9586061006f",
+ "name": "ENSLAVED",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:29bb04d6-5602-464c-8577-f55a27511b27": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "enslaved"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:29bb04d6-5602-464c-8577-f55a27511b27",
+      "name": "Enslaved"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "riitiir",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29bb04d6-5602-464c-8577-f55a27511b27",
+        "name": "Enslaved"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the dead stare",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29bb04d6-5602-464c-8577-f55a27511b27",
+        "name": "Enslaved"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

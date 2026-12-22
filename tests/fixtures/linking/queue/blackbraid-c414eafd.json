@@ -1,0 +1,76 @@
+{
+ "id": "c414eafd-d5f5-4d78-9f0f-def1b136545d",
+ "name": "BLACKBRAID",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blackbraid"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e3a90a6a-4121-4c75-97e4-89d4c217717b",
+      "name": "Blackbraid"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "moss covered bones on the altar of the moon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e3a90a6a-4121-4c75-97e4-89d4c217717b",
+        "name": "Blackbraid"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the river of time flows through me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e3a90a6a-4121-4c75-97e4-89d4c217717b",
+        "name": "Blackbraid"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

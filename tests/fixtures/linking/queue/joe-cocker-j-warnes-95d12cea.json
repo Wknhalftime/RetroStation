@@ -1,0 +1,74 @@
+{
+ "id": "95d12cea-1ce8-42a4-8d3d-f590bd08c0ea",
+ "name": "JOE COCKER/J WARNES",
+ "plays": 85,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "cocker",
+   "j",
+   "warnes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:32f2d6bd-c22b-42cf-a7bc-0c4b48cd2bcb",
+      "name": "Joe Cocker"
+     },
+     {
+      "key": "mbid:2f140aa6-b99b-4f79-ae33-96018af87fa3",
+      "name": "Jennifer Warnes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "up where we belong",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:32f2d6bd-c22b-42cf-a7bc-0c4b48cd2bcb",
+        "name": "Joe Cocker"
+       },
+       {
+        "key": "mbid:2f140aa6-b99b-4f79-ae33-96018af87fa3",
+        "name": "Jennifer Warnes"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

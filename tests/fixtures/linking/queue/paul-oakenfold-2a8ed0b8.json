@@ -1,0 +1,121 @@
+{
+ "id": "2a8ed0b8-a4d3-4d96-9e18-58c8bbb9af24",
+ "name": "PAUL OAKENFOLD",
+ "plays": 598,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "oakenfold"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7bf1f441-ccf1-4258-9797-07c8d16eb44c",
+      "name": "Paul Oakenfold"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "starry eyed surprise",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7bf1f441-ccf1-4258-9797-07c8d16eb44c",
+        "name": "Paul Oakenfold"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7bf1f441-ccf1-4258-9797-07c8d16eb44c",
+        "name": "Paul Oakenfold"
+       },
+       {
+        "key": "mbid:05d48096-60b8-46df-8503-811771d8abc6",
+        "name": "Shifty Shellshock"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7bf1f441-ccf1-4258-9797-07c8d16eb44c",
+        "name": "Paul Oakenfold"
+       },
+       {
+        "key": "mbid:05d48096-60b8-46df-8503-811771d8abc6",
+        "name": "Shifty Shellshock"
+       },
+       {
+        "key": "mbid:b0eedd87-72dd-409c-9a6c-990211d0d46f",
+        "name": "T.C."
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "ready steady go",
+    "acts": 1,
+    "holder": "mbid:b7c8b4be-833b-4545-bfa2-87d09e61282f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7bf1f441-ccf1-4258-9797-07c8d16eb44c",
+        "name": "Paul Oakenfold"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7bf1f441-ccf1-4258-9797-07c8d16eb44c",
+        "name": "Paul Oakenfold"
+       },
+       {
+        "key": "mbid:dd645505-0fa8-4705-b9ba-faee33580375",
+        "name": "Asher D"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

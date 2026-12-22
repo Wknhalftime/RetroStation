@@ -1,0 +1,68 @@
+{
+ "id": "42103053-6449-43ac-a054-0fdea44ac820",
+ "name": "STONE HORSES",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stone",
+   "horses"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:38f33d52-9a67-48d0-8a97-fd27389d730a",
+      "name": "Stone Horses"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "free remix",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "reckless ways",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:38f33d52-9a67-48d0-8a97-fd27389d730a",
+        "name": "Stone Horses"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "7ee13d2d-54e8-41fe-a6df-1f7fcb03c966",
+ "name": "GUERILLA BLACK",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "guerilla",
+   "black"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5c43b28d-5be1-4e84-89f5-95611a6073bc",
+      "name": "Guerilla Black"
+     },
+     {
+      "key": "mbid:bd1f2f64-67ec-4711-87e6-34b7f5dda1ba",
+      "name": "Jazze Pha"
+     },
+     {
+      "key": "mbid:99d4a7bd-198c-4561-b87b-0cc162a43669",
+      "name": "Brooke Valentine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jazze",
+      "pha",
+      "brooke",
+      "valentine"
+     ],
+     "bystanders": [
+      "mbid:99d4a7bd-198c-4561-b87b-0cc162a43669",
+      "mbid:bd1f2f64-67ec-4711-87e6-34b7f5dda1ba"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "guerilla nasty",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c43b28d-5be1-4e84-89f5-95611a6073bc",
+        "name": "Guerilla Black"
+       },
+       {
+        "key": "mbid:bd1f2f64-67ec-4711-87e6-34b7f5dda1ba",
+        "name": "Jazze Pha"
+       },
+       {
+        "key": "mbid:99d4a7bd-198c-4561-b87b-0cc162a43669",
+        "name": "Brooke Valentine"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5c43b28d-5be1-4e84-89f5-95611a6073bc",
+        "name": "Guerilla Black"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

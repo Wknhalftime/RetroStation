@@ -1,0 +1,90 @@
+{
+ "id": "4b35deb1-5c7c-47fd-a71c-5f3ef871f1fb",
+ "name": "CONSOLIDATED",
+ "plays": 27,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "consolidated"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:502d686d-a74c-4a09-ba74-8d919a13b684",
+      "name": "Consolidated"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you suck",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:502d686d-a74c-4a09-ba74-8d919a13b684",
+        "name": "Consolidated"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:502d686d-a74c-4a09-ba74-8d919a13b684",
+        "name": "Consolidated"
+       },
+       {
+        "key": "mbid:320f71cd-a18a-4639-bf5a-1de4ef9e682e",
+        "name": "Yeastie Girlz"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2d0ec174-2bff-4f46-ae1b-dfea0ed9391c",
+        "name": "dEUS"
+       },
+       {
+        "key": "mbid:502d686d-a74c-4a09-ba74-8d919a13b684",
+        "name": "Consolidated"
+       },
+       {
+        "key": "mbid:320f71cd-a18a-4639-bf5a-1de4ef9e682e",
+        "name": "Yeastie Girlz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

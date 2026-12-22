@@ -1,0 +1,62 @@
+{
+ "id": "e303c48c-2648-4947-acb5-4425ff557e87",
+ "name": "LARRY FINNEGAN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "larry",
+   "finnegan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cd693b0e-aee6-4831-81dc-536907b6b323",
+      "name": "Larry Finnegan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dear one",
+    "acts": 1,
+    "holder": "mbid:42a8f507-8412-4611-854f-926571049fa0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cd693b0e-aee6-4831-81dc-536907b6b323",
+        "name": "Larry Finnegan"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "fbea28ed-8e26-40b3-81f6-b90b4c033d27",
+ "name": "FULL SCALE",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "full",
+   "scale"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e3af1c99-b986-492e-b912-9011eb1dbcc6",
+      "name": "Full Scale"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "party political",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e3af1c99-b986-492e-b912-9011eb1dbcc6",
+        "name": "Full Scale"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "feel it",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e3af1c99-b986-492e-b912-9011eb1dbcc6",
+        "name": "Full Scale"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e3af1c99-b986-492e-b912-9011eb1dbcc6",
+        "name": "Full Scale"
+       },
+       {
+        "key": "mbid:bcc6871f-b185-4c31-a6cb-3ff55f26a8ee",
+        "name": "Clint Boge"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

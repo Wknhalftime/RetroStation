@@ -1,0 +1,101 @@
+{
+ "id": "36171bbc-df98-4868-b9a5-811da5b3162d",
+ "name": "GENE CLARK",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gene",
+   "clark"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2b6f3780-6fb6-42c2-95bb-5e080772e38c",
+      "name": "Gene Clark"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mr tambourine man",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2b6f3780-6fb6-42c2-95bb-5e080772e38c",
+        "name": "Gene Clark"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2b6f3780-6fb6-42c2-95bb-5e080772e38c",
+        "name": "Gene Clark"
+       },
+       {
+        "key": "mbid:068e411c-fa59-49b6-b3cb-6cd090812dcc",
+        "name": "Chris Hillman"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6ec7336b-a56a-4b5d-bcec-575d2b8ed4e1",
+        "name": "Roger McGuinn"
+       },
+       {
+        "key": "mbid:2b6f3780-6fb6-42c2-95bb-5e080772e38c",
+        "name": "Gene Clark"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2b6f3780-6fb6-42c2-95bb-5e080772e38c",
+        "name": "Gene Clark"
+       },
+       {
+        "key": "mbid:ffc860ad-acfd-4184-bd79-900fa28053db",
+        "name": "The Firebyrds"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

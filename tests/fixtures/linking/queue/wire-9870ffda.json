@@ -1,0 +1,94 @@
+{
+ "id": "9870ffda-67e3-4a79-8f80-cd8693fb32e2",
+ "name": "WIRE",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wire"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7f2a8098-50e3-451c-8696-c5d9f64f4762",
+      "name": "Wire"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ahead",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f2a8098-50e3-451c-8696-c5d9f64f4762",
+        "name": "Wire"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e46cc1a1-c9e4-48b1-a838-456c8d0ed1b6",
+        "name": "The High Wire"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ddc15a81-6e19-4aea-ba96-b8c1ba717cfa",
+        "name": "Talkin Wire"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "in vivo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f2a8098-50e3-451c-8696-c5d9f64f4762",
+        "name": "Wire"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

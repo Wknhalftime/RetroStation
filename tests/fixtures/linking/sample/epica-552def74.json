@@ -1,0 +1,78 @@
+{
+ "id": "552def74-a94b-48ca-b8e4-247725e0de91",
+ "name": "Epica",
+ "plays": 4,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:21985b14-1b0d-44fe-b357-310b29bba510": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "epica"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:21985b14-1b0d-44fe-b357-310b29bba510",
+      "name": "Epica"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cross the divide",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21985b14-1b0d-44fe-b357-310b29bba510",
+        "name": "Epica"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "cry for the moon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21985b14-1b0d-44fe-b357-310b29bba510",
+        "name": "Epica"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

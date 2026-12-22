@@ -1,0 +1,80 @@
+{
+ "id": "5c632646-7893-4d80-bed9-4130f712fea5",
+ "name": "BRENTON WOOD",
+ "plays": 469,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:bc86d48c-5393-4436-bb5d-2c214d07a676": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brenton",
+   "wood"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bc86d48c-5393-4436-bb5d-2c214d07a676",
+      "name": "Brenton Wood"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gimme little sign",
+    "acts": 1,
+    "holder": "mbid:d9714061-0e25-4610-9fe5-5d8512582ecb",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc86d48c-5393-4436-bb5d-2c214d07a676",
+        "name": "Brenton Wood"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "the oogum boogum song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc86d48c-5393-4436-bb5d-2c214d07a676",
+        "name": "Brenton Wood"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

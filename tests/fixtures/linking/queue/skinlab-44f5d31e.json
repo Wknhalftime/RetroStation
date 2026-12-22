@@ -1,0 +1,76 @@
+{
+ "id": "44f5d31e-3cc7-4319-b556-123e1559c741",
+ "name": "SKINLAB",
+ "plays": 31,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "skinlab"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:83e32d32-fee5-45de-a4b6-b49956a069eb",
+      "name": "Skinlab"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "slave the way",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83e32d32-fee5-45de-a4b6-b49956a069eb",
+        "name": "Skinlab"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "in for the kill",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83e32d32-fee5-45de-a4b6-b49956a069eb",
+        "name": "Skinlab"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

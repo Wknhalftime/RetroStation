@@ -1,0 +1,60 @@
+{
+ "id": "81dbcbe0-9f74-48dc-86af-3993f73eba50",
+ "name": "REBEL MEETS REBEL",
+ "plays": 123,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rebel",
+   "meets",
+   "rebel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3619a3ab-a31a-45f4-8b8f-2f29cc7ca8d5",
+      "name": "Rebel Meets Rebel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "get outta my life",
+      "acts": 1
+     },
+     {
+      "title": "heart worn highway",
+      "acts": 1
+     },
+     {
+      "title": "nothin to lose",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

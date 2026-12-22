@@ -1,0 +1,27 @@
+{
+ "id": "a2668df0-db8d-4aaa-8262-89fa2a2b4799",
+ "name": "BONNIE RAITT/CHARLES BROWN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bonnie",
+   "raitt",
+   "charles",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

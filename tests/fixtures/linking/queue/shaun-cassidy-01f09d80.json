@@ -1,0 +1,84 @@
+{
+ "id": "01f09d80-542f-400a-8cc1-33c750f961da",
+ "name": "SHAUN CASSIDY",
+ "plays": 554,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shaun",
+   "cassidy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:df9ed132-5b6a-4e7d-a468-033cffc21947",
+      "name": "Shaun Cassidy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "da doo ron ron",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:df9ed132-5b6a-4e7d-a468-033cffc21947",
+        "name": "Shaun Cassidy"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "thats rocknroll",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "hey deanie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:df9ed132-5b6a-4e7d-a468-033cffc21947",
+        "name": "Shaun Cassidy"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

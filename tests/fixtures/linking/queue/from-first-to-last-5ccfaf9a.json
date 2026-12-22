@@ -1,0 +1,132 @@
+{
+ "id": "5ccfaf9a-e61f-4ee6-a682-20a3f39fa900",
+ "name": "FROM FIRST TO LAST",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "from",
+   "first",
+   "to",
+   "last"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7f36c2ba-a338-402f-861f-390229bfae04",
+      "name": "From First to Last"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:7f36c2ba-a338-402f-861f-390229bfae04",
+      "name": "From First to Last"
+     },
+     {
+      "key": "mbid:08b24fae-6114-4af4-a10f-054e09ffc5b9",
+      "name": "Kellin Quinn"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "kellin",
+      "quinn"
+     ],
+     "bystanders": [
+      "mbid:08b24fae-6114-4af4-a10f-054e09ffc5b9"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "make war f sonny moore",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f36c2ba-a338-402f-861f-390229bfae04",
+        "name": "From First to Last"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "mirror soul",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f36c2ba-a338-402f-861f-390229bfae04",
+        "name": "From First to Last"
+       },
+       {
+        "key": "mbid:08b24fae-6114-4af4-a10f-054e09ffc5b9",
+        "name": "Kellin Quinn"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "worlds away",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f36c2ba-a338-402f-861f-390229bfae04",
+        "name": "From First to Last"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "2a57b173-df0f-47fd-a6cf-22cad30f645d",
+ "name": "TOM JONES/CARDIGANS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tom",
+   "jones",
+   "cardigans"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

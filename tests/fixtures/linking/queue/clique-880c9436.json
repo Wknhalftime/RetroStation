@@ -1,0 +1,60 @@
+{
+ "id": "880c9436-6a8b-4e14-a3df-db4179bcba93",
+ "name": "CLIQUE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "clique"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4c282e68-e30e-4d7c-b59f-86dbf82ce049",
+      "name": "The Clique"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sugar on sunday",
+    "acts": 1,
+    "holder": "mbid:a13c01e2-7739-4b25-af65-38e2fcb560e2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4c282e68-e30e-4d7c-b59f-86dbf82ce049",
+        "name": "The Clique"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

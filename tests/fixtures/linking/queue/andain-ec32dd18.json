@@ -1,0 +1,60 @@
+{
+ "id": "ec32dd18-65eb-420f-bd9e-aa66df4e9fbb",
+ "name": "ANDAIN",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "andain"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3b40b4f6-070c-4433-86ff-c57c71046456",
+      "name": "Andain"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "beautiful things",
+    "acts": 1,
+    "holder": "mbid:62b914a7-d775-4bb4-bb5e-d46e7df115b5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3b40b4f6-070c-4433-86ff-c57c71046456",
+        "name": "Andain"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

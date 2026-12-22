@@ -1,0 +1,27 @@
+{
+ "id": "4f2d1709-2b21-44f6-a711-7a7afac369dc",
+ "name": "STEVE LAWRENCE / EYDIE GORME",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "steve",
+   "lawrence",
+   "eydie",
+   "gorme"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

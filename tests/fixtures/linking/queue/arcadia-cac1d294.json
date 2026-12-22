@@ -1,0 +1,85 @@
+{
+ "id": "cac1d294-d34a-410a-817e-9e2a222250c4",
+ "name": "ARCADIA",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "arcadia"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0f4e6cc8-8a38-4741-b344-9d388def0060",
+      "name": "Arcadia"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "election day",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f4e6cc8-8a38-4741-b344-9d388def0060",
+        "name": "Arcadia"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:b3540c51-e46d-44e8-9b80-0b38a286d35e",
+        "name": "Arcadia"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "goodbye is forever",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f4e6cc8-8a38-4741-b344-9d388def0060",
+        "name": "Arcadia"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

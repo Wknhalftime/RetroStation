@@ -1,0 +1,62 @@
+{
+ "id": "d2533c00-f376-434f-aa18-bd65c3f0874a",
+ "name": "EARL KING",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "earl",
+   "king"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0ad58e2b-51d9-4c6b-a609-2804246b70da",
+      "name": "Earl King"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "trick bag",
+    "acts": 1,
+    "holder": "mbid:96b1d906-0fda-406d-beb6-19c6758998df",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0ad58e2b-51d9-4c6b-a609-2804246b70da",
+        "name": "Earl King"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

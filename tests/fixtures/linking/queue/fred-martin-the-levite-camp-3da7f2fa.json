@@ -1,0 +1,34 @@
+{
+ "id": "3da7f2fa-7498-4a6f-8ac1-68ec46a25625",
+ "name": "FRED MARTIN & THE LEVITE CAMP",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fred",
+   "martin",
+   "levite",
+   "camp"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "world in motion yes we can can",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

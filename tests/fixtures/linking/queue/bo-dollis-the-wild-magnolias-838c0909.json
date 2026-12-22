@@ -1,0 +1,76 @@
+{
+ "id": "838c0909-1194-46f4-a601-17b30145206b",
+ "name": "BO DOLLIS & THE WILD MAGNOLIAS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bo",
+   "dollis",
+   "wild",
+   "magnolias"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:65a7cd15-d698-4d71-8353-9fbe90666ea0",
+      "name": "Bo Dollis, Jr."
+     },
+     {
+      "key": "mbid:db0a8f0a-ddb4-4fd3-908a-ae28045f7ed4",
+      "name": "The Wild Magnolias"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jr"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "handa wanda",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:65a7cd15-d698-4d71-8353-9fbe90666ea0",
+        "name": "Bo Dollis, Jr."
+       },
+       {
+        "key": "mbid:db0a8f0a-ddb4-4fd3-908a-ae28045f7ed4",
+        "name": "The Wild Magnolias"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

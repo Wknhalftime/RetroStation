@@ -1,0 +1,64 @@
+{
+ "id": "cdbff67f-faf6-4d92-8a1b-042876d6c026",
+ "name": "SNIFF 'N' THE TEARS",
+ "plays": 121,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sniff",
+   "n",
+   "tears"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d8bf60ce-d2af-4125-bf19-2b19d6d0c807",
+      "name": "Sniff ’n’ the Tears"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "drivers seat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d8bf60ce-d2af-4125-bf19-2b19d6d0c807",
+        "name": "Sniff ’n’ the Tears"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

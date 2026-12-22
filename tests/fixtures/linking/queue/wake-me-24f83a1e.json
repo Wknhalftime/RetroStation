@@ -1,0 +1,62 @@
+{
+ "id": "24f83a1e-b1c1-4fb4-a808-166688507f1b",
+ "name": "WAKE ME",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wake",
+   "me"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7c824cc8-d6c1-487e-8309-cbc6c61f0fe0",
+      "name": "Wake Me"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "losing hope",
+    "acts": 1,
+    "holder": "mbid:ff6e677f-91dd-4986-a174-8db0474b1799",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7c824cc8-d6c1-487e-8309-cbc6c61f0fe0",
+        "name": "Wake Me"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

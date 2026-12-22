@@ -1,0 +1,78 @@
+{
+ "id": "193e860a-cd53-4354-8507-8a071f8ece2b",
+ "name": "THE DIRTY NIL",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dirty",
+   "nil"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:039ab342-efb8-472e-817c-5800d3a70493",
+      "name": "The Dirty Nil"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thats what heaven feels like",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:039ab342-efb8-472e-817c-5800d3a70493",
+        "name": "The Dirty Nil"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "hit the lights",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:039ab342-efb8-472e-817c-5800d3a70493",
+        "name": "The Dirty Nil"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

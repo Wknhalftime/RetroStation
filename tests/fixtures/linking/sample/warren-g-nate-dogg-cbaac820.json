@@ -1,0 +1,61 @@
+{
+ "id": "cbaac820-fbe9-471a-9f82-b59f9a349068",
+ "name": "WARREN G/NATE DOGG",
+ "plays": 1,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:405528df-2632-4730-80fc-83e775a97651": "right",
+  "mbid:85d7666c-d3ce-4e2c-8b1b-f20db7cdae4f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "warren",
+   "g",
+   "nate",
+   "dogg"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:85d7666c-d3ce-4e2c-8b1b-f20db7cdae4f",
+      "name": "Warren G"
+     },
+     {
+      "key": "mbid:405528df-2632-4730-80fc-83e775a97651",
+      "name": "Nate Dogg"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "regulate",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

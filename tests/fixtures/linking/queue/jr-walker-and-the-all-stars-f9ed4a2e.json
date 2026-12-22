@@ -1,0 +1,82 @@
+{
+ "id": "f9ed4a2e-64d6-4e40-baa7-0cd353e059d5",
+ "name": "JR. WALKER AND THE ALL STARS",
+ "plays": 223,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jr",
+   "walker",
+   "all",
+   "stars"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:07d78001-dde0-489c-9281-d2fa98a85de4",
+      "name": "Jr. Walker & The All Stars"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what does it take to win",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07d78001-dde0-489c-9281-d2fa98a85de4",
+        "name": "Jr. Walker & The All Stars"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "shotgun",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07d78001-dde0-489c-9281-d2fa98a85de4",
+        "name": "Jr. Walker & The All Stars"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

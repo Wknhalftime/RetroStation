@@ -1,0 +1,78 @@
+{
+ "id": "20287642-9458-4670-9ba1-6173c2586370",
+ "name": "ROYAL GUARDSMEN",
+ "plays": 275,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "royal",
+   "guardsmen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cfda1625-4de4-4a46-adab-c80b43828f27",
+      "name": "The Royal Guardsmen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "snoopys christmas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cfda1625-4de4-4a46-adab-c80b43828f27",
+        "name": "The Royal Guardsmen"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "snoopy vs the red baron",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cfda1625-4de4-4a46-adab-c80b43828f27",
+        "name": "The Royal Guardsmen"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

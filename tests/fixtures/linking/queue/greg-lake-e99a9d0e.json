@@ -1,0 +1,83 @@
+{
+ "id": "e99a9d0e-3112-4d14-8365-07b723469b84",
+ "name": "GREG LAKE",
+ "plays": 48,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "greg",
+   "lake"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6e2fdea5-8960-46ec-8a05-41b7eec3b2a9",
+      "name": "Greg Lake"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i believe in father christmas",
+    "acts": 1,
+    "holder": "mbid:03e39569-c546-4512-8c6d-f8a8283ec3d1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6e2fdea5-8960-46ec-8a05-41b7eec3b2a9",
+        "name": "Greg Lake"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6e2fdea5-8960-46ec-8a05-41b7eec3b2a9",
+        "name": "Greg Lake"
+       },
+       {
+        "key": "mbid:12fffb1f-39af-4efe-9426-92e05bb651d1",
+        "name": "Ian Anderson"
+       },
+       {
+        "key": "mbid:f2927615-5c03-419d-8437-142d0b465187",
+        "name": "Dave Arch"
+       },
+       {
+        "key": "mbid:8e5f4c50-6912-4c18-929d-ea9773fdc69f",
+        "name": "Florian Opahle"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "dc33be61-6668-46b8-be74-7b8cc6e991e9",
+ "name": "YOUNG PEOPLE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "young",
+   "people"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a2604ad0-272f-47b4-9e3a-b49a09a3fa38",
+      "name": "Young People"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "night of the hunter",
+    "acts": 1,
+    "holder": "mbid:d8354b38-e942-4c89-ba93-29323432abc3",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a2604ad0-272f-47b4-9e3a-b49a09a3fa38",
+        "name": "Young People"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "forget",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a2604ad0-272f-47b4-9e3a-b49a09a3fa38",
+        "name": "Young People"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

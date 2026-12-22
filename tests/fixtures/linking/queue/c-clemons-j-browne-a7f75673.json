@@ -1,0 +1,107 @@
+{
+ "id": "a7f75673-5e8c-4d1f-bb4e-64115379430b",
+ "name": "C. CLEMONS/J. BROWNE",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "c",
+   "clemons",
+   "j",
+   "browne"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7e4bfa5f-a8b8-4fb0-81b5-f74f6ac72133",
+      "name": "Clarence Clemons"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "youre a friend of mine",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:7e4bfa5f-a8b8-4fb0-81b5-f74f6ac72133",
+      "name": "Clarence Clemons"
+     },
+     {
+      "key": "mbid:88527d26-7496-47c5-8358-ebdb1868a90f",
+      "name": "Jackson Browne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "youre a friend of mine",
+    "acts": 1,
+    "holder": "mbid:7e4bfa5f-a8b8-4fb0-81b5-f74f6ac72133",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7e4bfa5f-a8b8-4fb0-81b5-f74f6ac72133",
+        "name": "Clarence Clemons"
+       },
+       {
+        "key": "mbid:88527d26-7496-47c5-8358-ebdb1868a90f",
+        "name": "Jackson Browne"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c2f71f85-cce3-42e2-92e1-43c7bd725d9b",
+        "name": "Clarence Clemons And Jackson Browne"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

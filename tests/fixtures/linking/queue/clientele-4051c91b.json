@@ -1,0 +1,76 @@
+{
+ "id": "4051c91b-7944-4b8b-a855-b07af113b106",
+ "name": "CLIENTELE",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "clientele"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6b66dd3a-d88b-4732-bc13-359d8964b7f2",
+      "name": "The Clientele"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my own face inside the trees",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6b66dd3a-d88b-4732-bc13-359d8964b7f2",
+        "name": "The Clientele"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "winter on victoria street",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6b66dd3a-d88b-4732-bc13-359d8964b7f2",
+        "name": "The Clientele"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

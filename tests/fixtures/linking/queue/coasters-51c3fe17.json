@@ -1,0 +1,76 @@
+{
+ "id": "51c3fe17-4a84-4abf-88a1-46b2ff9c26e7",
+ "name": "COASTERS",
+ "plays": 103,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "coasters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c174f353-4666-4dfb-af54-5cc70b8afd55",
+      "name": "The Coasters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "poison ivy",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c174f353-4666-4dfb-af54-5cc70b8afd55",
+        "name": "The Coasters"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "yakety yak",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c174f353-4666-4dfb-af54-5cc70b8afd55",
+        "name": "The Coasters"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "id": "884680b2-b350-4ed1-8c80-d9a86cdab328",
+ "name": "BRANDON FLOWERS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brandon",
+   "flowers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5b9dc76b-8574-4cb5-9496-ab1bc0d35c29",
+      "name": "Brandon Flowers"
+     },
+     {
+      "key": "mbid:f75b39e7-05b3-40d7-892c-a1f14592adcb",
+      "name": "Dhani Harrison"
+     },
+     {
+      "key": "mbid:3c2b6648-d3b9-4fdd-ba0a-ad608b53c2f8",
+      "name": "Jonathan Bates"
+     },
+     {
+      "key": "mbid:7746d775-9550-4360-b8d5-c37bd448ce01",
+      "name": "“Weird Al” Yankovic"
+     },
+     {
+      "key": "mbid:0c797235-ac6f-46e9-a8bd-d0c5956831ce",
+      "name": "Britt Daniel"
+     },
+     {
+      "key": "mbid:3605db12-f361-4bbf-8aba-e258ad310561",
+      "name": "Wayne Coyne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "dhani",
+      "harrison",
+      "jonathan",
+      "bates",
+      "weird",
+      "al",
+      "yankovic",
+      "britt",
+      "daniel",
+      "wayne",
+      "coyne"
+     ],
+     "bystanders": [
+      "mbid:0c797235-ac6f-46e9-a8bd-d0c5956831ce",
+      "mbid:3605db12-f361-4bbf-8aba-e258ad310561",
+      "mbid:3c2b6648-d3b9-4fdd-ba0a-ad608b53c2f8",
+      "mbid:7746d775-9550-4360-b8d5-c37bd448ce01",
+      "mbid:f75b39e7-05b3-40d7-892c-a1f14592adcb"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "handle with care f various",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5b9dc76b-8574-4cb5-9496-ab1bc0d35c29",
+        "name": "Brandon Flowers"
+       },
+       {
+        "key": "mbid:f75b39e7-05b3-40d7-892c-a1f14592adcb",
+        "name": "Dhani Harrison"
+       },
+       {
+        "key": "mbid:3c2b6648-d3b9-4fdd-ba0a-ad608b53c2f8",
+        "name": "Jonathan Bates"
+       },
+       {
+        "key": "mbid:7746d775-9550-4360-b8d5-c37bd448ce01",
+        "name": "“Weird Al” Yankovic"
+       },
+       {
+        "key": "mbid:0c797235-ac6f-46e9-a8bd-d0c5956831ce",
+        "name": "Britt Daniel"
+       },
+       {
+        "key": "mbid:3605db12-f361-4bbf-8aba-e258ad310561",
+        "name": "Wayne Coyne"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

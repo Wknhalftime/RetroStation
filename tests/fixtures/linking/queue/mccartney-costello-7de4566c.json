@@ -1,0 +1,73 @@
+{
+ "id": "7de4566c-218a-437e-b7c7-b6ae898c1c6e",
+ "name": "MCCARTNEY/COSTELLO",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mccartney",
+   "costello"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+      "name": "Paul McCartney"
+     },
+     {
+      "key": "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba",
+      "name": "Elvis Costello"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "paul",
+      "elvis"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one after 909",
+    "acts": 1,
+    "holder": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+        "name": "Paul McCartney"
+       },
+       {
+        "key": "mbid:8a338e06-d182-46f2-bd16-30a09bc840ba",
+        "name": "Elvis Costello"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

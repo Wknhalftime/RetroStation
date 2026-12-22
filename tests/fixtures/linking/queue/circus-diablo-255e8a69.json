@@ -1,0 +1,68 @@
+{
+ "id": "255e8a69-6d32-4f91-ac3f-eeb2c2fa26a4",
+ "name": "CIRCUS DIABLO",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "circus",
+   "diablo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:877f5179-607d-4a27-8361-439e4e851504",
+      "name": "Circus Diablo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pretty vacant",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "red sun rising",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:877f5179-607d-4a27-8361-439e4e851504",
+        "name": "Circus Diablo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

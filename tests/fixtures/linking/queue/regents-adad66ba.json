@@ -1,0 +1,60 @@
+{
+ "id": "adad66ba-eea3-4dae-8928-17ba6f574efb",
+ "name": "REGENTS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "regents"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:79efd6b5-9a82-48df-968b-9b417d355583",
+      "name": "The Regents"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "barbara ann",
+    "acts": 1,
+    "holder": "mbid:ebfc1398-8d96-47e3-82c3-f782abcdb13d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:79efd6b5-9a82-48df-968b-9b417d355583",
+        "name": "The Regents"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

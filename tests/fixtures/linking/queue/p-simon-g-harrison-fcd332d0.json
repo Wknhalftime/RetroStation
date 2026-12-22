@@ -1,0 +1,27 @@
+{
+ "id": "fcd332d0-24a3-45f3-8d46-238a31e37de1",
+ "name": "P. SIMON/G. HARRISON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "p",
+   "simon",
+   "g",
+   "harrison"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

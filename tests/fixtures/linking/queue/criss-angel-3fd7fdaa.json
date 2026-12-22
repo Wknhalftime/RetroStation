@@ -1,0 +1,85 @@
+{
+ "id": "3fd7fdaa-2296-4f3e-855c-7d2d5d9c8b24",
+ "name": "CRISS ANGEL",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "criss",
+   "angel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:06cbaecf-fb0d-4fa3-aba4-b73e4876a480",
+      "name": "Criss Angel"
+     },
+     {
+      "key": "mbid:34aa5493-185d-40b3-a2e3-9b1ec22a1f28",
+      "name": "Sully"
+     },
+     {
+      "key": "mbid:4ec9e51f-0467-4137-b2e7-f70402cb5565",
+      "name": "Nuno Bettencourt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "sully",
+      "nuno",
+      "bettencourt"
+     ],
+     "bystanders": [
+      "mbid:34aa5493-185d-40b3-a2e3-9b1ec22a1f28",
+      "mbid:4ec9e51f-0467-4137-b2e7-f70402cb5565"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mf2",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:06cbaecf-fb0d-4fa3-aba4-b73e4876a480",
+        "name": "Criss Angel"
+       },
+       {
+        "key": "mbid:34aa5493-185d-40b3-a2e3-9b1ec22a1f28",
+        "name": "Sully"
+       },
+       {
+        "key": "mbid:4ec9e51f-0467-4137-b2e7-f70402cb5565",
+        "name": "Nuno Bettencourt"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "af516326-9315-41f5-9628-85b9c6011553",
+ "name": "HANOI ROCKS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hanoi",
+   "rocks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fca2e3b9-d29c-4b41-bde9-0ea5fd279843",
+      "name": "Hanoi Rocks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "beer and a cigarette",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fca2e3b9-d29c-4b41-bde9-0ea5fd279843",
+        "name": "Hanoi Rocks"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "boulevard of broken dreams",
+    "acts": 1,
+    "holder": "mbid:084308bd-1654-436f-ba03-df6697104e19",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fca2e3b9-d29c-4b41-bde9-0ea5fd279843",
+        "name": "Hanoi Rocks"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

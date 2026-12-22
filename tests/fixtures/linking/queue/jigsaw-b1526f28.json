@@ -1,0 +1,69 @@
+{
+ "id": "b1526f28-3740-4987-a261-80c439b67f36",
+ "name": "JIGSAW",
+ "plays": 306,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jigsaw"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:76212840-c096-4ba9-9f17-9ce4722a4bf1",
+      "name": "Jigsaw"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sky high",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:76212840-c096-4ba9-9f17-9ce4722a4bf1",
+        "name": "Jigsaw"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:52621b2a-e6f0-4577-bb80-329048b30e1a",
+        "name": "Jigsaw Puzzle"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

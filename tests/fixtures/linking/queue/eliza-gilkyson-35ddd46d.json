@@ -1,0 +1,78 @@
+{
+ "id": "35ddd46d-671c-493e-85e1-7fb92dd6b54a",
+ "name": "ELIZA GILKYSON",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eliza",
+   "gilkyson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5a7534b-20a7-46cd-a0e2-dd16d41824da",
+      "name": "Eliza Gilkyson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "man of god",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5a7534b-20a7-46cd-a0e2-dd16d41824da",
+        "name": "Eliza Gilkyson"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "paradise hotel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5a7534b-20a7-46cd-a0e2-dd16d41824da",
+        "name": "Eliza Gilkyson"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

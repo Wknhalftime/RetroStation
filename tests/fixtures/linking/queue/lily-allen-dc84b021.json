@@ -1,0 +1,132 @@
+{
+ "id": "dc84b021-d7d0-4edf-8f28-de87127f7eda",
+ "name": "LILY ALLEN",
+ "plays": 260,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lily",
+   "allen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d",
+      "name": "Lily Allen"
+     },
+     {
+      "key": "mbid:01f8343c-06e2-4f05-a137-f8ea7efa85c4",
+      "name": "Mick Jones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "mick",
+      "jones"
+     ],
+     "bystanders": [
+      "mbid:01f8343c-06e2-4f05-a137-f8ea7efa85c4"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d",
+      "name": "Lily Allen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "whod have known 5 oclock",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "straight to hell f mick jones",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d",
+        "name": "Lily Allen"
+       },
+       {
+        "key": "mbid:01f8343c-06e2-4f05-a137-f8ea7efa85c4",
+        "name": "Mick Jones"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "ldn",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d",
+        "name": "Lily Allen"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "not big",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6e0c7c0e-cba5-4c2c-a652-38f71ef5785d",
+        "name": "Lily Allen"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

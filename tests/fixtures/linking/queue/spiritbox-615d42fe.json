@@ -1,0 +1,64 @@
+{
+ "id": "615d42fe-64fb-4ed0-b429-8d30cd66142a",
+ "name": "SPIRITBOX",
+ "plays": 684,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "spiritbox"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9c935736-7530-41e4-b776-1dbcf534c061",
+      "name": "Spiritbox"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "perfect soul",
+      "acts": 1
+     },
+     {
+      "title": "soft spine",
+      "acts": 1
+     },
+     {
+      "title": "no loss no love",
+      "acts": 1
+     },
+     {
+      "title": "ride the wave",
+      "acts": 1
+     },
+     {
+      "title": "fata morgana",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

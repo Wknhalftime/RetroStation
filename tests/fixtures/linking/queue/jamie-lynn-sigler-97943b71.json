@@ -1,0 +1,63 @@
+{
+ "id": "97943b71-3897-415d-b4dd-8c534211e4f9",
+ "name": "JAMIE LYNN SIGLER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jamie",
+   "lynn",
+   "sigler"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f633eb1e-ed76-4a20-897f-8b39f7854bf9",
+      "name": "Jamie-Lynn Sigler"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cry baby",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f633eb1e-ed76-4a20-897f-8b39f7854bf9",
+        "name": "Jamie-Lynn Sigler"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

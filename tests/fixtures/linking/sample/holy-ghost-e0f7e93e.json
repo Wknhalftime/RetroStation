@@ -1,0 +1,89 @@
+{
+ "id": "e0f7e93e-c901-47b0-b857-91a0ece0825f",
+ "name": "HOLY GHOST",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:3c0d5463-6688-4f4a-8273-a191657d8084": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "holy",
+   "ghost"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3c0d5463-6688-4f4a-8273-a191657d8084",
+      "name": "Holy Ghost!"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i will come back",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3c0d5463-6688-4f4a-8273-a191657d8084",
+        "name": "Holy Ghost!"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f79e2ea8-c6ee-4e9c-8a91-6678b18e393a",
+        "name": "Holy Ghost Inc."
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "okay",
+    "acts": 1,
+    "holder": "mbid:c6aafab4-8298-4332-a601-c89a1a4661b4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3c0d5463-6688-4f4a-8273-a191657d8084",
+        "name": "Holy Ghost!"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

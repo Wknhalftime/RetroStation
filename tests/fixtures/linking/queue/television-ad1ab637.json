@@ -1,0 +1,76 @@
+{
+ "id": "ad1ab637-8414-46fd-945c-8e90ab5a4fff",
+ "name": "TELEVISION",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "television"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:490bde43-5edb-4a93-b3b3-7a0465fd8909",
+      "name": "Television"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "see no evil",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:490bde43-5edb-4a93-b3b3-7a0465fd8909",
+        "name": "Television"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "marquee moon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:490bde43-5edb-4a93-b3b3-7a0465fd8909",
+        "name": "Television"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

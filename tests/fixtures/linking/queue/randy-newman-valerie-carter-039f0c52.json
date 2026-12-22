@@ -1,0 +1,74 @@
+{
+ "id": "039f0c52-7ede-44da-98bc-a5e3a4ee3d6b",
+ "name": "RANDY NEWMAN/VALERIE CARTER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "randy",
+   "newman",
+   "valerie",
+   "carter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:da7bb7d8-557d-4635-9ca1-e6e985525bd5",
+      "name": "Randy Newman"
+     },
+     {
+      "key": "mbid:a20a94ac-1e50-4fa7-a370-053875fce6ad",
+      "name": "Valerie Carter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sailin shoes",
+    "acts": 1,
+    "holder": "mbid:9b106beb-12b5-4525-8025-42e295a2b90a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:da7bb7d8-557d-4635-9ca1-e6e985525bd5",
+        "name": "Randy Newman"
+       },
+       {
+        "key": "mbid:a20a94ac-1e50-4fa7-a370-053875fce6ad",
+        "name": "Valerie Carter"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

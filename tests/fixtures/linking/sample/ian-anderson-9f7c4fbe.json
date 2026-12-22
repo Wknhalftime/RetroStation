@@ -1,0 +1,140 @@
+{
+ "id": "9f7c4fbe-4468-4f3a-af95-c5643da38cc2",
+ "name": "IAN ANDERSON",
+ "plays": 23,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:12fffb1f-39af-4efe-9426-92e05bb651d1": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ian",
+   "anderson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:12fffb1f-39af-4efe-9426-92e05bb651d1",
+      "name": "Ian Anderson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "calliandra shade",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:12fffb1f-39af-4efe-9426-92e05bb651d1",
+        "name": "Ian Anderson"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:12fffb1f-39af-4efe-9426-92e05bb651d1",
+        "name": "Ian Anderson"
+       },
+       {
+        "key": "mbid:488c7e63-b396-49bf-add3-4cc19bc75e87",
+        "name": "Neue Philharmonie Frankfurt"
+       },
+       {
+        "key": "mbid:7d53fcb9-4189-4bb1-a8cb-9fd29d1b87c1",
+        "name": "John O’Hara"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "locomotive breath",
+    "acts": 1,
+    "holder": "mbid:ece57992-dc2e-4f67-a269-fa43626c1a3d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:12fffb1f-39af-4efe-9426-92e05bb651d1",
+        "name": "Ian Anderson"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:38712b4c-0fd4-4c65-8c7a-45676fecc973",
+        "name": "London Symphony Orchestra"
+       },
+       {
+        "key": "mbid:12fffb1f-39af-4efe-9426-92e05bb651d1",
+        "name": "Ian Anderson"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:12fffb1f-39af-4efe-9426-92e05bb651d1",
+        "name": "Ian Anderson"
+       },
+       {
+        "key": "mbid:488c7e63-b396-49bf-add3-4cc19bc75e87",
+        "name": "Neue Philharmonie Frankfurt"
+       },
+       {
+        "key": "mbid:7d53fcb9-4189-4bb1-a8cb-9fd29d1b87c1",
+        "name": "John O’Hara"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f70d0854-4347-489d-9e0b-54463aa2fd87",
+        "name": "Carducci String Quartet"
+       },
+       {
+        "key": "mbid:12fffb1f-39af-4efe-9426-92e05bb651d1",
+        "name": "Ian Anderson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "c70a5a05-4400-455b-9f6b-2b6931dacb14",
+ "name": "1990S",
+ "plays": 8,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:007dbf51-6ee0-4038-8e90-94a954e25ca3": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "1990s"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:007dbf51-6ee0-4038-8e90-94a954e25ca3",
+      "name": "1990s"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "vondelpark",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:007dbf51-6ee0-4038-8e90-94a954e25ca3",
+        "name": "1990s"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "59",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:007dbf51-6ee0-4038-8e90-94a954e25ca3",
+        "name": "1990s"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

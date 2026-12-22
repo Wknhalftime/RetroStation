@@ -1,0 +1,78 @@
+{
+ "id": "cdd246a6-f09c-4e08-a9fe-62dd7b294323",
+ "name": "PLEASURE CLUB",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pleasure",
+   "club"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8ba804ca-f4ac-4b42-82ba-dd99512b570e",
+      "name": "Pleasure Club"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "here comes the trick",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8ba804ca-f4ac-4b42-82ba-dd99512b570e",
+        "name": "Pleasure Club"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "hey hey hey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8ba804ca-f4ac-4b42-82ba-dd99512b570e",
+        "name": "Pleasure Club"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

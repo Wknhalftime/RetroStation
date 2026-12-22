@@ -1,0 +1,62 @@
+{
+ "id": "3d74325e-2496-4110-86f3-ab09509d8d08",
+ "name": "Venomous Concept",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "venomous",
+   "concept"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5185e76-0ba3-4d04-98f1-f6f8b6cccf75",
+      "name": "Venomous Concept"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fractured",
+    "acts": 1,
+    "holder": "mbid:24282e0e-08ed-4181-8ff4-025270e84404",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5185e76-0ba3-4d04-98f1-f6f8b6cccf75",
+        "name": "Venomous Concept"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

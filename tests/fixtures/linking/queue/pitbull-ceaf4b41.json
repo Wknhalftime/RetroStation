@@ -1,0 +1,155 @@
+{
+ "id": "ceaf4b41-39b3-4692-a819-6fdac7dedaae",
+ "name": "PITBULL",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pitbull"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d262ea27-3ffe-40f7-b922-85c42d625e67",
+      "name": "Pitbull"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:d262ea27-3ffe-40f7-b922-85c42d625e67",
+      "name": "Pitbull"
+     },
+     {
+      "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+      "name": "Lil Jon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "lil",
+      "jon"
+     ],
+     "bystanders": [
+      "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "culo f lil jon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d262ea27-3ffe-40f7-b922-85c42d625e67",
+        "name": "Pitbull"
+       },
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d262ea27-3ffe-40f7-b922-85c42d625e67",
+        "name": "Pitbull"
+       },
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       },
+       {
+        "key": "mbid:a1b20750-6757-4bf6-8235-4e1fc45cc46b",
+        "name": "Mr. Vegas"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       },
+       {
+        "key": "mbid:d262ea27-3ffe-40f7-b922-85c42d625e67",
+        "name": "Pitbull"
+       },
+       {
+        "key": "mbid:c3da3346-2643-48a7-93cd-011f6834b3d7",
+        "name": "Sean Paul"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d262ea27-3ffe-40f7-b922-85c42d625e67",
+        "name": "Pitbull"
+       },
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       },
+       {
+        "key": "mbid:ff06ecc0-72a5-4a81-a253-d840d9aefb32",
+        "name": "Ivy Queen"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d262ea27-3ffe-40f7-b922-85c42d625e67",
+        "name": "Pitbull"
+       },
+       {
+        "key": "mbid:bc1b5c95-e6d6-46b5-957a-5e8908b02c1e",
+        "name": "Lil’ Kim"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

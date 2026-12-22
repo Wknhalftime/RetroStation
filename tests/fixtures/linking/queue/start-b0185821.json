@@ -1,0 +1,72 @@
+{
+ "id": "b0185821-95c1-4bc4-9b09-7a06b3ad8261",
+ "name": "START",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "start"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8b8e9e06-af2d-4865-b1d9-40c3ad1de60a",
+      "name": "Start"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "death via satellite",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "gorgeous",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "the 1234",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8b8e9e06-af2d-4865-b1d9-40c3ad1de60a",
+        "name": "Start"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

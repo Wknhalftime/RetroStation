@@ -1,0 +1,78 @@
+{
+ "id": "d61180e1-ee51-4db5-95bc-df1d4c6abe23",
+ "name": "THE PARLOR MOB",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "parlor",
+   "mob"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ced64a4-1731-43c2-aaed-dbb3725fab9d",
+      "name": "The Parlor Mob"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "carnival of crows",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ced64a4-1731-43c2-aaed-dbb3725fab9d",
+        "name": "The Parlor Mob"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "everything youre breathing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ced64a4-1731-43c2-aaed-dbb3725fab9d",
+        "name": "The Parlor Mob"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

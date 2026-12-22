@@ -1,0 +1,76 @@
+{
+ "id": "1ccf7e38-ce55-42a1-bd6d-98be28799054",
+ "name": "SPANIELS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "spaniels"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cdbb6951-f2b3-4bee-8d74-b5282f58f798",
+      "name": "The Spaniels"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "goodnite sweetheart goodnite",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cdbb6951-f2b3-4bee-8d74-b5282f58f798",
+        "name": "The Spaniels"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "you gave me piece of mind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cdbb6951-f2b3-4bee-8d74-b5282f58f798",
+        "name": "The Spaniels"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "f4c68fbf-9a77-454a-beb1-6d8b598647f3",
+ "name": "TONY CAMILLO'S BAZUKA",
+ "plays": 174,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tony",
+   "camillos",
+   "bazuka"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c0ddda88-052a-4243-887f-37a4428ab654",
+      "name": "Bazuka"
+     }
+    ],
+    "fit": {
+     "explained": [
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dynomite",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c0ddda88-052a-4243-887f-37a4428ab654",
+        "name": "Bazuka"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:aee14f6d-ecbd-499b-a441-fe5b5273a673",
+        "name": "Tony Camillo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

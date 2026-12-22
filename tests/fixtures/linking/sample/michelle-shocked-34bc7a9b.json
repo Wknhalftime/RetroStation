@@ -1,0 +1,80 @@
+{
+ "id": "34bc7a9b-63aa-44d5-a696-e1e62ab71dc4",
+ "name": "MICHELLE SHOCKED",
+ "plays": 110,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:e2f41b6e-7045-44e8-86bf-deee758532e2": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "michelle",
+   "shocked"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e2f41b6e-7045-44e8-86bf-deee758532e2",
+      "name": "Michelle Shocked"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "come a long way",
+    "acts": 1,
+    "holder": "mbid:f41490ce-fe39-435d-86c0-ab5ce098b423",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e2f41b6e-7045-44e8-86bf-deee758532e2",
+        "name": "Michelle Shocked"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "if love was a train",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e2f41b6e-7045-44e8-86bf-deee758532e2",
+        "name": "Michelle Shocked"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

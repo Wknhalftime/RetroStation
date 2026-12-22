@@ -1,0 +1,81 @@
+{
+ "id": "b64b1239-d7b4-4fd1-bad9-e4dbbec5f74d",
+ "name": "METALLICA & THE S.F. SYMPHONY",
+ "plays": 474,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "metallica",
+   "sf",
+   "symphony"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "all within my hands s and m2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "anesthesia pullings and m2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "enter sandman s and m2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "for whom the bell tolls s and m2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "halo on fire s and m2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "no leaf clover s and m2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "nothing else matters s and m2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "the day that never comess and m2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "the unforgiven iii s and m2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

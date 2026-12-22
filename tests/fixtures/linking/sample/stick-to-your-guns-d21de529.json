@@ -1,0 +1,84 @@
+{
+ "id": "d21de529-3596-4027-813a-9e6ee9598ad7",
+ "name": "STICK TO YOUR GUNS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:07ef6bdd-20c8-4f2b-ac87-463f65b90768": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stick",
+   "to",
+   "your",
+   "guns"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:07ef6bdd-20c8-4f2b-ac87-463f65b90768",
+      "name": "Stick to Your Guns"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "severed forever",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07ef6bdd-20c8-4f2b-ac87-463f65b90768",
+        "name": "Stick to Your Guns"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "beyond the sun",
+    "acts": 1,
+    "holder": "mbid:adc0f033-95c2-4e0b-87bc-c23ed3f26ce6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07ef6bdd-20c8-4f2b-ac87-463f65b90768",
+        "name": "Stick to Your Guns"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

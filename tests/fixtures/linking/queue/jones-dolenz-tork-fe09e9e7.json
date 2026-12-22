@@ -1,0 +1,84 @@
+{
+ "id": "fe09e9e7-458c-4d45-8c90-767ce750fcca",
+ "name": "JONES/DOLENZ/TORK",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jones",
+   "dolenz",
+   "tork"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4f87267a-928f-4955-aff1-d756b13ebea7",
+      "name": "Peter Tork"
+     },
+     {
+      "key": "mbid:e97b6d05-3020-48e2-ac8b-29b71add512b",
+      "name": "Micky Dolenz"
+     },
+     {
+      "key": "mbid:5a4e3b36-1755-4176-97d3-72e0dc8e9289",
+      "name": "Davy Jones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "peter",
+      "micky",
+      "davy"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "christmas is my time of year",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4f87267a-928f-4955-aff1-d756b13ebea7",
+        "name": "Peter Tork"
+       },
+       {
+        "key": "mbid:e97b6d05-3020-48e2-ac8b-29b71add512b",
+        "name": "Micky Dolenz"
+       },
+       {
+        "key": "mbid:5a4e3b36-1755-4176-97d3-72e0dc8e9289",
+        "name": "Davy Jones"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

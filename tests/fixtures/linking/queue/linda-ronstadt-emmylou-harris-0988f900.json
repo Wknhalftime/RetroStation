@@ -1,0 +1,58 @@
+{
+ "id": "0988f900-c419-480a-9391-76ecf4142c1b",
+ "name": "LINDA RONSTADT/EMMYLOU HARRIS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "linda",
+   "ronstadt",
+   "emmylou",
+   "harris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+      "name": "Linda Ronstadt"
+     },
+     {
+      "key": "mbid:35ef61ca-43db-4772-ba27-0489e9ebcb69",
+      "name": "Emmylou Harris"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "sweet spot",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

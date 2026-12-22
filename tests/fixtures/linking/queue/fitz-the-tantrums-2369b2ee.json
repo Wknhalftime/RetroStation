@@ -1,0 +1,91 @@
+{
+ "id": "2369b2ee-3670-42ec-a8b2-6fb6b69c6338",
+ "name": "FITZ & THE TANTRUMS",
+ "plays": 118,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fitz",
+   "tantrums"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8560d4e8-05e2-4c20-980b-ad2db445dd5d",
+      "name": "Fitz and the Tantrums"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "handclap",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8560d4e8-05e2-4c20-980b-ad2db445dd5d",
+        "name": "Fitz and the Tantrums"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   },
+   {
+    "title": "out of my league",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8560d4e8-05e2-4c20-980b-ad2db445dd5d",
+        "name": "Fitz and the Tantrums"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8560d4e8-05e2-4c20-980b-ad2db445dd5d",
+        "name": "Fitz and the Tantrums"
+       },
+       {
+        "key": "mbid:488f8701-f6d5-42aa-bf81-fd515c4776b8",
+        "name": "Josh One"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

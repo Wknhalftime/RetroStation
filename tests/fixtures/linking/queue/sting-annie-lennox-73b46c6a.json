@@ -1,0 +1,72 @@
+{
+ "id": "73b46c6a-de89-42ef-8269-babb68513c99",
+ "name": "STING/ANNIE LENNOX",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sting",
+   "annie",
+   "lennox"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7944ed53-2a58-4035-9b93-140a71e41c34",
+      "name": "Sting"
+     },
+     {
+      "key": "mbid:3e30aebd-0557-4cfd-8fb9-3945afa5d72b",
+      "name": "Annie Lennox"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "well be together",
+    "acts": 1,
+    "holder": "mbid:7944ed53-2a58-4035-9b93-140a71e41c34",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7944ed53-2a58-4035-9b93-140a71e41c34",
+        "name": "Sting"
+       },
+       {
+        "key": "mbid:3e30aebd-0557-4cfd-8fb9-3945afa5d72b",
+        "name": "Annie Lennox"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

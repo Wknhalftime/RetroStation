@@ -1,0 +1,78 @@
+{
+ "id": "169593bf-1d90-4ff5-abbe-cd7e6a0039fa",
+ "name": "STEPHEN LYNCH",
+ "plays": 54,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stephen",
+   "lynch"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a9965383-6bdd-49a3-a4bb-4f8008b9d80e",
+      "name": "Stephen Lynch"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gay",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a9965383-6bdd-49a3-a4bb-4f8008b9d80e",
+        "name": "Stephen Lynch"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "lullaby divorce song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a9965383-6bdd-49a3-a4bb-4f8008b9d80e",
+        "name": "Stephen Lynch"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

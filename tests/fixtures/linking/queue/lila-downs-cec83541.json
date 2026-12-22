@@ -1,0 +1,108 @@
+{
+ "id": "cec83541-1684-4fb3-a670-1ea515bc7c18",
+ "name": "LILA DOWNS",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lila",
+   "downs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad29ae1c-2eda-4071-9dc8-31910e7e546c",
+      "name": "Lila Downs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cumbia del mole",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad29ae1c-2eda-4071-9dc8-31910e7e546c",
+        "name": "Lila Downs"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ad29ae1c-2eda-4071-9dc8-31910e7e546c",
+        "name": "Lila Downs"
+       },
+       {
+        "key": "mbid:3d6470bc-3929-4997-8ef0-56859fd0ab8a",
+        "name": "Niña Pastori"
+       },
+       {
+        "key": "mbid:3b840213-006b-4d13-8c50-0479f85cdf02",
+        "name": "Soledad"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ad29ae1c-2eda-4071-9dc8-31910e7e546c",
+        "name": "Lila Downs"
+       },
+       {
+        "key": "mbid:a767bd02-7ae3-4674-9198-25294e6db8ce",
+        "name": "La Misteriosa"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "el corrido de tacha",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad29ae1c-2eda-4071-9dc8-31910e7e546c",
+        "name": "Lila Downs"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

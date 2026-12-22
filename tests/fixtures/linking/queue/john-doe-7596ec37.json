@@ -1,0 +1,95 @@
+{
+ "id": "7596ec37-b0b4-4893-967e-d26f115f838b",
+ "name": "JOHN DOE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "john",
+   "doe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:804adff4-9f7b-49d9-9585-6c73fb33e5aa",
+      "name": "John Doe"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "only daddy thatll walk the",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:804adff4-9f7b-49d9-9585-6c73fb33e5aa",
+        "name": "John Doe"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "mama dont",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:804adff4-9f7b-49d9-9585-6c73fb33e5aa",
+        "name": "John Doe"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:804adff4-9f7b-49d9-9585-6c73fb33e5aa",
+        "name": "John Doe"
+       },
+       {
+        "key": "mbid:306ebc54-d11c-4bf4-9f37-27adc37d00b4",
+        "name": "Dave Alvin"
+       },
+       {
+        "key": "mbid:68478d7e-2e39-4bbf-bbc4-1093be22816a",
+        "name": "Veronica Jane"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

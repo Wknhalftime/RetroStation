@@ -1,0 +1,34 @@
+{
+ "id": "c08a02e7-3f43-4209-83e1-2d3d11a307fe",
+ "name": "Superlynx vs Saint Vitus",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "superlynx",
+   "vs",
+   "saint",
+   "vitus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "born too late",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

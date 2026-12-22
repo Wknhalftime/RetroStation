@@ -1,0 +1,113 @@
+{
+ "id": "cf7060fc-60ef-4e19-ae28-46c8fb310950",
+ "name": "YAZ",
+ "plays": 102,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:42922db2-2e80-44b8-9cdf-0b3a6634c124": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "yaz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:42922db2-2e80-44b8-9cdf-0b3a6634c124",
+      "name": "Yazoo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "situation",
+    "acts": 1,
+    "holder": "mbid:ac2d1c91-3667-46aa-9fe7-170ca7fce9e2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:42922db2-2e80-44b8-9cdf-0b3a6634c124",
+        "name": "Yazoo"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:666c6e61-d698-44e5-9b64-fedb34e6e49d",
+        "name": "Yaz"
+       },
+       {
+        "key": "mbid:093b79fc-d913-4580-8403-c2430f7a18ee",
+        "name": "François K"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:19c9c003-5239-4d29-9c89-42f1d03c90d9",
+        "name": "YAZ"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:666c6e61-d698-44e5-9b64-fedb34e6e49d",
+        "name": "Yaz"
+       },
+       {
+        "key": "mbid:69132a39-4ca1-4bc5-83e3-efd24c547d23",
+        "name": "Peter Rauhofer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "state farm",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:42922db2-2e80-44b8-9cdf-0b3a6634c124",
+        "name": "Yazoo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

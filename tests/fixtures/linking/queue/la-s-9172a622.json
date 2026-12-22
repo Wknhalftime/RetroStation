@@ -1,0 +1,60 @@
+{
+ "id": "9172a622-bdc2-4b5a-8938-08e1a2c3fcd0",
+ "name": "LA'S",
+ "plays": 179,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "las"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ff3e88b3-7354-4f30-967c-1a61ebc8c642",
+      "name": "The La’s"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "son of a gun",
+    "acts": 1,
+    "holder": "mbid:5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ff3e88b3-7354-4f30-967c-1a61ebc8c642",
+        "name": "The La’s"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "d7e61544-1a6a-49d2-a7cf-3af25f209db4",
+ "name": "TOMMY EMMANUEL",
+ "plays": 35,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tommy",
+   "emmanuel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:50c629c6-6f22-4bf9-a3c2-f2855e6704be",
+      "name": "Tommy Emmanuel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "antonellas birthday",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:50c629c6-6f22-4bf9-a3c2-f2855e6704be",
+        "name": "Tommy Emmanuel"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "lewis and clark",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:50c629c6-6f22-4bf9-a3c2-f2855e6704be",
+        "name": "Tommy Emmanuel"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fceacdb8-8e99-4f59-bba9-eb5b672bf104",
+        "name": "Dodi Battaglia"
+       },
+       {
+        "key": "mbid:50c629c6-6f22-4bf9-a3c2-f2855e6704be",
+        "name": "Tommy Emmanuel"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

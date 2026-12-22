@@ -1,0 +1,107 @@
+{
+ "id": "9316bf49-c745-45ab-8c6e-5de3af7d9b2c",
+ "name": "PAT METHENY",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pat",
+   "metheny"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7daac7f9-8fcc-485f-a14f-f8091d98cf25",
+      "name": "Pat Metheny"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "north to south east to west",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7daac7f9-8fcc-485f-a14f-f8091d98cf25",
+        "name": "Pat Metheny"
+       },
+       {
+        "key": "mbid:1f0cdc02-c8d5-4228-8227-37ec0c289b48",
+        "name": "Charlie Haden"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7daac7f9-8fcc-485f-a14f-f8091d98cf25",
+        "name": "Pat Metheny"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "ferry cross the mersey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7daac7f9-8fcc-485f-a14f-f8091d98cf25",
+        "name": "Pat Metheny"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "one quiet night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7daac7f9-8fcc-485f-a14f-f8091d98cf25",
+        "name": "Pat Metheny"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

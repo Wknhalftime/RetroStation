@@ -1,0 +1,72 @@
+{
+ "id": "4700bb76-d48e-455f-9235-21e726a18068",
+ "name": "Creeping Death/Corpsegrinder",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "creeping",
+   "death",
+   "corpsegrinder"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0be00607-ce75-41cb-b1c9-033f192739be",
+      "name": "Creeping Death"
+     },
+     {
+      "key": "mbid:2ded9132-ec61-4b79-9275-b3e0e534a5d5",
+      "name": "Corpsegrinder"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "intestinal wrap",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0be00607-ce75-41cb-b1c9-033f192739be",
+        "name": "Creeping Death"
+       },
+       {
+        "key": "mbid:2ded9132-ec61-4b79-9275-b3e0e534a5d5",
+        "name": "Corpsegrinder"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

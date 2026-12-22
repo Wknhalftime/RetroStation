@@ -1,0 +1,78 @@
+{
+ "id": "57373bfa-d862-4257-9b8c-c7fe283e31d2",
+ "name": "JENNIFER O'CONNOR",
+ "plays": 29,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jennifer",
+   "oconnor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8affed84-edc6-4e88-960f-d38ed7a0f771",
+      "name": "Jennifer O’Connor"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "exeter rhode island",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8affed84-edc6-4e88-960f-d38ed7a0f771",
+        "name": "Jennifer O’Connor"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "dirty city blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8affed84-edc6-4e88-960f-d38ed7a0f771",
+        "name": "Jennifer O’Connor"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

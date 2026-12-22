@@ -1,0 +1,76 @@
+{
+ "id": "927ec5b3-25fe-4065-9c76-b7108991d277",
+ "name": "MOGWAI",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mogwai"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d700b3f5-45af-4d02-95ed-57d301bda93e",
+      "name": "Mogwai"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "auto rock",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d700b3f5-45af-4d02-95ed-57d301bda93e",
+        "name": "Mogwai"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "glasgow mega snake",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d700b3f5-45af-4d02-95ed-57d301bda93e",
+        "name": "Mogwai"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

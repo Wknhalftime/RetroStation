@@ -1,0 +1,78 @@
+{
+ "id": "8e85b5cf-9422-4a51-8dc0-d5c54a453bb7",
+ "name": "SIMPLE KID",
+ "plays": 53,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "simple",
+   "kid"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eba0889d-f87f-4cb5-915d-bf21774b5367",
+      "name": "Simple Kid"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "average man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eba0889d-f87f-4cb5-915d-bf21774b5367",
+        "name": "Simple Kid"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "drugs",
+    "acts": 1,
+    "holder": "mbid:c1c4dcd3-78c4-44d8-9ad4-072facd11c82",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eba0889d-f87f-4cb5-915d-bf21774b5367",
+        "name": "Simple Kid"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

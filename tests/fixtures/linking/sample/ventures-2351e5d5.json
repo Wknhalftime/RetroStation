@@ -1,0 +1,78 @@
+{
+ "id": "2351e5d5-1911-4be4-9d97-2eb993288ddd",
+ "name": "VENTURES",
+ "plays": 466,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:b2cc8903-0077-4bef-8454-ac5cef53d126": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ventures"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b2cc8903-0077-4bef-8454-ac5cef53d126",
+      "name": "The Ventures"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "walk dont run",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b2cc8903-0077-4bef-8454-ac5cef53d126",
+        "name": "The Ventures"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   },
+   {
+    "title": "hawaii five o",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b2cc8903-0077-4bef-8454-ac5cef53d126",
+        "name": "The Ventures"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

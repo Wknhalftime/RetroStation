@@ -1,0 +1,75 @@
+{
+ "id": "35bf619e-12cc-4b2d-8a1d-c02141bb9c6d",
+ "name": "OSCAR MCLOLLIE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "oscar",
+   "mclollie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ba09deec-6968-44f7-8d4f-2ea3d28e18b2",
+      "name": "Oscar McLollie & His Honey Jumpers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "his",
+      "honey",
+      "jumpers"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dig that crazy santa claus",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba09deec-6968-44f7-8d4f-2ea3d28e18b2",
+        "name": "Oscar McLollie & His Honey Jumpers"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e3398842-912e-4fcd-ad31-4d7f8dd2880e",
+        "name": "Oscar McLollie"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

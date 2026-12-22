@@ -1,0 +1,62 @@
+{
+ "id": "5d4d174a-d9e3-4c30-bf24-1d5d2f328392",
+ "name": "BIG WILD",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "big",
+   "wild"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dc72d14d-28ce-4663-842c-f0b083b4a83f",
+      "name": "Big Wild"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "when i get there",
+    "acts": 1,
+    "holder": "mbid:e431014b-4256-4434-bf8a-1ef381a7150c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc72d14d-28ce-4663-842c-f0b083b4a83f",
+        "name": "Big Wild"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

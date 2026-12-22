@@ -1,0 +1,78 @@
+{
+ "id": "e6e7dc6a-76d8-4ec0-ba58-e792e0793e97",
+ "name": "BRETT DENNEN",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brett",
+   "dennen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9960700d-2017-40bd-b2d4-1d365d668c81",
+      "name": "Brett Dennen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "aint no reason",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9960700d-2017-40bd-b2d4-1d365d668c81",
+        "name": "Brett Dennen"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "there is so much more",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9960700d-2017-40bd-b2d4-1d365d668c81",
+        "name": "Brett Dennen"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "04c798a1-76d6-4ed6-989f-61182a79b879",
+ "name": "AMBOY DUKES/TED NUGENT",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "amboy",
+   "dukes",
+   "ted",
+   "nugent"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the great white buffalo",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "f2159812-69aa-4b07-a226-e100c59182a4",
+ "name": "STRANGELOVES",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "strangeloves"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6246c9e8-043e-4434-828c-18973fd4af6c",
+      "name": "The Strangeloves"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i want candy",
+    "acts": 1,
+    "holder": "mbid:2a81f398-647b-4580-b24c-d78b3103a27b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6246c9e8-043e-4434-828c-18973fd4af6c",
+        "name": "The Strangeloves"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

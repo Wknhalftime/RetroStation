@@ -1,0 +1,97 @@
+{
+ "id": "12cafb12-e5e3-402b-8b32-6f135a264372",
+ "name": "ULRICH SCHNAUSS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ulrich",
+   "schnauss"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:29f6333a-b4c8-4416-8fdf-598bcef1122a",
+      "name": "Ulrich Schnauss"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "passing by",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29f6333a-b4c8-4416-8fdf-598bcef1122a",
+        "name": "Ulrich Schnauss"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "knuddlemaus",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "nobodys home",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29f6333a-b4c8-4416-8fdf-598bcef1122a",
+        "name": "Ulrich Schnauss"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:29f6333a-b4c8-4416-8fdf-598bcef1122a",
+        "name": "Ulrich Schnauss"
+       },
+       {
+        "key": "mbid:a41f3a65-3843-49b2-a7fa-8ab9637b229d",
+        "name": "Shuffle Heads"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

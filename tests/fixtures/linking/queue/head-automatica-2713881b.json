@@ -1,0 +1,78 @@
+{
+ "id": "2713881b-0c63-4ea0-ad93-1f5d8e70614a",
+ "name": "HEAD AUTOMATICA",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "head",
+   "automatica"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5e94030f-c3c7-4777-a5af-5ecfbfc37bba",
+      "name": "Head Automatica"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "beating heart baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5e94030f-c3c7-4777-a5af-5ecfbfc37bba",
+        "name": "Head Automatica"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "please please please young",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5e94030f-c3c7-4777-a5af-5ecfbfc37bba",
+        "name": "Head Automatica"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

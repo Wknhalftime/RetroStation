@@ -1,0 +1,75 @@
+{
+ "id": "b08b5524-6f0d-4a07-ac69-c75228d56f11",
+ "name": "HOUND DOG TAYLOR/HOUSEROCKERS",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hound",
+   "dog",
+   "taylor",
+   "houserockers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:29e24d21-a213-4cfc-8115-54be1c43174e",
+      "name": "Hound Dog Taylor and the HouseRockers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "give me back my wig",
+    "acts": 1,
+    "holder": "mbid:f5426431-f490-4678-ad44-a75c71097bb4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29e24d21-a213-4cfc-8115-54be1c43174e",
+        "name": "Hound Dog Taylor and the HouseRockers"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3a798d75-8ae4-4198-bda3-3a9728a646f3",
+        "name": "Hound Dog Taylor"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

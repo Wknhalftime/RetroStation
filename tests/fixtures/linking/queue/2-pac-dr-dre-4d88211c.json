@@ -1,0 +1,65 @@
+{
+ "id": "4d88211c-d7f0-4c06-ac5e-109764ca11b4",
+ "name": "2 PAC/DR. DRE",
+ "plays": 814,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "2",
+   "pac",
+   "dr",
+   "dre"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "california love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:382f1005-e9ab-4684-afd4-0bdae4ee37f2",
+        "name": "2Pac"
+       },
+       {
+        "key": "mbid:5f6ab597-f57a-40da-be9e-adad48708203",
+        "name": "Dr. Dre"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8504de12-c628-4534-8485-e760ac7eacac",
+        "name": "2 Pac"
+       },
+       {
+        "key": "mbid:5f6ab597-f57a-40da-be9e-adad48708203",
+        "name": "Dr. Dre"
+       },
+       {
+        "key": "mbid:b224f13f-4811-41cc-8361-26fdb513e66e",
+        "name": "Vincent Thomas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

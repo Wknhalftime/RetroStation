@@ -1,0 +1,78 @@
+{
+ "id": "50b2f00f-d651-4d79-8a67-639ac19389d2",
+ "name": "BETTY EVERETT",
+ "plays": 401,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "betty",
+   "everett"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:beab6f53-4534-49d9-87a2-d01c0211b366",
+      "name": "Betty Everett"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shoop shoop song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:beab6f53-4534-49d9-87a2-d01c0211b366",
+        "name": "Betty Everett"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "youre no good",
+    "acts": 1,
+    "holder": "mbid:498f2581-be21-4eef-8756-fbb89d79b1c0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:beab6f53-4534-49d9-87a2-d01c0211b366",
+        "name": "Betty Everett"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

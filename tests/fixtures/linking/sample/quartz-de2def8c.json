@@ -1,0 +1,78 @@
+{
+ "id": "de2def8c-6ca8-4710-8d98-45b7377ce26a",
+ "name": "QUARTZ",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:bbb6d0c0-6359-4073-8582-e0accdbf8c7f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "quartz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bbb6d0c0-6359-4073-8582-e0accdbf8c7f",
+      "name": "Quartz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "charlie snow",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bbb6d0c0-6359-4073-8582-e0accdbf8c7f",
+        "name": "Quartz"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "stand up and fight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bbb6d0c0-6359-4073-8582-e0accdbf8c7f",
+        "name": "Quartz"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

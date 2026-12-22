@@ -1,0 +1,78 @@
+{
+ "id": "67996cc7-4eb7-4d55-9626-76682752382c",
+ "name": "ENGLISH BEAT",
+ "plays": 383,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "english",
+   "beat"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9727e632-c228-47f8-a7ae-398df94f00c7",
+      "name": "The Beat"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i confess",
+    "acts": 1,
+    "holder": "mbid:fc433b50-0061-4298-8beb-af6f51cbd677",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9727e632-c228-47f8-a7ae-398df94f00c7",
+        "name": "The Beat"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "save it for later",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9727e632-c228-47f8-a7ae-398df94f00c7",
+        "name": "The Beat"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

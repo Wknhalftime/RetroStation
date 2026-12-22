@@ -1,0 +1,78 @@
+{
+ "id": "e70383bc-fc48-4d1e-be6b-9a26aeb59dad",
+ "name": "WACO BROTHERS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "waco",
+   "brothers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b4322fe8-a43e-40a0-9728-52d6ee873bc8",
+      "name": "Waco Brothers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "do you think about me",
+    "acts": 1,
+    "holder": "mbid:70f0e309-5418-49b6-a130-666e2f76eecd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b4322fe8-a43e-40a0-9728-52d6ee873bc8",
+        "name": "Waco Brothers"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "new deal blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b4322fe8-a43e-40a0-9728-52d6ee873bc8",
+        "name": "Waco Brothers"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

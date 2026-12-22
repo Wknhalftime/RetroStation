@@ -1,0 +1,76 @@
+{
+ "id": "1fc7b40d-0ac5-4f8a-a396-6735e06f0590",
+ "name": "SOUNDS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sounds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad92dd9c-56ef-4443-b2c0-ff2f7d9cca49",
+      "name": "The Sounds"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "living in america",
+    "acts": 1,
+    "holder": "mbid:20ff3303-4fe2-4a47-a1b6-291e26aa3438",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad92dd9c-56ef-4443-b2c0-ff2f7d9cca49",
+        "name": "The Sounds"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "song with a mission",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad92dd9c-56ef-4443-b2c0-ff2f7d9cca49",
+        "name": "The Sounds"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "fb931586-8e1a-4e20-9235-ac3b61db34d0",
+ "name": "LEE ANDREWS AND THE HEARTS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lee",
+   "andrews",
+   "hearts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2032b70e-91b2-4202-9eac-a79245f5ecd1",
+      "name": "Lee Andrews & the Hearts"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bells of st mary",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2032b70e-91b2-4202-9eac-a79245f5ecd1",
+        "name": "Lee Andrews & the Hearts"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "tear drops",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2032b70e-91b2-4202-9eac-a79245f5ecd1",
+        "name": "Lee Andrews & the Hearts"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

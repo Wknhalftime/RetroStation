@@ -1,0 +1,80 @@
+{
+ "id": "6dd09efa-85a5-42b0-be3b-bdb4d6ad36dc",
+ "name": "BILL DEAL & RHONDELS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bill",
+   "deal",
+   "rhondels"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f44434ff-e70d-46df-8241-8409dce4059b",
+      "name": "Bill Deal & the Rhondels"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ive been hurt",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f44434ff-e70d-46df-8241-8409dce4059b",
+        "name": "Bill Deal & the Rhondels"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "what kind of fool do you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f44434ff-e70d-46df-8241-8409dce4059b",
+        "name": "Bill Deal & the Rhondels"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

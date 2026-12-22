@@ -1,0 +1,76 @@
+{
+ "id": "19ee54e7-7fe5-4582-8791-844fcf5b9520",
+ "name": "GALLERY",
+ "plays": 616,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gallery"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8ea8026e-ebf7-4c06-a1a6-8799e23c6464",
+      "name": "Gallery"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nice to be with you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8ea8026e-ebf7-4c06-a1a6-8799e23c6464",
+        "name": "Gallery"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   },
+   {
+    "title": "i believe in music",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8ea8026e-ebf7-4c06-a1a6-8799e23c6464",
+        "name": "Gallery"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

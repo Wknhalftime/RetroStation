@@ -1,0 +1,34 @@
+{
+ "id": "e6d2d400-455c-439a-881f-f1ecabf99db2",
+ "name": "Shadows Fall/Randy Blythe",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shadows",
+   "fall",
+   "randy",
+   "blythe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "king of nothing",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "cff326d7-0bb7-43fc-8f06-a23481451bef",
+ "name": "ZARA LARSSON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "zara",
+   "larsson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:134e6410-6954-45d1-bd4a-0f2d2ad5471d",
+      "name": "Zara Larsson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lush life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:134e6410-6954-45d1-bd4a-0f2d2ad5471d",
+        "name": "Zara Larsson"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:134e6410-6954-45d1-bd4a-0f2d2ad5471d",
+        "name": "Zara Larsson"
+       },
+       {
+        "key": "mbid:3cce3d37-d44f-46a2-b1e3-cd7247d5015c",
+        "name": "Tinie Tempah"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

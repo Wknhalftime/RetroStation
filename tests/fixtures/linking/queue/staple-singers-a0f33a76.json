@@ -1,0 +1,78 @@
+{
+ "id": "a0f33a76-e415-4b5c-96d9-aeb8edf948c8",
+ "name": "STAPLE SINGERS",
+ "plays": 399,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "staple",
+   "singers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3d49e36a-cc9e-411e-93c6-d1646ba5bd3a",
+      "name": "The Staple Singers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ill take you there",
+    "acts": 1,
+    "holder": "mbid:aaf54938-7e35-4c7d-8e06-a5094c38cb78",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3d49e36a-cc9e-411e-93c6-d1646ba5bd3a",
+        "name": "The Staple Singers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "respect yourself",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3d49e36a-cc9e-411e-93c6-d1646ba5bd3a",
+        "name": "The Staple Singers"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

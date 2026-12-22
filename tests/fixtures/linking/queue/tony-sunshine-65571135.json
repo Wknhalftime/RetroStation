@@ -1,0 +1,118 @@
+{
+ "id": "65571135-ed17-4403-9a99-522a50f07b7b",
+ "name": "TONY SUNSHINE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tony",
+   "sunshine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4900c126-adf4-4df2-ac66-c4fea5a7704c",
+      "name": "Tony Sunshine"
+     },
+     {
+      "key": "mbid:cabb4fcf-4067-4ba5-908d-76ee66fcf0c6",
+      "name": "Diddy"
+     },
+     {
+      "key": "mbid:c8525ffd-f6ac-4d5a-a625-3f6a3a121023",
+      "name": "Dirtbag"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "diddy",
+      "dirtbag"
+     ],
+     "bystanders": [
+      "mbid:c8525ffd-f6ac-4d5a-a625-3f6a3a121023",
+      "mbid:cabb4fcf-4067-4ba5-908d-76ee66fcf0c6"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "oh my god f dirtbag",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4900c126-adf4-4df2-ac66-c4fea5a7704c",
+        "name": "Tony Sunshine"
+       },
+       {
+        "key": "mbid:cabb4fcf-4067-4ba5-908d-76ee66fcf0c6",
+        "name": "Diddy"
+       },
+       {
+        "key": "mbid:c8525ffd-f6ac-4d5a-a625-3f6a3a121023",
+        "name": "Dirtbag"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4900c126-adf4-4df2-ac66-c4fea5a7704c",
+        "name": "Tony Sunshine"
+       },
+       {
+        "key": "mbid:a6a4c910-2b22-4a6f-aebe-805b176c47b8",
+        "name": "Fat Joe"
+       },
+       {
+        "key": "mbid:1e882508-f664-4abb-919a-8e266f2fad63",
+        "name": "Remy Ma"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4900c126-adf4-4df2-ac66-c4fea5a7704c",
+        "name": "Tony Sunshine"
+       },
+       {
+        "key": "mbid:2e0d05e0-d147-46e6-be51-8ffed2a9e0da",
+        "name": "Kool Savas"
+       },
+       {
+        "key": "mbid:8c327afb-5a63-4ab5-8683-2baf64cde84f",
+        "name": "Ercandize"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

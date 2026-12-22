@@ -1,0 +1,106 @@
+{
+ "id": "fd4719a2-e41c-496b-bfd4-0fde770766c7",
+ "name": "G. ESTEFAN/MIAMI SOUND MACHINE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "g",
+   "estefan",
+   "miami",
+   "sound",
+   "machine"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:becd8cc6-a453-4183-af88-dedaaec859a6",
+      "name": "Gloria Estefan"
+     },
+     {
+      "key": "mbid:72b3b981-92b7-4b5c-8a83-35717358b76e",
+      "name": "Miami Sound Machine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "conga",
+      "acts": 2
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:72b3b981-92b7-4b5c-8a83-35717358b76e",
+      "name": "Miami Sound Machine"
+     }
+    ],
+    "fit": {
+     "explained": [
+      2,
+      3,
+      4
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "conga",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "conga",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:becd8cc6-a453-4183-af88-dedaaec859a6",
+        "name": "Gloria Estefan"
+       },
+       {
+        "key": "mbid:72b3b981-92b7-4b5c-8a83-35717358b76e",
+        "name": "Miami Sound Machine"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

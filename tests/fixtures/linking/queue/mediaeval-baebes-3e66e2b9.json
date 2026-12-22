@@ -1,0 +1,78 @@
+{
+ "id": "3e66e2b9-f4c9-4932-8b66-e6665bc2ac53",
+ "name": "MEDIAEVAL BAEBES",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mediaeval",
+   "baebes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:278fe007-ee33-410c-be59-eabb4b87b68f",
+      "name": "Mediæval Bæbes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "temptasyon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:278fe007-ee33-410c-be59-eabb4b87b68f",
+        "name": "Mediæval Bæbes"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "blow northern wind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:278fe007-ee33-410c-be59-eabb4b87b68f",
+        "name": "Mediæval Bæbes"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

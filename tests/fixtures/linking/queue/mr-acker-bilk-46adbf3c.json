@@ -1,0 +1,100 @@
+{
+ "id": "46adbf3c-5c87-4e1b-8abb-31b933704091",
+ "name": "MR. ACKER BILK",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mr",
+   "acker",
+   "bilk"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "stranger on the shore",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:47b06d12-32f0-4ef3-b2ce-7eab942eab8c",
+        "name": "Acker Bilk"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c7bf0493-36c9-421d-b010-3bfb44732318",
+        "name": "Mr. Acker Bilk and His Paramount Jazz Band"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:47b06d12-32f0-4ef3-b2ce-7eab942eab8c",
+        "name": "Acker Bilk"
+       },
+       {
+        "key": "mbid:d9501cf3-b539-471c-bd0a-15461278e43b",
+        "name": "The Leon Young String Chorale"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:47b06d12-32f0-4ef3-b2ce-7eab942eab8c",
+        "name": "Acker Bilk"
+       },
+       {
+        "key": "mbid:8796fb66-09be-443e-9137-d8a51e930275",
+        "name": "The Stan Tracey Big Band"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:47b06d12-32f0-4ef3-b2ce-7eab942eab8c",
+        "name": "Acker Bilk"
+       },
+       {
+        "key": "mbid:3e49f2ee-6939-4f9e-903a-c95fa4ac5416",
+        "name": "Bent Fabricius-Bjerre"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:925a70d5-1641-44ae-86bc-1c2ffe6c65ac",
+        "name": "Mr. Acker Bilk & Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "0403b7de-0760-4296-8cd3-c7db36bede7a",
+ "name": "GREENCARDS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "greencards"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ba2926a3-d394-4791-af25-7db36093386c",
+      "name": "The Greencards"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "caleb meyer",
+    "acts": 1,
+    "holder": "mbid:2ff49515-1701-4bac-a53a-04345893f3f3",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba2926a3-d394-4791-af25-7db36093386c",
+        "name": "The Greencards"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

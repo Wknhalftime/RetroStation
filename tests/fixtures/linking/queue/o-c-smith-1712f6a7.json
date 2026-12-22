@@ -1,0 +1,80 @@
+{
+ "id": "1712f6a7-e328-4dec-b4cd-918d6523e786",
+ "name": "O.C. SMITH",
+ "plays": 66,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "oc",
+   "smith"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d0f3e1cf-1b15-4d9e-a315-219c603eb89f",
+      "name": "O.C. Smith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little green apples",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d0f3e1cf-1b15-4d9e-a315-219c603eb89f",
+        "name": "O.C. Smith"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7cf94daf-dd75-4a8b-ba92-87afb0f4003f",
+        "name": "Ocie Smith"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:80f4e545-c387-4395-bf92-0eb8daf22399",
+        "name": "G.O. Smith"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

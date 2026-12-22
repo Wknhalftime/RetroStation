@@ -1,0 +1,88 @@
+{
+ "id": "2fe6b5c0-ff58-4a93-a504-18641a937c61",
+ "name": "GO-BETWEENS",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "go-betweens"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2fb4db11-8349-47ab-b1a6-f04f011699ff",
+      "name": "The Go‐Betweens"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "streets of your town",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2fb4db11-8349-47ab-b1a6-f04f011699ff",
+        "name": "The Go‐Betweens"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   },
+   {
+    "title": "streets of your town live 06",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "black mule live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "boundary rider",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2fb4db11-8349-47ab-b1a6-f04f011699ff",
+        "name": "The Go‐Betweens"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "c3c51437-1e91-4403-8031-72c5c054d75e",
+ "name": "EDWIN STARR",
+ "plays": 228,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "edwin",
+   "starr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9eace815-06f3-487c-bf3a-1a817e248056",
+      "name": "Edwin Starr"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "twenty five miles",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9eace815-06f3-487c-bf3a-1a817e248056",
+        "name": "Edwin Starr"
+       }
+      ],
+      "hits": 24
+     }
+    ]
+   },
+   {
+    "title": "agent double o soul",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9eace815-06f3-487c-bf3a-1a817e248056",
+        "name": "Edwin Starr"
+       }
+      ],
+      "hits": 21
+     }
+    ]
+   }
+  ]
+ }
+}

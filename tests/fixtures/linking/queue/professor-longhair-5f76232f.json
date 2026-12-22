@@ -1,0 +1,78 @@
+{
+ "id": "5f76232f-55f9-4f06-8ecf-5b28ee5e4495",
+ "name": "PROFESSOR LONGHAIR",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "professor",
+   "longhair"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c6177e77-151d-422d-bc87-57ae21d2780e",
+      "name": "Professor Longhair"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "go to the mardi gras",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c6177e77-151d-422d-bc87-57ae21d2780e",
+        "name": "Professor Longhair"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "big chief",
+    "acts": 1,
+    "holder": "mbid:5464e20c-7dcb-4a3e-9b25-13bb959fadc9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c6177e77-151d-422d-bc87-57ae21d2780e",
+        "name": "Professor Longhair"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

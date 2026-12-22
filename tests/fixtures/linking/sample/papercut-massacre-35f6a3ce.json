@@ -1,0 +1,80 @@
+{
+ "id": "35f6a3ce-a63a-4192-80a5-34187e950332",
+ "name": "PAPERCUT MASSACRE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:20886685-a26f-4c25-bf36-0ff69060b21d": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "papercut",
+   "massacre"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:20886685-a26f-4c25-bf36-0ff69060b21d",
+      "name": "Papercut Massacre"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "left 4 dead",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:20886685-a26f-4c25-bf36-0ff69060b21d",
+        "name": "Papercut Massacre"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "lose my life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:20886685-a26f-4c25-bf36-0ff69060b21d",
+        "name": "Papercut Massacre"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

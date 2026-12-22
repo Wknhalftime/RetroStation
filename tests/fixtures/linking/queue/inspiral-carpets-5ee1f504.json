@@ -1,0 +1,78 @@
+{
+ "id": "5ee1f504-f885-4290-b902-ea42b905ca15",
+ "name": "INSPIRAL CARPETS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "inspiral",
+   "carpets"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:03c2e506-e8bb-4bd6-9693-5aa97c8eea1c",
+      "name": "Inspiral Carpets"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "two worlds collide",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03c2e506-e8bb-4bd6-9693-5aa97c8eea1c",
+        "name": "Inspiral Carpets"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "this is how it feels",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03c2e506-e8bb-4bd6-9693-5aa97c8eea1c",
+        "name": "Inspiral Carpets"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

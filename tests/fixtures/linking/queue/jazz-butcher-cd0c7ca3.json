@@ -1,0 +1,78 @@
+{
+ "id": "cd0c7ca3-144b-426b-add1-5f4259d353f0",
+ "name": "JAZZ BUTCHER",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jazz",
+   "butcher"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:869f504d-2119-466b-8a3c-ff44cd8abcd0",
+      "name": "The Jazz Butcher"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "devil is my friend",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:869f504d-2119-466b-8a3c-ff44cd8abcd0",
+        "name": "The Jazz Butcher"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "partytime",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:869f504d-2119-466b-8a3c-ff44cd8abcd0",
+        "name": "The Jazz Butcher"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

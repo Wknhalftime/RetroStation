@@ -1,0 +1,80 @@
+{
+ "id": "bbdc05c6-3da4-43cf-89b2-e11f8926bd60",
+ "name": "BURTON CUMMINGS",
+ "plays": 109,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:404c5c4c-7d08-44e4-9721-68a824edc144": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "burton",
+   "cummings"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:404c5c4c-7d08-44e4-9721-68a824edc144",
+      "name": "Burton Cummings"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "stand tall",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:404c5c4c-7d08-44e4-9721-68a824edc144",
+        "name": "Burton Cummings"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "you saved my soul",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:404c5c4c-7d08-44e4-9721-68a824edc144",
+        "name": "Burton Cummings"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

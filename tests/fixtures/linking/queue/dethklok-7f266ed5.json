@@ -1,0 +1,76 @@
+{
+ "id": "7f266ed5-b965-4872-b699-1cf4155d39d9",
+ "name": "DETHKLOK",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dethklok"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1afcd689-9be4-4d1a-a9fa-49e086250f51",
+      "name": "Dethklok"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bloodlines",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1afcd689-9be4-4d1a-a9fa-49e086250f51",
+        "name": "Dethklok"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "bloodrocuted",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1afcd689-9be4-4d1a-a9fa-49e086250f51",
+        "name": "Dethklok"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

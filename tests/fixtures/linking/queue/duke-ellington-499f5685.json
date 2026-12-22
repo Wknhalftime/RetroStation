@@ -1,0 +1,25 @@
+{
+ "id": "499f5685-98fd-47cc-86df-e2f8c3a0e08b",
+ "name": "DUKE ELLINGTON",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "duke",
+   "ellington"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

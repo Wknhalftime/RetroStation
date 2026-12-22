@@ -1,0 +1,71 @@
+{
+ "id": "29145a03-b8af-45de-9058-53278a0d4923",
+ "name": "BERT KAEMPFERT",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bert",
+   "kaempfert"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9d0828bc-702d-4c89-b66f-4954958b8e11",
+      "name": "Bert Kaempfert"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wonderland by night",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9d0828bc-702d-4c89-b66f-4954958b8e11",
+        "name": "Bert Kaempfert"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:642e61c8-878c-4a7c-84e2-2a8a384a8f8e",
+        "name": "Bert Kaempfert & His Orchestra"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

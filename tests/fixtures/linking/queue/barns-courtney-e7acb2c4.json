@@ -1,0 +1,25 @@
+{
+ "id": "e7acb2c4-a0df-4efd-8c9e-831b0d0d954a",
+ "name": "BARNS COURTNEY",
+ "plays": 56,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "barns",
+   "courtney"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

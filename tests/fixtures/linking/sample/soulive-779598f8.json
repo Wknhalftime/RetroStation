@@ -1,0 +1,120 @@
+{
+ "id": "779598f8-83e3-42a8-89ff-ce4855d29c34",
+ "name": "SOULIVE",
+ "plays": 16,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:8b1bdf8a-69dc-4c73-b6f9-0ae6f9cdcd31": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "soulive"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8b1bdf8a-69dc-4c73-b6f9-0ae6f9cdcd31",
+      "name": "Soulive"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shes hooked f reggie watts",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8b1bdf8a-69dc-4c73-b6f9-0ae6f9cdcd31",
+        "name": "Soulive"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8b1bdf8a-69dc-4c73-b6f9-0ae6f9cdcd31",
+        "name": "Soulive"
+       },
+       {
+        "key": "mbid:cf6a0510-b08c-4452-b28e-979fb57ff035",
+        "name": "Reggie Watts"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "crosstown traffic f robert",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8b1bdf8a-69dc-4c73-b6f9-0ae6f9cdcd31",
+        "name": "Soulive"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8b1bdf8a-69dc-4c73-b6f9-0ae6f9cdcd31",
+        "name": "Soulive"
+       },
+       {
+        "key": "mbid:1bfae567-61d5-4dbc-b368-198e547fe729",
+        "name": "Robert Randolph"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "cachaca",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8b1bdf8a-69dc-4c73-b6f9-0ae6f9cdcd31",
+        "name": "Soulive"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

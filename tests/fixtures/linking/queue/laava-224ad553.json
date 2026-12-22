@@ -1,0 +1,73 @@
+{
+ "id": "224ad553-5c62-4c2b-9052-962c8ce69b65",
+ "name": "LAAVA",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "laava"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d8c730dd-4a24-4bea-9980-32cb232e94ba",
+      "name": "Laava"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wherever you are i feel love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d8c730dd-4a24-4bea-9980-32cb232e94ba",
+        "name": "Laava"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d8c730dd-4a24-4bea-9980-32cb232e94ba",
+        "name": "Laava"
+       },
+       {
+        "key": "mbid:0c7eedb5-42e4-4002-9456-2da98f5790f1",
+        "name": "Pulsedriver"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

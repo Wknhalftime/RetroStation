@@ -1,0 +1,78 @@
+{
+ "id": "f650f4a0-b486-4f68-b892-e0112ec7e1fe",
+ "name": "SONIA DADA",
+ "plays": 200,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sonia",
+   "dada"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:44f04c5e-63e1-4729-ba40-a471b7252259",
+      "name": "Sonia Dada"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "planes and satellites",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:44f04c5e-63e1-4729-ba40-a471b7252259",
+        "name": "Sonia Dada"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "baby woke up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:44f04c5e-63e1-4729-ba40-a471b7252259",
+        "name": "Sonia Dada"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

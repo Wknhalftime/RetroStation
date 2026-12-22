@@ -1,0 +1,74 @@
+{
+ "id": "8f19d783-73f2-48a9-8e32-597688dd08d8",
+ "name": "MASTODON & LAMB OF GOD",
+ "plays": 29,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mastodon",
+   "lamb",
+   "of",
+   "god"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bc5e2ad6-0a4a-4d90-b911-e9a7e6861727",
+      "name": "Mastodon"
+     },
+     {
+      "key": "mbid:298909e4-ebcb-47b8-95e9-cc53b087fc65",
+      "name": "Lamb of God"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "floods of triton",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc5e2ad6-0a4a-4d90-b911-e9a7e6861727",
+        "name": "Mastodon"
+       },
+       {
+        "key": "mbid:298909e4-ebcb-47b8-95e9-cc53b087fc65",
+        "name": "Lamb of God"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

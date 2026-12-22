@@ -1,0 +1,83 @@
+{
+ "id": "bd4812d4-6d3e-45be-8b36-cdfaa84bf850",
+ "name": "SSGT. BARRY SADLER",
+ "plays": 44,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ssgt",
+   "barry",
+   "sadler"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:62381b65-f893-4329-8f1c-2d5aa306196f",
+      "name": "Ssgt Barry Sadler US Army Special Forces, Arranged and Conducted By Sid Bass"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "us",
+      "army",
+      "special",
+      "forces",
+      "arranged",
+      "conducted",
+      "by",
+      "sid",
+      "bass"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the ballad of the green berets",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:62381b65-f893-4329-8f1c-2d5aa306196f",
+        "name": "Ssgt Barry Sadler US Army Special Forces, Arranged and Conducted By Sid Bass"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:426eb30d-6e96-4f20-99da-f1bedfea8aa1",
+        "name": "Barry Sadler"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

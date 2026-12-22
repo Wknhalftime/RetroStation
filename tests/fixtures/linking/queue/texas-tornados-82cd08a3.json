@@ -1,0 +1,91 @@
+{
+ "id": "82cd08a3-0f08-44d4-bf6e-bdac42407bed",
+ "name": "TEXAS TORNADOS",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "texas",
+   "tornados"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6316c2bc-3749-4ccf-8e10-f2b136e21448",
+      "name": "Texas Tornados"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "adios mexico",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6316c2bc-3749-4ccf-8e10-f2b136e21448",
+        "name": "Texas Tornados"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:293f6299-4cbe-4b18-a2d1-b2c957456c09",
+        "name": "Joe “King” Carrasco"
+       },
+       {
+        "key": "mbid:6316c2bc-3749-4ccf-8e10-f2b136e21448",
+        "name": "Texas Tornados"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "little bit is better than nada",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6316c2bc-3749-4ccf-8e10-f2b136e21448",
+        "name": "Texas Tornados"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "1a2646df-4da3-4274-80d0-e1aff961c8ac",
+ "name": "Type O Negative vs Santana",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "type",
+   "o",
+   "negative",
+   "vs",
+   "santana"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "evil ways oye como va black magic woman",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

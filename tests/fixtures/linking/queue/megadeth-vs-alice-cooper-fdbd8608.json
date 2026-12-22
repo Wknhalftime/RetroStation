@@ -1,0 +1,59 @@
+{
+ "id": "fdbd8608-a985-4987-aaba-740020be7d80",
+ "name": "Megadeth vs Alice Cooper",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "megadeth",
+   "vs",
+   "alice",
+   "cooper"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4d7928cd-7ed2-4282-8c29-c0c9f966f1bd",
+      "name": "Alice Cooper"
+     }
+    ],
+    "fit": {
+     "explained": [
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "no more mr nice guy",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no more mr nice guy",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

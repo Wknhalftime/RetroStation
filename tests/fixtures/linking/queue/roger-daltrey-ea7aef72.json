@@ -1,0 +1,78 @@
+{
+ "id": "ea7aef72-811b-4323-9c44-d3cc3f1e29a2",
+ "name": "ROGER DALTREY",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "roger",
+   "daltrey"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3896a59d-3058-4797-94b7-864bc58ccd98",
+      "name": "Roger Daltrey"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "without your love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3896a59d-3058-4797-94b7-864bc58ccd98",
+        "name": "Roger Daltrey"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   },
+   {
+    "title": "come and get your love",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3896a59d-3058-4797-94b7-864bc58ccd98",
+        "name": "Roger Daltrey"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

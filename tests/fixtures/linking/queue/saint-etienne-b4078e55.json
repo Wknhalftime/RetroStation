@@ -1,0 +1,78 @@
+{
+ "id": "b4078e55-48a3-4ce4-a2f2-df3c879d0af7",
+ "name": "SAINT ETIENNE",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "saint",
+   "etienne"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3997d4a6-c2bd-4191-8406-eb07f0abb5d2",
+      "name": "Saint Etienne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "only love can break your heart",
+    "acts": 1,
+    "holder": "mbid:75167b8b-44e4-407b-9d35-effe87b223cf",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3997d4a6-c2bd-4191-8406-eb07f0abb5d2",
+        "name": "Saint Etienne"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "im falling",
+    "acts": 1,
+    "holder": "mbid:45d2fad8-a649-4b8e-bae8-628b1985542f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3997d4a6-c2bd-4191-8406-eb07f0abb5d2",
+        "name": "Saint Etienne"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

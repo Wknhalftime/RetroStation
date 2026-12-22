@@ -1,0 +1,93 @@
+{
+ "id": "158d9e30-0d4d-4da9-8243-da4c635ba409",
+ "name": "DONNY & MARIE OSMOND",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "donny",
+   "marie",
+   "osmond"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:afc5674c-acad-4a2f-9eae-78db5225fa90",
+      "name": "Donny & Marie Osmond"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im leaving it all up to you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:afc5674c-acad-4a2f-9eae-78db5225fa90",
+        "name": "Donny & Marie Osmond"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0caf9760-a755-4f14-a0ac-f669991527ab",
+        "name": "Donny Osmond"
+       },
+       {
+        "key": "mbid:5d8f1ebd-6b28-420a-ab15-75b9bc12f7d6",
+        "name": "Marie Osmond"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "morning side of the mountain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:afc5674c-acad-4a2f-9eae-78db5225fa90",
+        "name": "Donny & Marie Osmond"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

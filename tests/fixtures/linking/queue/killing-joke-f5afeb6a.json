@@ -1,0 +1,78 @@
+{
+ "id": "f5afeb6a-aa37-4d47-bbde-a93bfc775ce6",
+ "name": "KILLING JOKE",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "killing",
+   "joke"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f5aca88c-e3c1-4bc2-af33-68a9a9f7b56a",
+      "name": "Killing Joke"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "great cull",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5aca88c-e3c1-4bc2-af33-68a9a9f7b56a",
+        "name": "Killing Joke"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "eighties",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5aca88c-e3c1-4bc2-af33-68a9a9f7b56a",
+        "name": "Killing Joke"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

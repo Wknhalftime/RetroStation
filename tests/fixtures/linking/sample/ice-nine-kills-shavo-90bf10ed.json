@@ -1,0 +1,61 @@
+{
+ "id": "90bf10ed-3513-46ee-bcea-16d23501c81c",
+ "name": "Ice Nine Kills/Shavo",
+ "plays": 19,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:d8f0f6ac-a0a7-47bd-9786-f9106d7bdd11": "right",
+  "mbid:e68f2984-b0e9-42d7-b132-9570b7c75e29": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ice",
+   "nine",
+   "kills",
+   "shavo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d8f0f6ac-a0a7-47bd-9786-f9106d7bdd11",
+      "name": "Ice Nine Kills"
+     },
+     {
+      "key": "mbid:e68f2984-b0e9-42d7-b132-9570b7c75e29",
+      "name": "SHAVO"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "a work of art",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

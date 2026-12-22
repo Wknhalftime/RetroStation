@@ -1,0 +1,102 @@
+{
+ "id": "6f6138b5-bfe7-4000-a0e6-0f23f6f2e5ed",
+ "name": "THUNDERBALL",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thunderball"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8579d918-835b-4c1d-ac00-45a7f4a8763a",
+      "name": "Thunderball"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chicachiquita",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8579d918-835b-4c1d-ac00-45a7f4a8763a",
+        "name": "Thunderball"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8579d918-835b-4c1d-ac00-45a7f4a8763a",
+        "name": "Thunderball"
+       },
+       {
+        "key": "mbid:ef2fdfa8-10c8-4ead-9472-51ba85717f68",
+        "name": "Miss Johnna M."
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the panther",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8579d918-835b-4c1d-ac00-45a7f4a8763a",
+        "name": "Thunderball"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8579d918-835b-4c1d-ac00-45a7f4a8763a",
+        "name": "Thunderball"
+       },
+       {
+        "key": "mbid:6924e658-381b-4cf4-9066-ba853194ef0e",
+        "name": "Mustafa Akbar"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

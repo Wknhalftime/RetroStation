@@ -1,0 +1,78 @@
+{
+ "id": "6f851cd7-fda6-4d3a-9897-c598f0f717fe",
+ "name": "JIMMY DEAN",
+ "plays": 46,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmy",
+   "dean"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:812e18ca-29c2-472f-a185-b85befd03221",
+      "name": "Jimmy Dean"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "iou",
+    "acts": 1,
+    "holder": "mbid:7e8571b1-7c5a-4739-bc51-73d422ee9d74",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:812e18ca-29c2-472f-a185-b85befd03221",
+        "name": "Jimmy Dean"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "big bad john",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:812e18ca-29c2-472f-a185-b85befd03221",
+        "name": "Jimmy Dean"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

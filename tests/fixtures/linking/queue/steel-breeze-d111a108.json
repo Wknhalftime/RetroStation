@@ -1,0 +1,78 @@
+{
+ "id": "d111a108-7385-4267-8d14-2978a76d1719",
+ "name": "STEEL BREEZE",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "steel",
+   "breeze"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a50b5e74-4602-4d50-9d41-aa03600e7245",
+      "name": "Steel Breeze"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you dont want me anymore",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a50b5e74-4602-4d50-9d41-aa03600e7245",
+        "name": "Steel Breeze"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "dreamin is easy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a50b5e74-4602-4d50-9d41-aa03600e7245",
+        "name": "Steel Breeze"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "00150358-172a-44a8-b9ff-d46af9f93251",
+ "name": "HURTS TO PURR",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hurts",
+   "to",
+   "purr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e9b4e479-72b6-423c-b78d-42c12a244ba5",
+      "name": "Hurts to Purr"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fall apart",
+    "acts": 1,
+    "holder": "mbid:2a63d0e8-dbce-4ae9-898a-3e6da6c5d2fc",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e9b4e479-72b6-423c-b78d-42c12a244ba5",
+        "name": "Hurts to Purr"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

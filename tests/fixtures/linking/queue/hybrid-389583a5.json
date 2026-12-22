@@ -1,0 +1,73 @@
+{
+ "id": "389583a5-5dc2-4b05-9171-a33e554afbf2",
+ "name": "HYBRID",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hybrid"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9f2524e1-cda1-4304-941e-ebb448d32a16",
+      "name": "Hybrid"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "if i survive",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9f2524e1-cda1-4304-941e-ebb448d32a16",
+        "name": "Hybrid"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9f2524e1-cda1-4304-941e-ebb448d32a16",
+        "name": "Hybrid"
+       },
+       {
+        "key": "mbid:3b7865df-3c91-48dd-9126-a71e0dfe7f8d",
+        "name": "Julee Cruise"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

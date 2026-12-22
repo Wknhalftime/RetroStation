@@ -1,0 +1,103 @@
+{
+ "id": "c6ebb6c2-11fc-4333-a8eb-12dad8198515",
+ "name": "ELLIOTT SMITH",
+ "plays": 80,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "elliott",
+   "smith"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:03ad1736-b7c9-412a-b442-82536d63a5c4",
+      "name": "Elliott Smith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:82019e6f-ca43-4585-8b84-bec1ff801493",
+      "name": "Smith & Myers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "myers"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "coast to coast",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "miss misery",
+    "acts": 1,
+    "holder": "mbid:88f219d8-4140-4191-af4b-de81c7c587c4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03ad1736-b7c9-412a-b442-82536d63a5c4",
+        "name": "Elliott Smith"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "pretty ugly before",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:03ad1736-b7c9-412a-b442-82536d63a5c4",
+        "name": "Elliott Smith"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

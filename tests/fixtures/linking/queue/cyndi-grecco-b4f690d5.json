@@ -1,0 +1,75 @@
+{
+ "id": "b4f690d5-91ed-4341-89a9-2bab13e42c9d",
+ "name": "CYNDI GRECCO",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cyndi",
+   "grecco"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5110bb3e-92ab-4499-9a3b-bab0126285d1",
+      "name": "Cyndi Grecco"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "making our dreams come true",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5110bb3e-92ab-4499-9a3b-bab0126285d1",
+        "name": "Cyndi Grecco"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5110bb3e-92ab-4499-9a3b-bab0126285d1",
+        "name": "Cyndi Grecco"
+       },
+       {
+        "key": "mbid:ec16b6c7-ba3f-4515-a4cf-c938ac8d682a",
+        "name": "The Ron Hicklin Singers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

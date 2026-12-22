@@ -1,0 +1,110 @@
+{
+ "id": "5e218c9b-41e2-4090-af06-8efa622570e0",
+ "name": "ROYALE LYNN",
+ "plays": 90,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "royale",
+   "lynn"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8f11c408-715b-4af4-a998-d2880133e793",
+      "name": "Royale Lynn"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:8f11c408-715b-4af4-a998-d2880133e793",
+      "name": "Royale Lynn"
+     },
+     {
+      "key": "mbid:af591c1b-4dfe-4708-993e-f6ac6aa6d2ac",
+      "name": "Danny Worsnop"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "danny",
+      "worsnop"
+     ],
+     "bystanders": [
+      "mbid:af591c1b-4dfe-4708-993e-f6ac6aa6d2ac"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "death wish f danny worsnop",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8f11c408-715b-4af4-a998-d2880133e793",
+        "name": "Royale Lynn"
+       },
+       {
+        "key": "mbid:af591c1b-4dfe-4708-993e-f6ac6aa6d2ac",
+        "name": "Danny Worsnop"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "six feet deep",
+    "acts": 1,
+    "holder": "mbid:7f625f35-7e53-4f08-9201-16643979484b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8f11c408-715b-4af4-a998-d2880133e793",
+        "name": "Royale Lynn"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

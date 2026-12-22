@@ -1,0 +1,77 @@
+{
+ "id": "1d505776-9541-4e08-a19f-b6fd1f16116f",
+ "name": "BORN FROM PAIN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "born",
+   "from",
+   "pain"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:36934b6c-0232-43e3-92dc-95b6659fe546",
+      "name": "Born From Pain"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "behind enemy lines",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:36934b6c-0232-43e3-92dc-95b6659fe546",
+        "name": "Born From Pain"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:36934b6c-0232-43e3-92dc-95b6659fe546",
+        "name": "Born From Pain"
+       },
+       {
+        "key": "mbid:3f090593-ca6d-42d1-ad6e-9efa63252bbe",
+        "name": "Barney Greenway"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

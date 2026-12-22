@@ -1,0 +1,80 @@
+{
+ "id": "9938218d-3691-4802-9ade-60ae7c040ba5",
+ "name": "DIR EN GREY",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dir",
+   "en",
+   "grey"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ab309b83-904f-4e2c-8d11-a0223bba51f9",
+      "name": "DIR EN GREY"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dozing green",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ab309b83-904f-4e2c-8d11-a0223bba51f9",
+        "name": "DIR EN GREY"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   },
+   {
+    "title": "machiavellism",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ab309b83-904f-4e2c-8d11-a0223bba51f9",
+        "name": "DIR EN GREY"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "aeb2f052-c820-44f1-a314-6a1bc9aa4f71",
+ "name": "Atheist",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "atheist"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:424f2349-f719-46c0-ab39-abbb4364d95f",
+      "name": "Atheist"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "second to sun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:424f2349-f719-46c0-ab39-abbb4364d95f",
+        "name": "Atheist"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tortoise the titan",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:424f2349-f719-46c0-ab39-abbb4364d95f",
+        "name": "Atheist"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

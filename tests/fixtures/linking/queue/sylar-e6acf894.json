@@ -1,0 +1,76 @@
+{
+ "id": "e6acf894-dfae-42cf-b9b8-8c0178e5cfd7",
+ "name": "SYLAR",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sylar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d164d8e4-f505-4ed8-9345-c0bd1fa67ccc",
+      "name": "Sylar"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dark daze",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d164d8e4-f505-4ed8-9345-c0bd1fa67ccc",
+        "name": "Sylar"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "points of authority",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d164d8e4-f505-4ed8-9345-c0bd1fa67ccc",
+        "name": "Sylar"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

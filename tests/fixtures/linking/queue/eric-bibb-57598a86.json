@@ -1,0 +1,76 @@
+{
+ "id": "57598a86-c47a-4a72-9d09-bcbc1b4e21c1",
+ "name": "ERIC BIBB",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eric",
+   "bibb"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2eb6240d-f5e7-4ba4-8003-2c5b2d651dfb",
+      "name": "Eric Bibb"
+     },
+     {
+      "key": "mbid:7f1d2084-e357-4fd7-8d5b-fa76c237caae",
+      "name": "Michael Jerome Browne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "michael",
+      "jerome",
+      "browne"
+     ],
+     "bystanders": [
+      "mbid:7f1d2084-e357-4fd7-8d5b-fa76c237caae"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "just look up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2eb6240d-f5e7-4ba4-8003-2c5b2d651dfb",
+        "name": "Eric Bibb"
+       },
+       {
+        "key": "mbid:7f1d2084-e357-4fd7-8d5b-fa76c237caae",
+        "name": "Michael Jerome Browne"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

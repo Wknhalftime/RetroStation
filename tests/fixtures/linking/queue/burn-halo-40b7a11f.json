@@ -1,0 +1,62 @@
+{
+ "id": "40b7a11f-7b14-4d40-bc3c-4604251c0466",
+ "name": "BURN HALO",
+ "plays": 555,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "burn",
+   "halo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ae4e8868-020e-4e7b-b703-4de5eeeed9cf",
+      "name": "Burn Halo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dirty little girl",
+    "acts": 1,
+    "holder": "mbid:b83bc61f-8451-4a5d-8b8e-7e9ed295e822",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ae4e8868-020e-4e7b-b703-4de5eeeed9cf",
+        "name": "Burn Halo"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

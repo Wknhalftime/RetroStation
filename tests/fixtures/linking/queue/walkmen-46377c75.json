@@ -1,0 +1,76 @@
+{
+ "id": "46377c75-a398-4a24-919c-2198d4d197ee",
+ "name": "WALKMEN",
+ "plays": 153,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "walkmen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b7834ebd-64ae-46c3-a930-2d3a52ee743a",
+      "name": "The Walkmen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the rat",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7834ebd-64ae-46c3-a930-2d3a52ee743a",
+        "name": "The Walkmen"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "little house of savages",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b7834ebd-64ae-46c3-a930-2d3a52ee743a",
+        "name": "The Walkmen"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

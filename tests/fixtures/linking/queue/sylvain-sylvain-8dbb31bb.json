@@ -1,0 +1,71 @@
+{
+ "id": "8dbb31bb-dd43-4b01-896a-1bfc0021041d",
+ "name": "SYLVAIN SYLVAIN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sylvain",
+   "sylvain"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:794ea611-5825-4f85-8ff4-3b12ad64b1b6",
+      "name": "Sylvain Sylvain"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "teenage news",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:794ea611-5825-4f85-8ff4-3b12ad64b1b6",
+        "name": "Sylvain Sylvain"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:372c2bfa-2551-451e-ac97-2b2635662f9b",
+        "name": "Sylvain Sylvain & The Criminals"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

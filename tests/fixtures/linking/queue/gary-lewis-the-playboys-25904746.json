@@ -1,0 +1,80 @@
+{
+ "id": "25904746-05fd-406f-a8a6-f1fb7b7d9402",
+ "name": "GARY LEWIS & THE PLAYBOYS",
+ "plays": 1832,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gary",
+   "lewis",
+   "playboys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7239a68e-2b03-42b0-95b6-dc268fe91806",
+      "name": "Gary Lewis & the Playboys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "this diamond ring",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7239a68e-2b03-42b0-95b6-dc268fe91806",
+        "name": "Gary Lewis & the Playboys"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "count me in",
+    "acts": 1,
+    "holder": "mbid:7f616512-e114-433f-86c1-4c8fe9f7fe2c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7239a68e-2b03-42b0-95b6-dc268fe91806",
+        "name": "Gary Lewis & the Playboys"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

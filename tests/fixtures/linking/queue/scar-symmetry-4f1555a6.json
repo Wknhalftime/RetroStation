@@ -1,0 +1,78 @@
+{
+ "id": "4f1555a6-b27d-4c9d-a017-ef840eb72c89",
+ "name": "Scar Symmetry",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "scar",
+   "symmetry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b9a20306-a4f5-4d3c-8680-e9cdc7e3af5b",
+      "name": "Scar Symmetry"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "morphogenesis",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b9a20306-a4f5-4d3c-8680-e9cdc7e3af5b",
+        "name": "Scar Symmetry"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the illusionist",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b9a20306-a4f5-4d3c-8680-e9cdc7e3af5b",
+        "name": "Scar Symmetry"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

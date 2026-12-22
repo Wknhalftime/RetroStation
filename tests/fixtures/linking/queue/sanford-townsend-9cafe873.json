@@ -1,0 +1,62 @@
+{
+ "id": "9cafe873-91e8-4a94-9b44-eeb2d24e2ace",
+ "name": "SANFORD/TOWNSEND",
+ "plays": 1400,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sanford",
+   "townsend"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e86594cd-0681-46c1-9750-78bbf665e87e",
+      "name": "Sanford & Townsend"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "smoke from a distant fire",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e86594cd-0681-46c1-9750-78bbf665e87e",
+        "name": "Sanford & Townsend"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

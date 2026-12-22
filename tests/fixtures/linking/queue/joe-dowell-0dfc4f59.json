@@ -1,0 +1,75 @@
+{
+ "id": "0dfc4f59-f66d-44c3-ad04-b4dea860ea1d",
+ "name": "JOE DOWELL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "dowell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:30d81ee0-33b3-4eba-a8e5-5fca51655461",
+      "name": "Joe Dowell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wooden heart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:30d81ee0-33b3-4eba-a8e5-5fca51655461",
+        "name": "Joe Dowell"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:30d81ee0-33b3-4eba-a8e5-5fca51655461",
+        "name": "Joe Dowell"
+       },
+       {
+        "key": "mbid:125ec42a-7229-4250-afc5-e057484327fe",
+        "name": "[unknown]"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

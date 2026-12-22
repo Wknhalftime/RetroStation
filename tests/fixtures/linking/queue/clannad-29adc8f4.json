@@ -1,0 +1,89 @@
+{
+ "id": "29adc8f4-bc20-4bec-b25c-c98994b891e4",
+ "name": "CLANNAD",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "clannad"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d45641da-371c-430e-8907-6086590ab282",
+      "name": "Clannad"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in a lifetime f bono",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d45641da-371c-430e-8907-6086590ab282",
+        "name": "Clannad"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d45641da-371c-430e-8907-6086590ab282",
+        "name": "Clannad"
+       },
+       {
+        "key": "mbid:7f347782-eb14-40c3-98e2-17b6e1bfe56c",
+        "name": "Bono"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "ri na cruinne",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d45641da-371c-430e-8907-6086590ab282",
+        "name": "Clannad"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

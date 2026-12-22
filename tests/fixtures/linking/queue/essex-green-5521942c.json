@@ -1,0 +1,78 @@
+{
+ "id": "5521942c-dac4-4810-9b73-54297acc7725",
+ "name": "ESSEX GREEN",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "essex",
+   "green"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9190f8a8-6472-4811-9223-3e985b08c9d0",
+      "name": "The Essex Green"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "this isnt farmlife",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9190f8a8-6472-4811-9223-3e985b08c9d0",
+        "name": "The Essex Green"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "dont know why you stay",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9190f8a8-6472-4811-9223-3e985b08c9d0",
+        "name": "The Essex Green"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

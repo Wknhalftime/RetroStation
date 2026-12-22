@@ -1,0 +1,78 @@
+{
+ "id": "854305ec-d562-47b9-86ac-99533b190b7b",
+ "name": "THE VIOLENT",
+ "plays": 110,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:6921dcf6-9722-416a-bfe1-d8a220968212": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "violent"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6921dcf6-9722-416a-bfe1-d8a220968212",
+      "name": "The Violent"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fly on the wall",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6921dcf6-9722-416a-bfe1-d8a220968212",
+        "name": "The Violent"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "people are strange",
+    "acts": 1,
+    "holder": "mbid:9efff43b-3b29-4082-824e-bc82f646f93d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6921dcf6-9722-416a-bfe1-d8a220968212",
+        "name": "The Violent"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

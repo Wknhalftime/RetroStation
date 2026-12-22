@@ -1,0 +1,78 @@
+{
+ "id": "b1dbe06a-cc7d-4c84-8a39-04777a2b7035",
+ "name": "TEGAN AND SARA",
+ "plays": 120,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tegan",
+   "sara"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d13f0f47-36f9-4661-87fe-2de56f45c649",
+      "name": "Tegan and Sara"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "walking with a ghost",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d13f0f47-36f9-4661-87fe-2de56f45c649",
+        "name": "Tegan and Sara"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "back in your head",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d13f0f47-36f9-4661-87fe-2de56f45c649",
+        "name": "Tegan and Sara"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

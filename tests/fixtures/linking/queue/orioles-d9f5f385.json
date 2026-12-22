@@ -1,0 +1,98 @@
+{
+ "id": "d9f5f385-b19e-4d6a-8454-6a7b16538c1c",
+ "name": "ORIOLES",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "orioles"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:08b6fb14-1e9a-4ea8-bbd4-3b3f969f64f3",
+      "name": "The Orioles"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what are you doing new years",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:08b6fb14-1e9a-4ea8-bbd4-3b3f969f64f3",
+        "name": "The Orioles"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6badb1a6-957d-45e6-ac55-c42df9a9d7c6",
+        "name": "Sonny Til & the Orioles"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "its gonna be a lonely",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:08b6fb14-1e9a-4ea8-bbd4-3b3f969f64f3",
+        "name": "The Orioles"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:faf2e7d7-c019-4738-bdd4-aad8c58d3a35",
+        "name": "Sonny Til"
+       },
+       {
+        "key": "mbid:08b6fb14-1e9a-4ea8-bbd4-3b3f969f64f3",
+        "name": "The Orioles"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "24358b18-0fc9-489c-b284-b3314922727e",
+ "name": "JIMMY JONES",
+ "plays": 39,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmy",
+   "jones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a1a288ec-57b8-4e7d-b57b-751c242e0aa8",
+      "name": "Jimmy Jones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "handy man",
+    "acts": 1,
+    "holder": "mbid:107d0c22-d051-4d98-8206-4e14de02132a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1a288ec-57b8-4e7d-b57b-751c242e0aa8",
+        "name": "Jimmy Jones"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "good timin",
+    "acts": 1,
+    "holder": "mbid:ebfc1398-8d96-47e3-82c3-f782abcdb13d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1a288ec-57b8-4e7d-b57b-751c242e0aa8",
+        "name": "Jimmy Jones"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4fb8890e-395e-4a32-945b-7e2c07f0601c",
+        "name": "Jimmy Jones"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d0fd2d09-eda7-45e2-b7da-beee70c5e271",
+        "name": "Jimmy Jones"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

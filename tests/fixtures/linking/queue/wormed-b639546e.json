@@ -1,0 +1,76 @@
+{
+ "id": "b639546e-1e43-4d16-b225-5a6e750d3ca1",
+ "name": "Wormed",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wormed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5dfe0492-07a9-4aa4-ba31-d2c6e9493484",
+      "name": "Wormed"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "geodesic dome",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5dfe0492-07a9-4aa4-ba31-d2c6e9493484",
+        "name": "Wormed"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "pseudo horizon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5dfe0492-07a9-4aa4-ba31-d2c6e9493484",
+        "name": "Wormed"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

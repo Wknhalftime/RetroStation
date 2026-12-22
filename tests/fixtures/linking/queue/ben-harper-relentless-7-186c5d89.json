@@ -1,0 +1,58 @@
+{
+ "id": "186c5d89-cc3e-489c-9aa8-912b81e9d4ca",
+ "name": "BEN HARPER & RELENTLESS 7",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ben",
+   "harper",
+   "relentless",
+   "7"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "up to you now",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "shimmer and shine",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "fly one time",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "number with no name",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "why must you always dress in b",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

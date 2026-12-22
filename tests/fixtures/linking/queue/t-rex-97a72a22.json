@@ -1,0 +1,78 @@
+{
+ "id": "97a72a22-a8ca-4e02-bd19-e0ffca254146",
+ "name": "T REX",
+ "plays": 1757,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "t",
+   "rex"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c842d29f-a297-48cd-bb71-4f77fd672b16",
+      "name": "T. Rex"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bang a gong get it on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c842d29f-a297-48cd-bb71-4f77fd672b16",
+        "name": "T. Rex"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "jeepster",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c842d29f-a297-48cd-bb71-4f77fd672b16",
+        "name": "T. Rex"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

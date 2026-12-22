@@ -1,0 +1,78 @@
+{
+ "id": "382067d1-fe2a-4dc9-8b9a-705fc583a6b6",
+ "name": "KINGSTON TRIO",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kingston",
+   "trio"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:78977492-5888-4c7a-92b3-95293e90a653",
+      "name": "The Kingston Trio"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tom dooley",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78977492-5888-4c7a-92b3-95293e90a653",
+        "name": "The Kingston Trio"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "we wish you a merry christmas",
+    "acts": 1,
+    "holder": "mbid:5bac9b4f-2f1c-4d39-8d11-231d5b6650ce",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78977492-5888-4c7a-92b3-95293e90a653",
+        "name": "The Kingston Trio"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "b5c14308-46c7-4539-bb4d-0fb8f742a909",
+ "name": "GLADYS KNIGHT & THE PIPS",
+ "plays": 2007,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gladys",
+   "knight",
+   "pips"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ca825016-f7fd-4ccf-a523-6ee36ea88828",
+      "name": "Gladys Knight & the Pips"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "midnight train to georgia",
+      "acts": 2
+     },
+     {
+      "title": "ive got to use my imagination",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

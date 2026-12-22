@@ -1,0 +1,34 @@
+{
+ "id": "ce0c67cf-9ab9-4787-98b5-bb7650eb27f5",
+ "name": "Z MARLEY/GIPSY KINGS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "z",
+   "marley",
+   "gipsy",
+   "kings"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "one love",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

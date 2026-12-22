@@ -1,0 +1,65 @@
+{
+ "id": "381eb615-3c2f-4775-be73-2e68f1839345",
+ "name": "THE THE",
+ "plays": 112,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "this is the day",
+    "acts": 1,
+    "holder": "mbid:c98d40fd-f6cf-4b26-883e-eaa515ee2851",
+    "hits": []
+   },
+   {
+    "title": "uncertain smile",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "slow emotion replay",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "love is stronger than death",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "kingdom of rain",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "helpline operator",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "dogs of lust",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

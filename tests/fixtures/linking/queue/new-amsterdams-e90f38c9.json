@@ -1,0 +1,78 @@
+{
+ "id": "e90f38c9-6c37-458d-bb3f-3ab44b0b6843",
+ "name": "NEW AMSTERDAMS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "new",
+   "amsterdams"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f97790f8-978a-4f51-9a06-b3191cd4cce4",
+      "name": "The New Amsterdams"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the death of us",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f97790f8-978a-4f51-9a06-b3191cd4cce4",
+        "name": "The New Amsterdams"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "turn out the light",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f97790f8-978a-4f51-9a06-b3191cd4cce4",
+        "name": "The New Amsterdams"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

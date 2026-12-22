@@ -1,0 +1,29 @@
+{
+ "id": "74841af2-59ae-4914-bc44-0b686823d427",
+ "name": "Type O Negative vs Seals & Crofts",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "type",
+   "o",
+   "negative",
+   "vs",
+   "seals",
+   "crofts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

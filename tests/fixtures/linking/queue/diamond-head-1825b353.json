@@ -1,0 +1,91 @@
+{
+ "id": "1825b353-2540-4724-8834-307c49dc05f7",
+ "name": "DIAMOND HEAD",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "diamond",
+   "head"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d3dd86df-2f57-4a97-8100-d09915343f60",
+      "name": "Diamond Head"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "am i evil",
+    "acts": 1,
+    "holder": "mbid:65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d3dd86df-2f57-4a97-8100-d09915343f60",
+        "name": "Diamond Head"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+        "name": "Metallica"
+       },
+       {
+        "key": "mbid:d3dd86df-2f57-4a97-8100-d09915343f60",
+        "name": "Diamond Head"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the prince",
+    "acts": 1,
+    "holder": "mbid:65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d3dd86df-2f57-4a97-8100-d09915343f60",
+        "name": "Diamond Head"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

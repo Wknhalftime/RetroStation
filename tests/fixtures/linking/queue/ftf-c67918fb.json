@@ -1,0 +1,31 @@
+{
+ "id": "c67918fb-56ad-4e65-8b50-bf80ea111bef",
+ "name": "FTF",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ftf"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "fireproof",
+    "acts": 1,
+    "holder": "mbid:dbd43b36-7327-4185-a9e8-a49961115958",
+    "hits": []
+   }
+  ]
+ }
+}

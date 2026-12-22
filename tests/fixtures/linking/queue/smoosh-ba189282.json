@@ -1,0 +1,76 @@
+{
+ "id": "ba189282-32ba-4102-9f71-de750a2a90f3",
+ "name": "SMOOSH",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "smoosh"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bc66a950-fc90-41a3-903e-b436e83c1e3c",
+      "name": "Smoosh"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "free to stay",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc66a950-fc90-41a3-903e-b436e83c1e3c",
+        "name": "Smoosh"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "la pump",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bc66a950-fc90-41a3-903e-b436e83c1e3c",
+        "name": "Smoosh"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

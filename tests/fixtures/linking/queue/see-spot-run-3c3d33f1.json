@@ -1,0 +1,64 @@
+{
+ "id": "3c3d33f1-2c32-41df-adad-e10201daa594",
+ "name": "SEE SPOT RUN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "see",
+   "spot",
+   "run"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:155b8751-ed64-49a3-8036-c119aea595c5",
+      "name": "See Spot Run"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "weightless",
+    "acts": 1,
+    "holder": "mbid:8dd216da-6db2-4130-9a7c-ece756d1394d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:155b8751-ed64-49a3-8036-c119aea595c5",
+        "name": "See Spot Run"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

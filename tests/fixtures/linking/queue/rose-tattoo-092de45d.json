@@ -1,0 +1,62 @@
+{
+ "id": "092de45d-1acf-4c5e-9e02-06747c7c1b91",
+ "name": "ROSE TATTOO",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rose",
+   "tattoo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e91bea6a-9cd5-454d-9cdf-cd1b33dadd36",
+      "name": "Rose Tattoo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rock n roll outlaw",
+    "acts": 1,
+    "holder": "mbid:0cdb0359-5698-487d-9aae-a25fb4dcdc4d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e91bea6a-9cd5-454d-9cdf-cd1b33dadd36",
+        "name": "Rose Tattoo"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

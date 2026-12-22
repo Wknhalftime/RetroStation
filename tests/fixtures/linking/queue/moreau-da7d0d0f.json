@@ -1,0 +1,43 @@
+{
+ "id": "da7d0d0f-fcc0-46b1-b448-5e7a562db630",
+ "name": "MOREAU",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "moreau"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "sadness",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "shes not coming back",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "highly",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

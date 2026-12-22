@@ -1,0 +1,25 @@
+{
+ "id": "39bf8901-2b30-4e59-998f-319c0512ce85",
+ "name": "LABELLE & MCDONALD",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "labelle",
+   "mcdonald"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

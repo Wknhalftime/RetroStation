@@ -1,0 +1,64 @@
+{
+ "id": "02b417e6-b826-48a6-84ba-ecc4c8a0a208",
+ "name": "BOBBY BORIS PICKETT",
+ "plays": 118,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "boris",
+   "pickett"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:58dd5fa6-6eed-432a-90a5-6df1ae8d2b8d",
+      "name": "Bobby “Boris” Pickett"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "monster mash",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:58dd5fa6-6eed-432a-90a5-6df1ae8d2b8d",
+        "name": "Bobby “Boris” Pickett"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

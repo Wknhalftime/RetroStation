@@ -1,0 +1,78 @@
+{
+ "id": "eb61518a-b578-4cd9-8098-70c155bbb5b6",
+ "name": "CHARLIE MARS",
+ "plays": 43,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "charlie",
+   "mars"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8995e92e-16eb-45e6-b56b-78c732ff0687",
+      "name": "Charlie Mars"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "try so hard",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8995e92e-16eb-45e6-b56b-78c732ff0687",
+        "name": "Charlie Mars"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "gather the horses",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8995e92e-16eb-45e6-b56b-78c732ff0687",
+        "name": "Charlie Mars"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

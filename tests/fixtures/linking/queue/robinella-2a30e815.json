@@ -1,0 +1,76 @@
+{
+ "id": "2a30e815-89a2-4200-b0ac-6cbc5b1517b0",
+ "name": "ROBINELLA",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robinella"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:83005f76-9dc8-4aea-8f78-2f531483bc31",
+      "name": "Robinella"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "break it down baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83005f76-9dc8-4aea-8f78-2f531483bc31",
+        "name": "Robinella"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "brand new key",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83005f76-9dc8-4aea-8f78-2f531483bc31",
+        "name": "Robinella"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

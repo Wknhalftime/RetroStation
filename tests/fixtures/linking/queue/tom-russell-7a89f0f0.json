@@ -1,0 +1,78 @@
+{
+ "id": "7a89f0f0-3b3a-4b4f-91c6-bb1a477dd0c2",
+ "name": "TOM RUSSELL",
+ "plays": 36,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tom",
+   "russell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:621e65bc-b5bc-471f-ba4d-184fc18c65e9",
+      "name": "Tom Russell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "four chambered heart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:621e65bc-b5bc-471f-ba4d-184fc18c65e9",
+        "name": "Tom Russell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the pugilist",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:621e65bc-b5bc-471f-ba4d-184fc18c65e9",
+        "name": "Tom Russell"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "id": "6fedc38b-b575-41ad-b6da-24046d9fb5c3",
+ "name": "BIT-R-SWEET",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bit-r-sweet"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:00b0feb9-c191-44e5-b49d-cd073fea94d5",
+      "name": "Bit-R-Sweet"
+     },
+     {
+      "key": "mbid:fcad0f75-6669-4b25-a2fd-bb0e75015ecd",
+      "name": "Gillian Irwin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "gillian",
+      "irwin"
+     ],
+     "bystanders": [
+      "mbid:fcad0f75-6669-4b25-a2fd-bb0e75015ecd"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all i want is this f gillian",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:00b0feb9-c191-44e5-b49d-cd073fea94d5",
+        "name": "Bit-R-Sweet"
+       },
+       {
+        "key": "mbid:fcad0f75-6669-4b25-a2fd-bb0e75015ecd",
+        "name": "Gillian Irwin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "b56b73a4-7205-4c6a-83f3-5f71aeb02e33",
+ "name": "FRATELLIS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fratellis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f4ad883e-9a92-45ed-a540-a49c2d1c36dd",
+      "name": "The Fratellis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chelsea dagger",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4ad883e-9a92-45ed-a540-a49c2d1c36dd",
+        "name": "The Fratellis"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "baby fratelli",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4ad883e-9a92-45ed-a540-a49c2d1c36dd",
+        "name": "The Fratellis"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

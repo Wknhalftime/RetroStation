@@ -1,0 +1,62 @@
+{
+ "id": "8a65e95a-4df2-4cd7-a1a4-1a54e646c51d",
+ "name": "COLOR MORALE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "color",
+   "morale"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:97916e3f-2152-43ba-8190-63a269c3030c",
+      "name": "The Color Morale"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "walls",
+    "acts": 1,
+    "holder": "mbid:6ffb8ea9-2370-44d8-b678-e9237bbd347b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97916e3f-2152-43ba-8190-63a269c3030c",
+        "name": "The Color Morale"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

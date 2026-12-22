@@ -1,0 +1,80 @@
+{
+ "id": "c72e6fde-298e-431c-a08a-c196e4587e68",
+ "name": "ROCKET FROM THE CRYPT",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rocket",
+   "from",
+   "crypt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e297ecdf-64ec-4e34-899d-80380f5b0c2a",
+      "name": "Rocket From the Crypt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im not invisible",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e297ecdf-64ec-4e34-899d-80380f5b0c2a",
+        "name": "Rocket From the Crypt"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "on a rope",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e297ecdf-64ec-4e34-899d-80380f5b0c2a",
+        "name": "Rocket From the Crypt"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

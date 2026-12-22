@@ -1,0 +1,78 @@
+{
+ "id": "024d4939-9ccc-4372-9952-6bb6874ab0d4",
+ "name": "NEWBEATS",
+ "plays": 59,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:8111268a-4cb2-4a26-8047-1e046b9e5937": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "newbeats"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8111268a-4cb2-4a26-8047-1e046b9e5937",
+      "name": "The Newbeats"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bread and butter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8111268a-4cb2-4a26-8047-1e046b9e5937",
+        "name": "The Newbeats"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "run baby run back into my",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8111268a-4cb2-4a26-8047-1e046b9e5937",
+        "name": "The Newbeats"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

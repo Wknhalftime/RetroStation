@@ -1,0 +1,78 @@
+{
+ "id": "53ea0ae9-e8c6-44ce-9b53-505245709773",
+ "name": "SLEEPING WITH SIRENS",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sleeping",
+   "sirens"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3267d5a3-c72c-4c3b-bafe-ec8a569c0b74",
+      "name": "Sleeping With Sirens"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "house of matches",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3267d5a3-c72c-4c3b-bafe-ec8a569c0b74",
+        "name": "Sleeping With Sirens"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "complete collapse",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3267d5a3-c72c-4c3b-bafe-ec8a569c0b74",
+        "name": "Sleeping With Sirens"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

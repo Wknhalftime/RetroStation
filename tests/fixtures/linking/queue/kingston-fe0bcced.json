@@ -1,0 +1,50 @@
+{
+ "id": "fe0bcced-adf8-4b8c-af08-d0c2124ff60d",
+ "name": "KINGSTON",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kingston"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "good good feeling",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d18f52e-aa86-44c0-9aee-9b6df3d06214",
+        "name": "Kingston"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fb42d0be-4b7c-4ab5-a85f-46dbedd6e6e3",
+        "name": "Kingston"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

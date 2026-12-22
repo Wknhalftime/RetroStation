@@ -1,0 +1,74 @@
+{
+ "id": "3c185b63-f9c4-4ea8-874f-5811138c8f73",
+ "name": "JELLO BIAFRA",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jello",
+   "biafra"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2280ca0e-6968-4349-8c36-cb0cbd6ee95f",
+      "name": "Jello Biafra"
+     },
+     {
+      "key": "mbid:0f0b2f97-a073-4a92-ab99-ff7980ad7fca",
+      "name": "D.O.A."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "doa"
+     ],
+     "bystanders": [
+      "mbid:0f0b2f97-a073-4a92-ab99-ff7980ad7fca"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "thats progress",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2280ca0e-6968-4349-8c36-cb0cbd6ee95f",
+        "name": "Jello Biafra"
+       },
+       {
+        "key": "mbid:0f0b2f97-a073-4a92-ab99-ff7980ad7fca",
+        "name": "D.O.A."
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

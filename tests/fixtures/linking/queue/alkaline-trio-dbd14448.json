@@ -1,0 +1,78 @@
+{
+ "id": "dbd14448-58e4-4cde-a9f7-b488e3625488",
+ "name": "ALKALINE TRIO",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "alkaline",
+   "trio"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:69421e11-e4c3-4854-951b-ceab4972e38e",
+      "name": "Alkaline Trio"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "stupid kid",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:69421e11-e4c3-4854-951b-ceab4972e38e",
+        "name": "Alkaline Trio"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "weve had enough",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:69421e11-e4c3-4854-951b-ceab4972e38e",
+        "name": "Alkaline Trio"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

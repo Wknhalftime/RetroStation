@@ -1,0 +1,78 @@
+{
+ "id": "78b730c0-c556-477d-92f7-869a47bab01b",
+ "name": "BLIND GUARDIAN",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blind",
+   "guardian"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7fa7fc04-1011-4876-8095-ecd232edea87",
+      "name": "Blind Guardian"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the holy grail",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7fa7fc04-1011-4876-8095-ecd232edea87",
+        "name": "Blind Guardian"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tanelorn into the void",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7fa7fc04-1011-4876-8095-ecd232edea87",
+        "name": "Blind Guardian"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

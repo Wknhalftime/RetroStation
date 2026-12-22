@@ -1,0 +1,66 @@
+{
+ "id": "4ab6f82c-d91f-4199-a30d-3a5efba48843",
+ "name": "PRESERVATION HALL JAZZ BAND",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "preservation",
+   "hall",
+   "jazz",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1a9b4e0d-05e2-4491-83f0-a4a676283f99",
+      "name": "Preservation Hall Jazz Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "do you know what it means to",
+    "acts": 1,
+    "holder": "mbid:eea8a864-fcda-4602-9569-38ab446decd6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a9b4e0d-05e2-4491-83f0-a4a676283f99",
+        "name": "Preservation Hall Jazz Band"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

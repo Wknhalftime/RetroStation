@@ -1,0 +1,76 @@
+{
+ "id": "7409f1c5-c862-476f-9710-50445857bebd",
+ "name": "BARRY DEVORZON",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "barry",
+   "devorzon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b33c8aa6-036b-4c99-9249-b06791e7b2fd",
+      "name": "Barry De Vorzon"
+     },
+     {
+      "key": "mbid:86a0129f-0dcf-4db7-a047-60df8b3b3639",
+      "name": "Perry Botkin Jr."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "perry",
+      "botkin",
+      "jr"
+     ],
+     "bystanders": [
+      "mbid:86a0129f-0dcf-4db7-a047-60df8b3b3639"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nadias theme",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b33c8aa6-036b-4c99-9249-b06791e7b2fd",
+        "name": "Barry De Vorzon"
+       },
+       {
+        "key": "mbid:86a0129f-0dcf-4db7-a047-60df8b3b3639",
+        "name": "Perry Botkin Jr."
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

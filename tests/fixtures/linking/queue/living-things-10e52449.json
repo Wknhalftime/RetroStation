@@ -1,0 +1,78 @@
+{
+ "id": "10e52449-bb24-4484-a63c-90626ed1c020",
+ "name": "LIVING THINGS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "living",
+   "things"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:600f0c0d-ddf0-447e-b282-38aaa97f76dc",
+      "name": "Living Things"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bom bom bom",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:600f0c0d-ddf0-447e-b282-38aaa97f76dc",
+        "name": "Living Things"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "bombs below",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:600f0c0d-ddf0-447e-b282-38aaa97f76dc",
+        "name": "Living Things"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

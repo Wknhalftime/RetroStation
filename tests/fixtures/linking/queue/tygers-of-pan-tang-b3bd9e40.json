@@ -1,0 +1,79 @@
+{
+ "id": "b3bd9e40-e562-42c4-a119-65641cf36ec0",
+ "name": "TYGERS OF PAN TANG",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tygers",
+   "of",
+   "pan",
+   "tang"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fe179f28-3cab-4337-9575-c13f8d077b13",
+      "name": "Tygers of Pan Tang"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gangland",
+    "acts": 1,
+    "holder": "mbid:ca891d65-d9b0-4258-89f7-e6ba29d83767",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fe179f28-3cab-4337-9575-c13f8d077b13",
+        "name": "Tygers of Pan Tang"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:978ae39b-edb8-449f-b53e-d0e7260f7ac5",
+        "name": "John Sykes"
+       },
+       {
+        "key": "mbid:fe179f28-3cab-4337-9575-c13f8d077b13",
+        "name": "Tygers of Pan Tang"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

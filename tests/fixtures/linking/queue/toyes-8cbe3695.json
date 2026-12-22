@@ -1,0 +1,60 @@
+{
+ "id": "8cbe3695-27c0-46ba-b56b-9f6d18db0743",
+ "name": "TOYES",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "toyes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4870d3b6-a69c-4ac7-9b22-37719cc01538",
+      "name": "The Toyes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "smoke two joints",
+    "acts": 1,
+    "holder": "mbid:95f5b748-d370-47fe-85bd-0af2dc450bc0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4870d3b6-a69c-4ac7-9b22-37719cc01538",
+        "name": "The Toyes"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

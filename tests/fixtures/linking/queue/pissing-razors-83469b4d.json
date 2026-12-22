@@ -1,0 +1,78 @@
+{
+ "id": "83469b4d-cf43-4b6c-b3a5-21d5be4c79d5",
+ "name": "PISSING RAZORS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pissing",
+   "razors"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2465f7e0-8258-440e-b59c-145cad90f76c",
+      "name": "Pissing Razors"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cursed",
+    "acts": 1,
+    "holder": "mbid:cd7df2ab-c974-4438-b440-baf38332d7aa",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2465f7e0-8258-440e-b59c-145cad90f76c",
+        "name": "Pissing Razors"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "hanging on the cross",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2465f7e0-8258-440e-b59c-145cad90f76c",
+        "name": "Pissing Razors"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

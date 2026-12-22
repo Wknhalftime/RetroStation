@@ -1,0 +1,80 @@
+{
+ "id": "c1ebf0ef-b67f-4b0f-8a8f-84d5b773d8b5",
+ "name": "TV ON THE RADIO",
+ "plays": 130,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tv",
+   "on",
+   "radio"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eb872766-98f6-453d-883f-2ae908a18315",
+      "name": "TV on the Radio"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "happy idiot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eb872766-98f6-453d-883f-2ae908a18315",
+        "name": "TV on the Radio"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "wolf like me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eb872766-98f6-453d-883f-2ae908a18315",
+        "name": "TV on the Radio"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "dbde1e9e-f493-431a-ba6f-a2d6dc7d0ed3",
+ "name": "POPPY FAMILY",
+ "plays": 48,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "poppy",
+   "family"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8a76c38b-c8d6-42ea-ac30-9e2714a084ab",
+      "name": "The Poppy Family"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "which way you goin billy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a76c38b-c8d6-42ea-ac30-9e2714a084ab",
+        "name": "The Poppy Family"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8a76c38b-c8d6-42ea-ac30-9e2714a084ab",
+        "name": "The Poppy Family"
+       },
+       {
+        "key": "mbid:d35f89cc-0ef4-431a-9334-5758b90992c9",
+        "name": "Susan Jacks"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "thats where i went wrong",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8a76c38b-c8d6-42ea-ac30-9e2714a084ab",
+        "name": "The Poppy Family"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8a76c38b-c8d6-42ea-ac30-9e2714a084ab",
+        "name": "The Poppy Family"
+       },
+       {
+        "key": "mbid:d35f89cc-0ef4-431a-9334-5758b90992c9",
+        "name": "Susan Jacks"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

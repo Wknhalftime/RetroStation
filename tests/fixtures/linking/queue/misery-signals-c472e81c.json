@@ -1,0 +1,78 @@
+{
+ "id": "c472e81c-94fe-4fba-84f3-8bb7ebda4134",
+ "name": "MISERY SIGNALS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "misery",
+   "signals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0b0b523f-e9d5-4f18-919c-ebf084a58c26",
+      "name": "Misery Signals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "murder",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0b0b523f-e9d5-4f18-919c-ebf084a58c26",
+        "name": "Misery Signals"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the year summer ended in june",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0b0b523f-e9d5-4f18-919c-ebf084a58c26",
+        "name": "Misery Signals"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

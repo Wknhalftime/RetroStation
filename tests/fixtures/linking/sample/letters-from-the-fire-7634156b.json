@@ -1,0 +1,82 @@
+{
+ "id": "7634156b-e119-4259-9bd4-3a6cf26cfafc",
+ "name": "LETTERS FROM THE FIRE",
+ "plays": 45,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:d8caa8da-90c9-4b93-b637-4016a59f63de": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "letters",
+   "from",
+   "fire"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d8caa8da-90c9-4b93-b637-4016a59f63de",
+      "name": "Letters From the Fire"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "comfort you",
+    "acts": 1,
+    "holder": "mbid:a41ac10f-0a56-4672-9161-b83f9b223559",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d8caa8da-90c9-4b93-b637-4016a59f63de",
+        "name": "Letters From the Fire"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "worth the pain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d8caa8da-90c9-4b93-b637-4016a59f63de",
+        "name": "Letters From the Fire"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

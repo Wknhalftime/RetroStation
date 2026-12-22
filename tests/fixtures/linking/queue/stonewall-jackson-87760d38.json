@@ -1,0 +1,62 @@
+{
+ "id": "87760d38-30e1-478c-b033-fa45e6ad4c18",
+ "name": "STONEWALL JACKSON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stonewall",
+   "jackson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2c89b70f-6ccc-4f9d-8229-d8c404a042f0",
+      "name": "Stonewall Jackson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "waterloo",
+    "acts": 1,
+    "holder": "mbid:d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c89b70f-6ccc-4f9d-8229-d8c404a042f0",
+        "name": "Stonewall Jackson"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

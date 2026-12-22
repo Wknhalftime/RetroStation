@@ -1,0 +1,74 @@
+{
+ "id": "d2fe525d-8b01-4780-bad5-5e285b922340",
+ "name": "DWIGHT YOAKAM/SHERYL CROW",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dwight",
+   "yoakam",
+   "sheryl",
+   "crow"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0fb711af-c7ba-4bdc-b0b6-b8495fc0a590",
+      "name": "Dwight Yoakam"
+     },
+     {
+      "key": "mbid:80ccfede-c258-4575-a7ad-c982e9932e0f",
+      "name": "Sheryl Crow"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "baby dont go",
+    "acts": 1,
+    "holder": "mbid:3d6e4b6d-2700-458c-9722-9021965a8164",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0fb711af-c7ba-4bdc-b0b6-b8495fc0a590",
+        "name": "Dwight Yoakam"
+       },
+       {
+        "key": "mbid:80ccfede-c258-4575-a7ad-c982e9932e0f",
+        "name": "Sheryl Crow"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

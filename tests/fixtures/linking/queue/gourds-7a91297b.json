@@ -1,0 +1,76 @@
+{
+ "id": "7a91297b-1b1e-49b3-bff0-68be51041858",
+ "name": "GOURDS",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gourds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7f98cb2a-9b68-4b3d-9acf-e858694a3396",
+      "name": "The Gourds"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hooky junk",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f98cb2a-9b68-4b3d-9acf-e858694a3396",
+        "name": "The Gourds"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "ziggy stardust",
+    "acts": 1,
+    "holder": "mbid:5441c29d-3602-4898-b1a1-b77fa23b8e50",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f98cb2a-9b68-4b3d-9acf-e858694a3396",
+        "name": "The Gourds"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

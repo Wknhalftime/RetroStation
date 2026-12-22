@@ -1,0 +1,33 @@
+{
+ "id": "78c1962a-43fa-49f4-9900-0087d91b413b",
+ "name": "WHALES & THIS LAKE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "whales",
+   "this",
+   "lake"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "the fly",
+    "acts": 1,
+    "holder": "mbid:a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
+    "hits": []
+   }
+  ]
+ }
+}

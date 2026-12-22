@@ -1,0 +1,94 @@
+{
+ "id": "22706486-0c03-4676-b360-b76c23a77511",
+ "name": "B.B. KING/ERIC CLAPTON",
+ "plays": 346,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bb",
+   "king",
+   "eric",
+   "clapton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+      "name": "B.B. King"
+     },
+     {
+      "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+      "name": "Eric Clapton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "riding with the king",
+    "acts": 1,
+    "holder": "mbid:e78202c9-7717-435c-9aac-dd5ebc4e64d5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+        "name": "B.B. King"
+       },
+       {
+        "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+        "name": "Eric Clapton"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "i wanna be",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3",
+        "name": "B.B. King"
+       },
+       {
+        "key": "mbid:618b6900-0618-4f1e-b835-bccb17f84294",
+        "name": "Eric Clapton"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

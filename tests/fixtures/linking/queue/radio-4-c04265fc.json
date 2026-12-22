@@ -1,0 +1,78 @@
+{
+ "id": "c04265fc-36f0-4d2d-969d-6942342dccfb",
+ "name": "RADIO 4",
+ "plays": 165,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "radio",
+   "4"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3d1dc3db-4fc3-42b2-a8cd-4d8983637450",
+      "name": "Radio 4"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "party crashers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3d1dc3db-4fc3-42b2-a8cd-4d8983637450",
+        "name": "Radio 4"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "absolute affirmation",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3d1dc3db-4fc3-42b2-a8cd-4d8983637450",
+        "name": "Radio 4"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

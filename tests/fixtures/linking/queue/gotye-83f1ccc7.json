@@ -1,0 +1,98 @@
+{
+ "id": "83f1ccc7-9ff8-439d-ae8a-432b4bfd51f8",
+ "name": "GOTYE",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gotye"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6f6fd596-76e0-4b82-aa37-f558ac2d337b",
+      "name": "Gotye"
+     },
+     {
+      "key": "mbid:fad2875e-ba81-4637-b859-4684622dcb1c",
+      "name": "Kimbra"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "kimbra"
+     ],
+     "bystanders": [
+      "mbid:fad2875e-ba81-4637-b859-4684622dcb1c"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "somebody that i used to know",
+    "acts": 1,
+    "holder": "mbid:fabb37f8-eb2a-4cc1-a72a-b56935bbb72d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6f6fd596-76e0-4b82-aa37-f558ac2d337b",
+        "name": "Gotye"
+       },
+       {
+        "key": "mbid:fad2875e-ba81-4637-b859-4684622dcb1c",
+        "name": "Kimbra"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6f6fd596-76e0-4b82-aa37-f558ac2d337b",
+        "name": "Gotye"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:92052f94-5094-4937-9bb7-ce1244d6e1e3",
+        "name": "Gavin Graham"
+       },
+       {
+        "key": "mbid:6f6fd596-76e0-4b82-aa37-f558ac2d337b",
+        "name": "Gotye"
+       },
+       {
+        "key": "mbid:fad2875e-ba81-4637-b859-4684622dcb1c",
+        "name": "Kimbra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

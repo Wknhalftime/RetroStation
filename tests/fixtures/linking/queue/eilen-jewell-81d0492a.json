@@ -1,0 +1,78 @@
+{
+ "id": "81d0492a-75c0-4644-aa40-c299e14f92bd",
+ "name": "EILEN JEWELL",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eilen",
+   "jewell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d14ea67b-3558-4db1-a69b-ca8e8dad3055",
+      "name": "Eilen Jewell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mess around",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d14ea67b-3558-4db1-a69b-ca8e8dad3055",
+        "name": "Eilen Jewell"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "blow it all away",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d14ea67b-3558-4db1-a69b-ca8e8dad3055",
+        "name": "Eilen Jewell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

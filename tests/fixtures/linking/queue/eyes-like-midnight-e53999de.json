@@ -1,0 +1,26 @@
+{
+ "id": "e53999de-351c-42ee-8077-7ab08f10fe82",
+ "name": "EYES LIKE MIDNIGHT",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eyes",
+   "like",
+   "midnight"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

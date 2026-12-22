@@ -1,0 +1,85 @@
+{
+ "id": "72e560c1-6936-4b3f-b84b-6b13ef7cf51f",
+ "name": "TOM MORELLO & GRANDSON",
+ "plays": 29,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tom",
+   "morello",
+   "grandson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:42a636a0-dbe4-4d0c-abe2-1590fad9531b",
+      "name": "Tom Morello"
+     },
+     {
+      "key": "mbid:cc699fe3-db51-4837-928f-8f712c61a01a",
+      "name": "grandson"
+     },
+     {
+      "key": "mbid:626ab70d-f0b2-40f1-9663-e81ba8b601dc",
+      "name": "Roman Morello"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "roman",
+      "morello"
+     ],
+     "bystanders": [
+      "mbid:626ab70d-f0b2-40f1-9663-e81ba8b601dc"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one last dance f r morello",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:42a636a0-dbe4-4d0c-abe2-1590fad9531b",
+        "name": "Tom Morello"
+       },
+       {
+        "key": "mbid:cc699fe3-db51-4837-928f-8f712c61a01a",
+        "name": "grandson"
+       },
+       {
+        "key": "mbid:626ab70d-f0b2-40f1-9663-e81ba8b601dc",
+        "name": "Roman Morello"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

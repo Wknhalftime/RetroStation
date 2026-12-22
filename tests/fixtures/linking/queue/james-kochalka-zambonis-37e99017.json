@@ -1,0 +1,74 @@
+{
+ "id": "37e99017-854c-427d-8b54-9c7267f80c42",
+ "name": "JAMES KOCHALKA/ZAMBONIS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "james",
+   "kochalka",
+   "zambonis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b6461202-d7a0-42a8-a2e2-427223f012ae",
+      "name": "James Kochalka Superstar"
+     },
+     {
+      "key": "mbid:d7471393-bdf1-429d-b000-ef6adf7e72df",
+      "name": "The Zambonis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "superstar"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hockey monkey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b6461202-d7a0-42a8-a2e2-427223f012ae",
+        "name": "James Kochalka Superstar"
+       },
+       {
+        "key": "mbid:d7471393-bdf1-429d-b000-ef6adf7e72df",
+        "name": "The Zambonis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

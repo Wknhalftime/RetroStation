@@ -1,0 +1,76 @@
+{
+ "id": "91a44397-9421-40cc-b530-32a9e66bf000",
+ "name": "MONTROSE",
+ "plays": 42,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "montrose"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d68063aa-620e-4cf5-8d8c-c2fc8bd1800b",
+      "name": "Montrose"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rock candy",
+    "acts": 1,
+    "holder": "mbid:210c57b3-91dc-48db-9487-97f30719ea81",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d68063aa-620e-4cf5-8d8c-c2fc8bd1800b",
+        "name": "Montrose"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   },
+   {
+    "title": "bad motor scooter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d68063aa-620e-4cf5-8d8c-c2fc8bd1800b",
+        "name": "Montrose"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

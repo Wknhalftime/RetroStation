@@ -1,0 +1,25 @@
+{
+ "id": "a37b746b-ed98-41fb-a9f5-3d971611dcd3",
+ "name": "SIR SLY",
+ "plays": 346,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sir",
+   "sly"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

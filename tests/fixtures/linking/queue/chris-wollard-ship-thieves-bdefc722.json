@@ -1,0 +1,64 @@
+{
+ "id": "bdefc722-1105-43d5-922e-40471959eee2",
+ "name": "CHRIS WOLLARD & SHIP THIEVES",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chris",
+   "wollard",
+   "ship",
+   "thieves"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c0951f14-a2af-4f1a-a9e5-144587d39637",
+      "name": "Ship Thieves"
+     }
+    ],
+    "fit": {
+     "explained": [
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all the things you know",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c0951f14-a2af-4f1a-a9e5-144587d39637",
+        "name": "Ship Thieves"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "c29dcffb-7bce-4476-9d47-002395225d49",
+ "name": "GRAM PARSONS",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gram",
+   "parsons"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cbc83fb1-2c23-4ad1-9187-594b30da3f21",
+      "name": "Gram Parsons"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "return of the grievous angel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbc83fb1-2c23-4ad1-9187-594b30da3f21",
+        "name": "Gram Parsons"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cbc83fb1-2c23-4ad1-9187-594b30da3f21",
+        "name": "Gram Parsons"
+       },
+       {
+        "key": "mbid:35ef61ca-43db-4772-ba27-0489e9ebcb69",
+        "name": "Emmylou Harris"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "in my hour of darkness",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cbc83fb1-2c23-4ad1-9187-594b30da3f21",
+        "name": "Gram Parsons"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cbc83fb1-2c23-4ad1-9187-594b30da3f21",
+        "name": "Gram Parsons"
+       },
+       {
+        "key": "mbid:35ef61ca-43db-4772-ba27-0489e9ebcb69",
+        "name": "Emmylou Harris"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

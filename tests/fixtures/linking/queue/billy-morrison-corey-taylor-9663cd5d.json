@@ -1,0 +1,87 @@
+{
+ "id": "9663cd5d-1912-4e04-bcf8-be34b6e5a2bc",
+ "name": "BILLY MORRISON & COREY TAYLOR",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billy",
+   "morrison",
+   "corey",
+   "taylor"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:df1f9308-9fa8-44c9-ae30-489153214877",
+      "name": "Billy Morrison"
+     },
+     {
+      "key": "mbid:15e02679-7a5f-4dd2-850c-5aa6e49d0878",
+      "name": "Corey Taylor"
+     },
+     {
+      "key": "mbid:5e7ccd92-6277-451a-aab9-1efd587c50f3",
+      "name": "Steve Vai"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "steve",
+      "vai"
+     ],
+     "bystanders": [
+      "mbid:5e7ccd92-6277-451a-aab9-1efd587c50f3"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "incite the watch f steve vai",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:df1f9308-9fa8-44c9-ae30-489153214877",
+        "name": "Billy Morrison"
+       },
+       {
+        "key": "mbid:15e02679-7a5f-4dd2-850c-5aa6e49d0878",
+        "name": "Corey Taylor"
+       },
+       {
+        "key": "mbid:5e7ccd92-6277-451a-aab9-1efd587c50f3",
+        "name": "Steve Vai"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

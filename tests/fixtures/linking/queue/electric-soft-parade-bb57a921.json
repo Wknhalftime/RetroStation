@@ -1,0 +1,80 @@
+{
+ "id": "bb57a921-8c5f-4631-8142-5a90ad6c86be",
+ "name": "ELECTRIC SOFT PARADE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "electric",
+   "soft",
+   "parade"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:63f2d055-940f-4868-9a73-234d9a465bb0",
+      "name": "The Electric Soft Parade"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "misunderstanding",
+    "acts": 1,
+    "holder": "mbid:8e3fcd7d-bda1-4ca0-b987-b8528d2ee74e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:63f2d055-940f-4868-9a73-234d9a465bb0",
+        "name": "The Electric Soft Parade"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "if thats the case then i",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:63f2d055-940f-4868-9a73-234d9a465bb0",
+        "name": "The Electric Soft Parade"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "c0494a44-edd8-43c7-a12b-2d2779044b55",
+ "name": "MARAH",
+ "plays": 36,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marah"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ed7e8db7-749e-460b-bd28-eb1de46dccda",
+      "name": "Marah"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "city of dreams",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ed7e8db7-749e-460b-bd28-eb1de46dccda",
+        "name": "Marah"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "point breeze",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ed7e8db7-749e-460b-bd28-eb1de46dccda",
+        "name": "Marah"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

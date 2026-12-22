@@ -1,0 +1,73 @@
+{
+ "id": "0762f944-b351-4b22-a3b0-1a413cbe9537",
+ "name": "MORLEY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "morley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:64d41897-0cdf-4f4a-857f-0a9b2b91f3d6",
+      "name": "Morley"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "desert flowers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:64d41897-0cdf-4f4a-857f-0a9b2b91f3d6",
+        "name": "Morley"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e6e879c0-3d56-4f12-b3c5-3ce459661a8e",
+        "name": "Jeff Buckley"
+       },
+       {
+        "key": "mbid:64d41897-0cdf-4f4a-857f-0a9b2b91f3d6",
+        "name": "Morley"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "7973ce90-fc56-450d-9d01-a45f3b60ba1f",
+ "name": "PATO BANTON",
+ "plays": 24,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:71e439be-9da4-40ed-a52a-6b1f950cd31a": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pato",
+   "banton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:71e439be-9da4-40ed-a52a-6b1f950cd31a",
+      "name": "Pato Banton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont sniff coke",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:71e439be-9da4-40ed-a52a-6b1f950cd31a",
+        "name": "Pato Banton"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "baby come back f ub40",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:71e439be-9da4-40ed-a52a-6b1f950cd31a",
+        "name": "Pato Banton"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

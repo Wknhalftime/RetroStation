@@ -1,0 +1,68 @@
+{
+ "id": "f9578b51-d41f-4826-b2b6-8f3b96853063",
+ "name": "GHOSTLAND OBSERVATORY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ghostland",
+   "observatory"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b0fa8b31-87cb-43ad-9f15-179725c1e3b6",
+      "name": "Ghostland Observatory"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "freeheart lover",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "piano man",
+    "acts": 1,
+    "holder": "mbid:64b94289-9474-4d43-8c93-918ccc1920d1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b0fa8b31-87cb-43ad-9f15-179725c1e3b6",
+        "name": "Ghostland Observatory"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

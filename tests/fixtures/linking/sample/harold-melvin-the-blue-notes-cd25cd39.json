@@ -1,0 +1,84 @@
+{
+ "id": "cd25cd39-56c1-4d03-898a-ac606f720e3d",
+ "name": "HAROLD MELVIN & THE BLUE NOTES",
+ "plays": 830,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:4ef24a03-45e8-40b3-b780-955bec848555": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "harold",
+   "melvin",
+   "blue",
+   "notes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ef24a03-45e8-40b3-b780-955bec848555",
+      "name": "Harold Melvin & The Blue Notes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "if you dont know me by now",
+    "acts": 1,
+    "holder": "mbid:a9100753-f539-43cf-bcc9-579566fb512e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ef24a03-45e8-40b3-b780-955bec848555",
+        "name": "Harold Melvin & The Blue Notes"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "the love i lost",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ef24a03-45e8-40b3-b780-955bec848555",
+        "name": "Harold Melvin & The Blue Notes"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

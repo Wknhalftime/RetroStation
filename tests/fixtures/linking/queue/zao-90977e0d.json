@@ -1,0 +1,76 @@
+{
+ "id": "90977e0d-0099-4041-a5df-6a564d223128",
+ "name": "Zao",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "zao"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dae36f6d-dc92-4eaa-b74d-d6470aa338d3",
+      "name": "Zao"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the buzzing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dae36f6d-dc92-4eaa-b74d-d6470aa338d3",
+        "name": "Zao"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "5 year winter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dae36f6d-dc92-4eaa-b74d-d6470aa338d3",
+        "name": "Zao"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

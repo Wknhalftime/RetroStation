@@ -1,0 +1,60 @@
+{
+ "id": "c9b21ff5-6b8c-4903-845d-c6c2b5e7a78f",
+ "name": "TALLAH",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tallah"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7ebe5a09-b727-4528-9987-d810de4c2620",
+      "name": "Tallah"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what we know",
+    "acts": 1,
+    "holder": "mbid:5cbef01b-cc35-4f52-af7b-d0df0c4f61b9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ebe5a09-b727-4528-9987-d810de4c2620",
+        "name": "Tallah"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

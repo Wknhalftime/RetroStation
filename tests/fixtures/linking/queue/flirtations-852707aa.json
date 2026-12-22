@@ -1,0 +1,77 @@
+{
+ "id": "852707aa-3c30-4836-9164-6a212de7f43e",
+ "name": "FLIRTATIONS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "flirtations"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dfcbc2bf-d6cf-4192-b5db-911b209b2dee",
+      "name": "The Flirtations"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nothing but a heartache",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfcbc2bf-d6cf-4192-b5db-911b209b2dee",
+        "name": "The Flirtations"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:13255415-44a8-4404-af22-81c0ab8ca851",
+        "name": "Tobtok"
+       },
+       {
+        "key": "mbid:4f406b7c-cdda-4bfb-b59f-3c08d36cd9c6",
+        "name": "Oliver Nelson"
+       },
+       {
+        "key": "mbid:dfcbc2bf-d6cf-4192-b5db-911b209b2dee",
+        "name": "The Flirtations"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

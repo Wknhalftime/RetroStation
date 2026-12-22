@@ -1,0 +1,73 @@
+{
+ "id": "6fef69ae-12d3-4f7c-8fe8-38f90abc507f",
+ "name": "EDDIE C. CAMPBELL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eddie",
+   "c",
+   "campbell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5a2a5fc-54ed-4b71-aab4-a98eff474932",
+      "name": "Eddie C. Campbell"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "santas messin with the kid",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5a2a5fc-54ed-4b71-aab4-a98eff474932",
+        "name": "Eddie C. Campbell"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:65e79e6d-c02a-4807-8633-5622b3ab6126",
+        "name": "Eddie Campbell"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

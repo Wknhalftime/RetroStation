@@ -1,0 +1,94 @@
+{
+ "id": "e0117edb-6d83-49c4-937a-485f6d212176",
+ "name": "STEVE EARLE/RECKLESS KELLY",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "steve",
+   "earle",
+   "reckless",
+   "kelly"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ec863030-7c13-45a3-a025-a69195d3a020",
+      "name": "Steve Earle"
+     },
+     {
+      "key": "mbid:c021780e-b6f4-48cf-8c4f-44a18f72dc50",
+      "name": "Reckless Kelly"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "reconsider me",
+    "acts": 1,
+    "holder": "mbid:b7f2cca2-72c6-41fb-ae33-53370fc62fe7",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec863030-7c13-45a3-a025-a69195d3a020",
+        "name": "Steve Earle"
+       },
+       {
+        "key": "mbid:c021780e-b6f4-48cf-8c4f-44a18f72dc50",
+        "name": "Reckless Kelly"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "paradise f reckless kelly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec863030-7c13-45a3-a025-a69195d3a020",
+        "name": "Steve Earle"
+       },
+       {
+        "key": "mbid:c021780e-b6f4-48cf-8c4f-44a18f72dc50",
+        "name": "Reckless Kelly"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "94ca5091-58f7-44f4-ac6b-1906401201be",
+ "name": "REMEMBER THE MONSTERS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "remember",
+   "monsters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bea9c26f-e728-4a6c-8172-c664e36c974d",
+      "name": "Remember the Monsters"
+     },
+     {
+      "key": "mbid:ea766e21-d64e-417d-8801-d61f3c991153",
+      "name": "Matt Good"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "matt",
+      "good"
+     ],
+     "bystanders": [
+      "mbid:ea766e21-d64e-417d-8801-d61f3c991153"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:bea9c26f-e728-4a6c-8172-c664e36c974d",
+      "name": "Remember the Monsters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "haunted f from first to last",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bea9c26f-e728-4a6c-8172-c664e36c974d",
+        "name": "Remember the Monsters"
+       },
+       {
+        "key": "mbid:ea766e21-d64e-417d-8801-d61f3c991153",
+        "name": "Matt Good"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "whos afraid of little old me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bea9c26f-e728-4a6c-8172-c664e36c974d",
+        "name": "Remember the Monsters"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

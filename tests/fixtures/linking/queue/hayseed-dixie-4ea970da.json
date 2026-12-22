@@ -1,0 +1,78 @@
+{
+ "id": "4ea970da-25fc-4055-8330-b190be078f31",
+ "name": "HAYSEED DIXIE",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hayseed",
+   "dixie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fea8db99-8c38-4ee3-bd20-36fb5e3a0839",
+      "name": "Hayseed Dixie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im keeping your poop",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fea8db99-8c38-4ee3-bd20-36fb5e3a0839",
+        "name": "Hayseed Dixie"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "rock and roll all nite",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fea8db99-8c38-4ee3-bd20-36fb5e3a0839",
+        "name": "Hayseed Dixie"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

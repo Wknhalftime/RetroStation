@@ -1,0 +1,76 @@
+{
+ "id": "343be242-4674-404c-9d2f-be1b462925a4",
+ "name": "CLEOPATRICK",
+ "plays": 258,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cleopatrick"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:69c8cacb-12a6-4cee-9221-02eb3c396c04",
+      "name": "cleopatrick"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hometown",
+    "acts": 1,
+    "holder": "mbid:a6c6897a-7415-4f8d-b5a5-3a5e05f3be67",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:69c8cacb-12a6-4cee-9221-02eb3c396c04",
+        "name": "cleopatrick"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "family van",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:69c8cacb-12a6-4cee-9221-02eb3c396c04",
+        "name": "cleopatrick"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

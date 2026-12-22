@@ -1,0 +1,80 @@
+{
+ "id": "bd9892d0-fdbf-451c-b9fe-329566033b51",
+ "name": "RED LINE CHEMISTRY",
+ "plays": 273,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "red",
+   "line",
+   "chemistry"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f4aad046-1197-4228-a624-691d0bbe0281",
+      "name": "Red Line Chemistry"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dumb luck",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4aad046-1197-4228-a624-691d0bbe0281",
+        "name": "Red Line Chemistry"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "you dont get it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4aad046-1197-4228-a624-691d0bbe0281",
+        "name": "Red Line Chemistry"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

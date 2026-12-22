@@ -1,0 +1,73 @@
+{
+ "id": "7b58bf83-7c95-4ce4-959b-c8cab715e141",
+ "name": "THARA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "thara"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5592eaf9-025b-4457-9012-436501d42cc0",
+      "name": "Thara"
+     },
+     {
+      "key": "mbid:aae03c23-d8b9-4f29-87fc-cccd95c8c254",
+      "name": "Stack Bundles"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "stack",
+      "bundles"
+     ],
+     "bystanders": [
+      "mbid:aae03c23-d8b9-4f29-87fc-cccd95c8c254"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you want it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5592eaf9-025b-4457-9012-436501d42cc0",
+        "name": "Thara"
+       },
+       {
+        "key": "mbid:aae03c23-d8b9-4f29-87fc-cccd95c8c254",
+        "name": "Stack Bundles"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

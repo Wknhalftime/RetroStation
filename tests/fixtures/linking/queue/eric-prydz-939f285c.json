@@ -1,0 +1,95 @@
+{
+ "id": "939f285c-be4e-43fb-ac15-72306c1e346a",
+ "name": "ERIC PRYDZ",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eric",
+   "prydz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:35dac7d2-0b1f-470f-9a5a-c53c8821f6d6",
+      "name": "Eric Prydz"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "opus",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:35dac7d2-0b1f-470f-9a5a-c53c8821f6d6",
+        "name": "Eric Prydz"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d47de9e5-f7e6-4ba5-b30f-a51729a7379a",
+        "name": "Angemi"
+       },
+       {
+        "key": "mbid:35dac7d2-0b1f-470f-9a5a-c53c8821f6d6",
+        "name": "Eric Prydz"
+       },
+       {
+        "key": "mbid:e6de1f3b-6484-491c-88dd-6d619f142abc",
+        "name": "Hans Zimmer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "pjanoo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:35dac7d2-0b1f-470f-9a5a-c53c8821f6d6",
+        "name": "Eric Prydz"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "id": "56aa2577-90fd-4009-a08e-eb6a86bdaed3",
+ "name": "CHORDETTES",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chordettes"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:997117eb-5a4c-4a37-99f9-f2515e2d9739",
+      "name": "The Chordettes"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lollipop",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:997117eb-5a4c-4a37-99f9-f2515e2d9739",
+        "name": "The Chordettes"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:997117eb-5a4c-4a37-99f9-f2515e2d9739",
+        "name": "The Chordettes"
+       },
+       {
+        "key": "mbid:b5c85583-c6fa-4fa8-b6c7-9b5038c9869a",
+        "name": "Fem@le"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "a6a65dcf-4c05-4d48-8927-88aac745034b",
+ "name": "SAXON",
+ "plays": 53,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "saxon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bbd80354-597e-4d53-94e4-92b3a7cb8f2c",
+      "name": "Saxon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rock the nations",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bbd80354-597e-4d53-94e4-92b3a7cb8f2c",
+        "name": "Saxon"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   },
+   {
+    "title": "denim and leather",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bbd80354-597e-4d53-94e4-92b3a7cb8f2c",
+        "name": "Saxon"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

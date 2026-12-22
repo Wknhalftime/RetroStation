@@ -1,0 +1,111 @@
+{
+ "id": "0d298240-e628-47b6-98ea-1a50a6529baa",
+ "name": "PETE TOWNSHEND/RONNIE LANE",
+ "plays": 21,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pete",
+   "townshend",
+   "ronnie",
+   "lane"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fb147b8f-0144-4418-acaa-90b2d9779840",
+      "name": "Pete Townshend"
+     },
+     {
+      "key": "mbid:a84b016e-4c02-44ac-ba3f-fa8290a10e4d",
+      "name": "Ronnie Lane"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my baby gives it away",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb147b8f-0144-4418-acaa-90b2d9779840",
+        "name": "Pete Townshend"
+       },
+       {
+        "key": "mbid:a84b016e-4c02-44ac-ba3f-fa8290a10e4d",
+        "name": "Ronnie Lane"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f581a3dc-3319-4656-8b97-66d560482f4a",
+        "name": "Charlie Watts"
+       },
+       {
+        "key": "mbid:fb147b8f-0144-4418-acaa-90b2d9779840",
+        "name": "Pete Townshend"
+       },
+       {
+        "key": "mbid:a84b016e-4c02-44ac-ba3f-fa8290a10e4d",
+        "name": "Ronnie Lane"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "street in the city",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb147b8f-0144-4418-acaa-90b2d9779840",
+        "name": "Pete Townshend"
+       },
+       {
+        "key": "mbid:a84b016e-4c02-44ac-ba3f-fa8290a10e4d",
+        "name": "Ronnie Lane"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

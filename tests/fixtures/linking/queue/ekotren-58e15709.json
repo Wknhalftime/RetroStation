@@ -1,0 +1,76 @@
+{
+ "id": "58e15709-e7a4-4d0a-b630-075b12531da8",
+ "name": "EKOTREN",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ekotren"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a3e9f478-fc3d-4de5-bd7e-806066b75b00",
+      "name": "EkoTren"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blackened sky",
+    "acts": 1,
+    "holder": "mbid:d3112057-2475-4eb7-8853-503204761d15",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a3e9f478-fc3d-4de5-bd7e-806066b75b00",
+        "name": "EkoTren"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "light to shine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a3e9f478-fc3d-4de5-bd7e-806066b75b00",
+        "name": "EkoTren"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

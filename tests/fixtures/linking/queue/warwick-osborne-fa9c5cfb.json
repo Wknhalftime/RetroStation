@@ -1,0 +1,90 @@
+{
+ "id": "fa9c5cfb-368e-47cf-96aa-6cb12888b0cc",
+ "name": "WARWICK & OSBORNE",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "warwick",
+   "osborne"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6784ee31-6d79-4a37-9e1f-01d6ef31940e",
+      "name": "Dionne Warwick"
+     },
+     {
+      "key": "mbid:dfb666cb-933c-4675-8678-da8d6b43f86b",
+      "name": "Jeffrey Osborne"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "dionne",
+      "jeffrey"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "love power",
+    "acts": 1,
+    "holder": "artist:19594d03-9a42-4922-af33-9a0598c6032b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6784ee31-6d79-4a37-9e1f-01d6ef31940e",
+        "name": "Dionne Warwick"
+       },
+       {
+        "key": "mbid:dfb666cb-933c-4675-8678-da8d6b43f86b",
+        "name": "Jeffrey Osborne"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6784ee31-6d79-4a37-9e1f-01d6ef31940e",
+        "name": "Dionne Warwick"
+       },
+       {
+        "key": "mbid:dfb666cb-933c-4675-8678-da8d6b43f86b",
+        "name": "Jeffrey Osborne"
+       },
+       {
+        "key": "mbid:4cd556a5-db82-43f6-8d55-99598b42da8f",
+        "name": "Kenny G"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "13444dcf-3eb0-432d-b941-9e3a6675e8ee",
+ "name": "POGUES",
+ "plays": 31,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pogues"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d41a6875-b626-4c0f-89a1-aecb643d29ff",
+      "name": "The Pogues"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tuesday morning",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d41a6875-b626-4c0f-89a1-aecb643d29ff",
+        "name": "The Pogues"
+       }
+      ],
+      "hits": 21
+     }
+    ]
+   },
+   {
+    "title": "the sunnyside of the street",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d41a6875-b626-4c0f-89a1-aecb643d29ff",
+        "name": "The Pogues"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d41a6875-b626-4c0f-89a1-aecb643d29ff",
+        "name": "The Pogues"
+       },
+       {
+        "key": "mbid:af4ea2a3-c54d-40b4-8120-a1f0b838ad54",
+        "name": "Joe Strummer"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

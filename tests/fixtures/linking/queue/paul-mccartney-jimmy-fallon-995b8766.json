@@ -1,0 +1,86 @@
+{
+ "id": "995b8766-0bc1-490f-adee-d0bebb1601ca",
+ "name": "PAUL MCCARTNEY/JIMMY FALLON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "mccartney",
+   "jimmy",
+   "fallon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+      "name": "Paul McCartney"
+     },
+     {
+      "key": "mbid:78b7c31c-97cb-4f06-be5c-5c2e5a7c87bc",
+      "name": "Jimmy Fallon"
+     },
+     {
+      "key": "mbid:80b3cf5e-18fe-4c59-98c7-e5bb87210710",
+      "name": "The Roots"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "roots"
+     ],
+     "bystanders": [
+      "mbid:80b3cf5e-18fe-4c59-98c7-e5bb87210710"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wonderful christmastime",
+    "acts": 1,
+    "holder": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+        "name": "Paul McCartney"
+       },
+       {
+        "key": "mbid:78b7c31c-97cb-4f06-be5c-5c2e5a7c87bc",
+        "name": "Jimmy Fallon"
+       },
+       {
+        "key": "mbid:80b3cf5e-18fe-4c59-98c7-e5bb87210710",
+        "name": "The Roots"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

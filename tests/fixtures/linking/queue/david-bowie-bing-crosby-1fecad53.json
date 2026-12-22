@@ -1,0 +1,74 @@
+{
+ "id": "1fecad53-342c-432d-be86-47223dd740b8",
+ "name": "DAVID BOWIE/BING CROSBY",
+ "plays": 98,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "bowie",
+   "bing",
+   "crosby"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+      "name": "Bing Crosby"
+     },
+     {
+      "key": "mbid:5441c29d-3602-4898-b1a1-b77fa23b8e50",
+      "name": "David Bowie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little drummer boy peace on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+        "name": "Bing Crosby"
+       },
+       {
+        "key": "mbid:5441c29d-3602-4898-b1a1-b77fa23b8e50",
+        "name": "David Bowie"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "624014c0-62cb-4e31-835b-1f0890bd5fe3",
+ "name": "SLEEPWAVE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sleepwave"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7e9a060a-9115-48cb-a326-ede8c5f84c90",
+      "name": "Sleepwave"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "through the looking glass",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7e9a060a-9115-48cb-a326-ede8c5f84c90",
+        "name": "Sleepwave"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "rock and roll is dead and",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7e9a060a-9115-48cb-a326-ede8c5f84c90",
+        "name": "Sleepwave"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

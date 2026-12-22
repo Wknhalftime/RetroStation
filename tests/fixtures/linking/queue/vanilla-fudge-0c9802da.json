@@ -1,0 +1,62 @@
+{
+ "id": "0c9802da-473c-4a3e-af76-47da625f6b8f",
+ "name": "VANILLA FUDGE",
+ "plays": 63,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vanilla",
+   "fudge"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:96ad1836-0a6e-423f-a2af-0f4a64a325ca",
+      "name": "Vanilla Fudge"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shotgun",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:96ad1836-0a6e-423f-a2af-0f4a64a325ca",
+        "name": "Vanilla Fudge"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

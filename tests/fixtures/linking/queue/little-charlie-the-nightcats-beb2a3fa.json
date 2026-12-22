@@ -1,0 +1,80 @@
+{
+ "id": "beb2a3fa-9db4-4a0a-a731-9991be8b7521",
+ "name": "LITTLE CHARLIE & THE NIGHTCATS",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "little",
+   "charlie",
+   "nightcats"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2581ed0a-6718-4d17-ae20-aa135e3434e2",
+      "name": "Little Charlie & the Nightcats"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "nervous",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2581ed0a-6718-4d17-ae20-aa135e3434e2",
+        "name": "Little Charlie & the Nightcats"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "my next ex wife",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2581ed0a-6718-4d17-ae20-aa135e3434e2",
+        "name": "Little Charlie & the Nightcats"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

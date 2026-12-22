@@ -1,0 +1,54 @@
+{
+ "id": "ba098431-2272-45d4-9ee4-a1f4dbd16ce1",
+ "name": "VEER UNION",
+ "plays": 1193,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "veer",
+   "union"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b3349cf9-5cbb-4be2-9d6e-f1208a5608a6",
+      "name": "The Veer Union"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "youth of yesterday",
+      "acts": 1
+     },
+     {
+      "title": "darker side of me",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

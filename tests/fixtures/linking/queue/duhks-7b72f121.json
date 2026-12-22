@@ -1,0 +1,76 @@
+{
+ "id": "7b72f121-84e3-4ec3-8ca4-7f9bb2f7d703",
+ "name": "DUHKS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "duhks"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4a0209fd-01f1-41fd-9458-02aa4282f326",
+      "name": "The Duhks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dance hall girls",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a0209fd-01f1-41fd-9458-02aa4282f326",
+        "name": "The Duhks"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "death came a knockin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4a0209fd-01f1-41fd-9458-02aa4282f326",
+        "name": "The Duhks"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "9109bc1b-fc04-4f18-8184-2245dbfbdf96",
+ "name": "THROWBACK SUBURBIA",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "throwback",
+   "suburbia"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

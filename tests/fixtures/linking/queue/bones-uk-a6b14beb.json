@@ -1,0 +1,78 @@
+{
+ "id": "a6b14beb-75c5-4d90-b34b-2a9b1b46289a",
+ "name": "BONES UK",
+ "plays": 97,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bones",
+   "uk"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:61750ee6-6dad-45e4-b994-7d5a03046719",
+      "name": "BONES UK"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pretty waste",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:61750ee6-6dad-45e4-b994-7d5a03046719",
+        "name": "BONES UK"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "im afraid of americans",
+    "acts": 1,
+    "holder": "mbid:5441c29d-3602-4898-b1a1-b77fa23b8e50",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:61750ee6-6dad-45e4-b994-7d5a03046719",
+        "name": "BONES UK"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

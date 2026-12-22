@@ -1,0 +1,80 @@
+{
+ "id": "608cfea9-aea2-4803-a3ef-14ad4787ae8d",
+ "name": "ANDREW MCMAHON IN WILDERNESS",
+ "plays": 327,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "andrew",
+   "mcmahon",
+   "in",
+   "wilderness"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9e335f69-bcb8-4ce6-92a5-4fa4d3c5717c",
+      "name": "Andrew McMahon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fire escape",
+    "acts": 1,
+    "holder": "mbid:dc083bd6-41a3-436e-9e0a-28b4dc773820",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9e335f69-bcb8-4ce6-92a5-4fa4d3c5717c",
+        "name": "Andrew McMahon"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "cecilia and the satellite",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9e335f69-bcb8-4ce6-92a5-4fa4d3c5717c",
+        "name": "Andrew McMahon"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

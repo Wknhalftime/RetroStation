@@ -1,0 +1,97 @@
+{
+ "id": "7cec4e49-8838-4c63-b2da-206973ef793c",
+ "name": "FRIENDLY FIRES",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "friendly",
+   "fires"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ef656595-bbe8-4386-8953-be8df9f54472",
+      "name": "Friendly Fires"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "skeleton boy a f remix",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "paris",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef656595-bbe8-4386-8953-be8df9f54472",
+        "name": "Friendly Fires"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ef656595-bbe8-4386-8953-be8df9f54472",
+        "name": "Friendly Fires"
+       },
+       {
+        "key": "mbid:e7ad821c-7168-4f98-8998-84e8a12de9e2",
+        "name": "Au Revoir Simone"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "skeleton boy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef656595-bbe8-4386-8953-be8df9f54472",
+        "name": "Friendly Fires"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

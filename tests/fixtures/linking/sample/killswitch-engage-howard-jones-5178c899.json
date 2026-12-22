@@ -1,0 +1,61 @@
+{
+ "id": "5178c899-bf51-4940-8e67-b638f033232b",
+ "name": "Killswitch Engage/Howard Jones",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:72448711-5c5c-4b45-a607-99336456029a": "right",
+  "mbid:8295ee00-0096-461d-95c7-c2263d2a4c6d": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "killswitch",
+   "engage",
+   "howard",
+   "jones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8295ee00-0096-461d-95c7-c2263d2a4c6d",
+      "name": "Killswitch Engage"
+     },
+     {
+      "key": "mbid:72448711-5c5c-4b45-a607-99336456029a",
+      "name": "Howard Jones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "the signal fire",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

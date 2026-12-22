@@ -1,0 +1,121 @@
+{
+ "id": "7c2e960c-fe31-43f0-8820-5a0188441e53",
+ "name": "HANK BALLARD & THE MIDNIGHTERS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hank",
+   "ballard",
+   "midnighters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dbcc2052-7085-48ba-9c00-850b61978ada",
+      "name": "Hank Ballard"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:7e4032e4-b1b0-43e0-907e-8d33df230ba0",
+      "name": "Hank Ballard and the Midnighters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "finger poppin time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbcc2052-7085-48ba-9c00-850b61978ada",
+        "name": "Hank Ballard"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "work with me annie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7e4032e4-b1b0-43e0-907e-8d33df230ba0",
+        "name": "Hank Ballard and the Midnighters"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:dbcc2052-7085-48ba-9c00-850b61978ada",
+        "name": "Hank Ballard"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7e4032e4-b1b0-43e0-907e-8d33df230ba0",
+        "name": "Hank Ballard and the Midnighters"
+       },
+       {
+        "key": "mbid:96dfb175-f185-49a3-9e5e-16c7d4dd720b",
+        "name": "The Royals"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

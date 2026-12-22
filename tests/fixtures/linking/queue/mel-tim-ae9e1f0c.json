@@ -1,0 +1,78 @@
+{
+ "id": "ae9e1f0c-ca2d-4ea3-9d55-7ab156a9aa1c",
+ "name": "MEL & TIM",
+ "plays": 70,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mel",
+   "tim"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:142b893e-18df-4b09-8d57-66b3d1691fbd",
+      "name": "Mel & Tim"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "backfield in motion",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:142b893e-18df-4b09-8d57-66b3d1691fbd",
+        "name": "Mel & Tim"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "starting all over again",
+    "acts": 1,
+    "holder": "mbid:debabff3-2559-46e5-862d-ef2a906d7010",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:142b893e-18df-4b09-8d57-66b3d1691fbd",
+        "name": "Mel & Tim"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

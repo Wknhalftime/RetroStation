@@ -1,0 +1,81 @@
+{
+ "id": "13e77e41-233e-40a7-94d6-4b6104ae4ab3",
+ "name": "CESARIA EVORA",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cesaria",
+   "evora"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ceafdf2f-bc18-4b99-8c71-d1834b0065c3",
+      "name": "Cesária Évora"
+     },
+     {
+      "key": "mbid:3a4de95b-22f9-4325-afd6-c4d648befcba",
+      "name": "Ismaël Lô"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "ismael",
+      "lo"
+     ],
+     "bystanders": [
+      "mbid:3a4de95b-22f9-4325-afd6-c4d648befcba"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "africa nossa",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ceafdf2f-bc18-4b99-8c71-d1834b0065c3",
+        "name": "Cesária Évora"
+       },
+       {
+        "key": "mbid:3a4de95b-22f9-4325-afd6-c4d648befcba",
+        "name": "Ismaël Lô"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "rogomar",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

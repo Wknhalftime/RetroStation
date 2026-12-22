@@ -1,0 +1,73 @@
+{
+ "id": "2a5e300a-0765-440e-ae1a-b5d679ab9c20",
+ "name": "GARNET MIMMS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "garnet",
+   "mimms"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7e29f8ed-47d0-4270-af45-82df9139b57c",
+      "name": "Garnet Mimms & the Enchanters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "enchanters"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cry baby",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7e29f8ed-47d0-4270-af45-82df9139b57c",
+        "name": "Garnet Mimms & the Enchanters"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a848949b-8f26-467a-85e1-8e3feffc9d27",
+        "name": "Garnet Mimms"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

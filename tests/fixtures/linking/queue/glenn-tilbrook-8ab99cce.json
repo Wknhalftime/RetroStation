@@ -1,0 +1,74 @@
+{
+ "id": "8ab99cce-0dac-418b-9c11-7fd0cde15586",
+ "name": "GLENN TILBROOK",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "glenn",
+   "tilbrook"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4723899c-3546-4e3e-b2e4-e24d2a2ddf87",
+      "name": "Glenn Tilbrook"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ticket to ride",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "tempted",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4723899c-3546-4e3e-b2e4-e24d2a2ddf87",
+        "name": "Glenn Tilbrook"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "pulling mussels from a shell",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "85b7d8b4-6764-4e1c-a542-6ceedf0c4111",
+ "name": "MARIAH CAREY & JOE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mariah",
+   "carey",
+   "joe"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

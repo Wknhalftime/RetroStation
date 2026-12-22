@@ -1,0 +1,76 @@
+{
+ "id": "324f5568-8a42-4132-a63f-e3e14d51e5ff",
+ "name": "Filth",
+ "plays": 52,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "filth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b1f0197f-e0ff-4c50-9c84-3ccd989210ee",
+      "name": "Filth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "outta pocket",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b1f0197f-e0ff-4c50-9c84-3ccd989210ee",
+        "name": "Filth"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "chin check",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b1f0197f-e0ff-4c50-9c84-3ccd989210ee",
+        "name": "Filth"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "356cf541-21b4-494f-8098-f6c909415b16",
+ "name": "IRON HORSE",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "iron",
+   "horse"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:30850b74-ee4d-4cd3-a920-40c72ddb2f20",
+      "name": "Iron Horse"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fade to black",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:30850b74-ee4d-4cd3-a920-40c72ddb2f20",
+        "name": "Iron Horse"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "enter sandman",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:30850b74-ee4d-4cd3-a920-40c72ddb2f20",
+        "name": "Iron Horse"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

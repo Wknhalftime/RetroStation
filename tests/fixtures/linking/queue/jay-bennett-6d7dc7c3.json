@@ -1,0 +1,78 @@
+{
+ "id": "6d7dc7c3-64bd-4b6e-b08f-92d81fa88ed0",
+ "name": "JAY BENNETT",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jay",
+   "bennett"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:89e00fb9-0553-48bb-b665-69ed0fc0a38d",
+      "name": "Jay Bennett"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "replace you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:89e00fb9-0553-48bb-b665-69ed0fc0a38d",
+        "name": "Jay Bennett"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "5th grade",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:89e00fb9-0553-48bb-b665-69ed0fc0a38d",
+        "name": "Jay Bennett"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "id": "6b39366d-d42b-491e-a346-7eefac1258c1",
+ "name": "JUNKIE XL",
+ "plays": 11,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:eb3f70ce-f226-428f-8d7f-046c8dbfd98f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "junkie",
+   "xl"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eb3f70ce-f226-428f-8d7f-046c8dbfd98f",
+      "name": "JXL"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:eb3f70ce-f226-428f-8d7f-046c8dbfd98f",
+      "name": "Junkie XL"
+     },
+     {
+      "key": "mbid:e10992bf-959c-44ee-8772-db30bdbf917d",
+      "name": "Grant Nicholas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "grant",
+      "nicholas"
+     ],
+     "bystanders": [
+      "mbid:e10992bf-959c-44ee-8772-db30bdbf917d"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:eb3f70ce-f226-428f-8d7f-046c8dbfd98f",
+      "name": "Junkie XL"
+     },
+     {
+      "key": "mbid:54f2983d-13f7-4b9b-91fa-3537cbe86d89",
+      "name": "Saffron"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "saffron"
+     ],
+     "bystanders": [
+      "mbid:54f2983d-13f7-4b9b-91fa-3537cbe86d89"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "broken f g nicholas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eb3f70ce-f226-428f-8d7f-046c8dbfd98f",
+        "name": "Junkie XL"
+       },
+       {
+        "key": "mbid:e10992bf-959c-44ee-8772-db30bdbf917d",
+        "name": "Grant Nicholas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "dubzilla",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eb3f70ce-f226-428f-8d7f-046c8dbfd98f",
+        "name": "Junkie XL"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "mad persuit",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "beauty never fades f saffron",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eb3f70ce-f226-428f-8d7f-046c8dbfd98f",
+        "name": "Junkie XL"
+       },
+       {
+        "key": "mbid:54f2983d-13f7-4b9b-91fa-3537cbe86d89",
+        "name": "Saffron"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eb3f70ce-f226-428f-8d7f-046c8dbfd98f",
+        "name": "Junkie XL"
+       },
+       {
+        "key": "mbid:68be8273-cb12-4053-964d-157b7e5cf265",
+        "name": "Sasha"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eb3f70ce-f226-428f-8d7f-046c8dbfd98f",
+        "name": "Junkie XL"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eb3f70ce-f226-428f-8d7f-046c8dbfd98f",
+        "name": "Junkie XL"
+       },
+       {
+        "key": "mbid:68be8273-cb12-4053-964d-157b7e5cf265",
+        "name": "Sasha"
+       },
+       {
+        "key": "mbid:54f2983d-13f7-4b9b-91fa-3537cbe86d89",
+        "name": "Saffron"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "billy club",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eb3f70ce-f226-428f-8d7f-046c8dbfd98f",
+        "name": "Junkie XL"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

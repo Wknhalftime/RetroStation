@@ -1,0 +1,27 @@
+{
+ "id": "8963e966-ada2-41c8-87cd-cf57abbcfd9c",
+ "name": "M. BLIGE/S. CROW",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "m",
+   "blige",
+   "s",
+   "crow"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

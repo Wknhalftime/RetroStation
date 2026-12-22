@@ -1,0 +1,76 @@
+{
+ "id": "ebb0801d-157b-4c55-9ae7-88b37c5d6c36",
+ "name": "FUGAZI",
+ "plays": 15,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fugazi"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:233fc3f3-6de2-465c-985e-e721dbabbace",
+      "name": "Fugazi"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "waiting room",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:233fc3f3-6de2-465c-985e-e721dbabbace",
+        "name": "Fugazi"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "repeater",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:233fc3f3-6de2-465c-985e-e721dbabbace",
+        "name": "Fugazi"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   }
+  ]
+ }
+}

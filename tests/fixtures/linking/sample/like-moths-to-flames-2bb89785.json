@@ -1,0 +1,56 @@
+{
+ "id": "2bb89785-cd2b-40c4-b308-1f9a9121355c",
+ "name": "LIKE MOTHS TO FLAMES",
+ "plays": 18,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:6f0777a9-50f2-4577-966d-de0943b0b766": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "like",
+   "moths",
+   "to",
+   "flames"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6f0777a9-50f2-4577-966d-de0943b0b766",
+      "name": "Like Moths to Flames"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "nowhere left to sink",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "id": "acc315ae-0169-431c-ad31-154b2682c656",
+ "name": "STARLAND VOCAL BAND",
+ "plays": 368,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "starland",
+   "vocal",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2dd30f18-241e-44b3-8bb3-950380f22dfa",
+      "name": "Starland Vocal Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "afternoon delight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2dd30f18-241e-44b3-8bb3-950380f22dfa",
+        "name": "Starland Vocal Band"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:12eb3774-7f13-4cb0-965a-6de3a48d8ee1",
+        "name": "The Undertones"
+       },
+       {
+        "key": "mbid:2dd30f18-241e-44b3-8bb3-950380f22dfa",
+        "name": "Starland Vocal Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

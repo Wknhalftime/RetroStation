@@ -1,0 +1,25 @@
+{
+ "id": "c8d5b50b-bf5e-48a4-a3fa-bea195a71446",
+ "name": "PETER BROWN",
+ "plays": 107,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peter",
+   "brown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

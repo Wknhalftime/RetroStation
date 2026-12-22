@@ -1,0 +1,76 @@
+{
+ "id": "271d6b7c-d343-428b-95ce-175b1b59574f",
+ "name": "OLLABELLE",
+ "plays": 86,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ollabelle"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c9a85f84-f794-4c6d-b651-d6b079e889dd",
+      "name": "Ollabelle"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "riverside",
+    "acts": 1,
+    "holder": "mbid:34cf95c7-4be9-4efd-a48a-c2ea4a0bb114",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c9a85f84-f794-4c6d-b651-d6b079e889dd",
+        "name": "Ollabelle"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "fall back",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c9a85f84-f794-4c6d-b651-d6b079e889dd",
+        "name": "Ollabelle"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

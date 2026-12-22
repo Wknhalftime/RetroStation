@@ -1,0 +1,62 @@
+{
+ "id": "202fac11-72a2-49ad-917b-333a812eb193",
+ "name": "W.C. CLARK",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wc",
+   "clark"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c17a2d6e-6df7-4af2-bbee-9dcd8df184c5",
+      "name": "W.C. Clark"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tip of my tongue",
+    "acts": 1,
+    "holder": "mbid:16c34e0a-2847-43eb-a9f6-b47c86cf5cf6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c17a2d6e-6df7-4af2-bbee-9dcd8df184c5",
+        "name": "W.C. Clark"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

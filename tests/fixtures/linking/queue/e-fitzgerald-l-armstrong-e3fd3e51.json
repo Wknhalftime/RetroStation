@@ -1,0 +1,103 @@
+{
+ "id": "e3fd3e51-6aca-4e2f-a8ef-f65730eb3121",
+ "name": "E. FITZGERALD/L. ARMSTRONG",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "e",
+   "fitzgerald",
+   "l",
+   "armstrong"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eea8a864-fcda-4602-9569-38ab446decd6",
+      "name": "Louis Armstrong"
+     },
+     {
+      "key": "mbid:54799c0e-eb45-4eea-996d-c4d71a63c499",
+      "name": "Ella Fitzgerald"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cheek to cheek",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eea8a864-fcda-4602-9569-38ab446decd6",
+        "name": "Louis Armstrong"
+       },
+       {
+        "key": "mbid:54799c0e-eb45-4eea-996d-c4d71a63c499",
+        "name": "Ella Fitzgerald"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cefa36bf-82fe-4670-9d18-63665cf3c007",
+        "name": "Ella Fitzgerald & Louis Armstrong"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "cant we be friends",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:54799c0e-eb45-4eea-996d-c4d71a63c499",
+        "name": "Ella Fitzgerald"
+       },
+       {
+        "key": "mbid:eea8a864-fcda-4602-9569-38ab446decd6",
+        "name": "Louis Armstrong"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

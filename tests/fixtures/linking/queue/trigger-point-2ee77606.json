@@ -1,0 +1,68 @@
+{
+ "id": "2ee77606-d521-4758-b5b0-ae583bd0fb5f",
+ "name": "TRIGGER POINT",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "trigger",
+   "point"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ec9a2b03-6084-456a-bb9a-95560d54aa5f",
+      "name": "Trigger Point"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "picking up the pieces",
+    "acts": 1,
+    "holder": "mbid:f23f6dd0-bfb0-43d5-bf06-eae4315db502",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec9a2b03-6084-456a-bb9a-95560d54aa5f",
+        "name": "Trigger Point"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "a silent protest",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

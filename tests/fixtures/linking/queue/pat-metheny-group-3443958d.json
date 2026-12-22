@@ -1,0 +1,86 @@
+{
+ "id": "3443958d-6087-4037-a793-e7a16dcf7441",
+ "name": "PAT METHENY GROUP",
+ "plays": 40,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pat",
+   "metheny",
+   "group"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:66a7f1f8-0ad6-4e3a-9346-a643e2739a8c",
+      "name": "Pat Metheny Group"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the way up opening",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66a7f1f8-0ad6-4e3a-9346-a643e2739a8c",
+        "name": "Pat Metheny Group"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "new chautaqua",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "american garage",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66a7f1f8-0ad6-4e3a-9346-a643e2739a8c",
+        "name": "Pat Metheny Group"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

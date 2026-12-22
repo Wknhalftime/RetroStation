@@ -1,0 +1,80 @@
+{
+ "id": "34096b2f-5e40-405f-aeaa-ec15b8e7ec4a",
+ "name": "JOE LOUIS WALKER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "louis",
+   "walker"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7c83dbe6-097d-4d4c-9353-9f772a4f756c",
+      "name": "Joe Louis Walker"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blues of the month club",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7c83dbe6-097d-4d4c-9353-9f772a4f756c",
+        "name": "Joe Louis Walker"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "dead sea",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7c83dbe6-097d-4d4c-9353-9f772a4f756c",
+        "name": "Joe Louis Walker"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

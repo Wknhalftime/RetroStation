@@ -1,0 +1,25 @@
+{
+ "id": "a6616b3b-ce3b-47fb-8768-5df9024949dc",
+ "name": "BILLY STEWART",
+ "plays": 89,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billy",
+   "stewart"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

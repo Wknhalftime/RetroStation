@@ -1,0 +1,126 @@
+{
+ "id": "d2cccb25-2496-4c4c-90db-f52764ca9912",
+ "name": "REGINA CARTER",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "regina",
+   "carter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cdec40b9-84b4-4cd0-bab0-a77e1ad82a03",
+      "name": "Regina Carter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:cdec40b9-84b4-4cd0-bab0-a77e1ad82a03",
+      "name": "Regina Carter"
+     },
+     {
+      "key": "mbid:eb6595d3-e559-4bcc-a516-843bfdba82e9",
+      "name": "Cassandra Wilson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "cassandra",
+      "wilson"
+     ],
+     "bystanders": [
+      "mbid:eb6595d3-e559-4bcc-a516-843bfdba82e9"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little brown jug",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cdec40b9-84b4-4cd0-bab0-a77e1ad82a03",
+        "name": "Regina Carter"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "papa was a rolling stone",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cdec40b9-84b4-4cd0-bab0-a77e1ad82a03",
+        "name": "Regina Carter"
+       },
+       {
+        "key": "mbid:eb6595d3-e559-4bcc-a516-843bfdba82e9",
+        "name": "Cassandra Wilson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "sentimental journey",
+    "acts": 1,
+    "holder": "mbid:300c4c73-33ac-4255-9d57-4e32627f5e13",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cdec40b9-84b4-4cd0-bab0-a77e1ad82a03",
+        "name": "Regina Carter"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

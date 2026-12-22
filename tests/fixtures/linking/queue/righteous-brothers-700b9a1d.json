@@ -1,0 +1,54 @@
+{
+ "id": "700b9a1d-ee11-4489-bc3c-3b5d9638402f",
+ "name": "RIGHTEOUS BROTHERS",
+ "plays": 5116,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "righteous",
+   "brothers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ac3366a-a0e9-4a55-8f6e-796fce32a3b2",
+      "name": "The Righteous Brothers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "rock and roll heaven",
+      "acts": 1
+     },
+     {
+      "title": "just once in my life",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

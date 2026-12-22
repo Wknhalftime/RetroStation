@@ -1,0 +1,74 @@
+{
+ "id": "aaafba95-735f-4f60-a6ea-b20694f0a389",
+ "name": "AIMEE MANN/MICHAEL PENN",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "aimee",
+   "mann",
+   "michael",
+   "penn"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:db3c0a20-bf05-4b30-ac22-f294aea24172",
+      "name": "Aimee Mann"
+     },
+     {
+      "key": "mbid:cfc33e02-9a17-4285-9cb8-b814a9430551",
+      "name": "Michael Penn"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "two of us",
+    "acts": 1,
+    "holder": "mbid:b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db3c0a20-bf05-4b30-ac22-f294aea24172",
+        "name": "Aimee Mann"
+       },
+       {
+        "key": "mbid:cfc33e02-9a17-4285-9cb8-b814a9430551",
+        "name": "Michael Penn"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

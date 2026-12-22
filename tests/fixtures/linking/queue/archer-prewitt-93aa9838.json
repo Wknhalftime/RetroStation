@@ -1,0 +1,78 @@
+{
+ "id": "93aa9838-1bed-4044-91bd-70edc8b9147a",
+ "name": "ARCHER PREWITT",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "archer",
+   "prewitt"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8659a7ea-2885-40bd-a504-7c39502b0ea9",
+      "name": "Archer Prewitt"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "leaders",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8659a7ea-2885-40bd-a504-7c39502b0ea9",
+        "name": "Archer Prewitt"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "way of the sun",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8659a7ea-2885-40bd-a504-7c39502b0ea9",
+        "name": "Archer Prewitt"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

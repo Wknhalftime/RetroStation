@@ -1,0 +1,106 @@
+{
+ "id": "5bb92b95-0fa7-4cf2-a01c-fddd26777e46",
+ "name": "CUFF LINKS",
+ "plays": 81,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cuff",
+   "links"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:72530e11-4bcd-4dec-b3b8-01b57091fd81",
+      "name": "The Cuff Links"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:90ea5c2c-ea24-421d-9b14-abb53e87de2f",
+      "name": "The Cuff Links"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tracy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:72530e11-4bcd-4dec-b3b8-01b57091fd81",
+        "name": "The Cuff Links"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:90ea5c2c-ea24-421d-9b14-abb53e87de2f",
+        "name": "The Cuff Links"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "guided missles",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:90ea5c2c-ea24-421d-9b14-abb53e87de2f",
+        "name": "The Cuff Links"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

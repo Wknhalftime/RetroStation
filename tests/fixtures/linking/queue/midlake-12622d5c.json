@@ -1,0 +1,76 @@
+{
+ "id": "12622d5c-fe6d-441b-b697-d603af893004",
+ "name": "MIDLAKE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "midlake"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:da90b5da-349e-4906-a0b4-805f5e46190d",
+      "name": "Midlake"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "head home",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:da90b5da-349e-4906-a0b4-805f5e46190d",
+        "name": "Midlake"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "roscoe",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:da90b5da-349e-4906-a0b4-805f5e46190d",
+        "name": "Midlake"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

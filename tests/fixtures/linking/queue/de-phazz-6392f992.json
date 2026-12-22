@@ -1,0 +1,44 @@
+{
+ "id": "6392f992-288a-47cc-b53e-014951ce54a5",
+ "name": "DE PHAZZ",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "de",
+   "phazz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "hell alright",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "le petit bastard",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "no jive",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

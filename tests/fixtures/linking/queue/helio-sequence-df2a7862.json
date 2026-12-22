@@ -1,0 +1,78 @@
+{
+ "id": "df2a7862-8be4-4e3f-bb14-7bf157e046de",
+ "name": "HELIO SEQUENCE",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "helio",
+   "sequence"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b6ab8d01-0cb3-4515-bc05-d928397e7429",
+      "name": "The Helio Sequence"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont look away",
+    "acts": 1,
+    "holder": "mbid:c2e7d4ac-5e30-4b55-99b7-e49d99fd7c63",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b6ab8d01-0cb3-4515-bc05-d928397e7429",
+        "name": "The Helio Sequence"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "everyone knows everyone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b6ab8d01-0cb3-4515-bc05-d928397e7429",
+        "name": "The Helio Sequence"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

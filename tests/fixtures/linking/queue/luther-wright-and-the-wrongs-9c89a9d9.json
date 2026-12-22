@@ -1,0 +1,70 @@
+{
+ "id": "9c89a9d9-7635-48ac-809a-35ba2617a503",
+ "name": "LUTHER WRIGHT AND THE WRONGS",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "luther",
+   "wright",
+   "wrongs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b84c7d49-f69e-4b20-9929-07f8fc864e62",
+      "name": "Luther Wright & the Wrongs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "another brick in the wall pt 2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "the happiest days of our",
+    "acts": 1,
+    "holder": "mbid:83d91898-7763-47d7-b03b-b92132375c47",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b84c7d49-f69e-4b20-9929-07f8fc864e62",
+        "name": "Luther Wright & the Wrongs"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

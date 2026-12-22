@@ -1,0 +1,104 @@
+{
+ "id": "62cb4cd5-dcf7-482d-8f93-edaa8ab6206d",
+ "name": "PARLIAMENT",
+ "plays": 63,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "parliament"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d1947987-9614-49ae-bd36-8000e6b6f7d0",
+      "name": "Parliament"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tear the roof offgive up the",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "up for the down stroke",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d1947987-9614-49ae-bd36-8000e6b6f7d0",
+        "name": "Parliament"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:84683370-5eae-418b-acd8-883ac028a8a0",
+        "name": "George Clinton"
+       },
+       {
+        "key": "mbid:7a0ae10d-c51f-434a-9d5a-551d2ae93a9d",
+        "name": "Parliament-Funkadelic"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "flash light",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d1947987-9614-49ae-bd36-8000e6b6f7d0",
+        "name": "Parliament"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7a0ae10d-c51f-434a-9d5a-551d2ae93a9d",
+        "name": "Parliament-Funkadelic"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

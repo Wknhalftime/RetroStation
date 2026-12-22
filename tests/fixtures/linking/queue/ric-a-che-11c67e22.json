@@ -1,0 +1,73 @@
+{
+ "id": "11c67e22-1695-4f68-859a-d6bef3a07eaa",
+ "name": "RIC-A-CHE",
+ "plays": 39,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ric-a-che"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:05242292-cd54-469a-9f82-9924868e9ab7",
+      "name": "Ric-A-Che"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "coo coo chee",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05242292-cd54-469a-9f82-9924868e9ab7",
+        "name": "Ric-A-Che"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:05242292-cd54-469a-9f82-9924868e9ab7",
+        "name": "Ric-A-Che"
+       },
+       {
+        "key": "mbid:1138a764-2212-4d0a-b02d-0dc14df91e08",
+        "name": "Akon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

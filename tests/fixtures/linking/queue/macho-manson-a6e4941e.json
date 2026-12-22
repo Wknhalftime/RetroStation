@@ -1,0 +1,32 @@
+{
+ "id": "a6e4941e-2680-4b1f-b7f4-e2ef88954fac",
+ "name": "MACHO MANSON",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "macho",
+   "manson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "nails in the coffin",
+    "acts": 1,
+    "holder": "mbid:7e8571b1-7c5a-4739-bc51-73d422ee9d74",
+    "hits": []
+   }
+  ]
+ }
+}

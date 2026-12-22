@@ -1,0 +1,60 @@
+{
+ "id": "9196db4d-9764-4c17-b76d-6e0f48c1bd24",
+ "name": "CASTELLS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "castells"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:be28d4a9-5b4a-4967-be8c-945a52281bd7",
+      "name": "The Castells"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sacred",
+    "acts": 1,
+    "holder": "mbid:a436dd02-0549-4c91-b608-df451217fdeb",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:be28d4a9-5b4a-4967-be8c-945a52281bd7",
+        "name": "The Castells"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

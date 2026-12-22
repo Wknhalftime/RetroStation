@@ -1,0 +1,143 @@
+{
+ "id": "d09e4cec-4773-4c2d-9534-be8f3e1ea282",
+ "name": "ANGELIQUE KIDJO",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "angelique",
+   "kidjo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:80fe34d0-6b4f-4ccd-81c3-281ab37f0451",
+      "name": "Angélique Kidjo"
+     },
+     {
+      "key": "mbid:2fa95b32-3c11-42d7-b495-12fc6be0a024",
+      "name": "Dave Matthews"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "dave",
+      "matthews"
+     ],
+     "bystanders": [
+      "mbid:2fa95b32-3c11-42d7-b495-12fc6be0a024"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:80fe34d0-6b4f-4ccd-81c3-281ab37f0451",
+      "name": "Angélique Kidjo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "iwoya f dave matthews",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:80fe34d0-6b4f-4ccd-81c3-281ab37f0451",
+        "name": "Angélique Kidjo"
+       },
+       {
+        "key": "mbid:2fa95b32-3c11-42d7-b495-12fc6be0a024",
+        "name": "Dave Matthews"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "voodoo child",
+    "acts": 1,
+    "holder": "mbid:7536267d-77be-4984-b7b6-59f24afe82dd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:80fe34d0-6b4f-4ccd-81c3-281ab37f0451",
+        "name": "Angélique Kidjo"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:80fe34d0-6b4f-4ccd-81c3-281ab37f0451",
+        "name": "Angélique Kidjo"
+       },
+       {
+        "key": "mbid:4336a134-d091-4e54-9967-c7c433db6d4e",
+        "name": "Buddy Guy"
+       },
+       {
+        "key": "mbid:6b429638-0cb7-44b1-8b2c-691ee0e52ef7",
+        "name": "Vernon Reid"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "batonga",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:80fe34d0-6b4f-4ccd-81c3-281ab37f0451",
+        "name": "Angélique Kidjo"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

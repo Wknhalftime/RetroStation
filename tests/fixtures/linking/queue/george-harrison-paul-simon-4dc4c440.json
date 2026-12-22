@@ -1,0 +1,27 @@
+{
+ "id": "4dc4c440-a9d4-4ec0-a6b5-64246b724700",
+ "name": "GEORGE HARRISON/PAUL SIMON",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "george",
+   "harrison",
+   "paul",
+   "simon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

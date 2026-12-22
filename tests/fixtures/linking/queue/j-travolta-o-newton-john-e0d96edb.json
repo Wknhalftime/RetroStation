@@ -1,0 +1,87 @@
+{
+ "id": "e0d96edb-7c8c-4ed6-8b70-859db04fa683",
+ "name": "J. TRAVOLTA/O. NEWTON-JOHN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "j",
+   "travolta",
+   "o",
+   "newton-john"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:94f4c61e-5cf3-4cba-ab3e-9bd5be99f6ab",
+      "name": "John Travolta"
+     },
+     {
+      "key": "mbid:10ccb5d8-f9d5-4954-9441-3419b522a214",
+      "name": "Olivia Newton‐John"
+     },
+     {
+      "key": "mbid:8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+      "name": "Chick Corea"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "chick",
+      "corea"
+     ],
+     "bystanders": [
+      "mbid:8446fcca-109e-4c6d-a2ff-5a269b32b4c2"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "this christmas f chick corea",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:94f4c61e-5cf3-4cba-ab3e-9bd5be99f6ab",
+        "name": "John Travolta"
+       },
+       {
+        "key": "mbid:10ccb5d8-f9d5-4954-9441-3419b522a214",
+        "name": "Olivia Newton‐John"
+       },
+       {
+        "key": "mbid:8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+        "name": "Chick Corea"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

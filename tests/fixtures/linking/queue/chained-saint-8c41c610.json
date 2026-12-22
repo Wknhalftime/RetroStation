@@ -1,0 +1,78 @@
+{
+ "id": "8c41c610-63fa-4bfb-88ef-65e0ad040a19",
+ "name": "CHAINED SAINT",
+ "plays": 56,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chained",
+   "saint"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f5aee831-5bc0-4ecb-af2e-e7a1bcacbbca",
+      "name": "Chained Saint"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "uncrowned",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5aee831-5bc0-4ecb-af2e-e7a1bcacbbca",
+        "name": "Chained Saint"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "snakeskin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5aee831-5bc0-4ecb-af2e-e7a1bcacbbca",
+        "name": "Chained Saint"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

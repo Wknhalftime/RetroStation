@@ -1,0 +1,62 @@
+{
+ "id": "02ac8a8a-eb6f-46bb-98d9-77ee6ad06bc8",
+ "name": "SCOTT MCKENZIE",
+ "plays": 507,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "scott",
+   "mckenzie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:120d7ba0-73e1-4e96-98e3-e75f60f232e8",
+      "name": "Scott McKenzie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "san francisco be sure to",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:120d7ba0-73e1-4e96-98e3-e75f60f232e8",
+        "name": "Scott McKenzie"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

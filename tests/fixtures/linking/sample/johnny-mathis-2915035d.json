@@ -1,0 +1,106 @@
+{
+ "id": "2915035d-c15b-4f79-a5a5-bb07179990a6",
+ "name": "JOHNNY MATHIS",
+ "plays": 131,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:48896dee-a985-424d-9849-84802f7e79c9": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "mathis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:48896dee-a985-424d-9849-84802f7e79c9",
+      "name": "Johnny Mathis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "its beginning to look a lot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:48896dee-a985-424d-9849-84802f7e79c9",
+        "name": "Johnny Mathis"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "its the most wonderful time",
+    "acts": 1,
+    "holder": "mbid:3b709eac-a251-4cc8-8259-4b379c4b9331",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:48896dee-a985-424d-9849-84802f7e79c9",
+        "name": "Johnny Mathis"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:48896dee-a985-424d-9849-84802f7e79c9",
+        "name": "Johnny Mathis"
+       },
+       {
+        "key": "mbid:04456b86-d064-4643-a57f-df9ef42a46d9",
+        "name": "David Walter Foster"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:461b7812-cc9c-4e30-ab22-1b42bdba15fd",
+        "name": "Dave Koz"
+       },
+       {
+        "key": "mbid:48896dee-a985-424d-9849-84802f7e79c9",
+        "name": "Johnny Mathis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

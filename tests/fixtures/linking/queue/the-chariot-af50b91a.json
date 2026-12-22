@@ -1,0 +1,101 @@
+{
+ "id": "af50b91a-f078-4516-8e37-32ad6d5ad387",
+ "name": "The Chariot",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chariot"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:22fb55ab-41ca-4fed-bffd-9e85c772486b",
+      "name": "The Chariot"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "need",
+    "acts": 1,
+    "holder": "mbid:35f92c4a-69d0-4ed1-ab9e-05259db89d14",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:22fb55ab-41ca-4fed-bffd-9e85c772486b",
+        "name": "The Chariot"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2debc5f7-c1ce-4083-bbad-7f72df139696",
+        "name": "Chariot"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "david de la hoz",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:22fb55ab-41ca-4fed-bffd-9e85c772486b",
+        "name": "The Chariot"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "teach",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:22fb55ab-41ca-4fed-bffd-9e85c772486b",
+        "name": "The Chariot"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

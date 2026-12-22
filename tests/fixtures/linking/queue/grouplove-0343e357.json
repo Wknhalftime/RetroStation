@@ -1,0 +1,76 @@
+{
+ "id": "0343e357-2588-4220-849c-0842c767e535",
+ "name": "GROUPLOVE",
+ "plays": 72,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "grouplove"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d8e41375-bd8d-4e39-9da7-f0c171e97086",
+      "name": "Grouplove"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "welcome to your life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d8e41375-bd8d-4e39-9da7-f0c171e97086",
+        "name": "Grouplove"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "shark attack",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d8e41375-bd8d-4e39-9da7-f0c171e97086",
+        "name": "Grouplove"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "c2b8d7c4-8271-4bb7-b8ba-79841ff9504e",
+ "name": "TOOTS THIELEMANS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "toots",
+   "thielemans"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:20404789-b0f3-43de-bbe1-f4fe39e83e87",
+      "name": "Toots Thielemans"
+     },
+     {
+      "key": "mbid:d3ffeb64-9d7b-4911-98e5-91ee26005ee9",
+      "name": "Oleta Adams"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "oleta",
+      "adams"
+     ],
+     "bystanders": [
+      "mbid:d3ffeb64-9d7b-4911-98e5-91ee26005ee9"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "stormy weather f oleta adams",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:20404789-b0f3-43de-bbe1-f4fe39e83e87",
+        "name": "Toots Thielemans"
+       },
+       {
+        "key": "mbid:d3ffeb64-9d7b-4911-98e5-91ee26005ee9",
+        "name": "Oleta Adams"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

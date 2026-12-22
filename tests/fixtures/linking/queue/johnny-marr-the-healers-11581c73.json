@@ -1,0 +1,80 @@
+{
+ "id": "11581c73-aed2-4638-b03d-83590c6292c6",
+ "name": "JOHNNY MARR + THE HEALERS",
+ "plays": 27,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "marr",
+   "healers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6ee4ecc-ed0a-42f3-a3c8-d943bd63744f",
+      "name": "Johnny Marr + The Healers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the last ride",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6ee4ecc-ed0a-42f3-a3c8-d943bd63744f",
+        "name": "Johnny Marr + The Healers"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "need it",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6ee4ecc-ed0a-42f3-a3c8-d943bd63744f",
+        "name": "Johnny Marr + The Healers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "b5cf2fe8-67a6-4bd8-9370-4ad242a36548",
+ "name": "ACTUAL TIGERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "actual",
+   "tigers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:edcdf599-860c-4e69-a620-82f3b12b2588",
+      "name": "The Actual Tigers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "testimony",
+    "acts": 1,
+    "holder": "mbid:db76c5ca-d555-4f09-b1db-baa1b713d875",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:edcdf599-860c-4e69-a620-82f3b12b2588",
+        "name": "The Actual Tigers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

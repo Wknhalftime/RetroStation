@@ -1,0 +1,32 @@
+{
+ "id": "f2404fbb-7d0f-40a4-bad6-be43ae8ced38",
+ "name": "HALLOWED HYSTERIA",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hallowed",
+   "hysteria"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "rest your head",
+    "acts": 1,
+    "holder": "mbid:492c18bc-ffbe-43b1-a22a-9bb801216b96",
+    "hits": []
+   }
+  ]
+ }
+}

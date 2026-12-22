@@ -1,0 +1,78 @@
+{
+ "id": "5a27e4b9-5301-45c3-8928-454469a62036",
+ "name": "LESLEY GORE",
+ "plays": 681,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lesley",
+   "gore"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7f565c58-cf5d-441b-821f-c314ddf60c99",
+      "name": "Lesley Gore"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you dont own me",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f565c58-cf5d-441b-821f-c314ddf60c99",
+        "name": "Lesley Gore"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "its my party",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7f565c58-cf5d-441b-821f-c314ddf60c99",
+        "name": "Lesley Gore"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

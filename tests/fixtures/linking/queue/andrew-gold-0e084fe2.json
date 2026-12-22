@@ -1,0 +1,78 @@
+{
+ "id": "0e084fe2-89a6-47e8-9364-d0a9a8bedf18",
+ "name": "ANDREW GOLD",
+ "plays": 493,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "andrew",
+   "gold"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:10876f5a-9ac7-49c7-a2b6-46a3f1ac3523",
+      "name": "Andrew Gold"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lonely boy",
+    "acts": 1,
+    "holder": "mbid:d15721d8-56b4-453d-b506-fc915b14cba2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10876f5a-9ac7-49c7-a2b6-46a3f1ac3523",
+        "name": "Andrew Gold"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "thank you for being a friend",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10876f5a-9ac7-49c7-a2b6-46a3f1ac3523",
+        "name": "Andrew Gold"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

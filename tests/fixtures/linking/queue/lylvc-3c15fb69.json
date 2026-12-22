@@ -1,0 +1,113 @@
+{
+ "id": "3c15fb69-2874-4ccc-bbf8-a1a738d2a6a6",
+ "name": "LYLVC",
+ "plays": 89,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lylvc"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4b750ffd-4370-4bd0-93b4-aec04758430e",
+      "name": "LYLVC"
+     },
+     {
+      "key": "mbid:476c8546-b12f-409d-9c9c-bb7347d2ea3c",
+      "name": "Bobby Amaru"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "bobby",
+      "amaru"
+     ],
+     "bystanders": [
+      "mbid:476c8546-b12f-409d-9c9c-bb7347d2ea3c"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:4b750ffd-4370-4bd0-93b4-aec04758430e",
+      "name": "LYLVC"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "starless f bobby amaru",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b750ffd-4370-4bd0-93b4-aec04758430e",
+        "name": "LYLVC"
+       },
+       {
+        "key": "mbid:476c8546-b12f-409d-9c9c-bb7347d2ea3c",
+        "name": "Bobby Amaru"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "barely human",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4b750ffd-4370-4bd0-93b4-aec04758430e",
+        "name": "LYLVC"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "xxx",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

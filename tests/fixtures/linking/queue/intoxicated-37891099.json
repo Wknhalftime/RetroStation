@@ -1,0 +1,76 @@
+{
+ "id": "37891099-82d6-44f9-a7d2-17825ce6514e",
+ "name": "INTOXICATED",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "intoxicated"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8768ce73-49f0-4044-b1b7-2a82e1bf5f16",
+      "name": "Intoxicated"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shifted cross",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8768ce73-49f0-4044-b1b7-2a82e1bf5f16",
+        "name": "Intoxicated"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "war club",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8768ce73-49f0-4044-b1b7-2a82e1bf5f16",
+        "name": "Intoxicated"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

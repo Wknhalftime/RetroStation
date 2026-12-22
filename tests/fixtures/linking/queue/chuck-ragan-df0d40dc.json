@@ -1,0 +1,78 @@
+{
+ "id": "df0d40dc-0712-4a7d-8c6d-51f6d7e13569",
+ "name": "CHUCK RAGAN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chuck",
+   "ragan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:97417292-3fb0-40ea-8837-5540cfb4de71",
+      "name": "Chuck Ragan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "god deciding",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97417292-3fb0-40ea-8837-5540cfb4de71",
+        "name": "Chuck Ragan"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "open up and wail",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:97417292-3fb0-40ea-8837-5540cfb4de71",
+        "name": "Chuck Ragan"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

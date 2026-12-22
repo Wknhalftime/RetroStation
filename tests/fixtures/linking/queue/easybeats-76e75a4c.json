@@ -1,0 +1,60 @@
+{
+ "id": "76e75a4c-0d20-4040-96dd-acec81e1702d",
+ "name": "EASYBEATS",
+ "plays": 45,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "easybeats"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dff0eebd-dbc3-4a60-aeee-842bde2c1372",
+      "name": "The Easybeats"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "friday on my mind",
+    "acts": 1,
+    "holder": "mbid:5441c29d-3602-4898-b1a1-b77fa23b8e50",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dff0eebd-dbc3-4a60-aeee-842bde2c1372",
+        "name": "The Easybeats"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

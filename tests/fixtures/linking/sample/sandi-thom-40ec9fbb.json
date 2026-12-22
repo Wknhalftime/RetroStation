@@ -1,0 +1,80 @@
+{
+ "id": "40ec9fbb-9636-431d-b848-adb86875f81d",
+ "name": "SANDI THOM",
+ "plays": 31,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:fcdeb957-b420-4249-a092-946b537a00ca": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sandi",
+   "thom"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fcdeb957-b420-4249-a092-946b537a00ca",
+      "name": "Sandi Thom"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i wish i was a punk rocker",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fcdeb957-b420-4249-a092-946b537a00ca",
+        "name": "Sandi Thom"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "little remedy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fcdeb957-b420-4249-a092-946b537a00ca",
+        "name": "Sandi Thom"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

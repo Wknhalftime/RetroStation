@@ -1,0 +1,88 @@
+{
+ "id": "f02c961c-27eb-4e3b-9267-14aff5dfebd7",
+ "name": "YUSUF",
+ "plays": 60,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "yusuf"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bf27c046-38b4-4b0f-ad65-358ed588cddf",
+      "name": "Yusuf Islam"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "heaven where true love goes",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "maybe theres a world",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bf27c046-38b4-4b0f-ad65-358ed588cddf",
+        "name": "Yusuf Islam"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "i think i see the light 06",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "midday avoid city after dark",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bf27c046-38b4-4b0f-ad65-358ed588cddf",
+        "name": "Yusuf Islam"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

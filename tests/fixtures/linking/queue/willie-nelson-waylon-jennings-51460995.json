@@ -1,0 +1,83 @@
+{
+ "id": "51460995-677f-4cde-bbf1-458bd1cbed7f",
+ "name": "WILLIE NELSON/WAYLON JENNINGS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "willie",
+   "nelson",
+   "waylon",
+   "jennings"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1a46826b-4d73-4e04-8590-f36c9d832f9e",
+      "name": "Waylon Jennings"
+     },
+     {
+      "key": "mbid:668fd73c-bf54-4310-a139-305517f05311",
+      "name": "Willie Nelson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "good hearted woman",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a46826b-4d73-4e04-8590-f36c9d832f9e",
+        "name": "Waylon Jennings"
+       },
+       {
+        "key": "mbid:668fd73c-bf54-4310-a139-305517f05311",
+        "name": "Willie Nelson"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:45716fc0-8e06-4143-a47b-327a7906ffb4",
+        "name": "Waylon Jennings & Willie Nelson"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

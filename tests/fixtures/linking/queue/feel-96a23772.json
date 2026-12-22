@@ -1,0 +1,66 @@
+{
+ "id": "96a23772-2f35-4940-9478-e419f07695e0",
+ "name": "FEEL",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "feel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f5a13ee8-effd-44cb-bc76-a7d21de6d890",
+      "name": "Feel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wont stand in your way",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5a13ee8-effd-44cb-bc76-a7d21de6d890",
+        "name": "Feel"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "wonderful christmastime",
+    "acts": 1,
+    "holder": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+    "hits": []
+   }
+  ]
+ }
+}

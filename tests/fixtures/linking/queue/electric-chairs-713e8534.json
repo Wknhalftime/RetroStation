@@ -1,0 +1,74 @@
+{
+ "id": "713e8534-3b98-446b-89ff-64c784a22f54",
+ "name": "ELECTRIC CHAIRS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "electric",
+   "chairs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5cf5dca9-3e59-42c9-b293-38a3b3c7ade8",
+      "name": "Wayne County & The Electric Chairs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "wayne",
+      "county"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "maxs kansas city",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5cf5dca9-3e59-42c9-b293-38a3b3c7ade8",
+        "name": "Wayne County & The Electric Chairs"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4c1e6829-c940-491c-ad60-b3f4eb289e38",
+        "name": "Electric Chairs"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "588b9176-6ea1-4f04-b07a-72678323e236",
+ "name": "CHIP TAYLOR/CARRIE RODRIGUEZ",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chip",
+   "taylor",
+   "carrie",
+   "rodriguez"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "i cant help it if im",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

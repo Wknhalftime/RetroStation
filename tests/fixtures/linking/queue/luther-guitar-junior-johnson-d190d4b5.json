@@ -1,0 +1,81 @@
+{
+ "id": "d190d4b5-c72f-41ea-af90-92ec3276c3ec",
+ "name": "LUTHER 'GUITAR JUNIOR' JOHNSON",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "luther",
+   "guitar",
+   "junior",
+   "johnson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c313873b-b84e-4594-8edb-f304586d03b1",
+      "name": "Luther “Guitar Junior” Johnson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a pretty girl a cadillac",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "doin the sugar too",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c313873b-b84e-4594-8edb-f304586d03b1",
+        "name": "Luther “Guitar Junior” Johnson"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0e6b8b03-42e4-4eb1-a264-ac6979bfb9ad",
+        "name": "Luther “Guitar Junior” Johnson and The Magic Rockers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

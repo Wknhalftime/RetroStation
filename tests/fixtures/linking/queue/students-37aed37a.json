@@ -1,0 +1,73 @@
+{
+ "id": "37aed37a-3f19-4281-81c7-2c90905ea1b3",
+ "name": "STUDENTS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "students"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ab4c5827-9332-4c4b-b080-d53b05b7183e",
+      "name": "The Students"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im so young",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ab4c5827-9332-4c4b-b080-d53b05b7183e",
+        "name": "The Students"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:21bf31bc-921a-4fc8-87db-e639d99ab1b8",
+        "name": "Ronnie Haig"
+       },
+       {
+        "key": "mbid:ab4c5827-9332-4c4b-b080-d53b05b7183e",
+        "name": "The Students"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

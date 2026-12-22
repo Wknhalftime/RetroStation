@@ -1,0 +1,80 @@
+{
+ "id": "6942b12e-9736-4e66-824e-b5b554dc79f9",
+ "name": "DICK & DEEDEE",
+ "plays": 17,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ac890df7-42bb-47e1-b240-1bd9891060c5": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dick",
+   "deedee"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ac890df7-42bb-47e1-b240-1bd9891060c5",
+      "name": "Dick & Dee Dee"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mountains high",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ac890df7-42bb-47e1-b240-1bd9891060c5",
+        "name": "Dick & Dee Dee"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "thou shalt not steal",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ac890df7-42bb-47e1-b240-1bd9891060c5",
+        "name": "Dick & Dee Dee"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

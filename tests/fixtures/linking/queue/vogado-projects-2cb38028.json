@@ -1,0 +1,78 @@
+{
+ "id": "2cb38028-0380-43e3-bfca-df7c622c84ce",
+ "name": "VOGADO PROJECTS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vogado",
+   "projects"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bdbe1b51-2e62-43b7-9cf2-ef0e31b144fa",
+      "name": "The Vogado Projects Vol. 1"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "vol",
+      "1"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mas fuerte que el sol f lucy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bdbe1b51-2e62-43b7-9cf2-ef0e31b144fa",
+        "name": "The Vogado Projects Vol. 1"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bdbe1b51-2e62-43b7-9cf2-ef0e31b144fa",
+        "name": "The Vogado Projects Vol. 1"
+       },
+       {
+        "key": "mbid:6dc8753d-3f46-42b4-8153-07e7b72e5c7c",
+        "name": "Lucy Gale"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

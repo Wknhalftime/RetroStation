@@ -1,0 +1,82 @@
+{
+ "id": "30f0ae10-6fb7-4910-8cff-17f2f616cba6",
+ "name": "GONZALES/FEIST/DANI",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gonzales",
+   "feist",
+   "dani"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9c306413-56b6-4ff6-982a-7e4b87d01340",
+      "name": "Chilly Gonzales"
+     },
+     {
+      "key": "mbid:a670e05a-cea8-4b37-bce9-d82daf1a0fa4",
+      "name": "Feist"
+     },
+     {
+      "key": "mbid:96497074-ae28-4346-93d6-1fd9f8355d2f",
+      "name": "Dani"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "chilly"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "boomerang",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9c306413-56b6-4ff6-982a-7e4b87d01340",
+        "name": "Chilly Gonzales"
+       },
+       {
+        "key": "mbid:a670e05a-cea8-4b37-bce9-d82daf1a0fa4",
+        "name": "Feist"
+       },
+       {
+        "key": "mbid:96497074-ae28-4346-93d6-1fd9f8355d2f",
+        "name": "Dani"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

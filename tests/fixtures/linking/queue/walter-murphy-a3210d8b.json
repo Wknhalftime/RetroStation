@@ -1,0 +1,75 @@
+{
+ "id": "a3210d8b-5755-4fa1-9006-14dc48a826a1",
+ "name": "WALTER MURPHY",
+ "plays": 230,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "walter",
+   "murphy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c48af196-bab1-4505-9256-0922adac0fe2",
+      "name": "Walter Murphy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a fifth of beethoven",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c48af196-bab1-4505-9256-0922adac0fe2",
+        "name": "Walter Murphy"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:cbfb9bcd-c5a0-4d7c-865f-2c641c171e1c",
+        "name": "Damian “Jr. Gong” Marley"
+       },
+       {
+        "key": "mbid:c48af196-bab1-4505-9256-0922adac0fe2",
+        "name": "Walter Murphy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

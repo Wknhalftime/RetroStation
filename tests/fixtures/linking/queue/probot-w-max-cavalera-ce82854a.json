@@ -1,0 +1,73 @@
+{
+ "id": "ce82854a-612e-4dfa-ba54-61656ac52be9",
+ "name": "Probot w/ Max Cavalera",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "probot",
+   "w",
+   "max",
+   "cavalera"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e61baf26-04fe-4f07-8f2a-c1ecbf7ca4c1",
+      "name": "Probot"
+     },
+     {
+      "key": "mbid:5970bee1-1713-4970-be17-a801b863a273",
+      "name": "Max Cavalera"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "red war",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e61baf26-04fe-4f07-8f2a-c1ecbf7ca4c1",
+        "name": "Probot"
+       },
+       {
+        "key": "mbid:5970bee1-1713-4970-be17-a801b863a273",
+        "name": "Max Cavalera"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

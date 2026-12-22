@@ -1,0 +1,84 @@
+{
+ "id": "7f8b09be-40f9-4a0c-b0c8-03da23d4ab07",
+ "name": "DOGS DIE IN HOT CARS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dogs",
+   "die",
+   "in",
+   "hot",
+   "cars"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3dd5b199-2001-4c1b-a04a-02eddc1b9934",
+      "name": "Dogs Die in Hot Cars"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i love you cause i have to",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3dd5b199-2001-4c1b-a04a-02eddc1b9934",
+        "name": "Dogs Die in Hot Cars"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "celebrity sanctum",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3dd5b199-2001-4c1b-a04a-02eddc1b9934",
+        "name": "Dogs Die in Hot Cars"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

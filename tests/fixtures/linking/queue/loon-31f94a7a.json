@@ -1,0 +1,196 @@
+{
+ "id": "31f94a7a-3fdf-4cb5-b48b-dd9947f2148b",
+ "name": "LOON",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "loon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:aa825996-e5c8-4b90-ab48-b973b82384ed",
+      "name": "Loon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:aa825996-e5c8-4b90-ab48-b973b82384ed",
+      "name": "Loon"
+     },
+     {
+      "key": "mbid:1239d1bc-cc09-43e0-bcd0-374f60346138",
+      "name": "Kelis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "kelis"
+     ],
+     "bystanders": [
+      "mbid:1239d1bc-cc09-43e0-bcd0-374f60346138"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "down for me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aa825996-e5c8-4b90-ab48-b973b82384ed",
+        "name": "Loon"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:aa825996-e5c8-4b90-ab48-b973b82384ed",
+        "name": "Loon"
+       },
+       {
+        "key": "mbid:5028a04d-c3b5-428d-9c88-433224bb10ba",
+        "name": "Mario Winans"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:aa825996-e5c8-4b90-ab48-b973b82384ed",
+        "name": "Loon"
+       },
+       {
+        "key": "mbid:5028a04d-c3b5-428d-9c88-433224bb10ba",
+        "name": "Mario Winans"
+       },
+       {
+        "key": "mbid:2e0d05e0-d147-46e6-be51-8ffed2a9e0da",
+        "name": "Kool Savas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "how you want that",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:aa825996-e5c8-4b90-ab48-b973b82384ed",
+        "name": "Loon"
+       },
+       {
+        "key": "mbid:1239d1bc-cc09-43e0-bcd0-374f60346138",
+        "name": "Kelis"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:aa825996-e5c8-4b90-ab48-b973b82384ed",
+        "name": "Loon"
+       },
+       {
+        "key": "mbid:1239d1bc-cc09-43e0-bcd0-374f60346138",
+        "name": "Kelis"
+       },
+       {
+        "key": "mbid:2e0d05e0-d147-46e6-be51-8ffed2a9e0da",
+        "name": "Kool Savas"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:07cc14fb-4784-4a25-804b-2686ed5ef52c",
+        "name": "The Game"
+       },
+       {
+        "key": "mbid:aa825996-e5c8-4b90-ab48-b973b82384ed",
+        "name": "Loon"
+       },
+       {
+        "key": "mbid:a449973b-074b-4cf0-a4d6-f11fa2d1073f",
+        "name": "E‐40"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:aa825996-e5c8-4b90-ab48-b973b82384ed",
+        "name": "Loon"
+       },
+       {
+        "key": "mbid:1239d1bc-cc09-43e0-bcd0-374f60346138",
+        "name": "Kelis"
+       },
+       {
+        "key": "mbid:a449973b-074b-4cf0-a4d6-f11fa2d1073f",
+        "name": "E‐40"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:aa825996-e5c8-4b90-ab48-b973b82384ed",
+        "name": "Loon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

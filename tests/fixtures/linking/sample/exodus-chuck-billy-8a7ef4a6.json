@@ -1,0 +1,59 @@
+{
+ "id": "8a7ef4a6-df72-4a21-bad6-539f5e683c37",
+ "name": "Exodus/Chuck Billy",
+ "plays": 1,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:18e9bfd5-db23-4bc1-be0f-5710e5d656e4": "right",
+  "mbid:c6df7bdc-ca85-4a2a-a0c3-794bdc92d934": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "exodus",
+   "chuck",
+   "billy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:18e9bfd5-db23-4bc1-be0f-5710e5d656e4",
+      "name": "Exodus"
+     },
+     {
+      "key": "mbid:c6df7bdc-ca85-4a2a-a0c3-794bdc92d934",
+      "name": "Chuck Billy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "btk",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

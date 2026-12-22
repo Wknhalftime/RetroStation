@@ -1,0 +1,78 @@
+{
+ "id": "7f3bc984-6248-477a-862c-d8ef096b1111",
+ "name": "MUMFORD & SONS",
+ "plays": 111,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mumford",
+   "sons"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c44e9c22-ef82-4a77-9bcd-af6c958446d6",
+      "name": "Mumford & Sons"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i will wait",
+    "acts": 1,
+    "holder": "mbid:b3120863-d98d-4bad-a637-8abd8cde6685",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c44e9c22-ef82-4a77-9bcd-af6c958446d6",
+        "name": "Mumford & Sons"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   },
+   {
+    "title": "little lion man",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c44e9c22-ef82-4a77-9bcd-af6c958446d6",
+        "name": "Mumford & Sons"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

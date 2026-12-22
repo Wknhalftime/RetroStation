@@ -1,0 +1,87 @@
+{
+ "id": "fe31a07c-e2d8-4529-a832-547038ee3043",
+ "name": "RICHARD THOMPSON",
+ "plays": 243,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "richard",
+   "thompson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ecfeacaf-0399-470f-8207-d1c646569fd0",
+      "name": "Richard Thompson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "vincent black lightning",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ecfeacaf-0399-470f-8207-d1c646569fd0",
+        "name": "Richard Thompson"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "she said it was destiny",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ecfeacaf-0399-470f-8207-d1c646569fd0",
+        "name": "Richard Thompson"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6487f68b-bf7a-4ca6-ab81-d8c51badde91",
+        "name": "Richard Thompson Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "f6e7887c-61d3-40c4-a025-44a554b5d1f3",
+ "name": "BILLIE JOE OF GREEN DAY",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billie",
+   "joe",
+   "of",
+   "green",
+   "day"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "i think were alone now",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "that thing you do",
+    "acts": 1,
+    "holder": "artist:c58f5591-df98-4e59-86f4-ee3698e45954",
+    "hits": []
+   }
+  ]
+ }
+}

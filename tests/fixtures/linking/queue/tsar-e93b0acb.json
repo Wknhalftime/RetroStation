@@ -1,0 +1,76 @@
+{
+ "id": "e93b0acb-5d22-4b5b-9ad4-b8f9d50a06b2",
+ "name": "TSAR",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tsar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0a7223cc-21c5-497c-aa15-599967bbae0d",
+      "name": "Tsar"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i dont wanna break up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0a7223cc-21c5-497c-aa15-599967bbae0d",
+        "name": "Tsar"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "silver shifter",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0a7223cc-21c5-497c-aa15-599967bbae0d",
+        "name": "Tsar"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

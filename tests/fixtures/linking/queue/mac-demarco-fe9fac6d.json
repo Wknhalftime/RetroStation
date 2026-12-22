@@ -1,0 +1,78 @@
+{
+ "id": "fe9fac6d-c18d-47aa-a0c4-40cec44d5379",
+ "name": "MAC DEMARCO",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mac",
+   "demarco"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f2492c31-54a8-4347-a1fc-f81f72873bbf",
+      "name": "Mac DeMarco"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my old man",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2492c31-54a8-4347-a1fc-f81f72873bbf",
+        "name": "Mac DeMarco"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "on the level",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f2492c31-54a8-4347-a1fc-f81f72873bbf",
+        "name": "Mac DeMarco"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

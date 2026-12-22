@@ -1,0 +1,25 @@
+{
+ "id": "8e1685d2-1c9c-46c1-80b5-9dd2966b83a2",
+ "name": "LEROY ANDERSON",
+ "plays": 96,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "leroy",
+   "anderson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

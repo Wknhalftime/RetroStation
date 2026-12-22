@@ -1,0 +1,100 @@
+{
+ "id": "e3e6e225-297f-4c04-afae-e45338549ed1",
+ "name": "HOT KARL",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hot",
+   "karl"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5d0cad3c-85dd-437a-ae57-719f21037a27",
+      "name": "Hot Karl"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blao",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5d0cad3c-85dd-437a-ae57-719f21037a27",
+        "name": "Hot Karl"
+       }
+      ],
+      "hits": 7
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:53d11d2d-4c2b-4bf9-91ed-82714f525c95",
+        "name": "Celph Titled"
+       },
+       {
+        "key": "mbid:d2299099-e617-46dd-b013-ba0b4c72bc63",
+        "name": "Fabolous"
+       },
+       {
+        "key": "mbid:5d0cad3c-85dd-437a-ae57-719f21037a27",
+        "name": "Hot Karl"
+       },
+       {
+        "key": "mbid:1f1f6737-b930-46fc-8d25-110bb99f7490",
+        "name": "Redman"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5d0cad3c-85dd-437a-ae57-719f21037a27",
+        "name": "Hot Karl"
+       },
+       {
+        "key": "mbid:1f1f6737-b930-46fc-8d25-110bb99f7490",
+        "name": "Redman"
+       },
+       {
+        "key": "mbid:d2299099-e617-46dd-b013-ba0b4c72bc63",
+        "name": "Fabolous"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

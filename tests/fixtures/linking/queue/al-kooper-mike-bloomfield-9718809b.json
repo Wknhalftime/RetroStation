@@ -1,0 +1,34 @@
+{
+ "id": "9718809b-f913-4bee-9118-f4e706a1219a",
+ "name": "AL KOOPER/MIKE BLOOMFIELD",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "al",
+   "kooper",
+   "mike",
+   "bloomfield"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "59th st bridge song",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

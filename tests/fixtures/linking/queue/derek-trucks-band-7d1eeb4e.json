@@ -1,0 +1,109 @@
+{
+ "id": "7d1eeb4e-9a4f-42c8-ab12-2d74fd581dbe",
+ "name": "DEREK TRUCKS BAND",
+ "plays": 33,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "derek",
+   "trucks",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bb110dbc-8daa-407f-a04b-f569e7a5ee7e",
+      "name": "The Derek Trucks Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ill find my way",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bb110dbc-8daa-407f-a04b-f569e7a5ee7e",
+        "name": "The Derek Trucks Band"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "home in your heart f sburke",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bb110dbc-8daa-407f-a04b-f569e7a5ee7e",
+        "name": "The Derek Trucks Band"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:bb110dbc-8daa-407f-a04b-f569e7a5ee7e",
+        "name": "The Derek Trucks Band"
+       },
+       {
+        "key": "mbid:d5c79890-36c5-4f1b-bed3-4468eee093f3",
+        "name": "Solomon Burke"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "id rather be blind",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bb110dbc-8daa-407f-a04b-f569e7a5ee7e",
+        "name": "The Derek Trucks Band"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

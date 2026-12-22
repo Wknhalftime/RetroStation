@@ -1,0 +1,76 @@
+{
+ "id": "4598e4ce-10e6-4d21-9308-e6a94de9d1a9",
+ "name": "POLICA",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "polica"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9357482a-9517-456e-b949-e7370e926034",
+      "name": "Poliça"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lay your cards out f mikenoyce",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9357482a-9517-456e-b949-e7370e926034",
+        "name": "Poliça"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "lime habit",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9357482a-9517-456e-b949-e7370e926034",
+        "name": "Poliça"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

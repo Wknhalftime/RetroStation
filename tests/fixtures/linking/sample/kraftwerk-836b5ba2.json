@@ -1,0 +1,78 @@
+{
+ "id": "836b5ba2-2d34-4ccc-b063-d28692cba002",
+ "name": "KRAFTWERK",
+ "plays": 20,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:5700dcd4-c139-4f31-aa3e-6382b9af9032": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kraftwerk"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5700dcd4-c139-4f31-aa3e-6382b9af9032",
+      "name": "Kraftwerk"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the telephone call",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5700dcd4-c139-4f31-aa3e-6382b9af9032",
+        "name": "Kraftwerk"
+       }
+      ],
+      "hits": 20
+     }
+    ]
+   },
+   {
+    "title": "the model",
+    "acts": 1,
+    "holder": "mbid:e5c7b94f-e264-473c-bb0f-37c85d4d5c70",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5700dcd4-c139-4f31-aa3e-6382b9af9032",
+        "name": "Kraftwerk"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "e50e09fb-a715-40f6-9457-082fe59a1d6e",
+ "name": "FIVESPEED",
+ "plays": 144,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fivespeed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:83aa5ca4-606f-4b9b-ac51-e58a60f39529",
+      "name": "Fivespeed"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the mess",
+    "acts": 1,
+    "holder": "mbid:d922d727-240a-4432-9a88-05a7cf9bc403",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:83aa5ca4-606f-4b9b-ac51-e58a60f39529",
+        "name": "Fivespeed"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

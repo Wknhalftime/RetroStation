@@ -1,0 +1,68 @@
+{
+ "id": "3d68be62-dc27-4619-b31f-473ca51aac06",
+ "name": "ARANDA",
+ "plays": 396,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "aranda"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:03017402-d7ba-4a4b-a794-5c3bc6e7e3b1",
+      "name": "Aranda"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "dont wake me",
+      "acts": 2
+     },
+     {
+      "title": "whyyawannabringmedown",
+      "acts": 1
+     },
+     {
+      "title": "one more lie",
+      "acts": 1
+     },
+     {
+      "title": "you dont wanna know",
+      "acts": 2
+     },
+     {
+      "title": "we are the enemy",
+      "acts": 1
+     },
+     {
+      "title": "still in the dark",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

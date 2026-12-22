@@ -1,0 +1,72 @@
+{
+ "id": "107526a5-af53-4386-8a27-3ff321a02b36",
+ "name": "LADY GAGA & DOECHII",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lady",
+   "gaga",
+   "doechii"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:650e7db6-b795-4eb5-a702-5ea2fc46c848",
+      "name": "Lady Gaga"
+     },
+     {
+      "key": "mbid:9f75277c-b283-4846-ac8c-f932255cd0ac",
+      "name": "Doechii"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "runway",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:650e7db6-b795-4eb5-a702-5ea2fc46c848",
+        "name": "Lady Gaga"
+       },
+       {
+        "key": "mbid:9f75277c-b283-4846-ac8c-f932255cd0ac",
+        "name": "Doechii"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

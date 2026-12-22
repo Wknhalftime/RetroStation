@@ -1,0 +1,78 @@
+{
+ "id": "1d3db94b-e62e-42ff-a346-7dfd5e75d249",
+ "name": "CLIFF RICHARD",
+ "plays": 1446,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cliff",
+   "richard"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5c2fdfc-d037-45b8-84f9-09ebb7ff8aa1",
+      "name": "Cliff Richard"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "we dont talk anymore",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5c2fdfc-d037-45b8-84f9-09ebb7ff8aa1",
+        "name": "Cliff Richard"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "a little in love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5c2fdfc-d037-45b8-84f9-09ebb7ff8aa1",
+        "name": "Cliff Richard"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "d03f97e5-82be-420d-9bc5-e16f2826751c",
+ "name": "JEFFREY FOUCAULT",
+ "plays": 26,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:fb5efe24-591d-40a7-9587-36f44b21c2bd": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jeffrey",
+   "foucault"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fb5efe24-591d-40a7-9587-36f44b21c2bd",
+      "name": "Jeffrey Foucault"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ghost repeater",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb5efe24-591d-40a7-9587-36f44b21c2bd",
+        "name": "Jeffrey Foucault"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "one for sorrow",
+    "acts": 1,
+    "holder": "mbid:19659aa7-cd3a-4bfe-bca0-6943e9e5c6e0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb5efe24-591d-40a7-9587-36f44b21c2bd",
+        "name": "Jeffrey Foucault"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

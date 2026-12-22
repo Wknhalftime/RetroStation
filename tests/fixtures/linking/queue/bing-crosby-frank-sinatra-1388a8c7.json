@@ -1,0 +1,102 @@
+{
+ "id": "1388a8c7-8615-44e1-8b74-647781634f59",
+ "name": "BING CROSBY/FRANK SINATRA",
+ "plays": 26,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bing",
+   "crosby",
+   "frank",
+   "sinatra"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+      "name": "Bing Crosby"
+     },
+     {
+      "key": "mbid:197450cd-0124-4164-b723-3c22dd16494d",
+      "name": "Frank Sinatra"
+     },
+     {
+      "key": "mbid:4a903390-4381-4c32-90d0-803bd4f9ce34",
+      "name": "Fred Waring & His Pennsylvanians"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "fred",
+      "waring",
+      "his",
+      "pennsylvanians"
+     ],
+     "bystanders": [
+      "mbid:4a903390-4381-4c32-90d0-803bd4f9ce34"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "we wish you the merriest",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+        "name": "Bing Crosby"
+       },
+       {
+        "key": "mbid:197450cd-0124-4164-b723-3c22dd16494d",
+        "name": "Frank Sinatra"
+       },
+       {
+        "key": "mbid:4a903390-4381-4c32-90d0-803bd4f9ce34",
+        "name": "Fred Waring & His Pennsylvanians"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:197450cd-0124-4164-b723-3c22dd16494d",
+        "name": "Frank Sinatra"
+       },
+       {
+        "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+        "name": "Bing Crosby"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

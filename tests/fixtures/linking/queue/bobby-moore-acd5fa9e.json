@@ -1,0 +1,74 @@
+{
+ "id": "acd5fa9e-346a-49a4-ac54-83de244e538d",
+ "name": "BOBBY MOORE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bobby",
+   "moore"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9b4d096c-2ac1-46aa-a522-417ba57e7a42",
+      "name": "Bobby Moore & the Rhythm Aces"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "rhythm",
+      "aces"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "searching for my love",
+    "acts": 1,
+    "holder": "mbid:2be6ae30-d220-4419-80da-2a46813ed872",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9b4d096c-2ac1-46aa-a522-417ba57e7a42",
+        "name": "Bobby Moore & the Rhythm Aces"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7ba27529-e734-43cf-9876-bced494546e6",
+        "name": "Bobby Moore"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "f0592bd9-bdac-4869-b511-f17353663391",
+ "name": "ALICE SMITH",
+ "plays": 25,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "alice",
+   "smith"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:94144800-e903-4b08-ab7a-e1927e1d9361",
+      "name": "Alice Smith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "woodstock",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:94144800-e903-4b08-ab7a-e1927e1d9361",
+        "name": "Alice Smith"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "do i",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:94144800-e903-4b08-ab7a-e1927e1d9361",
+        "name": "Alice Smith"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

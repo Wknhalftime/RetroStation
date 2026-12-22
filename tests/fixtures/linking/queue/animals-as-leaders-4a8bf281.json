@@ -1,0 +1,80 @@
+{
+ "id": "4a8bf281-c419-4bd1-93bd-87d3a04b06cc",
+ "name": "Animals As Leaders",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "animals",
+   "as",
+   "leaders"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5c2d2520-950b-4c78-84fc-78a9328172a3",
+      "name": "Animals as Leaders"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "an infinite regression",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c2d2520-950b-4c78-84fc-78a9328172a3",
+        "name": "Animals as Leaders"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "physical education",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c2d2520-950b-4c78-84fc-78a9328172a3",
+        "name": "Animals as Leaders"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

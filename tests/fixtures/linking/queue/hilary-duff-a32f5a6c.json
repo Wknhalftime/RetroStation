@@ -1,0 +1,78 @@
+{
+ "id": "a32f5a6c-09d5-40e8-93a2-2cc5bca1964b",
+ "name": "HILARY DUFF",
+ "plays": 1020,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hilary",
+   "duff"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bfaf9b70-d1fd-4d3e-b730-3e67e6f8f9bb",
+      "name": "Hilary Duff"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "come clean",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bfaf9b70-d1fd-4d3e-b730-3e67e6f8f9bb",
+        "name": "Hilary Duff"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "so yesterday",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bfaf9b70-d1fd-4d3e-b730-3e67e6f8f9bb",
+        "name": "Hilary Duff"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

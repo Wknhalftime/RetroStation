@@ -1,0 +1,76 @@
+{
+ "id": "25394e1d-d133-4954-bad3-251ee1053aeb",
+ "name": "ELEFANT",
+ "plays": 166,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "elefant"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bd837f10-ed18-47e9-9636-ca44edceebfd",
+      "name": "Elefant"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "misfit",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bd837f10-ed18-47e9-9636-ca44edceebfd",
+        "name": "Elefant"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "sirens",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bd837f10-ed18-47e9-9636-ca44edceebfd",
+        "name": "Elefant"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

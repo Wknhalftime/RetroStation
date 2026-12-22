@@ -1,0 +1,192 @@
+{
+ "id": "b58fcae1-8e2b-4b89-8b35-269b27c109f0",
+ "name": "DIRTY DOZEN BRASS BAND",
+ "plays": 63,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:29bdc1d0-dc34-4f5d-9c22-8b2d66421f49": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dirty",
+   "dozen",
+   "brass",
+   "band"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:29bdc1d0-dc34-4f5d-9c22-8b2d66421f49",
+      "name": "The Dirty Dozen Brass Band"
+     },
+     {
+      "key": "mbid:88633ac3-c8e2-420f-8415-77ac56b3105f",
+      "name": "Chuck D"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "chuck",
+      "d"
+     ],
+     "bystanders": [
+      "mbid:88633ac3-c8e2-420f-8415-77ac56b3105f"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:29bdc1d0-dc34-4f5d-9c22-8b2d66421f49",
+      "name": "The Dirty Dozen Brass Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "whats going on f chuck d",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29bdc1d0-dc34-4f5d-9c22-8b2d66421f49",
+        "name": "The Dirty Dozen Brass Band"
+       },
+       {
+        "key": "mbid:88633ac3-c8e2-420f-8415-77ac56b3105f",
+        "name": "Chuck D"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "mercy mercy me ecology",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "its all over now",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29bdc1d0-dc34-4f5d-9c22-8b2d66421f49",
+        "name": "The Dirty Dozen Brass Band"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:29bdc1d0-dc34-4f5d-9c22-8b2d66421f49",
+        "name": "The Dirty Dozen Brass Band"
+       },
+       {
+        "key": "mbid:fe0e1895-aa84-47d9-8e5b-7930fc20709b",
+        "name": "Dr. John"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "ruler of my heart f n jones",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29bdc1d0-dc34-4f5d-9c22-8b2d66421f49",
+        "name": "The Dirty Dozen Brass Band"
+       },
+       {
+        "key": "mbid:985c709c-7771-4de3-9024-7bda29ebe3f9",
+        "name": "Norah Jones"
+       },
+       {
+        "key": "mbid:1bfae567-61d5-4dbc-b368-198e547fe729",
+        "name": "Robert Randolph"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:29bdc1d0-dc34-4f5d-9c22-8b2d66421f49",
+        "name": "The Dirty Dozen Brass Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "inner city blues makes me",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "flyin high in the friendly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:29bdc1d0-dc34-4f5d-9c22-8b2d66421f49",
+        "name": "The Dirty Dozen Brass Band"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

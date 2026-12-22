@@ -1,0 +1,68 @@
+{
+ "id": "3abac8d9-56a4-4906-9aee-cb3bb5809113",
+ "name": "JIMMY LAFAVE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmy",
+   "lafave"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f9da337d-e622-42a1-85dc-8a3d79e5daf9",
+      "name": "Jimmy LaFave"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "on the road to rock and roll",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "shining on through",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f9da337d-e622-42a1-85dc-8a3d79e5daf9",
+        "name": "Jimmy LaFave"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

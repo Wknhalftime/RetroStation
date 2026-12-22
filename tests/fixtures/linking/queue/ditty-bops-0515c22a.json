@@ -1,0 +1,78 @@
+{
+ "id": "0515c22a-6dce-4585-8172-0db6d24c9dcb",
+ "name": "DITTY BOPS",
+ "plays": 118,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ditty",
+   "bops"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:822c67fc-ab63-42ad-b27a-66039e37fe00",
+      "name": "The Ditty Bops"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ooh la la",
+    "acts": 1,
+    "holder": "mbid:ca9b9b7b-5fd8-4760-91cb-9d6d1db245bd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:822c67fc-ab63-42ad-b27a-66039e37fe00",
+        "name": "The Ditty Bops"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "moon over the freeway",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:822c67fc-ab63-42ad-b27a-66039e37fe00",
+        "name": "The Ditty Bops"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

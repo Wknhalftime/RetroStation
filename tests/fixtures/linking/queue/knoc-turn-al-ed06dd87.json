@@ -1,0 +1,149 @@
+{
+ "id": "ed06dd87-9fdf-4ba8-8f19-8d84aa4ab057",
+ "name": "KNOC-TURN'AL",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "knoc-turnal"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1c1b0fbf-f123-4fa9-9a51-4777107d6ae2",
+      "name": "Knoc‐Turn’Al"
+     },
+     {
+      "key": "mbid:f90e8b26-9e52-4669-a5c9-e28529c47894",
+      "name": "Snoop Dogg"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "snoop",
+      "dogg"
+     ],
+     "bystanders": [
+      "mbid:f90e8b26-9e52-4669-a5c9-e28529c47894"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "way i am f snoop dogg",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1c1b0fbf-f123-4fa9-9a51-4777107d6ae2",
+        "name": "Knoc‐Turn’Al"
+       },
+       {
+        "key": "mbid:f90e8b26-9e52-4669-a5c9-e28529c47894",
+        "name": "Snoop Dogg"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1c1b0fbf-f123-4fa9-9a51-4777107d6ae2",
+        "name": "Knoc‐Turn’Al"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f90e8b26-9e52-4669-a5c9-e28529c47894",
+        "name": "Snoop Dogg"
+       },
+       {
+        "key": "mbid:032e63d5-a95f-4afb-8f04-c13803eeabd9",
+        "name": "DJ Smoke"
+       },
+       {
+        "key": "mbid:1c1b0fbf-f123-4fa9-9a51-4777107d6ae2",
+        "name": "Knoc‐Turn’Al"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5f0c668b-aa98-48bd-b87a-b71e3e724836",
+        "name": "Ohmega Watts"
+       },
+       {
+        "key": "mbid:edc95bb4-522e-41c4-9c16-cb1027b92af3",
+        "name": "Leggo"
+       },
+       {
+        "key": "mbid:cfe91ac5-2c6c-40c9-ba22-fffe199c93ec",
+        "name": "DJ Zeph"
+       },
+       {
+        "key": "mbid:181d1e31-0389-403a-898d-30c3a4105b7e",
+        "name": "BOOTS"
+       },
+       {
+        "key": "mbid:133a7747-785f-4d5b-9a21-ad6b367843f8",
+        "name": "The Earl"
+       },
+       {
+        "key": "mbid:1c1b0fbf-f123-4fa9-9a51-4777107d6ae2",
+        "name": "Knoc‐Turn’Al"
+       },
+       {
+        "key": "mbid:f90e8b26-9e52-4669-a5c9-e28529c47894",
+        "name": "Snoop Dogg"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1c1b0fbf-f123-4fa9-9a51-4777107d6ae2",
+        "name": "Knoc‐Turn’Al"
+       },
+       {
+        "key": "mbid:5f6ab597-f57a-40da-be9e-adad48708203",
+        "name": "Dr. Dre"
+       },
+       {
+        "key": "mbid:f90e8b26-9e52-4669-a5c9-e28529c47894",
+        "name": "Snoop Dogg"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

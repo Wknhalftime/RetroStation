@@ -1,0 +1,78 @@
+{
+ "id": "a3052fe1-9cfe-458b-ba1f-b635065191c3",
+ "name": "VANCE JOY",
+ "plays": 166,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vance",
+   "joy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:df36f6db-5987-46ed-9d02-0cf36ed4e060",
+      "name": "Vance Joy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mess is mine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:df36f6db-5987-46ed-9d02-0cf36ed4e060",
+        "name": "Vance Joy"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   },
+   {
+    "title": "fire and the flood",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:df36f6db-5987-46ed-9d02-0cf36ed4e060",
+        "name": "Vance Joy"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

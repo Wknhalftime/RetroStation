@@ -1,0 +1,80 @@
+{
+ "id": "3bc3b6f7-c785-417f-96b3-5eb230f9e309",
+ "name": "KELLY JOE PHELPS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kelly",
+   "joe",
+   "phelps"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fb1a017d-697d-48e6-8884-3ab3b41709ab",
+      "name": "Kelly Joe Phelps"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "big shaky",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb1a017d-697d-48e6-8884-3ab3b41709ab",
+        "name": "Kelly Joe Phelps"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "river rat jimmy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb1a017d-697d-48e6-8884-3ab3b41709ab",
+        "name": "Kelly Joe Phelps"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

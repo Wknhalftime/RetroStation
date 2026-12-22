@@ -1,0 +1,110 @@
+{
+ "id": "35066751-8429-476c-ad4d-a4a1eb3480de",
+ "name": "HEAVY//HITTER",
+ "plays": 39,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "heavy",
+   "hitter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a4a38cb5-5512-45e0-b78f-02ad9fff0f64",
+      "name": "Heavy//Hitter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:a4a38cb5-5512-45e0-b78f-02ad9fff0f64",
+      "name": "Heavy//Hitter"
+     },
+     {
+      "key": "mbid:580e17b3-7771-4701-89cb-b8a428e0b5e1",
+      "name": "Zayna Youssef"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "zayna",
+      "youssef"
+     ],
+     "bystanders": [
+      "mbid:580e17b3-7771-4701-89cb-b8a428e0b5e1"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "waste of life",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a4a38cb5-5512-45e0-b78f-02ad9fff0f64",
+        "name": "Heavy//Hitter"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "coming to terms",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a4a38cb5-5512-45e0-b78f-02ad9fff0f64",
+        "name": "Heavy//Hitter"
+       },
+       {
+        "key": "mbid:580e17b3-7771-4701-89cb-b8a428e0b5e1",
+        "name": "Zayna Youssef"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

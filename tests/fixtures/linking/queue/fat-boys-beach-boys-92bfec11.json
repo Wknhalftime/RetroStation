@@ -1,0 +1,74 @@
+{
+ "id": "92bfec11-2469-4b8f-a683-dfb826bc3b0e",
+ "name": "FAT BOYS/BEACH BOYS",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fat",
+   "boys",
+   "beach",
+   "boys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ebfc1398-8d96-47e3-82c3-f782abcdb13d",
+      "name": "The Beach Boys"
+     },
+     {
+      "key": "mbid:19c14dc3-77b9-46ca-8df0-4a18041696dd",
+      "name": "Fat Boys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wipe out",
+    "acts": 1,
+    "holder": "mbid:ea9889a3-539d-4549-bff3-cb721b989aa2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ebfc1398-8d96-47e3-82c3-f782abcdb13d",
+        "name": "The Beach Boys"
+       },
+       {
+        "key": "mbid:19c14dc3-77b9-46ca-8df0-4a18041696dd",
+        "name": "Fat Boys"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

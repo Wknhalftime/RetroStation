@@ -1,0 +1,110 @@
+{
+ "id": "2fc67ebe-029f-4a45-9cf9-96ec39ed35ef",
+ "name": "JIMMY FALLON",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmy",
+   "fallon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:78b7c31c-97cb-4f06-be5c-5c2e5a7c87bc",
+      "name": "Jimmy Fallon"
+     },
+     {
+      "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+      "name": "Paul McCartney"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "paul",
+      "mccartney"
+     ],
+     "bystanders": [
+      "mbid:ba550d0e-adac-4864-b88b-407cab5e76af"
+     ]
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:78b7c31c-97cb-4f06-be5c-5c2e5a7c87bc",
+      "name": "Jimmy Fallon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "scrambled eggs f p mccartney",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78b7c31c-97cb-4f06-be5c-5c2e5a7c87bc",
+        "name": "Jimmy Fallon"
+       },
+       {
+        "key": "mbid:ba550d0e-adac-4864-b88b-407cab5e76af",
+        "name": "Paul McCartney"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "idiot boyfriend",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:78b7c31c-97cb-4f06-be5c-5c2e5a7c87bc",
+        "name": "Jimmy Fallon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

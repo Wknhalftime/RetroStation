@@ -1,0 +1,125 @@
+{
+ "id": "8b18dc72-04ca-4b3d-92ca-78b7533f3f42",
+ "name": "ROYAL BLISS",
+ "plays": 37,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "royal",
+   "bliss"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5429ce87-0e28-44b4-9eda-7b4dba05f313",
+      "name": "Royal Bliss"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:5429ce87-0e28-44b4-9eda-7b4dba05f313",
+      "name": "Royal Bliss"
+     },
+     {
+      "key": "mbid:98e789e0-2261-4009-b61d-65659ff5b934",
+      "name": "SHIM"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "shim"
+     ],
+     "bystanders": [
+      "mbid:98e789e0-2261-4009-b61d-65659ff5b934"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i just want you for",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5429ce87-0e28-44b4-9eda-7b4dba05f313",
+        "name": "Royal Bliss"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "medication f shim",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5429ce87-0e28-44b4-9eda-7b4dba05f313",
+        "name": "Royal Bliss"
+       },
+       {
+        "key": "mbid:98e789e0-2261-4009-b61d-65659ff5b934",
+        "name": "SHIM"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "we did nothing wrong",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5429ce87-0e28-44b4-9eda-7b4dba05f313",
+        "name": "Royal Bliss"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "id": "0bf2fa31-1a9e-4f99-a7f8-4d8bc4b4d431",
+ "name": "AUTHORITY ZERO",
+ "plays": 78,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "authority",
+   "zero"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:18f1da2a-e0c3-4349-9901-97a95a875dc3",
+      "name": "Authority Zone"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "zone"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "one more minute",
+      "acts": 2
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:d17dbc4c-7cd4-4a81-83cc-f49f786455f9",
+      "name": "Authority Zero"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one more minute",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d17dbc4c-7cd4-4a81-83cc-f49f786455f9",
+        "name": "Authority Zero"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "over seasons",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d17dbc4c-7cd4-4a81-83cc-f49f786455f9",
+        "name": "Authority Zero"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

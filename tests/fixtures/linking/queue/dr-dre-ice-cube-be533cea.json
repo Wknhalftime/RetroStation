@@ -1,0 +1,74 @@
+{
+ "id": "be533cea-b347-4622-8f21-9f0db9215124",
+ "name": "DR. DRE & ICE CUBE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dr",
+   "dre",
+   "ice",
+   "cube"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5f6ab597-f57a-40da-be9e-adad48708203",
+      "name": "Dr. Dre"
+     },
+     {
+      "key": "mbid:1d11e2a1-4531-4d61-a8c7-7b5c6a608fd2",
+      "name": "Ice Cube"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "natural born killaz",
+    "acts": 1,
+    "holder": "mbid:01482883-f083-4755-a072-0e55c4b33b1b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5f6ab597-f57a-40da-be9e-adad48708203",
+        "name": "Dr. Dre"
+       },
+       {
+        "key": "mbid:1d11e2a1-4531-4d61-a8c7-7b5c6a608fd2",
+        "name": "Ice Cube"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

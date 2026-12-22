@@ -1,0 +1,78 @@
+{
+ "id": "76d3fe01-7920-4786-82ea-9b3c9410a067",
+ "name": "SAVES THE DAY",
+ "plays": 97,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "saves",
+   "day"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:593f8594-83ad-4df4-a9b8-e4d225f55440",
+      "name": "Saves the Day"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "at your funeral",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:593f8594-83ad-4df4-a9b8-e4d225f55440",
+        "name": "Saves the Day"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "anywhere with you",
+    "acts": 1,
+    "holder": "mbid:35ee9b9d-aed7-4739-86a8-b97a7551a812",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:593f8594-83ad-4df4-a9b8-e4d225f55440",
+        "name": "Saves the Day"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

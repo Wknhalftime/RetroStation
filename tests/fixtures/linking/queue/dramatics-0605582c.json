@@ -1,0 +1,107 @@
+{
+ "id": "0605582c-2069-4255-8c79-6e041e87545a",
+ "name": "DRAMATICS",
+ "plays": 85,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dramatics"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ab950ad1-3e41-411a-8a84-b0b5f90a62c0",
+      "name": "The Dramatics"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "whatcha see is whatcha get",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ab950ad1-3e41-411a-8a84-b0b5f90a62c0",
+        "name": "The Dramatics"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:71dc1031-9dce-4916-8c0c-9eac13cc420b",
+        "name": "The Dramatics"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "in the rain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ab950ad1-3e41-411a-8a84-b0b5f90a62c0",
+        "name": "The Dramatics"
+       }
+      ],
+      "hits": 18
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3b39abeb-0064-4eed-9ddd-ee47a45c54cb",
+        "name": "Ghostface Killah"
+       },
+       {
+        "key": "mbid:ab950ad1-3e41-411a-8a84-b0b5f90a62c0",
+        "name": "The Dramatics"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:71dc1031-9dce-4916-8c0c-9eac13cc420b",
+        "name": "The Dramatics"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

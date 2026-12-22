@@ -1,0 +1,80 @@
+{
+ "id": "9761fe49-0bd1-417f-92b4-40764eacb22f",
+ "name": "LEN PRICE 3",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "len",
+   "price",
+   "3"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dc1c1681-c3b6-41b5-8eea-123aa83f3d25",
+      "name": "The Len Price 3"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chinese burn",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc1c1681-c3b6-41b5-8eea-123aa83f3d25",
+        "name": "The Len Price 3"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the last hotel",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc1c1681-c3b6-41b5-8eea-123aa83f3d25",
+        "name": "The Len Price 3"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

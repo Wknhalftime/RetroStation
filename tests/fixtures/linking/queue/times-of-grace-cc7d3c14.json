@@ -1,0 +1,80 @@
+{
+ "id": "cc7d3c14-6a53-4154-b24c-fac0a599609c",
+ "name": "TIMES OF GRACE",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "times",
+   "of",
+   "grace"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1d0be398-09d9-49ae-b854-119477048bc7",
+      "name": "Times of Grace"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "strength in numbers",
+    "acts": 1,
+    "holder": "mbid:8876c0be-ccff-4d46-aa91-7f935a3b3b6b",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d0be398-09d9-49ae-b854-119477048bc7",
+        "name": "Times of Grace"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "mend you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d0be398-09d9-49ae-b854-119477048bc7",
+        "name": "Times of Grace"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

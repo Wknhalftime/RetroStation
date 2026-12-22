@@ -1,0 +1,180 @@
+{
+ "id": "0155d412-4b2a-41ca-a7c5-f1fae1f1b560",
+ "name": "DAVID CROSBY & GRAHAM NASH",
+ "plays": 32,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "david",
+   "crosby",
+   "graham",
+   "nash"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e90f9815-221d-4e10-8675-e75c07988113",
+      "name": "David Crosby"
+     },
+     {
+      "key": "mbid:2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624",
+      "name": "Graham Nash"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lay me down",
+    "acts": 1,
+    "holder": "mbid:a749130e-c2d8-4a7c-b740-908ea4574961",
+    "hits": []
+   },
+   {
+    "title": "to the last whale",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "carry me",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e90f9815-221d-4e10-8675-e75c07988113",
+        "name": "David Crosby"
+       },
+       {
+        "key": "mbid:2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624",
+        "name": "Graham Nash"
+       },
+       {
+        "key": "mbid:0f0da09c-3940-4cb5-879f-4cea28907810",
+        "name": "Bonnie Raitt"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e90f9815-221d-4e10-8675-e75c07988113",
+        "name": "David Crosby"
+       },
+       {
+        "key": "mbid:2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624",
+        "name": "Graham Nash"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "i used to be a king live",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e90f9815-221d-4e10-8675-e75c07988113",
+        "name": "David Crosby"
+       },
+       {
+        "key": "mbid:2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624",
+        "name": "Graham Nash"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "immigration man",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "my country tis of thee",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e90f9815-221d-4e10-8675-e75c07988113",
+        "name": "David Crosby"
+       },
+       {
+        "key": "mbid:2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624",
+        "name": "Graham Nash"
+       },
+       {
+        "key": "mbid:81e2f4b1-4b48-4bdb-9717-4180e0f1ebc2",
+        "name": "J.D. Souther"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624",
+        "name": "Graham Nash"
+       },
+       {
+        "key": "mbid:e90f9815-221d-4e10-8675-e75c07988113",
+        "name": "David Crosby"
+       },
+       {
+        "key": "mbid:81e2f4b1-4b48-4bdb-9717-4180e0f1ebc2",
+        "name": "J.D. Souther"
+       },
+       {
+        "key": "mbid:fbaba2b0-3a6f-41b1-9ecd-f89c1a666e99",
+        "name": "Michael Hedges"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "they want it all",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

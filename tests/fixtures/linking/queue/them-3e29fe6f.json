@@ -1,0 +1,76 @@
+{
+ "id": "3e29fe6f-1a5a-44d0-b03c-44276c455431",
+ "name": "THEM",
+ "plays": 53,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "them"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dbd8e1e8-b3d5-4c5f-9343-bbe5e86380a6",
+      "name": "Them"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "here comes the night",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbd8e1e8-b3d5-4c5f-9343-bbe5e86380a6",
+        "name": "Them"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "i can only give you everything",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dbd8e1e8-b3d5-4c5f-9343-bbe5e86380a6",
+        "name": "Them"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

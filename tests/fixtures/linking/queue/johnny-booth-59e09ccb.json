@@ -1,0 +1,78 @@
+{
+ "id": "59e09ccb-18c0-42c2-8f95-ca2e1f9c20fb",
+ "name": "Johnny Booth",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "booth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:08c792de-8365-4b5e-83aa-cfbaf13048b1",
+      "name": "Johnny Booth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "asymmetrical",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:08c792de-8365-4b5e-83aa-cfbaf13048b1",
+        "name": "Johnny Booth"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "collapse in the key of fireworks",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:08c792de-8365-4b5e-83aa-cfbaf13048b1",
+        "name": "Johnny Booth"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

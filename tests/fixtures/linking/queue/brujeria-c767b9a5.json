@@ -1,0 +1,76 @@
+{
+ "id": "c767b9a5-e533-44a3-8e4e-8ccbbd3743e5",
+ "name": "Brujeria",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brujeria"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:53f5c37f-8516-46d4-b66e-bf008cea9433",
+      "name": "Brujería"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "brujerizmo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:53f5c37f-8516-46d4-b66e-bf008cea9433",
+        "name": "Brujería"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "hechando chingasos",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:53f5c37f-8516-46d4-b66e-bf008cea9433",
+        "name": "Brujería"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

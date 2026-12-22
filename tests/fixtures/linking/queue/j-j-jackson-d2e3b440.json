@@ -1,0 +1,62 @@
+{
+ "id": "d2e3b440-01a4-4ee8-862a-6366f03098ce",
+ "name": "J.J. JACKSON",
+ "plays": 1437,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jj",
+   "jackson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:21de845b-4e38-42b7-a33a-399b4b7e424c",
+      "name": "J.J. Jackson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "but its alright",
+    "acts": 1,
+    "holder": "mbid:2be6ae30-d220-4419-80da-2a46813ed872",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:21de845b-4e38-42b7-a33a-399b4b7e424c",
+        "name": "J.J. Jackson"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

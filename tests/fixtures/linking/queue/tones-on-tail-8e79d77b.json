@@ -1,0 +1,26 @@
+{
+ "id": "8e79d77b-cb3a-420d-b12e-bc76be4e2c2b",
+ "name": "TONES ON TAIL",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tones",
+   "on",
+   "tail"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

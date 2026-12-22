@@ -1,0 +1,76 @@
+{
+ "id": "e8224eb1-06b7-42a8-ba50-e55a866d29e2",
+ "name": "HOUSEMARTINS",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "housemartins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e7516564-6f1e-4adc-a245-e481d56c2d9b",
+      "name": "The Housemartins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "happy hour",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e7516564-6f1e-4adc-a245-e481d56c2d9b",
+        "name": "The Housemartins"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "the people who grinned",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e7516564-6f1e-4adc-a245-e481d56c2d9b",
+        "name": "The Housemartins"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

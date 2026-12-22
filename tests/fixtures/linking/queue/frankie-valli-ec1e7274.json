@@ -1,0 +1,58 @@
+{
+ "id": "ec1e7274-fe8b-491f-bb2d-b5eba1a2f39b",
+ "name": "FRANKIE VALLI",
+ "plays": 2114,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frankie",
+   "valli"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3c714102-94d8-42f4-9005-fb8a75c2766d",
+      "name": "Frankie Valli"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "grease",
+      "acts": 1
+     },
+     {
+      "title": "cant take my eyes off you",
+      "acts": 2
+     },
+     {
+      "title": "my eyes adored you",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

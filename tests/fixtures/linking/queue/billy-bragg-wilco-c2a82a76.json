@@ -1,0 +1,92 @@
+{
+ "id": "c2a82a76-168b-4661-ba6f-ad4147f6b9aa",
+ "name": "BILLY BRAGG & WILCO",
+ "plays": 132,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billy",
+   "bragg",
+   "wilco"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7cec4a03-0a83-4308-856a-afb8aa5db0fc",
+      "name": "Billy Bragg"
+     },
+     {
+      "key": "mbid:9e53f84d-ef44-4c16-9677-5fd4d78cbd7d",
+      "name": "Wilco"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "secret of the sea",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7cec4a03-0a83-4308-856a-afb8aa5db0fc",
+        "name": "Billy Bragg"
+       },
+       {
+        "key": "mbid:9e53f84d-ef44-4c16-9677-5fd4d78cbd7d",
+        "name": "Wilco"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "california stars",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7cec4a03-0a83-4308-856a-afb8aa5db0fc",
+        "name": "Billy Bragg"
+       },
+       {
+        "key": "mbid:9e53f84d-ef44-4c16-9677-5fd4d78cbd7d",
+        "name": "Wilco"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

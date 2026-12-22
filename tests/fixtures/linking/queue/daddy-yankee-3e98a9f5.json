@@ -1,0 +1,75 @@
+{
+ "id": "3e98a9f5-8478-4dee-b800-ddc2d47c2b50",
+ "name": "DADDY YANKEE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "daddy",
+   "yankee"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2f522f5c-111c-4ce8-8bd0-d82e97c227ad",
+      "name": "Daddy Yankee"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "gasolina",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2f522f5c-111c-4ce8-8bd0-d82e97c227ad",
+        "name": "Daddy Yankee"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2f522f5c-111c-4ce8-8bd0-d82e97c227ad",
+        "name": "Daddy Yankee"
+       },
+       {
+        "key": "mbid:812d3015-2f4c-4fa7-bd7d-30ec4beb2c82",
+        "name": "N.O.R.E."
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

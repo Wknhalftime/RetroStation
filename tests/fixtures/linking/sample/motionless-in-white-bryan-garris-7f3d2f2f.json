@@ -1,0 +1,63 @@
+{
+ "id": "7f3d2f2f-0382-4fe6-bafa-fb28b31d719c",
+ "name": "Motionless In White/Bryan Garris",
+ "plays": 1,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:14b5c315-b255-490e-9445-f1f89532638d": "right",
+  "mbid:1c5b9bd6-76e8-4fe7-a6df-3bc0b5a452cc": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "motionless",
+   "in",
+   "white",
+   "bryan",
+   "garris"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1c5b9bd6-76e8-4fe7-a6df-3bc0b5a452cc",
+      "name": "Motionless in White"
+     },
+     {
+      "key": "mbid:14b5c315-b255-490e-9445-f1f89532638d",
+      "name": "Bryan Garris"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "slaughterhouse",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

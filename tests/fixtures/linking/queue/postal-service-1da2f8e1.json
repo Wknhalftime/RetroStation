@@ -1,0 +1,109 @@
+{
+ "id": "1da2f8e1-d476-4272-a582-63e7ae8954af",
+ "name": "POSTAL SERVICE",
+ "plays": 129,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "postal",
+   "service"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:299278d3-25dd-4f30-bae4-5b571c28034d",
+      "name": "The Postal Service"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "such great heights",
+    "acts": 1,
+    "holder": "mbid:c3f28da8-662d-4f09-bdc7-3084bf685930",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:299278d3-25dd-4f30-bae4-5b571c28034d",
+        "name": "The Postal Service"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2ca2210c-b786-46c8-8afb-5e243ce63e9b",
+        "name": "Postal Service"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "district sleeps alone tonight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:299278d3-25dd-4f30-bae4-5b571c28034d",
+        "name": "The Postal Service"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:299278d3-25dd-4f30-bae4-5b571c28034d",
+        "name": "The Postal Service"
+       },
+       {
+        "key": "mbid:e95fb0c9-c978-4006-85f8-4c79523e8847",
+        "name": "DJ Downfall"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2ca2210c-b786-46c8-8afb-5e243ce63e9b",
+        "name": "Postal Service"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

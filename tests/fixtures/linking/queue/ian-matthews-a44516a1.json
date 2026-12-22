@@ -1,0 +1,68 @@
+{
+ "id": "a44516a1-5f41-4a1d-9e60-ecc3b0a89534",
+ "name": "IAN MATTHEWS",
+ "plays": 81,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ian",
+   "matthews"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:17c3cfb3-0f55-4734-b9c8-1ee5683cca19",
+      "name": "Iain Matthews"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": true,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shake it",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17c3cfb3-0f55-4734-b9c8-1ee5683cca19",
+        "name": "Iain Matthews"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "mercy street",
+    "acts": 1,
+    "holder": "mbid:8e66ea2b-b57b-47d9-8df0-df4630aeb8e5",
+    "hits": []
+   }
+  ]
+ }
+}

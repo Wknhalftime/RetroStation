@@ -1,0 +1,76 @@
+{
+ "id": "058a4295-80a3-471e-aefd-ffd36e214680",
+ "name": "Sanctuary",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sanctuary"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cd783c5c-4035-4bd3-92d3-4dfa3dd51483",
+      "name": "Sanctuary"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "battle angels",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cd783c5c-4035-4bd3-92d3-4dfa3dd51483",
+        "name": "Sanctuary"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "not of the living",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cd783c5c-4035-4bd3-92d3-4dfa3dd51483",
+        "name": "Sanctuary"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

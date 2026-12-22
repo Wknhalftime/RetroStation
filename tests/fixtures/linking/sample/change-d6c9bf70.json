@@ -1,0 +1,91 @@
+{
+ "id": "d6c9bf70-3b5e-407d-aa9e-78aab3d2c5c3",
+ "name": "CHANGE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:9974d324-3d58-4f93-812b-41eb3ca75eed": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "change"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9974d324-3d58-4f93-812b-41eb3ca75eed",
+      "name": "Change"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a lovers holiday",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9974d324-3d58-4f93-812b-41eb3ca75eed",
+        "name": "Change"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "the glow of love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9974d324-3d58-4f93-812b-41eb3ca75eed",
+        "name": "Change"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:9974d324-3d58-4f93-812b-41eb3ca75eed",
+        "name": "Change"
+       },
+       {
+        "key": "mbid:816d9b5d-eaf9-4a97-b5f7-6e82cd01aafe",
+        "name": "Luther Vandross"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

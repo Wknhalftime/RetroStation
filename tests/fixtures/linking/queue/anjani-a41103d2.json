@@ -1,0 +1,78 @@
+{
+ "id": "a41103d2-d3b7-4e05-870a-1ca9a4af8ab4",
+ "name": "ANJANI",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "anjani"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dc81cc58-ea39-4d27-9c26-c9e7c0084caf",
+      "name": "Anjani Thomas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "thomas"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no one after you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc81cc58-ea39-4d27-9c26-c9e7c0084caf",
+        "name": "Anjani Thomas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the golden gate",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dc81cc58-ea39-4d27-9c26-c9e7c0084caf",
+        "name": "Anjani Thomas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

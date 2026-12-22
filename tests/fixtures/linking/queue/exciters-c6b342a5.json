@@ -1,0 +1,60 @@
+{
+ "id": "c6b342a5-a327-400c-ad2c-f4004a4e2f39",
+ "name": "EXCITERS",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "exciters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:40a58741-1683-478c-8018-321dbd565919",
+      "name": "The Exciters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tell him",
+    "acts": 1,
+    "holder": "mbid:e8414012-4a1c-4ad4-be5e-fc55294e28cc",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:40a58741-1683-478c-8018-321dbd565919",
+        "name": "The Exciters"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

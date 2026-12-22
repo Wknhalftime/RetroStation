@@ -1,0 +1,76 @@
+{
+ "id": "3e2d8062-ff25-42e2-abc4-a89b47138b2e",
+ "name": "GRANDPABOY",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "grandpaboy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c5945b36-e5d6-43f8-a3f2-2a97e4b803e5",
+      "name": "Grandpaboy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "eyes like sparks",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5945b36-e5d6-43f8-a3f2-2a97e4b803e5",
+        "name": "Grandpaboy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "get a move on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c5945b36-e5d6-43f8-a3f2-2a97e4b803e5",
+        "name": "Grandpaboy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

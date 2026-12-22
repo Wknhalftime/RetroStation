@@ -1,0 +1,78 @@
+{
+ "id": "cf78573d-41cd-4ee0-bf02-289c1909bf2a",
+ "name": "NEIL SEDAKA",
+ "plays": 1156,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "neil",
+   "sedaka"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:577d92bd-32ac-48b6-86df-4db6b0b52fbf",
+      "name": "Neil Sedaka"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "laughter in the rain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:577d92bd-32ac-48b6-86df-4db6b0b52fbf",
+        "name": "Neil Sedaka"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "breaking up is hard to do",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:577d92bd-32ac-48b6-86df-4db6b0b52fbf",
+        "name": "Neil Sedaka"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

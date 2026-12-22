@@ -1,0 +1,60 @@
+{
+ "id": "fabf2866-074a-43ba-8aaf-bcc81e0a1ee7",
+ "name": "GAMMA",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gamma"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:59b83484-0935-47f3-a0ee-91cecc2ab361",
+      "name": "Gamma"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mean streak",
+    "acts": 1,
+    "holder": "mbid:e773e9a3-cadd-41d2-a7e9-4ca097ae5a3f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:59b83484-0935-47f3-a0ee-91cecc2ab361",
+        "name": "Gamma"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

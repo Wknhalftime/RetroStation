@@ -1,0 +1,117 @@
+{
+ "id": "70dd0f5d-adf4-4485-851d-0c1b0b696522",
+ "name": "YOUNG BUCK",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "young",
+   "buck"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5719f1bd-ee0e-4454-b402-8e51ba9613fe",
+      "name": "Young Buck"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "let me in",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5719f1bd-ee0e-4454-b402-8e51ba9613fe",
+        "name": "Young Buck"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5719f1bd-ee0e-4454-b402-8e51ba9613fe",
+        "name": "Young Buck"
+       },
+       {
+        "key": "mbid:8e68819d-71be-4e7d-b41d-f1df81b01d3f",
+        "name": "50 Cent"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "shorty wanna ride",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5719f1bd-ee0e-4454-b402-8e51ba9613fe",
+        "name": "Young Buck"
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:012dec9f-0ff0-4eee-ab20-347280aa1e47",
+        "name": "Swishahouse"
+       },
+       {
+        "key": "mbid:5719f1bd-ee0e-4454-b402-8e51ba9613fe",
+        "name": "Young Buck"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:5719f1bd-ee0e-4454-b402-8e51ba9613fe",
+        "name": "Young Buck"
+       },
+       {
+        "key": "mbid:a95384b1-6aec-468c-ae0d-8c6daf87c4c2",
+        "name": "Lil Jon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "79f9735d-75d4-4efe-b51a-229a611a93d5",
+ "name": "CHRIS ROBINSON",
+ "plays": 53,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:c94e70a2-c16f-48fa-90ac-884378540f01": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chris",
+   "robinson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c94e70a2-c16f-48fa-90ac-884378540f01",
+      "name": "Chris Robinson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "safe in the arms of love",
+    "acts": 1,
+    "holder": "mbid:b0a55bd8-60c7-45c1-b78e-f20e4c8adba1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c94e70a2-c16f-48fa-90ac-884378540f01",
+        "name": "Chris Robinson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "kids that aint got none",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c94e70a2-c16f-48fa-90ac-884378540f01",
+        "name": "Chris Robinson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "id": "c9dc115c-3893-43c3-b0ef-f03f5d81a4eb",
+ "name": "LIONEL HAMPTON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lionel",
+   "hampton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:17cf2413-99c1-441d-ba92-700e811daf56",
+      "name": "Lionel Hampton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "boogie woogie santa claus",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17cf2413-99c1-441d-ba92-700e811daf56",
+        "name": "Lionel Hampton"
+       }
+      ],
+      "hits": 13
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e0da639b-0bfb-4ac3-b128-5eb46dfe0b9a",
+        "name": "Lionel Hampton and His Orchestra"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:17cf2413-99c1-441d-ba92-700e811daf56",
+        "name": "Lionel Hampton"
+       },
+       {
+        "key": "mbid:cba58ac3-f78f-4bdf-a10c-bd45a5cc6d3b",
+        "name": "Sonny Parker"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

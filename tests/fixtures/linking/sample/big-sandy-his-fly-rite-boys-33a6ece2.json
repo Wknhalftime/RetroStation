@@ -1,0 +1,86 @@
+{
+ "id": "33a6ece2-cd77-4dd6-b880-75c4ab8ff92f",
+ "name": "BIG SANDY & HIS FLY-RITE BOYS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:d82c3082-a1aa-4751-b10f-019859d4669e": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "big",
+   "sandy",
+   "his",
+   "fly-rite",
+   "boys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d82c3082-a1aa-4751-b10f-019859d4669e",
+      "name": "Big Sandy and His Fly-Rite Boys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "spanish dagger",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d82c3082-a1aa-4751-b10f-019859d4669e",
+        "name": "Big Sandy and His Fly-Rite Boys"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "ruby jane",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d82c3082-a1aa-4751-b10f-019859d4669e",
+        "name": "Big Sandy and His Fly-Rite Boys"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

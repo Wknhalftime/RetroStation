@@ -1,0 +1,80 @@
+{
+ "id": "0c9cfee3-c2d7-4446-8b85-236038be0ff7",
+ "name": "ELEVENTH DREAM DAY",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eleventh",
+   "dream",
+   "day"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:751b1385-9595-46ee-b634-8f90f892682a",
+      "name": "Eleventh Dream Day"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "death of albert c sampson",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:751b1385-9595-46ee-b634-8f90f892682a",
+        "name": "Eleventh Dream Day"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "lately ive been thinking",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:751b1385-9595-46ee-b634-8f90f892682a",
+        "name": "Eleventh Dream Day"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

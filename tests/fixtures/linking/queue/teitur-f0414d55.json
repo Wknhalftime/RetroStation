@@ -1,0 +1,76 @@
+{
+ "id": "f0414d55-87c8-443e-8307-e943b70a710e",
+ "name": "TEITUR",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "teitur"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dfef0f62-de5a-48e6-9546-29b26e907a6d",
+      "name": "Teitur"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "louis louis",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfef0f62-de5a-48e6-9546-29b26e907a6d",
+        "name": "Teitur"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "sleeping with the lights on",
+    "acts": 1,
+    "holder": "mbid:cb2bdb35-2441-44cc-bff4-fa712b4b5969",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfef0f62-de5a-48e6-9546-29b26e907a6d",
+        "name": "Teitur"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "d319862e-3452-49d0-b0ab-7e299cfbb221",
+ "name": "HAWTHORNE HEIGHTS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hawthorne",
+   "heights"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:194eeda1-e662-43bc-b9be-32fc1afecc8b",
+      "name": "Hawthorne Heights"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ohio is for lovers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:194eeda1-e662-43bc-b9be-32fc1afecc8b",
+        "name": "Hawthorne Heights"
+       }
+      ],
+      "hits": 17
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0d38ff4f-725b-4db3-bd1c-8b7456c44d65",
+        "name": "Less Gravity"
+       },
+       {
+        "key": "mbid:194eeda1-e662-43bc-b9be-32fc1afecc8b",
+        "name": "Hawthorne Heights"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:194eeda1-e662-43bc-b9be-32fc1afecc8b",
+        "name": "Hawthorne Heights"
+       },
+       {
+        "key": "mbid:781e1768-4373-448d-b57e-bf9d6eba3f9f",
+        "name": "Siiickbrain"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

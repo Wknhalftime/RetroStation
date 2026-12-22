@@ -1,0 +1,72 @@
+{
+ "id": "096b467d-a19e-4b16-a326-e1a4db9c9879",
+ "name": "WAYNE FONTANA & MINDBENDERS",
+ "plays": 358,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wayne",
+   "fontana",
+   "mindbenders"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:14356daa-aca7-4d60-8f7f-292884bd2bbb",
+      "name": "Wayne Fontana"
+     },
+     {
+      "key": "mbid:f151f9fe-93ab-402f-9a15-f3d2726a50a1",
+      "name": "The Mindbenders"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "game of love",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:14356daa-aca7-4d60-8f7f-292884bd2bbb",
+        "name": "Wayne Fontana"
+       },
+       {
+        "key": "mbid:f151f9fe-93ab-402f-9a15-f3d2726a50a1",
+        "name": "The Mindbenders"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

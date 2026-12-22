@@ -1,0 +1,89 @@
+{
+ "id": "3007479d-daa4-4f75-b06d-9140c0d799c8",
+ "name": "VALENTINES",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "valentines"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6b1374c4-27ed-430c-b470-c40dd9ca5bd3",
+      "name": "The Valentines"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lily maebelle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6b1374c4-27ed-430c-b470-c40dd9ca5bd3",
+        "name": "The Valentines"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "woo woo train",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6b1374c4-27ed-430c-b470-c40dd9ca5bd3",
+        "name": "The Valentines"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6b1374c4-27ed-430c-b470-c40dd9ca5bd3",
+        "name": "The Valentines"
+       },
+       {
+        "key": "mbid:1bc83a30-3f73-4422-9f4e-c6d47ab67c9f",
+        "name": "Jimmy Wright & His Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

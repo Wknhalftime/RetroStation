@@ -1,0 +1,62 @@
+{
+ "id": "c4e88272-fd4c-4a37-afc3-f4f44f6839cc",
+ "name": "28 DAYS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "28",
+   "days"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:690c818f-a578-4e04-834a-a94dac6e3759",
+      "name": "28 Days"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "use it",
+    "acts": 1,
+    "holder": "mbid:25b75a66-ce83-4db3-b136-395a3c3784c4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:690c818f-a578-4e04-834a-a94dac6e3759",
+        "name": "28 Days"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

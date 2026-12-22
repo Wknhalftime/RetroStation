@@ -1,0 +1,81 @@
+{
+ "id": "9dcfb4b9-7a1c-4557-940f-07c23e00cad1",
+ "name": "ROBERT BRADLEY",
+ "plays": 667,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robert",
+   "bradley"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ecd0975-4c5c-4d7b-80d9-af1cd34ec7d4",
+      "name": "Robert Bradley’s Blackwater Surprise"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "blackwater",
+      "surprise"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "dont bogart me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ecd0975-4c5c-4d7b-80d9-af1cd34ec7d4",
+        "name": "Robert Bradley’s Blackwater Surprise"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "born in america",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ecd0975-4c5c-4d7b-80d9-af1cd34ec7d4",
+        "name": "Robert Bradley’s Blackwater Surprise"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

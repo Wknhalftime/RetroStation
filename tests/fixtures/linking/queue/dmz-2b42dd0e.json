@@ -1,0 +1,60 @@
+{
+ "id": "2b42dd0e-328e-42ea-bfda-247022ec1226",
+ "name": "DMZ",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dmz"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f4840524-37fd-4eb8-9906-f0ba9814f834",
+      "name": "DMZ"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "barracuda",
+    "acts": 1,
+    "holder": "mbid:bdbd48f5-abf3-4a4f-9a21-4551dbc3fde9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f4840524-37fd-4eb8-9906-f0ba9814f834",
+        "name": "DMZ"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

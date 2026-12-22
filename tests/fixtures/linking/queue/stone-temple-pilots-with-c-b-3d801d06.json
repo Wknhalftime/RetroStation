@@ -1,0 +1,58 @@
+{
+ "id": "3d801d06-3d9d-4186-a34f-f2f7385eca6c",
+ "name": "STONE TEMPLE PILOTS WITH C. B.",
+ "plays": 373,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stone",
+   "temple",
+   "pilots",
+   "c",
+   "b"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "black heart",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8c32bb01-58a3-453b-8050-8c0620edb0e5",
+        "name": "Stone Temple Pilots"
+       },
+       {
+        "key": "mbid:415e30a0-116b-4a4f-8cbf-8d0f6406bbab",
+        "name": "Chester Bennington"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8c32bb01-58a3-453b-8050-8c0620edb0e5",
+        "name": "Stone Temple Pilots"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

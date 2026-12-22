@@ -1,0 +1,78 @@
+{
+ "id": "c6d57d31-0360-4771-8b8f-9ee37b8ed271",
+ "name": "MINDY SMITH",
+ "plays": 114,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mindy",
+   "smith"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c3ac0d79-8adc-42db-aa70-9ab15e980f3d",
+      "name": "Mindy Smith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "come to jesus",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3ac0d79-8adc-42db-aa70-9ab15e980f3d",
+        "name": "Mindy Smith"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   },
+   {
+    "title": "out loud",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c3ac0d79-8adc-42db-aa70-9ab15e980f3d",
+        "name": "Mindy Smith"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

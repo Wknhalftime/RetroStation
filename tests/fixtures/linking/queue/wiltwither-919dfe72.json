@@ -1,0 +1,60 @@
+{
+ "id": "919dfe72-e3dc-403b-845d-13406f3e5e70",
+ "name": "WILTWITHER",
+ "plays": 19,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wiltwither"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2b2ed177-aef4-4208-8445-fb2e8479b2d3",
+      "name": "Wiltwither"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "new pain",
+    "acts": 1,
+    "holder": "mbid:8ac9e35c-e92d-4030-99ef-ba4127b1555c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2b2ed177-aef4-4208-8445-fb2e8479b2d3",
+        "name": "Wiltwither"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

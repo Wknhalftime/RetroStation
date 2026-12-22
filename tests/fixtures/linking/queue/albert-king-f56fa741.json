@@ -1,0 +1,91 @@
+{
+ "id": "f56fa741-b758-461a-abb7-7eca7b6a5792",
+ "name": "ALBERT KING",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "albert",
+   "king"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:10f89195-3af1-46f5-aa36-504aa3309f5a",
+      "name": "Albert King"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "oh pretty woman",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10f89195-3af1-46f5-aa36-504aa3309f5a",
+        "name": "Albert King"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a8806b5c-3ee0-4277-94d3-1a5427a7707c",
+        "name": "Gary Moore"
+       },
+       {
+        "key": "mbid:10f89195-3af1-46f5-aa36-504aa3309f5a",
+        "name": "Albert King"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "crosscut saw",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:10f89195-3af1-46f5-aa36-504aa3309f5a",
+        "name": "Albert King"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

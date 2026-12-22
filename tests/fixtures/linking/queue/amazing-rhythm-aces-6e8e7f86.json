@@ -1,0 +1,64 @@
+{
+ "id": "6e8e7f86-d4b3-4004-99f1-82c9adae706d",
+ "name": "AMAZING RHYTHM ACES",
+ "plays": 66,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "amazing",
+   "rhythm",
+   "aces"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c0b6ccb6-fb87-4594-98fb-370120d2b6e8",
+      "name": "The Amazing Rhythm Aces"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "third rate romance",
+    "acts": 1,
+    "holder": "mbid:55815bb6-ed69-4e5b-83d8-5408b48254a5",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c0b6ccb6-fb87-4594-98fb-370120d2b6e8",
+        "name": "The Amazing Rhythm Aces"
+       }
+      ],
+      "hits": 16
+     }
+    ]
+   }
+  ]
+ }
+}

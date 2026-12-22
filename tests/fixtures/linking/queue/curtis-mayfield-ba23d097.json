@@ -1,0 +1,78 @@
+{
+ "id": "ba23d097-e636-4329-8c39-526a9742a991",
+ "name": "CURTIS MAYFIELD",
+ "plays": 245,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "curtis",
+   "mayfield"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4dca4bb2-23ba-4103-97e6-5810311db33a",
+      "name": "Curtis Mayfield"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "superfly",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4dca4bb2-23ba-4103-97e6-5810311db33a",
+        "name": "Curtis Mayfield"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "freddies dead",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4dca4bb2-23ba-4103-97e6-5810311db33a",
+        "name": "Curtis Mayfield"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "id": "a4faf54b-e7d6-4d87-8559-2682b72bf4b7",
+ "name": "BLOOD, SWEAT & TEARS",
+ "plays": 5496,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blood",
+   "sweat",
+   "tears"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f81d592c-993f-4693-b53a-57db5a6257b9",
+      "name": "Blood, Sweat & Tears"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "spinning wheel",
+      "acts": 1
+     },
+     {
+      "title": "youve made me so very happy",
+      "acts": 1
+     },
+     {
+      "title": "and when i die",
+      "acts": 1
+     },
+     {
+      "title": "smiling phases",
+      "acts": 1
+     },
+     {
+      "title": "sometimes in winter",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

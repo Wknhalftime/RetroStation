@@ -1,0 +1,88 @@
+{
+ "id": "911e74dd-e2ad-4f4d-a4c1-b2fe32c72f5f",
+ "name": "ALICE MERTON",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "alice",
+   "merton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7292ba91-0465-4679-a697-6891570ae06c",
+      "name": "Alice Merton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no roots",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7292ba91-0465-4679-a697-6891570ae06c",
+        "name": "Alice Merton"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7292ba91-0465-4679-a697-6891570ae06c",
+        "name": "Alice Merton"
+       },
+       {
+        "key": "mbid:4bea512e-c8d9-4a5f-94bc-c01f85505e9b",
+        "name": "Daði Freyr"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7292ba91-0465-4679-a697-6891570ae06c",
+        "name": "Alice Merton"
+       },
+       {
+        "key": "mbid:8cca6de3-a9b1-43ca-8f1e-9af926eb5132",
+        "name": "Deutsches Filmorchester Babelsberg"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

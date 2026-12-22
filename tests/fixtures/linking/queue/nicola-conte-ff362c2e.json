@@ -1,0 +1,75 @@
+{
+ "id": "ff362c2e-5e62-474a-a402-eb443e2bd674",
+ "name": "NICOLA CONTE",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nicola",
+   "conte"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e390d54f-92f0-4039-9dd3-e8eac130b4c0",
+      "name": "Nicola Conte"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bossa per due",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e390d54f-92f0-4039-9dd3-e8eac130b4c0",
+        "name": "Nicola Conte"
+       }
+      ],
+      "hits": 16
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e390d54f-92f0-4039-9dd3-e8eac130b4c0",
+        "name": "Nicola Conte"
+       },
+       {
+        "key": "mbid:307a56a2-fb3b-4f27-bc07-830898c2946b",
+        "name": "Paola Arnesano"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

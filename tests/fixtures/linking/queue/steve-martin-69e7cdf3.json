@@ -1,0 +1,77 @@
+{
+ "id": "69e7cdf3-4b7c-4005-9aeb-0727e1878979",
+ "name": "STEVE MARTIN",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "steve",
+   "martin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "king tut",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0da08c43-c04c-4016-968d-b9d3eb9b7751",
+        "name": "Steve Martin"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:616c031d-2c82-4755-bcda-57080fe4f611",
+        "name": "Steve Martin & The Toot Uncommons"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0da08c43-c04c-4016-968d-b9d3eb9b7751",
+        "name": "Steve Martin"
+       },
+       {
+        "key": "mbid:4b53774a-8c4f-4c58-a4f9-c9d331f6b0a4",
+        "name": "Steep Canyon Rangers"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0da08c43-c04c-4016-968d-b9d3eb9b7751",
+        "name": "Steve Martin"
+       },
+       {
+        "key": "mbid:616c031d-2c82-4755-bcda-57080fe4f611",
+        "name": "Steve Martin & The Toot Uncommons"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

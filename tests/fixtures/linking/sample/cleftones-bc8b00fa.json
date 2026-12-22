@@ -1,0 +1,78 @@
+{
+ "id": "bc8b00fa-452c-462d-b0f8-2861ca396f6b",
+ "name": "CLEFTONES",
+ "plays": 5,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:cd640503-2f86-4e56-9f42-2c6394db1f2e": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cleftones"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cd640503-2f86-4e56-9f42-2c6394db1f2e",
+      "name": "The Cleftones"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "heart and soul",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cd640503-2f86-4e56-9f42-2c6394db1f2e",
+        "name": "The Cleftones"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "for sentimental reasons",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cd640503-2f86-4e56-9f42-2c6394db1f2e",
+        "name": "The Cleftones"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   }
+  ]
+ }
+}

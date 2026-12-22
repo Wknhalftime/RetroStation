@@ -1,0 +1,62 @@
+{
+ "id": "f65992d3-84e4-40ee-a9b8-c3ef62b6f1e1",
+ "name": "SOUNDS ORCHESTRAL",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sounds",
+   "orchestral"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:db6899d8-c55f-4d79-9d0b-a6fe3a83792a",
+      "name": "Sounds Orchestral"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cast your fate to the wind",
+    "acts": 1,
+    "holder": "artist:73da231a-39ef-48a6-ae7c-eb80b8054ee9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db6899d8-c55f-4d79-9d0b-a6fe3a83792a",
+        "name": "Sounds Orchestral"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "c0c78b93-f2d5-4fcd-a57f-7d15d94c5066",
+ "name": "SWINGIN' NECKBREAKERS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "swingin",
+   "neckbreakers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:95bbf4a2-701a-4e38-9d1d-cd5456361f74",
+      "name": "The Swingin' Neckbreakers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no costume no candy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:95bbf4a2-701a-4e38-9d1d-cd5456361f74",
+        "name": "The Swingin' Neckbreakers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "42b552ed-9e7b-4dc9-81af-f7286a9b60d9",
+ "name": "CRITICAL MASS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "critical",
+   "mass"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "christmas is real",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "hallmark christmas",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

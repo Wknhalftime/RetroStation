@@ -1,0 +1,74 @@
+{
+ "id": "ac4d44a7-cc17-4fd8-91d1-1e2ce66668c7",
+ "name": "ROY ORBISON/K.D. LANG",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "roy",
+   "orbison",
+   "kd",
+   "lang"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:675c1c5e-5625-4a5e-97a2-b02aab5db2fc",
+      "name": "k.d. lang"
+     },
+     {
+      "key": "mbid:0bbbc496-c7b5-4b3f-bb6d-bd312827d6e5",
+      "name": "Roy Orbison"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "crying",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:675c1c5e-5625-4a5e-97a2-b02aab5db2fc",
+        "name": "k.d. lang"
+       },
+       {
+        "key": "mbid:0bbbc496-c7b5-4b3f-bb6d-bd312827d6e5",
+        "name": "Roy Orbison"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

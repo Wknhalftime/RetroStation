@@ -1,0 +1,76 @@
+{
+ "id": "06162ebc-dc20-473a-bbd0-6c934e09fc39",
+ "name": "Allegaeon",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "allegaeon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1d71cfe3-f105-4dd5-bdfe-61f6fde2cac7",
+      "name": "Allegaeon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tartessos the hidden xenocryst",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d71cfe3-f105-4dd5-bdfe-61f6fde2cac7",
+        "name": "Allegaeon"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "the god particle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1d71cfe3-f105-4dd5-bdfe-61f6fde2cac7",
+        "name": "Allegaeon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

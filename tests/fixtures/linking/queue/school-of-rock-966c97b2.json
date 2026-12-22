@@ -1,0 +1,121 @@
+{
+ "id": "966c97b2-8b78-4881-8233-a40a10f3bb79",
+ "name": "SCHOOL OF ROCK",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "school",
+   "of",
+   "rock"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:caf8a53e-7f43-4be4-95d6-18d55e1f6e18",
+      "name": "Jack Black"
+     },
+     {
+      "key": "mbid:ac482caf-28e1-464b-b64f-14c8653ae6c1",
+      "name": "School of Rock"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jack",
+      "black"
+     ],
+     "bystanders": [
+      "mbid:caf8a53e-7f43-4be4-95d6-18d55e1f6e18"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "school of rock",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:caf8a53e-7f43-4be4-95d6-18d55e1f6e18",
+        "name": "Jack Black"
+       },
+       {
+        "key": "mbid:ac482caf-28e1-464b-b64f-14c8653ae6c1",
+        "name": "School of Rock"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a0ef7e1d-44ff-4039-9435-7d5fefdeecc9",
+        "name": "[theatre]"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:85215bb6-f6e5-4f2a-b442-7ad314d62572",
+        "name": "The Original Broadway Cast Of School Of Rock"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:93ba42f8-10c5-4865-9ca1-e7e7a5c9f389",
+        "name": "Kurt Hugo Schneider"
+       },
+       {
+        "key": "mbid:9cf5c1b9-5fb6-43bf-aa2c-c733eece7742",
+        "name": "Kirsten Collins"
+       },
+       {
+        "key": "mbid:a0ef7e1d-44ff-4039-9435-7d5fefdeecc9",
+        "name": "[theatre]"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ac482caf-28e1-464b-b64f-14c8653ae6c1",
+        "name": "School of Rock"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

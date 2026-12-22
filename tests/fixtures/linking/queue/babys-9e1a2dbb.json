@@ -1,0 +1,76 @@
+{
+ "id": "9e1a2dbb-68db-4d5e-9b04-f29d71e32071",
+ "name": "BABYS",
+ "plays": 229,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "babys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1a3c6e99-8dad-4302-805b-fb373ff2d5f4",
+      "name": "The Babys"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "every time i think of you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a3c6e99-8dad-4302-805b-fb373ff2d5f4",
+        "name": "The Babys"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "isnt it time",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1a3c6e99-8dad-4302-805b-fb373ff2d5f4",
+        "name": "The Babys"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

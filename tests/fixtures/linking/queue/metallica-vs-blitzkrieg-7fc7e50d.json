@@ -1,0 +1,57 @@
+{
+ "id": "7fc7e50d-3019-4f07-b50a-61935a92a29a",
+ "name": "Metallica vs Blitzkrieg",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "metallica",
+   "vs",
+   "blitzkrieg"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+      "name": "Metallica"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "blitzkrieg",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blitzkrieg",
+    "acts": 1,
+    "holder": "mbid:65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+    "hits": []
+   }
+  ]
+ }
+}

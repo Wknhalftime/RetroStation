@@ -1,0 +1,76 @@
+{
+ "id": "9ba77ee5-e658-48ef-a8a3-c39642c7630e",
+ "name": "ORLONS",
+ "plays": 74,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "orlons"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3dc70ebd-65ef-4dd7-a654-7bec39b584e1",
+      "name": "The Orlons"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "south street",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3dc70ebd-65ef-4dd7-a654-7bec39b584e1",
+        "name": "The Orlons"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   },
+   {
+    "title": "wah watusi",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3dc70ebd-65ef-4dd7-a654-7bec39b584e1",
+        "name": "The Orlons"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

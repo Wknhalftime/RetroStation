@@ -1,0 +1,61 @@
+{
+ "id": "08e53655-f74c-4ad1-aaa6-b1e187347469",
+ "name": "JOHNNY MATHIS & D. WILLIAMS",
+ "plays": 43,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:48896dee-a985-424d-9849-84802f7e79c9": "right",
+  "mbid:f28dc56d-0bd4-485f-92a2-5c3e0e9b57cd": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "mathis",
+   "d",
+   "williams"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:48896dee-a985-424d-9849-84802f7e79c9",
+      "name": "Johnny Mathis"
+     },
+     {
+      "key": "mbid:f28dc56d-0bd4-485f-92a2-5c3e0e9b57cd",
+      "name": "Deniece Williams"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "too much too little too late",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

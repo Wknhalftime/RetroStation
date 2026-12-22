@@ -1,0 +1,62 @@
+{
+ "id": "46856e3c-6d3b-4994-9787-e42a1bbc6dfe",
+ "name": "SOUL BALLET",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "soul",
+   "ballet"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:40ff8715-2cfb-4cff-9372-56b241d14520",
+      "name": "Soul Ballet"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "black sun",
+    "acts": 1,
+    "holder": "mbid:0039c7ae-e1a7-4a7d-9b49-0cbc716821a6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:40ff8715-2cfb-4cff-9372-56b241d14520",
+        "name": "Soul Ballet"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "dfff6d39-7506-4fda-baa7-e50ccf86bc40",
+ "name": "WEBSTAR & YOUNG B",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "webstar",
+   "young",
+   "b"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2d7b6aa7-bdc0-43af-bea2-705485f77add",
+      "name": "DJ Webstar"
+     },
+     {
+      "key": "mbid:ccf18e47-931b-479a-82a4-88cd0f585497",
+      "name": "Young B"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "dj"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chicken noodle soup",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d7b6aa7-bdc0-43af-bea2-705485f77add",
+        "name": "DJ Webstar"
+       },
+       {
+        "key": "mbid:ccf18e47-931b-479a-82a4-88cd0f585497",
+        "name": "Young B"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2d7b6aa7-bdc0-43af-bea2-705485f77add",
+        "name": "DJ Webstar"
+       },
+       {
+        "key": "mbid:ccf18e47-931b-479a-82a4-88cd0f585497",
+        "name": "Young B"
+       },
+       {
+        "key": "mbid:eac71c12-802f-4923-afc9-9a95b62a56bc",
+        "name": "AG aka The Voice of Harlem"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

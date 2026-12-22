@@ -1,0 +1,57 @@
+{
+ "id": "a53ffa1b-2c61-4c5d-8238-1d4885314318",
+ "name": "TRAVOLTA/NEWTON-JOHN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "travolta",
+   "newton-john"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:94f4c61e-5cf3-4cba-ab3e-9bd5be99f6ab",
+      "name": "John Travolta"
+     },
+     {
+      "key": "mbid:10ccb5d8-f9d5-4954-9441-3419b522a214",
+      "name": "Olivia Newton‐John"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "john",
+      "olivia"
+     ],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "we go together",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

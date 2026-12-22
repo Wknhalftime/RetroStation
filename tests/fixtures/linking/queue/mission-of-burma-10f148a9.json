@@ -1,0 +1,80 @@
+{
+ "id": "10f148a9-9e7b-4bbb-8513-9a342afebb88",
+ "name": "MISSION OF BURMA",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mission",
+   "of",
+   "burma"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:db9d25d7-a85b-4a29-b2ff-8f5b69ed691e",
+      "name": "Mission of Burma"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "2wice",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db9d25d7-a85b-4a29-b2ff-8f5b69ed691e",
+        "name": "Mission of Burma"
+       }
+      ],
+      "hits": 15
+     }
+    ]
+   },
+   {
+    "title": "academy fight song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:db9d25d7-a85b-4a29-b2ff-8f5b69ed691e",
+        "name": "Mission of Burma"
+       }
+      ],
+      "hits": 22
+     }
+    ]
+   }
+  ]
+ }
+}

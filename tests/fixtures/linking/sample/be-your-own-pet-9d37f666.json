@@ -1,0 +1,84 @@
+{
+ "id": "9d37f666-58c6-4f0a-ae10-2f929da99e06",
+ "name": "BE YOUR OWN PET",
+ "plays": 3,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:4849dbcf-4192-434c-825b-077c9057c119": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "be",
+   "your",
+   "own",
+   "pet"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4849dbcf-4192-434c-825b-077c9057c119",
+      "name": "Be Your Own Pet"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "damn damn leash",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4849dbcf-4192-434c-825b-077c9057c119",
+        "name": "Be Your Own Pet"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "lets get sandy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4849dbcf-4192-434c-825b-077c9057c119",
+        "name": "Be Your Own Pet"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

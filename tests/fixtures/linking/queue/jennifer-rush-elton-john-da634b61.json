@@ -1,0 +1,74 @@
+{
+ "id": "da634b61-af3a-4e76-b3fd-ae5545583fff",
+ "name": "JENNIFER RUSH / ELTON JOHN",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jennifer",
+   "rush",
+   "elton",
+   "john"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0a92c550-20c7-43bc-98ed-777e13c54dff",
+      "name": "Jennifer Rush"
+     },
+     {
+      "key": "mbid:b83bc61f-8451-4a5d-8b8e-7e9ed295e822",
+      "name": "Elton John"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "flames of paradise",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0a92c550-20c7-43bc-98ed-777e13c54dff",
+        "name": "Jennifer Rush"
+       },
+       {
+        "key": "mbid:b83bc61f-8451-4a5d-8b8e-7e9ed295e822",
+        "name": "Elton John"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

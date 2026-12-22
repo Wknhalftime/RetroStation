@@ -1,0 +1,72 @@
+{
+ "id": "5a2932f0-7e50-4fd0-9059-75f64acb8ac3",
+ "name": "Polyphia/Chino Moreno",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "polyphia",
+   "chino",
+   "moreno"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:344bfb00-27f0-4ff2-b96b-048ed1c6a968",
+      "name": "Polyphia"
+     },
+     {
+      "key": "mbid:e61400d1-9434-4abc-ac7a-4f1dad60cfc7",
+      "name": "Chino Moreno"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bloodbath",
+    "acts": 1,
+    "holder": "mbid:1aded574-9e16-4648-861a-24fd6f1c309e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:344bfb00-27f0-4ff2-b96b-048ed1c6a968",
+        "name": "Polyphia"
+       },
+       {
+        "key": "mbid:e61400d1-9434-4abc-ac7a-4f1dad60cfc7",
+        "name": "Chino Moreno"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

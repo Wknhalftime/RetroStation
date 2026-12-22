@@ -1,0 +1,76 @@
+{
+ "id": "b1138147-5840-48a6-b9c1-760a09e11140",
+ "name": "YARDBIRDS",
+ "plays": 279,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "yardbirds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:191de76f-a224-445d-b041-54df16d65bf7",
+      "name": "The Yardbirds"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "heart full of soul",
+    "acts": 1,
+    "holder": "mbid:479497d4-e7c2-4e78-972e-56e78fac3995",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:191de76f-a224-445d-b041-54df16d65bf7",
+        "name": "The Yardbirds"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "farewell",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:191de76f-a224-445d-b041-54df16d65bf7",
+        "name": "The Yardbirds"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

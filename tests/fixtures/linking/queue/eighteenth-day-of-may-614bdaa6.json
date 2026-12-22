@@ -1,0 +1,66 @@
+{
+ "id": "614bdaa6-9082-4ec9-8d7e-d007bce94e71",
+ "name": "EIGHTEENTH DAY OF MAY",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eighteenth",
+   "day",
+   "of",
+   "may"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:32aa555f-cd0e-445a-9cc8-25d94d3ac36a",
+      "name": "The Eighteenth Day of May"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "eighteen days",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:32aa555f-cd0e-445a-9cc8-25d94d3ac36a",
+        "name": "The Eighteenth Day of May"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

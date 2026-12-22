@@ -1,0 +1,76 @@
+{
+ "id": "24890023-d173-44ea-9b41-66540f6b2ecd",
+ "name": "RAVEN",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "raven"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b4854d3a-2678-4f0b-8024-ea78e5c32800",
+      "name": "Raven"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mind over metal",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b4854d3a-2678-4f0b-8024-ea78e5c32800",
+        "name": "Raven"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "break the chain",
+    "acts": 1,
+    "holder": "mbid:515b236c-cce1-4dc2-aedd-50de7b1736e2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b4854d3a-2678-4f0b-8024-ea78e5c32800",
+        "name": "Raven"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "id": "67c10508-53be-4d78-a61a-26ed58d0925a",
+ "name": "Moment Maniacs",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "moment",
+   "maniacs"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5db086a4-8820-4a20-94ad-ca8e09ce6ba6",
+      "name": "Moment Maniacs"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "flesh power dominion",
+    "acts": 1,
+    "holder": "mbid:0bd96fa4-9835-49b0-a1f2-7421e6a79dfa",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5db086a4-8820-4a20-94ad-ca8e09ce6ba6",
+        "name": "Moment Maniacs"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "92b39f3e-070c-4df6-a6b2-ea008c1aa9fa",
+ "name": "Tyr",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tyr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:50fc4742-1389-45a0-8c6f-6a5159ae20c2",
+      "name": "Týr"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blood of heroes",
+    "acts": 1,
+    "holder": "mbid:a9044915-8be3-4c7e-b11f-9e2d2ea0a91e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:50fc4742-1389-45a0-8c6f-6a5159ae20c2",
+        "name": "Týr"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

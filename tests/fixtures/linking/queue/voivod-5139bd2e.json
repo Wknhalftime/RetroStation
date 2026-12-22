@@ -1,0 +1,76 @@
+{
+ "id": "5139bd2e-3c5b-4374-8237-d3218dc09c40",
+ "name": "VOIVOD",
+ "plays": 18,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "voivod"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:66cb12f6-6502-486d-bf67-efd5bdaee6ac",
+      "name": "Voivod"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "we carry on",
+    "acts": 1,
+    "holder": "mbid:8295ee00-0096-461d-95c7-c2263d2a4c6d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66cb12f6-6502-486d-bf67-efd5bdaee6ac",
+        "name": "Voivod"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "global warning",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:66cb12f6-6502-486d-bf67-efd5bdaee6ac",
+        "name": "Voivod"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

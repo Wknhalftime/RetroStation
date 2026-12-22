@@ -1,0 +1,78 @@
+{
+ "id": "9a06b532-7b61-41a7-a299-d2d11e8a0f44",
+ "name": "CAT POWER",
+ "plays": 157,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cat",
+   "power"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:05755bf1-380c-487f-983f-d1a02401fa28",
+      "name": "Cat Power"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "living proof",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05755bf1-380c-487f-983f-d1a02401fa28",
+        "name": "Cat Power"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "the greatest",
+    "acts": 1,
+    "holder": "artist:afb378e1-555b-471c-994f-6eb68adc9a6c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05755bf1-380c-487f-983f-d1a02401fa28",
+        "name": "Cat Power"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   }
+  ]
+ }
+}

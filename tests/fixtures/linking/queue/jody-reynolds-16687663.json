@@ -1,0 +1,71 @@
+{
+ "id": "16687663-5e78-40ab-8167-fa2f24014f3f",
+ "name": "JODY REYNOLDS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jody",
+   "reynolds"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2ec1b269-51b4-4876-b0d0-17c0374f9d93",
+      "name": "Jody Reynolds"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "endless sleep",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2ec1b269-51b4-4876-b0d0-17c0374f9d93",
+        "name": "Jody Reynolds"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:36ecf7eb-49d1-482e-8d0f-dc0ff3e82607",
+        "name": "Jody Reynolds & The Storms"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

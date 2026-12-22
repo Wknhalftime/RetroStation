@@ -1,0 +1,181 @@
+{
+ "id": "fe9b23c0-a659-49cd-908e-33ef8799d887",
+ "name": "PINETOP PERKINS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "pinetop",
+   "perkins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7ad2d360-b536-44fe-80ae-dfdd3fef67e7",
+      "name": "Pinetop Perkins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:7ad2d360-b536-44fe-80ae-dfdd3fef67e7",
+      "name": "Pinetop Perkins"
+     },
+     {
+      "key": "mbid:deabe097-2a03-49ce-9ae3-c9645bc778c7",
+      "name": "Susan Tedeschi"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "susan",
+      "tedeschi"
+     ],
+     "bystanders": [
+      "mbid:deabe097-2a03-49ce-9ae3-c9645bc778c7"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chains of love",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ad2d360-b536-44fe-80ae-dfdd3fef67e7",
+        "name": "Pinetop Perkins"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7ad2d360-b536-44fe-80ae-dfdd3fef67e7",
+        "name": "Pinetop Perkins"
+       },
+       {
+        "key": "mbid:948137e5-783e-4386-bd7c-a56c2666d1e2",
+        "name": "Ruth Brown"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "pinetops boogie woogie",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ad2d360-b536-44fe-80ae-dfdd3fef67e7",
+        "name": "Pinetop Perkins"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7ad2d360-b536-44fe-80ae-dfdd3fef67e7",
+        "name": "Pinetop Perkins"
+       },
+       {
+        "key": "mbid:0f2bb81b-6dd3-4a79-b28a-daf4bb77fa32",
+        "name": "Michael Parrish"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "since i lost my baby",
+    "acts": 1,
+    "holder": "mbid:d8df96ae-8fcf-4997-b3e6-e5d1aaf0f69e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ad2d360-b536-44fe-80ae-dfdd3fef67e7",
+        "name": "Pinetop Perkins"
+       },
+       {
+        "key": "mbid:deabe097-2a03-49ce-9ae3-c9645bc778c7",
+        "name": "Susan Tedeschi"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "kansas city",
+    "acts": 1,
+    "holder": "mbid:b02cc1b7-35ef-4804-9678-e95085e106ae",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ad2d360-b536-44fe-80ae-dfdd3fef67e7",
+        "name": "Pinetop Perkins"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f86f1f07-d182-45ce-ae93-ef610880ca72",
+        "name": "Muddy Waters"
+       },
+       {
+        "key": "mbid:7ad2d360-b536-44fe-80ae-dfdd3fef67e7",
+        "name": "Pinetop Perkins"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

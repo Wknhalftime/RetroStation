@@ -1,0 +1,78 @@
+{
+ "id": "39d804eb-89f0-4d80-a849-df4c21d94ea9",
+ "name": "Car Bomb",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "car",
+   "bomb"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ab4554b5-ea24-44ae-b04e-3e72ba173010",
+      "name": "Car Bomb"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "from the dust of this planet",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ab4554b5-ea24-44ae-b04e-3e72ba173010",
+        "name": "Car Bomb"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "paroxysm",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ab4554b5-ea24-44ae-b04e-3e72ba173010",
+        "name": "Car Bomb"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

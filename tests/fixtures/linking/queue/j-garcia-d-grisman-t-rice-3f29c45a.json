@@ -1,0 +1,93 @@
+{
+ "id": "3f29c45a-9c46-4c37-9d53-59db977a390d",
+ "name": "J. GARCIA/D. GRISMAN/T. RICE",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "j",
+   "garcia",
+   "d",
+   "grisman",
+   "t",
+   "rice"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+      "name": "Jerry Garcia"
+     },
+     {
+      "key": "mbid:402e4f4f-33aa-4b2b-9fdb-3cb4eb38f729",
+      "name": "David Grisman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shady grove",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+        "name": "Jerry Garcia"
+       },
+       {
+        "key": "mbid:402e4f4f-33aa-4b2b-9fdb-3cb4eb38f729",
+        "name": "David Grisman"
+       }
+      ],
+      "hits": 8
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+        "name": "Jerry Garcia"
+       },
+       {
+        "key": "mbid:402e4f4f-33aa-4b2b-9fdb-3cb4eb38f729",
+        "name": "David Grisman"
+       },
+       {
+        "key": "mbid:ca90a5b0-cb18-4f94-9c14-116826fcc422",
+        "name": "Tony Rice"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

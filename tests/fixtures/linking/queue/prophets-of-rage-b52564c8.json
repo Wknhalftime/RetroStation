@@ -1,0 +1,80 @@
+{
+ "id": "b52564c8-ff27-4996-98a6-67458466c7d5",
+ "name": "PROPHETS OF RAGE",
+ "plays": 437,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "prophets",
+   "of",
+   "rage"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ef217163-645d-43e6-a487-985ffe9b14ca",
+      "name": "Prophets of Rage"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "prophets of rage",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef217163-645d-43e6-a487-985ffe9b14ca",
+        "name": "Prophets of Rage"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "living on the 110",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef217163-645d-43e6-a487-985ffe9b14ca",
+        "name": "Prophets of Rage"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

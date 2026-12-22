@@ -1,0 +1,110 @@
+{
+ "id": "5572f630-49bc-4505-96d0-f933c87ebfd6",
+ "name": "RUFUS/CHAKA KHAN",
+ "plays": 388,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rufus",
+   "chaka",
+   "khan"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ec6b11b5-d6a6-4c77-af55-8076a160cc94",
+      "name": "Rufus"
+     },
+     {
+      "key": "mbid:900e9144-019d-4043-86cb-ec0e127c39d0",
+      "name": "Chaka Khan"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "tell me something good",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec6b11b5-d6a6-4c77-af55-8076a160cc94",
+        "name": "Rufus"
+       },
+       {
+        "key": "mbid:900e9144-019d-4043-86cb-ec0e127c39d0",
+        "name": "Chaka Khan"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ec6b11b5-d6a6-4c77-af55-8076a160cc94",
+        "name": "Rufus"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "sweet thing",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ec6b11b5-d6a6-4c77-af55-8076a160cc94",
+        "name": "Rufus"
+       },
+       {
+        "key": "mbid:900e9144-019d-4043-86cb-ec0e127c39d0",
+        "name": "Chaka Khan"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ec6b11b5-d6a6-4c77-af55-8076a160cc94",
+        "name": "Rufus"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

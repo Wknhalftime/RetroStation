@@ -1,0 +1,74 @@
+{
+ "id": "8a7b3735-6cbe-45d1-afb2-cd085a54ea5a",
+ "name": "Jackson Rose & Dal Av",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jackson",
+   "rose",
+   "dal",
+   "av"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0152a3e7-39e8-41bc-888e-c62a694395fc",
+      "name": "Dal Av"
+     },
+     {
+      "key": "mbid:18da22d7-84f5-498c-8331-3c913cd3853b",
+      "name": "Jackson Rose"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "colors collapsed",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0152a3e7-39e8-41bc-888e-c62a694395fc",
+        "name": "Dal Av"
+       },
+       {
+        "key": "mbid:18da22d7-84f5-498c-8331-3c913cd3853b",
+        "name": "Jackson Rose"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

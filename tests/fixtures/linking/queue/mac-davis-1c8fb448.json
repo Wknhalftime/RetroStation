@@ -1,0 +1,78 @@
+{
+ "id": "1c8fb448-e082-4138-849b-bb1900d5b3ca",
+ "name": "MAC DAVIS",
+ "plays": 134,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mac",
+   "davis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:79e92ede-a055-4736-916c-5f0c771f5922",
+      "name": "Mac Davis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "baby dont get hooked on me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:79e92ede-a055-4736-916c-5f0c771f5922",
+        "name": "Mac Davis"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "one hell of a woman",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:79e92ede-a055-4736-916c-5f0c771f5922",
+        "name": "Mac Davis"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "id": "9ed8d226-56a7-4c0c-90d0-72ef2499e245",
+ "name": "G UNIT",
+ "plays": 29,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "g",
+   "unit"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3a212655-d7d5-4570-9d31-4b7b1ef02629",
+      "name": "G‐Unit"
+     },
+     {
+      "key": "mbid:8e68819d-71be-4e7d-b41d-f1df81b01d3f",
+      "name": "50 Cent"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "50",
+      "cent"
+     ],
+     "bystanders": [
+      "mbid:8e68819d-71be-4e7d-b41d-f1df81b01d3f"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wanna get to know you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3a212655-d7d5-4570-9d31-4b7b1ef02629",
+        "name": "G‐Unit"
+       },
+       {
+        "key": "mbid:8e68819d-71be-4e7d-b41d-f1df81b01d3f",
+        "name": "50 Cent"
+       },
+       {
+        "key": "mbid:d6864f27-532d-4912-af81-d710d58b1f01",
+        "name": "Joe"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3a212655-d7d5-4570-9d31-4b7b1ef02629",
+        "name": "G‐Unit"
+       },
+       {
+        "key": "mbid:d6864f27-532d-4912-af81-d710d58b1f01",
+        "name": "Joe"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "stunt 101",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3a212655-d7d5-4570-9d31-4b7b1ef02629",
+        "name": "G‐Unit"
+       },
+       {
+        "key": "mbid:8e68819d-71be-4e7d-b41d-f1df81b01d3f",
+        "name": "50 Cent"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "c32087d4-1e16-4b1c-9d34-66ca986ae1ac",
+ "name": "OTIS RUSH",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "otis",
+   "rush"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:40ee7c92-f44a-4d14-9aee-f87244465ee4",
+      "name": "Otis Rush"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i cant quit you baby",
+    "acts": 1,
+    "holder": "mbid:678d88b2-87b0-403b-b63d-5da7465aecc3",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:40ee7c92-f44a-4d14-9aee-f87244465ee4",
+        "name": "Otis Rush"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "as the years go passing by",
+    "acts": 1,
+    "holder": "mbid:bc01f01c-a401-40d8-9472-b377ac33af05",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:40ee7c92-f44a-4d14-9aee-f87244465ee4",
+        "name": "Otis Rush"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

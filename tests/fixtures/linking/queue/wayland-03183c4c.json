@@ -1,0 +1,76 @@
+{
+ "id": "03183c4c-68ac-49ab-bf46-2c1aa11c17c7",
+ "name": "WAYLAND",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wayland"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e6097fbf-e67f-4504-afd7-2bb6d6d8fadb",
+      "name": "Wayland"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bloody sunrise",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e6097fbf-e67f-4504-afd7-2bb6d6d8fadb",
+        "name": "Wayland"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "get a little",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e6097fbf-e67f-4504-afd7-2bb6d6d8fadb",
+        "name": "Wayland"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

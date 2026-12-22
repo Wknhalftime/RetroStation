@@ -1,0 +1,34 @@
+{
+ "id": "a20f9e16-d011-4b65-9661-09ed1f976c07",
+ "name": "SWEDEN HVN/HELL SDTK",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sweden",
+   "hvn",
+   "hell",
+   "sdtk"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "mah na mah na",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

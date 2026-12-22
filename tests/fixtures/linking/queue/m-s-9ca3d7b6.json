@@ -1,0 +1,82 @@
+{
+ "id": "9ca3d7b6-b74c-41bc-a104-c208d0600de4",
+ "name": "M'S",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ms"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7cf78430-957c-431a-b54c-0270e8b6278b",
+      "name": "The M’s"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "future women",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7cf78430-957c-431a-b54c-0270e8b6278b",
+        "name": "The M’s"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "2 x 2",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "mansion in the valley",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7cf78430-957c-431a-b54c-0270e8b6278b",
+        "name": "The M’s"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

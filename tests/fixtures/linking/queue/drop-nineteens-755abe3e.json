@@ -1,0 +1,62 @@
+{
+ "id": "755abe3e-312a-4b6a-97fb-fe70fdd58fb7",
+ "name": "DROP NINETEENS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "drop",
+   "nineteens"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:266f5184-d8ab-40c3-9af2-b0c615b37b53",
+      "name": "Drop Nineteens"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "winona",
+    "acts": 1,
+    "holder": "mbid:3fbcd2d3-3d78-470f-9e47-8f4d66da2474",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:266f5184-d8ab-40c3-9af2-b0c615b37b53",
+        "name": "Drop Nineteens"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

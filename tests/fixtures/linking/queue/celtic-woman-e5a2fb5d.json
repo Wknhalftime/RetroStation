@@ -1,0 +1,78 @@
+{
+ "id": "e5a2fb5d-67bc-4d9b-b973-3d72d1d63ee4",
+ "name": "CELTIC WOMAN",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "celtic",
+   "woman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4d483147-c871-48c4-8470-85e5a66381c5",
+      "name": "Celtic Woman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "away in a manger",
+    "acts": 1,
+    "holder": "artist:773ef12c-294f-430d-8eeb-ebb205a72bf9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4d483147-c871-48c4-8470-85e5a66381c5",
+        "name": "Celtic Woman"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "orinoco flow",
+    "acts": 1,
+    "holder": "mbid:4967c0a1-b9f3-465e-8440-4598fd9fc33c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4d483147-c871-48c4-8470-85e5a66381c5",
+        "name": "Celtic Woman"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

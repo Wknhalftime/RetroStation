@@ -1,0 +1,78 @@
+{
+ "id": "4a59c2a1-1950-4c93-be45-717e5f26783d",
+ "name": "JIMMY RUFFIN",
+ "plays": 475,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jimmy",
+   "ruffin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e39c7351-7110-41e9-9328-ca08df0921cc",
+      "name": "Jimmy Ruffin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "what becomes of the broken",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e39c7351-7110-41e9-9328-ca08df0921cc",
+        "name": "Jimmy Ruffin"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "hold on to my love",
+    "acts": 1,
+    "holder": "mbid:74df4e2f-fe75-4b4a-87c5-3f1b4bc95aa2",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e39c7351-7110-41e9-9328-ca08df0921cc",
+        "name": "Jimmy Ruffin"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

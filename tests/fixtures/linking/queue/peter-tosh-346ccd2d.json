@@ -1,0 +1,84 @@
+{
+ "id": "346ccd2d-3b8f-4367-8113-8d3a8c0e8929",
+ "name": "PETER TOSH",
+ "plays": 38,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "peter",
+   "tosh"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7db6aae5-6644-4513-9bfc-ca2e79d4469c",
+      "name": "Peter Tosh"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you got to walk and dont",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "legalize it",
+    "acts": 1,
+    "holder": "mbid:51508c1f-8d07-4a00-9cf1-26c570fe7b78",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7db6aae5-6644-4513-9bfc-ca2e79d4469c",
+        "name": "Peter Tosh"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "stepping razor",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7db6aae5-6644-4513-9bfc-ca2e79d4469c",
+        "name": "Peter Tosh"
+       }
+      ],
+      "hits": 19
+     }
+    ]
+   }
+  ]
+ }
+}

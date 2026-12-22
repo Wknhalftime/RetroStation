@@ -1,0 +1,106 @@
+{
+ "id": "81cad7ec-4f9e-42c6-b473-a0563e7258a8",
+ "name": "STEVE GOODMAN",
+ "plays": 24,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:6dcf3c49-6293-4bd3-bcff-ddaefc967089": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "steve",
+   "goodman"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6dcf3c49-6293-4bd3-bcff-ddaefc967089",
+      "name": "Steve Goodman"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lincoln park pirates",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6dcf3c49-6293-4bd3-bcff-ddaefc967089",
+        "name": "Steve Goodman"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "city of new orleans",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6dcf3c49-6293-4bd3-bcff-ddaefc967089",
+        "name": "Steve Goodman"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6dcf3c49-6293-4bd3-bcff-ddaefc967089",
+        "name": "Steve Goodman"
+       },
+       {
+        "key": "mbid:06f9c474-0547-40fc-be3d-1ae6ce38abd7",
+        "name": "Judy Collins"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:88a314b4-8062-4c96-9ea1-d6b49e9a04db",
+        "name": "Michael McCloud"
+       },
+       {
+        "key": "mbid:6dcf3c49-6293-4bd3-bcff-ddaefc967089",
+        "name": "Steve Goodman"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

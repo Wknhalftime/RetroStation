@@ -1,0 +1,78 @@
+{
+ "id": "16a2a6b9-cb83-4ce9-a8c3-78f1c001dde6",
+ "name": "ROSE ROYCE",
+ "plays": 458,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rose",
+   "royce"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:846482ac-d4c4-4286-8002-b14a601d8ec0",
+      "name": "Rose Royce"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "car wash",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:846482ac-d4c4-4286-8002-b14a601d8ec0",
+        "name": "Rose Royce"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "i wanna get next to you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:846482ac-d4c4-4286-8002-b14a601d8ec0",
+        "name": "Rose Royce"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

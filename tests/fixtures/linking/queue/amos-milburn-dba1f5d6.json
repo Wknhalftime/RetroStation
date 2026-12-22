@@ -1,0 +1,71 @@
+{
+ "id": "dba1f5d6-c3b1-4a1d-a84d-8d84aae7cc25",
+ "name": "AMOS MILBURN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "amos",
+   "milburn"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:dfa41f72-2f98-4f16-95ea-440cad19db77",
+      "name": "Amos Milburn"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lets make christmas merry",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:dfa41f72-2f98-4f16-95ea-440cad19db77",
+        "name": "Amos Milburn"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4b4b9bd1-7d29-4692-b37d-6f328317fe88",
+        "name": "Amos Milburn and His Aladdin Chickenshackers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

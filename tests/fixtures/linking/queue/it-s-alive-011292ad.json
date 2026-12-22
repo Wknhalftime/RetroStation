@@ -1,0 +1,25 @@
+{
+ "id": "011292ad-5626-4f8e-b922-3ee80981d5e0",
+ "name": "IT'S ALIVE",
+ "plays": 110,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "its",
+   "alive"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

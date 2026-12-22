@@ -1,0 +1,62 @@
+{
+ "id": "d3a1497b-72f0-4ed0-9494-e1e3880b1c18",
+ "name": "REARVIEW MIRROR",
+ "plays": 118,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rearview",
+   "mirror"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:88c6cfaa-9307-4fb7-ac34-bdedeb10b560",
+      "name": "Rearview Mirror"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "in the beginning",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:88c6cfaa-9307-4fb7-ac34-bdedeb10b560",
+        "name": "Rearview Mirror"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

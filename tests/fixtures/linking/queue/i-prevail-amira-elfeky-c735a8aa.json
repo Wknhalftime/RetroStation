@@ -1,0 +1,27 @@
+{
+ "id": "c735a8aa-e436-470a-8bfc-6c81677ee990",
+ "name": "I PREVAIL & AMIRA ELFEKY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "i",
+   "prevail",
+   "amira",
+   "elfeky"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

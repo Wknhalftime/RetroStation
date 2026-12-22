@@ -1,0 +1,64 @@
+{
+ "id": "c8f8ca0a-7178-4ab0-a91b-092462f67a31",
+ "name": "AU REVOIR SIMONE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "au",
+   "revoir",
+   "simone"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e7ad821c-7168-4f98-8998-84e8a12de9e2",
+      "name": "Au Revoir Simone"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sad song",
+    "acts": 1,
+    "holder": "mbid:39ab1aed-75e0-4140-bd47-540276886b60",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e7ad821c-7168-4f98-8998-84e8a12de9e2",
+        "name": "Au Revoir Simone"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

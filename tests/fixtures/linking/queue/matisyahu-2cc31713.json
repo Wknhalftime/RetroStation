@@ -1,0 +1,56 @@
+{
+ "id": "2cc31713-a112-41dc-8816-4b9cdee3da29",
+ "name": "MATISYAHU",
+ "plays": 273,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "matisyahu"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e8993e9d-9313-4447-ad23-791459a3790d",
+      "name": "Matisyahu"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "king without a crown",
+      "acts": 2
+     },
+     {
+      "title": "chop em down",
+      "acts": 1
+     },
+     {
+      "title": "exaltation",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ea525ae6-eafa-49de-b6a1-89a7f2d4be07",
+ "name": "AUSTIN ROBERTS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:daf38fea-7963-4607-bf0d-5a1d738b87ed": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "austin",
+   "roberts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:daf38fea-7963-4607-bf0d-5a1d738b87ed",
+      "name": "Austin Roberts"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rocky",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:daf38fea-7963-4607-bf0d-5a1d738b87ed",
+        "name": "Austin Roberts"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   },
+   {
+    "title": "somethings wrong with me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:daf38fea-7963-4607-bf0d-5a1d738b87ed",
+        "name": "Austin Roberts"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

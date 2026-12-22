@@ -1,0 +1,78 @@
+{
+ "id": "ead82975-963f-4927-96c2-f960ec85f2ad",
+ "name": "Brutal Truth",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brutal",
+   "truth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4ddc0620-38e2-40ec-8915-009967520168",
+      "name": "Brutal Truth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hypocrite invasion",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ddc0620-38e2-40ec-8915-009967520168",
+        "name": "Brutal Truth"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "stench of prophet",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4ddc0620-38e2-40ec-8915-009967520168",
+        "name": "Brutal Truth"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

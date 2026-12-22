@@ -1,0 +1,80 @@
+{
+ "id": "87bfde20-2bb5-4e99-9606-18a8ebc3435c",
+ "name": "GUIDED BY VOICES",
+ "plays": 12,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "guided",
+   "by",
+   "voices"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6c85f4c3-026c-4c16-9a7c-f546f42ed0fb",
+      "name": "Guided by Voices"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "best of jill hives",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6c85f4c3-026c-4c16-9a7c-f546f42ed0fb",
+        "name": "Guided by Voices"
+       }
+      ],
+      "hits": 10
+     }
+    ]
+   },
+   {
+    "title": "hiking skin",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6c85f4c3-026c-4c16-9a7c-f546f42ed0fb",
+        "name": "Guided by Voices"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

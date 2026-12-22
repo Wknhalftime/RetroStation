@@ -1,0 +1,89 @@
+{
+ "id": "f19cfee8-79f2-4448-957d-322ecb4d7a3f",
+ "name": "SLOTHRUST",
+ "plays": 49,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "slothrust"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:86c80cc3-13b0-4ca7-ae5a-d16f00c11a59",
+      "name": "Slothrust"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "pony",
+    "acts": 1,
+    "holder": "mbid:9e5fd95d-c0c1-412c-be11-06e7fbe99556",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:86c80cc3-13b0-4ca7-ae5a-d16f00c11a59",
+        "name": "Slothrust"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "double down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:86c80cc3-13b0-4ca7-ae5a-d16f00c11a59",
+        "name": "Slothrust"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:86c80cc3-13b0-4ca7-ae5a-d16f00c11a59",
+        "name": "Slothrust"
+       },
+       {
+        "key": "mbid:19b69762-de04-40b9-a72c-1a6c95c08286",
+        "name": "Willy Beaman"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

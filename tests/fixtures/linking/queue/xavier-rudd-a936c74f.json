@@ -1,0 +1,62 @@
+{
+ "id": "a936c74f-a496-4e25-89d3-b8b9735c54e4",
+ "name": "XAVIER RUDD",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "xavier",
+   "rudd"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6689a626-4de7-41d5-9ec3-5a289472a9e2",
+      "name": "Xavier Rudd"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "messages",
+    "acts": 1,
+    "holder": "mbid:aaa436da-b331-4e58-a0fd-3d64d090c120",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6689a626-4de7-41d5-9ec3-5a289472a9e2",
+        "name": "Xavier Rudd"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

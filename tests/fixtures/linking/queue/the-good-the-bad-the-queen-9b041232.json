@@ -1,0 +1,64 @@
+{
+ "id": "9b041232-45a0-4587-84a9-e6f2772103d5",
+ "name": "THE GOOD, THE BAD & THE QUEEN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "good",
+   "bad",
+   "queen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0f211bfc-8c69-4cb7-9165-acbe4353cb0a",
+      "name": "The Good, the Bad & the Queen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "herculean",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0f211bfc-8c69-4cb7-9165-acbe4353cb0a",
+        "name": "The Good, the Bad & the Queen"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

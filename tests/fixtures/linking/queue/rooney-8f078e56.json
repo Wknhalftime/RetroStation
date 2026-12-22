@@ -1,0 +1,76 @@
+{
+ "id": "8f078e56-e0ea-4792-8e85-278452378029",
+ "name": "ROONEY",
+ "plays": 128,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rooney"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bbc8d6b5-a3e3-4d51-9f4e-565e9ef94967",
+      "name": "Rooney"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im shakin",
+    "acts": 1,
+    "holder": "mbid:ce0a5b20-7485-4074-85c8-bdb6a3668d12",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bbc8d6b5-a3e3-4d51-9f4e-565e9ef94967",
+        "name": "Rooney"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "blueside",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bbc8d6b5-a3e3-4d51-9f4e-565e9ef94967",
+        "name": "Rooney"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

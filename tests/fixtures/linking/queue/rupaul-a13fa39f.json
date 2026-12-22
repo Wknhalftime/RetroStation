@@ -1,0 +1,73 @@
+{
+ "id": "a13fa39f-bfb5-4f86-9183-6398697a1df7",
+ "name": "RUPAUL",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rupaul"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:15257a48-d9f6-4fd1-b30e-323576b15aca",
+      "name": "RuPaul"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "supermodel you better work",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:15257a48-d9f6-4fd1-b30e-323576b15aca",
+        "name": "RuPaul"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:15257a48-d9f6-4fd1-b30e-323576b15aca",
+        "name": "RuPaul"
+       },
+       {
+        "key": "mbid:da2afa9e-2392-463f-b0fe-893541d382b6",
+        "name": "LaWanda Page"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

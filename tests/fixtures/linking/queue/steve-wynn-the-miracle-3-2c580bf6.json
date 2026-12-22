@@ -1,0 +1,82 @@
+{
+ "id": "2c580bf6-af93-4009-b540-cf9d423b21b2",
+ "name": "STEVE WYNN & THE MIRACLE 3",
+ "plays": 35,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "steve",
+   "wynn",
+   "miracle",
+   "3"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b96e4bdf-a978-4df0-8e78-8ea7e5532033",
+      "name": "Steve Wynn & the Miracle 3"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cindy it was always you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b96e4bdf-a978-4df0-8e78-8ea7e5532033",
+        "name": "Steve Wynn & the Miracle 3"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "the deep end",
+    "acts": 1,
+    "holder": "mbid:79d60c41-8fe0-448c-9bec-3f43c10f860a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b96e4bdf-a978-4df0-8e78-8ea7e5532033",
+        "name": "Steve Wynn & the Miracle 3"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

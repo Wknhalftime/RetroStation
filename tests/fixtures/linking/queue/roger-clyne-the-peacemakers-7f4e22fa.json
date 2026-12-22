@@ -1,0 +1,86 @@
+{
+ "id": "7f4e22fa-d250-4384-9e76-2344ecfd9787",
+ "name": "ROGER CLYNE & THE PEACEMAKERS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "roger",
+   "clyne",
+   "peacemakers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ff385b18-f41d-4a0c-8f7c-e55ae3b59ef2",
+      "name": "Roger Clyne & the Peacemakers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "aint got the words for this",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "counterclockwise",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ff385b18-f41d-4a0c-8f7c-e55ae3b59ef2",
+        "name": "Roger Clyne & the Peacemakers"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "dinero",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ff385b18-f41d-4a0c-8f7c-e55ae3b59ef2",
+        "name": "Roger Clyne & the Peacemakers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

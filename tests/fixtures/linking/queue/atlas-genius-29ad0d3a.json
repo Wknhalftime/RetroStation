@@ -1,0 +1,156 @@
+{
+ "id": "29ad0d3a-12a6-4fde-b4bb-a100afde7c08",
+ "name": "ATLAS GENIUS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "atlas",
+   "genius"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:967234b5-bef9-4fee-8dfe-61fbcd400d8b",
+      "name": "Atlas Genius"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "molecules",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:967234b5-bef9-4fee-8dfe-61fbcd400d8b",
+        "name": "Atlas Genius"
+       }
+      ],
+      "hits": 5
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:967234b5-bef9-4fee-8dfe-61fbcd400d8b",
+        "name": "Atlas Genius"
+       },
+       {
+        "key": "mbid:30f95e43-f8d4-4b29-bb12-43712ed293fa",
+        "name": "Latroit"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:40ba9452-6a60-42a2-8704-572c7a598bf7",
+        "name": "Joywave"
+       },
+       {
+        "key": "mbid:967234b5-bef9-4fee-8dfe-61fbcd400d8b",
+        "name": "Atlas Genius"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7be40b89-b87d-4a16-a8c4-ff93ea92d867",
+        "name": "Lenno"
+       },
+       {
+        "key": "mbid:967234b5-bef9-4fee-8dfe-61fbcd400d8b",
+        "name": "Atlas Genius"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:80baa875-2da8-4aa8-b474-227da6a0accb",
+        "name": "Penguin Prison"
+       },
+       {
+        "key": "mbid:967234b5-bef9-4fee-8dfe-61fbcd400d8b",
+        "name": "Atlas Genius"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:be8863bb-34aa-4f92-9fba-9116dc37108b",
+        "name": "Madeaux"
+       },
+       {
+        "key": "mbid:967234b5-bef9-4fee-8dfe-61fbcd400d8b",
+        "name": "Atlas Genius"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:967234b5-bef9-4fee-8dfe-61fbcd400d8b",
+        "name": "Atlas Genius"
+       },
+       {
+        "key": "mbid:e2598a06-5dd5-4f42-94de-e0aa30f057e3",
+        "name": "BXY"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "trojans",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:967234b5-bef9-4fee-8dfe-61fbcd400d8b",
+        "name": "Atlas Genius"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "ae036eed-2794-4f0e-b8cf-9c0938ab4c4c",
+ "name": "GIULIANA RANCIC AND DEE SNIDER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "giuliana",
+   "rancic",
+   "dee",
+   "snider"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

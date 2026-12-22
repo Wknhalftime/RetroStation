@@ -1,0 +1,78 @@
+{
+ "id": "2a858bdf-b1b1-419e-8960-1132558b11a7",
+ "name": "VIVA VOCE",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "viva",
+   "voce"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:05a3bab1-c1e3-42c7-bde0-45f4af36b224",
+      "name": "Viva Voce"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "from the devil himself",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05a3bab1-c1e3-42c7-bde0-45f4af36b224",
+        "name": "Viva Voce"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "devotion",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:05a3bab1-c1e3-42c7-bde0-45f4af36b224",
+        "name": "Viva Voce"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

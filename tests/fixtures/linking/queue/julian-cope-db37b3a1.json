@@ -1,0 +1,62 @@
+{
+ "id": "db37b3a1-0faf-4261-903a-095a1e824c17",
+ "name": "JULIAN COPE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "julian",
+   "cope"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:09d878d8-bc2e-4d04-b4aa-57ab614f93ab",
+      "name": "Julian Cope"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "world shut your mouth",
+    "acts": 1,
+    "holder": "mbid:0039c7ae-e1a7-4a7d-9b49-0cbc716821a6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:09d878d8-bc2e-4d04-b4aa-57ab614f93ab",
+        "name": "Julian Cope"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

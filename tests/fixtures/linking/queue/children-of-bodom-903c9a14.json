@@ -1,0 +1,64 @@
+{
+ "id": "903c9a14-8a2e-41dd-8e7b-b47d30d36329",
+ "name": "CHILDREN OF BODOM",
+ "plays": 64,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "children",
+   "of",
+   "bodom"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f57e14e4-b030-467c-b202-539453f504ec",
+      "name": "Children of Bodom"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "are you dead yet",
+      "acts": 1
+     },
+     {
+      "title": "blooddrunk",
+      "acts": 1
+     },
+     {
+      "title": "morrigan",
+      "acts": 1
+     },
+     {
+      "title": "living dead beat",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "bdfb0cfa-c163-4670-bf01-649128f775b5",
+ "name": "MILES DAVIS",
+ "plays": 20,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "miles",
+   "davis"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+      "name": "Miles Davis"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blue xmas to whom it may",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "flamenco sketches",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+        "name": "Miles Davis"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "freddie freeloader",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+        "name": "Miles Davis"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a4c73ebe-b2c7-4f13-b99d-2fe1f9f27da8",
+        "name": "Cannonball Adderley"
+       },
+       {
+        "key": "mbid:561d854a-6a28-4aa7-8c99-323e6ce46c2a",
+        "name": "Miles Davis"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:fe7245e7-d734-4ca1-8e26-691883f58201",
+        "name": "Miles Davis Quintet"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

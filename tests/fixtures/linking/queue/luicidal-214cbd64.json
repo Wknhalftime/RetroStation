@@ -1,0 +1,76 @@
+{
+ "id": "214cbd64-3b44-4a32-96ae-bb4b625ccae8",
+ "name": "Luicidal",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "luicidal"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a048c6b4-5105-4ccc-8cb6-79b93757229e",
+      "name": "Luicidal"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "knife fight",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a048c6b4-5105-4ccc-8cb6-79b93757229e",
+        "name": "Luicidal"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tears of a psycho clown",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a048c6b4-5105-4ccc-8cb6-79b93757229e",
+        "name": "Luicidal"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

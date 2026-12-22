@@ -1,0 +1,38 @@
+{
+ "id": "4ffb1114-78b3-4c4e-b632-4ad3dac92356",
+ "name": "WILLIE BOBO",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "willie",
+   "bobo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "fried neckbones and someremix",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "spanish grease remix",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

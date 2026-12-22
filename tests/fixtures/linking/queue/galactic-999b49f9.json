@@ -1,0 +1,76 @@
+{
+ "id": "999b49f9-95fa-4c33-af8c-251d8c3643c9",
+ "name": "GALACTIC",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "galactic"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cabbdf87-5cb2-4f3c-be65-254655c87508",
+      "name": "Galactic"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hamps hump",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cabbdf87-5cb2-4f3c-be65-254655c87508",
+        "name": "Galactic"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "uptown odyssey",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cabbdf87-5cb2-4f3c-be65-254655c87508",
+        "name": "Galactic"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

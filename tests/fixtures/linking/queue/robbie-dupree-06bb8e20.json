@@ -1,0 +1,117 @@
+{
+ "id": "06bb8e20-82a3-48ca-9359-c5acb01d1984",
+ "name": "ROBBIE DUPREE",
+ "plays": 177,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "robbie",
+   "dupree"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4981fd19-16b6-4393-ae72-3f6e427ed677",
+      "name": "Robbie Dupree"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "steal away",
+    "acts": 1,
+    "holder": "mbid:db76c5ca-d555-4f09-b1db-baa1b713d875",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4981fd19-16b6-4393-ae72-3f6e427ed677",
+        "name": "Robbie Dupree"
+       }
+      ],
+      "hits": 14
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2831a549-38b2-4962-b93d-d4b75c100609",
+        "name": "DJ Kram"
+       },
+       {
+        "key": "mbid:4981fd19-16b6-4393-ae72-3f6e427ed677",
+        "name": "Robbie Dupree"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4981fd19-16b6-4393-ae72-3f6e427ed677",
+        "name": "Robbie Dupree"
+       },
+       {
+        "key": "mbid:32226ad4-6578-45e5-ba89-9e8cd2d92fec",
+        "name": "Party Pupils"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4981fd19-16b6-4393-ae72-3f6e427ed677",
+        "name": "Robbie Dupree"
+       },
+       {
+        "key": "mbid:b62f84b3-f0e5-4f5a-84c3-f73812cc11d8",
+        "name": "Hank Soul"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "hot rod hearts",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4981fd19-16b6-4393-ae72-3f6e427ed677",
+        "name": "Robbie Dupree"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

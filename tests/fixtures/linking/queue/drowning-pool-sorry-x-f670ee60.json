@@ -1,0 +1,74 @@
+{
+ "id": "f670ee60-7523-4d12-b1d2-2d8548da8270",
+ "name": "DROWNING POOL & SORRY X",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "drowning",
+   "pool",
+   "sorry",
+   "x"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:653e794a-5838-459a-b23a-f6c96f950c42",
+      "name": "Sorry X"
+     },
+     {
+      "key": "mbid:87a73cf0-ebdf-483d-8b5a-3db1e5e72122",
+      "name": "Drowning Pool"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the wrong one",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:653e794a-5838-459a-b23a-f6c96f950c42",
+        "name": "Sorry X"
+       },
+       {
+        "key": "mbid:87a73cf0-ebdf-483d-8b5a-3db1e5e72122",
+        "name": "Drowning Pool"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

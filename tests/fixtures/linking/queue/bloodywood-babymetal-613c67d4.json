@@ -1,0 +1,70 @@
+{
+ "id": "613c67d4-fb1c-49f7-ab5a-e4c3d82577b4",
+ "name": "Bloodywood/Babymetal",
+ "plays": 17,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bloodywood",
+   "babymetal"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4e478f4f-a1e5-4ac9-84a3-f58f5c6454ab",
+      "name": "Bloodywood"
+     },
+     {
+      "key": "mbid:27e2997f-f7a1-4353-bcc4-57b9274fa9a4",
+      "name": "BABYMETAL"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bekhauf",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4e478f4f-a1e5-4ac9-84a3-f58f5c6454ab",
+        "name": "Bloodywood"
+       },
+       {
+        "key": "mbid:27e2997f-f7a1-4353-bcc4-57b9274fa9a4",
+        "name": "BABYMETAL"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

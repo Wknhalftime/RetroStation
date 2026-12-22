@@ -1,0 +1,26 @@
+{
+ "id": "2792cfb7-e3b8-41de-ab73-6c3173c50270",
+ "name": "SOUL BROTHERS SIX",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "soul",
+   "brothers",
+   "six"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

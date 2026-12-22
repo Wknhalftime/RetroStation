@@ -1,0 +1,75 @@
+{
+ "id": "d433a70f-7ef1-4fe1-a0e8-fb992dffcf90",
+ "name": "ANDY DICK",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "andy",
+   "dick"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c2bcaa41-87f7-406d-8212-f189ebbe7168",
+      "name": "Andy Dick and the Bitches of the Century"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "bitches",
+      "of",
+      "century"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "little brown ring",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c2bcaa41-87f7-406d-8212-f189ebbe7168",
+        "name": "Andy Dick and the Bitches of the Century"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2a18326b-450d-4fe0-907c-6d93521e88c1",
+        "name": "Andy Dick"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

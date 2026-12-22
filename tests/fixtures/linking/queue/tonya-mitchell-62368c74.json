@@ -1,0 +1,25 @@
+{
+ "id": "62368c74-8da5-4a04-aae2-791e3c7db459",
+ "name": "TONYA MITCHELL",
+ "plays": 264,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tonya",
+   "mitchell"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

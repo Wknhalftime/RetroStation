@@ -1,0 +1,26 @@
+{
+ "id": "a31978a9-ed4a-4df5-9092-da41e838017d",
+ "name": "GEOFF TATE + GUESTS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "geoff",
+   "tate",
+   "guests"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

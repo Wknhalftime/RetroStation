@@ -1,0 +1,40 @@
+{
+ "id": "8949e545-9e14-4e11-985f-c9222562d92f",
+ "name": "TEAM AMERICA: WORLD POLICE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "team",
+   "america",
+   "world",
+   "police"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "everyone has aids",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "im so ronery",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

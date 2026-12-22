@@ -1,0 +1,76 @@
+{
+ "id": "6709d81c-cb51-4e7e-b648-f7196dbf65ff",
+ "name": "CHIFFONS",
+ "plays": 926,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chiffons"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1e6b7643-8dac-4b0e-a8d1-4abf6211b882",
+      "name": "The Chiffons"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hes so fine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1e6b7643-8dac-4b0e-a8d1-4abf6211b882",
+        "name": "The Chiffons"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "sweet talkin guy",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1e6b7643-8dac-4b0e-a8d1-4abf6211b882",
+        "name": "The Chiffons"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

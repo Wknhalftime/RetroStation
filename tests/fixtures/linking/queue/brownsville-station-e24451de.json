@@ -1,0 +1,62 @@
+{
+ "id": "e24451de-3f00-4cd6-80c0-ed1058fbd91e",
+ "name": "BROWNSVILLE STATION",
+ "plays": 589,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brownsville",
+   "station"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eda386f2-d8b5-4b8d-a692-3461a12eba07",
+      "name": "Brownsville Station"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "smokin in the boys room",
+    "acts": 1,
+    "holder": "mbid:26f07661-e115-471d-a930-206f5c89d17c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eda386f2-d8b5-4b8d-a692-3461a12eba07",
+        "name": "Brownsville Station"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

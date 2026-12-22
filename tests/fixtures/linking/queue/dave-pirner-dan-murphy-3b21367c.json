@@ -1,0 +1,74 @@
+{
+ "id": "3b21367c-cf0e-4919-938b-caec8e960cb7",
+ "name": "DAVE PIRNER/ DAN MURPHY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dave",
+   "pirner",
+   "dan",
+   "murphy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8849e71c-181b-444b-8cfb-09445e6231d4",
+      "name": "Dave Pirner"
+     },
+     {
+      "key": "mbid:06806bee-5233-4c4e-b644-2243620278db",
+      "name": "Dan Murphy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "black gold",
+    "acts": 1,
+    "holder": "mbid:b10db9ad-b4c3-47f3-a7a4-37864b134f65",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8849e71c-181b-444b-8cfb-09445e6231d4",
+        "name": "Dave Pirner"
+       },
+       {
+        "key": "mbid:06806bee-5233-4c4e-b644-2243620278db",
+        "name": "Dan Murphy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

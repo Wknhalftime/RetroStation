@@ -1,0 +1,76 @@
+{
+ "id": "53047c45-3b7e-4da0-8801-e0d9dcb16771",
+ "name": "DOWNSET",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "downset"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cc65cef2-b68d-43af-be67-268e13d6d613",
+      "name": "downset."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "empower",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc65cef2-b68d-43af-be67-268e13d6d613",
+        "name": "downset."
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   },
+   {
+    "title": "sickness",
+    "acts": 1,
+    "holder": "mbid:052fce41-d2c0-4a84-92ae-0ca2ac21a9cb",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc65cef2-b68d-43af-be67-268e13d6d613",
+        "name": "downset."
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

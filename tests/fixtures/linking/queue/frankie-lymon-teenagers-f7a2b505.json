@@ -1,0 +1,127 @@
+{
+ "id": "f7a2b505-3198-4cef-bed8-5961aba8d8ff",
+ "name": "FRANKIE LYMON/TEENAGERS",
+ "plays": 163,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frankie",
+   "lymon",
+   "teenagers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b3b5ceef-0d3e-4191-a621-5e97d6ed3d97",
+      "name": "The Teenagers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "its christmas once again",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "why do fools fall in love",
+    "acts": 1,
+    "holder": "mbid:60d41417-feda-4734-bbbf-7dcc30e08a83",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b3b5ceef-0d3e-4191-a621-5e97d6ed3d97",
+        "name": "The Teenagers"
+       }
+      ],
+      "hits": 19
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:343b9636-182d-487f-91b7-38786456a39c",
+        "name": "Frankie Lymon & The Teenagers"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8e4bd349-122c-4490-b33e-d556d9824124",
+        "name": "Frankie Lymon"
+       },
+       {
+        "key": "mbid:b3b5ceef-0d3e-4191-a621-5e97d6ed3d97",
+        "name": "The Teenagers"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "goody goody",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b3b5ceef-0d3e-4191-a621-5e97d6ed3d97",
+        "name": "The Teenagers"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8e4bd349-122c-4490-b33e-d556d9824124",
+        "name": "Frankie Lymon"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8e4bd349-122c-4490-b33e-d556d9824124",
+        "name": "Frankie Lymon"
+       },
+       {
+        "key": "mbid:b3b5ceef-0d3e-4191-a621-5e97d6ed3d97",
+        "name": "The Teenagers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

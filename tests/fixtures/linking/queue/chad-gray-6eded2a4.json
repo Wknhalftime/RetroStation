@@ -1,0 +1,94 @@
+{
+ "id": "6eded2a4-bfb1-4c9c-b49c-0248b2e95142",
+ "name": "CHAD GRAY",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chad",
+   "gray"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7c89e6f2-5e39-450b-bce6-0b9bfe68d732",
+      "name": "Chad Gray"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:7c89e6f2-5e39-450b-bce6-0b9bfe68d732",
+      "name": "Chad Gray"
+     },
+     {
+      "key": "mbid:be53a088-e41a-4a53-8bf1-48d2b9903630",
+      "name": "Violent Idols"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "violent",
+      "idols"
+     ],
+     "bystanders": [
+      "mbid:be53a088-e41a-4a53-8bf1-48d2b9903630"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "loser",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7c89e6f2-5e39-450b-bce6-0b9bfe68d732",
+        "name": "Chad Gray"
+       },
+       {
+        "key": "mbid:be53a088-e41a-4a53-8bf1-48d2b9903630",
+        "name": "Violent Idols"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

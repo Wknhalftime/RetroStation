@@ -1,0 +1,64 @@
+{
+ "id": "e684e7b0-3c17-4ad1-a3f9-c8850edcc23d",
+ "name": "ANDREA TRUE CONNECTION",
+ "plays": 378,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "andrea",
+   "true",
+   "connection"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:15c7cdce-60d1-4933-b5f7-8b98cf79c923",
+      "name": "The Andrea True Connection"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "more more more",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:15c7cdce-60d1-4933-b5f7-8b98cf79c923",
+        "name": "The Andrea True Connection"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

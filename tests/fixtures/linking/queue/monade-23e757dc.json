@@ -1,0 +1,54 @@
+{
+ "id": "23e757dc-39c6-4f6a-833e-afa4a10e7ae2",
+ "name": "MONADE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "monade"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "a few steps more",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8f0c77a9-620b-491a-9d24-b69e2c3c2b1b",
+        "name": "Monade"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:8f0c77a9-620b-491a-9d24-b69e2c3c2b1b",
+        "name": "Monade"
+       },
+       {
+        "key": "mbid:9710d91f-bfbd-4f84-9c54-cb04f2a464b1",
+        "name": "Lætitia Sadier"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

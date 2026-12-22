@@ -1,0 +1,66 @@
+{
+ "id": "c8e9e200-919a-4f04-b06b-05d175ffd495",
+ "name": "UNIT FOUR PLUS TWO",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "unit",
+   "four",
+   "plus",
+   "two"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4450f24a-5e5f-4508-acf6-ca526e252dc8",
+      "name": "Unit 4+2"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "4",
+      "2"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "concrete and clay",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4450f24a-5e5f-4508-acf6-ca526e252dc8",
+        "name": "Unit 4+2"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

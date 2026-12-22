@@ -1,0 +1,62 @@
+{
+ "id": "0f05e44b-cb5b-47db-9e4c-049ccab0b034",
+ "name": "SKIP & FLIP",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "skip",
+   "flip"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:316a4c23-997b-4ee3-b7c7-8e5d92176170",
+      "name": "Skip & Flip"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cherry pie",
+    "acts": 1,
+    "holder": "mbid:9aa0d535-3efe-468c-afda-43bd17d44641",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:316a4c23-997b-4ee3-b7c7-8e5d92176170",
+        "name": "Skip & Flip"
+       }
+      ],
+      "hits": 18
+     }
+    ]
+   }
+  ]
+ }
+}

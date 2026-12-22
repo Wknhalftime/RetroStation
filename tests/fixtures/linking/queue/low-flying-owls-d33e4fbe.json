@@ -1,0 +1,64 @@
+{
+ "id": "d33e4fbe-7fc3-4a9b-9da2-67ce08b48123",
+ "name": "LOW FLYING OWLS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "low",
+   "flying",
+   "owls"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:22479e00-3132-4e4a-8e26-7897e9c69d03",
+      "name": "Low Flying Owls"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "glad to be alive",
+    "acts": 1,
+    "holder": "mbid:293029f7-ac9e-4a8b-bb50-67935b373c47",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:22479e00-3132-4e4a-8e26-7897e9c69d03",
+        "name": "Low Flying Owls"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "fa77bc6a-ec18-4c91-8836-b782238a6a63",
+ "name": "Newcomer",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "newcomer"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9a0e988e-f4a7-4bcc-9e4d-59d24673abba",
+      "name": "NEWCOMER"
+     },
+     {
+      "key": "mbid:224e7503-fefa-4db8-9afd-4a724990d95e",
+      "name": "Landon Tewers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "landon",
+      "tewers"
+     ],
+     "bystanders": [
+      "mbid:224e7503-fefa-4db8-9afd-4a724990d95e"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "que lo que quatsu",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9a0e988e-f4a7-4bcc-9e4d-59d24673abba",
+        "name": "NEWCOMER"
+       },
+       {
+        "key": "mbid:224e7503-fefa-4db8-9afd-4a724990d95e",
+        "name": "Landon Tewers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "wicked wiki witwicky",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

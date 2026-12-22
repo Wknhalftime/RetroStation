@@ -1,0 +1,113 @@
+{
+ "id": "386665d8-d719-4bc1-92c5-8b2908730e4f",
+ "name": "LIONS AT THE GATE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lions",
+   "at",
+   "gate"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:07e5afdc-2f35-449c-a338-81282cd137d5",
+      "name": "Lions at the Gate"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:07e5afdc-2f35-449c-a338-81282cd137d5",
+      "name": "Lions at the Gate"
+     },
+     {
+      "key": "mbid:54194dc1-1a5f-4165-90f5-c6f88437a249",
+      "name": "Tatiana Shmayluk"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "tatiana",
+      "shmayluk"
+     ],
+     "bystanders": [
+      "mbid:54194dc1-1a5f-4165-90f5-c6f88437a249"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "drain",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07e5afdc-2f35-449c-a338-81282cd137d5",
+        "name": "Lions at the Gate"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "find my way",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:07e5afdc-2f35-449c-a338-81282cd137d5",
+        "name": "Lions at the Gate"
+       },
+       {
+        "key": "mbid:54194dc1-1a5f-4165-90f5-c6f88437a249",
+        "name": "Tatiana Shmayluk"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

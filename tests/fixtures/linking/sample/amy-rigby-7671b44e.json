@@ -1,0 +1,93 @@
+{
+ "id": "7671b44e-d82e-4f02-98d1-de4cc291dc8a",
+ "name": "AMY RIGBY",
+ "plays": 22,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:eda0b838-7afc-47c0-baf9-8c318b879394": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "amy",
+   "rigby"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:eda0b838-7afc-47c0-baf9-8c318b879394",
+      "name": "Amy Rigby"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "beer and kisses",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eda0b838-7afc-47c0-baf9-8c318b879394",
+        "name": "Amy Rigby"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "dancing with joey ramone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:eda0b838-7afc-47c0-baf9-8c318b879394",
+        "name": "Amy Rigby"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eda0b838-7afc-47c0-baf9-8c318b879394",
+        "name": "Amy Rigby"
+       },
+       {
+        "key": "mbid:72b35477-364f-4765-8121-dd85110af2d0",
+        "name": "Marti Jones"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ae6c57c7-cc91-4f7e-ac9a-f77e352f40b8",
+ "name": "STARS IN STEREO",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stars",
+   "in",
+   "stereo"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b3ae2a06-49a4-499f-8e39-070bc99513dd",
+      "name": "Stars in Stereo"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "fair weather friend",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b3ae2a06-49a4-499f-8e39-070bc99513dd",
+        "name": "Stars in Stereo"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "every last thing",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b3ae2a06-49a4-499f-8e39-070bc99513dd",
+        "name": "Stars in Stereo"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

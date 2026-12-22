@@ -1,0 +1,60 @@
+{
+ "id": "67a639cd-b015-4db6-9ddd-b5eba53f958e",
+ "name": "GWAR",
+ "plays": 60,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gwar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f7ccd53a-234c-4800-8d1b-21b201bad1de",
+      "name": "GWAR"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "sick of you",
+      "acts": 2
+     },
+     {
+      "title": "maggots",
+      "acts": 1
+     },
+     {
+      "title": "eighth lock",
+      "acts": 1
+     },
+     {
+      "title": "back in crack",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

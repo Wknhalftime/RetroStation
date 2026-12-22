@@ -1,0 +1,69 @@
+{
+ "id": "4c206eef-6255-43c2-8dee-38e65d17e735",
+ "name": "CASINOS",
+ "plays": 274,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "casinos"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3981107f-77f3-45b4-99dc-e59ea83bcd4f",
+      "name": "The Casinos"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "then you can tell me goodbye",
+    "acts": 1,
+    "holder": "mbid:ceeb25b6-a273-40b8-9645-b517892abe3c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3981107f-77f3-45b4-99dc-e59ea83bcd4f",
+        "name": "The Casinos"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2ee4a2bb-3eda-4289-8d49-c0342075e296",
+        "name": "Casinos"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

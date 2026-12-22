@@ -1,0 +1,76 @@
+{
+ "id": "ef3c6f37-3b86-4d9c-9c33-b0fd3f8027ec",
+ "name": "SOLAS",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "solas"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ae389557-f85b-4954-88f2-7b542db07ff8",
+      "name": "Solas"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "all that you ask me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ae389557-f85b-4954-88f2-7b542db07ff8",
+        "name": "Solas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "its still raining carlisle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ae389557-f85b-4954-88f2-7b542db07ff8",
+        "name": "Solas"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

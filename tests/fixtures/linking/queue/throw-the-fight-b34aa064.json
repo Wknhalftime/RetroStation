@@ -1,0 +1,78 @@
+{
+ "id": "b34aa064-399f-4559-a0c6-cf57cdfca8dd",
+ "name": "THROW THE FIGHT",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "throw",
+   "fight"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a1f56668-9566-4a4b-a599-9cf439c95670",
+      "name": "Throw the Fight"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "one step away",
+    "acts": 1,
+    "holder": "mbid:e0827234-3be3-4973-be59-1aa9575b9c76",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1f56668-9566-4a4b-a599-9cf439c95670",
+        "name": "Throw the Fight"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "the wreckage",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a1f56668-9566-4a4b-a599-9cf439c95670",
+        "name": "Throw the Fight"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "eaae6904-ebbd-464e-b7c5-ac8d5612d27e",
+ "name": "SEX PISTOLS",
+ "plays": 155,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sex",
+   "pistols"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e5db18cb-4b1f-496d-a308-548b611090d3",
+      "name": "Sex Pistols"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "anarchy in the uk",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e5db18cb-4b1f-496d-a308-548b611090d3",
+        "name": "Sex Pistols"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "god save the queen",
+    "acts": 1,
+    "holder": "mbid:0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e5db18cb-4b1f-496d-a308-548b611090d3",
+        "name": "Sex Pistols"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

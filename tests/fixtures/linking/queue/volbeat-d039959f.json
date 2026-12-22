@@ -1,0 +1,76 @@
+{
+ "id": "d039959f-072e-4713-92ce-74af473d1657",
+ "name": "VOLBEAT",
+ "plays": 15389,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "volbeat"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4753fcb7-9270-493a-974d-8daca4e49125",
+      "name": "Volbeat"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lola montez",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4753fcb7-9270-493a-974d-8daca4e49125",
+        "name": "Volbeat"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "a warriors call",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4753fcb7-9270-493a-974d-8daca4e49125",
+        "name": "Volbeat"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

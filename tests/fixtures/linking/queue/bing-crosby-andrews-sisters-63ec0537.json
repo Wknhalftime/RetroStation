@@ -1,0 +1,108 @@
+{
+ "id": "63ec0537-1899-4ee6-8557-641026fedf6a",
+ "name": "BING CROSBY/ANDREWS SISTERS",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bing",
+   "crosby",
+   "andrews",
+   "sisters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f5f22a9c-a00c-49f9-8123-329b632da79c",
+      "name": "The Andrews Sisters"
+     },
+     {
+      "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+      "name": "Bing Crosby"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mele kalikimaka",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f5f22a9c-a00c-49f9-8123-329b632da79c",
+        "name": "The Andrews Sisters"
+       },
+       {
+        "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+        "name": "Bing Crosby"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+        "name": "Bing Crosby"
+       },
+       {
+        "key": "mbid:f5f22a9c-a00c-49f9-8123-329b632da79c",
+        "name": "The Andrews Sisters"
+       },
+       {
+        "key": "mbid:6f8a76dd-09b5-453b-9c0c-78c552ddd4b6",
+        "name": "Vic Schoen and His Orchestra"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:2437980f-513a-44fc-80f1-b90d9d7fcf8f",
+        "name": "Bing Crosby"
+       },
+       {
+        "key": "mbid:f5f22a9c-a00c-49f9-8123-329b632da79c",
+        "name": "The Andrews Sisters"
+       },
+       {
+        "key": "mbid:9a45bf2f-66aa-4151-893f-d18a91986677",
+        "name": "Vic Schoen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

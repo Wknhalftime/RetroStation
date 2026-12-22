@@ -1,0 +1,66 @@
+{
+ "id": "0db07870-5308-4c06-8e69-98f287171cb0",
+ "name": "NICK PERRI/UNDERGROUND THIEVES",
+ "plays": 61,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nick",
+   "perri",
+   "underground",
+   "thieves"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f6fe6f58-bd28-411f-8df1-b13210cc9639",
+      "name": "Nick Perri & the Underground Thieves"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "feeling good",
+    "acts": 1,
+    "holder": "mbid:2944824d-4c26-476f-a981-be849081942f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f6fe6f58-bd28-411f-8df1-b13210cc9639",
+        "name": "Nick Perri & the Underground Thieves"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

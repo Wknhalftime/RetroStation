@@ -1,0 +1,91 @@
+{
+ "id": "e58f27c1-a957-4d11-b271-ec2d2623d4ac",
+ "name": "BLOSSOM DEARIE",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blossom",
+   "dearie"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6d3e8d4d-c0c9-4208-87d8-900ab1134b1b",
+      "name": "Blossom Dearie"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "im hip",
+    "acts": 1,
+    "holder": "mbid:f5e31fda-bbf5-4ab6-8194-bcc9209b53f8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6d3e8d4d-c0c9-4208-87d8-900ab1134b1b",
+        "name": "Blossom Dearie"
+       }
+      ],
+      "hits": 11
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6d3e8d4d-c0c9-4208-87d8-900ab1134b1b",
+        "name": "Blossom Dearie"
+       },
+       {
+        "key": "mbid:63c632ff-b69f-4af5-b39b-bc9cd3bb68a3",
+        "name": "Phillip Scorgie"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "on broadway",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6d3e8d4d-c0c9-4208-87d8-900ab1134b1b",
+        "name": "Blossom Dearie"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

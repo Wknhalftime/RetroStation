@@ -1,0 +1,85 @@
+{
+ "id": "42f5d387-cec3-473d-b16a-a61be8e88782",
+ "name": "BAUHAUS",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bauhaus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0688add2-c282-4ee2-ba61-223ffdb3c201",
+      "name": "Bauhaus"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bela lugosis dead",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0688add2-c282-4ee2-ba61-223ffdb3c201",
+        "name": "Bauhaus"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "shes in parties",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0688add2-c282-4ee2-ba61-223ffdb3c201",
+        "name": "Bauhaus"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:7b3e04bb-c4bb-4e7b-aa17-65ed5ca4925d",
+        "name": "Bauhaus"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

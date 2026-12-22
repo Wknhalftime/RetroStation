@@ -1,0 +1,34 @@
+{
+ "id": "a857a756-e287-4752-9a46-d8a0e4bbc025",
+ "name": "DR. DYKE & CINNAMON COWBOYS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dr",
+   "dyke",
+   "cinnamon",
+   "cowboys"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "smells like christmas spirit",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

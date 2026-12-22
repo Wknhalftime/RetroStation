@@ -1,0 +1,99 @@
+{
+ "id": "d6abcf32-e530-4ffa-9e6c-835e9918d896",
+ "name": "MARTY ROBBINS",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "sweep_made",
+ "labels": {
+  "mbid:2c2add7c-9a99-4812-a20e-870d331f01fd": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "marty",
+   "robbins"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2c2add7c-9a99-4812-a20e-870d331f01fd",
+      "name": "Marty Robbins"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "el paso",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c2add7c-9a99-4812-a20e-870d331f01fd",
+        "name": "Marty Robbins"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "a white sport coat and a",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "ballad of the alamo",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2c2add7c-9a99-4812-a20e-870d331f01fd",
+        "name": "Marty Robbins"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:d43d12a1-2dc9-4257-a2fd-0a3bb1081b86",
+        "name": "Johnny Cash"
+       },
+       {
+        "key": "mbid:2c2add7c-9a99-4812-a20e-870d331f01fd",
+        "name": "Marty Robbins"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "59be2878-5278-4ae4-8e58-88de6fe915ca",
+ "name": "PHOEBE SNOW",
+ "plays": 74,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "phoebe",
+   "snow"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d3986756-f1dd-4635-9510-2d116c0deddd",
+      "name": "Phoebe Snow"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "poetry man",
+    "acts": 1,
+    "holder": "artist:d92fcfbd-82be-4b66-b457-ccc19471a5b9",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d3986756-f1dd-4635-9510-2d116c0deddd",
+        "name": "Phoebe Snow"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   },
+   {
+    "title": "san francisco bay blues",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d3986756-f1dd-4635-9510-2d116c0deddd",
+        "name": "Phoebe Snow"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

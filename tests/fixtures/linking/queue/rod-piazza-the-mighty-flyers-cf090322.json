@@ -1,0 +1,34 @@
+{
+ "id": "cf090322-d73b-47fb-92df-d17fbe030af6",
+ "name": "ROD PIAZZA & THE MIGHTY FLYERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rod",
+   "piazza",
+   "mighty",
+   "flyers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "who knows whats goin on",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

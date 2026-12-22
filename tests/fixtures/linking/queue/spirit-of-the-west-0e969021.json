@@ -1,0 +1,77 @@
+{
+ "id": "0e969021-6210-4e5e-881f-7f097ae91d8a",
+ "name": "SPIRIT OF THE WEST",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "spirit",
+   "of",
+   "west"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1f3c32a0-0454-4ebc-9d85-27b52ae4154c",
+      "name": "Spirit of the West"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "and if venice is sinking",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1f3c32a0-0454-4ebc-9d85-27b52ae4154c",
+        "name": "Spirit of the West"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1f3c32a0-0454-4ebc-9d85-27b52ae4154c",
+        "name": "Spirit of the West"
+       },
+       {
+        "key": "mbid:32460ab0-4f5e-4ac1-aa49-1e050339a996",
+        "name": "Vancouver Symphony Orchestra"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

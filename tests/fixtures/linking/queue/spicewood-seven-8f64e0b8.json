@@ -1,0 +1,32 @@
+{
+ "id": "8f64e0b8-7acb-48aa-a5d4-b790c79fbffc",
+ "name": "SPICEWOOD SEVEN",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "spicewood",
+   "seven"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "21 guns",
+    "acts": 1,
+    "holder": "mbid:084308bd-1654-436f-ba03-df6697104e19",
+    "hits": []
+   }
+  ]
+ }
+}

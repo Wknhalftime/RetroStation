@@ -1,0 +1,80 @@
+{
+ "id": "2423e033-5d8d-43eb-a31c-cf7bfb5d66c6",
+ "name": "HONEY CONE",
+ "plays": 246,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:570938b4-8fe5-44f9-ab43-9438feb03c6f": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "honey",
+   "cone"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:570938b4-8fe5-44f9-ab43-9438feb03c6f",
+      "name": "Honey Cone"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "want ads",
+    "acts": 1,
+    "holder": "mbid:c0cd3de7-4654-482b-913b-6fd7dc4ce9a4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:570938b4-8fe5-44f9-ab43-9438feb03c6f",
+        "name": "Honey Cone"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "stick up",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:570938b4-8fe5-44f9-ab43-9438feb03c6f",
+        "name": "Honey Cone"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

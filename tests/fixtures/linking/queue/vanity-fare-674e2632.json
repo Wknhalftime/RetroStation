@@ -1,0 +1,62 @@
+{
+ "id": "674e2632-e55f-4978-935a-19e4d1a7b665",
+ "name": "VANITY FARE",
+ "plays": 237,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "vanity",
+   "fare"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b702f87c-d13d-441b-b33a-2e0a6ac51b92",
+      "name": "Vanity Fare"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hitchin a ride",
+    "acts": 1,
+    "holder": "mbid:084308bd-1654-436f-ba03-df6697104e19",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b702f87c-d13d-441b-b33a-2e0a6ac51b92",
+        "name": "Vanity Fare"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

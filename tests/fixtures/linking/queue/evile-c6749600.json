@@ -1,0 +1,76 @@
+{
+ "id": "c6749600-e9a7-4415-b129-2aeeec9e5e96",
+ "name": "EVILE",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "evile"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5540499f-8ab5-404f-a781-e959b1dc2778",
+      "name": "Evile"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "enter the grave",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5540499f-8ab5-404f-a781-e959b1dc2778",
+        "name": "Evile"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "cemetery gates",
+    "acts": 1,
+    "holder": "mbid:541f16f5-ad7a-428e-af89-9fa1b16d3c9c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5540499f-8ab5-404f-a781-e959b1dc2778",
+        "name": "Evile"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

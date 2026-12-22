@@ -1,0 +1,78 @@
+{
+ "id": "3baf5f2e-c05f-4d06-a5be-9ca996f72d9f",
+ "name": "JOHNNY HORTON",
+ "plays": 22,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "horton"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:8736f41f-365e-42c7-a733-36c22e74c97e",
+      "name": "Johnny Horton"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "battle of new orleans",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8736f41f-365e-42c7-a733-36c22e74c97e",
+        "name": "Johnny Horton"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "north to alaska",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:8736f41f-365e-42c7-a733-36c22e74c97e",
+        "name": "Johnny Horton"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "f72927c1-307e-4bb3-b78d-46abbeb3c979",
+ "name": "BRENDAN BENSON",
+ "plays": 16,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brendan",
+   "benson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f1999057-4be4-40f5-bfc9-c33b362a94e5",
+      "name": "Brendan Benson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cold hands warm heart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f1999057-4be4-40f5-bfc9-c33b362a94e5",
+        "name": "Brendan Benson"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "spit it out",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f1999057-4be4-40f5-bfc9-c33b362a94e5",
+        "name": "Brendan Benson"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

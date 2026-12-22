@@ -1,0 +1,73 @@
+{
+ "id": "e6000fdd-81a1-49f6-8d97-1a26b8a393e0",
+ "name": "PROBOT",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "probot"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e61baf26-04fe-4f07-8f2a-c1ecbf7ca4c1",
+      "name": "Probot"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "shake your blood",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e61baf26-04fe-4f07-8f2a-c1ecbf7ca4c1",
+        "name": "Probot"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e61baf26-04fe-4f07-8f2a-c1ecbf7ca4c1",
+        "name": "Probot"
+       },
+       {
+        "key": "mbid:e3ea6186-7523-48de-8437-bac91bc47829",
+        "name": "Lemmy Kilmister"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

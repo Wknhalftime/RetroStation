@@ -1,0 +1,29 @@
+{
+ "id": "a34a611a-7f7b-4022-8189-412635ec82f3",
+ "name": "Frozen Crown vs Goo Goo Dolls",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frozen",
+   "crown",
+   "vs",
+   "goo",
+   "goo",
+   "dolls"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

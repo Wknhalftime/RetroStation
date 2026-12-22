@@ -1,0 +1,95 @@
+{
+ "id": "8edcfdef-57fb-4271-8d74-550acf6dfd2f",
+ "name": "SHINY TOY GUNS",
+ "plays": 63,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ad61e25e-5516-41e1-b60d-744e8220986e": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shiny",
+   "toy",
+   "guns"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad61e25e-5516-41e1-b60d-744e8220986e",
+      "name": "Shiny Toy Guns"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "le disko",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad61e25e-5516-41e1-b60d-744e8220986e",
+        "name": "Shiny Toy Guns"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "dont cry out",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad61e25e-5516-41e1-b60d-744e8220986e",
+        "name": "Shiny Toy Guns"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:ad61e25e-5516-41e1-b60d-744e8220986e",
+        "name": "Shiny Toy Guns"
+       },
+       {
+        "key": "mbid:8fc89a2c-d01a-41ae-a6fc-d7e7300d8ee5",
+        "name": "The Teenagers"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

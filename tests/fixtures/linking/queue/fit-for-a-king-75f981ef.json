@@ -1,0 +1,99 @@
+{
+ "id": "75f981ef-1e1a-421e-8592-eb3d50e6a1bf",
+ "name": "FIT FOR A KING",
+ "plays": 69,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fit",
+   "for",
+   "king"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6eaab7b4-f2cb-4c80-9b36-7e7d5c2fa8c5",
+      "name": "Fit for a King"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "keeping secrets",
+      "acts": 2
+     },
+     {
+      "title": "breaking the mirror",
+      "acts": 1
+     },
+     {
+      "title": "falling through the sky",
+      "acts": 1
+     },
+     {
+      "title": "locked in my head",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:6eaab7b4-f2cb-4c80-9b36-7e7d5c2fa8c5",
+      "name": "Fit for a King"
+     },
+     {
+      "key": "mbid:c2e7d4ac-5e30-4b55-99b7-e49d99fd7c63",
+      "name": "The Plot in You"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "plot",
+      "in",
+      "you"
+     ],
+     "bystanders": [
+      "mbid:c2e7d4ac-5e30-4b55-99b7-e49d99fd7c63"
+     ]
+    },
+    "library_titles": [
+     {
+      "title": "technium",
+      "acts": 2
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

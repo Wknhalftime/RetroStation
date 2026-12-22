@@ -1,0 +1,76 @@
+{
+ "id": "cb17ff21-0c8a-4d34-88bd-a67696bfca93",
+ "name": "FOALS",
+ "plays": 30,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "foals"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6a65d878-fcd0-42cf-aff9-ca1d636a8bcc",
+      "name": "Foals"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "my number",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6a65d878-fcd0-42cf-aff9-ca1d636a8bcc",
+        "name": "Foals"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   },
+   {
+    "title": "mountain at my gates",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6a65d878-fcd0-42cf-aff9-ca1d636a8bcc",
+        "name": "Foals"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

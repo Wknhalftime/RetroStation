@@ -1,0 +1,76 @@
+{
+ "id": "02b0133b-5d2a-4537-9cec-5acd53c6b241",
+ "name": "EMPHATIC",
+ "plays": 79,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "emphatic"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:df6b9281-32a0-408b-9e4b-7d7e707e4894",
+      "name": "Emphatic"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "get paid",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:df6b9281-32a0-408b-9e4b-7d7e707e4894",
+        "name": "Emphatic"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "put down the drink",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:df6b9281-32a0-408b-9e4b-7d7e707e4894",
+        "name": "Emphatic"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "302fb243-68ff-4841-adc7-aec3665f355b",
+ "name": "AL ANDERSON",
+ "plays": 16,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:c7f31e82-eaab-4c54-84b6-a2f57f311f3a": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "al",
+   "anderson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c7f31e82-eaab-4c54-84b6-a2f57f311f3a",
+      "name": "Al Anderson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blues about you baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c7f31e82-eaab-4c54-84b6-a2f57f311f3a",
+        "name": "Al Anderson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "love make a fool of me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c7f31e82-eaab-4c54-84b6-a2f57f311f3a",
+        "name": "Al Anderson"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "0e3cfcb0-8507-4324-86b8-f4dceb6af5f5",
+ "name": "SHAGGY/JANET",
+ "plays": 835,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "shaggy",
+   "janet"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fc63d806-ca89-4ea3-a404-ee6de695743f",
+      "name": "Shaggy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "luv me luv me",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:fc63d806-ca89-4ea3-a404-ee6de695743f",
+      "name": "Shaggy"
+     },
+     {
+      "key": "mbid:6be2828f-6c0d-4059-99d4-fa18acf1a296",
+      "name": "Janet Jackson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jackson"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "luv me luv me",
+    "acts": 1,
+    "holder": "mbid:fc63d806-ca89-4ea3-a404-ee6de695743f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fc63d806-ca89-4ea3-a404-ee6de695743f",
+        "name": "Shaggy"
+       },
+       {
+        "key": "mbid:6be2828f-6c0d-4059-99d4-fa18acf1a296",
+        "name": "Janet Jackson"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

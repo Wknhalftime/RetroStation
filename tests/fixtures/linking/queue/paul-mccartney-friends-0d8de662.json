@@ -1,0 +1,39 @@
+{
+ "id": "0d8de662-bab1-4d1c-9196-b5d1c23bd97e",
+ "name": "PAUL MCCARTNEY/FRIENDS",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "paul",
+   "mccartney",
+   "friends"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "cosmically conscious live",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "all you need is love",
+    "acts": 2,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

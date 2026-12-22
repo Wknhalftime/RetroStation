@@ -1,0 +1,68 @@
+{
+ "id": "cc3a8483-a945-4cd5-b45a-ae0b0085fd52",
+ "name": "Agoraphobic Nosebleed",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "agoraphobic",
+   "nosebleed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:62aef01b-e0f3-4545-a0b4-29cb3670de0f",
+      "name": "Agoraphobic Nosebleed"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "first national stem cell and clone",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:62aef01b-e0f3-4545-a0b4-29cb3670de0f",
+        "name": "Agoraphobic Nosebleed"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "kill theme for american apesht",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

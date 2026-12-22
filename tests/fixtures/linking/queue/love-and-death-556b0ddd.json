@@ -1,0 +1,78 @@
+{
+ "id": "556b0ddd-bab2-4141-a458-6c19f27be884",
+ "name": "LOVE AND DEATH",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "love",
+   "death"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c29b667e-9895-41d2-b5a5-1817050ce0bc",
+      "name": "Love and Death"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "whip it",
+    "acts": 1,
+    "holder": "mbid:d2db1078-c170-4e22-b261-14f3ad60a690",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c29b667e-9895-41d2-b5a5-1817050ce0bc",
+        "name": "Love and Death"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "chemicals",
+    "acts": 1,
+    "holder": "mbid:66f0dcaa-1680-4ef3-9b63-8b2ac24d0b58",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c29b667e-9895-41d2-b5a5-1817050ce0bc",
+        "name": "Love and Death"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

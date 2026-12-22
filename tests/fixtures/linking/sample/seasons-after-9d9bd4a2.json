@@ -1,0 +1,80 @@
+{
+ "id": "9d9bd4a2-7015-444a-be5d-8a628193d80a",
+ "name": "SEASONS AFTER",
+ "plays": 286,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:58e0a36c-5b60-4eef-a725-c86f73242567": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "seasons",
+   "after"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:58e0a36c-5b60-4eef-a725-c86f73242567",
+      "name": "Seasons After"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cry little sister",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:58e0a36c-5b60-4eef-a725-c86f73242567",
+        "name": "Seasons After"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "fighter",
+    "acts": 1,
+    "holder": "mbid:b202beb7-99bd-47e7-8b72-195c8d72ebdd",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:58e0a36c-5b60-4eef-a725-c86f73242567",
+        "name": "Seasons After"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

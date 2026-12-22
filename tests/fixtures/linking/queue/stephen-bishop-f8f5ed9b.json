@@ -1,0 +1,91 @@
+{
+ "id": "f8f5ed9b-8bf6-4a44-8693-e6e38d13f078",
+ "name": "STEPHEN BISHOP",
+ "plays": 55,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stephen",
+   "bishop"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:6cf4f18c-2455-47ed-9f6c-953e2f107406",
+      "name": "Stephen Bishop"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "it might be you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6cf4f18c-2455-47ed-9f6c-953e2f107406",
+        "name": "Stephen Bishop"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6cf4f18c-2455-47ed-9f6c-953e2f107406",
+        "name": "Stephen Bishop"
+       },
+       {
+        "key": "mbid:7915b61a-da59-4e4e-83d3-bde7a24bd1ba",
+        "name": "Dave Grusin"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "save it for a rainy day",
+    "acts": 1,
+    "holder": "mbid:24ed5b09-02b1-47fe-bd83-6fa5270039b0",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:6cf4f18c-2455-47ed-9f6c-953e2f107406",
+        "name": "Stephen Bishop"
+       }
+      ],
+      "hits": 12
+     }
+    ]
+   }
+  ]
+ }
+}

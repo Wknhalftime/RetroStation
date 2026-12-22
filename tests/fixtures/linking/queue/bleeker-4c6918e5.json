@@ -1,0 +1,76 @@
+{
+ "id": "4c6918e5-f43e-44f2-b8dd-8de6cac07eb7",
+ "name": "BLEEKER",
+ "plays": 13,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "bleeker"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a91b7ae6-2317-40a9-b0d1-1ff0093679c0",
+      "name": "Bleeker"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "highway",
+    "acts": 1,
+    "holder": "mbid:78e98e0e-f873-4e5e-b4b7-88b7293fd713",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a91b7ae6-2317-40a9-b0d1-1ff0093679c0",
+        "name": "Bleeker"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "wheres your money",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a91b7ae6-2317-40a9-b0d1-1ff0093679c0",
+        "name": "Bleeker"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

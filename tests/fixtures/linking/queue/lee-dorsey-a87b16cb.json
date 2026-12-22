@@ -1,0 +1,78 @@
+{
+ "id": "a87b16cb-9a7a-4229-b773-7f987a62f1cf",
+ "name": "LEE DORSEY",
+ "plays": 46,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lee",
+   "dorsey"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:23388f69-9c11-44a6-b832-b9071db3423e",
+      "name": "Lee Dorsey"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "working in the coal mine",
+    "acts": 1,
+    "holder": "mbid:d2db1078-c170-4e22-b261-14f3ad60a690",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:23388f69-9c11-44a6-b832-b9071db3423e",
+        "name": "Lee Dorsey"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "ya ya",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:23388f69-9c11-44a6-b832-b9071db3423e",
+        "name": "Lee Dorsey"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

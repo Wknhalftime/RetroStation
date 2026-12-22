@@ -1,0 +1,76 @@
+{
+ "id": "220b9ce4-1e61-42e8-8922-7945ff67eba9",
+ "name": "SYLVERS",
+ "plays": 365,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sylvers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:70d1c02b-7349-4555-a9fc-9e85e4eaca49",
+      "name": "The Sylvers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "boogie fever",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:70d1c02b-7349-4555-a9fc-9e85e4eaca49",
+        "name": "The Sylvers"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   },
+   {
+    "title": "hot line",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:70d1c02b-7349-4555-a9fc-9e85e4eaca49",
+        "name": "The Sylvers"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

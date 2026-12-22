@@ -1,0 +1,74 @@
+{
+ "id": "34d44143-2150-47c8-819f-c3a66698aa70",
+ "name": "MERLE HAGGARD/WILLIE NELSON",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "merle",
+   "haggard",
+   "willie",
+   "nelson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:deb2448c-6fdf-4d31-921e-757630515dbd",
+      "name": "Merle Haggard"
+     },
+     {
+      "key": "mbid:668fd73c-bf54-4310-a139-305517f05311",
+      "name": "Willie Nelson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "poncho and lefty",
+    "acts": 1,
+    "holder": "mbid:35ef61ca-43db-4772-ba27-0489e9ebcb69",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:deb2448c-6fdf-4d31-921e-757630515dbd",
+        "name": "Merle Haggard"
+       },
+       {
+        "key": "mbid:668fd73c-bf54-4310-a139-305517f05311",
+        "name": "Willie Nelson"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "743f5ee7-8e51-4d75-bddf-5bcbb7e05a96",
+ "name": "CARNIE/WENDY WILSON",
+ "plays": 41,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "carnie",
+   "wendy",
+   "wilson"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1af27d2a-6cba-4bc0-bf09-9b8f09c913c9",
+      "name": "Carnie Wilson"
+     },
+     {
+      "key": "mbid:50db26f3-5438-422f-8259-e27bc67e20da",
+      "name": "Wendy Wilson"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "wilson"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hey santa",
+    "acts": 1,
+    "holder": "mbid:59697478-d3ee-4525-a1f0-228758919094",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1af27d2a-6cba-4bc0-bf09-9b8f09c913c9",
+        "name": "Carnie Wilson"
+       },
+       {
+        "key": "mbid:50db26f3-5438-422f-8259-e27bc67e20da",
+        "name": "Wendy Wilson"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "b15f064b-b507-4892-97c6-c19e47e56f20",
+ "name": "TUCK & PATTI",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tuck",
+   "patti"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:7ed8ab11-74e7-4ecc-beaf-73feb3ab6c44",
+      "name": "Tuck & Patti"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "learning how to fly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ed8ab11-74e7-4ecc-beaf-73feb3ab6c44",
+        "name": "Tuck & Patti"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "lets stay together",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:7ed8ab11-74e7-4ecc-beaf-73feb3ab6c44",
+        "name": "Tuck & Patti"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

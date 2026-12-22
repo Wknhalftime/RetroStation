@@ -1,0 +1,80 @@
+{
+ "id": "717b3be4-dd89-4723-867b-06c068eb1095",
+ "name": "JAY FARRAR",
+ "plays": 62,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:2d50057a-5541-4b1a-990d-92d3698e7ba5": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jay",
+   "farrar"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2d50057a-5541-4b1a-990d-92d3698e7ba5",
+      "name": "Jay Farrar"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "clear day thunder",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d50057a-5541-4b1a-990d-92d3698e7ba5",
+        "name": "Jay Farrar"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "voodoo candle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2d50057a-5541-4b1a-990d-92d3698e7ba5",
+        "name": "Jay Farrar"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "3f65a02e-a7ce-4ebc-a735-f87a036e61be",
+ "name": "SUN KIL MOON",
+ "plays": 11,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:ef2c6449-d02b-415b-ad8c-c14c08266552": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sun",
+   "kil",
+   "moon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ef2c6449-d02b-415b-ad8c-c14c08266552",
+      "name": "Sun Kil Moon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lily and parrots",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef2c6449-d02b-415b-ad8c-c14c08266552",
+        "name": "Sun Kil Moon"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "salvador sanchez",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef2c6449-d02b-415b-ad8c-c14c08266552",
+        "name": "Sun Kil Moon"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

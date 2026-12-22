@@ -1,0 +1,68 @@
+{
+ "id": "fe65e3a2-fe34-46ea-91a4-1049848f0d05",
+ "name": "LES COOPER & THE SOUL ROCKERS",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "les",
+   "cooper",
+   "soul",
+   "rockers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cc5b04b7-e29c-4e9a-ba37-85e8f830394e",
+      "name": "Les Cooper & His Soul Rockers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "his"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "wiggle wobble",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cc5b04b7-e29c-4e9a-ba37-85e8f830394e",
+        "name": "Les Cooper & His Soul Rockers"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

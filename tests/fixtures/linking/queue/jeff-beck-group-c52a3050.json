@@ -1,0 +1,77 @@
+{
+ "id": "c52a3050-c0c5-448e-b650-251d933bccf1",
+ "name": "JEFF BECK GROUP",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jeff",
+   "beck",
+   "group"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:a6339659-c879-4f88-9908-206d47963e29",
+      "name": "Jeff Beck Group"
+     },
+     {
+      "key": "mbid:a35237a0-4f47-40a6-b6f3-1e786db23402",
+      "name": "Rod Stewart"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "rod",
+      "stewart"
+     ],
+     "bystanders": [
+      "mbid:a35237a0-4f47-40a6-b6f3-1e786db23402"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "ive been drinking",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:a6339659-c879-4f88-9908-206d47963e29",
+        "name": "Jeff Beck Group"
+       },
+       {
+        "key": "mbid:a35237a0-4f47-40a6-b6f3-1e786db23402",
+        "name": "Rod Stewart"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

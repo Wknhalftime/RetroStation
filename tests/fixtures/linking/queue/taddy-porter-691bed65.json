@@ -1,0 +1,78 @@
+{
+ "id": "691bed65-4306-421e-aa26-8ab2a7942f39",
+ "name": "TADDY PORTER",
+ "plays": 7,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "taddy",
+   "porter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:f7ab8d51-f4c7-4d97-80cc-528a44a414f2",
+      "name": "Taddy Porter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "big enough",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f7ab8d51-f4c7-4d97-80cc-528a44a414f2",
+        "name": "Taddy Porter"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "i gotta love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:f7ab8d51-f4c7-4d97-80cc-528a44a414f2",
+        "name": "Taddy Porter"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

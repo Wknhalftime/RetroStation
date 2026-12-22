@@ -1,0 +1,91 @@
+{
+ "id": "c6a603fb-42ed-42fa-bdc0-f9a00647c903",
+ "name": "MOCEAN WORKER",
+ "plays": 131,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mocean",
+   "worker"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:537a61fa-83cc-44da-831c-07477cb108e4",
+      "name": "Mocean Worker"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "chick a boom boom boom",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:537a61fa-83cc-44da-831c-07477cb108e4",
+        "name": "Mocean Worker"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:537a61fa-83cc-44da-831c-07477cb108e4",
+        "name": "Mocean Worker"
+       },
+       {
+        "key": "mbid:9dddb428-ab9c-4a7d-8d97-d805839a4f73",
+        "name": "David “Fathead” Newman"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tres tres chic",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:537a61fa-83cc-44da-831c-07477cb108e4",
+        "name": "Mocean Worker"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "3aa9f6d3-ee4a-4621-9c14-1f9a4fd5c78f",
+ "name": "KEVN KINNEY",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kevn",
+   "kinney"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:56a88f9d-23a5-4bbf-861b-2a3bb7f00d95",
+      "name": "Kevn Kinney"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "broken hearts and auto parts",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:56a88f9d-23a5-4bbf-861b-2a3bb7f00d95",
+        "name": "Kevn Kinney"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "macdougal blues",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:56a88f9d-23a5-4bbf-861b-2a3bb7f00d95",
+        "name": "Kevn Kinney"
+       }
+      ],
+      "hits": 3
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:30323eb0-65e9-423c-89de-c11b4df314e2",
+        "name": "Kevn Kinney and The Roamin' Countrymen"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:56a88f9d-23a5-4bbf-861b-2a3bb7f00d95",
+        "name": "Kevn Kinney"
+       },
+       {
+        "key": "mbid:a5c3b4f7-8477-4885-be59-982911eadf46",
+        "name": "The Musical Kings"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

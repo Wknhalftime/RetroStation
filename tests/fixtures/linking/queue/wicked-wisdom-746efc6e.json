@@ -1,0 +1,78 @@
+{
+ "id": "746efc6e-1ad0-417e-97f3-678f5622fa21",
+ "name": "WICKED WISDOM",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "wicked",
+   "wisdom"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6a477a0-b95c-4e56-a4b5-2b6043323956",
+      "name": "Wicked Wisdom"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bleed all over me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6a477a0-b95c-4e56-a4b5-2b6043323956",
+        "name": "Wicked Wisdom"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "something inside of me",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6a477a0-b95c-4e56-a4b5-2b6043323956",
+        "name": "Wicked Wisdom"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

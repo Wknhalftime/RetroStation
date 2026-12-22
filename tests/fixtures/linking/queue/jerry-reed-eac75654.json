@@ -1,0 +1,91 @@
+{
+ "id": "eac75654-2288-4138-b0d5-db77fd04c560",
+ "name": "JERRY REED",
+ "plays": 105,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jerry",
+   "reed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:44419ff2-0251-49ba-933b-b09733ff9adb",
+      "name": "Jerry Reed"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "when youre hot youre hot",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:44419ff2-0251-49ba-933b-b09733ff9adb",
+        "name": "Jerry Reed"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   },
+   {
+    "title": "east bound and down",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:44419ff2-0251-49ba-933b-b09733ff9adb",
+        "name": "Jerry Reed"
+       }
+      ],
+      "hits": 22
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:44419ff2-0251-49ba-933b-b09733ff9adb",
+        "name": "Jerry Reed"
+       },
+       {
+        "key": "mbid:97109b17-78fd-4425-808a-bde0a027f19d",
+        "name": "Bill Justis"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "8bba840a-34c9-40f5-aa1e-5da0fd40d589",
+ "name": "NASHVILLE PUSSY",
+ "plays": 11,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "nashville",
+   "pussy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:45d29fa5-6e8e-4e40-a519-2217f332bcac",
+      "name": "Nashville Pussy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "speed machine",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:45d29fa5-6e8e-4e40-a519-2217f332bcac",
+        "name": "Nashville Pussy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "going down swinging",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:45d29fa5-6e8e-4e40-a519-2217f332bcac",
+        "name": "Nashville Pussy"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

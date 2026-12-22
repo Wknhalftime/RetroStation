@@ -1,0 +1,102 @@
+{
+ "id": "24f52aaf-c805-4720-a6fe-c682dfb2849a",
+ "name": "Dog Fashion Disco w/ Serj Tankian",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dog",
+   "fashion",
+   "disco",
+   "w",
+   "serj",
+   "tankian"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1061b529-0a78-4420-a445-66a7e20e407e",
+      "name": "Dog Fashion Disco"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "mushroom cult",
+      "acts": 1
+     }
+    ]
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:1061b529-0a78-4420-a445-66a7e20e407e",
+      "name": "Dog Fashion Disco"
+     },
+     {
+      "key": "mbid:e471b63c-c3b5-4f62-a971-cd0b2273838f",
+      "name": "Serj Tankian"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      4,
+      5
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mushroom cult",
+    "acts": 1,
+    "holder": "mbid:1061b529-0a78-4420-a445-66a7e20e407e",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1061b529-0a78-4420-a445-66a7e20e407e",
+        "name": "Dog Fashion Disco"
+       },
+       {
+        "key": "mbid:e471b63c-c3b5-4f62-a971-cd0b2273838f",
+        "name": "Serj Tankian"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

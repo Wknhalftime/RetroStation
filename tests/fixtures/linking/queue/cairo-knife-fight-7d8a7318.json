@@ -1,0 +1,26 @@
+{
+ "id": "7d8a7318-6c31-4de5-8e14-a757e82d9eee",
+ "name": "CAIRO KNIFE FIGHT",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cairo",
+   "knife",
+   "fight"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

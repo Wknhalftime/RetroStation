@@ -1,0 +1,78 @@
+{
+ "id": "5a9a0608-84dc-4683-9a9e-076405869980",
+ "name": "FRANK BLACK",
+ "plays": 40,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frank",
+   "black"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:98a35a4d-a845-4282-bc7c-5679f2bb9bd2",
+      "name": "Frank Black"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "if your poison gets you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:98a35a4d-a845-4282-bc7c-5679f2bb9bd2",
+        "name": "Frank Black"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "i burn today",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:98a35a4d-a845-4282-bc7c-5679f2bb9bd2",
+        "name": "Frank Black"
+       }
+      ],
+      "hits": 11
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "id": "caf3340f-db3b-4027-8128-919132ef53f6",
+ "name": "CONTROLLER.CONTROLLER",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "controllercontroller"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3b496254-6d46-46be-b7f2-1297e1e54622",
+      "name": "controller.controller"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "heavy as a heart",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3b496254-6d46-46be-b7f2-1297e1e54622",
+        "name": "controller.controller"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "straight in your head",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

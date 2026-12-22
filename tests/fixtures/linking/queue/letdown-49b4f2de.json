@@ -1,0 +1,60 @@
+{
+ "id": "49b4f2de-b9a1-4b4b-a7e9-8cb08a3dd7e6",
+ "name": "LETDOWN.",
+ "plays": 241,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "letdown"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ef372e3a-e738-4e03-b4a9-0d6165c1181b",
+      "name": "Letdown."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "do it for the love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ef372e3a-e738-4e03-b4a9-0d6165c1181b",
+        "name": "Letdown."
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

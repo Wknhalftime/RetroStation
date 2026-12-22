@@ -1,0 +1,80 @@
+{
+ "id": "a175fcb6-01a1-4a56-b7a3-6e56cda30896",
+ "name": "MOON TOOTH",
+ "plays": 6,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:5848b3d6-1977-4339-bb3c-514212081933": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "moon",
+   "tooth"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5848b3d6-1977-4339-bb3c-514212081933",
+      "name": "Moon Tooth"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "is",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5848b3d6-1977-4339-bb3c-514212081933",
+        "name": "Moon Tooth"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "awe at all angles",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5848b3d6-1977-4339-bb3c-514212081933",
+        "name": "Moon Tooth"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

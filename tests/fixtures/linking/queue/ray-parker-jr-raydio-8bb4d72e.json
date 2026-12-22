@@ -1,0 +1,100 @@
+{
+ "id": "8bb4d72e-c6a6-4e87-9297-86536350242a",
+ "name": "RAY PARKER JR. & RAYDIO",
+ "plays": 262,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ray",
+   "parker",
+   "jr",
+   "raydio"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:af9c073c-f230-4527-8fcd-2338fe1e129e",
+      "name": "Ray Parker Jr."
+     },
+     {
+      "key": "mbid:f33514b5-2be7-4a86-91ba-39d1c295cace",
+      "name": "Raydio"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "you cant change that",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af9c073c-f230-4527-8fcd-2338fe1e129e",
+        "name": "Ray Parker Jr."
+       },
+       {
+        "key": "mbid:f33514b5-2be7-4a86-91ba-39d1c295cace",
+        "name": "Raydio"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   },
+   {
+    "title": "a woman needs love just",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "that old song",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:af9c073c-f230-4527-8fcd-2338fe1e129e",
+        "name": "Ray Parker Jr."
+       },
+       {
+        "key": "mbid:f33514b5-2be7-4a86-91ba-39d1c295cace",
+        "name": "Raydio"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

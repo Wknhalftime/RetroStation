@@ -1,0 +1,62 @@
+{
+ "id": "0569d0da-4870-4973-8dd2-d438a3de1d01",
+ "name": "MEL CARTER",
+ "plays": 271,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mel",
+   "carter"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:180701dd-ca0c-4d6b-b63c-483bf19f31ee",
+      "name": "Mel Carter"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hold me thrill me kiss me",
+    "acts": 1,
+    "holder": "mbid:a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:180701dd-ca0c-4d6b-b63c-483bf19f31ee",
+        "name": "Mel Carter"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "7d64ca55-bc6c-453e-972e-183a01dc9e99",
+ "name": "THE BLACK MOODS",
+ "plays": 14,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "black",
+   "moods"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d5a677a7-000e-47c6-afc7-61d146bd4706",
+      "name": "The Black Moods"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bad news",
+    "acts": 1,
+    "holder": "mbid:0743b15a-3c32-48c8-ad58-cb325350befa",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5a677a7-000e-47c6-afc7-61d146bd4706",
+        "name": "The Black Moods"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "whatcha got",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d5a677a7-000e-47c6-afc7-61d146bd4706",
+        "name": "The Black Moods"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

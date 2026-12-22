@@ -1,0 +1,57 @@
+{
+ "id": "87060b26-03cd-4329-adab-edc3d40e5d82",
+ "name": "Mastodon/Neil Fallon",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mastodon",
+   "neil",
+   "fallon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bc5e2ad6-0a4a-4d90-b911-e9a7e6861727",
+      "name": "Mastodon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "blood and thunder",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blood and thunder",
+    "acts": 1,
+    "holder": "mbid:bc5e2ad6-0a4a-4d90-b911-e9a7e6861727",
+    "hits": []
+   }
+  ]
+ }
+}

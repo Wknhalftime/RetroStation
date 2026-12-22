@@ -1,0 +1,78 @@
+{
+ "id": "ae53d5f9-f31c-4e73-92d4-88cde5e308b7",
+ "name": "SLEATER-KINNEY",
+ "plays": 7,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:e36e78eb-3ace-4acd-882c-16789e700ab7": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "sleater-kinney"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:e36e78eb-3ace-4acd-882c-16789e700ab7",
+      "name": "Sleater‐Kinney"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "step aside",
+    "acts": 1,
+    "holder": "mbid:948855db-9b21-4c84-9e98-46b5c976030f",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e36e78eb-3ace-4acd-882c-16789e700ab7",
+        "name": "Sleater‐Kinney"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "o2",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:e36e78eb-3ace-4acd-882c-16789e700ab7",
+        "name": "Sleater‐Kinney"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

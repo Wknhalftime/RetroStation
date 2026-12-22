@@ -1,0 +1,79 @@
+{
+ "id": "283a5c9c-9296-40f7-be3a-1d7af4252a2f",
+ "name": "BIG BROTHER & HOLDING COMPANY",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "big",
+   "brother",
+   "holding",
+   "company"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:3cf5a3be-25ef-4408-98fe-e66fee536be1",
+      "name": "Big Brother & the Holding Company"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i need a man to love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3cf5a3be-25ef-4408-98fe-e66fee536be1",
+        "name": "Big Brother & the Holding Company"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3cf5a3be-25ef-4408-98fe-e66fee536be1",
+        "name": "Big Brother & the Holding Company"
+       },
+       {
+        "key": "mbid:76c9a186-75bd-436a-85c0-823e3efddb7f",
+        "name": "Janis Joplin"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

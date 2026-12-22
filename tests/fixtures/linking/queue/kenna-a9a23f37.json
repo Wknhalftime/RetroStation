@@ -1,0 +1,72 @@
+{
+ "id": "a9a23f37-73ee-4816-8edf-7baf4b8e5565",
+ "name": "KENNA",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kenna"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9dcca4a2-2e05-4f94-9a02-cb97b1beed56",
+      "name": "Kenna"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "out of control state of emoti",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "freetime",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9dcca4a2-2e05-4f94-9a02-cb97b1beed56",
+        "name": "Kenna"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "hellbent",
+    "acts": 1,
+    "holder": "mbid:653f3412-63c8-4bd8-bce1-a33aaf93a837",
+    "hits": []
+   }
+  ]
+ }
+}

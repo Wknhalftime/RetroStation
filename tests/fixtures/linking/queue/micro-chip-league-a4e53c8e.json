@@ -1,0 +1,64 @@
+{
+ "id": "a4e53c8e-886c-4006-a813-eae48a889243",
+ "name": "MICRO CHIP LEAGUE",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "micro",
+   "chip",
+   "league"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9167c418-b6eb-4f65-8e55-a22371873370",
+      "name": "MCL"
+     }
+    ],
+    "fit": {
+     "explained": [],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "mcl"
+     ],
+     "bystanders": [
+      "mbid:9167c418-b6eb-4f65-8e55-a22371873370"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "new york",
+    "acts": 1,
+    "holder": "mbid:a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9167c418-b6eb-4f65-8e55-a22371873370",
+        "name": "MCL"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "23f7a7e7-35fa-4efc-ba4a-d005c06ef585",
+ "name": "JOHNNY CLEGG & SAVUKA",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "johnny",
+   "clegg",
+   "savuka"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:08e3c40b-dbec-49aa-96ff-e1ab37ae6aca",
+      "name": "Johnny Clegg and Savuka"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "cruel crazy beautiful world",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:08e3c40b-dbec-49aa-96ff-e1ab37ae6aca",
+        "name": "Johnny Clegg and Savuka"
+       }
+      ],
+      "hits": 8
+     }
+    ]
+   }
+  ]
+ }
+}

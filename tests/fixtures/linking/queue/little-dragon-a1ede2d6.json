@@ -1,0 +1,62 @@
+{
+ "id": "a1ede2d6-8c07-4dc1-8dec-a3366618e614",
+ "name": "LITTLE DRAGON",
+ "plays": 8,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "little",
+   "dragon"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c8a9ae11-63bf-409b-8bf3-a96b3712a2ff",
+      "name": "Little Dragon"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "strobe light",
+    "acts": 1,
+    "holder": "mbid:127f591a-7e27-4435-92db-0780f219f3a1",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c8a9ae11-63bf-409b-8bf3-a96b3712a2ff",
+        "name": "Little Dragon"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

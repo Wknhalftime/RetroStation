@@ -1,0 +1,25 @@
+{
+ "id": "6d7a9959-51fa-43ba-b33d-bf81e311303b",
+ "name": "MATCHBOOK ROMANCE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "matchbook",
+   "romance"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

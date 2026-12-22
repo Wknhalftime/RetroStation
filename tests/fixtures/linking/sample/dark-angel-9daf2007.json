@@ -1,0 +1,80 @@
+{
+ "id": "9daf2007-8b69-4fbf-9a10-0148e78a4895",
+ "name": "Dark Angel",
+ "plays": 13,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:1dd1f238-839c-4609-9bcb-5f866c82b3e8": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dark",
+   "angel"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1dd1f238-839c-4609-9bcb-5f866c82b3e8",
+      "name": "Dark Angel"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "darkness descends",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1dd1f238-839c-4609-9bcb-5f866c82b3e8",
+        "name": "Dark Angel"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "time does not heal",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1dd1f238-839c-4609-9bcb-5f866c82b3e8",
+        "name": "Dark Angel"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

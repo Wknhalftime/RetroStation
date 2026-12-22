@@ -1,0 +1,78 @@
+{
+ "id": "1837dca9-ed13-4911-a13b-558424dddfbf",
+ "name": "GIL SCOTT-HERON",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "gil",
+   "scott-heron"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b5b89643-c488-4f39-a302-25cab31084a5",
+      "name": "Gil Scott‐Heron"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "revolution will not be",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5b89643-c488-4f39-a302-25cab31084a5",
+        "name": "Gil Scott‐Heron"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "the bottle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b5b89643-c488-4f39-a302-25cab31084a5",
+        "name": "Gil Scott‐Heron"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

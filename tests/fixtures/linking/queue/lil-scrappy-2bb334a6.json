@@ -1,0 +1,79 @@
+{
+ "id": "2bb334a6-637e-4291-b4ed-5cc4e60e49d5",
+ "name": "LIL SCRAPPY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lil",
+   "scrappy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:77fafce8-a32f-4d42-bdce-266bbf913cee",
+      "name": "Lil Scrappy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "no problem",
+    "acts": 1,
+    "holder": "mbid:baaf92f5-f2b2-4f51-9723-abed41a257f8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:77fafce8-a32f-4d42-bdce-266bbf913cee",
+        "name": "Lil Scrappy"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:77fafce8-a32f-4d42-bdce-266bbf913cee",
+        "name": "Lil Scrappy"
+       },
+       {
+        "key": "mbid:a6a4c910-2b22-4a6f-aebe-805b176c47b8",
+        "name": "Fat Joe"
+       },
+       {
+        "key": "mbid:ea6b7199-901d-4c0e-8242-6d7bc2bf62b7",
+        "name": "Cam’ron"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

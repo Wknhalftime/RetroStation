@@ -1,0 +1,80 @@
+{
+ "id": "c0b359a2-65b9-4da6-8635-501219571de8",
+ "name": "EDDIE COCHRAN",
+ "plays": 123,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:17995d1c-5b3c-4ee9-98f5-105ee3b4ada1": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eddie",
+   "cochran"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:17995d1c-5b3c-4ee9-98f5-105ee3b4ada1",
+      "name": "Eddie Cochran"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "summertime blues",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17995d1c-5b3c-4ee9-98f5-105ee3b4ada1",
+        "name": "Eddie Cochran"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "cmon everybody",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:17995d1c-5b3c-4ee9-98f5-105ee3b4ada1",
+        "name": "Eddie Cochran"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "30475339-308c-4ea9-8398-73913d6bde43",
+ "name": "BUDDY GUY & JUNIOR WELLS",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "buddy",
+   "guy",
+   "junior",
+   "wells"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4336a134-d091-4e54-9967-c7c433db6d4e",
+      "name": "Buddy Guy"
+     },
+     {
+      "key": "mbid:5f526374-0e88-4508-a8d6-7f25c16cb2d8",
+      "name": "Junior Wells"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "t bone shuffle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4336a134-d091-4e54-9967-c7c433db6d4e",
+        "name": "Buddy Guy"
+       },
+       {
+        "key": "mbid:5f526374-0e88-4508-a8d6-7f25c16cb2d8",
+        "name": "Junior Wells"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "8a6b11e4-6941-48d9-b314-d203e0b7ad4f",
+ "name": "HAPPY MONDAYS",
+ "plays": 15,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:01f4fb92-6bf0-4de5-83dc-3fe194e763bf": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "happy",
+   "mondays"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:01f4fb92-6bf0-4de5-83dc-3fe194e763bf",
+      "name": "Happy Mondays"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "step on",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01f4fb92-6bf0-4de5-83dc-3fe194e763bf",
+        "name": "Happy Mondays"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "bobs yer uncle",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:01f4fb92-6bf0-4de5-83dc-3fe194e763bf",
+        "name": "Happy Mondays"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   }
+  ]
+ }
+}

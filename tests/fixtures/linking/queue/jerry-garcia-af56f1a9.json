@@ -1,0 +1,198 @@
+{
+ "id": "af56f1a9-ed2a-4cb9-bb7d-8f6064cb4824",
+ "name": "JERRY GARCIA",
+ "plays": 113,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jerry",
+   "garcia"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+      "name": "Jerry Garcia"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:3f7a73e5-cb7f-4488-bd7e-f5e26c87fe1b",
+      "name": "Jerry Garcia Band"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "band"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sugaree",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+        "name": "Jerry Garcia"
+       }
+      ],
+      "hits": 10
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:3f7a73e5-cb7f-4488-bd7e-f5e26c87fe1b",
+        "name": "Jerry Garcia Band"
+       }
+      ],
+      "hits": 9
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6faa7ca7-0d99-4a5e-bfa6-1fd5037520c6",
+        "name": "Grateful Dead"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "deal",
+    "acts": 1,
+    "holder": "mbid:6faa7ca7-0d99-4a5e-bfa6-1fd5037520c6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:3f7a73e5-cb7f-4488-bd7e-f5e26c87fe1b",
+        "name": "Jerry Garcia Band"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+        "name": "Jerry Garcia"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   },
+   {
+    "title": "bird song",
+    "acts": 1,
+    "holder": "mbid:6faa7ca7-0d99-4a5e-bfa6-1fd5037520c6",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+        "name": "Jerry Garcia"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+        "name": "Jerry Garcia"
+       },
+       {
+        "key": "mbid:b7c78183-8764-4532-b44b-dca69e99e4c8",
+        "name": "John Kahn"
+       }
+      ],
+      "hits": 4
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+        "name": "Jerry Garcia"
+       },
+       {
+        "key": "mbid:c8a63580-9e6b-4852-bf93-c09760035e76",
+        "name": "Bob Weir"
+       },
+       {
+        "key": "mbid:b7c78183-8764-4532-b44b-dca69e99e4c8",
+        "name": "John Kahn"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:e90f9815-221d-4e10-8675-e75c07988113",
+        "name": "David Crosby"
+       },
+       {
+        "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+        "name": "Jerry Garcia"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:1ecff755-607d-4130-9a8a-8873f27e5de5",
+        "name": "Jerry Garcia"
+       },
+       {
+        "key": "mbid:e9b419b5-ab8f-425c-8214-a7259e6efe10",
+        "name": "Robert Hunter"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

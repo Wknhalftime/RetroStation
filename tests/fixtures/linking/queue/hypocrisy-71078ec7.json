@@ -1,0 +1,76 @@
+{
+ "id": "71078ec7-5cff-46b2-b32e-cf44d9e32d41",
+ "name": "HYPOCRISY",
+ "plays": 6,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hypocrisy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:b1e23ada-a7eb-42d7-91ec-67a43bead43a",
+      "name": "Hypocrisy"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "taste the extreme divinity",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b1e23ada-a7eb-42d7-91ec-67a43bead43a",
+        "name": "Hypocrisy"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "new world",
+    "acts": 1,
+    "holder": "mbid:b10db9ad-b4c3-47f3-a7a4-37864b134f65",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:b1e23ada-a7eb-42d7-91ec-67a43bead43a",
+        "name": "Hypocrisy"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

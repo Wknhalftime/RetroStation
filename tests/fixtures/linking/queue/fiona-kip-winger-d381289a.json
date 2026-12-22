@@ -1,0 +1,72 @@
+{
+ "id": "d381289a-3672-4917-a7f5-5dc896c3da9d",
+ "name": "FIONA/KIP WINGER",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "fiona",
+   "kip",
+   "winger"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:11238cd8-2dc5-4de4-b4ec-5e6be5fef8c8",
+      "name": "Fiona"
+     },
+     {
+      "key": "mbid:abf0ad83-de2a-46c4-a066-7ad18b1df17b",
+      "name": "Kip Winger"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "everything you do youre",
+    "acts": 1,
+    "holder": "mbid:11238cd8-2dc5-4de4-b4ec-5e6be5fef8c8",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:11238cd8-2dc5-4de4-b4ec-5e6be5fef8c8",
+        "name": "Fiona"
+       },
+       {
+        "key": "mbid:abf0ad83-de2a-46c4-a066-7ad18b1df17b",
+        "name": "Kip Winger"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

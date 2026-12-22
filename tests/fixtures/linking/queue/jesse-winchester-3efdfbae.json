@@ -1,0 +1,78 @@
+{
+ "id": "3efdfbae-d3f2-4bf4-ad0d-f2d7a04a7607",
+ "name": "JESSE WINCHESTER",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jesse",
+   "winchester"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:455911db-b472-4702-bf0d-ae4f87c922bd",
+      "name": "Jesse Winchester"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "yankee lady",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:455911db-b472-4702-bf0d-ae4f87c922bd",
+        "name": "Jesse Winchester"
+       }
+      ],
+      "hits": 9
+     }
+    ]
+   },
+   {
+    "title": "say what",
+    "acts": 1,
+    "holder": "mbid:a4dd0e77-83b8-4e92-89b7-effb0e47fd8c",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:455911db-b472-4702-bf0d-ae4f87c922bd",
+        "name": "Jesse Winchester"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

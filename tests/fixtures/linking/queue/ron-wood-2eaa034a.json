@@ -1,0 +1,75 @@
+{
+ "id": "2eaa034a-0c6e-4759-bd0e-97c7511fb32d",
+ "name": "RON WOOD",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "ron",
+   "wood"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:92ed8183-8f22-42b2-af4e-d44137610fa0",
+      "name": "Ronnie Wood"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i can feel the fire",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:92ed8183-8f22-42b2-af4e-d44137610fa0",
+        "name": "Ronnie Wood"
+       }
+      ],
+      "hits": 6
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:92ed8183-8f22-42b2-af4e-d44137610fa0",
+        "name": "Ronnie Wood"
+       },
+       {
+        "key": "mbid:f0ed72a3-ae8f-4cf7-b51d-2696a2330230",
+        "name": "Keith Richards"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

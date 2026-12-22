@@ -1,0 +1,76 @@
+{
+ "id": "359b2662-a581-4f59-9936-4b07865c1953",
+ "name": "MCLUSKY",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "mclusky"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:26860648-1c93-4849-bc52-a8541ec88219",
+      "name": "mclusky"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "she will only bring you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:26860648-1c93-4849-bc52-a8541ec88219",
+        "name": "mclusky"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "to hell with good intentions",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:26860648-1c93-4849-bc52-a8541ec88219",
+        "name": "mclusky"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   }
+  ]
+ }
+}

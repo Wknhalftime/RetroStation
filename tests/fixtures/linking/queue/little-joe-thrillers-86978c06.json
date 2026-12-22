@@ -1,0 +1,66 @@
+{
+ "id": "86978c06-348c-4e15-8e39-7923599d64b0",
+ "name": "LITTLE JOE/THRILLERS",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "little",
+   "joe",
+   "thrillers"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cacc4bb2-3a27-41b1-a860-9634998909cb",
+      "name": "Little Joe Cook & the Thrillers"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "cook"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "peanuts",
+    "acts": 1,
+    "holder": "mbid:9e0e2b01-41db-4008-bd8b-988977d6019a",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cacc4bb2-3a27-41b1-a860-9634998909cb",
+        "name": "Little Joe Cook & the Thrillers"
+       }
+      ],
+      "hits": 17
+     }
+    ]
+   }
+  ]
+ }
+}

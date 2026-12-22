@@ -1,0 +1,73 @@
+{
+ "id": "017c67f2-2608-43f8-b8a1-d7bd66c5d0e8",
+ "name": "CETERA/GRANT",
+ "plays": 24,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "cetera",
+   "grant"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cdcd53c9-f37c-48cc-b7e3-dfe34be22e92",
+      "name": "Peter Cetera"
+     },
+     {
+      "key": "mbid:3cd18a93-1797-4bbb-9b8a-c096d5e7864c",
+      "name": "Amy Grant"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "peter",
+      "amy"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "next time i fall",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cdcd53c9-f37c-48cc-b7e3-dfe34be22e92",
+        "name": "Peter Cetera"
+       },
+       {
+        "key": "mbid:3cd18a93-1797-4bbb-9b8a-c096d5e7864c",
+        "name": "Amy Grant"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

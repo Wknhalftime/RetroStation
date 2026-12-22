@@ -1,0 +1,100 @@
+{
+ "id": "e5c145a7-1cac-4a7b-a72f-f710831c6c07",
+ "name": "JAMES GANG",
+ "plays": 63,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "james",
+   "gang"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4167b497-1ae5-4502-a8e6-e1546ffbe514",
+      "name": "James Gang"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "funk 49",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4167b497-1ae5-4502-a8e6-e1546ffbe514",
+        "name": "James Gang"
+       }
+      ],
+      "hits": 20
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:4167b497-1ae5-4502-a8e6-e1546ffbe514",
+        "name": "James Gang"
+       },
+       {
+        "key": "mbid:4d5f891d-9bce-45ae-ad86-912dd27252fa",
+        "name": "Dave Grohl"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:f1fbfaf1-9475-4511-b216-786d2e129adb",
+        "name": "The James Gang"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "tend my garden",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4167b497-1ae5-4502-a8e6-e1546ffbe514",
+        "name": "James Gang"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

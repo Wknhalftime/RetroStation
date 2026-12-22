@@ -1,0 +1,27 @@
+{
+ "id": "47b5daed-0236-4fee-b2e1-8ac0eeb70b52",
+ "name": "JEFF BECK/ROD STEWART",
+ "plays": 9,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "jeff",
+   "beck",
+   "rod",
+   "stewart"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

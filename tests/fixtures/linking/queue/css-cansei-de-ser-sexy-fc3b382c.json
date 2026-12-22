@@ -1,0 +1,28 @@
+{
+ "id": "fc3b382c-090f-49c7-a41e-4a2decb6bb8e",
+ "name": "CSS (CANSEI DE SER SEXY)",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "css",
+   "cansei",
+   "de",
+   "ser",
+   "sexy"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

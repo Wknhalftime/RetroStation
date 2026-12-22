@@ -1,0 +1,80 @@
+{
+ "id": "001e2d82-e25c-4ab9-96ad-ed359c0b1d66",
+ "name": "LOWELL GEORGE",
+ "plays": 22,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:9cd68445-d218-439b-8127-3de4e7df6cdb": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "lowell",
+   "george"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:9cd68445-d218-439b-8127-3de4e7df6cdb",
+      "name": "Lowell George"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "easy money",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9cd68445-d218-439b-8127-3de4e7df6cdb",
+        "name": "Lowell George"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "what do you want the girl",
+    "acts": 1,
+    "holder": "mbid:18a33653-bbaf-4aa7-884c-73f02a7a4515",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:9cd68445-d218-439b-8127-3de4e7df6cdb",
+        "name": "Lowell George"
+       }
+      ],
+      "hits": 5
+     }
+    ]
+   }
+  ]
+ }
+}

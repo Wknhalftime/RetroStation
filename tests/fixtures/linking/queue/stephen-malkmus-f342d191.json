@@ -1,0 +1,98 @@
+{
+ "id": "f342d191-2961-47c8-8f84-6493ad92d1c8",
+ "name": "STEPHEN MALKMUS",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "stephen",
+   "malkmus"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:98e4bf9e-9e33-4f07-9962-f7c1c2d773ba",
+      "name": "Stephen Malkmus and the Jicks"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jicks"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "jenny and the ess dog",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:98e4bf9e-9e33-4f07-9962-f7c1c2d773ba",
+        "name": "Stephen Malkmus and the Jicks"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eaefd603-84c1-4db4-a72b-0cb718a0cc07",
+        "name": "Stephen Malkmus"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "baby cmon",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:98e4bf9e-9e33-4f07-9962-f7c1c2d773ba",
+        "name": "Stephen Malkmus and the Jicks"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:eaefd603-84c1-4db4-a72b-0cb718a0cc07",
+        "name": "Stephen Malkmus"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

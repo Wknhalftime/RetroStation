@@ -1,0 +1,136 @@
+{
+ "id": "43c834c9-8f9a-4433-8237-59ef502f2a03",
+ "name": "NEIL YOUNG & CRAZY HORSE",
+ "plays": 51,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:71f754c0-f2d1-4a54-8d70-cc0ee409ca00": "right",
+  "mbid:75167b8b-44e4-407b-9d35-effe87b223cf": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "neil",
+   "young",
+   "crazy",
+   "horse"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:75167b8b-44e4-407b-9d35-effe87b223cf",
+      "name": "Neil Young"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   },
+   {
+    "performers": [
+     {
+      "key": "mbid:75167b8b-44e4-407b-9d35-effe87b223cf",
+      "name": "Neil Young"
+     },
+     {
+      "key": "mbid:71f754c0-f2d1-4a54-8d70-cc0ee409ca00",
+      "name": "Crazy Horse"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hey hey my myinto the black",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:75167b8b-44e4-407b-9d35-effe87b223cf",
+        "name": "Neil Young"
+       },
+       {
+        "key": "mbid:71f754c0-f2d1-4a54-8d70-cc0ee409ca00",
+        "name": "Crazy Horse"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "everbody knows thislive",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "come on baby lets golive",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "down by the river fillmore",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "cortez the killer live",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:75167b8b-44e4-407b-9d35-effe87b223cf",
+        "name": "Neil Young"
+       },
+       {
+        "key": "mbid:71f754c0-f2d1-4a54-8d70-cc0ee409ca00",
+        "name": "Crazy Horse"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

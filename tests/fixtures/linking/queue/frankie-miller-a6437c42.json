@@ -1,0 +1,62 @@
+{
+ "id": "a6437c42-1cf7-49da-8e9a-cca4db5cce86",
+ "name": "FRANKIE MILLER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "frankie",
+   "miller"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad231dd9-d6ab-4da4-b4f2-a6807bc45f5a",
+      "name": "Frankie Miller"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a fool in love",
+    "acts": 1,
+    "holder": "mbid:9072df14-b61e-42e2-b4f4-6bbb7fdb5586",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad231dd9-d6ab-4da4-b4f2-a6807bc45f5a",
+        "name": "Frankie Miller"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

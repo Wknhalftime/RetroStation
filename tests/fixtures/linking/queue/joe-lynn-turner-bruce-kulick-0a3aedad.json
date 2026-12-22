@@ -1,0 +1,28 @@
+{
+ "id": "0a3aedad-4c92-49a6-9280-508d07c457cd",
+ "name": "JOE LYNN TURNER/BRUCE KULICK",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "joe",
+   "lynn",
+   "turner",
+   "bruce",
+   "kulick"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": []
+ }
+}

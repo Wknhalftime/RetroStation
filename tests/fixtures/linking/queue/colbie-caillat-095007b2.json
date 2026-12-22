@@ -1,0 +1,88 @@
+{
+ "id": "095007b2-56b1-4193-8238-0e073ea8ab71",
+ "name": "COLBIE CAILLAT",
+ "plays": 81,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "colbie",
+   "caillat"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:efc8a006-d0c6-4a9b-8cb1-91ca770fa2b9",
+      "name": "Colbie Caillat"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bubbly",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:efc8a006-d0c6-4a9b-8cb1-91ca770fa2b9",
+        "name": "Colbie Caillat"
+       }
+      ],
+      "hits": 21
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:6e019bc6-5c23-4935-94f0-4a896631d846",
+        "name": "Jonas Brothers"
+       },
+       {
+        "key": "mbid:efc8a006-d0c6-4a9b-8cb1-91ca770fa2b9",
+        "name": "Colbie Caillat"
+       }
+      ],
+      "hits": 2
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:efc8a006-d0c6-4a9b-8cb1-91ca770fa2b9",
+        "name": "Colbie Caillat"
+       },
+       {
+        "key": "mbid:332228ce-fe8c-4a5e-90e0-e1361553e5ff",
+        "name": "Amos Lee"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

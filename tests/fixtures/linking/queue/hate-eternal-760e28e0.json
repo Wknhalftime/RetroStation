@@ -1,0 +1,78 @@
+{
+ "id": "760e28e0-9a1a-4206-b568-43ee3c338509",
+ "name": "Hate Eternal",
+ "plays": 10,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "hate",
+   "eternal"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5c9e111d-579e-4eb3-a6e4-51e223635ee0",
+      "name": "Hate Eternal"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "bringer of storms",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c9e111d-579e-4eb3-a6e4-51e223635ee0",
+        "name": "Hate Eternal"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   },
+   {
+    "title": "behold judas",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5c9e111d-579e-4eb3-a6e4-51e223635ee0",
+        "name": "Hate Eternal"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   }
+  ]
+ }
+}

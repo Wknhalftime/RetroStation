@@ -1,0 +1,54 @@
+{
+ "id": "4640201d-a255-434d-967b-ad63eb2722ea",
+ "name": "DIRTY HONEY",
+ "plays": 1401,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dirty",
+   "honey"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:de7ecc1f-487c-4ef9-8a0c-c18146c309c4",
+      "name": "Dirty Honey"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "wont take me alive",
+      "acts": 1
+     },
+     {
+      "title": "dont put out the fire",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

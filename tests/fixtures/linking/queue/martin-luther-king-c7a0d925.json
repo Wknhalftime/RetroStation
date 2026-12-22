@@ -1,0 +1,109 @@
+{
+ "id": "c7a0d925-415c-44f1-82b6-5b908d711664",
+ "name": "MARTIN LUTHER KING",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "martin",
+   "luther",
+   "king"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:80f23097-a035-4409-84d7-7caa855f53a8",
+      "name": "Martin Luther King, Jr."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "jr"
+     ],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i have a dream",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:80f23097-a035-4409-84d7-7caa855f53a8",
+        "name": "Martin Luther King, Jr."
+       }
+      ],
+      "hits": 12
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:0ca5108c-fd3b-4de7-93a0-da7666a39c3e",
+        "name": "Emmanuel Jal"
+       },
+       {
+        "key": "mbid:80f23097-a035-4409-84d7-7caa855f53a8",
+        "name": "Martin Luther King, Jr."
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:80f23097-a035-4409-84d7-7caa855f53a8",
+        "name": "Martin Luther King, Jr."
+       },
+       {
+        "key": "mbid:3af43a8a-f0b0-4dda-8cd8-ff4941c05316",
+        "name": "Ron Trent"
+       },
+       {
+        "key": "mbid:270bc583-73e6-49f0-952c-9661a2b9e883",
+        "name": "Alex Malheiros"
+       }
+      ],
+      "hits": 1
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:80f23097-a035-4409-84d7-7caa855f53a8",
+        "name": "Martin Luther King, Jr."
+       },
+       {
+        "key": "mbid:b4d32cff-f19e-455f-86c4-f347d824ca61",
+        "name": "Eurythmics"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

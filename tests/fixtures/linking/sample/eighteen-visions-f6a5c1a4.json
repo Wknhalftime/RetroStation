@@ -1,0 +1,68 @@
+{
+ "id": "f6a5c1a4-e578-4316-a3dc-e32878b3651a",
+ "name": "EIGHTEEN VISIONS",
+ "plays": 1193,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:26cc84a4-a762-406a-b06a-2dc2e72523ce": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "eighteen",
+   "visions"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:26cc84a4-a762-406a-b06a-2dc2e72523ce",
+      "name": "Eighteen Visions"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": [
+     {
+      "title": "broken hearted",
+      "acts": 2
+     },
+     {
+      "title": "tonightless",
+      "acts": 1
+     },
+     {
+      "title": "i let go",
+      "acts": 1
+     },
+     {
+      "title": "waiting for the heavens",
+      "acts": 1
+     },
+     {
+      "title": "your nightmare",
+      "acts": 1
+     }
+    ]
+   }
+  ],
+  "musicbrainz": []
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "6a785fc0-ec83-4592-af2e-0a97a945ec87",
+ "name": "NATALIE MACMASTER",
+ "plays": 10,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:4fccc5ba-950d-4698-8655-10844cad67b4": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "natalie",
+   "macmaster"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:4fccc5ba-950d-4698-8655-10844cad67b4",
+      "name": "Natalie MacMaster"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "flea as a bird",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4fccc5ba-950d-4698-8655-10844cad67b4",
+        "name": "Natalie MacMaster"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "volcanic jig",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:4fccc5ba-950d-4698-8655-10844cad67b4",
+        "name": "Natalie MacMaster"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

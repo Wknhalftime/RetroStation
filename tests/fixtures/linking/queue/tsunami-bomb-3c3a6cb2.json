@@ -1,0 +1,38 @@
+{
+ "id": "3c3a6cb2-5f7b-4449-9d79-02a40e7214c7",
+ "name": "TSUNAMI BOMB",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "tsunami",
+   "bomb"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "lawn on a funeral day",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   },
+   {
+    "title": "not forever",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

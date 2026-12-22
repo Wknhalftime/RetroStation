@@ -1,0 +1,78 @@
+{
+ "id": "74f373f7-4773-494e-a2c7-19019f313f5d",
+ "name": "GREY DAZE",
+ "plays": 232,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "grey",
+   "daze"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:cba83330-32d6-4804-8058-fcf2794afb79",
+      "name": "Grey Daze"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "sickness",
+    "acts": 1,
+    "holder": "mbid:052fce41-d2c0-4a84-92ae-0ca2ac21a9cb",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cba83330-32d6-4804-8058-fcf2794afb79",
+        "name": "Grey Daze"
+       }
+      ],
+      "hits": 3
+     }
+    ]
+   },
+   {
+    "title": "whats in the eye",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:cba83330-32d6-4804-8058-fcf2794afb79",
+        "name": "Grey Daze"
+       }
+      ],
+      "hits": 6
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "3c93be78-2ad0-40ee-a2bf-89511284a068",
+ "name": "BLIND FAITH",
+ "plays": 124,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "blind",
+   "faith"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:53fa91ca-a2b9-463d-b78e-daca9894082a",
+      "name": "Blind Faith"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "well all right",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:53fa91ca-a2b9-463d-b78e-daca9894082a",
+        "name": "Blind Faith"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "presence of the lord",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:53fa91ca-a2b9-463d-b78e-daca9894082a",
+        "name": "Blind Faith"
+       }
+      ],
+      "hits": 14
+     }
+    ]
+   }
+  ]
+ }
+}

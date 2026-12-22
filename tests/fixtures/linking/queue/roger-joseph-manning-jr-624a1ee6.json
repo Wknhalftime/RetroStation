@@ -1,0 +1,66 @@
+{
+ "id": "624a1ee6-2fbf-4630-8b1d-040436c55428",
+ "name": "ROGER JOSEPH MANNING JR.",
+ "plays": 2,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "roger",
+   "joseph",
+   "manning",
+   "jr"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:968a9b10-cacd-4d80-b3a9-a923c30d256b",
+      "name": "Roger Joseph Manning Jr."
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "too late for us now",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:968a9b10-cacd-4d80-b3a9-a923c30d256b",
+        "name": "Roger Joseph Manning Jr."
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

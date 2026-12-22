@@ -1,0 +1,31 @@
+{
+ "id": "313e80b1-8812-4776-99cd-5e562ba0eb93",
+ "name": "ALIENBREED",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "alienbreed"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [],
+  "musicbrainz": [
+   {
+    "title": "colorblind",
+    "acts": 1,
+    "holder": "mbid:a0327dc2-dc76-44d5-aec6-47cd2dff1469",
+    "hits": []
+   }
+  ]
+ }
+}

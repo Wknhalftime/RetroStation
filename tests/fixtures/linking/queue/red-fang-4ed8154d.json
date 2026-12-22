@@ -1,0 +1,78 @@
+{
+ "id": "4ed8154d-2457-4d25-a2cc-81f7d05f8af2",
+ "name": "RED FANG",
+ "plays": 5,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "red",
+   "fang"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:fb2cc158-0ad2-4dc5-a6b6-b2a1a8e2fe65",
+      "name": "Red Fang"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "prehistoric dog",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb2cc158-0ad2-4dc5-a6b6-b2a1a8e2fe65",
+        "name": "Red Fang"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "arrows",
+    "acts": 1,
+    "holder": "mbid:67f66c07-6e61-4026-ade5-7e782fad3a5d",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:fb2cc158-0ad2-4dc5-a6b6-b2a1a8e2fe65",
+        "name": "Red Fang"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   }
+  ]
+ }
+}

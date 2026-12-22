@@ -1,0 +1,76 @@
+{
+ "id": "610fc6b8-240d-4411-97f7-9d36cee5bd8e",
+ "name": "1349",
+ "plays": 4,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "1349"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:2aa07e57-bd8a-4fa0-ba5a-72e8f7c3e63e",
+      "name": "1349"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "i am abomination",
+    "acts": 1,
+    "holder": "mbid:18e9bfd5-db23-4bc1-be0f-5710e5d656e4",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2aa07e57-bd8a-4fa0-ba5a-72e8f7c3e63e",
+        "name": "1349"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "the devil of the deserts",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:2aa07e57-bd8a-4fa0-ba5a-72e8f7c3e63e",
+        "name": "1349"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "73ec2aa0-6c92-4358-9869-d85d2ac2a9da",
+ "name": "CRITTERS",
+ "plays": 28,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "critters"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5e5529e5-4296-4662-b91b-f49c0fa59a80",
+      "name": "The Critters"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "mr dieingly sad",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5e5529e5-4296-4662-b91b-f49c0fa59a80",
+        "name": "The Critters"
+       }
+      ],
+      "hits": 13
+     }
+    ]
+   },
+   {
+    "title": "younger girl",
+    "acts": 1,
+    "holder": "mbid:abc08d4f-4e3c-4b5a-b1e8-d324cd6a2f92",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5e5529e5-4296-4662-b91b-f49c0fa59a80",
+        "name": "The Critters"
+       }
+      ],
+      "hits": 7
+     }
+    ]
+   }
+  ]
+ }
+}

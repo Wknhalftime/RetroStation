@@ -1,0 +1,78 @@
+{
+ "id": "885793aa-b1e6-4af6-af47-5cd330e22829",
+ "name": "BRIAN POSEHN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "brian",
+   "posehn"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:62b7f4ea-ec4c-42ef-9d52-4c1a1b21cdfd",
+      "name": "Brian Posehn"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "more metal than you",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:62b7f4ea-ec4c-42ef-9d52-4c1a1b21cdfd",
+        "name": "Brian Posehn"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "metal by numbers",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:62b7f4ea-ec4c-42ef-9d52-4c1a1b21cdfd",
+        "name": "Brian Posehn"
+       }
+      ],
+      "hits": 2
+     }
+    ]
+   }
+  ]
+ }
+}

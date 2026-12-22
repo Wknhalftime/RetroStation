@@ -1,0 +1,82 @@
+{
+ "id": "2b905263-390f-4aef-a0fb-27b0f7a30d59",
+ "name": "GOLDFINGER/GOOD CHARLOTTE/MEST",
+ "plays": 174,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "goldfinger",
+   "good",
+   "charlotte",
+   "mest"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:87fc1871-b74e-4bf5-a00d-8a89c288008b",
+      "name": "Goldfinger"
+     },
+     {
+      "key": "mbid:b267ca80-034e-4dc1-9ed4-ec45f1fed41d",
+      "name": "Good Charlotte"
+     },
+     {
+      "key": "mbid:5aea663c-7508-4992-bf56-fb0362797187",
+      "name": "Mest"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "the innocent",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:87fc1871-b74e-4bf5-a00d-8a89c288008b",
+        "name": "Goldfinger"
+       },
+       {
+        "key": "mbid:b267ca80-034e-4dc1-9ed4-ec45f1fed41d",
+        "name": "Good Charlotte"
+       },
+       {
+        "key": "mbid:5aea663c-7508-4992-bf56-fb0362797187",
+        "name": "Mest"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

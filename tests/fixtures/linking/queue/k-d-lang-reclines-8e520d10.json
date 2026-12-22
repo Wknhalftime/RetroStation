@@ -1,0 +1,80 @@
+{
+ "id": "8e520d10-ccae-420c-a47d-d032637be30d",
+ "name": "K.D. LANG/RECLINES",
+ "plays": 21,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "kd",
+   "lang",
+   "reclines"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:bf4bb21e-759f-4b22-bfd4-1745939727fc",
+      "name": "k.d. lang and The Reclines"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "luck in my eyes",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bf4bb21e-759f-4b22-bfd4-1745939727fc",
+        "name": "k.d. lang and The Reclines"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "pullin back the reins",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:bf4bb21e-759f-4b22-bfd4-1745939727fc",
+        "name": "k.d. lang and The Reclines"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

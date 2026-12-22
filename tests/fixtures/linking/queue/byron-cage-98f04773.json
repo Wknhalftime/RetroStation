@@ -1,0 +1,62 @@
+{
+ "id": "98f04773-4efc-43ec-81f0-1e7fa1b279e0",
+ "name": "BYRON CAGE",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "byron",
+   "cage"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:ad1a8b51-4a74-4cb9-a6a9-7ea9ebfce607",
+      "name": "Byron Cage"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "rain on me",
+    "acts": 1,
+    "holder": "mbid:a47ed6d5-480e-428c-8ce9-d7a6a571e857",
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:ad1a8b51-4a74-4cb9-a6a9-7ea9ebfce607",
+        "name": "Byron Cage"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

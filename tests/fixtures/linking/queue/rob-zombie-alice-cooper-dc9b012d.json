@@ -1,0 +1,74 @@
+{
+ "id": "dc9b012d-4497-4851-afac-415c0e036103",
+ "name": "ROB ZOMBIE & ALICE COOPER",
+ "plays": 1,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "rob",
+   "zombie",
+   "alice",
+   "cooper"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c995a379-60b9-404b-bd97-a7e2de0751d3",
+      "name": "Rob Zombie"
+     },
+     {
+      "key": "mbid:ee58c59f-8e7f-4430-b8ca-236c4d3745ae",
+      "name": "Alice Cooper"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "hands of death burn baby",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c995a379-60b9-404b-bd97-a7e2de0751d3",
+        "name": "Rob Zombie"
+       },
+       {
+        "key": "mbid:ee58c59f-8e7f-4430-b8ca-236c4d3745ae",
+        "name": "Alice Cooper"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

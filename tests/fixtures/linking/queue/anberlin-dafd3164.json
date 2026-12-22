@@ -1,0 +1,73 @@
+{
+ "id": "dafd3164-47dc-419b-9aeb-456c797a9908",
+ "name": "ANBERLIN",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "anberlin"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:c648509e-9916-4c56-ab63-652a03da16dd",
+      "name": "Anberlin"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "paperthin hymn",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:c648509e-9916-4c56-ab63-652a03da16dd",
+        "name": "Anberlin"
+       }
+      ],
+      "hits": 15
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:c648509e-9916-4c56-ab63-652a03da16dd",
+        "name": "Anberlin"
+       },
+       {
+        "key": "mbid:2a27c44e-c4c3-4122-bb5b-b66571236bc2",
+        "name": "Matty Mullins"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

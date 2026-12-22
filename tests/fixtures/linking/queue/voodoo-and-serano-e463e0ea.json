@@ -1,0 +1,87 @@
+{
+ "id": "e463e0ea-e324-4db6-9997-cbbc699130cd",
+ "name": "VOODOO AND SERANO",
+ "plays": 3,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "voodoo",
+   "serano"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:d6f97285-c440-4e40-bfc8-bea968e7d1bb",
+      "name": "VooDoo & Serano"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "blood is pumping",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:d6f97285-c440-4e40-bfc8-bea968e7d1bb",
+        "name": "VooDoo & Serano"
+       }
+      ],
+      "hits": 23
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:a50b6ac7-45d0-41c5-b83b-3b751d042ce1",
+        "name": "VooDoo"
+       },
+       {
+        "key": "mbid:115b7d9f-a55f-463d-8714-6a8236c2e558",
+        "name": "Serano"
+       },
+       {
+        "key": "mbid:e6789f87-64c3-4af3-89e7-acbeb7625203",
+        "name": "Storm"
+       },
+       {
+        "key": "mbid:35dac7d2-0b1f-470f-9a5a-c53c8821f6d6",
+        "name": "Eric Prydz"
+       },
+       {
+        "key": "mbid:ad9a9132-70f9-4697-b55e-e6fd7d6863a5",
+        "name": "Public Domain"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

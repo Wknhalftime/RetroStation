@@ -1,0 +1,80 @@
+{
+ "id": "3d10d441-a5d4-4d44-b762-60c75feab0cc",
+ "name": "KEITH WALLEN",
+ "plays": 8,
+ "placeholder": false,
+ "sample": "random",
+ "labels": {
+  "mbid:5894c6b3-0bcb-4ddd-8d5d-fe0557e0b4a7": "right"
+ },
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "keith",
+   "wallen"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:5894c6b3-0bcb-4ddd-8d5d-fe0557e0b4a7",
+      "name": "Keith Wallen"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "headspace holiday",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5894c6b3-0bcb-4ddd-8d5d-fe0557e0b4a7",
+        "name": "Keith Wallen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "dream away",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:5894c6b3-0bcb-4ddd-8d5d-fe0557e0b4a7",
+        "name": "Keith Wallen"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "c433df4b-2ba1-4e88-ba62-b69e547890d8",
+ "name": "BILLY MORRISON & OZZY OSBOURNE",
+ "plays": 391,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "billy",
+   "morrison",
+   "ozzy",
+   "osbourne"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:df1f9308-9fa8-44c9-ae30-489153214877",
+      "name": "Billy Morrison"
+     },
+     {
+      "key": "mbid:8aa5b65a-5b3c-4029-92bf-47a544356934",
+      "name": "Ozzy Osbourne"
+     },
+     {
+      "key": "mbid:51cc88e9-657b-4cda-bcb7-0a8faa753b02",
+      "name": "Steve Stevens"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "exact": false,
+     "fuzzy": false,
+     "leftovers": [
+      "steve",
+      "stevens"
+     ],
+     "bystanders": [
+      "mbid:51cc88e9-657b-4cda-bcb7-0a8faa753b02"
+     ]
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "crack cocaine f steve stevens",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:df1f9308-9fa8-44c9-ae30-489153214877",
+        "name": "Billy Morrison"
+       },
+       {
+        "key": "mbid:8aa5b65a-5b3c-4029-92bf-47a544356934",
+        "name": "Ozzy Osbourne"
+       },
+       {
+        "key": "mbid:51cc88e9-657b-4cda-bcb7-0a8faa753b02",
+        "name": "Steve Stevens"
+       }
+      ],
+      "hits": 4
+     }
+    ]
+   },
+   {
+    "title": "gods of rocknroll f s stevens",
+    "acts": 0,
+    "holder": null,
+    "hits": []
+   }
+  ]
+ }
+}

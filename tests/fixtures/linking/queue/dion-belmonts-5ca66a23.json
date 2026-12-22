@@ -1,0 +1,91 @@
+{
+ "id": "5ca66a23-075d-4927-8071-39a0f500dd61",
+ "name": "DION & BELMONTS",
+ "plays": 75,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "dion",
+   "belmonts"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:236459d6-f9ea-4f89-9239-21c0bedaaf25",
+      "name": "Dion & The Belmonts"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "a teenager in love",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:236459d6-f9ea-4f89-9239-21c0bedaaf25",
+        "name": "Dion & The Belmonts"
+       }
+      ],
+      "hits": 24
+     },
+     {
+      "performers": [
+       {
+        "key": "mbid:89efeadd-8080-4cf9-af33-2e68a173df02",
+        "name": "Dion"
+       },
+       {
+        "key": "mbid:38644649-5a30-4276-b14d-9dcd8d149d18",
+        "name": "The Belmonts"
+       }
+      ],
+      "hits": 1
+     }
+    ]
+   },
+   {
+    "title": "i wonder why",
+    "acts": 2,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:236459d6-f9ea-4f89-9239-21c0bedaaf25",
+        "name": "Dion & The Belmonts"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}

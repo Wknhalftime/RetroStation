@@ -1,0 +1,80 @@
+{
+ "id": "5d6d988c-5926-4a88-bfc7-64c0cbd6590c",
+ "name": "CHRIS DE BURGH",
+ "plays": 31,
+ "placeholder": false,
+ "sample": null,
+ "labels": {},
+ "gathered": {
+  "title_lead": 1,
+  "common_acts": 3,
+  "shortlist": 10,
+  "near_miss": 0.85,
+  "name_max_len": 30
+ },
+ "evidence": {
+  "words": [
+   "chris",
+   "de",
+   "burgh"
+  ],
+  "manual": false,
+  "waiting": false,
+  "candidates": [
+   {
+    "performers": [
+     {
+      "key": "mbid:0c2d1de8-fc3a-4ca9-a90b-eea69a5968a5",
+      "name": "Chris de Burgh"
+     }
+    ],
+    "fit": {
+     "explained": [
+      0,
+      1,
+      2
+     ],
+     "exact": true,
+     "fuzzy": false,
+     "leftovers": [],
+     "bystanders": []
+    },
+    "library_titles": []
+   }
+  ],
+  "musicbrainz": [
+   {
+    "title": "lady in red",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0c2d1de8-fc3a-4ca9-a90b-eea69a5968a5",
+        "name": "Chris de Burgh"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   },
+   {
+    "title": "dont pay the ferryman",
+    "acts": 0,
+    "holder": null,
+    "hits": [
+     {
+      "performers": [
+       {
+        "key": "mbid:0c2d1de8-fc3a-4ca9-a90b-eea69a5968a5",
+        "name": "Chris de Burgh"
+       }
+      ],
+      "hits": 25
+     }
+    ]
+   }
+  ]
+ }
+}
