@@ -9,6 +9,12 @@ through ``LogNameLinkService.plan_answer``, which only reads. It returns the pla
 - **What a decision writes (S4, D12):** a link is an active link; a suggestion or a review a
   suggested one, the conflict in the evidence; each ``MatchTier.EVIDENCE``, with evidence v1.
   The name's status comes from its links (C36).
+- **A link beside a review (D39):** a name with a review among its decisions is held for review
+  whole: its links are written as suggestions too, so it reaches the queue with its candidates
+  (as many as the queue's suggestion cap holds, AUD-R038).
+  The evidence says ``held_for_review``; ``linker_decisions`` keeps what ``decide()`` said.
+- **Waiting (D40, E1, D20):** evidence v1 and every decision row save ``waiting``, so a name
+  that links while a search it needs isn't cached can be found later.
 - **A wait (E1, D14):** a name whose needed search isn't cached writes nothing but
   ``WAITING_FOR_MUSICBRAINZ``, with no detail, so the Resolution Center says its words.
 - **Nothing found:** ``NO_CANDIDATES``. Neither starts a cascade.
@@ -164,7 +170,7 @@ def _answer(
         target, credit = _target(decision.performer, catalog)
         if credit is not None:
             made.append(target)
-        linked = decision.kind is LinkKind.LINK
+        linked = _written_active(decision, decisions)
         built = LinkTarget(
             target,
             MatchTier.EVIDENCE,
@@ -184,6 +190,18 @@ def _answer(
         proposed, link=link, links=tuple(active[1:]), suggestions=tuple(suggested)
     )
     return answer, tuple(made)
+
+
+def _held_for_review(decisions: Sequence[Decision]) -> bool:
+    """D39: a review among a name's decisions holds the whole name for review, so it reaches the
+    queue with its candidates (M14, D12; the suggestion cap, AUD-R038, still applies) rather
+    than being matched on a link beside it."""
+    return any(d.kind is LinkKind.REVIEW for d in decisions)
+
+
+def _written_active(decision: Decision, decisions: Sequence[Decision]) -> bool:
+    """Whether *decision* is written as an active link: a link no review holds back (D39)."""
+    return decision.kind is LinkKind.LINK and not _held_for_review(decisions)
 
 
 def _hold_back_rejected(
@@ -260,6 +278,7 @@ def _row(
         else {
             "version": EVIDENCE_VERSION,
             "decision": decision.kind.value,
+            "waiting": evidence.waiting,
             "thresholds": asdict(inputs.thresholds),
             "words": list(evidence.words),
         }
@@ -367,19 +386,23 @@ def evidence_v1(
     catalog: ArtistCatalogRepository,
 ) -> dict[str, object]:
     """The inputs ``decide()`` used for *decision*'s performer (C30). ``tier`` and ``score``
-    stay at the top level, where the queue reads them (R-d)."""
+    stay at the top level, where the queue reads them (R-d); ``score`` is the one the link is
+    written with, so a held link (D39) carries the suggestion score, and ``waiting`` says a
+    search the reading needed wasn't cached (D40)."""
     performer = decision.performer
     assert performer is not None
     kind, _, value = performer.key.partition(":")
     artist = catalog.get_by_mbid(value) if kind == "mbid" else catalog.get_by_id(value)
     candidate = _source(performer, evidence, thresholds)
     fit = None if candidate is None else candidate.fit
-    linked = decision.kind is LinkKind.LINK
+    held = decision.kind is LinkKind.LINK and _held_for_review(decisions)
     return {
         "version": EVIDENCE_VERSION,
         "tier": MatchTier.EVIDENCE.value,
-        "score": LINK_SCORE if linked else SUGGESTION_SCORE,
+        "score": LINK_SCORE if _written_active(decision, decisions) else SUGGESTION_SCORE,
         "decision": decision.kind.value,
+        "held_for_review": held,
+        "waiting": evidence.waiting,
         "signals": sorted(s.value for s in decision.signals),
         "thresholds": asdict(thresholds),
         "target": {

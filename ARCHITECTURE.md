@@ -1411,9 +1411,15 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
     suggested one (D12), each `MatchTier.EVIDENCE` with evidence v1 (C30: the thresholds, the
     target, the coverage, each title with where it was found, its acts, whether it counted,
     and a cached search's hits, runner-up and lead; `tier` and `score` stay at the top level
-    for the queue). Status comes from the links (C36). A name whose search isn't cached gets
-    `WAITING_FOR_MUSICBRAINZ` and nothing else, no detail and no cascade (E1, D14); a re-check's
-    rewind runs it again. A placeholder and then a rejected pair are taken out of the links
+    for the queue). Status comes from the links (C36). A review among a name's decisions holds
+    the whole name for review (4.2 D39): its links are written as suggestions too, so it
+    reaches the queue with its candidates (up to the suggestion cap, AUD-R038); their evidence
+    says `held_for_review` and carries the suggestion score, while `linker_decisions` keeps
+    what `decide()` said. A name whose search isn't cached gets `WAITING_FOR_MUSICBRAINZ` and
+    nothing else, no detail and no cascade (E1, D14); a re-check's rewind runs it again. A name
+    that links while a search it needs isn't cached is decided, and evidence v1 and every
+    decision row save `waiting`, so it can be found later (D20, D40). A placeholder and then a
+    rejected pair are taken out of the links
     and the suggestions alike, in today's stage's order, and the status is worked out from
     what is left (`NO_CANDIDATES` or `LINK_REJECTED` when nothing is); 2a's D7 and manual pairs
     hold as in today's stage. C8's active links are read once a run, so the linker decides as
