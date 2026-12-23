@@ -99,7 +99,7 @@ def test_full_pipeline_kazr_csv(
         ).fetchall()
         status_counts = {r["match_status"]: r["count"] for r in all_artists_rows}
 
-        # Some artists matched via MB (the 3 we seeded), rest are NEEDS_REVIEW
+        # The linker found nothing to link, so the names wait in review (NEEDS_REVIEW)
         assert (
             MatchStatus.AUTO_MATCHED.value in status_counts
             or MatchStatus.NEEDS_REVIEW.value in status_counts

@@ -18,9 +18,11 @@ keeps it out of ``backend/``, ``frontend/src/``, ``scripts/`` and ``tests/``:
 - AUD-R118: the old stage's dry run and its flag;
 - AUD-R119: the old stage's hold-back (the linker's own stays).
 
-Each sample line below is one the retired code held. No 4.3 row reaches a name PR 1 keeps, and
-each kept name is still there. A 4.3 row allows only files from a fixed list, each of which
-names that row. The files PR 1 retires are gone.
+Each sample line below is one the retired code held, verbatim at 7539e5bd (the migration
+lines are 0016's, which made the table's name). No 4.3 row reaches a name PR 1 keeps, and
+each kept name is still there; the name width keeps its default, 30 (AUD-040 gate 2). A 4.3
+row allows only files from a fixed list, each of which names that row. The files PR 1 retires
+are gone.
 
 D1 (AUD-R120): the stage asks the harness gate at the run's own thresholds and reads no
 setting; ``tests/services/test_linker_always_on.py`` pins what the answer does.
@@ -49,18 +51,19 @@ SELF = "tests/test_retired_names_phase_4_3.py"
 
 # (ruling, a line the retired code held)
 RETIRED = [
-    ("AUD-R109", "DROP TABLE IF EXISTS mapping_rules;"),
-    ("AUD-R109", "CREATE INDEX idx_mapping_rules_priority ON mapping_rules (priority DESC);"),
+    ("AUD-R109", "ALTER TABLE global_mapping_rules RENAME TO mapping_rules;"),
+    ("AUD-R109", "ALTER INDEX idx_rules_priority RENAME TO idx_mapping_rules_priority;"),
     ("AUD-R109", "from backend.domain.matching import MappingRule"),
-    ("AUD-R109", "class MappingRuleRepository(abc.ABC):"),
+    ("AUD-R109", "class MappingRuleRepository(ABC):"),
     ("AUD-R109", "class PgMappingRuleRepository(MappingRuleRepository):"),
     ("AUD-R109", "from tests.fakes.mapping_rules import FakeMappingRuleRepository"),
     ("AUD-R109", "    rules_repo: MappingRuleRepository"),
-    ("AUD-R109", "        return PgMappingRuleRepository(self._conn)"),
-    ("AUD-R109", "    def mapping_rules(self) -> MappingRuleRepository:"),
+    ("AUD-R109", "                    rules_repo=PgMappingRuleRepository(conn),"),
+    ("AUD-R109", "            mapping_rules=PgMappingRuleRepository(conn),"),
+    ("AUD-R109", "    mapping_rules: PgMappingRuleRepository"),
     ("AUD-R110", "class MappingRuleStrategy:"),
     ("AUD-R110", "class IdentityMappingRuleStrategy:"),
-    ("AUD-R110", "        if rule_matches(rule.source_pattern, normalized):"),
+    ("AUD-R110", "            if not rule_matches(rule.source_pattern, sig):"),
     ("AUD-R111", "class ArtistMatchingEngine:"),
     ("AUD-R111", "class ArtistMatchingStrategy(Protocol):"),
     ("AUD-R111", "class NormalizationStrategy:"),
@@ -79,7 +82,7 @@ RETIRED = [
     ("AUD-R111", "def _build_truncated_search_map("),
     ("AUD-R111", "def coalesce_artist_searches("),
     ("AUD-R111", "def _exact_answer(targets: list[str], tier: MatchTier) -> ArtistMatchResult:"),
-    ("AUD-R111", "def format_answer_suggested(count: int, best: float) -> str:"),
+    ("AUD-R111", "def format_answer_suggested(score: float) -> str:"),
     ("AUD-R111", "def _suggestions("),
     (
         "AUD-R111",
@@ -90,22 +93,34 @@ RETIRED = [
     ("AUD-R112", "class DeferOnMusicBrainzOutage:"),
     ("AUD-R112", "ARTIST_MB_FAILURE_CUTOFF: int = 5"),
     ("AUD-R113", "class ArtistMatchThresholds:"),
-    ("AUD-R113", "    mb_auto_link_score: int = Field(default=95)"),
-    ("AUD-R113", "    mb_score_gap: int = Field(default=10)"),
+    ("AUD-R113", "    mb_auto_link_score: int = 95"),
+    ("AUD-R113", "    mb_score_gap: int = 10"),
     ("AUD-R113", "        min_presentation_score=settings.min_presentation_score,"),
     ("AUD-R114", "def _decide_artist_zone("),
     ("AUD-R114", "MB_MIN_CANDIDATE_SCORE: int = 60"),
     ("AUD-R114", "MID_BAND_LOWER: int = 55"),
     ("AUD-R114", "MID_BAND_UPPER: int = 64"),
     ("AUD-R114", "MID_BAND_GAP_THRESHOLD: int = 5"),
-    ("AUD-R115", "        linked_by_lookup: frozenset[str] = frozenset(),"),
+    ("AUD-R115", "    def linked_by_lookup(self) -> bool:"),
+    (
+        "AUD-R115",
+        "            c for c in self._all_canonical if c.mbid is not None and not "
+        "c.linked_by_lookup",
+    ),
     ("AUD-R116", "def _cascade_deferred("),
     ("AUD-R116", "def _cascade_auto_rejected("),
     ("AUD-R117", 'ARTIST_LINKER_SETTING = "artist_linker"'),
     ("AUD-R117", "class LinkerMode(StrEnum):"),
-    ("AUD-R117", "def linker_mode(settings: UserSettingRepository) -> LinkerMode:"),
+    (
+        "AUD-R117",
+        "def linker_mode(settings: UserSettingRepository, thresholds: LinkingThresholds) "
+        "-> LinkerMode:",
+    ),
     ("AUD-R117", "def _check_artist_linker(value: str) -> None:"),
-    ("AUD-R118", "def artist_stage(conn: Conn, client: MusicBrainzApiClient, hook: Hook) -> dict:"),
+    (
+        "AUD-R118",
+        "def artist_stage(conn: Conn, client: MusicBrainzApiClient, hook: Hook) -> dict[str, Any]:",
+    ),
     ("AUD-R118", "def _artist_thresholds() -> ArtistMatchThresholds:"),
     ("AUD-R118", "def _follows_linker(conn: Conn) -> bool:"),
     ("AUD-R118", '        "--linker",'),
@@ -261,6 +276,9 @@ def test_the_kept_names_are_still_there() -> None:
     assert callable(BroadcastTrackIdentityRepository.reset_deferred_by_artist_ids)
     assert callable(BroadcastArtistRepository.reset_deferred_by_ids)
     assert {"strong_match_threshold", "broadcast_name_max_len"} <= set(Settings.model_fields)
+    # AUD-040 gate 2's pin (30 -> 29 survived a mutation run): the width the linker's
+    # thresholds and the cache fill read; its other pins retired with the old stage.
+    assert Settings.model_fields["broadcast_name_max_len"].default == 30
     assert callable(artist_matching_service.matcher_answer)
     assert callable(artist_matching_service.listed_name_result)
     assert artist_matching_service.ArtistMatchResult.__name__ == "ArtistMatchResult"

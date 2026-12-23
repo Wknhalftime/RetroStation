@@ -5,12 +5,19 @@ S8; AUD-R117, AUD-R120).
 matching) recorded instead of queued. Each case pins the harness gate with its own report at
 the task's thresholds (``build_thresholds``):
 
-- a passing report: the linker links;
-- a failing report: the linker records its decisions in ``linker_decisions`` and writes
-  nothing else: no ``log_name_links`` row, no artist, and every name and line stays pending;
+- a passing report: the linker links, and makes the artist a cached credit names;
+- a failing report: the linker records its decisions in ``linker_decisions`` (each row with
+  its target's name, the run and its evidence) and writes nothing else: no ``log_name_links``
+  row, no artist (though the same seed makes one while the gate holds), and every name and line
+  stays pending;
 - a stored ``artist_linker`` row, of any value, changes nothing: the setting is retired (S8),
   though ``PUT /settings/{key}`` can still store the row;
 - the task opens no MusicBrainz client: the linker reads only the cache;
+- a linker link leaves the name's lines as they were, decided or not: in PR 1 no linker write
+  rewinds songs (correction 1, AUD-R120; #222's rewind runs only from a manual match). PR 2
+  adds that rewind for a linker link (D13) and turns this case around;
+- an unnamed stub (phase 1a S15: its name is its MBID) is no candidate for a log name spelled
+  like its MBID, through the real evidence port;
 - then the identity stage (correction 2 to ask 1, option A): after a failing-gate run the
   names are pending, so song matching's Tier 2 decides their lines by name and title, as it
   did before the old stage deferred them. A line whose name holds a file of its title
@@ -35,13 +42,16 @@ from psycopg.rows import DictRow, dict_row
 from backend.config import get_settings
 from backend.services import mb_client
 from backend.services.normalization import normalize_artist
-from tests.linker_rig import credit_file, pin_link_gate, task_thresholds
+from tests.linker_rig import cache_search, credit_file, pin_link_gate, task_thresholds
 
 type Conn = psycopg.Connection[DictRow]
 
 pytestmark = pytest.mark.integration
 
 PRINCE = "0a000000-0000-4000-8000-0000000000b1"
+CCR = "0a000000-0000-4000-8000-0000000000c1"
+STUB = "0a000000-0000-4000-8000-0000000000e1"
+CCR_TITLES = ("Proud Mary", "Fortunate Son", "Bad Moon Rising")
 
 
 class _NoMusicBrainz:
@@ -163,6 +173,26 @@ class _Seed:
             )
         return name_id
 
+    def stub(self, mbid: str) -> str:
+        """An unnamed stub, as ``create_stub`` writes it (its name and sort name are its MBID),
+        here with its normalized name set too, so only the stub rule keeps it from the name."""
+        artist_id = f"artist-{uuid4()}"
+        self.conn.execute(
+            """INSERT INTO artists
+                   (id, name, sort_name, normalized_name, mbid, origin, needs_enhancement)
+               VALUES (%s, %s, %s, %s, %s, 'musicbrainz', TRUE)""",
+            (artist_id, mbid, mbid, normalize_artist(mbid), mbid),
+        )
+        return artist_id
+
+    def decide_line(self, name_id: UUID, title: str, status: str, reason: str | None) -> None:
+        """Song matching's decision on the line of *title*, as an earlier run left it."""
+        self.conn.execute(
+            """UPDATE track_identities SET match_status = %s, reason_code = %s
+               WHERE broadcast_artist_id = %s AND original_title = %s""",
+            (status, reason, name_id, title),
+        )
+
     def setting(self, value: str) -> None:
         """A stored ``artist_linker`` row, as ``PUT /settings/artist_linker`` would write."""
         self.conn.execute(
@@ -205,6 +235,24 @@ class _Seed:
         ).fetchall()
         return [(r["decision"], r["target_key"]) for r in rows]
 
+    def decision_rows(self, name_id: UUID) -> list[tuple[str, str | None, str | None, Any, int]]:
+        """Each decision as ``PgLinkerDecisionRepository`` stored it: the decision, its
+        target's key and name, the run and the evidence's version."""
+        rows = self.conn.execute(
+            """SELECT decision, target_key, target_name, run_id,
+                      (evidence ->> 'version')::int AS version
+               FROM linker_decisions WHERE broadcast_artist_id = %s ORDER BY decided_at""",
+            (name_id,),
+        ).fetchall()
+        return [
+            (r["decision"], r["target_key"], r["target_name"], r["run_id"], r["version"])
+            for r in rows
+        ]
+
+    def artist_of(self, mbid: str) -> str | None:
+        row = self.conn.execute("SELECT name FROM artists WHERE mbid = %s", (mbid,)).fetchone()
+        return None if row is None else str(row["name"])
+
     def lines(self, name_id: UUID) -> dict[str, tuple[str, str | None]]:
         rows = self.conn.execute(
             """SELECT original_title, match_status, reason_code FROM track_identities
@@ -231,6 +279,15 @@ def _prince(seed: _Seed) -> tuple[UUID, str]:
     return seed.name("PRINCE", "Purple Rain"), prince
 
 
+def _creedence(seed: _Seed) -> UUID:
+    """CREEDENCE CLEARWATER, with no artist in the catalog: each of its played titles' cached
+    searches credits Creedence Clearwater Revival, an MBID the catalog doesn't hold, so a
+    written target makes that artist from the credit."""
+    for title in CCR_TITLES:
+        cache_search(seed.conn, "CREEDENCE CLEARWATER", title, CCR, "Creedence Clearwater Revival")
+    return seed.name("CREEDENCE CLEARWATER", *CCR_TITLES)
+
+
 def _run_artist_task(seed: _Seed) -> None:
     from backend.tasks.artist_matching_tasks import artist_matching_task
 
@@ -240,35 +297,47 @@ def _run_artist_task(seed: _Seed) -> None:
 def test_a_passing_report_links(
     seed: _Seed, tasks: _Tasks, gate: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
+    """D1: the linker links PRINCE, recording the decision with its target's name and its
+    evidence (an upload's matching has no run), and makes Creedence Clearwater Revival from
+    the cached credit (the failing-gate case below runs the same seed)."""
     pin_link_gate(monkeypatch, gate, task_thresholds())
     name_id, prince = _prince(seed)
+    creedence = _creedence(seed)
+    artists_before = seed.count("artists")
 
     _run_artist_task(seed)
 
     assert seed.links(name_id) == [(prince, "active")]
     assert seed.evidence_versions(name_id) == [1]  # the linker wrote it, not the old stage
     assert seed.status(name_id) == ("auto_matched", None)
-    assert seed.decisions(name_id) == [("link", f"mbid:{PRINCE}")]
+    assert seed.decision_rows(name_id) == [("link", f"mbid:{PRINCE}", "Prince", None, 1)]
+    assert seed.artist_of(CCR) == "Creedence Clearwater Revival"
+    assert seed.count("artists") == artists_before + 1
+    assert seed.links(creedence) != []
     tasks.handoff.assert_called_once_with(str(seed.playlist_id))
 
 
 def test_a_failing_report_records_the_decisions_and_writes_nothing_else(
     seed: _Seed, tasks: _Tasks, gate: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """D1, S8: the decisions are recorded; no link, no artist, and the names and their lines
-    stay pending. The stage still hands off to identity matching."""
+    """D1, S8: the decisions are recorded, each with its target's name and its evidence; no
+    link, no artist (the passing case's seed makes Creedence Clearwater Revival), and the names
+    and their lines stay pending. The stage still hands off to identity matching."""
     pin_link_gate(monkeypatch, gate, task_thresholds(), passed=False)
     name_id, _ = _prince(seed)
+    creedence = _creedence(seed)
     waiting = seed.name("BLUE OYSTER CULT", "Burnin' for You")
     artists_before = seed.count("artists")
 
     _run_artist_task(seed)
 
-    assert seed.decisions(name_id) == [("link", f"mbid:{PRINCE}")]
+    assert seed.decision_rows(name_id) == [("link", f"mbid:{PRINCE}", "Prince", None, 1)]
+    assert {key for _, key in seed.decisions(creedence)} == {f"mbid:{CCR}"}
     assert seed.decisions(waiting) == [("wait", None)]
     assert seed.count("log_name_links") == 0
     assert seed.count("artists") == artists_before
-    for each in (name_id, waiting):
+    assert seed.artist_of(CCR) is None
+    for each in (name_id, creedence, waiting):
         assert seed.status(each) == ("pending", None)
         assert set(seed.lines(each).values()) == {("pending", None)}
     tasks.handoff.assert_called_once_with(str(seed.playlist_id))
@@ -312,6 +381,49 @@ def test_the_artist_task_opens_no_musicbrainz_client(
 
     assert seed.links(name_id) == [(prince, "active")]
     assert seed.status(waiting) == ("needs_review", "WAITING_FOR_MUSICBRAINZ")
+
+
+def test_a_link_leaves_the_names_lines_as_they_were(
+    seed: _Seed, tasks: _Tasks, gate: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Correction 1, AUD-R120: in PR 1 no linker write rewinds songs. PRINCE's lines, decided
+    by an earlier run (rejected by the matcher or by hand, or in review) or still pending, are
+    as they were after the linker links him. #222's rewind runs only from a manual match; PR 2
+    adds it for a linker link (D13), and turns this case around."""
+    pin_link_gate(monkeypatch, gate, task_thresholds())
+    prince = seed.artist("Prince", PRINCE)
+    credit_file(seed.conn, "Purple Rain", prince)
+    name_id = seed.name("PRINCE", "Purple Rain", "Kiss", "1999", "When Doves Cry")
+    seed.decide_line(name_id, "Kiss", "auto_rejected", "NO_CANDIDATES")
+    seed.decide_line(name_id, "1999", "needs_review", "LOW_CONFIDENCE")
+    seed.decide_line(name_id, "When Doves Cry", "manual_rejected", None)
+    before = seed.lines(name_id)
+
+    _run_artist_task(seed)
+
+    assert seed.links(name_id) == [(prince, "active")]
+    assert seed.status(name_id) == ("auto_matched", None)
+    assert seed.lines(name_id) == before
+    assert before["Kiss"] == ("auto_rejected", "NO_CANDIDATES")
+    assert before["Purple Rain"] == ("pending", None)
+
+
+def test_an_unnamed_stub_is_no_candidate_for_a_name_spelled_like_its_mbid(
+    seed: _Seed, tasks: _Tasks, gate: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Phase 1a S15 (test_unnamed_stubs_not_matched.py's case, on the linker): a stub's name is
+    its MBID until enrichment names it, so the evidence port leaves it out of a name's exact
+    candidates. A log name spelled like the stub's MBID gets no link to it: with no candidate,
+    it waits for its played title's search, which isn't cached."""
+    pin_link_gate(monkeypatch, gate, task_thresholds())
+    seed.stub(STUB)
+    name_id = seed.name(STUB)
+
+    _run_artist_task(seed)
+
+    assert seed.links(name_id) == []
+    assert seed.decisions(name_id) == [("wait", None)]
+    assert seed.status(name_id) == ("needs_review", "WAITING_FOR_MUSICBRAINZ")
 
 
 def test_after_a_failing_gate_song_matching_decides_the_lines_by_name(

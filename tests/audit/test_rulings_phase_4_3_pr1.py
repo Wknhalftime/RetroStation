@@ -25,6 +25,7 @@ AUD-R120 (these two checks moved here from AUD-R108's audit test).
 
 from __future__ import annotations
 
+import hashlib
 import json
 from pathlib import Path
 from typing import Any
@@ -50,6 +51,15 @@ RULE_3 = [
 ]
 
 RETIREMENTS = [f"AUD-R{n}" for n in range(109, 120)]
+# Each ruling replaced in part, as it stood at 7539e5bd: the sha256 of its parsed entry,
+# dumped with sorted keys (so the line's own bytes and endings don't matter).
+REPLACED_IN_PART = {
+    "AUD-R026": "da256ff388e6c33124bb90ed507de924571222922eedce8eceb5562159a1c5af",
+    "AUD-R072": "b412e97b57f8eb08ecccdb4e876f469af68bccd419b80433a753bc54943eefa0",
+    "AUD-R090": "b29008bd0ba530f47df85f1977576e832eb5bf85a39b6fa9aa860d6a9c5f04b1",
+    "AUD-R096": "6e31a46d55555b2a4984ac6113a8c15a81650e77304f4d61e0229a5ee938f688",
+    "AUD-R105": "8b3a456b1a889699ad9b915ad28aabc5498478f6299d2cf0b8dcd4928f5ed83c",
+}
 WORDS = "Retired in phase 4.3, do not recreate"
 CHECK = "Check: tests/test_retired_names.py (0c), tests/test_retired_names_phase_4_3.py (4.3)."
 R120_CHECK = (
@@ -140,15 +150,27 @@ def test_each_4_3_ruling_replaces_only_its_older_rulings_in_part(
 
 
 def test_the_rulings_replaced_in_part_keep_their_words() -> None:
-    """Replaced in part, never rewritten: each stays ACTIVE and keeps its own check."""
+    """Replaced in part, never rewritten: each stays ACTIVE, keeps its own check, and reads
+    word for word as it did at 7539e5bd (its parsed entry's digest is unchanged)."""
     ledger = _ledger()
 
-    for older in ("AUD-R026", "AUD-R072", "AUD-R090", "AUD-R096", "AUD-R105"):
+    for older, digest in REPLACED_IN_PART.items():
         assert ledger[older]["status"] == "ACTIVE", older
+        canonical = json.dumps(ledger[older], sort_keys=True, ensure_ascii=False)
+        assert hashlib.sha256(canonical.encode("utf-8")).hexdigest() == digest, older
     assert (
         "Check: tests/services/test_linker_writes_evidence.py (4.2)"
         in (ledger["AUD-R096"]["ruling"])
     )
+
+
+def test_r111_records_the_artist_stages_summary_event_going() -> None:
+    """The old stage's mb_task_summary event (task_type artist_matching) goes with it, and
+    the ledger says so (the coordinator's review, U3)."""
+    rationale = _ruling("AUD-R111")["rationale"]
+
+    assert "mb_task_summary" in rationale
+    assert "artist_matching" in rationale
 
 
 def test_r038_is_no_longer_pending() -> None:

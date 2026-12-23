@@ -9,6 +9,9 @@ monkeypatch: no real Postgres connection is opened, and the fire-and-forget
 ``identity_matching_task`` enqueue at the end is replaced with a no-op so this test never
 touches the Huey SQLite queue.
 
+The task also clears what an older run deferred (phase 4.3, D8): a name it left
+DEFERRED_RETRY, and that name's lines, are reset to pending before the stage runs.
+
 ``match_artists_for_playlist`` itself is covered in tests/services/test_linker_always_on.py and
 test_linker_writes_evidence.py.
 """
@@ -21,12 +24,15 @@ from uuid import uuid4
 
 import pytest
 
+from backend.domain.enums import MatchStatus, ReasonCode
 from backend.services.artist_matching_service import ArtistMatchingRepos
 from backend.services.linker_service import LinkerInputs
 from backend.services.matching_progress import NO_PROGRESS, MatchingProgress
 from backend.tasks.artist_matching_tasks import artist_matching_task
 
 TASKS = "backend.tasks.artist_matching_tasks"
+DEFERRED = uuid4()  # a name an older run left deferred
+RESETS: list[tuple[str, list[object]]] = []
 
 
 class _FakeConn:
@@ -49,15 +55,24 @@ class _Repo:
 
 class _FakeBroadcastArtistRepo(_Repo):
     def get_all_for_playlist(self, playlist_id: object) -> list[object]:
-        return []
+        return [
+            SimpleNamespace(
+                id=DEFERRED,
+                match_status=MatchStatus.NEEDS_REVIEW,
+                reason_code=ReasonCode.DEFERRED_RETRY,
+                normalized_name="an older run's name",
+            )
+        ]
 
     def reset_deferred_by_ids(self, artist_ids: list[object]) -> int:
-        return 0
+        RESETS.append(("names", list(artist_ids)))
+        return len(artist_ids)
 
 
 class _FakeTrackIdentityRepo(_Repo):
     def reset_deferred_by_artist_ids(self, artist_ids: list[object]) -> int:
-        return 0
+        RESETS.append(("lines", list(artist_ids)))
+        return len(artist_ids)
 
 
 class _FakePlaceholders(_Repo):
@@ -106,7 +121,9 @@ def test_artist_matching_task_wires_repos_and_the_linker(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     """Each Pg*Repository lands in its ``ArtistMatchingRepos`` field or ``LinkerInputs``
-    port, and the linker's name width is the setting's (33, distinct from the default)."""
+    port, and the linker's name width is the setting's (33, distinct from the default).
+    Before the stage runs, the name an older run deferred and its lines are reset (D8)."""
+    RESETS.clear()
     fake_settings = SimpleNamespace(
         database_url="postgresql://unused/unused",
         strong_match_threshold=71,
@@ -159,3 +176,4 @@ def test_artist_matching_task_wires_repos_and_the_linker(
     assert isinstance(linker.aliases, _FakeAliases)
     assert linker.thresholds.name_max_len == 33
     assert linker.run_id is None
+    assert RESETS == [("names", [DEFERRED]), ("lines", [DEFERRED])]
