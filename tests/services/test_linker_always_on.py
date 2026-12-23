@@ -54,7 +54,6 @@ from backend.domain.enums import (
     ReasonCode,
 )
 from backend.domain.linking import LinkingThresholds
-from backend.domain.log_name_status import suggestion_detail
 from backend.domain.matching import LogNameLink
 from backend.services import link_gate
 from backend.services.artist_matching_service import (
@@ -359,7 +358,8 @@ def test_a_rejected_best_target_leaves_the_other_suggestions(
     assert links[other.id].state is LogNameLinkState.SUGGESTED
     assert links[other.id].origin is LogNameLinkOrigin.AUTOMATIC
     assert set(links) == {prince.id, other.id}
-    assert _detail(world, name_id) == suggestion_detail([links[other.id].strength])
+    # An exact name with no title is suggested at the presentation floor, 56 (SUGGESTION_SCORE).
+    assert _detail(world, name_id) == "1 suggested artist, best 56%"
 
 
 def test_a_placeholder_best_target_leaves_the_other_suggestions(

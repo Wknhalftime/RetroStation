@@ -151,6 +151,7 @@ def test_artist_matching_task_wires_repos_and_the_linker(
         captured["playlist_id"] = playlist_id
         captured["repos"] = repos
         captured["progress"] = progress
+        captured["resets_before"] = list(RESETS)  # what was reset when the stage started
 
     monkeypatch.setattr(f"{TASKS}.match_artists_for_playlist", _fake_match_artists_for_playlist)
 
@@ -176,4 +177,6 @@ def test_artist_matching_task_wires_repos_and_the_linker(
     assert isinstance(linker.aliases, _FakeAliases)
     assert linker.thresholds.name_max_len == 33
     assert linker.run_id is None
+    # Both resets ran, names before lines, and both before the stage started (D8).
     assert RESETS == [("names", [DEFERRED]), ("lines", [DEFERRED])]
+    assert captured["resets_before"] == RESETS

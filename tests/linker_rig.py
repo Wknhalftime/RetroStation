@@ -12,9 +12,10 @@ import json
 from dataclasses import asdict
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
-from typing import Any
+from typing import Any, NoReturn
 from uuid import uuid4
 
+import httpx
 import psycopg
 import pytest
 from psycopg.rows import tuple_row
@@ -172,3 +173,15 @@ def pin_link_gate(
     write_harness_report(folder, thresholds, passed=passed)
     monkeypatch.setattr(link_gate, "REPORTS", folder)
     return folder
+
+
+def refuse_network(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Fail any HTTP request before it leaves the machine. The linker reads only the cache,
+    so a test of it sends none; the retired stage searched MusicBrainz, so this keeps a run of
+    the same test on the code before phase 4.3 from reaching it."""
+
+    def refused(*_args: object, **_kwargs: object) -> NoReturn:
+        raise AssertionError("a stage sent an HTTP request")
+
+    monkeypatch.setattr(httpx.HTTPTransport, "handle_request", refused)
+    monkeypatch.setattr(httpx.AsyncHTTPTransport, "handle_async_request", refused)

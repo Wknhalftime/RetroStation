@@ -18,11 +18,17 @@ the task's thresholds (``build_thresholds``):
   adds that rewind for a linker link (D13) and turns this case around;
 - an unnamed stub (phase 1a S15: its name is its MBID) is no candidate for a log name spelled
   like its MBID, through the real evidence port;
+- a name that waits for its search, and one whose search found nothing, leave their lines
+  pending, the gate holding (no cascade; the unit cases' worlds hold no song store);
 - then the identity stage (correction 2 to ask 1, option A): after a failing-gate run the
   names are pending, so song matching's Tier 2 decides their lines by name and title, as it
   did before the old stage deferred them. A line whose name holds a file of its title
   auto-matches; a line whose name holds no file at all is rejected. The names stay pending,
-  with no link.
+  with no link;
+- a name an earlier run left AUTO_REJECTED: the old stage's cascade bulk-rejected its pending
+  lines (AUD-R116, retired by SPEC D7). Now the artist stage leaves the name
+  and its lines as they are, and the identity stage's Tier 2 decides the lines by name and
+  title, so a line can now auto-match (lock request section 3, row 6).
 """
 
 from __future__ import annotations
@@ -42,7 +48,13 @@ from psycopg.rows import DictRow, dict_row
 from backend.config import get_settings
 from backend.services import mb_client
 from backend.services.normalization import normalize_artist
-from tests.linker_rig import cache_search, credit_file, pin_link_gate, task_thresholds
+from tests.linker_rig import (
+    cache_search,
+    credit_file,
+    pin_link_gate,
+    refuse_network,
+    task_thresholds,
+)
 
 type Conn = psycopg.Connection[DictRow]
 
@@ -74,6 +86,11 @@ class _Tasks:
 
     handoff: MagicMock
     identity: Any
+
+
+@pytest.fixture(autouse=True)
+def _no_network(monkeypatch: pytest.MonkeyPatch) -> None:
+    refuse_network(monkeypatch)
 
 
 @pytest.fixture
@@ -193,6 +210,13 @@ class _Seed:
             (status, reason, name_id, title),
         )
 
+    def decide_name(self, name_id: UUID, status: str, reason: str | None) -> None:
+        """The artist stage's decision on the name, as an earlier run left it."""
+        self.conn.execute(
+            "UPDATE broadcast_artists SET match_status = %s, reason_code = %s WHERE id = %s",
+            (status, reason, name_id),
+        )
+
     def setting(self, value: str) -> None:
         """A stored ``artist_linker`` row, as ``PUT /settings/artist_linker`` would write."""
         self.conn.execute(
@@ -260,6 +284,16 @@ class _Seed:
             (name_id,),
         ).fetchall()
         return {r["original_title"]: (r["match_status"], r["reason_code"]) for r in rows}
+
+    def tier(self, name_id: UUID, title: str) -> str | None:
+        """The tier that decided the name's line of this title (Tier 2 is local_file_fuzzy)."""
+        row = self.conn.execute(
+            """SELECT match_tier FROM track_identities
+               WHERE broadcast_artist_id = %s AND original_title = %s""",
+            (name_id, title),
+        ).fetchone()
+        assert row is not None
+        return None if row["match_tier"] is None else str(row["match_tier"])
 
     def count(self, table: str) -> int:
         row = self.conn.execute(f"SELECT count(*) AS n FROM {table}").fetchone()  # noqa: S608
@@ -426,10 +460,33 @@ def test_an_unnamed_stub_is_no_candidate_for_a_name_spelled_like_its_mbid(
     assert seed.status(name_id) == ("needs_review", "WAITING_FOR_MUSICBRAINZ")
 
 
+def test_a_waiting_name_and_a_name_with_no_candidate_leave_their_lines_pending(
+    seed: _Seed, tasks: _Tasks, gate: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """E1 and NO_CANDIDATES with the gate holding, through the real task (the unit cases'
+    worlds hold no song store, so the lines are read here). BLUE OYSTER CULT's played title has
+    no cached search, so it waits; ZZZYX QWERTY's search is cached and found nothing, so it has
+    no candidate. Neither gets a link, and no cascade defers or rejects their lines: both stay
+    pending for the identity stage."""
+    pin_link_gate(monkeypatch, gate, task_thresholds())
+    waiting = seed.name("BLUE OYSTER CULT", "Burnin' for You")
+    cache_search(seed.conn, "ZZZYX QWERTY", "Nothing Here", None)
+    nothing = seed.name("ZZZYX QWERTY", "Nothing Here")
+
+    _run_artist_task(seed)
+
+    assert seed.status(waiting) == ("needs_review", "WAITING_FOR_MUSICBRAINZ")
+    assert seed.status(nothing) == ("needs_review", "NO_CANDIDATES")
+    assert seed.links(waiting) == seed.links(nothing) == []
+    assert seed.lines(waiting) == {"Burnin' for You": ("pending", None)}
+    assert seed.lines(nothing) == {"Nothing Here": ("pending", None)}
+
+
 def test_after_a_failing_gate_song_matching_decides_the_lines_by_name(
     seed: _Seed, tasks: _Tasks, gate: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """Ask 1, option A (correction 2): the artist stage leaves ACME BAND and ZZZYX QWERTY
+    """The plan check's ask 1, option A (correction 2): the artist stage leaves ACME BAND and
+    ZZZYX QWERTY
     pending, so the identity stage's Tier 2 decides their lines. ACME BAND holds a tagged file
     of First Song, which auto-matches; its other line, Quartz Mountain Waltz, shares no word with
     any title of the name's files, so every scorer puts it under the floor and it is rejected.
@@ -445,8 +502,45 @@ def test_after_a_failing_gate_song_matching_decides_the_lines_by_name(
 
     acme_lines = seed.lines(acme)
     assert acme_lines["First Song"] == ("auto_matched", None)
+    assert seed.tier(acme, "First Song") == "local_file_fuzzy"
     assert acme_lines["Quartz Mountain Waltz"][0] == "auto_rejected"
     assert seed.lines(nobody) == {"Nothing Here": ("auto_rejected", "NO_CANDIDATES")}
     for name_id in (acme, nobody):
         assert seed.status(name_id) == ("pending", None)
         assert seed.links(name_id) == []
+
+
+@pytest.mark.parametrize("passed", [True, False], ids=["gate-holds", "gate-fails"])
+def test_a_rejected_names_pending_lines_go_to_song_matching(
+    seed: _Seed, tasks: _Tasks, gate: Path, monkeypatch: pytest.MonkeyPatch, passed: bool
+) -> None:
+    """SPEC D7, D13 (the lock review's U2): GONE BAND was left AUTO_REJECTED by an earlier run,
+    and two of its lines are pending. The old stage's cascade rejected them in bulk at the end
+    of the artist stage. Now the artist stage leaves the name, which isn't pending, and its
+    lines as they are, whether the gate holds or fails: no decision, no link, no cascade. The
+    identity stage's Tier 2 then decides each line by name and title: First Light, which the
+    name's tagged file holds, auto-matches (the cascade would have rejected it); Quartz Mountain
+    Waltz shares no word with any title of the name's files, so it is rejected. The name keeps
+    its status throughout."""
+    pin_link_gate(monkeypatch, gate, task_thresholds(), passed=passed)
+    seed.tagged_file("Gone Band", "First Light")
+    name_id = seed.name("GONE BAND", "First Light", "Quartz Mountain Waltz")
+    seed.decide_name(name_id, "auto_rejected", "NO_CANDIDATES")
+
+    _run_artist_task(seed)
+
+    assert seed.status(name_id) == ("auto_rejected", "NO_CANDIDATES")
+    assert seed.lines(name_id) == {
+        "First Light": ("pending", None),
+        "Quartz Mountain Waltz": ("pending", None),
+    }
+    assert seed.links(name_id) == []
+    assert seed.decisions(name_id) == []
+
+    tasks.identity.call_local(str(seed.playlist_id))
+
+    lines = seed.lines(name_id)
+    assert lines["First Light"] == ("auto_matched", None)
+    assert seed.tier(name_id, "First Light") == "local_file_fuzzy"
+    assert lines["Quartz Mountain Waltz"][0] == "auto_rejected"
+    assert seed.status(name_id) == ("auto_rejected", "NO_CANDIDATES")

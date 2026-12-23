@@ -32,7 +32,13 @@ from backend.db.repositories.broadcast_artists import PgBroadcastArtistRepositor
 from backend.db.repositories.broadcast_track_identities import PgBroadcastTrackIdentityRepository
 from backend.domain.enums import ReasonCode
 from backend.services.normalization import normalize_artist
-from tests.linker_rig import credit_file, pin_link_gate, task_thresholds
+from tests.linker_rig import (
+    cache_search,
+    credit_file,
+    pin_link_gate,
+    refuse_network,
+    task_thresholds,
+)
 
 type Conn = psycopg.Connection[DictRow]
 
@@ -45,6 +51,11 @@ ARTIST_STAGE = (
     "backend/tasks/artist_matching_tasks.py",
 )
 DEFER_WRITES = ("format_deferred_retry", "bulk_defer_by_artist")
+
+
+@pytest.fixture(autouse=True)
+def _no_network(monkeypatch: pytest.MonkeyPatch) -> None:
+    refuse_network(monkeypatch)
 
 
 @pytest.fixture
@@ -201,14 +212,16 @@ def test_a_name_left_deferred_is_reset_and_decided_in_one_run(
 def test_no_name_or_line_is_deferred_after_a_run(
     seed: _Seed, task: MagicMock, tmp_path: Path, monkeypatch: pytest.MonkeyPatch, passed: bool
 ) -> None:
-    """D8: names the linker links, leaves waiting, or found nothing for, and a name left
-    deferred from before, none is deferred after the run, nor any of their lines. The one
-    exception is a listed name the old stage deferred: the reset never takes it (1c, C7), so
-    it stays as it was."""
+    """D8: a name the linker links (PRINCE; written only while the gate holds), one it leaves
+    waiting (BLUE OYSTER CULT: its title has no cached search) and one it finds nothing for
+    (ZZZYX QWERTY, deferred from before: its cached search found no recording): none is
+    deferred after the run, nor any of their lines. The one exception is a listed name the old
+    stage deferred: the reset never takes it (1c, C7), so it stays as it was."""
     pin_link_gate(monkeypatch, tmp_path / "link-harness", task_thresholds(), passed=passed)
     seed.prince()
     seed.name("BLUE OYSTER CULT", "Burnin' for You")
     seed.name("ZZZYX QWERTY", "Nothing Here", deferred=True)
+    cache_search(seed.conn, "ZZZYX QWERTY", "Nothing Here", None)
     seed.listed("SPOT BREAK")
     listed = seed.name("SPOT BREAK", "Jingle", deferred=True)
 
