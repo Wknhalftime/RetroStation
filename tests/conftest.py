@@ -18,7 +18,7 @@ from psycopg import sql as pg_sql
 _RESET_TABLES: tuple[str, ...] = (
     "play_events", "track_identities", "broadcast_artists",
     "playlists", "broadcast_days", "stations",
-    "matches", "mapping_rules",
+    "matches",
     "artists", "works", "recordings",
     "library_files", "library_quarantine",
     "song_masters", "format_overrides",

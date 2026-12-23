@@ -1,0 +1,173 @@
+"""The rulings phase 4.3 PR 1 adds, what they replace in part, and the marker they drop (artist
+model phase 4.3 PR 1: the retirements; SPEC S6, S8, S9, D1, D2, D7, D8, D10; C70, AUD-R045).
+
+AUD-R109 to AUD-R119 each retire one group of names (D10: one ruling per group), in AUD-R045's
+words: retired in phase 4.3, do not recreate, with the reason and the check, which is the 0c
+scan and the 4.3 test of rows (``tests/test_retired_names_phase_4_3.py``). AUD-R120 holds PR 1's
+behaviour: the artist stage is the linker, always, and it writes only while the harness gate
+holds (D1); otherwise it records its decisions, writes nothing else, and the names stay pending,
+so song matching decides their lines by name (ask 1, option A).
+
+Five older rulings keep their words and are replaced in part (as AUD-R096 did to AUD-R095):
+AUD-R072's clause on a mapping rule's answer (by AUD-R109), AUD-R090's (3) and AUD-R105's
+artist-stage hold (by AUD-R112), AUD-R026's clause on the old stage's fuzzy pass (by AUD-R115)
+and AUD-R096's setting, its modes and its dry run's flag (by AUD-R117, AUD-R118 and AUD-R120).
+AUD-R117 records correction 9: ``PUT /settings/{key}`` can store the retired key again, and
+nothing reads it.
+
+``tests/integration/test_deferred_retry_retired_pg.py`` now exists, so AUD-R038's "check
+pending: 4.3" drops.
+
+Master reserved AUD-R109 to AUD-R120 for the artist model (master PR #302), so this branch's
+ARCHITECTURE.md rule 3 reads as master's does, line for line, and the last ledger line is
+AUD-R120 (these two checks moved here from AUD-R108's audit test).
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[2]
+LEDGER = ROOT / "audit" / "rulings.jsonl"
+ARCHITECTURE = ROOT / "ARCHITECTURE.md"
+
+RULE_3 = [
+    "3. **Decisions live in `audit/rulings.jsonl`.** A ruling left PROPOSED for more than a "
+    "week is",
+    "   treated as rejected. AUD-R032 to AUD-R099 are reserved for the artist model, which reaches",
+    "   master in one merge and adds rulings in each phase. AUD-R105 to AUD-R108 are the artist",
+    "   model's too (the MusicBrainz client obeying Retry-After, the cache fill's adaptive waits,",
+    "   lookups that read the local MusicBrainz copy first, and the cache fill's name searches "
+    "that",
+    "   read the local search service first). AUD-R109 to AUD-R120 are the artist model's too "
+    "(phase",
+    "   4.3's retirements of the old artist stage and the mapping-rule table, and the always-on",
+    "   linker), so the next ruling on master is AUD-R121.",
+]
+
+RETIREMENTS = [f"AUD-R{n}" for n in range(109, 120)]
+WORDS = "Retired in phase 4.3, do not recreate"
+CHECK = "Check: tests/test_retired_names.py (0c), tests/test_retired_names_phase_4_3.py (4.3)."
+R120_CHECK = (
+    "Check: tests/services/test_linker_always_on.py (4.3),"
+    " tests/integration/test_linker_always_on_pg.py (4.3),"
+    " tests/integration/test_deferred_retry_retired_pg.py (4.3),"
+    " tests/integration/test_mapping_rules_retired_pg.py (4.3),"
+    " tests/test_retired_names_phase_4_3.py (4.3)."
+)
+
+# Each older ruling a 4.3 ruling replaces in part, named first in one of its supersedes entries.
+SUPERSEDES = {
+    "AUD-R109": ["AUD-R072"],
+    "AUD-R110": [],
+    "AUD-R111": [],
+    "AUD-R112": ["AUD-R090", "AUD-R105"],
+    "AUD-R113": [],
+    "AUD-R114": [],
+    "AUD-R115": ["AUD-R026"],
+    "AUD-R116": [],
+    "AUD-R117": ["AUD-R096"],
+    "AUD-R118": ["AUD-R096"],
+    "AUD-R119": [],
+    "AUD-R120": ["AUD-R096"],
+}
+
+
+def _ledger() -> dict[str, dict[str, Any]]:
+    lines = LEDGER.read_text(encoding="utf-8").splitlines()
+    return {e["id"]: e for e in map(json.loads, lines) if e}
+
+
+def _ruling(ruling_id: str) -> dict[str, Any]:
+    return dict(_ledger()[ruling_id])
+
+
+@pytest.mark.parametrize("ruling_id", RETIREMENTS)
+def test_each_retirement_follows_r045(ruling_id: str) -> None:
+    ruling = _ruling(ruling_id)
+
+    assert ruling["status"] == "ACTIVE"
+    assert "AUD-R045" in ruling["refs"]
+    assert ruling["ruling"].startswith(WORDS), ruling["ruling"][:80]
+    assert ruling["ruling"].endswith(CHECK)
+    assert "phase 4.3" in ruling["rationale"]
+
+
+def test_r117_says_the_key_can_be_stored_again_and_nothing_reads_it() -> None:
+    """Correction 9: PUT /settings/{key} can re-create the retired row, which is harmless."""
+    ruling = _ruling("AUD-R117")["ruling"]
+
+    assert "PUT /settings/{key}" in ruling
+    assert "nothing reads it" in ruling
+
+
+def test_r120_settles_the_linker_always_on() -> None:
+    ruling = _ruling("AUD-R120")
+
+    assert ruling["status"] == "ACTIVE"
+    assert {"AUD-R038", "AUD-R096"} <= set(ruling["refs"])
+    assert ruling["ruling"].endswith(R120_CHECK)
+    for words in (
+        "always",
+        "harness",
+        "thresholds",
+        "linker_decisions",
+        "pending",
+        "Tier 2",
+        "DEFERRED_RETRY",
+        "0061",
+        "no linker write rewinds songs",
+        "#222",
+        "D13",
+    ):
+        assert words in ruling["ruling"], words
+    for words in ("D1", "D8", "option A", "2026-12-22"):
+        assert words in ruling["rationale"], words
+
+
+@pytest.mark.parametrize(("ruling_id", "older"), sorted(SUPERSEDES.items()))
+def test_each_4_3_ruling_replaces_only_its_older_rulings_in_part(
+    ruling_id: str, older: list[str]
+) -> None:
+    entries = _ruling(ruling_id)["supersedes"]
+
+    assert [e.split(" ", 1)[0] for e in entries] == older
+    assert all(e.split(" ", 2)[1] == "(in" and "(in part)" in e for e in entries), entries
+
+
+def test_the_rulings_replaced_in_part_keep_their_words() -> None:
+    """Replaced in part, never rewritten: each stays ACTIVE and keeps its own check."""
+    ledger = _ledger()
+
+    for older in ("AUD-R026", "AUD-R072", "AUD-R090", "AUD-R096", "AUD-R105"):
+        assert ledger[older]["status"] == "ACTIVE", older
+    assert (
+        "Check: tests/services/test_linker_writes_evidence.py (4.2)"
+        in (ledger["AUD-R096"]["ruling"])
+    )
+
+
+def test_r038_is_no_longer_pending() -> None:
+    """S9 as D8 redefines it: no name is deferred any more, and its 4.3 check exists."""
+    ruling = _ruling("AUD-R038")["ruling"]
+
+    assert ruling.endswith("tests/integration/test_deferred_retry_retired_pg.py (4.3).")
+    assert "check pending" not in ruling
+
+
+def test_the_last_line_of_the_ledger_is_r120() -> None:
+    lines = LEDGER.read_text(encoding="utf-8").splitlines()
+
+    assert json.loads(lines[-1])["id"] == "AUD-R120"
+
+
+def test_rule_3_reads_as_masters() -> None:
+    lines = ARCHITECTURE.read_text(encoding="utf-8").splitlines()
+    [start] = [n for n, line in enumerate(lines) if line.startswith("3. **Decisions live in")]
+
+    assert lines[start : start + len(RULE_3)] == RULE_3
+    assert not lines[start + len(RULE_3)].startswith("   ")  # nothing more in the item

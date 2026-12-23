@@ -14,7 +14,7 @@ from backend.db.repositories.broadcast_play_events import PgBroadcastPlayEventRe
 from backend.db.repositories.broadcast_playlists import PgBroadcastPlaylistRepository
 from backend.db.repositories.broadcast_stations import PgBroadcastStationRepository
 from backend.db.repositories.broadcast_track_identities import PgBroadcastTrackIdentityRepository
-from backend.db.repositories.mapping_rules import PgMappingRuleRepository
+from backend.db.repositories.log_name_links import PgLogNameLinkRepository
 from backend.db.repositories.matches import PgMatchRepository
 from backend.domain.broadcast import BroadcastStation
 from backend.domain.enums import MatchStatus
@@ -29,17 +29,22 @@ from backend.services.identity_matching_service import (
 from backend.services.ingestion_service import ingest_csv
 from tests.fakes.library_files import FakeLibraryFileRepository
 from tests.fakes.mb_client import FakeMbClient
+from tests.linker_rig import pg_linker_inputs, pin_link_gate, task_thresholds
 
 FIXTURE_PATH = Path(__file__).parent.parent / "fixtures" / "KAZR-FakeData.csv"
 
 
 @pytest.mark.slow
-def test_full_pipeline_kazr_csv(migrated_db: str) -> None:
+def test_full_pipeline_kazr_csv(
+    migrated_db: str, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
     """End-to-end: ingest → artist matching → identity matching.
 
     With no library files nothing matches: identities end auto_rejected (no candidate, D6).
-    Uses FakeMbClient with canned responses for a few known artists.
+    The artist step is the linker (phase 4.3, S8), with its gate pinned passing; song
+    matching gets a FakeMbClient with nothing to answer.
     """
+    pin_link_gate(monkeypatch, tmp_path / "link-harness", task_thresholds())
     with psycopg.connect(migrated_db, row_factory=dict_row) as conn:
         # Setup
         station_repo = PgBroadcastStationRepository(conn)
@@ -75,41 +80,16 @@ def test_full_pipeline_kazr_csv(migrated_db: str) -> None:
 
         # Step 2: Skip embedding (would need real model — tested separately)
 
-        # Step 3: Artist matching with FakeMbClient
-        fake_mb = FakeMbClient(
-            {
-                "METALLICA": [
-                    {
-                        "id": "mbid-metallica",
-                        "name": "Metallica",
-                        "sort-name": "Metallica",
-                        "score": 100,
-                    },
-                ],
-                "OZZY OSBOURNE": [
-                    {
-                        "id": "mbid-ozzy",
-                        "name": "Ozzy Osbourne",
-                        "sort-name": "Osbourne, Ozzy",
-                        "score": 100,
-                    },
-                ],
-                "AC/DC": [
-                    {"id": "mbid-acdc", "name": "AC/DC", "sort-name": "AC/DC", "score": 100},
-                ],
-            }
-        )
-
+        # Step 3: Artist matching: the linker (phase 4.3, S8), its gate pinned passing.
+        # Nothing is cached and no file is held, so it links no name.
         match_artists_for_playlist(
             playlist_id=playlist_id,
             repos=ArtistMatchingRepos(
                 broadcast_artist_repo=PgBroadcastArtistRepository(conn),
-                track_identity_repo=PgBroadcastTrackIdentityRepository(conn),
                 artist_repo=PgArtistRepository(conn),
-                match_repo=PgMatchRepository(conn),
-                rules_repo=PgMappingRuleRepository(conn),
+                link_repo=PgLogNameLinkRepository(conn),
+                linker=pg_linker_inputs(conn),
             ),
-            mb_client=fake_mb,
         )
         conn.commit()
 
@@ -133,7 +113,6 @@ def test_full_pipeline_kazr_csv(migrated_db: str) -> None:
                 broadcast_artist_repo=PgBroadcastArtistRepository(conn),
                 match_repo=PgMatchRepository(conn),
                 library_file_repo=FakeLibraryFileRepository(),
-                rules_repo=PgMappingRuleRepository(conn),
                 catalog_repo=PgArtistRepository(conn),
             ),
             mb_client=FakeMbClient(),
