@@ -252,14 +252,24 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   `NAME_REJECTED`; phase 4.3 R-1, Lance 2026-12-24: "Hold for review"; AUD-R120). The hold is
   applied once, to the run's combined result (`SongEngines.resolve`), so trial mode compares
   its two scorers as before; every other result stands. Nothing writes `auto_rejected` to a
-  name since 4.3, so only names the retired matcher rejected are held, and only until a
-  re-check rewinds the name and the held song to `pending` (`ARTIST_UNDECIDED_STATUSES`,
-  `SONG_UNDECIDED_STATUSES`); the linker then decides the name, and Tier 2 its songs, as for
-  any name. The Resolution Center lists a held song's name, and `TitlePanel` shows the songs
-  of an `auto_rejected` name, so the held song's own card (Approve, Reject, Find File) sits
-  beside the name's controls; Reject Artist's confirmation says how many songs in review it
-  rejects too. `scripts/dry_run_title_scoring.py` holds its today and trial columns the same
-  way (`hold_name_rejected`).
+  name since 4.3, so only names the retired matcher rejected are held, and only while the
+  name stays `auto_rejected` and the song stays in review:
+  - A re-check whose wave includes the name rewinds both to `pending`
+    (`ARTIST_UNDECIDED_STATUSES`, `SONG_UNDECIDED_STATUSES`): Re-run Matching always,
+    enrichment's wave for a name with a changed file or a new link, the cache fill for a name
+    it filled. The linker then decides the name, and song matching its songs, as for any name
+    (Tier 1 once the name is linked, Tier 2 otherwise).
+  - The curator's name actions end it too. Resolve rewinds the song to `pending` under a
+    matched name. Unmatch puts it in review as `USER_UNMATCHED` without its match. Reject
+    Artist sets it `auto_rejected`, which a later re-check rewinds under the now
+    `manual_rejected` name, so Tier 2 can match it again, unheld. Not an artist keeps it as
+    it is while the name is listed.
+
+  The Resolution Center lists a held song's name, and `TitlePanel` shows the songs of an
+  `auto_rejected` name, so the held song's own card (Approve, Reject, Find File) sits beside
+  the name's controls; Reject Artist's confirmation says how many songs in review it rejects
+  too. `scripts/dry_run_title_scoring.py` holds its today and trial columns the same way
+  (`hold_name_rejected`).
 - Migration 0045 (once, AUD-R039: an exception to D2 of AUD-R022, as amended by AUD-R036)
   copied every link and name it
   changed into `link_demotion_backup` (kept until Lance accepts 1c), deleted the links to
@@ -1140,7 +1150,7 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
 
 | column / predicate | written by | read by |
 |---|---|---|
-| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` is `needs_review` / NAME_REJECTED until a re-check rewinds both, phase 4.3 R-1), review UI, re-check rewind, migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
+| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` is written `needs_review` / NAME_REJECTED, phase 4.3 R-1; a rewind to `pending` clears the reason, while Reject Artist leaves it on an `auto_rejected` song and a hand approve on a `manual_matched` one), review UI, re-check rewind, migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
 | `track_identities.rejected_file_ids` | Reject / Unmatch (API), library_files.merge_into | song matching skips those files and their current works |
 | `library_files.indexed_at` / `missing_since` after the newest COMPLETED `matching_recheck` run's `started_at` (`progress_tracking`) | scan / watcher upsert and relocate (`indexed_at` moves only for a new, back-from-missing or size/mtime-changed file, AUD-R023 D11), `mark_missing` | targeted re-check (`rematch_undecided_task`) |
 | `library_files.audio_hash IS NULL` | scan / watcher upsert | hash backfill, cue analysis |
