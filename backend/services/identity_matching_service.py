@@ -39,6 +39,7 @@ from backend.services.matching_reasons import (
     format_ambiguous_gap,
     format_low_confidence,
     format_mb_unavailable,
+    format_name_rejected,
     format_title_scores_disagree,
 )
 from backend.services.mb_client import MusicBrainzClientProtocol
@@ -649,7 +650,8 @@ class BroadcastToLocalStrategy:
 
     Never fires for resolved artists — Tier 1 always returns a concrete result
     for resolved artists, so the engine never reaches Tier 2 in that case.
-    The gate below is a defensive guard.
+    The gate below is a defensive guard. A song of an auto_rejected name is never
+    auto-matched: it is held for review (phase 4.3 R-1, ``_held_for_review``).
     """
 
     def __init__(
@@ -702,13 +704,35 @@ class BroadcastToLocalStrategy:
                 reason_code=ReasonCode.NO_CANDIDATES,
                 reason_detail=(f"No library files found for artist '{artist.original_name}'"),
             )
-        return _score_candidates(
+        result = _score_candidates(
             identity.original_title,
             candidate_files,
             tier=MatchTier.LOCAL_FILE_FUZZY,
             strong_match_threshold=self._strong_match_threshold,
             title_score=self._title_score,
         )
+        if artist.match_status == MatchStatus.AUTO_REJECTED:
+            return _held_for_review(result)
+        return result
+
+
+def _held_for_review(result: IdentityMatchResult) -> IdentityMatchResult:
+    """Tier 2's result for a song of an auto_rejected log name: never an auto-match.
+
+    Phase 4.3 R-1 (Lance, 2026-12-24: "Hold for review"; AUD-R120): the old artist stage's
+    cascade rejected such a name's pending songs in bulk; with it retired, Tier 2 decides them
+    by name and title, and a song it would auto-match goes to review instead, with its file and
+    score. Every other result (review, or under the song floor) is kept as it is. Both title
+    scorers come through here in trial mode, so neither can auto-match it.
+    """
+    if result.status != MatchStatus.AUTO_MATCHED:
+        return result
+    return replace(
+        result,
+        status=MatchStatus.NEEDS_REVIEW,
+        reason_code=ReasonCode.NAME_REJECTED,
+        reason_detail=format_name_rejected(result.confidence_score),
+    )
 
 
 class IdentityMatchingEngine:

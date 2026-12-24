@@ -317,6 +317,9 @@ class ReasonCode(StrEnum):
     # nothing is written but the status, no cascade; 4.1's next tier fills it, and a re-check
     # runs the name again.
     WAITING_FOR_MUSICBRAINZ = "WAITING_FOR_MUSICBRAINZ"
+    # A song of an auto_rejected log name that Tier 2 would auto-match by name and title is
+    # held for review instead (phase 4.3 R-1, Lance 2026-12-24: "Hold for review"; AUD-R120).
+    NAME_REJECTED = "NAME_REJECTED"
 
 
 class CascadeAction(StrEnum):

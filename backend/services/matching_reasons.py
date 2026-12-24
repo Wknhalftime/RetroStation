@@ -80,6 +80,12 @@ def format_title_scores_disagree(today_score: float, v11_score: float) -> str:
     )
 
 
+def format_name_rejected(score: float) -> str:
+    # Tier 2 would auto-match the song, but its log name is auto_rejected (phase 4.3 R-1,
+    # "Hold for review"): the curator decides it.
+    return f"Score {_round_half_up(score)}% — artist name rejected, held for your review"
+
+
 def format_link_rejected(artist_name: str) -> str:
     # The matcher's match is held back (phase 1b S4, C19): the curator rejected this link, so
     # the name waits in review for them instead of being matched again.
