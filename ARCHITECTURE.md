@@ -253,9 +253,10 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   applied once, to the run's combined result (`SongEngines.resolve`), so trial mode compares
   its two scorers as before; every other result stands. Nothing writes `auto_rejected` to a
   name since 4.3, so only names the retired matcher rejected are held, and only until a
-  re-check rewinds the name and the held song to `pending` (AUD-R022 D1); the linker then
-  decides the name, and Tier 2 its songs, as for any name. The Resolution Center lists a held
-  song's name, but `TitlePanel` keeps its song card behind "Resolve the artist first".
+  re-check rewinds the name and the held song to `pending` (`ARTIST_UNDECIDED_STATUSES`,
+  `SONG_UNDECIDED_STATUSES`); the linker then decides the name, and Tier 2 its songs, as for
+  any name. The Resolution Center lists a held song's name, but `TitlePanel` keeps its song
+  card behind "Resolve the artist first".
 - Migration 0045 (once, AUD-R039: an exception to D2 of AUD-R022, as amended by AUD-R036)
   copied every link and name it
   changed into `link_demotion_backup` (kept until Lance accepts 1c), deleted the links to
