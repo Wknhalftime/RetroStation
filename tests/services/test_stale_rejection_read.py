@@ -38,7 +38,6 @@ from tests.fakes.artists import FakeArtistRepository
 from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
 from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.matches import FakeMatchRepository
 from tests.fakes.mb_client import FakeMbClient
 
@@ -133,7 +132,6 @@ def test_a_file_rejected_during_the_run_is_not_suggested_for_its_song() -> None:
             broadcast_artist_repo=artists,
             match_repo=matches,
             library_file_repo=files,
-            rules_repo=FakeMappingRuleRepository(),
             catalog_repo=FakeArtistRepository(),
         ),
         mb_client=FakeMbClient(),
@@ -177,7 +175,6 @@ def test_control_without_the_curator_each_song_is_suggested_its_own_file() -> No
             broadcast_artist_repo=artists,
             match_repo=matches,
             library_file_repo=files,
-            rules_repo=FakeMappingRuleRepository(),
             catalog_repo=FakeArtistRepository(),
         ),
         mb_client=FakeMbClient(),

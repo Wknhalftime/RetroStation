@@ -280,24 +280,19 @@ def _wire_artist_matching(
         database_url="postgresql://unused/unused",
         mb_cache_ttl_days=1,
         strong_match_threshold=1,
-        mb_score_gap=1,
-        mb_auto_link_score=1,
-        min_presentation_score=1,
         broadcast_name_max_len=1,
     )
     module = "backend.tasks.artist_matching_tasks"
     monkeypatch.setattr(f"{module}.get_settings", lambda: settings)
     monkeypatch.setattr(f"{module}.connect_sync", lambda *args, **kwargs: _FakeConn())
+    # From phase 4.3 the artist stage opens no MusicBrainz client (the linker reads the cache).
     for name in (
         "PgMusicBrainzCacheRepository",
         "PgBroadcastArtistRepository",
         "PgBroadcastTrackIdentityRepository",
         "PgArtistRepository",
-        "PgMatchRepository",
-        "PgMappingRuleRepository",
     ):
         monkeypatch.setattr(f"{module}.{name}", _FakeRepo)
-    monkeypatch.setattr(f"{module}.MusicBrainzApiClient", _FakeMbClient)
     monkeypatch.setattr(f"{module}.match_artists_for_playlist", lambda **kwargs: None)
     sys_log = FakeSystemLogRepository()
     monkeypatch.setattr(f"{module}.PgSystemLogRepository", lambda conn: sys_log)

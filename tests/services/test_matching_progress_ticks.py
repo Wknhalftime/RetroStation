@@ -11,7 +11,10 @@ services decide (the existing service tests run on the default).
 from __future__ import annotations
 
 from collections.abc import Callable
+from pathlib import Path
 from uuid import UUID, uuid4
+
+import pytest
 
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
 from backend.domain.enums import MatchStatus, MatchTier
@@ -26,9 +29,10 @@ from tests.fakes.artists import FakeArtistRepository
 from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
 from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
+from tests.fakes.log_name_links import FakeLogNameLinkRepository
 from tests.fakes.matches import FakeMatchRepository
 from tests.fakes.mb_client import FakeMbClient
+from tests.linker_rig import RIG_THRESHOLDS, fake_linker_inputs, pin_link_gate
 
 
 class _Recorder:
@@ -75,7 +79,6 @@ def _identity_repos(
         broadcast_artist_repo=artists,
         match_repo=FakeMatchRepository(),
         library_file_repo=FakeLibraryFileRepository(),
-        rules_repo=FakeMappingRuleRepository(),
         catalog_repo=FakeArtistRepository(),
     )
 
@@ -174,7 +177,11 @@ def test_song_matching_with_nothing_pending_never_ticks() -> None:
 # --- artists -------------------------------------------------------------------------------
 
 
-def test_artist_matching_ticks_once_per_artist_after_writing_it() -> None:
+def test_artist_matching_ticks_once_per_artist_after_writing_it(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    """The stage is the linker (phase 4.3 D1), writing while the gate holds."""
+    pin_link_gate(monkeypatch, tmp_path / "link-harness", RIG_THRESHOLDS)
     playlist_id = uuid4()
     artists = FakeBroadcastArtistRepository()
     pending: list[BroadcastArtist] = []
@@ -194,16 +201,15 @@ def test_artist_matching_ticks_once_per_artist_after_writing_it() -> None:
         )
 
     recorder = _Recorder(settled)
+    catalog = FakeArtistRepository()
     match_artists_for_playlist(
         playlist_id=playlist_id,
         repos=ArtistMatchingRepos(
             broadcast_artist_repo=artists,
-            track_identity_repo=FakeBroadcastTrackIdentityRepository(),
-            artist_repo=FakeArtistRepository(),
-            match_repo=FakeMatchRepository(),
-            rules_repo=FakeMappingRuleRepository(),
+            artist_repo=catalog,
+            linker=fake_linker_inputs(),
+            link_repo=FakeLogNameLinkRepository(artists=catalog, names=artists),
         ),
-        mb_client=FakeMbClient(),
         progress=recorder,
     )
 

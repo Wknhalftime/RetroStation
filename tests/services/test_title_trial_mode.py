@@ -26,9 +26,8 @@ import httpx
 import pytest
 
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
-from backend.domain.enums import EnrichmentStatus, MatchStatus, MatchTier, ReasonCode, TargetType
+from backend.domain.enums import EnrichmentStatus, MatchStatus, MatchTier, ReasonCode
 from backend.domain.library import AudioMetadata, LibraryFile
-from backend.domain.matching import MappingRule
 from backend.services.identity_matching_service import (
     IdentityMatchingRepos,
     match_identities_for_playlist,
@@ -45,7 +44,6 @@ from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
 from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
 from tests.fakes.log_name_links import FakeLogNameLinkRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.matches import FakeMatchRepository
 from tests.fakes.mb_client import FakeMbClient
 from tests.fakes.recording_search_reach import FakeRecordingSearchReach
@@ -91,7 +89,6 @@ class _World:
         self.songs = FakeBroadcastTrackIdentityRepository()
         self.matches = FakeMatchRepository()
         self.files = FakeLibraryFileRepository()
-        self.rules = FakeMappingRuleRepository()
         self.catalog = FakeArtistRepository()
         self.links = FakeLogNameLinkRepository()
         self.recording_searches: dict[tuple[str, str], list[dict[str, Any]]] = {}
@@ -184,7 +181,6 @@ class _World:
             broadcast_artist_repo=self.artists,
             match_repo=self.matches,
             library_file_repo=self.files,
-            rules_repo=self.rules,
             catalog_repo=self.catalog,
             recording_search_reach=FakeRecordingSearchReach(self.files),
             link_repo=self.links,
@@ -364,24 +360,10 @@ def _missing_match_record(world: _World) -> None:
     world.file("A", today=100.0, v11=40.0)
 
 
-def _mapping_rule(world: _World) -> None:
-    world.link_artist()
-    target = world.file("A", today=40.0, v11=30.0)
-    signature = compute_normalized_signature(world.artist.normalized_name, normalize_title(SONG))
-    world.rules.create(
-        MappingRule(
-            id=uuid4(),
-            source_pattern=signature,
-            target_type=TargetType.LIBRARY_FILE,
-            target_id=str(target.id),
-        )
-    )
-
-
 @pytest.mark.parametrize(
     ("setup", "resolved"),
-    [(_no_files, True), (_missing_match_record, True), (_mapping_rule, True), (None, False)],
-    ids=["no_local_files", "missing_match_record", "mapping_rule", "no_candidates"],
+    [(_no_files, True), (_missing_match_record, True), (None, False)],
+    ids=["no_local_files", "missing_match_record", "no_candidates"],
 )
 def test_unscored_results_unchanged(
     monkeypatch: pytest.MonkeyPatch, setup: Any, resolved: bool

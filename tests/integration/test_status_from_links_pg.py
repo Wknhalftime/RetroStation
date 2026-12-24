@@ -4,9 +4,11 @@ C36, AUD-R038).
 The world starts as 0044 and 1a's and 1b's writers left it: fuzzy, exact, manual, placeholder
 and rejected-name links, a listed name, and names in every status. Migration 0045 runs, then
 every writer once, through the PostgreSQL adapters and the services the task and the routes
-call: the artist matcher over a playlist of pending names (an exact name, an exact name with
-two artists, a lead-rule match, a rejected pair, a name with nothing, a rewound suggested
-name), Resolve accepting a suggestion, Reject and Unmatch.
+call: the artist stage, which from phase 4.3 is the linker (D1, its gate held here), over a
+playlist of pending names (a name whose song a library file credits to its one artist, a name
+of two artists credited to one of them, a credit to the artist the curator rejected for the
+name, names with nothing found, a rewound suggested name), Resolve accepting a suggestion,
+Reject and Unmatch.
 
 Afterwards every row of ``broadcast_artists`` agrees with its links:
 
@@ -19,6 +21,7 @@ Afterwards every row of ``broadcast_artists`` agrees with its links:
 from __future__ import annotations
 
 from datetime import UTC, datetime
+from pathlib import Path
 from typing import Any
 from uuid import UUID, uuid4
 
@@ -38,8 +41,6 @@ from backend.services.artist_matching_service import ArtistMatchingRepos, match_
 from backend.services.artist_resolution_service import match_by_hand, reject_by_hand, unmatch
 from backend.services.normalization import compute_normalized_signature, normalize_artist
 from backend.services.repository_factory import RepositoryFactory, artist_resolution_repos
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
-from tests.fakes.mb_client import FakeMbClient
 from tests.integration.demotion_seed import (
     Conn,
     before_the_demotion,
@@ -48,6 +49,7 @@ from tests.integration.demotion_seed import (
     log_name,
     migrate,
 )
+from tests.linker_rig import credit_file, pg_linker_inputs, pin_link_gate, task_thresholds
 
 pytestmark = pytest.mark.integration
 
@@ -89,8 +91,8 @@ def _old_world(conn: Conn) -> dict[str, UUID]:
 
 
 def _played(conn: Conn) -> tuple[UUID, dict[str, UUID]]:
-    """A playlist of pending names, each with one song, and the catalog they meet; the
-    playlist and the names."""
+    """A playlist of pending names, each with a song of its own, the catalog they meet, and the
+    library files that credit three of the songs; the playlist and the names."""
     factory = RepositoryFactory(conn)
     station = factory.broadcast_stations.create(BroadcastStation(id=uuid4(), call_letters="KRSC"))
     playlist = factory.broadcast_playlists.create(
@@ -98,24 +100,25 @@ def _played(conn: Conn) -> tuple[UUID, dict[str, UUID]]:
             id=uuid4(), name="show.csv", content_hash=uuid4().hex, station_id=station.id
         )
     )
+    artists: dict[str, str] = {}
     for name, mbid in (
         ("Metallica", str(uuid4())),
         ("Nirvana", str(uuid4())),
         ("Nirvana", str(uuid4())),
         ("Artifas", str(uuid4())),
-        ("The Audacity", str(uuid4())),
+        ("Aqueduct", str(uuid4())),
         ("B.O.C.", str(uuid4())),
     ):
-        catalog_artist(conn, name, mbid)
+        artists.setdefault(name, catalog_artist(conn, name, mbid))
 
     names: dict[str, UUID] = {}
-    for spelling in (
-        "METALLICA",
-        "NIRVANA",
-        "ANTI-FLAG",
-        "AQUEDUCT",
-        "ZZZYX QWERTY",
-        "BLUE OYSTER CULT",
+    for spelling, title in (
+        ("METALLICA", "Enter Sandman"),
+        ("NIRVANA", "Lithium"),
+        ("ANTI-FLAG", "Die for Your Government"),
+        ("AQUEDUCT", "Hardly Wait"),
+        ("ZZZYX QWERTY", "Nothing Here"),
+        ("BLUE OYSTER CULT", "Burnin for You"),
     ):
         name = factory.broadcast_artists.upsert(
             BroadcastArtist(
@@ -126,9 +129,11 @@ def _played(conn: Conn) -> tuple[UUID, dict[str, UUID]]:
             BroadcastTrackIdentity(
                 id=uuid4(),
                 broadcast_artist_id=name.id,
-                original_title="Song",
-                normalized_title="song",
-                normalized_signature=compute_normalized_signature(name.normalized_name, "song"),
+                original_title=title,
+                normalized_title=title.lower(),
+                normalized_signature=compute_normalized_signature(
+                    name.normalized_name, title.lower()
+                ),
             )
         )
         factory.broadcast_events.create(
@@ -141,15 +146,13 @@ def _played(conn: Conn) -> tuple[UUID, dict[str, UUID]]:
         )
         names[spelling] = name.id
 
-    def artist_named(name: str) -> str:
-        row = conn.execute("SELECT id FROM artists WHERE name = %s", (name,)).fetchone()
-        assert row is not None
-        return str(row["id"])
-
-    # The curator rejected The Audacity for AQUEDUCT; BLUE OYSTER CULT was rewound with a
-    # suggestion the matcher no longer finds.
-    link(conn, names["AQUEDUCT"], artist_named("The Audacity"), state="rejected", origin="manual")
-    link(conn, names["BLUE OYSTER CULT"], artist_named("B.O.C."), state="suggested", score=58.0)
+    # The curator rejected Aqueduct for AQUEDUCT; BLUE OYSTER CULT was rewound with a
+    # suggestion the linker doesn't find.
+    link(conn, names["AQUEDUCT"], artists["Aqueduct"], state="rejected", origin="manual")
+    link(conn, names["BLUE OYSTER CULT"], artists["B.O.C."], state="suggested", score=58.0)
+    credit_file(conn, "Enter Sandman", artists["Metallica"])
+    credit_file(conn, "Lithium", artists["Nirvana"])
+    credit_file(conn, "Hardly Wait", artists["Aqueduct"])
     return playlist.id, names
 
 
@@ -183,7 +186,10 @@ def _disagreements(conn: Conn) -> tuple[list[str], set[tuple[str, str | None]]]:
     return wrong, seen
 
 
-def test_every_row_agrees(migrated_db: str) -> None:
+def test_every_row_agrees(
+    migrated_db: str, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    pin_link_gate(monkeypatch, tmp_path / "link-harness", task_thresholds())
     with before_the_demotion(migrated_db) as conn:
         acted_on = _old_world(conn)
         migrate(conn)
@@ -195,13 +201,10 @@ def test_every_row_agrees(migrated_db: str) -> None:
             playlist_id=playlist_id,
             repos=ArtistMatchingRepos(
                 broadcast_artist_repo=factory.broadcast_artists,
-                track_identity_repo=factory.broadcast_identities,
                 artist_repo=factory.artists,
-                match_repo=factory.matches,
-                rules_repo=FakeMappingRuleRepository(),
+                linker=pg_linker_inputs(conn),
                 link_repo=PgLogNameLinkRepository(conn),
             ),
-            mb_client=FakeMbClient(),
         )
         resolution = artist_resolution_repos(factory)
         suggested = conn.execute(

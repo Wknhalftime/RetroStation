@@ -1,38 +1,28 @@
 """An unnamed stub artist is not a matching candidate (artist model phase 1a, SPEC S15; S3).
 
-``ArtistCatalogRepository.list_all()`` feeds ``NormalizationStrategy`` its candidates
-(``artist_matching_service.build_local_artist_engine``). It leaves out every artist whose name
-still equals its MBID (an unnamed stub), on PostgreSQL and in the fake alike; local artists
-(no MBID) and named MusicBrainz artists stay. So a log name spelled like a stub's MBID is not
-matched to it.
+``ArtistCatalogRepository.list_all()`` leaves out every artist whose name still equals its MBID
+(an unnamed stub), on PostgreSQL and in the fake alike; local artists (no MBID) and named
+MusicBrainz artists stay. It fed the old matcher's candidates until phase 4.3 retired that
+matcher (SPEC S8), and its case of a log name spelled like a stub's MBID went with it. The
+linker, now the artist stage, reads its candidates through the evidence port, which leaves
+an unnamed stub out of a name's exact candidates; that case is now
+tests/integration/test_linker_always_on_pg.py::
+test_an_unnamed_stub_is_no_candidate_for_a_name_spelled_like_its_mbid, on PostgreSQL
+through the real task (the fake evidence port knows no stubs).
 """
 
 from __future__ import annotations
 
 from collections.abc import Callable, Iterator
 from typing import Any
-from uuid import uuid4
 
 import psycopg
 import pytest
 from psycopg.rows import dict_row
 
 from backend.db.repositories.artists import PgArtistRepository
-from backend.domain.broadcast import BroadcastArtist
-from backend.domain.enums import MatchStatus
 from backend.repositories.artist_catalog import ArtistCatalogRepository
-from backend.services.artist_matching_service import (
-    ArtistMatchingRepos,
-    match_artists_for_playlist,
-)
-from backend.services.normalization import normalize_artist
 from tests.fakes.artists import FakeArtistRepository
-from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
-from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
-from tests.fakes.log_name_links import FakeLogNameLinkRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
-from tests.fakes.matches import FakeMatchRepository
-from tests.fakes.mb_client import FakeMbClient
 
 METALLICA = "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab"
 UNNAMED = "00000000-0000-4000-8000-0000000000aa"
@@ -90,34 +80,3 @@ def test_postgres_leaves_unnamed_stubs_out(pg_conn: psycopg.Connection[Any]) -> 
         )
 
     _assert_unnamed_stubs_left_out(PgArtistRepository(pg_conn), name_stub)
-
-
-def test_a_log_name_spelled_like_a_stubs_mbid_is_not_matched_to_it() -> None:
-    names = FakeBroadcastArtistRepository()
-    catalog = FakeArtistRepository()
-    stub = catalog.create_stub("mbid-ruleband")
-    playlist_id = uuid4()
-    spelled = names.upsert(
-        BroadcastArtist(
-            id=uuid4(), original_name="MBID RULEBAND", normalized_name=normalize_artist(stub.name)
-        )
-    )
-    names.register_playlist_artist(playlist_id, spelled.id)
-    links = FakeLogNameLinkRepository(artists=catalog, names=names)
-
-    match_artists_for_playlist(
-        playlist_id=playlist_id,
-        repos=ArtistMatchingRepos(
-            broadcast_artist_repo=names,
-            track_identity_repo=FakeBroadcastTrackIdentityRepository(),
-            artist_repo=catalog,
-            match_repo=FakeMatchRepository(),
-            rules_repo=FakeMappingRuleRepository(),
-            link_repo=links,
-        ),
-        mb_client=FakeMbClient(),
-    )
-
-    stored = names.get_by_id(spelled.id)
-    assert stored is not None and stored.match_status != MatchStatus.AUTO_MATCHED
-    assert links.list_by_name(spelled.id) == []

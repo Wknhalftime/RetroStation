@@ -72,10 +72,10 @@ from backend.services.artist_linking_service import link_artist
 from backend.services.artist_matching_service import (
     ArtistMatchingRepos,
     ArtistMatchResult,
-    hold_back_refused_link,
     match_artists_for_playlist,
     matcher_answer,
 )
+from backend.services.linker_service import _hold_back_rejected
 from backend.services.log_name_link_service import (
     AnswerPlan,
     LinkTarget,
@@ -94,9 +94,9 @@ from backend.tasks import huey_app, library_scan_tasks
 from backend.tasks.artist_identity_tasks import artist_identity_sweep_task, sweep_artist_identities
 from backend.tasks.library_watcher_tasks import library_scan_files_task
 from backend.tasks.mb_enrichment_tasks import ArtistEnhanceOutcome, _enhance_artist
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.mb_client import FakeMbClient
 from tests.integration.missing_file_seed import full_scan, put
+from tests.linker_rig import credit_file, pg_linker_inputs, pin_link_gate, task_thresholds
 from tests.matching_seed import seed_pg_link
 
 pytestmark = pytest.mark.integration
@@ -626,42 +626,30 @@ def test_match_on_a_rejected_name_is_a_suggestion(
 
 
 @pytest.mark.parametrize(
-    ("reject", "spelling", "seed_mbid", "rejected_mbid", "tags", "score"),
-    [
-        (True, "ALICE COOPER", SOLO, None, (), 100),
-        (True, "ALICE COOPERS", SOLO, BAND, (), 96),
-        (True, _TRUNCATED, None, None, (OTHER,), 100),
-        (False, "ALICE COOPER", SOLO, None, (), 100),
-        (False, "ALICE COOPERS", SOLO, BAND, (), 96),
-        (False, _TRUNCATED, None, None, (OTHER,), 100),
-    ],
+    ("reject", "rejected_mbid"),
+    [(True, None), (True, BAND), (False, None)],
     ids=[
-        "exact name, one MBID artist beside the name-only one",
-        "fuzzy, two MBID artists tied",
-        "MusicBrainz hit",
-        "no rejected pair: exact name",
-        "no rejected pair: fuzzy",
-        "no rejected pair: MusicBrainz hit",
+        "a name-only artist of the name rejected",
+        "an MBID artist of the name rejected",
+        "no rejected pair",
     ],
 )
 def test_a_matcher_run_suggests_on_a_rejected_name(
     conn: Conn,
+    monkeypatch: pytest.MonkeyPatch,
+    tmp_path: Path,
     reject: bool,
-    spelling: str,
-    seed_mbid: str | None,
     rejected_mbid: str | None,
-    tags: tuple[str, ...],
-    score: int,
 ) -> None:
-    """The whole run. S5 makes a catalog target with no MusicBrainz hit reachable: two artists of
-    a name, where the exact pass links the one MBID artist, and a fuzzy tie goes to the lowest
-    MBID (SOLO's here). Pass 2 can't reach the rule, because its one name-only artist would be
-    the rejected artist itself. Without a rejected pair each of these links, as it does today."""
+    """The whole run: the artist stage, which from phase 4.3 is the linker (D1, its gate held
+    here). A library file of the log name's song credits SOLO's Alice Cooper, so the linker
+    links SOLO, an artist of the rejected artist's very name: the plan writes a suggestion
+    instead and the name waits in review. The rejected artist stays as it was. Without a
+    rejected pair the linker links SOLO, as it does today, and suggests the other artist of the
+    name's very name, which holds no file of its song (an exact name is always a candidate)."""
+    pin_link_gate(monkeypatch, tmp_path / "link-harness", task_thresholds())
     holder = _insert_artist(conn, "Alice Cooper", rejected_mbid)
-    if seed_mbid is not None:
-        _insert_artist(conn, "Alice Cooper", seed_mbid)
-    for tag in tags:
-        _file(conn, "Alice Cooper", tag=tag)
+    credit_file(conn, "Song", _insert_artist(conn, "Alice Cooper", SOLO))
     factory = RepositoryFactory(conn)
     station = factory.broadcast_stations.create(BroadcastStation(id=uuid4(), call_letters="KRSC"))
     playlist = factory.broadcast_playlists.create(
@@ -669,7 +657,7 @@ def test_a_matcher_run_suggests_on_a_rejected_name(
             id=uuid4(), name="show.csv", content_hash=uuid4().hex, station_id=station.id
         )
     )
-    name = _log_name(conn, spelling)
+    name = _log_name(conn, "ALICE COOPER")
     song = factory.broadcast_identities.upsert(
         BroadcastTrackIdentity(
             id=uuid4(),
@@ -695,24 +683,24 @@ def test_a_matcher_run_suggests_on_a_rejected_name(
         playlist_id=playlist.id,
         repos=ArtistMatchingRepos(
             broadcast_artist_repo=factory.broadcast_artists,
-            track_identity_repo=factory.broadcast_identities,
             artist_repo=factory.artists,
-            match_repo=factory.matches,
-            rules_repo=FakeMappingRuleRepository(),
+            linker=pg_linker_inputs(conn),
             link_repo=PgLogNameLinkRepository(conn),
         ),
-        mb_client=FakeMbClient(responses={_TRUNCATED: [dict(_hit())]}),
     )
 
     assert _artist_row(conn, holder) == holder_before
     if reject:
+        # The linker's link to SOLO (LINK_SCORE, 100), planned as a suggestion (2a D7).
         assert _status(conn, name) == NameState(
-            MatchStatus.NEEDS_REVIEW, ReasonCode.LINK_SUGGESTED, suggestion_detail([score])
+            MatchStatus.NEEDS_REVIEW,
+            ReasonCode.LINK_SUGGESTED,
+            suggestion_detail([100]),
         )
         assert _link_states(conn, name) == {rejected_mbid: "rejected", SOLO: "suggested"}
     else:
         assert _status(conn, name) == NameState(MatchStatus.AUTO_MATCHED)
-        assert _link_states(conn, name) == {SOLO: "active"}
+        assert _link_states(conn, name) == {rejected_mbid: "suggested", SOLO: "active"}
 
 
 @pytest.mark.parametrize(
@@ -757,20 +745,6 @@ def test_a_catalog_target_is_compared_by_its_name(conn: Conn, target_by: str) ->
     assert [state for _, state in plan.writes] == [LogNameLinkState.SUGGESTED]
     assert service.write_plan(name.id, plan)
     assert _link_states(conn, name) == {None: "rejected", SOLO: "suggested"}
-
-
-def test_a_mapping_rule_on_a_rejected_name_is_a_suggestion_too(conn: Conn) -> None:
-    """A rule is an automatic answer in the plan's eyes (origin automatic, tier manual). The name
-    goes to review, which is the side Lance's rule allows: it widens his review window."""
-    rejected = _insert_artist(conn, "Alice Cooper", None)
-    target = _insert_artist(conn, "Alice Cooper", SOLO)
-    name = _log_name(conn)
-    _reject(conn, name, rejected)
-
-    plan = _service(conn).plan_answer(name.id, _catalog_answer(target, MatchTier.MANUAL))
-
-    assert plan.state == _REVIEW_100
-    assert [state for _, state in plan.writes] == [LogNameLinkState.SUGGESTED]
 
 
 def test_any_rejected_pair_protects_its_name(conn: Conn) -> None:
@@ -839,9 +813,10 @@ def test_a_full_list_of_suggestions_still_gets_no_active_link(conn: Conn) -> Non
 def test_a_match_to_the_rejected_artist_itself_stays_refused(
     conn: Conn, rejected_mbid: str | None, tags: tuple[str, ...], with_hit: bool
 ) -> None:
-    """D7 leaves this as it was: the rejected artist is never suggested back. The matcher's
-    answer is held back with LINK_REJECTED, no plan writes a link, nothing is promoted and no
-    artist or stub is made for the MBID."""
+    """D7 leaves this as it was: the rejected artist is never suggested back. The answer is
+    held back with LINK_REJECTED (the linker's ``_hold_back_rejected``, which took the
+    retired stage's hold-back over in phase 4.3), no plan writes a link, nothing is
+    promoted and no artist or stub is made for the MBID."""
     rejected = _insert_artist(conn, "Alice Cooper", rejected_mbid)
     for tag in tags:
         _file(conn, "Alice Cooper", tag=tag)
@@ -860,9 +835,12 @@ def test_a_match_to_the_rejected_artist_itself_stays_refused(
 
     assert service.plan_answer(name.id, matcher_answer(result)).writes == ()
 
-    held = hold_back_refused_link(name, result, service)
-    assert (held.status, held.reason_code) == (MatchStatus.NEEDS_REVIEW, ReasonCode.LINK_REJECTED)
-    plan = service.plan_answer(name.id, matcher_answer(held))
+    held = _hold_back_rejected(name, matcher_answer(result), service)
+    assert (held.proposed.status, held.proposed.reason_code) == (
+        MatchStatus.NEEDS_REVIEW,
+        ReasonCode.LINK_REJECTED,
+    )
+    plan = service.plan_answer(name.id, held)
     assert plan.writes == ()
     assert service.write_plan(name.id, plan)
 

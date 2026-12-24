@@ -14,11 +14,15 @@ how the MusicBrainz cache gets rows under the production keys (S5).
 
 from __future__ import annotations
 
+import atexit
+import functools
 import importlib
 import json
 import os
+import shutil
 import subprocess
 import sys
+import tempfile
 from collections.abc import Callable, Iterator, Mapping
 from contextlib import contextmanager, nullcontext
 from dataclasses import dataclass
@@ -319,22 +323,38 @@ def resolve_line(client: TestClient, line: UUID, file_id: UUID) -> None:
     assert response.status_code == 200, response.text
 
 
+@functools.cache
+def _gate_reports() -> Path:
+    """The folder of gate reports ``run_artist_matching`` pins, one for the whole test
+    process. The gate reads it for as long as a pin lasts, so it is removed only when the
+    process exits."""
+    folder = Path(tempfile.mkdtemp(prefix="gate_world_reports_"))
+    atexit.register(shutil.rmtree, folder, ignore_errors=True)
+    return folder
+
+
 def run_artist_matching(
     monkeypatch: pytest.MonkeyPatch, playlist: UUID, client_factory: Callable[..., Any] | None
 ) -> None:
-    """The artist matching task's entry point on *playlist*; MusicBrainz is *client_factory*,
-    or a client that fails on any call."""
+    """The artist matching task's entry point on *playlist*. From phase 4.3 the stage is the
+    linker, which opens no MusicBrainz client and reads only the cache (S8), so
+    *client_factory* goes unused; the callers keep passing it as they did. The gate is
+    pinned to a passing report at the task's thresholds (D1), so the world never hangs
+    on the newest report in audit/link-harness. The reports' folder is the process's
+    (``_gate_reports``), removed when it exits."""
     from backend.tasks import artist_matching_tasks
+    from tests.linker_rig import pin_link_gate, task_thresholds
 
-    factory = client_factory or (lambda *_a, **_k: nullcontext(NoMusicBrainz()))
-    monkeypatch.setattr(artist_matching_tasks, "MusicBrainzApiClient", factory)
+    del client_factory
+    pin_link_gate(monkeypatch, _gate_reports(), task_thresholds())
     artist_matching_tasks.artist_matching_task.call_local(str(playlist))
 
 
 def run_identity_matching(
     monkeypatch: pytest.MonkeyPatch, playlist: UUID, client_factory: Callable[..., Any] | None
 ) -> None:
-    """The identity matching task's entry point on *playlist*, as run_artist_matching."""
+    """The identity matching task's entry point on *playlist*; MusicBrainz is *client_factory*,
+    or a client that fails on any call."""
     from backend.tasks import identity_matching_tasks
 
     factory = client_factory or (lambda *_a, **_k: nullcontext(NoMusicBrainz()))
@@ -355,8 +375,10 @@ class World:
       Its work has two copies: the album copy is the master (scanned first), the single copy
       is the AC override. So AC plays the single, CHR and NOFMT the album (E1).
     - AC also plays ALPHA BAND / SECOND SONG (its own work), BETA GROUP / BETA HIT (a file
-      tagged with Beta Group's MBID) and GAMMA / UNKNOWN SONG (no act and no file: GAMMA is
-      deferred and its line with it, so it is AC's one missing match).
+      tagged with Beta Group's MBID) and GAMMA / UNKNOWN SONG (no act and no file: the linker
+      leaves GAMMA waiting for MusicBrainz, and the identity stage rejects the line, which no
+      file holds, so it is AC's one missing match; before phase 4.3 GAMMA was deferred and its
+      line with it).
     - DELTA is a log name resolved by hand twice, to Alpha Band and to Beta Group: two links.
     - LONELY / NEVER PLAYED is a pending line with no plays (E1).
     - gone.mp3 was scanned, then deleted and rescanned: a missing file.

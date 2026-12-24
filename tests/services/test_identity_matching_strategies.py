@@ -18,13 +18,10 @@ from backend.domain.enums import (
     MatchStatus,
     MatchTier,
     ReasonCode,
-    TargetType,
 )
 from backend.domain.library import AudioMetadata, LibraryFile
-from backend.domain.matching import MappingRule
 from backend.services.identity_matching_service import (
     BroadcastToLocalStrategy,
-    IdentityMappingRuleStrategy,
     ResolvedArtistMbidStrategy,
 )
 from backend.services.normalization import normalize_title
@@ -113,61 +110,6 @@ def _lib_file(
             recording_mbid=recording_mbid,
         ),
     )
-
-
-# ---------------------------------------------------------------------------
-# Tier 0 — IdentityMappingRuleStrategy
-# ---------------------------------------------------------------------------
-
-
-def test_tier0_hit_returns_auto_matched() -> None:
-    lib_repo = FakeLibraryFileRepository()
-    lib_file = _lib_file(
-        "/m/es.flac",
-        track_title="enter sandman",
-        work_id="work-es",
-    )
-    lib_repo.upsert(lib_file)
-    rule = MappingRule(
-        id=uuid4(),
-        source_pattern="metallica|enter sandman",
-        target_type=TargetType.LIBRARY_FILE,
-        target_id=str(lib_file.id),
-    )
-    strategy = IdentityMappingRuleStrategy([rule], lib_repo)
-
-    artist = _artist()
-    identity = _identity(artist.id)
-    result = strategy.apply(identity, artist)
-
-    assert result is not None
-    assert result.status == MatchStatus.AUTO_MATCHED
-    assert result.tier == MatchTier.MUSICBRAINZ_ID_EXACT
-    assert result.confidence_score == 100.0
-    assert result.library_file_id == lib_file.id
-    assert result.work_id == "work-es"
-
-
-def test_tier0_miss_returns_none() -> None:
-    lib_repo = FakeLibraryFileRepository()
-    strategy = IdentityMappingRuleStrategy([], lib_repo)
-    artist = _artist()
-    identity = _identity(artist.id)
-    assert strategy.apply(identity, artist) is None
-
-
-def test_tier0_skips_non_library_file_target_type() -> None:
-    lib_repo = FakeLibraryFileRepository()
-    rule = MappingRule(
-        id=uuid4(),
-        source_pattern="metallica|enter sandman",
-        target_type=TargetType.ARTIST,
-        target_id="mb-xyz",
-    )
-    strategy = IdentityMappingRuleStrategy([rule], lib_repo)
-    artist = _artist()
-    identity = _identity(artist.id)
-    assert strategy.apply(identity, artist) is None
 
 
 # ---------------------------------------------------------------------------

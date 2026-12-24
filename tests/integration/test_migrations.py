@@ -60,7 +60,6 @@ def test_all_expected_tables_exist(migrated_db: str) -> None:
         "works",
         "recordings",
         "matches",
-        "mapping_rules",
         "library_files",
         "library_quarantine",
         "user_settings",

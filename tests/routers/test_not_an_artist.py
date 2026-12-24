@@ -9,8 +9,8 @@ SYNDICATED PROGRAM, VARIOUS, VARIOUS ARTISTS). A listed name:
   ``curator``) and removes its active and suggested links. A pair the curator rejected stays
   rejected (C19; Lance, 2026-11-03): a name listed by mistake and taken off again keeps the
   curator's rejections, so no later run links or suggests that pair. Resolve to an artist
-  answers 409, and nothing is written. The matcher never matches it (``tests/services/
-  test_placeholder_links_refused.py``), and no run song-matches its lines
+  answers 409, and nothing is written. The artist stage never reads it (``tests/services/
+  test_linker_writes_evidence.py``), and no run song-matches its lines
   (``tests/scripts/test_listed_names_not_song_matched.py``);
 - keeps its status, because the list hides it (S3), and its lines are untouched;
 - is hidden from the Resolution Center queue, in every view, with its count;
@@ -36,6 +36,7 @@ from __future__ import annotations
 
 import inspect
 from collections.abc import Callable, Iterator
+from pathlib import Path
 from typing import Any
 from unittest.mock import MagicMock
 from uuid import UUID, uuid4
@@ -54,7 +55,7 @@ from backend.services.artist_matching_service import (
 )
 from backend.services.matching_recheck_service import rewind_wave
 from backend.services.repository_factory import RepositoryFactory
-from tests.fakes.mb_client import FakeMbClient
+from tests.linker_rig import cache_search, pg_linker_inputs, pin_link_gate, task_thresholds
 from tests.routers.cascade_seed import CascadeWorld, Conn, line_row, links, match_files, name_row
 
 VARIOUS_ARTISTS = "89ad4ac3-39f7-470e-963a-56509c546377"
@@ -188,15 +189,21 @@ def test_not_an_artist_lists_the_name_and_removes_its_links(
     assert _snapshot(db_conn, name_id, [playing.id, waiting.id]) == before
 
 
-def test_a_rejected_pair_stays_rejected_off_the_list(client: TestClient, db_conn: Conn) -> None:
+def test_a_rejected_pair_stays_rejected_off_the_list(
+    client: TestClient, db_conn: Conn, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
     """A name the curator unmatched (its pair rejected, the name in review with
-    USER_UNMATCHED) is listed by mistake and taken off again. A re-check's rewind and a matcher
-    run follow, and the catalog holds an act of the name's very name, which the matcher
-    answers: the pair stays rejected, neither linked nor suggested, and the name waits in
-    review (LINK_REJECTED, 1b)."""
+    USER_UNMATCHED) is listed by mistake and taken off again. A re-check's rewind and an artist
+    stage run follow (the linker, phase 4.3 D1, its gate holding). The catalog holds an act of
+    the name's very name, and MusicBrainz's cached search credits it with the name's song, so
+    the linker proposes it: the pair stays rejected, neither linked nor suggested, and the name
+    waits in review (LINK_REJECTED, 1b)."""
+    pin_link_gate(monkeypatch, tmp_path / "link-harness", task_thresholds())
     world = CascadeWorld(db_conn)
     name_id = world.name("ZZ REJECTED BAND", MatchStatus.NEEDS_REVIEW)
-    band = _catalog_artist(db_conn, "Zz Rejected Band", str(uuid4()))
+    mbid = str(uuid4())
+    band = _catalog_artist(db_conn, "Zz Rejected Band", mbid)
+    cache_search(db_conn, "ZZ REJECTED BAND", "A SONG", mbid, "Zz Rejected Band")
     world.link(name_id, band, origin=LogNameLinkOrigin.MANUAL, state=LogNameLinkState.REJECTED)
     world.line(name_id, "A SONG", MatchStatus.NEEDS_REVIEW, reason_code="USER_UNMATCHED")
     db_conn.execute(
@@ -214,14 +221,11 @@ def test_a_rejected_pair_stays_rejected_off_the_list(client: TestClient, db_conn
         playlist_id=world.playlist_id,
         repos=ArtistMatchingRepos(
             broadcast_artist_repo=repos.broadcast_artists,
-            track_identity_repo=repos.broadcast_identities,
             artist_repo=repos.artists,
-            match_repo=repos.matches,
-            rules_repo=repos.mapping_rules,
+            linker=pg_linker_inputs(db_conn),
             link_repo=repos.log_name_links,
             placeholders=repos.log_name_placeholders,
         ),
-        mb_client=FakeMbClient(),
     )
     db_conn.commit()
 

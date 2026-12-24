@@ -6,9 +6,11 @@ PR 1, SPEC S3; design C25, C48; AUD-R022 D6, AUD-R095).
 constructs either. The song values are unchanged (AUD-R022 D6, as 4.3's SPEC states them):
 auto-match at 95, or with a competitor at 80 and a 10-point lead, and a floor of 56. Each comes
 from where song matching reads it today, so only the 80 follows a setting. It reads only the
-seven settings the locked matching-run rigs carry (``test_matching_run_stages.py``,
-``test_task_handoffs_r014.py``), so a task that builds them never needs a relock. No linking
-value is pinned here: D1 sets ``title_lead`` from D4's count, and the sample sets the rest.
+four settings the locked matching-run rigs carry (``test_matching_run_stages.py``,
+``test_task_handoffs_r014.py``), so a task that builds them never needs a relock; the three
+artist settings the rigs carried before phase 4.3 retired with the old stage (AUD-R113). No
+linking value is pinned here: D1 sets ``title_lead`` from D4's count, and the sample sets the
+rest.
 
 The new names are imported inside the cases, so the one-site scan fails on its own assert.
 """
@@ -27,14 +29,11 @@ BUILDERS = {"LinkingThresholds", "SongThresholds"}
 
 
 def rig_settings(**overrides: object) -> SimpleNamespace:
-    """The seven fields the locked rigs' settings hold, at today's config defaults."""
+    """The four fields the locked rigs' settings hold, at today's config defaults."""
     fields: dict[str, object] = {
         "database_url": "postgresql://unused/unused",
         "mb_cache_ttl_days": 3650,
         "strong_match_threshold": 80,
-        "mb_score_gap": 10,
-        "mb_auto_link_score": 95,
-        "min_presentation_score": 56,
         "broadcast_name_max_len": 30,
     }
     return SimpleNamespace(**{**fields, **overrides})
@@ -101,18 +100,16 @@ def test_the_song_values_are_unchanged() -> None:
 
 
 def test_only_the_strong_match_follows_the_settings() -> None:
-    """mb_auto_link_score and mb_score_gap feed only the artist stage, and C25 retires them;
-    an artist-tuned .env never moves song matching (C48)."""
+    """The 80 alone: the old artist stage's settings once beside it retired in phase 4.3
+    (C25, AUD-R113), and song matching never read them (C48)."""
     from backend.services.repository_factory import build_thresholds
 
-    song = build_thresholds(
-        rig_settings(mb_auto_link_score=97, strong_match_threshold=81, mb_score_gap=12)
-    ).song
+    song = build_thresholds(rig_settings(strong_match_threshold=81)).song
 
     assert (song.auto_match, song.strong_match, song.lead) == (95, 81, 10)
 
 
-def test_the_seven_fields_of_the_locked_rigs_are_enough() -> None:
+def test_the_fields_of_the_locked_rigs_are_enough() -> None:
     """R-e: a task module building them reads nothing the rigs' settings lack."""
     from backend.services.repository_factory import build_thresholds
 
