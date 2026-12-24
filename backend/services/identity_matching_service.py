@@ -650,8 +650,8 @@ class BroadcastToLocalStrategy:
 
     Never fires for resolved artists — Tier 1 always returns a concrete result
     for resolved artists, so the engine never reaches Tier 2 in that case.
-    The gate below is a defensive guard. A song of an auto_rejected name is never
-    auto-matched: it is held for review (phase 4.3 R-1, ``_held_for_review``).
+    The gate below is a defensive guard. Its result for a song of an auto_rejected name
+    is held for review after the run combines its chains (``SongEngines.resolve``, R-1).
     """
 
     def __init__(
@@ -704,28 +704,33 @@ class BroadcastToLocalStrategy:
                 reason_code=ReasonCode.NO_CANDIDATES,
                 reason_detail=(f"No library files found for artist '{artist.original_name}'"),
             )
-        result = _score_candidates(
+        return _score_candidates(
             identity.original_title,
             candidate_files,
             tier=MatchTier.LOCAL_FILE_FUZZY,
             strong_match_threshold=self._strong_match_threshold,
             title_score=self._title_score,
         )
-        if artist.match_status == MatchStatus.AUTO_REJECTED:
-            return _held_for_review(result)
-        return result
 
 
-def _held_for_review(result: IdentityMatchResult) -> IdentityMatchResult:
-    """Tier 2's result for a song of an auto_rejected log name: never an auto-match.
+def _held_for_review(
+    result: IdentityMatchResult | None, name_status: MatchStatus
+) -> IdentityMatchResult | None:
+    """A song's run result, never an auto-match while its log name is auto_rejected.
 
-    Phase 4.3 R-1 (Lance, 2026-12-24: "Hold for review"; AUD-R120): the old artist stage's
-    cascade rejected such a name's pending songs in bulk; with it retired, Tier 2 decides them
-    by name and title, and a song it would auto-match goes to review instead, with its file and
-    score. Every other result (review, or under the song floor) is kept as it is. Both title
-    scorers come through here in trial mode, so neither can auto-match it.
+    Phase 4.3 R-1 (Lance, 2026-12-24: "Hold for review"): the old artist stage's cascade
+    rejected such a name's pending songs in bulk. With it retired, song matching decides them
+    by name and title (Tier 2: Tier 1 reads only a matched name), and a song the run would
+    auto-match goes to review instead, with its file, tier and score. Every other result is
+    kept as it is. It is applied once, to the combined result (``SongEngines.resolve``), so in
+    trial mode both scorers are compared as before (AUD-R100, AUD-R101) and the hold changes
+    only what both would auto-match.
     """
-    if result.status != MatchStatus.AUTO_MATCHED:
+    if (
+        result is None
+        or name_status != MatchStatus.AUTO_REJECTED
+        or result.status != MatchStatus.AUTO_MATCHED
+    ):
         return result
     return replace(
         result,
@@ -927,7 +932,9 @@ class SongEngines:
     def resolve(
         self, identity: BroadcastTrackIdentity, artist: BroadcastArtist
     ) -> IdentityMatchResult | None:
-        """Today's result for the song or, in trial mode, the trial_result of both chains.
+        """Today's result for the song or, in trial mode, the trial_result of both chains,
+        held for review if it would auto-match a song of an auto_rejected name (R-1,
+        ``_held_for_review``).
 
         Raises MusicBrainzUnavailableError when either chain's Step B cannot reach
         MusicBrainz, so the song is deferred whole (AUD-R028), even when today's chain alone
@@ -935,9 +942,10 @@ class SongEngines:
         """
         today = self.today.resolve(identity, artist)
         if self.trial is None or today is None:
-            return today
+            return _held_for_review(today, artist.match_status)
         trial = self.trial.resolve(identity, artist)
-        return today if trial is None else trial_result(today, trial)
+        combined = today if trial is None else trial_result(today, trial)
+        return _held_for_review(combined, artist.match_status)
 
 
 def build_song_engines(
