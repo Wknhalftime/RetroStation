@@ -34,6 +34,12 @@ type ResolvedBuckets = { auto_matched: number; manual_matched: number };
 // Mirrors `likely` in the backend queue's _QUEUE_BUCKET_CTE.
 const KEPT_WITHOUT_SCORE = new Set(["LIBRARY_FILE_REMOVED"]);
 
+// Held for review because its name is rejected (phase 4.3 R-1): the one song TitlePanel
+// shows under a name that is not matched. Mirrors the backend's sticky hold (_NOT_HELD).
+function isHeldForNameReview(identity: QueueIdentity): boolean {
+  return identity.match_status === "needs_review" && identity.reason_code === "NAME_REJECTED";
+}
+
 // Out of review: the matcher found nothing worth showing (auto_rejected), the curator
 // rejected the match and the song waits for the next run (manual_rejected, spec
 // 2026-10-13 R2), or a needs_review song has no usable guess.
@@ -216,21 +222,23 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
   const unmatchIdentity = useUnmatchIdentity();
   const [resolvedCollapsed, setResolvedCollapsed] = useLocalStorageCollapsed();
 
-  // The name's songs are shown when its own decision is settled at the song level:
-  // - auto_matched / manual_matched, as ArtistPanel's isResolved: the queue's broadened CTE
-  //   surfaces matched parents with review-needing children, which must not strand the
-  //   curator on the "Resolve the artist first" placeholder.
-  // - auto_rejected (phase 4.3 R-1, Lance 2026-12-24: "Hold for review"): with the old
-  //   artist stage's cascade retired, song matching decides such a name's songs by name and
-  //   title, and holds one it would auto-match for review (needs_review / NAME_REJECTED). Its
-  //   card shows here, so the curator decides the song itself.
-  // A manual_rejected name, and one still in review or pending, stays behind the placeholder
-  // until the artist is resolved.
-  const songsShown =
+  // Which of the name's songs are shown:
+  // - All of them once the name is auto_matched / manual_matched, as ArtistPanel's
+  //   isResolved: the queue's broadened CTE surfaces matched parents with review-needing
+  //   children, which must not strand the curator on the "Resolve the artist first"
+  //   placeholder.
+  // - Under any other name, only its held songs (phase 4.3 R-1, Lance 2026-12-24: "Hold for
+  //   review", then "Do the recommended"). Song matching holds a song it would auto-match for
+  //   review while the name is rejected (needs_review / NAME_REJECTED), and the song stays
+  //   held after a re-check rewinds the name, until the curator decides it here or a re-check
+  //   finds the name matched. Its card is the usual review card. The name's other songs are
+  //   not shown until the artist is resolved, and a held song decided here leaves the panel;
+  //   with no held song, the placeholder shows.
+  const nameMatched =
     artist !== null &&
-    (artist.match_status === "auto_matched" ||
-      artist.match_status === "manual_matched" ||
-      artist.match_status === "auto_rejected");
+    (artist.match_status === "auto_matched" || artist.match_status === "manual_matched");
+  const heldIdentities = (artist?.identities ?? []).filter(isHeldForNameReview);
+  const songsShown = nameMatched || heldIdentities.length > 0;
 
   if (!artist) {
     return (
@@ -248,7 +256,7 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
     );
   }
 
-  const identities: QueueIdentity[] = artist.identities ?? [];
+  const identities: QueueIdentity[] = nameMatched ? (artist.identities ?? []) : heldIdentities;
   const isPending = resolveIdentity.isPending || unmatchIdentity.isPending;
   const {
     review: reviewIdentities,

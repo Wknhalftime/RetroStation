@@ -81,8 +81,8 @@ def format_title_scores_disagree(today_score: float, v11_score: float) -> str:
 
 
 def format_name_rejected(score: float) -> str:
-    # Tier 2 would auto-match the song, but its log name is auto_rejected (phase 4.3 R-1,
-    # "Hold for review"): the curator decides it.
+    # Tier 2 would auto-match the song, but its log name is auto_rejected or manual_rejected
+    # (phase 4.3 R-1, "Hold for review", "Do the recommended"): the curator decides it.
     return f"Score {_round_half_up(score)}% — artist name rejected, held for your review"
 
 

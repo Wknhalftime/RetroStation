@@ -9,7 +9,8 @@ without its rejected files (AUD-R029), and so does this. It writes three CSV rep
 - frozen_check.csv: the product's V11.1 against the frozen v11.py, for every title pair this run
   scored (with --frozen, once FROZEN.sha256 checks out; without it, the header only);
 - changed_songs.csv: every song not matched by hand whose trial outcome or file differs from
-  today's, and whether a re-check would apply it (existing auto-matches are not rewound);
+  today's, and whether a re-check would apply it (existing auto-matches are not rewound, nor is
+  a song held for review while its rejected name is not matched: phase 4.3 R-1);
 - accepted_songs.csv: where each hand-matched song lands, today and in trial mode.
 
 It prints the counts and V11.1's average time per pair (SPEC E6: at most 200 us).
@@ -55,7 +56,8 @@ from backend.db.repositories.log_name_links import PgLogNameLinkRepository  # no
 from backend.db.repositories.matches import PgMatchRepository  # noqa: E402
 from backend.db.sync_conn import connect_sync  # noqa: E402
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity  # noqa: E402
-from backend.domain.enums import MatchStatus  # noqa: E402
+from backend.domain.enums import MatchStatus, ReasonCode  # noqa: E402
+from backend.domain.matching import NAME_MATCHED_STATUSES  # noqa: E402
 from backend.repositories.recording_search_reach import (  # noqa: E402
     RecordingSearchReachRepository,
 )
@@ -71,7 +73,7 @@ from backend.services.title_scoring import v11_title_score  # noqa: E402
 # Every song: hand-matched ones are scored for accepted_songs.csv, the rest for changed_songs.csv.
 _SONGS_SQL = """
     SELECT id, broadcast_artist_id, original_title, normalized_title, normalized_signature,
-           match_status, rejected_file_ids
+           match_status, reason_code, rejected_file_ids
       FROM track_identities
      ORDER BY broadcast_artist_id, id
 """
@@ -85,7 +87,9 @@ _FILE_TITLES_SQL = """
       FROM library_files WHERE id = ANY(%s)
 """
 # A re-check rewinds these, so a change to them takes effect then (AUD-R029); an auto-match is
-# never rewound (Lance, 2026-11-01: no rewind).
+# never rewound (Lance, 2026-11-01: no rewind). A song held for review because its name is
+# rejected is the exception: a re-check leaves it in review while its name is not matched
+# (phase 4.3 R-1, AUD-R120; held() below).
 _RESCORED = {
     MatchStatus.PENDING,
     MatchStatus.NEEDS_REVIEW,
@@ -193,6 +197,7 @@ def load_songs(conn: psycopg.Connection[Any]) -> list[BroadcastTrackIdentity]:
             normalized_title=row["normalized_title"],
             normalized_signature=row["normalized_signature"],
             match_status=MatchStatus(row["match_status"]),
+            reason_code=ReasonCode(row["reason_code"]) if row["reason_code"] else None,
             rejected_file_ids=tuple(row["rejected_file_ids"] or ()),
         )
         for row in conn.execute(_SONGS_SQL).fetchall()
@@ -208,9 +213,10 @@ def resolve_all(
     """Each song's result from today's chain, V11.1's chain and trial mode. The songs come
     grouped by artist, so each artist's files are read once, as in a run.
 
-    Today's and trial mode's results are what the task writes, so a song of an auto_rejected
-    name that either would auto-match is held for review, as ``SongEngines.resolve`` holds it
-    (phase 4.3 R-1). V11.1's own result is kept as its chain gives it."""
+    Today's and trial mode's results are what the task writes, so a song of a rejected name
+    (auto_rejected or manual_rejected) that either would auto-match is held for review, as
+    ``SongEngines.resolve`` holds it (phase 4.3 R-1). V11.1's own result is kept as its chain
+    gives it."""
     engines = build_song_engines(
         songs,
         repos,
@@ -267,14 +273,36 @@ def _score(result: IdentityMatchResult) -> str:
     return f"{result.confidence_score:.1f}"
 
 
+NEXT_RECHECK = "next re-check"
+WHEN_DECIDED = "when the name is matched or Lance decides"
+NEVER = "never (no rewind)"
+
+
+def held(result: SongResults) -> bool:
+    """A song held for review because its name is rejected, whose name is not matched: no
+    re-check rewinds it (phase 4.3 R-1, AUD-R120)."""
+    song = result.song
+    return (
+        song.match_status == MatchStatus.NEEDS_REVIEW
+        and song.reason_code == ReasonCode.NAME_REJECTED
+        and result.artist.match_status not in NAME_MATCHED_STATUSES
+    )
+
+
+def takes_effect(result: SongResults) -> str:
+    """When a re-check would write the song's trial outcome."""
+    if result.song.match_status not in _RESCORED:
+        return NEVER
+    return WHEN_DECIDED if held(result) else NEXT_RECHECK
+
+
 def changed_row(result: SongResults, titles: dict[UUID, str]) -> list[str]:
     song, today, v11, trial = result.song, result.today, result.v11, result.trial
-    rescored = song.match_status in _RESCORED
     return [
         result.artist.original_name,
         song.original_title,
         song.match_status.value,
-        "next re-check" if rescored else "never (no rewind)",
+        takes_effect(result),
         today.status.value,
         _score(today),
         _title(today, titles),
@@ -436,10 +464,11 @@ def main(argv: list[str] | None = None) -> int:
         f"changed_songs.csv: {len(moved):,} songs differ in trial mode "
         f"({_tally(f'{r.today.status.value} -> {r.trial.status.value}' for r in moved)})"
     )
-    takes_effect = sum(1 for r in moved if r.song.match_status in _RESCORED)
+    effects = [takes_effect(r) for r in moved]
     print(
-        f"  {takes_effect:,} take effect at the next re-check, "
-        f"{len(moved) - takes_effect:,} never (existing auto-matches are not rewound)"
+        f"  {effects.count(NEXT_RECHECK):,} take effect at the next re-check, "
+        f"{effects.count(WHEN_DECIDED):,} when the name is matched or Lance decides (held, "
+        f"R-1), {effects.count(NEVER):,} never (existing auto-matches are not rewound)"
     )
     today_lands = _tally(lands(r.today, chosen.get(r.song.id, set())) for r in by_hand)
     trial_lands = _tally(lands(r.trial, chosen.get(r.song.id, set())) for r in by_hand)

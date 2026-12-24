@@ -52,9 +52,11 @@ function previewText(counts: CascadeCounts): string {
  *
  * A Reject sets every line it changes to auto_rejected, and it changes every needs_review
  * line (plan_cascade keeps only manual lines and same-name matches, artist_cascade.py), but
- * the preview counts only lines on air. Under an auto_rejected name these are the songs held
- * for review (phase 4.3 R-1), so the confirmation says they go too. The count is the queue's
- * copy of the name's songs. */
+ * the preview counts only lines on air. They include the songs held for review because the
+ * name was rejected (phase 4.3 R-1), so the confirmation says they go too. A later re-check
+ * rewinds an auto_rejected song, and song matching holds it for review again if it would
+ * still auto-match, now under the manual_rejected name. The count is the queue's copy of the
+ * name's songs. */
 function inReviewText(action: CascadeAction, artist: QueueArtist): string {
   if (action !== "reject") return "";
   const inReview = artist.identities.filter((i) => i.match_status === "needs_review").length;
@@ -164,9 +166,10 @@ export function ArtistPanel({
   // the search flows so a wrong auto-match can still be re-linked.
   //
   // isResolved deliberately excludes auto_rejected / manual_rejected, so a rejected name keeps
-  // its name-level controls (Accept a suggestion, Reject, the searches). An auto_rejected name
-  // now often has songs in review: song matching holds one it would auto-match for review
-  // (phase 4.3 R-1). TitlePanel shows those songs' cards beside these controls; it does not
+  // its name-level controls (Accept a suggestion, Reject, the searches). A rejected name now
+  // often has songs in review: song matching holds one it would auto-match for review (phase
+  // 4.3 R-1), and the hold outlasts a re-check that rewinds the name. TitlePanel shows those
+  // held songs' cards beside these controls under any name that is not matched; it does not
   // need isResolved for that.
   const isResolved =
     artist.match_status === "auto_matched" || artist.match_status === "manual_matched";

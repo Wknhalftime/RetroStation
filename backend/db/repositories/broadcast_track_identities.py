@@ -13,7 +13,7 @@ from backend.db.repositories._pg_utils import (
 )
 from backend.domain.broadcast import BroadcastStorageError, BroadcastTrackIdentity
 from backend.domain.enums import MatchStatus, MatchTier, ReasonCode
-from backend.domain.matching import SONG_UNDECIDED_STATUSES
+from backend.domain.matching import NAME_MATCHED_STATUSES, SONG_UNDECIDED_STATUSES
 from backend.repositories.broadcast_track_identities import BroadcastTrackIdentityRepository
 from backend.services.matching_reasons import format_deferred_retry
 
@@ -23,6 +23,19 @@ _NOT_LISTED = """NOT EXISTS (SELECT 1 FROM broadcast_artists ba
                               JOIN log_name_placeholders ph
                                 ON ph.normalized_name = ba.normalized_name
                              WHERE ba.id = ti.broadcast_artist_id)"""
+
+# The line (``ti``) is not a song held for review because its name is rejected
+# (needs_review / NAME_REJECTED, phase 4.3 R-1) while that name is still not matched: the
+# hold is sticky (Lance, 2026-12-24: "Do the recommended"), so a re-check leaves the song in
+# review until the curator decides it or its name is matched, and then Tier 1 decides it.
+# IS NOT DISTINCT FROM keeps the predicate true or false for a NULL reason, so a needs_review
+# song with no reason is still rewound. Trusted enum values, never user input.
+_MATCHED_NAMES = ", ".join(f"'{status.value}'" for status in NAME_MATCHED_STATUSES)
+_NOT_HELD = f"""NOT (ti.match_status = '{MatchStatus.NEEDS_REVIEW.value}'
+                 AND ti.reason_code IS NOT DISTINCT FROM '{ReasonCode.NAME_REJECTED.value}'
+                 AND NOT EXISTS (SELECT 1 FROM broadcast_artists ba
+                                  WHERE ba.id = ti.broadcast_artist_id
+                                    AND ba.match_status IN ({_MATCHED_NAMES})))"""
 
 
 @translate_lost_connection(BroadcastStorageError)
@@ -273,7 +286,8 @@ class PgBroadcastTrackIdentityRepository(BroadcastTrackIdentityRepository):
 
     def rewind_undecided(self, artist_ids: Collection[UUID] | None) -> int:
         # A line of a name on the not-an-artist list is never rewound (phase 1c, C7; Lance,
-        # 2026-11-03): no run song-matches it, so it keeps its state.
+        # 2026-11-03): no run song-matches it, so it keeps its state. Nor is a song held for
+        # review while its rejected name is not matched (phase 4.3 R-1, _NOT_HELD).
         wanted = None if artist_ids is None else list(artist_ids)
         if wanted is not None and not wanted:
             return 0
@@ -283,7 +297,8 @@ class PgBroadcastTrackIdentityRepository(BroadcastTrackIdentityRepository):
                    reason_code = NULL, reason_detail = NULL
                WHERE ti.match_status = ANY(%s)
                  AND (%s::uuid[] IS NULL OR ti.broadcast_artist_id = ANY(%s::uuid[]))
-                 AND {_NOT_LISTED}""",
+                 AND {_NOT_LISTED}
+                 AND {_NOT_HELD}""",
             (
                 MatchStatus.PENDING.value,
                 [status.value for status in SONG_UNDECIDED_STATUSES],

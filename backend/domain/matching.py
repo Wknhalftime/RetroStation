@@ -73,7 +73,9 @@ class MusicBrainzUnavailableError(MatchingError):
 
 # Statuses a re-check rewinds to pending (AUD-R022 D1). An artist the curator rejected
 # outright stays rejected; a song the curator rejected (manual_rejected) is re-checked on
-# every run, without its rejected files (AUD-R029, spec 2026-10-13 R1, R2).
+# every run, without its rejected files (AUD-R029, spec 2026-10-13 R1, R2). A song held for
+# review because its name is rejected stays in review while its name is not matched
+# (NAME_HOLD_STATUSES and NAME_MATCHED_STATUSES below).
 ARTIST_UNDECIDED_STATUSES: tuple[MatchStatus, ...] = (
     MatchStatus.NEEDS_REVIEW,
     MatchStatus.AUTO_REJECTED,
@@ -82,6 +84,20 @@ SONG_UNDECIDED_STATUSES: tuple[MatchStatus, ...] = (
     MatchStatus.NEEDS_REVIEW,
     MatchStatus.AUTO_REJECTED,
     MatchStatus.MANUAL_REJECTED,
+)
+# Log-name statuses under which song matching never auto-matches a song: a result it would
+# auto-match is held for review instead, as needs_review / NAME_REJECTED (phase 4.3 R-1,
+# AUD-R120; Lance 2026-12-24: "Hold for review", then "Do the recommended", which added
+# manual_rejected and made the hold sticky). A re-check leaves a held song in review until
+# the curator decides it or its name is matched (NAME_MATCHED_STATUSES); Tier 1 then decides
+# it. Whole-name Reject still keeps the name's same-name auto-matched lines on air (phase 1b).
+NAME_HOLD_STATUSES: tuple[MatchStatus, ...] = (
+    MatchStatus.AUTO_REJECTED,
+    MatchStatus.MANUAL_REJECTED,
+)
+NAME_MATCHED_STATUSES: tuple[MatchStatus, ...] = (
+    MatchStatus.AUTO_MATCHED,
+    MatchStatus.MANUAL_MATCHED,
 )
 
 

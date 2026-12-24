@@ -318,8 +318,10 @@ class ReasonCode(StrEnum):
     # runs the name again.
     WAITING_FOR_MUSICBRAINZ = "WAITING_FOR_MUSICBRAINZ"
     # Song matching would auto-match the song by name and title, but its log name is
-    # auto_rejected: it is held for review instead (phase 4.3 R-1, Lance 2026-12-24: "Hold for
-    # review"; AUD-R120). Written on a needs_review song; a rewind to pending clears it.
+    # auto_rejected or manual_rejected: it is held for review instead (phase 4.3 R-1, Lance
+    # 2026-12-24: "Hold for review", "Do the recommended"; AUD-R120). Written on a needs_review
+    # song, which a re-check leaves in review while its name is not matched (sticky); a rewind
+    # to pending (a manual match, or a re-check once the name is matched) clears it.
     NAME_REJECTED = "NAME_REJECTED"
 
 

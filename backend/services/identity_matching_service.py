@@ -12,6 +12,7 @@ from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
 from backend.domain.enums import MatchStatus, MatchTier, ReasonCode
 from backend.domain.library import LibraryFile
 from backend.domain.matching import (
+    NAME_HOLD_STATUSES,
     NO_EXCLUSIONS,
     CandidateExclusions,
     LogNameLink,
@@ -650,7 +651,7 @@ class BroadcastToLocalStrategy:
 
     Never fires for resolved artists — Tier 1 always returns a concrete result
     for resolved artists, so the engine never reaches Tier 2 in that case.
-    The gate below is a defensive guard. Its result for a song of an auto_rejected name
+    The gate below is a defensive guard. Its result for a song of a rejected name
     is held for review after the run combines its chains (``SongEngines.resolve``, R-1).
     """
 
@@ -716,17 +717,20 @@ class BroadcastToLocalStrategy:
 def hold_name_rejected(
     result: IdentityMatchResult, name_status: MatchStatus
 ) -> IdentityMatchResult:
-    """A song's run result, never an auto-match while its log name is auto_rejected.
+    """A song's run result, never an auto-match while its log name is rejected.
 
-    Phase 4.3 R-1 (Lance, 2026-12-24: "Hold for review"): the old artist stage's cascade
-    rejected such a name's pending songs in bulk. With it retired, song matching decides them
-    by name and title (Tier 2: Tier 1 reads only a matched name), and a song the run would
-    auto-match goes to review instead, with its file, tier and score. Every other result is
-    kept as it is. It is applied once, to the combined result (``SongEngines.resolve``), so in
-    trial mode both scorers are compared as before (AUD-R100, AUD-R101) and the hold changes
-    only what both would auto-match. The title-scoring dry run applies it the same way.
+    Phase 4.3 R-1 (Lance, 2026-12-24: "Hold for review", then "Do the recommended"): the old
+    artist stage's cascade rejected an auto_rejected name's pending songs in bulk. With it
+    retired, song matching decides a rejected name's songs by name and title (Tier 2: Tier 1
+    reads only a matched name), and a song the run would auto-match goes to review instead,
+    with its file, tier and score, whether the name is auto_rejected or manual_rejected
+    (``NAME_HOLD_STATUSES``). Every other result is kept as it is. It is applied once, to the
+    combined result (``SongEngines.resolve``), so in trial mode both scorers are compared as
+    before (AUD-R100, AUD-R101) and the hold changes only what both would auto-match. The
+    title-scoring dry run applies it the same way. A re-check keeps a held song in review
+    until its name is matched (``rewind_undecided``).
     """
-    if name_status != MatchStatus.AUTO_REJECTED or result.status != MatchStatus.AUTO_MATCHED:
+    if name_status not in NAME_HOLD_STATUSES or result.status != MatchStatus.AUTO_MATCHED:
         return result
     return replace(
         result,
@@ -929,8 +933,8 @@ class SongEngines:
         self, identity: BroadcastTrackIdentity, artist: BroadcastArtist
     ) -> IdentityMatchResult | None:
         """Today's result for the song or, in trial mode, the trial_result of both chains,
-        held for review if it would auto-match a song of an auto_rejected name (R-1,
-        ``hold_name_rejected``).
+        held for review if it would auto-match a song of an auto_rejected or manual_rejected
+        name (R-1, ``hold_name_rejected``).
 
         Raises MusicBrainzUnavailableError when either chain's Step B cannot reach
         MusicBrainz, so the song is deferred whole (AUD-R028), even when today's chain alone

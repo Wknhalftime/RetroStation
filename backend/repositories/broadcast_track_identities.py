@@ -121,10 +121,13 @@ class BroadcastTrackIdentityRepository(ABC):
     @abstractmethod
     def rewind_undecided(self, artist_ids: Collection[UUID] | None) -> int:
         """Return undecided songs (NEEDS_REVIEW, AUTO_REJECTED, MANUAL_REJECTED) under these
-        broadcast artists, whatever the artist's own status, to PENDING with tier and reason
-        cleared; returns rows changed. None means every song, an empty collection none. Status
-        only: match rows and rejected_file_ids stay (AUD-R022 D1/D2, spec 2026-10-05 §4.2;
-        MANUAL_REJECTED: AUD-R029, spec 2026-10-13 R1)."""
+        broadcast artists to PENDING with tier and reason cleared; returns rows changed. None
+        means every song, an empty collection none. Status only: match rows and
+        rejected_file_ids stay (AUD-R022 D1/D2, spec 2026-10-05 §4.2; MANUAL_REJECTED:
+        AUD-R029, spec 2026-10-13 R1). The artist's own status matters only for a held song:
+        one held for review because its name is rejected (NEEDS_REVIEW / NAME_REJECTED) stays
+        in review while its name is not auto_matched or manual_matched (phase 4.3 R-1: the
+        hold is sticky)."""
         ...
 
     @abstractmethod

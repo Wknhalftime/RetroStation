@@ -2,8 +2,10 @@
 
 AUD-R022 D1/D2, spec 2026-10-05 §4.2, AUD-R029. Artists in needs_review or
 auto_rejected go back to pending; songs in those two or manual_rejected do (a song the curator
-rejected is re-checked without its rejected files). auto_matched and manual_matched are never
-touched, nor is an artist the curator rejected.
+rejected is re-checked without its rejected files), except a song held for review because its
+name is rejected (needs_review / NAME_REJECTED), while its name is not auto_matched or
+manual_matched (phase 4.3 R-1, AUD-R120: the hold is sticky). auto_matched and manual_matched
+are never touched, nor is an artist the curator rejected.
 """
 
 from __future__ import annotations
@@ -55,7 +57,9 @@ def rewind_wave(
     """Return the wave's undecided artists, then their undecided songs, then every song a
     MusicBrainz outage deferred, to pending.
 
-    Names map to artist ids first, then artists rewind, then songs. Status only: match rows
+    Names map to artist ids first, then artists rewind, then songs. A song held for review
+    because its name is rejected stays, while its name is not auto_matched or manual_matched
+    (phase 4.3 R-1, AUD-R120; ``rewind_undecided``). Status only: match rows
     stay, so the review screen keeps the old suggestion until a new result replaces it. None
     means everything; an empty collection means no artist or name-scoped song. Every
     MB_UNAVAILABLE song is rewound whatever the wave, even an empty one (AUD-R028, D16):
