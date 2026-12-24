@@ -326,10 +326,11 @@ class MusicBrainzApiClient:
     If a future change swaps either backing resource for a driver that enforces
     a creator-thread check or relies on thread-local state (stdlib ``sqlite3``
     with ``check_same_thread=True``, some ODBC drivers, etc.), the call sites
-    in ``backend/dependencies.py::get_mb_client`` and
-    ``backend/tasks/artist_matching_tasks.py`` must be revisited — either by
-    pinning the client to a single thread, or by constructing a fresh client
-    per thread.
+    in ``backend/dependencies.py::get_mb_client`` and the Huey tasks that build
+    a client (``backend/tasks/identity_matching_tasks.py``,
+    ``artist_linking_tasks.py``, ``cache_fill_tasks.py`` and the enrichment and
+    credit-backfill tasks) must be revisited — either by pinning the client to
+    a single thread, or by constructing a fresh client per thread.
     """
 
     def __init__(

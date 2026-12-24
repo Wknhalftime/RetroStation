@@ -1140,7 +1140,7 @@ async def search_mb_artists(
     Wiring rationale: MusicBrainzApiClient is fully synchronous (httpx.Client
     + sync psycopg).  The endpoint injects it via a sync generator dependency
     (get_mb_client) that opens a dedicated sync psycopg connection — identical
-    to the Huey task pattern (artist_matching_tasks.py).  The search call is
+    to the Huey task pattern (identity_matching_tasks.py).  The search call is
     dispatched to a thread pool via asyncio.to_thread so it does not block the
     event loop.  The dependency itself opens/closes the connection around the
     request lifetime.

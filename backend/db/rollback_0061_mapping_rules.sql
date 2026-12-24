@@ -1,8 +1,13 @@
--- Rollback of 0061_mapping_rules (artist model phase 4.3 PR 1, AUD-R109): mapping_rules and
--- its index come back empty, exactly as 0003 made them and 0016 renamed them (the primary
--- key keeps 0003's name), and 0061 is forgotten. The rules it dropped held no rows. A stored
--- artist_linker setting can't come back: its value is gone, and the code before 4.3 reads a
--- missing row as "dry_run" (D5: the old stage writes and the linker records its decisions).
+-- Rollback of 0061_mapping_rules (artist model phase 4.3 PR 1, AUD-R109). Run by hand, with
+-- the app stopped, in one transaction (the file has no BEGIN/COMMIT of its own):
+--   psql -1 -f backend/db/rollback_0061_mapping_rules.sql <database>
+-- mapping_rules and its index come back empty, exactly as 0003 made them and 0016 renamed
+-- them (the primary key keeps 0003's name), and 0061 is forgotten. The rules it dropped held
+-- no rows.
+-- A stored artist_linker setting can't come back: 0061 deleted its value. The code before
+-- 4.3 reads a missing row as "dry_run" (D5), so after a rollback (code and database) the old
+-- artist stage runs again, writing names and starting its cascades, while the linker only
+-- records its decisions. To run the linker again, store artist_linker = 'linker' by hand.
 
 CREATE TABLE IF NOT EXISTS mapping_rules (
     id             UUID        NOT NULL DEFAULT gen_random_uuid(),

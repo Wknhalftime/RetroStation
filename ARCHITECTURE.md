@@ -241,6 +241,10 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   songs) or over, as `suggested` links. A suggestion starts no cascade, so by-name song
   matching goes on, and a suggested name the linker leaves undecided stays `LINK_SUGGESTED`.
   Each answer is planned once (`plan_answer`) and written once (`write_plan`).
+  `DEFERRED_RETRY` is no longer an artist reason (D8, AUD-R116): nothing defers a name. The
+  artist task's per-playlist reset stays, so a name the retired matcher left deferred (a
+  listed name excepted, C7) goes back to `pending` with its deferred lines; its played lines
+  are decided when their playlist runs, and the rest stay pending (still in the queue).
 - Migration 0045 (once, AUD-R039: an exception to D2 of AUD-R022, as amended by AUD-R036)
   copied every link and name it
   changed into `link_demotion_backup` (kept until Lance accepts 1c), deleted the links to
