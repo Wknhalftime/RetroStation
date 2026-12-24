@@ -713,9 +713,9 @@ class BroadcastToLocalStrategy:
         )
 
 
-def _held_for_review(
-    result: IdentityMatchResult | None, name_status: MatchStatus
-) -> IdentityMatchResult | None:
+def hold_name_rejected(
+    result: IdentityMatchResult, name_status: MatchStatus
+) -> IdentityMatchResult:
     """A song's run result, never an auto-match while its log name is auto_rejected.
 
     Phase 4.3 R-1 (Lance, 2026-12-24: "Hold for review"): the old artist stage's cascade
@@ -724,13 +724,9 @@ def _held_for_review(
     auto-match goes to review instead, with its file, tier and score. Every other result is
     kept as it is. It is applied once, to the combined result (``SongEngines.resolve``), so in
     trial mode both scorers are compared as before (AUD-R100, AUD-R101) and the hold changes
-    only what both would auto-match.
+    only what both would auto-match. The title-scoring dry run applies it the same way.
     """
-    if (
-        result is None
-        or name_status != MatchStatus.AUTO_REJECTED
-        or result.status != MatchStatus.AUTO_MATCHED
-    ):
+    if name_status != MatchStatus.AUTO_REJECTED or result.status != MatchStatus.AUTO_MATCHED:
         return result
     return replace(
         result,
@@ -934,18 +930,20 @@ class SongEngines:
     ) -> IdentityMatchResult | None:
         """Today's result for the song or, in trial mode, the trial_result of both chains,
         held for review if it would auto-match a song of an auto_rejected name (R-1,
-        ``_held_for_review``).
+        ``hold_name_rejected``).
 
         Raises MusicBrainzUnavailableError when either chain's Step B cannot reach
         MusicBrainz, so the song is deferred whole (AUD-R028), even when today's chain alone
         would decide it.
         """
         today = self.today.resolve(identity, artist)
-        if self.trial is None or today is None:
-            return _held_for_review(today, artist.match_status)
+        if today is None:
+            return None
+        if self.trial is None:
+            return hold_name_rejected(today, artist.match_status)
         trial = self.trial.resolve(identity, artist)
         combined = today if trial is None else trial_result(today, trial)
-        return _held_for_review(combined, artist.match_status)
+        return hold_name_rejected(combined, artist.match_status)
 
 
 def build_song_engines(

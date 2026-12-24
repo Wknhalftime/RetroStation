@@ -216,18 +216,21 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
   const unmatchIdentity = useUnmatchIdentity();
   const [resolvedCollapsed, setResolvedCollapsed] = useLocalStorageCollapsed();
 
-  // Mirrors the isResolved flag in ArtistPanel — must include auto_matched
-  // so the queue's broadened CTE (which now surfaces auto_matched parents
-  // with review-needing children) doesn't strand the curator on the
-  // "Resolve the artist first" placeholder. Excludes auto_rejected /
-  // manual_rejected: resolve_artist cascades a rejection to the children, but
-  // the song re-check rewinds undecided children (needs_review, auto_rejected
-  // and manual_rejected) to pending whatever their artist's status, so a
-  // rejected parent can show pending/needs_review children after a re-check.
-  // They stay behind "Resolve the artist first" until the artist is resolved.
-  const artistResolved =
+  // The name's songs are shown when its own decision is settled at the song level:
+  // - auto_matched / manual_matched, as ArtistPanel's isResolved: the queue's broadened CTE
+  //   surfaces matched parents with review-needing children, which must not strand the
+  //   curator on the "Resolve the artist first" placeholder.
+  // - auto_rejected (phase 4.3 R-1, Lance 2026-12-24: "Hold for review"): with the old
+  //   artist stage's cascade retired, song matching decides such a name's songs by name and
+  //   title, and holds one it would auto-match for review (needs_review / NAME_REJECTED). Its
+  //   card shows here, so the curator decides the song itself.
+  // A manual_rejected name, and one still in review or pending, stays behind the placeholder
+  // until the artist is resolved.
+  const songsShown =
     artist !== null &&
-    (artist.match_status === "auto_matched" || artist.match_status === "manual_matched");
+    (artist.match_status === "auto_matched" ||
+      artist.match_status === "manual_matched" ||
+      artist.match_status === "auto_rejected");
 
   if (!artist) {
     return (
@@ -237,7 +240,7 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
     );
   }
 
-  if (!artistResolved) {
+  if (!songsShown) {
     return (
       <div className="rounded-lg border border-gray-200 bg-white p-5">
         <p className="text-sm text-gray-500">Resolve the artist first before managing titles.</p>

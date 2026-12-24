@@ -63,6 +63,7 @@ from backend.services.identity_matching_service import (  # noqa: E402
     IdentityMatchingRepos,
     IdentityMatchResult,
     build_song_engines,
+    hold_name_rejected,
     trial_result,
 )
 from backend.services.title_scoring import v11_title_score  # noqa: E402
@@ -205,7 +206,11 @@ def resolve_all(
     v11: Callable[[str, str], float],
 ) -> tuple[list[SongResults], Timings]:
     """Each song's result from today's chain, V11.1's chain and trial mode. The songs come
-    grouped by artist, so each artist's files are read once, as in a run."""
+    grouped by artist, so each artist's files are read once, as in a run.
+
+    Today's and trial mode's results are what the task writes, so a song of an auto_rejected
+    name that either would auto-match is held for review, as ``SongEngines.resolve`` holds it
+    (phase 4.3 R-1). V11.1's own result is kept as its chain gives it."""
     engines = build_song_engines(
         songs,
         repos,
@@ -229,8 +234,15 @@ def resolve_all(
         today_seconds += middle - start
         if today is None or v11_result is None:
             continue  # every chain ends in a result; matching rejects a song if not
+        status = artist.match_status
         results.append(
-            SongResults(song, artist, today, v11_result, trial_result(today, v11_result))
+            SongResults(
+                song,
+                artist,
+                hold_name_rejected(today, status),
+                v11_result,
+                hold_name_rejected(trial_result(today, v11_result), status),
+            )
         )
     return results, Timings(today_seconds, trial_seconds)
 

@@ -255,8 +255,11 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   name since 4.3, so only names the retired matcher rejected are held, and only until a
   re-check rewinds the name and the held song to `pending` (`ARTIST_UNDECIDED_STATUSES`,
   `SONG_UNDECIDED_STATUSES`); the linker then decides the name, and Tier 2 its songs, as for
-  any name. The Resolution Center lists a held song's name, but `TitlePanel` keeps its song
-  card behind "Resolve the artist first".
+  any name. The Resolution Center lists a held song's name, and `TitlePanel` shows the songs
+  of an `auto_rejected` name, so the held song's own card (Approve, Reject, Find File) sits
+  beside the name's controls; Reject Artist's confirmation says how many songs in review it
+  rejects too. `scripts/dry_run_title_scoring.py` holds its today and trial columns the same
+  way (`hold_name_rejected`).
 - Migration 0045 (once, AUD-R039: an exception to D2 of AUD-R022, as amended by AUD-R036)
   copied every link and name it
   changed into `link_demotion_backup` (kept until Lance accepts 1c), deleted the links to
