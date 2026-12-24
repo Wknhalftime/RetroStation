@@ -4,8 +4,8 @@ The gate is the newest harness report in ``REPORTS`` (``audit/link-harness/<date
 by the date in its name, the folder ``poe link-harness`` writes to). It passes only when that
 report's own gate passed, it was made at the thresholds asked about, and the named cases ran
 and none failed (a run on a folder holding none of them, ``--fixtures`` narrowed to the sample,
-opens nothing). No report, or one the gate can't read, is no pass. ``setting_rules`` asks it
-on every save of ``artist_linker``, and ``linker_mode`` at every run (D16).
+opens nothing). No report, or one the gate can't read, is no pass. The artist stage asks it
+at every run (D16; always from phase 4.3, D1, AUD-R120).
 """
 
 from __future__ import annotations

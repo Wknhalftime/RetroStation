@@ -4,15 +4,14 @@
     python scripts/dry_run_matching.py --compare <old> <new> [--report <file>] [--allow <file>]
         [--mode <section>=<mode> ...]
 
-Matching only touches pending rows, so a dry run calls the stage's engines on every log name
-(artist) or on every line of a resolved name (identity), through the service functions the
-tasks call (S6): ``build_local_artist_engine``, ``build_mb_artist_engine`` and
-``resolve_one_name``; ``build_identity_engine``, ``load_exclusions``, ``group_by_artist`` and
+Matching only touches pending rows, so a dry run decides every log name (artist) or every line of
+a resolved name (identity), through the service functions the tasks call (S6): the linker's
+``plan_name``; ``build_identity_engine``, ``load_exclusions``, ``group_by_artist`` and
 ``resolve_one_line``. Each entry is what the task would decide:
 
-- ``artist-stage``: log name id -> name, status, tier, target (catalog ``artist_id`` and
-  ``mbid``, or null), score and reason; ``unavailable`` when its MusicBrainz call misses the
-  cache. ``artist-cache``: the client's hits and misses.
+- ``artist-stage``: log name id -> what the linker would write: name, status, tier, target
+  (catalog ``artist_id`` and ``mbid``, or null), score, reason and its decisions. ``artist-cache``:
+  the linker's cache reads, hits and misses (a miss is a search that waits).
 - ``identity-stage``: line id -> status, tier, the file the task would write as its match
   (none for an auto_rejected line), score and reason. ``identity-cache``: likewise.
 
@@ -21,7 +20,8 @@ only its cache: ``CacheOnlyMusicBrainzClient`` is the production client (so the 
 the production ones) whose network call raises MusicBrainzUnavailableError without the
 rate-limit wait, over ``ReadOnlyMusicBrainzCache``, whose reads ignore ``expires_at`` and whose
 writes raise. A miss is "unavailable" for that call only: ``RecordingSearch`` has no cut-off,
-the artist search map is empty, and each name and line catches the error on its own.
+and each line catches the error on its own. The linker reads only the cache, so a miss there
+is a name that waits (``WAITING_FOR_MUSICBRAINZ``).
 """
 
 from __future__ import annotations
@@ -56,30 +56,19 @@ from backend.db.repositories.log_name_links import PgLogNameLinkRepository  # no
 from backend.db.repositories.log_name_placeholders import (  # noqa: E402
     PgLogNamePlaceholderRepository,
 )
-from backend.db.repositories.mapping_rules import PgMappingRuleRepository  # noqa: E402
 from backend.db.repositories.matches import PgMatchRepository  # noqa: E402
 from backend.db.repositories.musicbrainz_cache import PgMusicBrainzCacheRepository  # noqa: E402
-from backend.db.repositories.user_settings import PgUserSettingRepository  # noqa: E402
-from backend.domain.enums import (
-    LinkerMode,  # noqa: E402
-    MatchStatus,  # noqa: E402
-)
+from backend.domain.enums import MatchStatus  # noqa: E402
 from backend.domain.linking import LinkerDecisionRow  # noqa: E402
 from backend.domain.matching import MusicBrainzUnavailableError  # noqa: E402
 from backend.domain.system import MusicBrainzCache  # noqa: E402
 from backend.repositories.linker_decisions import LinkerDecisionRepository  # noqa: E402
 from backend.repositories.musicbrainz_cache import MusicBrainzCacheRepository  # noqa: E402
 from backend.services.artist_matching_service import (  # noqa: E402
-    ArtistEngineInputs,
     ArtistMatchingRepos,
     ArtistMatchResult,
-    ArtistMatchThresholds,
-    build_local_artist_engine,
-    build_mb_artist_engine,
-    hold_back_refused_link,
     listed_name_result,
     listed_names,
-    resolve_one_name,
 )
 from backend.services.identity_matching_service import (  # noqa: E402
     IdentityEngineInputs,
@@ -91,12 +80,8 @@ from backend.services.identity_matching_service import (  # noqa: E402
     load_exclusions,
     resolve_one_line,
 )
-from backend.services.linker_service import (  # noqa: E402
-    LinkerInputs,
-    linker_mode,
-    plan_name,
-)
-from backend.services.log_name_link_service import LogNameLinkService  # noqa: E402
+from backend.services.linker_service import LinkerInputs, plan_name  # noqa: E402
+from backend.services.log_name_link_service import NO_LINK_STORE, LogNameLinkService  # noqa: E402
 from backend.services.mb_client import MusicBrainzApiClient  # noqa: E402
 from backend.services.recording_search import RecordingSearch  # noqa: E402
 from backend.services.repository_factory import build_thresholds  # noqa: E402
@@ -181,31 +166,6 @@ def _cache_counts(client: MusicBrainzApiClient) -> dict[str, int]:
 # --- artist stage (S3) ---------------------------------------------------------------------------
 
 
-def _artist_repos(conn: Conn) -> ArtistMatchingRepos:
-    """The repositories artist_matching_task wires, on the dry run's connection."""
-    return ArtistMatchingRepos(
-        broadcast_artist_repo=PgBroadcastArtistRepository(conn),
-        track_identity_repo=PgBroadcastTrackIdentityRepository(conn),
-        artist_repo=PgArtistRepository(conn),
-        match_repo=PgMatchRepository(conn),
-        rules_repo=PgMappingRuleRepository(conn),
-        link_repo=PgLogNameLinkRepository(conn),
-        placeholders=PgLogNamePlaceholderRepository(conn),
-    )
-
-
-def _artist_thresholds() -> ArtistMatchThresholds:
-    """The thresholds artist_matching_task builds from the settings."""
-    settings = get_settings()
-    return ArtistMatchThresholds(
-        strong_match_threshold=settings.strong_match_threshold,
-        mb_score_gap=settings.mb_score_gap,
-        mb_auto_link_score=settings.mb_auto_link_score,
-        min_presentation_score=settings.min_presentation_score,
-        broadcast_name_max_len=settings.broadcast_name_max_len,
-    )
-
-
 def _catalog(conn: Conn) -> tuple[dict[str, Any], dict[str, Any]]:
     """The catalog's artists by id and by MBID: a result's target is either."""
     rows = conn.execute("SELECT id, mbid FROM artists").fetchall()
@@ -234,50 +194,6 @@ def _artist_entry(
         "score": result.confidence_score,
         "reason": None if result.reason_code is None else result.reason_code.value,
     }
-
-
-def _unavailable(name: str) -> dict[str, Any]:
-    return {
-        "name": name,
-        "status": "unavailable",
-        "tier": None,
-        "target": None,
-        "score": None,
-        "reason": None,
-    }
-
-
-def artist_stage(conn: Conn, client: MusicBrainzApiClient, hook: Hook) -> dict[str, Any]:
-    """Every log name through the artist task's engines: the local one, then MusicBrainz or
-    deferral, with an empty search map (a truncated name is looked up in the cache alone)."""
-    names_repo = PgBroadcastArtistRepository(conn)
-    names = [
-        names_repo._row_to_model(row)
-        for row in conn.execute("SELECT * FROM broadcast_artists ORDER BY id").fetchall()
-    ]
-    hook("names", conn)
-    repos = _artist_repos(conn)
-    inputs = ArtistEngineInputs(repos, client, _artist_thresholds())
-    local, mb = build_local_artist_engine(inputs), build_mb_artist_engine(inputs, {})
-    # The task holds back a match to a rejected link (phase 1b S4) or to a placeholder (1c
-    # S5), and matches no name on the not-an-artist list (1c S6); so does the dry run.
-    links = LogNameLinkService(PgLogNameLinkRepository(conn), PgArtistRepository(conn))
-    listed = listed_names(names, repos.placeholders)
-    catalog = _catalog(conn)
-    hook("engines", conn)
-    stage: dict[str, Any] = {}
-    for name in names:
-        if name.normalized_name in listed:
-            stage[str(name.id)] = _artist_entry(name.original_name, listed_name_result(), catalog)
-            continue
-        try:
-            result = hold_back_refused_link(name, resolve_one_name(name, local, mb), links)
-        except MusicBrainzUnavailableError:
-            stage[str(name.id)] = _unavailable(name.original_name)
-            continue
-        stage[str(name.id)] = _artist_entry(name.original_name, result, catalog)
-    hook("decided", conn)
-    return {"artist-stage": stage, "artist-cache": _cache_counts(client)}
 
 
 # --- the linker's artist stage (phase 4.2 S9; R-c, R-h) ------------------------------------------
@@ -329,9 +245,20 @@ def _linker_inputs(conn: Conn, cache: ReadOnlyMusicBrainzCache) -> LinkerInputs:
         evidence=PgLinkEvidenceRepository(conn),
         cache=cache,
         decisions=_NoDecisions(),
-        settings=PgUserSettingRepository(conn),
         aliases=PgArtistNameRepository(conn),
         thresholds=build_thresholds(get_settings()).linking,
+    )
+
+
+def _artist_repos(conn: Conn, cache: ReadOnlyMusicBrainzCache) -> ArtistMatchingRepos:
+    """The task's artist ports on the dry run's connection: the linker reading the cache as
+    the dry run does and recording nothing, the links and the not-an-artist list."""
+    return ArtistMatchingRepos(
+        broadcast_artist_repo=PgBroadcastArtistRepository(conn),
+        artist_repo=PgArtistRepository(conn),
+        linker=_linker_inputs(conn, cache),
+        link_repo=PgLogNameLinkRepository(conn),
+        placeholders=PgLogNamePlaceholderRepository(conn),
     )
 
 
@@ -361,10 +288,10 @@ def linker_stage(conn: Conn, hook: Hook) -> dict[str, Any]:
     ]
     hook("names", conn)
     cache = _CountedCache(conn)
-    inputs = _linker_inputs(conn, cache)
-    catalog_repo = PgArtistRepository(conn)
-    links = LogNameLinkService(PgLogNameLinkRepository(conn), catalog_repo)
-    listed = listed_names(names, PgLogNamePlaceholderRepository(conn))
+    repos = _artist_repos(conn, cache)
+    inputs, catalog_repo = repos.linker, repos.artist_repo
+    links = LogNameLinkService(repos.link_repo or NO_LINK_STORE, catalog_repo)
+    listed = listed_names(names, repos.placeholders)
     catalog = _catalog(conn)
     stage: dict[str, Any] = {}
     for name in names:
@@ -396,12 +323,6 @@ def linker_stage(conn: Conn, hook: Hook) -> dict[str, Any]:
     return {"artist-stage": stage, "artist-cache": {"hits": cache.hits, "misses": cache.misses}}
 
 
-def _follows_linker(conn: Conn) -> bool:
-    """D5, D16: the copy's ``artist_linker`` row, while the gate passes at today's thresholds."""
-    thresholds = build_thresholds(get_settings()).linking
-    return linker_mode(PgUserSettingRepository(conn), thresholds) is LinkerMode.LINKER
-
-
 # --- identity stage (S4) -------------------------------------------------------------------------
 
 
@@ -413,7 +334,6 @@ def _identity_repos(conn: Conn) -> IdentityMatchingRepos:
         broadcast_artist_repo=PgBroadcastArtistRepository(conn),
         match_repo=PgMatchRepository(conn),
         library_file_repo=library_files,
-        rules_repo=PgMappingRuleRepository(conn),
         catalog_repo=PgArtistRepository(conn),
         recording_search_reach=library_files,
         link_repo=PgLogNameLinkRepository(conn),
@@ -468,7 +388,6 @@ def identity_stage(conn: Conn, client: MusicBrainzApiClient, hook: Hook) -> dict
 
 
 _STAGE_RUNS: dict[str, Callable[[Conn, MusicBrainzApiClient, Hook], dict[str, Any]]] = {
-    "artist": artist_stage,
     "identity": identity_stage,
 }
 
@@ -477,21 +396,18 @@ def _no_hook(_step: str, _conn: Conn) -> None:
     return None
 
 
-def run(
-    dsn: str, stage: str, hook: Hook | None = None, *, linker: bool | None = None
-) -> dict[str, Any]:
+def run(dsn: str, stage: str, hook: Hook | None = None) -> dict[str, Any]:
     """One stage's dry run on *dsn*: the recorders' document (``header``, ``sections``).
 
     *hook* is called with the run's own connection after each step, the first after the
     run's first read (the header's), which fixes the snapshot every section reads. The artist
-    stage is the linker's when *linker* is True (``--linker``, R-c), or, with None, when the
-    copy's setting says so (S9, D16).
+    stage is the linker's (phase 4.3, S8).
     """
     step = hook or _no_hook
     with gate_common.snapshot_read(dsn) as conn, gate_common.quiet_logging():
         head = gate_common.header(TOOL, FORMAT_VERSION, conn, stage=stage)
         step("header", conn)
-        if stage == "artist" and (linker or (linker is None and _follows_linker(conn))):
+        if stage == "artist":
             return {"header": head, "sections": linker_stage(conn, step)}
         with CacheOnlyMusicBrainzClient(ReadOnlyMusicBrainzCache(conn)) as client:
             sections = _STAGE_RUNS[stage](conn, client, step)
@@ -503,11 +419,6 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument("--dsn", help="the gate copy (a bench database)")
     parser.add_argument("--stage", choices=STAGES)
     parser.add_argument("--out", type=Path, help="the dry run's file to write")
-    parser.add_argument(
-        "--linker",
-        action="store_true",
-        help="the artist stage through evidence linking, whatever the setting (phase 4.2 R-c)",
-    )
     gate_common.add_compare_arguments(parser)
     return parser
 
@@ -519,11 +430,9 @@ def main(argv: Sequence[str] | None = None) -> int:
         return gate_common.run_compare(args, COMPARE)
     if not args.dsn or not args.stage or args.out is None:
         parser.error("--dsn, --stage and --out are required (or --compare)")
-    if args.linker and args.stage != "artist":
-        parser.error("--linker runs the artist stage only")
     gate_common.point_at(args.dsn)
     started = time.perf_counter()
-    doc = run(args.dsn, args.stage, linker=True if args.linker else None)
+    doc = run(args.dsn, args.stage)
     gate_common.write_doc(args.out, doc)
     decided = doc["sections"][f"{args.stage}-stage"]
     cache = doc["sections"][f"{args.stage}-cache"]

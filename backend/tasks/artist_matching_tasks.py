@@ -13,21 +13,16 @@ from backend.db.repositories.link_evidence import PgLinkEvidenceRepository
 from backend.db.repositories.linker_decisions import PgLinkerDecisionRepository
 from backend.db.repositories.log_name_links import PgLogNameLinkRepository
 from backend.db.repositories.log_name_placeholders import PgLogNamePlaceholderRepository
-from backend.db.repositories.mapping_rules import PgMappingRuleRepository
-from backend.db.repositories.matches import PgMatchRepository
 from backend.db.repositories.musicbrainz_cache import PgMusicBrainzCacheRepository
 from backend.db.repositories.system_logs import PgSystemLogRepository
-from backend.db.repositories.user_settings import PgUserSettingRepository
 from backend.db.sync_conn import connect_sync
 from backend.domain.enums import LogCategory, MatchStatus, ReasonCode, TaskType
 from backend.services.artist_matching_service import (
     ArtistMatchingRepos,
-    ArtistMatchThresholds,
     listed_names,
     match_artists_for_playlist,
 )
 from backend.services.linker_service import LinkerInputs
-from backend.services.mb_client import MusicBrainzApiClient
 from backend.services.repository_factory import build_thresholds
 from backend.tasks import _matching_run
 from backend.tasks._enqueue_chain import enqueue_or_log
@@ -42,12 +37,13 @@ def artist_matching_task(playlist_id: str, run_id: str | None = None) -> None:
     """Run artist matching for all PENDING artists in this playlist.
 
     Before matching, reset any DEFERRED_RETRY artists (and their child
-    identities) whose IDs appear in this playlist's batch back to PENDING —
-    gives the local engine a second chance now that the catalog may have
-    grown since the prior attempt.
+    identities) whose IDs appear in this playlist's batch back to PENDING, a
+    listed name excepted. Nothing defers a name any more (phase 4.3, D8); this
+    clears what an older run left. The stage is the linker, always: it writes only
+    while the harness gate holds, and otherwise records its decisions (D1).
 
     Wraps the pipeline stage in `task_failure_telemetry` so any exception
-    (repo error, MB client failure, UUID parse error) is surfaced as a
+    (repo error, UUID parse error) is surfaced as a
     FAILED TaskProgress row + ERROR SystemLog before re-raising to Huey.
 
     ``run_id`` names the matching run this stage reports to (spec 2026-10-17); it is passed
@@ -60,17 +56,9 @@ def artist_matching_task(playlist_id: str, run_id: str | None = None) -> None:
     with _matching_run.matching_stage(run_id, settings.database_url) as stage:
         pid = UUID(playlist_id)
         with task_failure_telemetry(TaskType.MATCHING, LogCategory.MATCHING) as task_id:
-            with (
-                connect_sync(settings.database_url) as conn,
-                MusicBrainzApiClient(
-                    PgMusicBrainzCacheRepository(conn),
-                    ttl_days=settings.mb_cache_ttl_days,
-                ) as mb_client,
-            ):
-                # `with MusicBrainzApiClient(...)` is required — the client owns an
-                # httpx.Client that only closes in __exit__. Without the context
-                # manager a long-lived Huey worker leaks HTTP connections across
-                # task runs.
+            # The linker reads MusicBrainz only through the cache (phase 4.2 S4), so the stage
+            # opens no MusicBrainz client (phase 4.3 S8).
+            with connect_sync(settings.database_url) as conn:
                 broadcast_artist_repo = PgBroadcastArtistRepository(conn)
                 track_identity_repo = PgBroadcastTrackIdentityRepository(conn)
                 placeholders = PgLogNamePlaceholderRepository(conn)
@@ -105,33 +93,20 @@ def artist_matching_task(playlist_id: str, run_id: str | None = None) -> None:
                     evidence=PgLinkEvidenceRepository(conn),
                     cache=PgMusicBrainzCacheRepository(conn),
                     decisions=PgLinkerDecisionRepository(conn),
-                    settings=PgUserSettingRepository(conn),
                     aliases=PgArtistNameRepository(conn),
                     thresholds=build_thresholds(settings).linking,
                     run_id=run_id,
                 )
                 repos = ArtistMatchingRepos(
                     broadcast_artist_repo=broadcast_artist_repo,
-                    track_identity_repo=track_identity_repo,
                     artist_repo=PgArtistRepository(conn),
-                    match_repo=PgMatchRepository(conn),
-                    rules_repo=PgMappingRuleRepository(conn),
                     link_repo=PgLogNameLinkRepository(conn),
                     placeholders=placeholders,
                     linker=linker,
                 )
-                thresholds = ArtistMatchThresholds(
-                    strong_match_threshold=settings.strong_match_threshold,
-                    mb_score_gap=settings.mb_score_gap,
-                    mb_auto_link_score=settings.mb_auto_link_score,
-                    min_presentation_score=settings.min_presentation_score,
-                    broadcast_name_max_len=settings.broadcast_name_max_len,
-                )
                 match_artists_for_playlist(
                     playlist_id=pid,
                     repos=repos,
-                    mb_client=mb_client,
-                    thresholds=thresholds,
                     progress=stage.progress,
                 )
                 conn.commit()

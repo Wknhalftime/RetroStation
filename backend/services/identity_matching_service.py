@@ -9,13 +9,12 @@ from uuid import UUID, uuid4
 import structlog
 
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
-from backend.domain.enums import MatchStatus, MatchTier, ReasonCode, TargetType
+from backend.domain.enums import MatchStatus, MatchTier, ReasonCode
 from backend.domain.library import LibraryFile
 from backend.domain.matching import (
     NO_EXCLUSIONS,
     CandidateExclusions,
     LogNameLink,
-    MappingRule,
     Match,
     MusicBrainzUnavailableError,
 )
@@ -25,7 +24,6 @@ from backend.repositories.broadcast_track_identities import BroadcastTrackIdenti
 from backend.repositories.library_files import LibraryFileRepository
 from backend.repositories.log_name_links import LogNameLinkRepository
 from backend.repositories.log_name_placeholders import LogNamePlaceholderRepository
-from backend.repositories.mapping_rules import MappingRuleRepository
 from backend.repositories.matches import MatchRepository
 from backend.repositories.recording_search_reach import RecordingSearchReachRepository
 from backend.services.log_name_link_service import LogNameLinkService
@@ -43,7 +41,6 @@ from backend.services.matching_reasons import (
     format_mb_unavailable,
     format_title_scores_disagree,
 )
-from backend.services.matching_utils import rule_matches
 from backend.services.mb_client import MusicBrainzClientProtocol
 from backend.services.recording_search import RecordingSearch
 from backend.services.song_match_service import SongMatchService
@@ -99,8 +96,7 @@ class IdentityMatchingStrategy(Protocol):
     """One resolution tier for a BroadcastTrackIdentity.
 
     apply() takes both (identity, artist) so strategies do not refetch the
-    artist. This differs from ArtistMatchingStrategy.apply(broadcast_artist)
-    intentionally; the two Protocols cannot be merged.
+    artist.
     """
 
     def apply(
@@ -375,55 +371,6 @@ def _score_candidates(
         reason_code=rc,
         reason_detail=rd,
     )
-
-
-class IdentityMappingRuleStrategy:
-    """Tier 0 — global mapping rule override.
-
-    Returns AUTO_MATCHED when a rule's source_pattern matches the identity's
-    normalized_signature AND resolves to a real LibraryFile. Rule overrides
-    always win over algorithmic matching.
-    """
-
-    def __init__(
-        self,
-        rules: list[MappingRule],
-        library_file_repo: LibraryFileRepository,
-        *,
-        exclusions_by_identity: ExclusionsByIdentity | None = None,
-    ) -> None:
-        self._rules = rules
-        self._library_file_repo = library_file_repo
-        self._exclusions_by_identity = exclusions_by_identity or {}
-
-    def apply(
-        self,
-        identity: BroadcastTrackIdentity,
-        artist: BroadcastArtist,
-    ) -> IdentityMatchResult | None:
-        sig = identity.normalized_signature
-        exclusions = _exclusions_for(self._exclusions_by_identity, identity)
-        for rule in self._rules:
-            if rule.target_type != TargetType.LIBRARY_FILE:
-                continue
-            if not rule_matches(rule.source_pattern, sig):
-                continue
-            try:
-                lib_file = self._library_file_repo.get_by_id(UUID(rule.target_id))
-            except ValueError:
-                lib_file = self._library_file_repo.get_by_path(rule.target_id)
-            if lib_file is None or not exclusions.allows(lib_file):
-                continue
-            return IdentityMatchResult(
-                status=MatchStatus.AUTO_MATCHED,
-                tier=MatchTier.MUSICBRAINZ_ID_EXACT,
-                confidence_score=100.0,
-                library_file_id=lib_file.id,
-                # See _score_candidates: only real work_ids — recording_id
-                # would fail the works(id) FK on the matches row.
-                work_id=lib_file.work_id or "",
-            )
-        return None
 
 
 def _missing_link(detail: str) -> IdentityMatchResult:
@@ -795,8 +742,8 @@ def trial_result(today: IdentityMatchResult, trial: IdentityMatchResult) -> Iden
     TITLE_SCORES_DISAGREE. The song auto-matches only when both auto-match the same file; the
     result is then today's. Every other song goes to review, showing V11.1's file, score and
     tier, with TITLE_SCORES_DISAGREE when the two differ in status or file, else V11.1's
-    reason. A result no title score went into (a mapping rule, no candidate) is the same in
-    both, so it comes back unchanged.
+    reason. A result no title score went into (no candidate, for one) is the same in both, so
+    it comes back unchanged.
     """
     if today.status == trial.status == MatchStatus.AUTO_REJECTED:
         return today
@@ -828,7 +775,6 @@ class IdentityMatchingRepos:
     broadcast_artist_repo: BroadcastArtistRepository
     match_repo: MatchRepository
     library_file_repo: LibraryFileRepository
-    rules_repo: MappingRuleRepository
     catalog_repo: ArtistCatalogRepository
     # Step B's pre-check (AUD-R031). None: every song that reaches Step B searches.
     recording_search_reach: RecordingSearchReachRepository | None = None
@@ -861,18 +807,13 @@ class IdentityEngineInputs:
 
 
 def build_identity_engine(inputs: IdentityEngineInputs) -> SongEngines:
-    """Mapping rules → MBID fast path (with its MusicBrainz recording search) → fuzzy fallback.
+    """MBID fast path (with its MusicBrainz recording search) → fuzzy fallback.
 
     With ``trial_title_score`` (V11.1, trial mode) the same chain again, its titles scored by
-    it; it shares the first chain's reads and search. Reads the rules once, when it is built.
+    it; it shares the first chain's reads and search.
     """
     repos = inputs.repos
     exclusions_by_identity = inputs.exclusions_by_identity
-    mapping_rules = IdentityMappingRuleStrategy(
-        repos.rules_repo.list_ordered(),
-        repos.library_file_repo,
-        exclusions_by_identity=exclusions_by_identity,
-    )
     mbid_path = ResolvedArtistMbidStrategy(
         repos.library_file_repo,
         repos.link_repo,
@@ -892,7 +833,6 @@ def build_identity_engine(inputs: IdentityEngineInputs) -> SongEngines:
     trial = (
         IdentityMatchingEngine(
             [
-                mapping_rules,
                 mbid_path.scored_by(trial_title_score),
                 fuzzy_fallback.scored_by(trial_title_score),
             ]
@@ -901,7 +841,7 @@ def build_identity_engine(inputs: IdentityEngineInputs) -> SongEngines:
         else None
     )
     return SongEngines(
-        today=IdentityMatchingEngine([mapping_rules, mbid_path, fuzzy_fallback]),
+        today=IdentityMatchingEngine([mbid_path, fuzzy_fallback]),
         trial=trial,
         recording_search=inputs.recording_search,
     )

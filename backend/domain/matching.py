@@ -161,26 +161,6 @@ class LogNameLink:
             raise InvalidLogNameLinkError(f"credit part {self.credit_part} is negative")
 
 
-@dataclass
-class MappingRule:
-    """A system-wide pattern-matching override applied before tiered matching.
-
-    Rules are evaluated against normalized_name (artist pipeline) and
-    normalized_signature (identity pipeline) across all stations and playlists.
-    Priority is descending — first match wins.
-
-    No station-scoped or playlist-scoped rules exist. If they are introduced,
-    this class should be renamed SystemMappingRule to provide a contrast point.
-    """
-
-    id: UUID
-    source_pattern: str
-    target_type: TargetType
-    target_id: str
-    priority: int = 0
-    created_at: datetime = field(default_factory=lambda: datetime.now(UTC))
-
-
 @dataclass(frozen=True)
 class CandidateExclusions:
     """Library files a curator rejected for one broadcast song, and their current works.

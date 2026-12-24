@@ -17,7 +17,6 @@ from backend.domain.enums import LogNameLinkOrigin, MatchTier, ReasonCode
 __all__ = [
     "ReasonCode",
     "format_ambiguous_gap",
-    "format_answer_suggested",
     "format_deferred_retry",
     "format_low_confidence",
     "format_mb_unavailable",
@@ -44,12 +43,6 @@ def format_ambiguous_gap(gap: float, threshold: float) -> str:
     )
 
 
-def format_answer_suggested(score: float) -> str:
-    # The matcher's own answer under 95 (phase 1c S4, C35): what the name's suggestions are is
-    # said when the status is written from its links (domain/log_name_status.py).
-    return f"Best score {_round_half_up(score)}% — suggested, not linked"
-
-
 def suggestion_reason(origin: str, tier: str | None, score: int) -> str:
     # Why the Resolution Center shows a suggested link (phase 1c S8), from the link's origin
     # and the tier of its evidence: a fuzzy link migration 0045 demoted (M22), or the
@@ -66,11 +59,9 @@ def suggestion_reason(origin: str, tier: str | None, score: int) -> str:
 
 
 def format_deferred_retry() -> str:
-    # Path-agnostic on purpose: DEFERRED_RETRY fires both when a non-truncated
-    # name skips MB entirely AND when a truncated name reaches MB but gets no
-    # candidates. The cascade through bulk_defer_by_artist propagates this
-    # same reason to child identities. "Unresolved across all matching tiers"
-    # covers both without misleading curators about which path was taken.
+    # The detail of a DEFERRED_RETRY line. Only the retired artist stage's cascade deferred
+    # lines (phase 4.3, AUD-R116), so only rows an older run wrote carry it; the artist
+    # task's reset rewinds them at the playlist's next run.
     return "Unresolved across all matching tiers — deferred for retry on next playlist"
 
 

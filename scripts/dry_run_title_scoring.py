@@ -52,7 +52,6 @@ from backend.db.repositories.broadcast_track_identities import (  # noqa: E402
 )
 from backend.db.repositories.library_files import PgLibraryFileRepository  # noqa: E402
 from backend.db.repositories.log_name_links import PgLogNameLinkRepository  # noqa: E402
-from backend.db.repositories.mapping_rules import PgMappingRuleRepository  # noqa: E402
 from backend.db.repositories.matches import PgMatchRepository  # noqa: E402
 from backend.db.sync_conn import connect_sync  # noqa: E402
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity  # noqa: E402
@@ -375,7 +374,6 @@ def main(argv: list[str] | None = None) -> int:
             broadcast_artist_repo=PgBroadcastArtistRepository(conn),
             match_repo=PgMatchRepository(conn),
             library_file_repo=library_files,
-            rules_repo=PgMappingRuleRepository(conn),
             catalog_repo=PgArtistRepository(conn),
             recording_search_reach=skip_step_b,
             # Tier 1 reads the log name's link (artist model phase 1a, S7).

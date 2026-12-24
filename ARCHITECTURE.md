@@ -207,11 +207,12 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   whole-name song statements retired in phase 1c (AUD-R065 to R068). The
   action reads the lines `FOR UPDATE`, so a matcher's guarded song write waits for it instead
   of being overwritten (AUD-R018).
-- A rejected pair stays rejected (S4, C19): when the artist matcher's automatic match targets
-  an artist whose link with the name is `rejected`, `hold_back_refused_link` turns it into
-  `needs_review` / `LINK_REJECTED`, written through the same guarded write; no link, no
-  catalog upsert, no cascade. The gate's dry run asks the same function. Only a manual
-  Resolve makes the pair active again.
+- A rejected pair stays rejected (S4, C19): when the linker would link or suggest an artist
+  whose link with the name is `rejected`, it takes that artist out (`_hold_back_rejected` in
+  `services/linker_service`); with nothing left the name is `needs_review` / `LINK_REJECTED`,
+  written through the same guarded write; no link, no catalog upsert, no cascade. The gate's
+  dry run plans through the same `plan_name`. Only a manual Resolve makes the pair active
+  again.
 - The station missing-matches report counts a line by its own status (C37, AUD-R038): a
   matched line under an unresolved name still plays and is not missing.
 - The checks are `tests/domain/test_artist_cascade.py`, `tests/routers/test_safe_reject.py`,
@@ -228,23 +229,18 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   `manual_matched`, Reject `manual_rejected`, their old machine reason cleared; Unmatch keeps
   `unmatch_if_decided`); a rejected name keeps its status; an active manual link
   `manual_matched`; any active link `auto_matched`; a suggestion `needs_review` /
-  `LINK_SUGGESTED`; else the writer's own answer (`LINK_REJECTED`, `DEFERRED_RETRY`); else a
+  `LINK_SUGGESTED`; else the writer's own answer (the linker's `LINK_REJECTED`,
+  `NO_CANDIDATES` or `WAITING_FOR_MUSICBRAINZ`, or a `DEFERRED_RETRY` the retired artist
+  matcher wrote, AUD-R116); else a
   matched name left with no link `needs_review` / `LINK_REMOVED`; else the last writer's
   status stands (pending after the re-check's rewind, other review reasons).
-- The interim artist matcher (until phase 4): only 95+ (`MB_AUTO_LINK_SCORE`) or an exact
-  name pointing at one artist links (`_decide_artist_zone`, `NormalizationStrategy`). Everything
-  else it would have decided is a suggestion: the two old lead rules, an exact name of several
-  MBID artists (several local-only ones still link the first), and what was `AMBIGUOUS_GAP` or
-  `LOW_CONFIDENCE`. A name holds at most 3 suggestions (`MAX_ARTIST_SUGGESTIONS`), best first,
-  each at the floor `MIN_PRESENTATION_SCORE` (56, as songs) or over, as `suggested` links
-  (origin automatic). A MusicBrainz suggestion's artist is upserted into the catalog first, as
-  a MusicBrainz match's is, unless the upsert would give its MBID to a local-only artist of its
-  name: then it names a stub, and its evidence keeps the hit's name for the panel. A suggestion
-  starts no cascade, so by-name song matching goes on; a suggested name the matcher defers
-  stays `LINK_SUGGESTED`. `DEFERRED_RETRY` and its cascade are unchanged until phase 4. Each
-  answer is planned once (`plan_answer`, which resolves a MusicBrainz target as its upsert
-  will, so a rejected pair is refused) and written once (`write_plan`); only a planned
-  `DEFERRED_RETRY` defers the name's songs.
+- The old artist matcher (phases 1c to 4.2: exact names, fuzzy scores and MusicBrainz name
+  searches, its suggestions and its cascades) retired in phase 4.3 (AUD-R111 to AUD-R116); the
+  artist stage is the linker (below). A name holds at most 3 suggestions
+  (`MAX_ARTIST_SUGGESTIONS`), best first, each at the floor `MIN_PRESENTATION_SCORE` (56, as
+  songs) or over, as `suggested` links. A suggestion starts no cascade, so by-name song
+  matching goes on, and a suggested name the linker leaves undecided stays `LINK_SUGGESTED`.
+  Each answer is planned once (`plan_answer`) and written once (`write_plan`).
 - Migration 0045 (once, AUD-R039: an exception to D2 of AUD-R022, as amended by AUD-R036)
   copied every link and name it
   changed into `link_demotion_backup` (kept until Lance accepts 1c), deleted the links to
@@ -285,18 +281,17 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   Center queue and its counts, and its lines from the station missing-matches report (total,
   items, impact share). Resolve on it answers 409 (`ListedLogNameError`).
 - No run matches a listed name or song-matches its lines, which keep their state (Lance,
-  2026-11-03: a file named like a spot could otherwise reach the stream). The artist matcher
-  runs no engine for a pending one (`listed_name_result`: `needs_review` / `NO_CANDIDATES`,
-  no cascade, no MusicBrainz search). The artist task's DEFERRED_RETRY reset passes it by, the
+  2026-11-03: a file named like a spot could otherwise reach the stream). While the gate holds,
+  the linker gives a pending one `listed_name_result` (`needs_review` / `NO_CANDIDATES`, no
+  cascade). The artist task's DEFERRED_RETRY reset passes it by, the
   re-check's rewinds (both scopes, and the `MB_UNAVAILABLE` sweep) skip it and its lines in
   their SQL, and the song stage decides none of its lines (`lines_to_match`). The gate's dry
   runs ask the same functions: the artist dry run records the refusal, the identity dry run
-  leaves the lines out. A refused placeholder answer is held back the same way
-  (`hold_back_refused_link`, before a rejected pair's: `NO_CANDIDATES`). A name listed while a
-  run is under way: the matcher reads the list again before it writes a link, and the song
-  stage as it reaches each artist, so neither writes for it. The auto-reject cascade passes a
-  listed name by. A pending line of a listed name is no pending work (the matching run's count
-  and the re-check's playlists leave it out). The one-off `scripts/dry_run_title_scoring.py`
+  leaves the lines out. The linker takes a placeholder out before a rejected
+  pair (`NO_CANDIDATES`). A name listed while a
+  run is under way: the linker reads the list again before it writes a link, and the song
+  stage as it reaches each artist, so neither writes for it. A pending line of a listed name
+  is no pending work (the matching run's count and the re-check's playlists leave it out). The one-off `scripts/dry_run_title_scoring.py`
   (AUD-R100's trial) does not filter listed names.
 - Not an artist: `POST /matching/artists/{id}/not-an-artist` lists the name (`curator`) and
   removes its active and suggested links; a rejected pair stays rejected, written back as it
@@ -350,9 +345,8 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   would promote a rejected artist stays refused (`LINK_REJECTED`). `plan_answer` turns an
   automatic match to a different artist with the normalized name of an artist the log name
   rejected, name-only or holding an MBID, into a suggestion, and the name stays in review. A
-  mapping rule's answer counts as automatic here. A rejected stub with no name yet protects
-  nothing until enrichment names it. `scripts/dry_run_matching.py` asks
-  `hold_back_refused_link`, never `plan_answer`, so it shows such a name as matched.
+  rejected stub with no name yet protects nothing until enrichment names it. `scripts/dry_run_matching.py` plans
+  through the linker's `plan_name`, as the stage does.
 - **A file's every artist (S1, S2, D3):** `library_files.artist_mbids` holds each MBID of the
   artist-MBID tag (NULL until filled, `{}` when untagged), and `credit` holds them in order as
   `{name, mbid, join}`, with `name` null until named and `join` null when unknown. The name columns
@@ -1127,7 +1121,7 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
 
 | column / predicate | written by | read by |
 |---|---|---|
-| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; an answer under 95, or an exact name of several artists, is LINK_SUGGESTED, phase 1c S4), review UI, re-check rewind, migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
+| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116), review UI, re-check rewind, migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
 | `track_identities.rejected_file_ids` | Reject / Unmatch (API), library_files.merge_into | song matching skips those files and their current works |
 | `library_files.indexed_at` / `missing_since` after the newest COMPLETED `matching_recheck` run's `started_at` (`progress_tracking`) | scan / watcher upsert and relocate (`indexed_at` moves only for a new, back-from-missing or size/mtime-changed file, AUD-R023 D11), `mark_missing` | targeted re-check (`rematch_undecided_task`) |
 | `library_files.audio_hash IS NULL` | scan / watcher upsert | hash backfill, cue analysis |
@@ -1223,9 +1217,11 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   undecided songs (those two plus `manual_rejected`): a song the curator rejected waits for
   the next run, then is re-scored without its rejected files. A manually rejected artist is
   never rewound (AUD-R029). A name held back on a rejected link (LINK_REJECTED) is rewound
-  like any `needs_review` name and held back again until the curator decides it (1b S4); a
-  suggested name (LINK_SUGGESTED) is rewound with its suggestions and, whatever the matcher
-  answers short of a link, is in review with them again (1c S3).
+  like any `needs_review` name, and the linker holds it back again until the curator decides
+  it (1b S4); a suggested name (LINK_SUGGESTED) is rewound with its suggestions and, whatever
+  the linker answers short of a link, is in review with them again (1c S3). Both hold while
+  the harness gate passes: while it fails the stage writes no status, so a rewound name stays
+  `pending`, its reason cleared, until a run with the gate passing decides it (AUD-R120).
 - **One worker per queue is a constraint, not a setting** (AUD-R017). Duplicate
   delivery is harmless only because jobs run one at a time and re-check their status column;
   a duplicated re-check repeats its rewind and fan-out, and matches and rejected artists are
@@ -1392,22 +1388,24 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   linked (C12). An exported fixture records the thresholds it was gathered at, and the harness
   refuses a run at any others: a threshold change is a re-export on the kept staging copy (PR
   2's D11).
-- **The linker in the artist stage, behind a gate** (phase 4.2 PR 2; S4, S5, S7, S9; D2, D5,
-  D12, D14-D17; AUD-R096). `artist_matching_task` passes `ArtistMatchingRepos.linker`
-  (`services/linker_service.LinkerInputs`), and `linker_mode` reads the `artist_linker` user
-  setting at every run: `linker` counts only while the newest harness report passed, at the
-  run's thresholds, with the named cases run and none failing (`services/link_gate`, D16);
-  anything else is `dry_run`, the default (D5). Saving `linker` is refused on the same gate
-  (`setting_rules`).
-  - **dry_run:** the linker decides every pending name but a listed one (C7, as in linker
-    mode) first, reading only, and records each decision in `linker_decisions` (migration
-    0059) with its evidence v1; then today's stage
-    runs and writes as before (C16). An error in the linker fails the stage, as any stage
-    error does (D15).
-  - **linker:** it runs instead of today's stage. `plan_name` (shared with the gate's dry run)
+- **The linker is the artist stage, behind the gate** (phase 4.2 PR 2; S4, S5, S7, S9; D2,
+  D12, D14-D17; AUD-R096; always from phase 4.3, D1, AUD-R120). `artist_matching_task` passes
+  `ArtistMatchingRepos.linker` (`services/linker_service.LinkerInputs`), and the stage asks the
+  gate at every run: the linker writes only while the newest harness report passed, at the
+  run's thresholds, with the named cases run and none failing (`services/link_gate`, D16).
+  There is no setting: the old stage, its setting and its modes retired in phase 4.3
+  (AUD-R111, AUD-R117).
+  - **The gate fails:** the linker decides every pending name but a listed one (C7), reading
+    only, and records each decision in `linker_decisions` (migration 0059) with its evidence
+    v1. It writes nothing else, so the names stay pending and song matching decides their
+    lines by name and title (Tier 2; phase 4.3, ask 1, option A). An error in the linker fails
+    the stage, as any stage error does (D15).
+  - **The gate holds:** `plan_name` (shared with the gate's dry run)
     gathers, decides and plans through `LogNameLinkService.plan_answer`; the stage writes
     through `write_plan`'s guarded status write (AUD-R018, D2), so a name the curator decided
-    meanwhile keeps the decision. A link is an active link and a suggestion or review a
+    meanwhile keeps the decision. No linker write rewinds songs: #222's rewind of a name's
+    undecided songs runs only from a manual match (`match_by_hand`), and phase 4.3 PR 2 adds
+    it for a linker link (D13, AUD-R120). A link is an active link and a suggestion or review a
     suggested one (D12), each `MatchTier.EVIDENCE` with evidence v1 (C30: the thresholds, the
     target, the coverage, each title with where it was found, its acts, whether it counted,
     and a cached search's hits, runner-up and lead; `tier` and `score` stay at the top level
@@ -1420,14 +1418,14 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
     that links while a search it needs isn't cached is decided, and evidence v1 and every
     decision row save `waiting`, so it can be found later (D20, D40). A placeholder and then a
     rejected pair are taken out of the links
-    and the suggestions alike, in today's stage's order, and the status is worked out from
+    and the suggestions alike, in the old stage's order, and the status is worked out from
     what is left (`NO_CANDIDATES` or `LINK_REJECTED` when nothing is); 2a's D7 and manual pairs
-    hold as in today's stage. C8's active links are read once a run, so the linker decides as
-    its dry run did (R-k). An artist made from a MusicBrainz credit takes its cached aliases
+    hold as they did in the old stage. C8's active links are read once a run, so the linker
+    decides as its dry run did (R-k). An artist made from a MusicBrainz credit takes its cached aliases
     (R-i).
   - **Link check** (`GET /api/v1/link-check`, `POST .../done`, Settings → Link check; D3, D6,
     D17, C23): `scripts/link_check_sample.py draw` samples a `dry_run_matching.py --stage
-    artist --linker` run into `link_check_sample` (random names until 200 automatic links, plus
+    artist` run into `link_check_sample` (random names until 200 automatic links, plus
     every link to an artist 2a's sweep made, by D3's recompute); `labels` writes Claude's
     labels into `link_check_labels`, each resting on a source the linker doesn't read. Round 1
     shows every unsure label and sweep-made link and 10 random sure ones, each with Claude's
@@ -1436,12 +1434,10 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   - **The staging port:** the frontend's API is `VITE_API_BASE` (`frontend/src/api/base.ts`,
     default 8010), and the API's CORS origins are `CORS_ORIGINS` (`Settings.cors_origins`);
     `staging.py` adds the staging frontend's (5174).
-- **A MusicBrainz outage defers the artist stage's cut-off names, never fails its run** (AUD-R028,
-  extended by AUD-R042; AUD-R090). Until the old stage retires (4.3), `DeferOnMusicBrainzOutage`
-  wraps the MusicBrainz strategy inside the cut-off gate: a transient failure of a cut-off name's
-  live search (429 or 5xx after the client's retries, a timeout, a network error) makes the name
-  `needs_review` / DEFERRED_RETRY, and after `ARTIST_MB_FAILURE_CUTOFF` (5) in a row the run
-  defers its remaining cut-off names without a call; a permanent error still fails the run.
+- **A MusicBrainz outage never fails the artist stage's run** (AUD-R028, AUD-R042, AUD-R090;
+  from phase 4.3 AUD-R112). The linker reads MusicBrainz only through the cache, so the stage
+  makes no call: a name whose search isn't cached waits (`WAITING_FOR_MUSICBRAINZ`). The old
+  stage's outage path retired with it.
   `GET /api/v1/matching/mb-artists`, the one API route that calls MusicBrainz, answers 503 on any
   MusicBrainz error through `MusicBrainzUnavailableError` (`services/musicbrainz_search_service`).
 - **Enrichment keeps a song's copies on one work** (AUD-R103). Every path that learns a
@@ -1491,7 +1487,9 @@ baseline with `uv run poe events-baseline` and says why.
    master in one merge and adds rulings in each phase. AUD-R105 to AUD-R108 are the artist
    model's too (the MusicBrainz client obeying Retry-After, the cache fill's adaptive waits,
    lookups that read the local MusicBrainz copy first, and the cache fill's name searches that
-   read the local search service first), so the next ruling on master is AUD-R109.
+   read the local search service first). AUD-R109 to AUD-R120 are the artist model's too (phase
+   4.3's retirements of the old artist stage and the mapping-rule table, and the always-on
+   linker), so the next ruling on master is AUD-R121.
 
 ## Retired (C70, AUD-R045)
 
@@ -1538,3 +1536,14 @@ expression in backticks (write `\|` for a pipe); use a pattern where a bare name
 | `\bdelete_overrides_of_work\b` | none: an emptied work stays while an override points at it (D7) | 3b | PR 5b | AUD-R085 | `tests/audit/test_rulings_phase_3b_pr5b.py` |
 | `\bdelete_recordings_of_work\b` | `delete_fileless_recordings_of_work` (D16) | 3b | PR 5b | AUD-R086 | `tests/audit/test_rulings_phase_3b_pr5b.py` |
 | `dry_run_untagged_recordings` | none: its read before the untagged pass's first live run is done (D44) | 3b | PR 5b | AUD-R087 | `tests/audit/test_rulings_phase_3b_pr5b.py` |
+| `mapping_rules` `\bMappingRule\b` `MappingRuleRepository` `\brules_repo\b` | none: a log name links through evidence (the linker), a song through its name's link or its name; 0061 drops the table and its index, `rollback_0061_mapping_rules.sql` recreates them empty | 4.3 | PR 1 | AUD-R109 | `tests/test_retired_names_phase_4_3.py` `tests/integration/test_mapping_rules_retired_pg.py` `tests/audit/test_rulings_phase_4_3_pr1.py` `tests/services/test_placeholder_list_wiring.py` |
+| `MappingRuleStrategy` `\brule_matches\b` | none: both song chains start at Tier 1, and the artist stage is the linker | 4.3 | PR 1 | AUD-R110 | `tests/test_retired_names_phase_4_3.py` |
+| `ArtistMatchingEngine` `ArtistMatchingStrategy` `\bNormalizationStrategy\b` `MusicBrainzApiStrategy` `TruncatedNameMbStrategy` `DeferredRetryStrategy` `\bbuild_local_artist_engine\b` `\bbuild_mb_artist_engine\b` `ArtistEngineInputs` `\bresolve_one_name\b` `\b_run_local_phase\b` `\b_run_mb_or_deferred_phase\b` `\b_build_truncated_search_map\b` `\bcoalesce_artist_searches\b` `\b_exact_answer\b` `\bformat_answer_suggested\b` `\b_suggestions\((?:\r?\n\|$\|\[)` | the linker (`linker_service.plan_name`); `listed_name_result` and `matcher_answer` stay | 4.3 | PR 1 | AUD-R111 | `tests/test_retired_names_phase_4_3.py` `tests/routers/test_matching.py` |
+| `DeferOnMusicBrainzOutage` `\bARTIST_MB_FAILURE_CUTOFF\b` | none: the linker reads MusicBrainz only through the cache; song matching keeps `SONG_MB_FAILURE_CUTOFF` | 4.3 | PR 1 | AUD-R112 | `tests/test_retired_names_phase_4_3.py` `tests/audit/test_rulings_phase_4_1_pr1.py` |
+| `ArtistMatchThresholds` `\bmb_auto_link_score\b` `\bmb_score_gap\b` `\bmin_presentation_score\b` | the linker's `LinkingThresholds` (`build_thresholds`); the constants `MB_AUTO_LINK_SCORE`, `MB_SCORE_GAP` and `MIN_PRESENTATION_SCORE` stay | 4.3 | PR 1 | AUD-R113 | `tests/test_retired_names_phase_4_3.py` |
+| `\b_decide_artist_zone\b` `\bMB_MIN_CANDIDATE_SCORE\b` `\bMID_BAND_(?:LOWER\|UPPER\|GAP_THRESHOLD)\b` | none: the linker decides from evidence (`decide`) | 4.3 | PR 1 | AUD-R114 | `tests/test_retired_names_phase_4_3.py` |
+| `\blinked_by_lookup\b` | none: the linker never fuzzy-matches the catalog | 4.3 | PR 1 | AUD-R115 | `tests/test_retired_names_phase_4_3.py` |
+| `\b_cascade_deferred\b` `\b_cascade_auto_rejected\b` | none: the artist stage starts no cascade, and `DEFERRED_RETRY` is no longer an artist reason (D8); the resets stay | 4.3 | PR 1 | AUD-R116 | `tests/test_retired_names_phase_4_3.py` |
+| `\bartist_linker\b` `\bARTIST_LINKER_SETTING\b` `\bLinkerMode\b` `\blinker_mode\b` `\b_check_artist_linker\b` | `link_gate.harness_passed`, asked by the stage at every run (D1); 0061 deletes a stored row | 4.3 | PR 1 | AUD-R117 | `tests/test_retired_names_phase_4_3.py` `tests/services/test_linker_gate.py` `tests/integration/test_linker_always_on_pg.py` `tests/integration/test_mapping_rules_retired_pg.py` `tests/audit/test_rulings_phase_4_2_pr2.py` |
+| `\bartist_stage\b` `\b_artist_thresholds\b` `\b_follows_linker\b` `--linker(?![\w-])` `\b_dry_run_linker\b` | the dry run's artist stage is the linker's (`linker_stage`); the stage's decisions-only run is the gate-failing path (`_record_decisions`); `_artist_repos` stays | 4.3 | PR 1 | AUD-R118 | `tests/test_retired_names_phase_4_3.py` `tests/audit/test_rulings_phase_4_2_pr2.py` `tests/scripts/test_link_check_sample.py` |
+| `hold_back_refused_link` | the linker's own `_hold_back_rejected` | 4.3 | PR 1 | AUD-R119 | `tests/test_retired_names_phase_4_3.py` |

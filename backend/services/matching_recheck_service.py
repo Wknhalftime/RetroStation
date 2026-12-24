@@ -60,8 +60,8 @@ def rewind_wave(
     means everything; an empty collection means no artist or name-scoped song. Every
     MB_UNAVAILABLE song is rewound whatever the wave, even an empty one (AUD-R028, D16):
     MusicBrainz coming back changes no library file, so no wave can name it. It runs last, so
-    a song the wave already rewound is counted once. DEFERRED_RETRY songs (the artist cascade)
-    keep artist matching's per-playlist reset.
+    a song the wave already rewound is counted once. DEFERRED_RETRY songs (written by an older
+    run's artist cascade, retired by AUD-R116) keep artist matching's per-playlist reset.
     """
     artist_ids = None if names is None else artists.ids_by_normalized_names(names)
     rewound_artists = artists.rewind_undecided(names)
