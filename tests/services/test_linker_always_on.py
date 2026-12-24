@@ -211,12 +211,14 @@ def test_a_failing_gate_leaves_every_name_pending(
     world: _World, gate: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     """S8, D1: a name the linker would link, one waiting for its search, one with nothing at
-    all and a listed one all stay pending; nothing is linked, made or named; the linker's
-    decisions are recorded (a name with no candidate has none to record), the listed name is
-    not read, and progress ticks once per name."""
+    all and a listed one all stay pending; nothing is linked or made, and no alias is written
+    though the linked name's credit has its aliases cached; the linker's decisions are recorded
+    (a name with no candidate has none to record), the listed name is not read, and progress
+    ticks once per name."""
     pin_link_gate(monkeypatch, gate, T, passed=False)
     world.placeholders = FakeLogNamePlaceholderRepository((normalize_artist("SPOT BREAK"),))
     linked = _creedence(world)
+    world.aliases_cached(CCR, "CCR")
     waiting = world.pending("BLUE OYSTER CULT", "Burnin' for You")
     nothing = world.pending("ZZZYX QWERTY")
     listed = world.pending("SPOT BREAK", "Jingle")
@@ -261,10 +263,12 @@ def test_a_name_decided_mid_run_keeps_the_decision_and_gets_no_link_or_artist(
 ) -> None:
     """G2: the curator rejects CREEDENCE CLEARWATER just after the linker read it. Its guarded
     status write fails, so nothing that follows from its plan happens: no link, no artist made
-    from the credit, no alias. PRINCE beside it is linked."""
+    from the credit, no alias though the credit's aliases are cached. PRINCE beside it is
+    linked."""
     pin_link_gate(monkeypatch, gate, T)
     names = _racing(world)
     decided = _creedence(world)
+    world.aliases_cached(CCR, "CCR")
     untouched = _prince(world)
     names.decide_after_read[decided] = MatchStatus.MANUAL_REJECTED
 
