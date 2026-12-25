@@ -232,13 +232,14 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
   //   review while the name is rejected (needs_review / NAME_REJECTED), and the song stays
   //   held after a re-check rewinds the name, until the curator decides it here or a re-check
   //   finds the name matched. Its card is the usual review card. The name's other songs are
-  //   not shown until the artist is resolved, and a held song decided here leaves the panel;
-  //   with no held song, the placeholder shows.
+  //   not shown until the artist is resolved: the placeholder's line says so under the held
+  //   songs (or alone, with no held song), and a held song decided here leaves the panel.
   const nameMatched =
     artist !== null &&
     (artist.match_status === "auto_matched" || artist.match_status === "manual_matched");
   const heldIdentities = (artist?.identities ?? []).filter(isHeldForNameReview);
   const songsShown = nameMatched || heldIdentities.length > 0;
+  const othersWaiting = !nameMatched && (artist?.identities ?? []).length > heldIdentities.length;
 
   if (!artist) {
     return (
@@ -339,6 +340,12 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
             onReject={handleReject}
             onUnmatch={handleUnmatch}
           />
+        )}
+
+        {othersWaiting && (
+          <p className="mt-4 text-sm text-gray-500">
+            Resolve the artist first before managing its other titles.
+          </p>
         )}
       </div>
     </div>

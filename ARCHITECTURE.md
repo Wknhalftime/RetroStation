@@ -283,12 +283,16 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   The Resolution Center lists a held song's name. `TitlePanel` shows all of a matched name's
   songs; under any other name it shows only the held ones (the placeholder when there are
   none), so a held song's own card (Approve, Reject, Find File) sits beside the name's
-  controls. The name's other songs are not shown until it is resolved, and a held song decided
-  on its card leaves the panel (resolving the name shows it again). Reject Artist's
+  controls. The name's other songs are not shown until it is resolved (the placeholder's line
+  says so under the held songs), and a held song decided on its card leaves the panel
+  (resolving the name shows it again). Reject Artist's
   confirmation says how many songs in review it rejects too. `scripts/dry_run_title_scoring.py`
-  holds its today and trial columns the same way (`hold_name_rejected`), and labels a held
-  song whose name is not matched as waiting for the name or the curator, not for the next
-  re-check.
+  holds its today and trial columns the same way (`hold_name_rejected`), under the name's
+  status as the next re-check leaves it (`name_status_when_decided`): that re-check rewinds an
+  `auto_rejected` name to pending first, so its songs are not held, while a `manual_rejected`
+  name's are. A held song whose name is not matched is shown without the hold, as once the name
+  is matched (scored with the name as it is now), and labelled as waiting for that (unless the
+  curator decides it first), not for the next re-check.
 - Migration 0045 (once, AUD-R039: an exception to D2 of AUD-R022, as amended by AUD-R036)
   copied every link and name it
   changed into `link_demotion_backup` (kept until Lance accepts 1c), deleted the links to

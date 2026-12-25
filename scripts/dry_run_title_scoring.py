@@ -10,7 +10,10 @@ without its rejected files (AUD-R029), and so does this. It writes three CSV rep
   scored (with --frozen, once FROZEN.sha256 checks out; without it, the header only);
 - changed_songs.csv: every song not matched by hand whose trial outcome or file differs from
   today's, and whether a re-check would apply it (existing auto-matches are not rewound, nor is
-  a song held for review while its rejected name is not matched: phase 4.3 R-1);
+  a song held for review while its rejected name is not matched: phase 4.3 R-1). Its today and
+  trial columns are what the task would write then: a re-check rewinds an auto_rejected name
+  to pending before song matching, so that name's songs are not held, while a manual_rejected
+  name's are; a held song's columns are its outcome once its name is matched;
 - accepted_songs.csv: where each hand-matched song lands, today and in trial mode.
 
 It prints the counts and V11.1's average time per pair (SPEC E6: at most 200 us).
@@ -213,10 +216,10 @@ def resolve_all(
     """Each song's result from today's chain, V11.1's chain and trial mode. The songs come
     grouped by artist, so each artist's files are read once, as in a run.
 
-    Today's and trial mode's results are what the task writes, so a song of a rejected name
-    (auto_rejected or manual_rejected) that either would auto-match is held for review, as
-    ``SongEngines.resolve`` holds it (phase 4.3 R-1). V11.1's own result is kept as its chain
-    gives it."""
+    Today's and trial mode's results are what the task would write when the song is decided
+    again, so a song that either would auto-match is held for review, as
+    ``SongEngines.resolve`` holds it (phase 4.3 R-1), when its name is rejected then
+    (``name_status_when_decided``). V11.1's own result is kept as its chain gives it."""
     engines = build_song_engines(
         songs,
         repos,
@@ -240,7 +243,7 @@ def resolve_all(
         today_seconds += middle - start
         if today is None or v11_result is None:
             continue  # every chain ends in a result; matching rejects a song if not
-        status = artist.match_status
+        status = name_status_when_decided(song, artist)
         results.append(
             SongResults(
                 song,
@@ -251,6 +254,31 @@ def resolve_all(
             )
         )
     return results, Timings(today_seconds, trial_seconds)
+
+
+def is_held_song(song: BroadcastTrackIdentity) -> bool:
+    """Whether the song is held for review because its name was rejected (phase 4.3 R-1)."""
+    return (
+        song.match_status == MatchStatus.NEEDS_REVIEW
+        and song.reason_code == ReasonCode.NAME_REJECTED
+    )
+
+
+def name_status_when_decided(song: BroadcastTrackIdentity, artist: BroadcastArtist) -> MatchStatus:
+    """The name's status when song matching next decides the song (phase 4.3 R-1, AUD-R120).
+
+    A held song is decided again only once its name is matched (a re-check keeps it in review
+    until then), so it is shown without the hold (scored with the name as it is now). Any
+    other song is decided at the next
+    re-check that reaches it, which rewinds an auto_rejected name to pending first; nothing
+    writes auto_rejected to a name since 4.3, so that name's songs are not held. A
+    manual_rejected name is never rewound, so its songs are held. A song still pending is the
+    one exception: a run other than a re-check may reach it first, under the name as it is."""
+    if is_held_song(song):
+        return MatchStatus.AUTO_MATCHED
+    if artist.match_status == MatchStatus.AUTO_REJECTED:
+        return MatchStatus.PENDING
+    return artist.match_status
 
 
 def changed(result: SongResults) -> bool:
@@ -274,19 +302,14 @@ def _score(result: IdentityMatchResult) -> str:
 
 
 NEXT_RECHECK = "next re-check"
-WHEN_DECIDED = "when the name is matched or Lance decides"
+WHEN_DECIDED = "when the name is matched, unless Lance decides it first"
 NEVER = "never (no rewind)"
 
 
 def held(result: SongResults) -> bool:
     """A song held for review because its name is rejected, whose name is not matched: no
     re-check rewinds it (phase 4.3 R-1, AUD-R120)."""
-    song = result.song
-    return (
-        song.match_status == MatchStatus.NEEDS_REVIEW
-        and song.reason_code == ReasonCode.NAME_REJECTED
-        and result.artist.match_status not in NAME_MATCHED_STATUSES
-    )
+    return is_held_song(result.song) and result.artist.match_status not in NAME_MATCHED_STATUSES
 
 
 def takes_effect(result: SongResults) -> str:
@@ -467,8 +490,9 @@ def main(argv: list[str] | None = None) -> int:
     effects = [takes_effect(r) for r in moved]
     print(
         f"  {effects.count(NEXT_RECHECK):,} take effect at the next re-check, "
-        f"{effects.count(WHEN_DECIDED):,} when the name is matched or Lance decides (held, "
-        f"R-1), {effects.count(NEVER):,} never (existing auto-matches are not rewound)"
+        f"{effects.count(WHEN_DECIDED):,} when the name is matched, unless Lance decides them "
+        f"first (held, R-1), {effects.count(NEVER):,} never (existing auto-matches are not "
+        "rewound)"
     )
     today_lands = _tally(lands(r.today, chosen.get(r.song.id, set())) for r in by_hand)
     trial_lands = _tally(lands(r.trial, chosen.get(r.song.id, set())) for r in by_hand)
