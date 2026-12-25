@@ -87,8 +87,9 @@ def format_name_rejected(score: float) -> str:
 
 
 def format_name_rejected_file_removed() -> str:
-    # A held song's file was deleted from Missing Files (phase 4.3 R-1; Lance 2026-12-24:
-    # "Keep the hold"): it has no score now, and stays held for the curator.
+    # A held song's missing file was deleted, from Missing Files or by the after-scan purge
+    # (phase 4.3 R-1; Lance 2026-12-24: "Keep the hold"): it has no score now, and stays held
+    # for the curator.
     return "File removed — artist name rejected, held for your review"
 
 

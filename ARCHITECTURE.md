@@ -276,7 +276,7 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
     it `auto_rejected`, its reason kept; a later re-check rewinds that, and song matching holds
     it again if it would still auto-match (Lance 2026-12-24: "Keep it, fix the copy"). Not an
     artist keeps it as it is while the name is listed. Deleting its missing file (Library ›
-    Missing Files) keeps the hold: the song stays `needs_review` / `NAME_REJECTED`, without
+    Missing Files, or the after-scan purge) keeps the hold: the song stays `needs_review` / `NAME_REJECTED`, without
     its file or score, through one guarded write (`release_to_review`), and the queue still
     counts it as likely (Lance 2026-12-24: "Keep the hold"). Unmatch on the name ends the
     hold without deciding the song: it puts the song in review as `USER_UNMATCHED` without
@@ -290,12 +290,13 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   Approve lands the song in Resolved, where Unmatch parks it as `manual_rejected` without
   that file, as it does under any name. A rejected name is in the queue only while one of its
   songs is pending or in review, so approving the last of them takes the name, and that
-  Unmatch, out of the queue. The name's other songs are not shown until it is resolved (the
-  placeholder's line says so under the songs shown), and a held song rejected on its card
-  leaves the panel (resolving the name shows it again). Reject Artist's confirmation says
-  how many songs it takes out of review and that a later re-check may bring them back: it
-  counts every `needs_review` song of the name, held or not, and a Reject decides none of
-  them (Lance 2026-12-24: "Keep it, fix the copy"). `scripts/dry_run_title_scoring.py`
+  Unmatch, out of the queue. With no held song left, the panel has no Needs Review section.
+  The name's other songs are not shown until it is resolved (the placeholder's line says so
+  under the songs shown), and a held song rejected on its card leaves the panel (resolving
+  the name shows it again). Reject Artist's confirmation says how many songs it takes out of
+  review and that a later re-check may bring them back: it counts every `needs_review` song
+  of the name, held or not, and a Reject decides none of them (Lance 2026-12-24: "Keep it,
+  fix the copy"). `scripts/dry_run_title_scoring.py`
   holds its today and trial columns the same way (`hold_name_rejected`), under the name's
   status when Re-run Matching decides the song (`name_status_when_decided`): Re-run Matching
   rewinds an `auto_rejected` name to pending before song matching, so that name's songs are
