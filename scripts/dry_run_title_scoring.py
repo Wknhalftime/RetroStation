@@ -11,9 +11,11 @@ without its rejected files (AUD-R029), and so does this. It writes three CSV rep
 - changed_songs.csv: every song not matched by hand whose trial outcome or file differs from
   today's, and whether a re-check would apply it (existing auto-matches are not rewound, nor is
   a song held for review while its rejected name is not matched: phase 4.3 R-1). Its today and
-  trial columns are what the task would write then: a re-check rewinds an auto_rejected name
-  to pending before song matching, so that name's songs are not held, while a manual_rejected
-  name's are; a held song's columns are its outcome once its name is matched;
+  trial columns hold an auto-match for review as the task would when it next decides the
+  song: a pending song under its name as it is; any other song after a re-check has rewound
+  it and its name, which takes an auto_rejected name back to pending (not held) and leaves a
+  manual_rejected one (held); a held song only once its name is matched (not held). Only the
+  hold is predicted: every song is scored with its name as it is now;
 - accepted_songs.csv: where each hand-matched song lands, today and in trial mode.
 
 It prints the counts and V11.1's average time per pair (SPEC E6: at most 200 us).
@@ -100,6 +102,9 @@ _RESCORED = {
     MatchStatus.MANUAL_REJECTED,
 }
 _SAME_SCORE = 0.001
+# Songs the next run decides under their name as it is, with no rewind of the name first
+# (name_status_when_decided below).
+_AS_THE_NAME_IS = {MatchStatus.PENDING, MatchStatus.MANUAL_MATCHED}
 
 FROZEN_COLUMNS = ["log_title", "file_title", "v11_score", "frozen_score", "differs"]
 CHANGED_COLUMNS = [
@@ -267,15 +272,21 @@ def is_held_song(song: BroadcastTrackIdentity) -> bool:
 def name_status_when_decided(song: BroadcastTrackIdentity, artist: BroadcastArtist) -> MatchStatus:
     """The name's status when song matching next decides the song (phase 4.3 R-1, AUD-R120).
 
-    A held song is decided again only once its name is matched (a re-check keeps it in review
-    until then), so it is shown without the hold (scored with the name as it is now). Any
-    other song is decided at the next
-    re-check that reaches it, which rewinds an auto_rejected name to pending first; nothing
-    writes auto_rejected to a name since 4.3, so that name's songs are not held. A
-    manual_rejected name is never rewound, so its songs are held. A song still pending is the
-    one exception: a run other than a re-check may reach it first, under the name as it is."""
+    - A held song is decided again only once its name is matched (a re-check keeps it in
+      review until then), so it is shown without the hold.
+    - A pending song is decided by the next run that reaches it, which leaves its name as it
+      is: its playlist's own run, or a re-check whose wave leaves the name out. So is a song
+      matched by hand, which this dry run scores as if it were pending.
+    - Any other undecided song is decided only after a re-check rewinds it, and that re-check
+      rewinds its name in the same wave: an auto_rejected name to pending (nothing writes
+      auto_rejected to a name since 4.3), so the song is not held. A manual_rejected name is
+      never rewound, so its songs are held.
+
+    Only the hold is predicted: the song is still scored with its name as it is now."""
     if is_held_song(song):
         return MatchStatus.AUTO_MATCHED
+    if song.match_status in _AS_THE_NAME_IS:
+        return artist.match_status
     if artist.match_status == MatchStatus.AUTO_REJECTED:
         return MatchStatus.PENDING
     return artist.match_status

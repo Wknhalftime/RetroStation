@@ -288,11 +288,14 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   (resolving the name shows it again). Reject Artist's
   confirmation says how many songs in review it rejects too. `scripts/dry_run_title_scoring.py`
   holds its today and trial columns the same way (`hold_name_rejected`), under the name's
-  status as the next re-check leaves it (`name_status_when_decided`): that re-check rewinds an
-  `auto_rejected` name to pending first, so its songs are not held, while a `manual_rejected`
-  name's are. A held song whose name is not matched is shown without the hold, as once the name
-  is matched (scored with the name as it is now), and labelled as waiting for that (unless the
-  curator decides it first), not for the next re-check.
+  status when song matching next decides the song (`name_status_when_decided`). A pending song
+  is decided by the next run that reaches it, under its name as it is. Any other undecided
+  song is decided only after a re-check rewinds it and its name, which takes an
+  `auto_rejected` name back to pending, so it is not held; a `manual_rejected` name's songs
+  are held. A held song whose name is not matched is shown without the hold, as once the name
+  is matched, and labelled as waiting for that (unless the curator decides it first), not for
+  the next re-check. Only the hold is predicted: every song is scored with its name as it is
+  now.
 - Migration 0045 (once, AUD-R039: an exception to D2 of AUD-R022, as amended by AUD-R036)
   copied every link and name it
   changed into `link_demotion_backup` (kept until Lance accepts 1c), deleted the links to
