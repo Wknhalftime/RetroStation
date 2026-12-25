@@ -12,10 +12,11 @@ without its rejected files (AUD-R029), and so does this. It writes three CSV rep
   today's, and whether a re-check would apply it (existing auto-matches are not rewound, nor is
   a song held for review while its rejected name is not matched: phase 4.3 R-1). Its today and
   trial columns hold an auto-match for review as the task would when it next decides the
-  song: a pending song under its name as it is; any other song after a re-check has rewound
-  it and its name, which takes an auto_rejected name back to pending (not held) and leaves a
-  manual_rejected one (held); a held song only once its name is matched (not held). Only the
-  hold is predicted: every song is scored with its name as it is now;
+  song (name_status_when_decided gives the exceptions): a pending song by its playlist's own
+  run, under its name as it is; any other song after a re-check has rewound it and its name,
+  which takes an auto_rejected name back to pending (not held) and leaves a manual_rejected
+  one (held); a held song only once its name is matched (not held). Only the hold is
+  predicted: every song is scored with its name as it is now;
 - accepted_songs.csv: where each hand-matched song lands, today and in trial mode.
 
 It prints the counts and V11.1's average time per pair (SPEC E6: at most 200 us).
@@ -274,13 +275,16 @@ def name_status_when_decided(song: BroadcastTrackIdentity, artist: BroadcastArti
 
     - A held song is decided again only once its name is matched (a re-check keeps it in
       review until then), so it is shown without the hold.
-    - A pending song is decided by the next run that reaches it, which leaves its name as it
-      is: its playlist's own run, or a re-check whose wave leaves the name out. So is a song
-      matched by hand, which this dry run scores as if it were pending.
-    - Any other undecided song is decided only after a re-check rewinds it, and that re-check
-      rewinds its name in the same wave: an auto_rejected name to pending (nothing writes
-      auto_rejected to a name since 4.3), so the song is not held. A manual_rejected name is
-      never rewound, so its songs are held.
+    - A pending song is taken as decided by its playlist's own run, which leaves its name as it
+      is. So is a song matched by hand, which this dry run scores as if it were pending.
+      Re-run Matching, or a re-check whose wave includes the name, would rewind an
+      auto_rejected name to pending first, and there the song would not be held.
+    - Any other undecided song waits for a re-check to rewind it. A re-check rewinds a song by
+      its name, with the name, in one wave: an auto_rejected name back to pending (nothing
+      writes auto_rejected to a name since 4.3), so the song is not held. A manual_rejected
+      name is never rewound, so its songs are held. The exception is a song deferred by a
+      MusicBrainz outage: every re-check rewinds it, so one whose wave leaves out its
+      auto_rejected name would hold it.
 
     Only the hold is predicted: the song is still scored with its name as it is now."""
     if is_held_song(song):

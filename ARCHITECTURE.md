@@ -289,10 +289,13 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   confirmation says how many songs in review it rejects too. `scripts/dry_run_title_scoring.py`
   holds its today and trial columns the same way (`hold_name_rejected`), under the name's
   status when song matching next decides the song (`name_status_when_decided`). A pending song
-  is decided by the next run that reaches it, under its name as it is. Any other undecided
-  song is decided only after a re-check rewinds it and its name, which takes an
-  `auto_rejected` name back to pending, so it is not held; a `manual_rejected` name's songs
-  are held. A held song whose name is not matched is shown without the hold, as once the name
+  is taken as decided by its playlist's own run, under its name as it is (Re-run Matching
+  would rewind an `auto_rejected` name first and not hold it). Any other undecided song is
+  decided only after a re-check rewinds it and its name, which takes an `auto_rejected` name
+  back to pending, so it is not held; a `manual_rejected` name's songs are held. A song
+  deferred by a MusicBrainz outage is the exception: every re-check rewinds it, so one whose
+  wave leaves out its `auto_rejected` name would hold it. A held song whose name is not
+  matched is shown without the hold, as once the name
   is matched, and labelled as waiting for that (unless the curator decides it first), not for
   the next re-check. Only the hold is predicted: every song is scored with its name as it is
   now.
