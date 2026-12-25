@@ -274,23 +274,32 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   - The curator's actions: Approve or Reject on the song's card decides it. Resolve (a manual
     match) rewinds it to `pending` at once (#222), and Tier 1 decides it. Reject Artist sets
     it `auto_rejected`, its reason kept; a later re-check rewinds that, and song matching holds
-    it again if it would still auto-match. Not an artist keeps it as it is while the name is
-    listed. Two actions end the hold without deciding the song: Unmatch on the name puts it
-    in review as `USER_UNMATCHED` without its match, and deleting its missing file (Library ›
-    Missing Files) leaves it in review as `LIBRARY_FILE_REMOVED`; either way the next re-check
-    rewinds it, and unless the name is rejected again song matching decides it unheld.
+    it again if it would still auto-match (Lance 2026-12-24: "Keep it, fix the copy"). Not an
+    artist keeps it as it is while the name is listed. Deleting its missing file (Library ›
+    Missing Files) keeps the hold: the song stays `needs_review` / `NAME_REJECTED`, without
+    its file or score, through one guarded write (`release_to_review`), and the queue still
+    counts it as likely (Lance 2026-12-24: "Keep the hold"). Unmatch on the name ends the
+    hold without deciding the song: it puts the song in review as `USER_UNMATCHED` without
+    its match, the next re-check rewinds it, and unless the name is rejected again song
+    matching decides it unheld (Lance 2026-12-24: "Yes, Unmatch ends it").
 
   The Resolution Center lists a held song's name. `TitlePanel` shows all of a matched name's
-  songs; under any other name it shows only the held ones (the placeholder when there are
-  none), so a held song's own card (Approve, Reject, Find File) sits beside the name's
-  controls. The name's other songs are not shown until it is resolved (the placeholder's line
-  says so under the held songs), and a held song decided on its card leaves the panel
-  (resolving the name shows it again). Reject Artist's
-  confirmation says how many songs in review it rejects too. `scripts/dry_run_title_scoring.py`
+  songs; under any other name it shows only the held ones and those matched by hand (the
+  placeholder when there are none; Lance 2026-12-24: "Show approved ones too"), so a held
+  song's own card (Approve, Reject, Find File) sits beside the name's controls, and an
+  Approve lands the song in Resolved, where Unmatch parks it as `manual_rejected` without
+  that file, as anywhere (AUD-R022). A rejected name is in the queue only while one of its
+  songs is pending or in review, so approving the last of them takes the name, and that
+  Unmatch, out of the queue. The name's other songs are not shown until it is resolved (the
+  placeholder's line says so under the songs shown), and a held song rejected on its card
+  leaves the panel (resolving the name shows it again). Reject Artist's confirmation says
+  how many songs it takes out of review and that a later re-check may bring them back: it
+  counts every `needs_review` song of the name, held or not, and a Reject decides none of
+  them (Lance 2026-12-24: "Keep it, fix the copy"). `scripts/dry_run_title_scoring.py`
   holds its today and trial columns the same way (`hold_name_rejected`), under the name's
-  status when song matching next decides the song (`name_status_when_decided`). It models
-  Re-run Matching, which rewinds an `auto_rejected` name to pending before song matching, so
-  that name's songs are not held, while a `manual_rejected` name's are. As holding a song can
+  status when Re-run Matching decides the song (`name_status_when_decided`): Re-run Matching
+  rewinds an `auto_rejected` name to pending before song matching, so that name's songs are
+  not held, while a `manual_rejected` name's are. As holding a song can
   only take it out of `changed_songs.csv`, this shows every song a re-check could change
   (coordinator, 2026-12-24). A playlist's own run differs: it decides a pending song under its
   name as it is, as does a re-check whose wave leaves the name out (which still rewinds a song
@@ -1178,7 +1187,7 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
 
 | column / predicate | written by | read by |
 |---|---|---|
-| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` or `manual_rejected` is written `needs_review` / NAME_REJECTED, phase 4.3 R-1, and a re-check leaves it in review while its name is not matched; a rewind to `pending` clears the reason, while Reject Artist leaves it on an `auto_rejected` song and a hand approve on a `manual_matched` one), review UI, re-check rewind, migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
+| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` or `manual_rejected` is written `needs_review` / NAME_REJECTED, phase 4.3 R-1, and a re-check leaves it in review while its name is not matched; a rewind to `pending` clears the reason, while Reject Artist leaves it on an `auto_rejected` song, a hand approve on a `manual_matched` one, and deleting a held song's missing file on the held song, `release_to_review`), review UI, re-check rewind, migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
 | `track_identities.rejected_file_ids` | Reject / Unmatch (API), library_files.merge_into | song matching skips those files and their current works |
 | `library_files.indexed_at` / `missing_since` after the newest COMPLETED `matching_recheck` run's `started_at` (`progress_tracking`) | scan / watcher upsert and relocate (`indexed_at` moves only for a new, back-from-missing or size/mtime-changed file, AUD-R023 D11), `mark_missing` | targeted re-check (`rematch_undecided_task`) |
 | `library_files.audio_hash IS NULL` | scan / watcher upsert | hash backfill, cue analysis |

@@ -36,6 +36,11 @@ _NOT_HELD = f"""NOT (ti.match_status = '{MatchStatus.NEEDS_REVIEW.value}'
                  AND NOT EXISTS (SELECT 1 FROM broadcast_artists ba
                                   WHERE ba.id = ti.broadcast_artist_id
                                     AND ba.match_status IN ({_MATCHED_NAMES})))"""
+# The line (``ti``) is held for review because its name is rejected, whatever the name is
+# now: deleting its file keeps the hold (Lance, 2026-12-24: "Keep the hold"); a re-check
+# then decides by _NOT_HELD. In an UPDATE's SET it reads the row as the write finds it.
+_HELD = f"""(ti.match_status = '{MatchStatus.NEEDS_REVIEW.value}'
+             AND ti.reason_code IS NOT DISTINCT FROM '{ReasonCode.NAME_REJECTED.value}')"""
 
 
 @translate_lost_connection(BroadcastStorageError)
@@ -158,6 +163,22 @@ class PgBroadcastTrackIdentityRepository(BroadcastTrackIdentityRepository):
                 tier.value if tier is not None else None,
                 reason_code,
                 reason_detail,
+                identity_id,
+            ),
+        )
+
+    def release_to_review(self, identity_id: UUID, held_detail: str) -> None:
+        # One statement, so the held test reads the row as the write finds it (phase 4.3 R-1).
+        self._conn.execute(
+            f"""UPDATE track_identities ti
+               SET match_status = %s, match_tier = NULL,
+                   reason_code = CASE WHEN {_HELD} THEN ti.reason_code ELSE %s END,
+                   reason_detail = CASE WHEN {_HELD} THEN %s ELSE NULL END
+               WHERE ti.id = %s""",
+            (
+                MatchStatus.NEEDS_REVIEW.value,
+                ReasonCode.LIBRARY_FILE_REMOVED.value,
+                held_detail,
                 identity_id,
             ),
         )

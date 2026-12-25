@@ -48,20 +48,26 @@ function previewText(counts: CascadeCounts): string {
   return `${songs(lines)} (${plays(played)}) go off air; ${stayCount(counts)} stay`;
 }
 
-/** " K songs in review are rejected too." for Reject, when the name has songs in review.
+/** " Rejecting also takes K songs out of review; a later re-check may bring them back." for
+ * Reject, when the name has songs in review.
  *
  * A Reject sets every line it changes to auto_rejected, and it changes every needs_review
  * line (plan_cascade keeps only manual lines and same-name matches, artist_cascade.py), but
  * the preview counts only lines on air. They include the songs held for review because the
- * name was rejected (phase 4.3 R-1), so the confirmation says they go too. A later re-check
- * rewinds an auto_rejected song, and song matching holds it for review again if it would
- * still auto-match, now under the manual_rejected name. The count is the queue's copy of the
- * name's songs. */
+ * name was rejected (phase 4.3 R-1). auto_rejected is not a decision on a song: a later
+ * re-check rewinds it, and song matching may put it back in review (a held song is held
+ * again, under the now manual_rejected name). So the confirmation says they leave review,
+ * not that they are rejected (Lance 2026-12-24: "Keep it, fix the copy"). The count is the
+ * queue's copy of the name's songs. */
 function inReviewText(action: CascadeAction, artist: QueueArtist): string {
   if (action !== "reject") return "";
   const inReview = artist.identities.filter((i) => i.match_status === "needs_review").length;
   if (inReview === 0) return "";
-  return ` ${songs(inReview)} in review ${inReview === 1 ? "is" : "are"} rejected too.`;
+  const them = inReview === 1 ? "it" : "them";
+  return (
+    ` Rejecting also takes ${songs(inReview)} out of review; ` +
+    `a later re-check may bring ${them} back.`
+  );
 }
 
 /** The action's own counts, which may differ from the preview's (E2). */

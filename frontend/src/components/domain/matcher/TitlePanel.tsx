@@ -30,14 +30,23 @@ type ResolvedBuckets = { auto_matched: number; manual_matched: number };
 // A needs_review item whose best guess is below the 56% song floor is a row from
 // before the floor (the matcher now auto-rejects such songs, D6), or the song has
 // no score at all (orphan, missing match record, deferred). Songs released by deleting
-// a missing library file have no score either but must return to review (spec C2).
-// Mirrors `likely` in the backend queue's _QUEUE_BUCKET_CTE.
-const KEPT_WITHOUT_SCORE = new Set(["LIBRARY_FILE_REMOVED"]);
+// a missing library file have no score either but must return to review (spec C2), as must
+// a song held for review because its name is rejected once its file is deleted (phase 4.3
+// R-1; Lance 2026-12-24: "Keep the hold"). Mirrors `likely` in the backend queue's
+// _QUEUE_BUCKET_CTE.
+const KEPT_WITHOUT_SCORE = new Set(["LIBRARY_FILE_REMOVED", "NAME_REJECTED"]);
 
-// Held for review because its name is rejected (phase 4.3 R-1): the one song TitlePanel
-// shows under a name that is not matched. Mirrors the backend's sticky hold (_NOT_HELD).
+// Held for review because its name is rejected (phase 4.3 R-1): shown under a name that is
+// not matched. Mirrors the backend's sticky hold (_NOT_HELD).
 function isHeldForNameReview(identity: QueueIdentity): boolean {
   return identity.match_status === "needs_review" && identity.reason_code === "NAME_REJECTED";
+}
+
+// Shown under a name that is not matched too: a song the curator matched by hand, so an
+// Approve of a held song can be undone with Unmatch (Lance 2026-12-24: "Show approved ones
+// too").
+function isShownBeforeTheName(identity: QueueIdentity): boolean {
+  return isHeldForNameReview(identity) || identity.match_status === "manual_matched";
 }
 
 // Out of review: the matcher found nothing worth showing (auto_rejected), the curator
@@ -227,19 +236,21 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
   //   isResolved: the queue's broadened CTE surfaces matched parents with review-needing
   //   children, which must not strand the curator on the "Resolve the artist first"
   //   placeholder.
-  // - Under any other name, only its held songs (phase 4.3 R-1, Lance 2026-12-24: "Hold for
-  //   review", then "Do the recommended"). Song matching holds a song it would auto-match for
-  //   review while the name is rejected (needs_review / NAME_REJECTED), and the song stays
-  //   held after a re-check rewinds the name, until the curator decides it here or a re-check
-  //   finds the name matched. Its card is the usual review card. The name's other songs are
-  //   not shown until the artist is resolved: the placeholder's line says so under the held
-  //   songs (or alone, with no held song), and a held song decided here leaves the panel.
+  // - Under any other name, only its held songs and the songs matched by hand (phase 4.3 R-1,
+  //   Lance 2026-12-24: "Hold for review", then "Do the recommended", then "Show approved ones
+  //   too"). Song matching holds a song it would auto-match for review while the name is
+  //   rejected (needs_review / NAME_REJECTED), and the song stays held after a re-check
+  //   rewinds the name, until the curator decides it here or a re-check finds the name
+  //   matched. Its card is the usual review card. An Approve lands it in Resolved, where
+  //   Unmatch undoes it; a Reject takes it out of the panel. The name's other songs are not
+  //   shown until the artist is resolved: the placeholder's line says so under the songs shown
+  //   (or alone, with none).
   const nameMatched =
     artist !== null &&
     (artist.match_status === "auto_matched" || artist.match_status === "manual_matched");
-  const heldIdentities = (artist?.identities ?? []).filter(isHeldForNameReview);
-  const songsShown = nameMatched || heldIdentities.length > 0;
-  const othersWaiting = !nameMatched && (artist?.identities ?? []).length > heldIdentities.length;
+  const shownIdentities = (artist?.identities ?? []).filter(isShownBeforeTheName);
+  const songsShown = nameMatched || shownIdentities.length > 0;
+  const othersWaiting = !nameMatched && (artist?.identities ?? []).length > shownIdentities.length;
 
   if (!artist) {
     return (
@@ -257,7 +268,7 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
     );
   }
 
-  const identities: QueueIdentity[] = nameMatched ? (artist.identities ?? []) : heldIdentities;
+  const identities: QueueIdentity[] = nameMatched ? (artist.identities ?? []) : shownIdentities;
   const isPending = resolveIdentity.isPending || unmatchIdentity.isPending;
   const {
     review: reviewIdentities,

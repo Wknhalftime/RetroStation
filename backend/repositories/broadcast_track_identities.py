@@ -56,6 +56,18 @@ class BroadcastTrackIdentityRepository(ABC):
         ...
 
     @abstractmethod
+    def release_to_review(self, identity_id: UUID, held_detail: str) -> None:
+        """Put a song whose last match was just released (its file deleted) back in review.
+
+        It becomes needs_review / LIBRARY_FILE_REMOVED, tier cleared (spec C2), unless it is
+        held for review because its name is rejected (needs_review / NAME_REJECTED, phase 4.3
+        R-1): then it stays needs_review / NAME_REJECTED, with *held_detail* as its detail, so
+        the hold is kept (Lance 2026-12-24: "Keep the hold"). One guarded write: the song's
+        state as the write finds it decides, not an earlier read.
+        """
+        ...
+
+    @abstractmethod
     def update_match_status_if_pending(
         self,
         identity_id: UUID,

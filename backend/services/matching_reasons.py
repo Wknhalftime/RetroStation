@@ -86,6 +86,12 @@ def format_name_rejected(score: float) -> str:
     return f"Score {_round_half_up(score)}% — artist name rejected, held for your review"
 
 
+def format_name_rejected_file_removed() -> str:
+    # A held song's file was deleted from Missing Files (phase 4.3 R-1; Lance 2026-12-24:
+    # "Keep the hold"): it has no score now, and stays held for the curator.
+    return "File removed — artist name rejected, held for your review"
+
+
 def format_link_rejected(artist_name: str) -> str:
     # The matcher's match is held back (phase 1b S4, C19): the curator rejected this link, so
     # the name waits in review for them instead of being matched again.

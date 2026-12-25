@@ -267,15 +267,18 @@ def is_held_song(song: BroadcastTrackIdentity) -> bool:
 
 
 def name_status_when_decided(song: BroadcastTrackIdentity, artist: BroadcastArtist) -> MatchStatus:
-    """The name's status when song matching next decides the song (phase 4.3 R-1, AUD-R120).
+    """The name's status when Re-run Matching decides the song (phase 4.3 R-1, AUD-R120).
 
     The report models Re-run Matching (or a re-check whose wave includes the name), which
     rewinds the name before song matching:
     - A held song is decided again only once its name is matched (a re-check keeps it in
       review until then), so it is shown without the hold.
-    - Any other song is decided under its name as the re-check leaves it: an auto_rejected
-      name back to pending (nothing writes auto_rejected to a name since 4.3), so the song is
-      not held; a manual_rejected name is never rewound, so its songs are held.
+    - Any other song (each is scored as if pending, one matched by hand or already
+      auto-matched included) is decided under its name as the re-check leaves it: an
+      auto_rejected name back to pending (nothing writes auto_rejected to a name since 4.3),
+      so the song is not held; a manual_rejected name is never rewound, so its songs are
+      held; any other name holds none (a needs_review one is rewound to pending too, which
+      the hold does not tell apart, so it is returned as it is).
 
     That shows Lance every song a re-check could change: the hold turns equal results into
     equal results, so holding a song can only take it out of changed_songs.csv (coordinator,
