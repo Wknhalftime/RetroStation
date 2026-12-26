@@ -10,9 +10,15 @@
 -- records its decisions. To run the linker again, store artist_linker = 'linker' by hand.
 -- The code before 4.3 can't read a song's NAME_REJECTED reason (phase 4.3 R-1): its row
 -- mapper raises on a reason it doesn't know, and ingestion re-reads every song it plays
--- again. So the reason is cleared below, and a held song stays needs_review. One whose missing
--- file was deleted ("Keep the hold") then has no reason, file or score, so the code before 4.3
--- files it under "No likely match" until a re-check rewinds it.
+-- again. So the reason is cleared below, and a held song stays needs_review. A held song whose
+-- missing file was deleted ("Keep the hold") has no match left: it gets LIBRARY_FILE_REMOVED
+-- first, what the code before 4.3 writes on that delete, so its queue still lists the song.
+
+UPDATE track_identities ti
+SET reason_code = 'LIBRARY_FILE_REMOVED', reason_detail = NULL
+WHERE ti.reason_code = 'NAME_REJECTED'
+  AND ti.match_status = 'needs_review'
+  AND NOT EXISTS (SELECT 1 FROM matches m WHERE m.identity_id = ti.id);
 
 UPDATE track_identities SET reason_code = NULL WHERE reason_code = 'NAME_REJECTED';
 
