@@ -81,7 +81,6 @@ def test_a_link_writes_the_mbid_in_place() -> None:
         "grunge",
     )
     assert local.mb_lookup_outcome == ArtistLinkOutcome.LINKED
-    assert local.linked_by_lookup is True
     assert repo.list_due() == []
 
 

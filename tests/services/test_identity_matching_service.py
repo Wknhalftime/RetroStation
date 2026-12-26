@@ -7,8 +7,9 @@ external behavior against the new strategy classes. Reason-string baseline
 tests were updated in-place from "no reason persisted" to "ReasonCode
 populated" — documented behavior change, not a regression.
 
-The per-strategy external contracts (Tier 0 rule hit, Tier 1 MBID fast path,
-Tier 2 fuzzy fallback) live in tests/services/test_identity_matching_strategies.py.
+The per-strategy external contracts (Tier 1 MBID fast path, Tier 2 fuzzy
+fallback; phase 4.3 retired Tier 0's mapping rules) live in
+tests/services/test_identity_matching_strategies.py.
 This file covers the orchestrator's end-to-end behavior: persistence,
 work_id collection, and reason-code propagation.
 """
@@ -21,9 +22,8 @@ from uuid import UUID, uuid4
 import pytest
 
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
-from backend.domain.enums import EnrichmentStatus, MatchStatus, MatchTier, ReasonCode, TargetType
+from backend.domain.enums import EnrichmentStatus, MatchStatus, MatchTier, ReasonCode
 from backend.domain.library import AudioMetadata, LibraryFile
-from backend.domain.matching import MappingRule
 from backend.services.identity_matching_service import (
     IdentityMatchingRepos,
     match_identities_for_playlist,
@@ -38,7 +38,6 @@ from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
 from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
 from tests.fakes.log_name_links import FakeLogNameLinkRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.matches import FakeMatchRepository
 from tests.fakes.mb_client import FakeMbClient
 from tests.matching_seed import seed_link
@@ -137,72 +136,6 @@ def _setup_resolved_artist(
 # ---------------------------------------------------------------------------
 
 
-def test_match_identities_for_playlist_tier0_rule_hit_collects_work_id() -> None:
-    """Rule hit → AUTO_MATCHED, Match row persisted, work_id collected."""
-    artist_repo = FakeBroadcastArtistRepository()
-    identity_repo = FakeBroadcastTrackIdentityRepository()
-    match_repo = FakeMatchRepository()
-    lib_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
-    mb_client = FakeMbClient()
-
-    artist = BroadcastArtist(
-        id=uuid4(),
-        original_name="Metallica",
-        normalized_name=normalize_artist("Metallica"),
-    )
-    artist_repo.upsert(artist)
-
-    lib_file = _lib_file(
-        "/music/metallica/enter_sandman.flac",
-        track_title="Enter Sandman",
-        work_id="work-enter-sandman",
-    )
-    lib_repo.upsert(lib_file)
-
-    identity = _pending_identity(
-        artist_id=artist.id,
-        title="Enter Sandman",
-        artist_normalized_name=normalize_artist("Metallica"),
-    )
-    playlist_id = uuid4()
-    _register_pending_for_playlist(identity_repo, identity, playlist_id)
-
-    rules_repo.create(
-        MappingRule(
-            id=uuid4(),
-            source_pattern=identity.normalized_signature,
-            target_type=TargetType.LIBRARY_FILE,
-            target_id=lib_file.file_path,
-            priority=10,
-        )
-    )
-
-    work_ids = match_identities_for_playlist(
-        playlist_id=playlist_id,
-        repos=IdentityMatchingRepos(
-            track_identity_repo=identity_repo,
-            broadcast_artist_repo=artist_repo,
-            match_repo=match_repo,
-            library_file_repo=lib_repo,
-            rules_repo=rules_repo,
-            catalog_repo=FakeArtistRepository(),
-        ),
-        mb_client=mb_client,
-    )
-
-    assert work_ids == ["work-enter-sandman"]
-    stored = identity_repo.get_by_id(identity.id)
-    assert stored is not None
-    assert stored.match_status == MatchStatus.AUTO_MATCHED
-    assert stored.match_tier == MatchTier.MUSICBRAINZ_ID_EXACT
-    created = match_repo.get_by_identity(identity.id)
-    assert created is not None
-    assert created.library_file_id == lib_file.id
-    assert created.confidence_score == 100.0
-    assert created.match_tier == MatchTier.MUSICBRAINZ_ID_EXACT
-
-
 def test_identity_matching_repos_is_frozen() -> None:
     """`frozen=True` is load-bearing: AUD-015 exists precisely so this object
     is built once per task and never mutated afterwards. Guards against the
@@ -212,7 +145,6 @@ def test_identity_matching_repos_is_frozen() -> None:
         broadcast_artist_repo=FakeBroadcastArtistRepository(),
         match_repo=FakeMatchRepository(),
         library_file_repo=FakeLibraryFileRepository(),
-        rules_repo=FakeMappingRuleRepository(),
         catalog_repo=FakeArtistRepository(),
     )
     with pytest.raises(dataclasses.FrozenInstanceError):
@@ -241,7 +173,6 @@ def test_match_identities_auto_rejects_when_engine_exhausts_all_strategies(
     identity_repo = FakeBroadcastTrackIdentityRepository()
     match_repo = FakeMatchRepository()
     lib_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
     mb_client = FakeMbClient()
 
     artist = BroadcastArtist(
@@ -266,7 +197,6 @@ def test_match_identities_auto_rejects_when_engine_exhausts_all_strategies(
             broadcast_artist_repo=artist_repo,
             match_repo=match_repo,
             library_file_repo=lib_repo,
-            rules_repo=rules_repo,
             catalog_repo=FakeArtistRepository(),
         ),
         mb_client=mb_client,
@@ -288,7 +218,6 @@ def test_match_identities_tier1_mbid_fast_path_collects_work_id() -> None:
     match_repo = FakeMatchRepository()
     links, catalog = FakeLogNameLinkRepository(), FakeArtistRepository()
     lib_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
     mb_client = FakeMbClient()
 
     canonical_mbid = "mbid-metallica"
@@ -321,7 +250,6 @@ def test_match_identities_tier1_mbid_fast_path_collects_work_id() -> None:
             broadcast_artist_repo=artist_repo,
             match_repo=match_repo,
             library_file_repo=lib_repo,
-            rules_repo=rules_repo,
             catalog_repo=catalog,
             link_repo=links,
         ),
@@ -370,7 +298,6 @@ def _match_one(lib_file: LibraryFile) -> tuple[object, list[str]]:
             broadcast_artist_repo=artist_repo,
             match_repo=match_repo,
             library_file_repo=lib_repo,
-            rules_repo=FakeMappingRuleRepository(),
             catalog_repo=catalog,
             link_repo=links,
         ),
@@ -436,7 +363,6 @@ def test_match_identities_tier1_case_mismatched_track_title_auto_matches() -> No
     match_repo = FakeMatchRepository()
     links, catalog = FakeLogNameLinkRepository(), FakeArtistRepository()
     lib_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
     mb_client = FakeMbClient()
 
     canonical_mbid = "mbid-soil"
@@ -465,7 +391,6 @@ def test_match_identities_tier1_case_mismatched_track_title_auto_matches() -> No
             broadcast_artist_repo=artist_repo,
             match_repo=match_repo,
             library_file_repo=lib_repo,
-            rules_repo=rules_repo,
             catalog_repo=catalog,
             link_repo=links,
         ),
@@ -492,7 +417,6 @@ def test_match_identities_legacy_null_normalized_title_falls_back() -> None:
     match_repo = FakeMatchRepository()
     links, catalog = FakeLogNameLinkRepository(), FakeArtistRepository()
     lib_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
     mb_client = FakeMbClient()
 
     canonical_mbid = "mbid-soil"
@@ -522,7 +446,6 @@ def test_match_identities_legacy_null_normalized_title_falls_back() -> None:
             broadcast_artist_repo=artist_repo,
             match_repo=match_repo,
             library_file_repo=lib_repo,
-            rules_repo=rules_repo,
             catalog_repo=catalog,
             link_repo=links,
         ),
@@ -546,7 +469,6 @@ def test_match_identities_needs_review_persists_reason_code() -> None:
     match_repo = FakeMatchRepository()
     links, catalog = FakeLogNameLinkRepository(), FakeArtistRepository()
     lib_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
     mb_client = FakeMbClient()
 
     canonical_mbid = "mbid-metallica"
@@ -576,7 +498,6 @@ def test_match_identities_needs_review_persists_reason_code() -> None:
             broadcast_artist_repo=artist_repo,
             match_repo=match_repo,
             library_file_repo=lib_repo,
-            rules_repo=rules_repo,
             catalog_repo=catalog,
             link_repo=links,
         ),
@@ -608,7 +529,6 @@ def test_match_identities_default_strong_threshold_boundary_auto_matches() -> No
     match_repo = FakeMatchRepository()
     links, catalog = FakeLogNameLinkRepository(), FakeArtistRepository()
     lib_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
     mb_client = FakeMbClient()
 
     canonical_mbid = "mbid-boundary"
@@ -645,7 +565,6 @@ def test_match_identities_default_strong_threshold_boundary_auto_matches() -> No
             broadcast_artist_repo=artist_repo,
             match_repo=match_repo,
             library_file_repo=lib_repo,
-            rules_repo=rules_repo,
             catalog_repo=catalog,
             link_repo=links,
         ),
@@ -665,7 +584,6 @@ def test_match_identities_no_pending_returns_empty() -> None:
     identity_repo = FakeBroadcastTrackIdentityRepository()
     match_repo = FakeMatchRepository()
     lib_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
     mb_client = FakeMbClient()
 
     work_ids = match_identities_for_playlist(
@@ -675,7 +593,6 @@ def test_match_identities_no_pending_returns_empty() -> None:
             broadcast_artist_repo=artist_repo,
             match_repo=match_repo,
             library_file_repo=lib_repo,
-            rules_repo=rules_repo,
             catalog_repo=FakeArtistRepository(),
         ),
         mb_client=mb_client,
@@ -694,7 +611,6 @@ def test_match_identities_skips_orphaned_identity_without_artist() -> None:
     identity_repo = FakeBroadcastTrackIdentityRepository()
     match_repo = FakeMatchRepository()
     lib_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
     mb_client = FakeMbClient()
 
     identity = _pending_identity(
@@ -712,7 +628,6 @@ def test_match_identities_skips_orphaned_identity_without_artist() -> None:
             broadcast_artist_repo=artist_repo,
             match_repo=match_repo,
             library_file_repo=lib_repo,
-            rules_repo=rules_repo,
             catalog_repo=FakeArtistRepository(),
         ),
         mb_client=mb_client,

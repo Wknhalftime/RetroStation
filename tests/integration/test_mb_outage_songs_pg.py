@@ -29,7 +29,6 @@ from backend.db.repositories.broadcast_stations import PgBroadcastStationReposit
 from backend.db.repositories.broadcast_track_identities import PgBroadcastTrackIdentityRepository
 from backend.db.repositories.library_files import PgLibraryFileRepository
 from backend.db.repositories.log_name_links import PgLogNameLinkRepository
-from backend.db.repositories.mapping_rules import PgMappingRuleRepository
 from backend.db.repositories.matches import PgMatchRepository
 from backend.domain.broadcast import (
     BroadcastArtist,
@@ -196,7 +195,6 @@ def _match(conn: Conn, playlist: BroadcastPlaylist, mb: FakeMbClient) -> None:
             broadcast_artist_repo=PgBroadcastArtistRepository(conn),
             match_repo=PgMatchRepository(conn),
             library_file_repo=PgLibraryFileRepository(conn),
-            rules_repo=PgMappingRuleRepository(conn),
             catalog_repo=PgArtistRepository(conn),
             link_repo=PgLogNameLinkRepository(conn),
         ),

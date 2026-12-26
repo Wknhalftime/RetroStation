@@ -1,17 +1,20 @@
-"""The artist matcher writes its link to ``log_name_links`` (artist model phase 1a, SPEC S6;
+"""The artist stage writes its link to ``log_name_links`` (artist model phase 1a, SPEC S6;
 C30, AUD-R035, AUD-R018).
 
 On an automatic match, ``_persist_artist_result``:
 
 - upserts the catalog artist first, when the result carries a MusicBrainz candidate;
-- then links the artist whose ``mbid`` equals the result's target (a catalog id, which the
-  exact pass gives a local-only artist, links that artist). When there is no catalog row at
-  all (a mapping rule's target), a stub of S3's shape is made for the target and linked. A name
-  another MBID's artist holds gets the hit its own artist since phase 2a's S6 (C41, AUD-R041);
+- then links the artist whose ``mbid`` equals the result's target (a catalog id, which an exact
+  name gives a local-only artist, links that artist). A name another MBID's artist holds gets
+  the hit its own artist since phase 2a's S6 (C41, AUD-R041);
 - writes the link through the link service, never to ``matches``: origin ``automatic``,
   state ``active``, strength the score, evidence v0 with the tier and the score.
 
-A result that is not an automatic match writes no link. The AUD-R018 guard is unchanged: when
+A result that is not an automatic match writes no link. Until phase 4.3 the old matcher's runs
+produced these results; it is retired (SPEC S8), so each case plans its result through the link
+service (``plan_answer`` of ``matcher_answer``, as the stage's listed-name path does) and writes
+it with ``_persist_artist_result``. A mapping rule's target, the one result that named an MBID
+with no catalog row, retired with the rules (S6). The AUD-R018 guard is unchanged: when
 it fails nothing is written (the locked ``test_guarded_worker_writes.py``).
 
 The links fake checks its foreign key against the catalog fake, so a link written before its
@@ -46,26 +49,28 @@ from backend.domain.enums import (
     LogNameLinkOrigin,
     LogNameLinkState,
     MatchStatus,
-    TargetType,
+    MatchTier,
+    ReasonCode,
 )
-from backend.domain.matching import LogNameLink, MappingRule
+from backend.domain.matching import LogNameLink
 from backend.repositories.artist_catalog import ArtistCatalogRepository
 from backend.repositories.broadcast_artists import BroadcastArtistRepository
 from backend.repositories.log_name_links import LogNameLinkRepository
 from backend.repositories.matches import MatchRepository
 from backend.services.artist_matching_service import (
-    ArtistMatchingRepos,
-    match_artists_for_playlist,
+    ArtistMatchResult,
+    ArtistSuggestion,
+    _persist_artist_result,
+    matcher_answer,
 )
+from backend.services.log_name_link_service import LogNameLinkService
+from backend.services.mb_types import MbArtistResult
 from backend.services.normalization import compute_normalized_signature, normalize_artist
 from backend.services.repository_factory import RepositoryFactory
 from tests.fakes.artists import FakeArtistRepository
 from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
-from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.log_name_links import FakeLogNameLinkRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.matches import FakeMatchRepository
-from tests.fakes.mb_client import FakeMbClient
 
 METALLICA = "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab"
 OZZY = "8aa5b65a-5b3c-4029-92bf-47a544356934"
@@ -76,13 +81,30 @@ TRUNCATED = "OZZY OSBOURNE THE METAL LEGEND"  # 30 characters: the MusicBrainz t
 TRUNCATED_ELSEWHERE = "BLIZZARD OF OZZ TOUR LIVE 1981"
 
 
-def _ozzy_found(name: str = TRUNCATED) -> FakeMbClient:
-    return FakeMbClient(
-        responses={
-            name: [
-                {"id": OZZY, "name": "Ozzy Osbourne", "sort-name": "Osbourne, Ozzy", "score": 100}
-            ]
-        }
+def _ozzy_found() -> ArtistMatchResult:
+    """The MusicBrainz tier's match: Ozzy Osbourne at 100, with its hit."""
+    hit: MbArtistResult = {
+        "id": OZZY,
+        "name": "Ozzy Osbourne",
+        "sort-name": "Osbourne, Ozzy",
+        "score": 100,
+    }
+    return ArtistMatchResult(
+        status=MatchStatus.AUTO_MATCHED,
+        tier=MatchTier.MUSICBRAINZ_API,
+        confidence_score=100.0,
+        target_id=OZZY,
+        mb_candidate=hit,
+    )
+
+
+def _exact(target: str) -> ArtistMatchResult:
+    """An exact name of one artist: *target* (an MBID or a catalog id) at 100."""
+    return ArtistMatchResult(
+        status=MatchStatus.AUTO_MATCHED,
+        tier=MatchTier.NORMALIZATION,
+        confidence_score=100.0,
+        target_id=target,
     )
 
 
@@ -92,23 +114,13 @@ class _World:
     catalog: ArtistCatalogRepository
     links: LogNameLinkRepository
     matches: MatchRepository
-    rules: FakeMappingRuleRepository
     playlist_id: UUID
     pending: Callable[[str], BroadcastArtist]
 
-    def run(self, mb_client: FakeMbClient | None = None) -> None:
-        match_artists_for_playlist(
-            playlist_id=self.playlist_id,
-            repos=ArtistMatchingRepos(
-                broadcast_artist_repo=self.names,
-                track_identity_repo=FakeBroadcastTrackIdentityRepository(),
-                artist_repo=self.catalog,
-                match_repo=self.matches,
-                rules_repo=self.rules,
-                link_repo=self.links,
-            ),
-            mb_client=mb_client or FakeMbClient(),
-        )
+    def write(self, name: BroadcastArtist, result: ArtistMatchResult) -> None:
+        """Plan *result* for *name* and write it, as the stage does."""
+        links = LogNameLinkService(self.links, self.catalog, self.names)
+        _persist_artist_result(name, links.plan_answer(name.id, matcher_answer(result)), links)
 
     def only_link(self, name: BroadcastArtist) -> LogNameLink:
         [link] = self.links.list_by_name(name.id)
@@ -132,7 +144,6 @@ def _fake_world() -> _World:
         catalog=catalog,
         links=FakeLogNameLinkRepository(artists=catalog, names=names),
         matches=FakeMatchRepository(),
-        rules=FakeMappingRuleRepository(),
         playlist_id=playlist_id,
         pending=pending,
     )
@@ -182,7 +193,6 @@ def _pg_world(conn: psycopg.Connection[Any]) -> _World:
         catalog=factory.artists,
         links=PgLogNameLinkRepository(conn),
         matches=factory.matches,
-        rules=FakeMappingRuleRepository(),
         playlist_id=playlist.id,
         pending=pending,
     )
@@ -197,7 +207,8 @@ def test_auto_match_writes_a_link() -> None:
     by_mbid = world.pending("METALLICA")
     by_local_id = world.pending("VAN HALEN")
 
-    world.run()
+    world.write(by_mbid, _exact(METALLICA))
+    world.write(by_local_id, _exact(local))
 
     linked = world.only_link(by_mbid)
     assert (linked.artist_id, linked.mbid) == (metallica.id, METALLICA)
@@ -221,7 +232,7 @@ def test_catalog_artist_first() -> None:
     world = _fake_world()
     name = world.pending(TRUNCATED)
 
-    world.run(_ozzy_found())
+    world.write(name, _ozzy_found())
 
     link = world.only_link(name)
     artist = world.catalog.get_by_id(link.artist_id)
@@ -263,7 +274,7 @@ def test_name_clash_links_the_target() -> None:
     )
     name = world.pending(TRUNCATED_ELSEWHERE)
 
-    world.run(_ozzy_found(TRUNCATED_ELSEWHERE))
+    world.write(name, _ozzy_found())
 
     _assert_the_target_got_its_own_artist(world, name, held)
 
@@ -279,45 +290,11 @@ def test_name_clash_links_the_target_on_postgres(pg_conn: psycopg.Connection[Any
     )
     name = world.pending(TRUNCATED_ELSEWHERE)
 
-    world.run(_ozzy_found(TRUNCATED_ELSEWHERE))
+    world.write(name, _ozzy_found())
 
     _assert_the_target_got_its_own_artist(world, name, held)
     rows = pg_conn.execute("SELECT count(*) AS n FROM matches WHERE identity_id IS NULL").fetchone()
     assert rows is not None and rows["n"] == 0
-
-
-def test_unknown_target_gets_a_stub() -> None:
-    """A mapping rule's target with no catalog row (the locked .ambr pins ``mbid-ruleband``):
-    one stub per MBID, shared by every name that reaches it."""
-    world = _fake_world()
-    first, second = world.pending("RULE BAND"), world.pending("BAND OF RULES")
-    assert first.id != second.id
-    for name in (first, second):
-        world.rules.create(
-            MappingRule(
-                id=uuid4(),
-                source_pattern=name.normalized_name,
-                target_type=TargetType.ARTIST,
-                target_id="mbid-ruleband",
-                priority=10,
-            )
-        )
-
-    world.run()
-
-    links = [world.only_link(first), world.only_link(second)]
-    assert links[0].artist_id == links[1].artist_id
-    stub = world.catalog.get_by_id(links[0].artist_id)
-    assert stub is not None
-    assert (stub.mbid, stub.name, stub.sort_name, stub.normalized_name) == (
-        "mbid-ruleband",
-        "mbid-ruleband",
-        "mbid-ruleband",
-        None,
-    )
-    assert (stub.origin, stub.needs_enhancement) == (CatalogSource.MUSICBRAINZ, True)
-    assert dict(links[0].evidence) == {"version": 0, "tier": "manual", "score": 100.0}
-    assert world.catalog.list_all() == []  # an unnamed stub is not a matching candidate (S15)
 
 
 def test_a_result_that_is_not_an_automatic_match_writes_no_active_link() -> None:
@@ -330,7 +307,27 @@ def test_a_result_that_is_not_an_automatic_match_writes_no_active_link() -> None
     nothing = world.pending("UNKNOWN BAND XYZ")
     weak = world.pending("METALLICA TRIBUTE")
 
-    world.run()
+    world.write(
+        nothing,
+        ArtistMatchResult(
+            status=MatchStatus.NEEDS_REVIEW,
+            tier=MatchTier.UNCLASSIFIED,
+            confidence_score=0.0,
+            target_id="",
+            reason_code=ReasonCode.NO_CANDIDATES,
+        ),
+    )
+    world.write(
+        weak,
+        ArtistMatchResult(
+            status=MatchStatus.NEEDS_REVIEW,
+            tier=MatchTier.NORMALIZATION,
+            confidence_score=69.0,
+            target_id=METALLICA,
+            reason_code=ReasonCode.LOW_CONFIDENCE,
+            suggestions=(ArtistSuggestion(target_id=METALLICA, score=69.0),),
+        ),
+    )
 
     for name in (nothing, weak):
         stored = world.names.get_by_id(name.id)

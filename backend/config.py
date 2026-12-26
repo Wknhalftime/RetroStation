@@ -68,12 +68,9 @@ class Settings(BaseSettings):
     database_url: str = "postgresql://retrostation:retrostation-dev@localhost:5432/retrostation"
     airwave_token: str = "dev-token"
     log_level: str = "INFO"
-    mb_auto_link_score: int = 95
-    mb_score_gap: int = 10
     # MusicBrainz payloads for a given MBID do not change; refresh by clearing mb_cache.
     mb_cache_ttl_days: int = 3650
     strong_match_threshold: int = 80
-    min_presentation_score: int = 56
     broadcast_name_max_len: int = 30
     library_scan_paths: list[str] = []
     # Tune-in streaming (docs/superpowers/specs/2026-09-27-tune-in-streaming-design.md).

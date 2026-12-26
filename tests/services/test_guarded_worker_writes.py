@@ -9,8 +9,11 @@ Requirements:
 - G1 (contract): `update_match_status_if_pending` writes only when the row is still PENDING and
   returns whether it wrote. A row in any other status is left exactly as it was.
 - G2 (artists): when the worker's write is refused, nothing that follows from its own result
-  happens: no link, no catalog upsert, no DEFERRED_RETRY cascade to the artist's songs.
-  Other artists in the same run are written as usual.
+  happens: no link, no catalog upsert. Other artists in the same run are written as usual.
+  From phase 4.3 the artist stage is the linker (SPEC S8, D1), and G2's cases run on it in
+  tests/services/test_linker_always_on.py, with this module's race fake. The stage holds no
+  song store, so it can't reach the artist's songs. That shape is the proof: no PostgreSQL
+  case reads the lines of a name decided mid-run.
 - G3 (identities): the same for all three identity write sites (normal result, orphaned
   identity, exhausted engine). No match row, and no work_id returned for master recalculation.
 
@@ -28,20 +31,13 @@ from uuid import UUID, uuid4
 import pytest
 
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
-from backend.domain.catalog import Artist
 from backend.domain.enums import (
     EnrichmentStatus,
     MatchStatus,
     MatchTier,
     ReasonCode,
-    TargetType,
 )
 from backend.domain.library import AudioMetadata, LibraryFile
-from backend.domain.matching import MappingRule
-from backend.services.artist_matching_service import (
-    ArtistMatchingRepos,
-    match_artists_for_playlist,
-)
 from backend.services.identity_matching_service import (
     IdentityMatchingRepos,
     IdentityMatchResult,
@@ -56,11 +52,8 @@ from tests.fakes.artists import FakeArtistRepository
 from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
 from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
-from tests.fakes.log_name_links import FakeLogNameLinkRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.matches import FakeMatchRepository
 from tests.fakes.mb_client import FakeMbClient
-from tests.matching_seed import first_link
 
 # ---------------------------------------------------------------------------
 # Race-simulating fakes
@@ -269,165 +262,6 @@ def test_guarded_writes_refuse_an_unknown_row() -> None:
 
 
 # ---------------------------------------------------------------------------
-# G2: artist worker
-# ---------------------------------------------------------------------------
-
-
-def _pending_artist(
-    repo: FakeBroadcastArtistRepository, name: str, playlist_id: UUID
-) -> BroadcastArtist:
-    artist = _artist(repo, name)
-    repo.register_playlist_artist(playlist_id, artist.id)
-    return artist
-
-
-def _artist_repos(
-    broadcast_artists: FakeBroadcastArtistRepository,
-    *,
-    catalog: FakeArtistRepository | None = None,
-    matches: FakeMatchRepository | None = None,
-    identities: FakeBroadcastTrackIdentityRepository | None = None,
-    links: FakeLogNameLinkRepository | None = None,
-) -> ArtistMatchingRepos:
-    return ArtistMatchingRepos(
-        broadcast_artist_repo=broadcast_artists,
-        track_identity_repo=identities or FakeBroadcastTrackIdentityRepository(),
-        artist_repo=catalog or FakeArtistRepository(),
-        match_repo=matches or FakeMatchRepository(),
-        rules_repo=FakeMappingRuleRepository(),
-        link_repo=links or FakeLogNameLinkRepository(),
-    )
-
-
-def _metallica_catalog() -> FakeArtistRepository:
-    catalog = FakeArtistRepository()
-    catalog.upsert(
-        Artist(id="mbid-metallica", name="Metallica", sort_name="Metallica", mbid="mbid-metallica")
-    )
-    return catalog
-
-
-def test_artist_decided_mid_run_keeps_the_decision_and_gets_no_auto_match() -> None:
-    playlist_id = uuid4()
-    broadcast_artists = _ArtistsDecidedAfterRead()
-    links = FakeLogNameLinkRepository()
-    decided = _pending_artist(broadcast_artists, "METALLICA", playlist_id)
-    broadcast_artists.decide_after_read[decided.id] = MatchStatus.MANUAL_REJECTED
-
-    match_artists_for_playlist(
-        playlist_id=playlist_id,
-        repos=_artist_repos(broadcast_artists, catalog=_metallica_catalog(), links=links),
-        mb_client=FakeMbClient(),
-    )
-
-    stored = broadcast_artists.get_by_id(decided.id)
-    assert stored is not None
-    assert stored.match_status == MatchStatus.MANUAL_REJECTED
-    assert first_link(links, decided.id) is None
-
-
-def test_artist_decided_mid_run_gets_no_musicbrainz_catalog_upsert() -> None:
-    playlist_id = uuid4()
-    broadcast_artists = _ArtistsDecidedAfterRead()
-    catalog = FakeArtistRepository()
-    links = FakeLogNameLinkRepository()
-    truncated = "OZZY OSBOURNE THE METAL LEGEND"  # 30 chars: routed to the MB tier
-    decided = _pending_artist(broadcast_artists, truncated, playlist_id)
-    broadcast_artists.decide_after_read[decided.id] = MatchStatus.MANUAL_MATCHED
-    mb_client = FakeMbClient(
-        responses={
-            truncated: [
-                {
-                    "id": "mbid-ozzy",
-                    "name": "Ozzy Osbourne",
-                    "sort-name": "Osbourne, Ozzy",
-                    "score": 100,
-                },
-            ],
-        }
-    )
-
-    match_artists_for_playlist(
-        playlist_id=playlist_id,
-        repos=_artist_repos(broadcast_artists, catalog=catalog, links=links),
-        mb_client=mb_client,
-    )
-
-    stored = broadcast_artists.get_by_id(decided.id)
-    assert stored is not None
-    assert stored.match_status == MatchStatus.MANUAL_MATCHED
-    assert first_link(links, decided.id) is None
-    assert catalog.get_by_id("mbid-ozzy") is None
-
-
-def test_artist_decided_mid_run_does_not_defer_its_songs() -> None:
-    playlist_id = uuid4()
-    broadcast_artists = _ArtistsDecidedAfterRead()
-    identities = FakeBroadcastTrackIdentityRepository()
-    decided = _pending_artist(broadcast_artists, "UNKNOWN BAND XYZ", playlist_id)
-    song = _identity(identities, decided.id, "Some Song")
-    broadcast_artists.decide_after_read[decided.id] = MatchStatus.MANUAL_MATCHED
-
-    match_artists_for_playlist(
-        playlist_id=playlist_id,
-        repos=_artist_repos(broadcast_artists, identities=identities),
-        mb_client=FakeMbClient(),
-    )
-
-    stored_song = identities.get_by_id(song.id)
-    assert stored_song is not None
-    assert stored_song.match_status == MatchStatus.PENDING
-    assert stored_song.reason_code is None
-
-
-def test_only_the_decided_artist_is_left_out_of_the_deferred_cascade() -> None:
-    playlist_id = uuid4()
-    broadcast_artists = _ArtistsDecidedAfterRead()
-    identities = FakeBroadcastTrackIdentityRepository()
-    decided = _pending_artist(broadcast_artists, "UNKNOWN BAND XYZ", playlist_id)
-    deferred = _pending_artist(broadcast_artists, "ANOTHER UNKNOWN BAND", playlist_id)
-    decided_song = _identity(identities, decided.id, "Some Song")
-    deferred_song = _identity(identities, deferred.id, "Other Song")
-    broadcast_artists.decide_after_read[decided.id] = MatchStatus.MANUAL_MATCHED
-
-    match_artists_for_playlist(
-        playlist_id=playlist_id,
-        repos=_artist_repos(broadcast_artists, identities=identities),
-        mb_client=FakeMbClient(),
-    )
-
-    kept = identities.get_by_id(decided_song.id)
-    assert kept is not None
-    assert kept.match_status == MatchStatus.PENDING
-    moved = identities.get_by_id(deferred_song.id)
-    assert moved is not None
-    assert moved.match_status == MatchStatus.NEEDS_REVIEW
-    assert moved.reason_code == ReasonCode.DEFERRED_RETRY
-
-
-def test_artist_not_decided_mid_run_is_written_as_usual() -> None:
-    playlist_id = uuid4()
-    broadcast_artists = _ArtistsDecidedAfterRead()
-    links = FakeLogNameLinkRepository()
-    decided = _pending_artist(broadcast_artists, "UNKNOWN BAND XYZ", playlist_id)
-    untouched = _pending_artist(broadcast_artists, "METALLICA", playlist_id)
-    broadcast_artists.decide_after_read[decided.id] = MatchStatus.MANUAL_REJECTED
-
-    match_artists_for_playlist(
-        playlist_id=playlist_id,
-        repos=_artist_repos(broadcast_artists, catalog=_metallica_catalog(), links=links),
-        mb_client=FakeMbClient(),
-    )
-
-    stored = broadcast_artists.get_by_id(untouched.id)
-    assert stored is not None
-    assert stored.match_status == MatchStatus.AUTO_MATCHED
-    created = first_link(links, untouched.id)
-    assert created is not None
-    assert created.mbid == "mbid-metallica"
-
-
-# ---------------------------------------------------------------------------
 # G3: identity worker (all three write sites)
 # ---------------------------------------------------------------------------
 
@@ -449,7 +283,9 @@ def _library_file(path: str, title: str, work_id: str) -> LibraryFile:
 
 
 class _IdentityRun:
-    """One playlist, one Metallica artist, and rule-matched songs ready to auto-match."""
+    """One playlist, one Metallica artist, and songs ready to auto-match: each title is a
+    Metallica file's (Tier 2, the same name and title; phase 4.3 retired the mapping rules
+    that matched them before, S6)."""
 
     def __init__(self, *, register_artist: bool = True) -> None:
         self.playlist_id = uuid4()
@@ -457,7 +293,6 @@ class _IdentityRun:
         self.identities = _IdentitiesDecidedAfterRead()
         self.matches = FakeMatchRepository()
         self.files = FakeLibraryFileRepository()
-        self.rules = FakeMappingRuleRepository()
         self.files_by_title: dict[str, LibraryFile] = {}
         artist = BroadcastArtist(
             id=uuid4(), original_name="Metallica", normalized_name=normalize_artist("Metallica")
@@ -472,15 +307,6 @@ class _IdentityRun:
         library_file = _library_file(f"/music/metallica/{work_id}.flac", title, work_id)
         self.files.upsert(library_file)
         self.files_by_title[title] = library_file
-        self.rules.create(
-            MappingRule(
-                id=uuid4(),
-                source_pattern=identity.normalized_signature,
-                target_type=TargetType.LIBRARY_FILE,
-                target_id=library_file.file_path,
-                priority=10,
-            )
-        )
         return identity
 
     def run(self) -> list[str]:
@@ -491,7 +317,6 @@ class _IdentityRun:
                 broadcast_artist_repo=self.artists,
                 match_repo=self.matches,
                 library_file_repo=self.files,
-                rules_repo=self.rules,
                 catalog_repo=FakeArtistRepository(),
             ),
             mb_client=FakeMbClient(),

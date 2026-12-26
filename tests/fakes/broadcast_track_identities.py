@@ -4,6 +4,7 @@ from uuid import UUID
 
 from backend.domain.broadcast import BroadcastTrackIdentity
 from backend.domain.enums import MatchStatus, MatchTier, ReasonCode
+from backend.domain.matching import NAME_MATCHED_STATUSES
 from backend.repositories.broadcast_artists import BroadcastArtistRepository
 from backend.repositories.broadcast_track_identities import BroadcastTrackIdentityRepository
 
@@ -69,6 +70,24 @@ class FakeBroadcastTrackIdentityRepository(BroadcastTrackIdentityRepository):
             match_tier=tier,
             reason_code=reason_code,
             reason_detail=reason_detail,
+        )
+
+    def release_to_review(self, identity_id: UUID, held_detail: str) -> None:
+        identity = self._data.get(identity_id)
+        if identity is None:
+            return
+        # Mirrors Pg: a song held because its name is rejected keeps the hold (phase 4.3 R-1);
+        # any other goes back to review as LIBRARY_FILE_REMOVED (spec C2). Tier cleared.
+        held = (
+            identity.match_status == MatchStatus.NEEDS_REVIEW
+            and identity.reason_code == ReasonCode.NAME_REJECTED
+        )
+        self._data[identity_id] = replace(
+            identity,
+            match_status=MatchStatus.NEEDS_REVIEW,
+            match_tier=None,
+            reason_code=ReasonCode.NAME_REJECTED if held else ReasonCode.LIBRARY_FILE_REMOVED,
+            reason_detail=held_detail if held else None,
         )
 
     def update_match_status_if_pending(
@@ -167,13 +186,18 @@ class FakeBroadcastTrackIdentityRepository(BroadcastTrackIdentityRepository):
     def rewind_undecided(self, artist_ids: Collection[UUID] | None) -> int:
         # Mirrors Pg: undecided songs under those artists, whatever the artist's own status,
         # go to PENDING with tier and reason cleared. The fake holds no match rows; Pg keeps
-        # them. None means every artist; an empty collection means none.
+        # them. None means every artist; an empty collection means none. A song held for
+        # review because its name is rejected (NEEDS_REVIEW / NAME_REJECTED, phase 4.3 R-1)
+        # stays while its name is not matched; without the artists the fake cannot see the
+        # name, so it keeps every held song.
         wanted = None if artist_ids is None else set(artist_ids)
         rewound = 0
         for identity_id, identity in list(self._data.items()):
             if identity.match_status not in _UNDECIDED:
                 continue
             if wanted is not None and identity.broadcast_artist_id not in wanted:
+                continue
+            if self._held(identity):
                 continue
             self._data[identity_id] = replace(
                 identity,
@@ -184,6 +208,19 @@ class FakeBroadcastTrackIdentityRepository(BroadcastTrackIdentityRepository):
             )
             rewound += 1
         return rewound
+
+    def _held(self, identity: BroadcastTrackIdentity) -> bool:
+        """Held for review because its name is rejected, and that name is not matched."""
+        if (
+            identity.match_status != MatchStatus.NEEDS_REVIEW
+            or identity.reason_code != ReasonCode.NAME_REJECTED
+        ):
+            return False
+        if self._artists is None:
+            return True
+        artist = self._artists.get_by_id(identity.broadcast_artist_id)
+        # Tier 1 decides a matched name's held song (phase 4.3 R-1).
+        return artist is None or artist.match_status not in NAME_MATCHED_STATUSES
 
     def rewind_mb_unavailable(self) -> int:
         # Mirrors Pg: every NEEDS_REVIEW / MB_UNAVAILABLE song (deferred by a MusicBrainz

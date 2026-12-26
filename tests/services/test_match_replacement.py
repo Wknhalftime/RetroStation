@@ -30,7 +30,6 @@ from tests.fakes.artists import FakeArtistRepository
 from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
 from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.matches import FakeMatchRepository
 from tests.fakes.mb_client import FakeMbClient
 
@@ -139,7 +138,6 @@ class _Run:
                 broadcast_artist_repo=self.artists,
                 match_repo=self.matches,
                 library_file_repo=self.files,
-                rules_repo=FakeMappingRuleRepository(),
                 catalog_repo=FakeArtistRepository(),
             ),
             mb_client=FakeMbClient(),

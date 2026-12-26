@@ -312,8 +312,8 @@ export function MatcherBrowser() {
 
   // Shared resolve path for both MB and library artist search.
   // target_artist_id accepts either a MusicBrainz MBID or a local catalog UUID
-  // (the backend stores both forms in matches.target_id — see resolve_artist
-  // endpoint and artist_matching_service.py for the dual-form contract).
+  // (the backend stores both forms in matches.target_id — see the resolve_artist
+  // endpoint's docstring in backend/routers/matching.py for the dual-form contract).
   function handleResolveFromArtistSearch(targetId: string, label?: string) {
     if (!artistSearch) return;
     resolveArtist.mutate(

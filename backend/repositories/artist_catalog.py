@@ -27,8 +27,8 @@ class ArtistCatalogRepository(ABC):
 
     @abstractmethod
     def list_all(self) -> list[Artist]:
-        """Return all artists for fuzzy-matching in artist_matching_service, without the
-        unnamed stubs (a name still equal to the MBID, phase 1a S15)."""
+        """Return all artists, without the unnamed stubs (a name still equal to the MBID,
+        phase 1a S15)."""
         ...
 
     @abstractmethod

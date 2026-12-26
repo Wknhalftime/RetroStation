@@ -25,14 +25,12 @@ from backend.db.repositories.broadcast_stations import PgBroadcastStationReposit
 from backend.db.repositories.broadcast_track_identities import PgBroadcastTrackIdentityRepository
 from backend.db.repositories.library_files import PgLibraryFileRepository
 from backend.db.repositories.log_name_links import PgLogNameLinkRepository
-from backend.db.repositories.mapping_rules import PgMappingRuleRepository
 from backend.db.repositories.matches import PgMatchRepository
 from backend.db.repositories.recordings import PgRecordingRepository
 from backend.domain.broadcast import BroadcastStation
 from backend.domain.catalog import Recording
-from backend.domain.enums import EnrichmentStatus, TargetType
+from backend.domain.enums import EnrichmentStatus
 from backend.domain.library import AudioMetadata, LibraryFile
-from backend.domain.matching import MappingRule
 from backend.services.artist_matching_service import (
     ArtistMatchingRepos,
     match_artists_for_playlist,
@@ -45,18 +43,24 @@ from backend.services.ingestion_service import ingest_csv
 from backend.services.normalization import normalize_title
 from tests.fakes.mb_client import FakeMbClient
 from tests.integration.song_together_seed import credit_work
+from tests.linker_rig import credit_file, pg_linker_inputs, pin_link_gate, task_thresholds
 
 FIXTURE_PATH = Path(__file__).parent.parent / "fixtures" / "KAZR-FakeData.csv"
+METALLICA_ID = "artist-metallica-lib"
+METALLICA_MBID = "0a000000-0000-4000-8000-00000000e2e1"
 
 
 @pytest.mark.slow
-def test_library_pipeline_auto_match(migrated_db: str) -> None:
+def test_library_pipeline_auto_match(
+    migrated_db: str, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
     """Full pipeline: ingest → artist match → library file → identity match.
 
     After inserting a library file for the Metallica MBID that matches
     a known identity title from the KAZR fixture, at least one identity
     should be AUTO_MATCHED.
     """
+    pin_link_gate(monkeypatch, tmp_path / "link-harness", task_thresholds())
     with psycopg.connect(migrated_db, row_factory=dict_row) as conn:
         # --- Setup ---
         station = PgBroadcastStationRepository(conn).create(
@@ -89,37 +93,36 @@ def test_library_pipeline_auto_match(migrated_db: str) -> None:
         assert result.artists_created >= 100
 
         # --- Step 2: Artist matching ---
-        # Seed a mapping rule so METALLICA resolves via the local Tier-0 rule
-        # path (AUTO_MATCHED, MANUAL tier). After the broadcast-local-first
-        # change, MB is only consulted for likely-truncated names; "METALLICA"
-        # (9 chars) is non-truncated and would otherwise land in DEFERRED_RETRY.
-        # The rule is the cleanest way to give Metallica a stable target_id
-        # for the downstream identity-match assertions in this test.
-        rules_repo = PgMappingRuleRepository(conn)
-        rules_repo.create(
-            MappingRule(
-                id=uuid4(),
-                source_pattern="metallica",
-                target_type=TargetType.ARTIST,
-                target_id="mbid-metallica-lib",
-                priority=10,
-            )
+        # The artist stage is the linker (phase 4.3, S8), its gate pinned passing. Metallica
+        # is in the catalog, and a file of one of METALLICA's played titles credits it, so the
+        # linker's owned-song anchor links the name (C67). Another of its titles is the one
+        # this test's library file holds later.
+        metallica_titles = [
+            row["normalized_title"]
+            for row in conn.execute(
+                "SELECT DISTINCT li.normalized_title FROM track_identities li"
+                " JOIN broadcast_artists la ON la.id = li.broadcast_artist_id"
+                " WHERE la.normalized_name = 'metallica' ORDER BY li.normalized_title"
+            ).fetchall()
+        ]
+        assert len(metallica_titles) >= 2, "the fixture plays two Metallica titles"
+        anchor_title = metallica_titles[-1]
+        conn.execute(
+            "INSERT INTO artists (id, name, sort_name, normalized_name, mbid)"
+            " VALUES (%s, 'Metallica', 'Metallica', 'metallica', %s)",
+            (METALLICA_ID, METALLICA_MBID),
         )
-        # FakeMbClient is still passed to match_identities_for_playlist below,
-        # but its seeded responses are no longer consulted by the artist tier.
-        fake_mb = FakeMbClient({})
+        credit_file(conn, anchor_title, METALLICA_ID)
+        conn.commit()
 
         match_artists_for_playlist(
             playlist_id=playlist_id,
             repos=ArtistMatchingRepos(
                 broadcast_artist_repo=PgBroadcastArtistRepository(conn),
-                track_identity_repo=PgBroadcastTrackIdentityRepository(conn),
                 artist_repo=PgArtistRepository(conn),
-                match_repo=PgMatchRepository(conn),
-                rules_repo=rules_repo,
                 link_repo=PgLogNameLinkRepository(conn),
+                linker=pg_linker_inputs(conn),
             ),
-            mb_client=fake_mb,
         )
         conn.commit()
 
@@ -130,37 +133,35 @@ def test_library_pipeline_auto_match(migrated_db: str) -> None:
         assert len(metallica_rows) >= 1, "Metallica log_artist not found"
         metallica_log_id = metallica_rows[0]["id"]
 
-        # From phase 1a the matcher's link is a log_name_links row (to a stub of the rule's MBID).
+        # The linker's link is a log_name_links row to the catalog Metallica.
         artist_link_row = conn.execute(
-            "SELECT artist_id, mbid FROM log_name_links WHERE broadcast_artist_id = %s",
+            "SELECT artist_id, mbid, state FROM log_name_links WHERE broadcast_artist_id = %s",
             (metallica_log_id,),
         ).fetchone()
         assert artist_link_row is not None, "No link found for Metallica"
-        assert artist_link_row["mbid"] == "mbid-metallica-lib"
+        assert (artist_link_row["artist_id"], artist_link_row["state"]) == (
+            METALLICA_ID,
+            "active",
+        )
         linked_artist_id = artist_link_row["artist_id"]
 
-        # --- Step 3: Find a Metallica identity from the fixture ---
-        # Query for an identity belonging to Metallica to get the title
-        metallica_identities = conn.execute(
-            "SELECT li.original_title FROM track_identities li "
-            "WHERE li.broadcast_artist_id = %s LIMIT 5",
-            (metallica_log_id,),
-        ).fetchall()
-        assert len(metallica_identities) >= 1, "No identities found for Metallica"
-
-        # Use the first identity title to create a matching library file
-        target_title = metallica_identities[0]["original_title"]
+        # --- Step 3: A Metallica identity from the fixture, not the anchor's title ---
+        target_identity = conn.execute(
+            "SELECT li.id, li.original_title FROM track_identities li"
+            " WHERE li.broadcast_artist_id = %s AND li.normalized_title = %s LIMIT 1",
+            (metallica_log_id, metallica_titles[0]),
+        ).fetchone()
+        assert target_identity is not None, "No identities found for Metallica"
+        target_title = target_identity["original_title"]
 
         # --- Step 4: Insert canonical Artist + Work + Recording + library file ---
         # A match line's work is its file's work (3b PR 5b, S7), so the
         # auto-matcher can only report a work the file is on. Seed a real Work,
         # link the Recording to it, and set lib_file.work_id.
-        # The artist_matching rule above linked Metallica's broadcast row to
-        # "mbid-metallica-lib", which no catalog artist held, so the link
-        # points at a stub artist of that MBID (phase 1a S6).
-        # ResolvedArtistMbidStrategy reads the stub's mbid back as the real
-        # MBID and proceeds to the library lookup. The work goes on the stub:
-        # a performance of it credits the stub (a work's artists since S7).
+        # The linker linked Metallica's broadcast row to the catalog Metallica.
+        # ResolvedArtistMbidStrategy reads its MBID and proceeds to the library
+        # lookup. The work goes on it: a performance of it credits Metallica (a
+        # work's artists since S7).
         work_mbid = "mbid-work-" + uuid4().hex[:8]
         conn.execute(
             "INSERT INTO works (id, title) VALUES (%s, %s)",
@@ -188,7 +189,7 @@ def test_library_pipeline_auto_match(migrated_db: str) -> None:
             recording_id=recording_mbid,
             work_id=work_mbid,
             audio=AudioMetadata(
-                artist_mbid="mbid-metallica-lib",
+                artist_mbid=METALLICA_MBID,
                 track_title=normalize_title(target_title),
                 artist_name="Metallica",
                 normalized_artist_name="metallica",
@@ -205,11 +206,10 @@ def test_library_pipeline_auto_match(migrated_db: str) -> None:
                 broadcast_artist_repo=PgBroadcastArtistRepository(conn),
                 match_repo=PgMatchRepository(conn),
                 library_file_repo=PgLibraryFileRepository(conn),
-                rules_repo=PgMappingRuleRepository(conn),
                 catalog_repo=PgArtistRepository(conn),
                 link_repo=PgLogNameLinkRepository(conn),
             ),
-            mb_client=fake_mb,
+            mb_client=FakeMbClient({}),
         )
         conn.commit()
 
@@ -226,7 +226,8 @@ def test_library_pipeline_auto_match(migrated_db: str) -> None:
         match_row = conn.execute(
             "SELECT m.library_file_id FROM matches m "
             "JOIN track_identities li ON li.id = m.identity_id "
-            "WHERE li.match_status = 'auto_matched' LIMIT 1"
+            "WHERE li.match_status = 'auto_matched' AND li.id = %s",
+            (target_identity["id"],),
         ).fetchone()
         assert match_row is not None, "No match row found for AUTO_MATCHED identity"
         assert match_row["library_file_id"] == lib_file.id

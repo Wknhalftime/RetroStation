@@ -85,12 +85,6 @@ def test_format_override_fake_is_concrete() -> None:
     assert FakeFormatOverrideRepository() is not None
 
 
-def test_mapping_rule_fake_is_concrete() -> None:
-    from tests.fakes.mapping_rules import FakeMappingRuleRepository
-
-    assert FakeMappingRuleRepository() is not None
-
-
 def test_mb_cache_fake_is_concrete() -> None:
     from tests.fakes.musicbrainz_cache import FakeMusicBrainzCacheRepository
 

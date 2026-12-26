@@ -41,7 +41,6 @@ from tests.fakes.link_evidence import FakeLinkEvidenceRepository
 from tests.fakes.linker_decisions import FakeLinkerDecisionRepository
 from tests.fakes.log_name_links import FakeLogNameLinkRepository
 from tests.fakes.musicbrainz_cache import FakeMusicBrainzCacheRepository
-from tests.fakes.user_settings import FakeUserSettingRepository
 
 TAYLOR = "00000000-0000-4000-8000-000000000001"
 CARLY = "00000000-0000-4000-8000-000000000002"
@@ -98,7 +97,6 @@ class _World:
             evidence=self.evidence,
             cache=self.cache,
             decisions=FakeLinkerDecisionRepository(),
-            settings=FakeUserSettingRepository(),
             aliases=FakeArtistNameRepository(),
             thresholds=THRESHOLDS,
             run_id="d39-d40",

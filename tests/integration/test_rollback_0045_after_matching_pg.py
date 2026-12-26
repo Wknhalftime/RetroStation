@@ -3,7 +3,10 @@ review of PR 1).
 
 The locked ``test_link_demotion_pg.py`` rolls back straight after the migration. In use, a
 re-check rewinds every ``LINK_SUGGESTED`` name to pending and the matcher writes it again, in its
-own words; and the matcher suggests for names 0045 never touched. The rollback must still put a
+own words; and the matcher suggests for names 0045 never touched. From phase 4.3 the
+matcher is the linker (S8), its gate pinned passing here; NIRVANA's played title has a
+cached search with no recording, so the linker needn't wait for it and suggests both
+Nirvanas on their exact name. The rollback must still put a
 demoted name back, and leave no reason the code before 1c cannot read (its ``ReasonCode`` has
 neither ``LINK_SUGGESTED`` nor ``LINK_REMOVED``, and reading one raises).
 """
@@ -11,6 +14,7 @@ neither ``LINK_SUGGESTED`` nor ``LINK_REMOVED``, and reading one raises).
 from __future__ import annotations
 
 from datetime import UTC, datetime
+from pathlib import Path
 from typing import Any
 from uuid import UUID, uuid4
 
@@ -27,8 +31,6 @@ from backend.domain.enums import ReasonCode
 from backend.services.artist_matching_service import ArtistMatchingRepos, match_artists_for_playlist
 from backend.services.normalization import compute_normalized_signature
 from backend.services.repository_factory import RepositoryFactory
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
-from tests.fakes.mb_client import FakeMbClient
 from tests.integration.demotion_seed import (
     Conn,
     before_the_demotion,
@@ -38,6 +40,7 @@ from tests.integration.demotion_seed import (
     migrate,
     roll_back,
 )
+from tests.linker_rig import cache_search, pg_linker_inputs, pin_link_gate, task_thresholds
 
 pytestmark = pytest.mark.integration
 
@@ -82,13 +85,10 @@ def _match(conn: Conn, playlist_id: UUID) -> None:
         playlist_id=playlist_id,
         repos=ArtistMatchingRepos(
             broadcast_artist_repo=factory.broadcast_artists,
-            track_identity_repo=factory.broadcast_identities,
             artist_repo=factory.artists,
-            match_repo=factory.matches,
-            rules_repo=FakeMappingRuleRepository(),
             link_repo=PgLogNameLinkRepository(conn),
+            linker=pg_linker_inputs(conn),
         ),
-        mb_client=FakeMbClient(),
     )
 
 
@@ -109,16 +109,23 @@ def _links(conn: Conn, name_id: UUID) -> dict[str, tuple[str, str]]:
     return {row["artist_id"]: (row["state"], row["origin"]) for row in rows}
 
 
-def test_rollback_after_a_recheck_and_a_run(migrated_db: str) -> None:
+def test_rollback_after_a_recheck_and_a_run(
+    migrated_db: str, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    pin_link_gate(monkeypatch, tmp_path / "link-harness", task_thresholds())
     with before_the_demotion(migrated_db) as conn:
         architects = catalog_artist(conn, "Architects", str(uuid4()))
-        catalog_artist(conn, "Nirvana", str(uuid4()))
-        catalog_artist(conn, "Nirvana", str(uuid4()))
+        nirvanas = [catalog_artist(conn, "Nirvana", str(uuid4())) for _ in range(2)]
+        # The linker finds an exact name by its normalized form, which the seed leaves NULL.
+        conn.execute(
+            "UPDATE artists SET normalized_name = 'nirvana' WHERE id = ANY(%s)", (nirvanas,)
+        )
         demoted = log_name(conn, "ARCHITECTS UK")  # 86.9 against Architects: a suggestion again
         link(conn, demoted, architects, score=66.0)
         rewound_only = log_name(conn, "ARCHITECTS USA")
         link(conn, rewound_only, architects, score=62.0)
-        untouched = log_name(conn, "NIRVANA", "pending")  # 1c's matcher suggests both Nirvanas
+        untouched = log_name(conn, "NIRVANA", "pending")  # the linker suggests both Nirvanas
+        cache_search(conn, "NIRVANA", "Song", None)  # no recording: nothing to wait for
         migrate(conn)
         assert _state(conn, demoted)[1] == "LINK_SUGGESTED"
 

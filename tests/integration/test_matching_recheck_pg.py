@@ -31,7 +31,6 @@ from backend.db.repositories.broadcast_playlists import PgBroadcastPlaylistRepos
 from backend.db.repositories.broadcast_stations import PgBroadcastStationRepository
 from backend.db.repositories.broadcast_track_identities import PgBroadcastTrackIdentityRepository
 from backend.db.repositories.library_files import PgLibraryFileRepository
-from backend.db.repositories.mapping_rules import PgMappingRuleRepository
 from backend.db.repositories.matches import PgMatchRepository
 from backend.db.repositories.task_progress import PgTaskProgressRepository
 from backend.domain.broadcast import (
@@ -537,7 +536,6 @@ def test_rematching_a_rewound_song_to_its_kept_file_keeps_one_row(migrated_db: s
                 broadcast_artist_repo=PgBroadcastArtistRepository(conn),
                 match_repo=PgMatchRepository(conn),
                 library_file_repo=PgLibraryFileRepository(conn),
-                rules_repo=PgMappingRuleRepository(conn),
                 catalog_repo=PgArtistRepository(conn),
             ),
             mb_client=FakeMbClient(),

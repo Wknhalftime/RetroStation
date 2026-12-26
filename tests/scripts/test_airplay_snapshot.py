@@ -197,7 +197,9 @@ def test_every_section_on_seed(
     assert matches[str(world.first_song)]["file"] in {first, single}  # equal scores: either copy
     assert matches[str(world.second_song)] == {"status": "auto_matched", "file": second}
     assert matches[str(world.beta_hit)] == {"status": "auto_matched", "file": beta}
-    assert matches[str(world.unknown_song)] == {"status": "needs_review", "file": None}
+    # Phase 4.3 (ask 1, option A): GAMMA is no longer deferred, so the identity stage decides
+    # its line, which no file holds. Before, the deferral left it in review.
+    assert matches[str(world.unknown_song)] == {"status": "auto_rejected", "file": None}
     assert matches[str(world.unplayed)] == {"status": "pending", "file": None}
     assert matches[str(delta_song)] == {"status": "pending", "file": None}
 
@@ -259,9 +261,11 @@ def test_every_section_on_seed(
             {key},
         )
         assert entry["links"][key] in automatic
+    # Phase 4.3 (S9 as D8, E1): no name is deferred any more. GAMMA's played title has no
+    # cached search, so the linker leaves it waiting for MusicBrainz, with no link.
     assert names[str(world.gamma)] == {
         "status": "needs_review",
-        "reason": "DEFERRED_RETRY",
+        "reason": "WAITING_FOR_MUSICBRAINZ",
         "links": {},
     }
     assert names[str(world.delta)] == {

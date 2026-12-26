@@ -1,22 +1,20 @@
 """Phase 0b gate (SPEC 2026-10-28): the matching dry runs (S3, S4, S5, S6, E2, E3).
 
 ``scripts/dry_run_matching.py --dsn <db> --stage artist|identity --out <file>`` runs a matching
-stage's engines on every log name (artist) or on every line of a resolved name (identity),
-through the service functions the tasks call, and writes what each would decide. It never
-writes: one REPEATABLE READ, READ ONLY transaction, rolled back, and MusicBrainz is only its
-cache (``CacheOnlyMusicBrainzClient`` over ``ReadOnlyMusicBrainzCache``).
+stage on its population, through the service functions the tasks call, and writes what each
+would decide. It never writes: one REPEATABLE READ, READ ONLY transaction, rolled back, and
+MusicBrainz is only its cache (``CacheOnlyMusicBrainzClient`` over ``ReadOnlyMusicBrainzCache``).
 
-The file has the recorders' shape (``header``, ``sections``). The artist stage's sections are
-``artist-stage`` (log name id -> ``name``, ``status``, ``tier``, ``target``: ``artist_id`` and
-``mbid``, or null, ``score``, ``reason``) and ``artist-cache`` (``hits``, ``misses``); the
-identity stage's are ``identity-stage`` (line id -> ``status``, ``tier``, ``file``, ``score``,
-``reason``) and ``identity-cache``. ``file`` is the file the service would write as the line's
-match, so none for an auto_rejected line. A name whose MusicBrainz call misses the cache has
-status ``unavailable``. A cache miss counts as a live fetch the client never makes
-(``live_fetches``, as the production client counts calls past its cache). ``run(dsn, stage,
-hook=None)`` returns the same document; the hook is called with the stage's own connection after
-each step of the run, the first after the run's first read (``hook(step, conn)``). ``--compare``
-works as the snapshot's (S2).
+The file has the recorders' shape (``header``, ``sections``): ``<stage>-stage`` and
+``<stage>-cache`` (``hits``, ``misses``). From phase 4.3 the artist stage is the linker (S8, D1),
+and its entries and population are tests/scripts/test_dry_run_linker.py's; the old engines'
+entries retired with them. The identity stage's are ``identity-stage`` (line id -> ``status``,
+``tier``, ``file``, ``score``, ``reason``): ``file`` is the file the service would write as the
+line's match, so none for an auto_rejected line. A cache miss counts as a live fetch the client
+never makes (``live_fetches``, as the production client counts calls past its cache).
+``run(dsn, stage, hook=None)`` returns the same document; the hook is called with the stage's
+own connection after each step of the run, the first after the run's first read
+(``hook(step, conn)``). ``--compare`` works as the snapshot's (S2).
 
 Seeds go through the scan, the ingestion task, the routes and the matching tasks (``gate_world``).
 The MusicBrainz cache is filled by the production client, under its own keys, over a
@@ -47,10 +45,11 @@ from psycopg.rows import dict_row, tuple_row
 from backend.domain.matching import MusicBrainzUnavailableError
 from backend.domain.system import MusicBrainzCache
 from backend.repositories.musicbrainz_cache import MusicBrainzCacheRepository
-from backend.services import artist_matching_service, identity_matching_service, mb_client, mb_clock
+from backend.services import identity_matching_service, linker_service, mb_client, mb_clock
 from backend.services.recording_search import RecordingSearch
 from tests.integration import stream_seed as seed
 from tests.integration.missing_file_seed import full_scan
+from tests.linker_rig import cache_search
 from tests.scripts.gate_world import (
     Conn,
     catalog_artist,
@@ -62,7 +61,6 @@ from tests.scripts.gate_world import (
     production_client,
     production_client_factory,
     read_json,
-    refuse_network,
     resolve_name,
     run_artist_matching,
     run_identity_matching,
@@ -79,11 +77,10 @@ TRUNCATED_TARGET = "0b000000-0000-4000-8000-0000000000a2"
 LINE_BAND = "0b000000-0000-4000-8000-0000000000a3"
 RECORDING_B = "0b000000-0000-4000-8000-0000000000a4"
 HIT_TARGET = "0b000000-0000-4000-8000-0000000000a5"
+OTHER_ACT = "0b000000-0000-4000-8000-0000000000a6"
 # 30 characters ending mid-word: what a fixed-width log field leaves (is_likely_truncated).
 TRUNCATED = "TRUNCATED " + "X" * 20
 HIT_NAME = "LONGHIT " + "Y" * 22
-MISSED_NAME = "LONGMISS " + "Z" * 21
-NAME_FIELDS = ("status", "tier", "target", "score", "reason")
 LINE_FIELDS = ("status", "tier", "file", "score", "reason")
 
 
@@ -320,91 +317,6 @@ def scalar(conn: psycopg.Connection[Any], query: str) -> Any:
 # --- S3, S4 --------------------------------------------------------------------------------------
 
 
-def test_artist_stage_covers_every_name(
-    dry: Any,
-    conn: Conn,
-    client: TestClient,
-    bench: str,
-    tmp_path: Path,
-    monkeypatch: pytest.MonkeyPatch,
-    no_rate_limit: None,
-) -> None:
-    """S3: every log name gets the artist stage's decision, whatever its status; for the names
-    the task then matches, it decides exactly that."""
-    names = names_seed(conn, client, tmp_path)
-    production_client(conn, artist_answer, ttl_days=30).search_artist(TRUNCATED)
-    conn.commit()
-
-    doc = run_cli(dry, bench, "artist", tmp_path / "artist.json")
-
-    assert doc["header"]["stage"] == "artist"
-    stage = doc["sections"]["artist-stage"]
-    every = {str(r["id"]) for r in conn.execute("SELECT id FROM broadcast_artists").fetchall()}
-    assert set(stage) == every
-    assert stage[str(names.exact)]["name"] == "EXACT BAND"
-    mbid_artist = catalog_artist(client, "Mbid Band")
-    deferred = {
-        "status": "needs_review",
-        "tier": "unclassified",
-        "target": None,
-        "score": 0.0,
-        "reason": "DEFERRED_RETRY",
-    }
-    assert pick(stage[str(names.exact)], NAME_FIELDS) == {
-        "status": "auto_matched",
-        "tier": "normalization",
-        "target": {"artist_id": names.exact_artist, "mbid": None},
-        "score": 100.0,
-        "reason": None,
-    }
-    assert pick(stage[str(names.mbid)], NAME_FIELDS) == {
-        "status": "auto_matched",
-        "tier": "normalization",
-        "target": {"artist_id": mbid_artist["id"], "mbid": mbid_artist["mbid"]},
-        "score": 100.0,
-        "reason": None,
-    }
-    assert pick(stage[str(names.nobody)], NAME_FIELDS) == deferred
-    assert pick(stage[str(names.truncated)], NAME_FIELDS) == {
-        "status": "auto_matched",
-        "tier": "musicbrainz_api",
-        "target": {"artist_id": None, "mbid": TRUNCATED_TARGET},
-        "score": 100.0,
-        "reason": None,
-    }
-    # the engines' decision, not the stored one: nothing local holds these names
-    assert pick(stage[str(names.hand)], NAME_FIELDS) == deferred
-    assert pick(stage[str(names.rejected)], NAME_FIELDS) == deferred
-    assert doc["sections"]["artist-cache"] == {"hits": 1, "misses": 0}
-
-    run_artist_matching(
-        monkeypatch, names.playlist, production_client_factory(refuse_network, ttl_days=30)
-    )
-    for name in (names.exact, names.mbid, names.nobody, names.truncated):
-        stored = conn.execute(
-            "SELECT match_status, reason_code FROM broadcast_artists WHERE id = %s", (name,)
-        ).fetchone()
-        assert stored is not None
-        assert (stored["match_status"], stored["reason_code"]) == (
-            stage[str(name)]["status"],
-            stage[str(name)]["reason"],
-        )
-
-    # The task put MusicBrainz's act in the catalog, with its MBID: a log name of exactly that
-    # name now links to it locally, by MBID.
-    ingest(conn, seed.station(conn, "AC"), [("ZEBRA QUARTET", "Z", f"{DAY} 13:00:00")], "zq")
-    zebra = catalog_artist(client, "Zebra Quartet")
-    assert zebra["mbid"] == TRUNCATED_TARGET
-    again = run_cli(dry, bench, "artist", tmp_path / "again.json")["sections"]["artist-stage"]
-    assert pick(again[str(name_id(conn, "ZEBRA QUARTET"))], NAME_FIELDS) == {
-        "status": "auto_matched",
-        "tier": "normalization",
-        "target": {"artist_id": zebra["id"], "mbid": TRUNCATED_TARGET},
-        "score": 100.0,
-        "reason": None,
-    }
-
-
 def test_identity_stage_covers_every_line(
     dry: Any,
     conn: Conn,
@@ -565,15 +477,19 @@ def test_hit_uses_production_key_and_ignores_expiry(
     monkeypatch: pytest.MonkeyPatch,
     no_rate_limit: None,
 ) -> None:
-    """S5, E2: rows the tasks' own client wrote, under its own keys, are hits for the dry run
-    even after they expired, and stay as they were."""
-    names = names_seed(conn, client, tmp_path)
-    run_artist_matching(
-        monkeypatch, names.playlist, production_client_factory(artist_answer, ttl_days=-1)
-    )
+    """S5, E2: rows the identity task's own client wrote, under its own keys, are hits for the
+    dry run even after they expired, and stay as they were. The artist stage's dry run (the
+    linker's, phase 4.3) likewise reads OTHER ACT's name + title search, cached under the key
+    the 4.1 fill writes and expired (the task's own cache would skip it): one hit, no miss, so
+    the linker decides the name from it, and touches no network either."""
     lines = lines_seed(conn, client, tmp_path)
     run_identity_matching(
         monkeypatch, lines.playlist, production_client_factory(recording_answer, ttl_days=-1)
+    )
+    cache_search(conn, "OTHER ACT", "LONE SONG", OTHER_ACT, "Other Act")
+    conn.execute(
+        "UPDATE mb_cache SET expires_at = now() - interval '1 day'"
+        " WHERE entity_type = 'recording-name-title'"
     )
     cached = {
         r["cache_key"]: r["expires_at"]
@@ -584,16 +500,24 @@ def test_hit_uses_production_key_and_ignores_expiry(
     conn.commit()
 
     with network_guard(monkeypatch) as touched:
-        artist = run_cli(dry, bench, "artist", tmp_path / "artist.json")
         identity = run_cli(dry, bench, "identity", tmp_path / "identity.json")
+        artist = run_cli(dry, bench, "artist", tmp_path / "artist.json")
 
     assert touched == []
-    truncated = artist["sections"]["artist-stage"][str(names.truncated)]
-    assert (truncated["status"], truncated["tier"], truncated["target"]["mbid"]) == (
-        "auto_matched",
-        "musicbrainz_api",
-        TRUNCATED_TARGET,
-    )
+    # The seed's one pending log name, OTHER ACT, played one title, whose name + title search
+    # is cached, though expired: one hit, no miss and no request. Its one recording credits
+    # Other Act, a suggestion, so the name goes to review with it (were the row skipped, the
+    # name would wait, as in the next case).
+    [entry] = artist["sections"]["artist-stage"].values()
+    assert pick(entry, ("name", "status", "reason", "target")) == {
+        "name": "OTHER ACT",
+        "status": "needs_review",
+        "reason": "LINK_SUGGESTED",
+        "target": None,
+    }
+    assert [(d["kind"], d["key"], d["name"]) for d in entry["decisions"]] == [
+        ("suggest", f"mbid:{OTHER_ACT}", "Other Act")
+    ]
     assert artist["sections"]["artist-cache"] == {"hits": 1, "misses": 0}
     song_b = identity["sections"]["identity-stage"][str(lines.song_b)]
     assert pick(song_b, ("status", "tier", "file")) == {
@@ -622,20 +546,10 @@ def test_one_miss_changes_nothing_else(
     monkeypatch: pytest.MonkeyPatch,
     no_rate_limit: None,
 ) -> None:
-    """E2: a cache miss is "unavailable" for that call only; the next name and line are
-    unaffected, an expired entry is used, and the network is never touched (a guard client).
-    Eight misses in a row cut nothing off (``RecordingSearch`` has no cut-off here), and one
-    name's miss leaves the rest of the stage running (the artist search map is empty)."""
-    names = names_seed(conn, client, tmp_path)
-    station = seed.station(conn, "AC")
-    ingest(
-        conn,
-        station,
-        [(HIT_NAME, "HIT SONG", f"{DAY} 11:00:00"), (MISSED_NAME, "MISS SONG", f"{DAY} 11:04:00")],
-        "e2-names",
-    )
-    production_client(conn, artist_answer, ttl_days=-1).search_artist(HIT_NAME)
-    conn.commit()
+    """E2: a cache miss is "unavailable" for that call only; the next line is unaffected, an
+    expired entry is used, and the network is never touched (a guard client), by the artist
+    stage's dry run (the linker's) either. Eight misses in a
+    row cut nothing off (``RecordingSearch`` has no cut-off here)."""
     lines = lines_seed(conn, client, tmp_path)
     more = ingest(
         conn,
@@ -660,22 +574,15 @@ def test_one_miss_changes_nothing_else(
 
     with network_guard(monkeypatch) as touched, monkeypatch.context() as patch:
         patch.setattr(RecordingSearch, "__init__", recording_init)
-        artist = run_cli(dry, bench, "artist", tmp_path / "artist.json")
         identity = run_cli(dry, bench, "identity", tmp_path / "identity.json")
+        artist = run_cli(dry, bench, "artist", tmp_path / "artist.json")
 
     assert touched == []
-    by_name = artist["sections"]["artist-stage"]
-    assert by_name[str(name_id(conn, MISSED_NAME))]["status"] == "unavailable"
-    assert by_name[str(names.truncated)]["status"] == "unavailable"  # not cached in this test
-    hit = by_name[str(name_id(conn, HIT_NAME))]
-    assert (hit["status"], hit["tier"], hit["target"]["mbid"]) == (
-        "auto_matched",
-        "musicbrainz_api",
-        HIT_TARGET,
-    )
-    assert by_name[str(names.exact)]["status"] == "auto_matched"
-    assert artist["sections"]["artist-cache"] == {"hits": 1, "misses": 2}
-
+    # The seed's one pending log name, OTHER ACT, waits for its name + title search, which
+    # the cache lacks: one miss, and no request.
+    [waiting] = artist["sections"]["artist-stage"].values()
+    assert (waiting["name"], waiting["reason"]) == ("OTHER ACT", "WAITING_FOR_MUSICBRAINZ")
+    assert artist["sections"]["artist-cache"] == {"hits": 0, "misses": 1}
     by_line = identity["sections"]["identity-stage"]
     assert pick(by_line[str(lines.song_b)], ("status", "tier", "file")) == {
         "status": "auto_matched",
@@ -785,15 +692,14 @@ def test_compare_checks_the_cache_counts(
 # --- S6 ------------------------------------------------------------------------------------------
 
 SERVICE_STEPS: dict[str, Any] = {
-    "build_local_artist_engine": artist_matching_service,
-    "build_mb_artist_engine": artist_matching_service,
-    "resolve_one_name": artist_matching_service,
     "build_identity_engine": identity_matching_service,
     "resolve_one_line": identity_matching_service,
     "load_exclusions": identity_matching_service,
     "group_by_artist": identity_matching_service,
 }
-BUILDERS = ("build_local_artist_engine", "build_mb_artist_engine", "build_identity_engine")
+BUILDERS = ("build_identity_engine",)
+# The artist stage's per-name step (phase 4.3: the linker's), for the dry run and the task.
+ARTIST_STEPS: dict[str, Any] = {"plan_name": linker_service}
 
 
 @contextmanager
@@ -821,22 +727,30 @@ def test_uses_the_service_functions(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    """S6: the per-name and per-line steps and the engine builders are public, the builders
-    take one dataclass of inputs, and the dry run and the tasks both go through them."""
+    """S6: the per-line steps and the engine builder are public, the builder takes one
+    dataclass of inputs, and the dry run and the identity task both go through them. The artist
+    stage's dry run and the artist task both go through the linker's own ``plan_name``."""
     codes = {name: getattr(module, name).__code__ for name, module in SERVICE_STEPS.items()}
     for name in BUILDERS:
         builder = getattr(SERVICE_STEPS[name], name)
         first = next(iter(inspect.signature(builder).parameters))
         assert dataclasses.is_dataclass(typing.get_type_hints(builder)[first]), name
 
-    calm = calm_seed(conn, client, tmp_path)  # ARTIST: no act, so the MusicBrainz phase runs
+    calm = calm_seed(conn, client, tmp_path)
 
     with code_called() as seen:
-        dry.run(bench, "artist")
         dry.run(bench, "identity")
     assert {name for name, code in codes.items() if code in seen} == set(codes)
 
     with code_called() as seen:
-        run_artist_matching(monkeypatch, calm.playlist, None)
         run_identity_matching(monkeypatch, calm.playlist, None)
     assert {name for name, code in codes.items() if code in seen} == set(codes)
+
+    steps = {name: getattr(module, name).__code__ for name, module in ARTIST_STEPS.items()}
+    with code_called() as seen:
+        dry.run(bench, "artist")
+    assert {name for name, code in steps.items() if code in seen} == set(steps)
+
+    with code_called() as seen:
+        run_artist_matching(monkeypatch, calm.playlist, None)
+    assert {name for name, code in steps.items() if code in seen} == set(steps)

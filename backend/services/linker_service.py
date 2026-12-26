@@ -18,10 +18,10 @@ through ``LogNameLinkService.plan_answer``, which only reads. It returns the pla
 - **A wait (E1, D14):** a name whose needed search isn't cached writes nothing but
   ``WAITING_FOR_MUSICBRAINZ``, with no detail, so the Resolution Center says its words.
 - **Nothing found:** ``NO_CANDIDATES``. Neither starts a cascade.
-- **A rejected pair (C19):** a link to it is held back with ``LINK_REJECTED``, as today's stage
-  holds one; the link service keeps 2a's D7, placeholders (C7) and manual pairs (C18).
-- **The mode (D5, D16):** ``linker_mode`` reads the ``artist_linker`` row; ``linker`` counts only
-  while the gate passes at the run's thresholds (``link_gate``); else the linker dry-runs.
+- **A rejected pair (C19):** a link to it is held back with ``LINK_REJECTED``, as the old stage
+  held one; the link service keeps 2a's D7, placeholders (C7) and manual pairs (C18).
+- **The gate (D1, D16):** the linker writes only while the gate passes at the run's thresholds
+  (``link_gate``); else it records its decisions and writes nothing else (phase 4.3, AUD-R120).
 """
 
 from __future__ import annotations
@@ -33,14 +33,12 @@ from typing import cast
 from backend.domain.broadcast import BroadcastArtist
 from backend.domain.enums import (
     ArtistNameSource,
-    LinkerMode,
     LinkKind,
     MatchStatus,
     MatchTier,
     ReasonCode,
 )
 from backend.domain.linking import (
-    ARTIST_LINKER_SETTING,
     Candidate,
     Credit,
     Decision,
@@ -58,8 +56,6 @@ from backend.repositories.artist_names import ArtistNameRepository
 from backend.repositories.link_evidence import LinkEvidenceRepository
 from backend.repositories.linker_decisions import LinkerDecisionRepository
 from backend.repositories.musicbrainz_cache import MusicBrainzCacheRepository
-from backend.repositories.user_settings import UserSettingRepository
-from backend.services import link_gate
 from backend.services.link_evidence import EvidenceSources, gather_evidence
 from backend.services.log_name_link_service import (
     AnswerPlan,
@@ -85,19 +81,9 @@ class LinkerInputs:
     evidence: LinkEvidenceRepository
     cache: MusicBrainzCacheRepository
     decisions: LinkerDecisionRepository
-    settings: UserSettingRepository
     aliases: ArtistNameRepository
     thresholds: LinkingThresholds
     run_id: str | None = None
-
-
-def linker_mode(settings: UserSettingRepository, thresholds: LinkingThresholds) -> LinkerMode:
-    """``linker`` only for a ``linker`` row while the gate passes at *thresholds* (D16); every
-    other row, or none, reads ``dry_run`` (D5)."""
-    found = settings.get(ARTIST_LINKER_SETTING)
-    if found is None or found.value != LinkerMode.LINKER.value:
-        return LinkerMode.DRY_RUN
-    return LinkerMode.LINKER if link_gate.harness_passed(thresholds) else LinkerMode.DRY_RUN
 
 
 @dataclass(frozen=True)
@@ -207,7 +193,7 @@ def _written_active(decision: Decision, decisions: Sequence[Decision]) -> bool:
 def _hold_back_rejected(
     name: BroadcastArtist, answer: MatcherAnswer, links: LogNameLinkService
 ) -> MatcherAnswer:
-    """C7 then C19 (1c S5, 1b S4), in today's stage's order (``hold_back_refused_link``): a
+    """C7 then C19 (1c S5, 1b S4), in the old stage's order: a
     target that names a special-purpose artist, then one whose pair the curator rejected, is
     taken out of the links and the suggestions alike, and the status is worked out again from
     what is left. When nothing is left the name waits in review with the reason the first

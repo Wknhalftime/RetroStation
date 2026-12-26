@@ -2,8 +2,9 @@
 
 D3: rejecting a suggestion rules out that (song, work) pair. The matcher skips each rejected file
 and every candidate CURRENTLY in the same work as a rejected file. That holds at every candidate
-source (Step A artist MBID, Step B MB recording search, Step C name fallback, Tier 2 fuzzy) and for
-mapping rules. The runner-up stays eligible, and the work stays open for other songs.
+source (Step A artist MBID, Step B MB recording search, Step C name fallback, Tier 2 fuzzy). The
+runner-up stays eligible, and the work stays open for other songs. Phase 4.3 retired the mapping
+rules and their cases (S6).
 """
 
 from __future__ import annotations
@@ -13,12 +14,11 @@ from uuid import UUID, uuid4
 import pytest
 
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
-from backend.domain.enums import EnrichmentStatus, MatchStatus, MatchTier, ReasonCode, TargetType
+from backend.domain.enums import EnrichmentStatus, MatchStatus, MatchTier, ReasonCode
 from backend.domain.library import AudioMetadata, LibraryFile
-from backend.domain.matching import NO_EXCLUSIONS, CandidateExclusions, MappingRule
+from backend.domain.matching import NO_EXCLUSIONS, CandidateExclusions
 from backend.services.identity_matching_service import (
     BroadcastToLocalStrategy,
-    IdentityMappingRuleStrategy,
     IdentityMatchingRepos,
     ResolvedArtistMbidStrategy,
     match_identities_for_playlist,
@@ -34,7 +34,6 @@ from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
 from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
 from tests.fakes.log_name_links import FakeLogNameLinkRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.matches import FakeMatchRepository
 from tests.fakes.mb_client import FakeMbClient
 from tests.matching_seed import seed_link
@@ -295,50 +294,6 @@ def test_resolved_artist_with_every_candidate_rejected_auto_rejects_without_sugg
     assert result.reason_code == ReasonCode.NO_LOCAL_FILES
 
 
-# --- Mapping rules -----------------------------------------------------------------------------
-
-
-def _rule(song: BroadcastTrackIdentity, target: LibraryFile, priority: int) -> MappingRule:
-    return MappingRule(
-        id=uuid4(),
-        source_pattern=song.normalized_signature,
-        target_type=TargetType.LIBRARY_FILE,
-        target_id=target.file_path,
-        priority=priority,
-    )
-
-
-def test_a_rule_pointing_at_a_rejected_work_is_skipped_for_the_next_rule() -> None:
-    artist = _artist()
-    rejected = _file(TITLE, "w1")
-    sibling = _file(TITLE, "w1")
-    allowed = _file(TITLE, "w2")
-    song = _song(artist, rejected=(rejected.id,))
-    strategy = IdentityMappingRuleStrategy(
-        [_rule(song, rejected, 20), _rule(song, sibling, 15), _rule(song, allowed, 10)],
-        _files(rejected, sibling, allowed),
-        exclusions_by_identity=_rejecting(song, rejected),
-    )
-
-    result = strategy.apply(song, artist)
-
-    assert result is not None
-    assert result.library_file_id == allowed.id
-
-
-def test_a_rule_whose_only_target_is_rejected_falls_through() -> None:
-    artist = _artist()
-    rejected = _file(TITLE, "w1")
-    song = _song(artist, rejected=(rejected.id,))
-    strategy = IdentityMappingRuleStrategy(
-        [_rule(song, rejected, 10)],
-        _files(rejected),
-        exclusions_by_identity=_rejecting(song, rejected),
-    )
-
-    assert strategy.apply(song, artist) is None
-
-
 # --- Orchestration: rejections are loaded once, by CURRENT work ------------------------------
 
 
@@ -360,7 +315,6 @@ def _run(
     matches: FakeMatchRepository | None = None,
     links: FakeLogNameLinkRepository | None = None,
     catalog: FakeArtistRepository | None = None,
-    rules: list[MappingRule] | None = None,
     more_songs: tuple[BroadcastTrackIdentity, ...] = (),
 ) -> FakeMatchRepository:
     playlist_id = uuid4()
@@ -372,10 +326,6 @@ def _run(
         identities.register_playlist_identity(playlist_id, pending.id)
     if matches is None:
         matches = FakeMatchRepository()
-    rules_repo = FakeMappingRuleRepository()
-    if rules:
-        for rule in rules:
-            rules_repo.create(rule)
     match_identities_for_playlist(
         playlist_id=playlist_id,
         repos=IdentityMatchingRepos(
@@ -383,7 +333,6 @@ def _run(
             broadcast_artist_repo=artists,
             match_repo=matches,
             library_file_repo=files,
-            rules_repo=rules_repo,
             catalog_repo=catalog or FakeArtistRepository(),
             link_repo=links,
         ),
@@ -486,22 +435,3 @@ def test_orchestrated_resolved_artist_with_rejections() -> None:
     created = matches.get_by_identity(song.id)
     assert created is not None
     assert created.library_file_id == runner.id
-
-
-def test_orchestrated_mapping_rules_with_rejections() -> None:
-    """Full match_identities_for_playlist flow: rules, rejected work excluded."""
-    artist = _artist()
-    rejected = _file(TITLE, "w1")
-    allowed = _file(TITLE, "w2")
-    files = FakeLibraryFileRepository()
-    files.upsert(rejected)
-    files.upsert(allowed)
-    song = _song(artist, rejected=(rejected.id,))
-    rule_rejected = _rule(song, rejected, 20)
-    rule_allowed = _rule(song, allowed, 10)
-
-    matches = _run(song, artist, files, rules=[rule_rejected, rule_allowed])
-
-    created = matches.get_by_identity(song.id)
-    assert created is not None
-    assert created.library_file_id == allowed.id

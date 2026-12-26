@@ -1,13 +1,13 @@
-"""The linker on PostgreSQL (artist model phase 4.2 PR 2, SPEC S4, S5, E1, E2; D2, D5; design
-C16, C30, C36; AUD-R018; migration 0059).
+"""The linker on PostgreSQL (artist model phase 4.2 PR 2, SPEC S4, S5, E1, E2; D2; design C30,
+C36; AUD-R018; migration 0059).
 
 ``artist_matching_task`` runs here for real, on the test database, its one hand-off (identity
-matching) recorded instead of queued:
+matching) recorded instead of queued. From phase 4.3 the stage is the linker, with no setting
+(D1), and it writes only while the harness gate holds, which every test here pins; the run
+with a failing gate is tests/integration/test_linker_always_on_pg.py:
 
-- with no ``artist_linker`` row (D5) the linker dry-runs: it records its decisions in
-  ``linker_decisions`` and links nothing, and today's stage writes as before (C16);
-- with the row at ``linker``, the linker writes: an evidence link (tier ``evidence``, evidence
-  v1, which 0044's CHECK takes), the name's status from its links (C36), and its decisions;
+- the linker writes an evidence link (tier ``evidence``, evidence v1, which 0044's CHECK
+  takes), the name's status from its links (C36), and its decisions;
 - E2 (AUD-R018): a name the curator decides while the linker runs keeps the curator's decision.
   The linker's guarded status write fails, so it writes no link either;
 - D2: a name that isn't pending is never written. The re-check's rewind decides what is pending,
@@ -39,15 +39,11 @@ from backend.config import get_settings
 from backend.db.repositories.artist_names import PgArtistNameRepository
 from backend.db.repositories.artists import PgArtistRepository
 from backend.db.repositories.broadcast_artists import PgBroadcastArtistRepository
-from backend.db.repositories.broadcast_track_identities import PgBroadcastTrackIdentityRepository
 from backend.db.repositories.link_evidence import PgLinkEvidenceRepository
 from backend.db.repositories.linker_decisions import PgLinkerDecisionRepository
 from backend.db.repositories.log_name_links import PgLogNameLinkRepository
 from backend.db.repositories.log_name_placeholders import PgLogNamePlaceholderRepository
-from backend.db.repositories.mapping_rules import PgMappingRuleRepository
-from backend.db.repositories.matches import PgMatchRepository
 from backend.db.repositories.musicbrainz_cache import PgMusicBrainzCacheRepository
-from backend.db.repositories.user_settings import PgUserSettingRepository
 from backend.domain.linking import LinkingThresholds, PlayedTitle
 from backend.services import link_gate
 from backend.services.artist_matching_service import (
@@ -58,7 +54,6 @@ from backend.services.linker_service import LinkerInputs
 from backend.services.log_name_link_service import LogNameLinkService
 from backend.services.normalization import normalize_artist
 from backend.services.repository_factory import build_thresholds
-from tests.fakes.mb_client import FakeMbClient
 
 type Conn = psycopg.Connection[DictRow]
 
@@ -74,8 +69,8 @@ def _current() -> LinkingThresholds:
 
 @pytest.fixture(autouse=True)
 def passing_gate(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    """D16: a stored ``linker`` runs the linker only while the newest harness report passes at
-    the run's thresholds, with no named case failing; here it does."""
+    """D16, phase 4.3 D1: the linker writes only while the newest harness report passes at the
+    run's thresholds, with no named case failing; here it does."""
     folder = tmp_path / "link-harness"
     folder.mkdir()
     doc = {
@@ -179,11 +174,6 @@ class _Seed:
             )
         return name_id
 
-    def setting(self, value: str) -> None:
-        self.conn.execute(
-            "INSERT INTO user_settings (key, value) VALUES ('artist_linker', %s)", (value,)
-        )
-
     # --- reading ------------------------------------------------------------------------------
 
     def status(self, name_id: UUID) -> tuple[str, str | None]:
@@ -230,40 +220,12 @@ def _run_task(seed: _Seed) -> None:
     artist_matching_task.call_local(str(seed.playlist_id))
 
 
-def test_the_task_dry_runs_by_default(seed: _Seed, task: MagicMock) -> None:
-    """S5, D5, C16: no row, so today's stage links PRINCE by its exact name, and the linker
-    only records the link its anchor would make, with its evidence; the identity stage is
-    handed on."""
-    prince = seed.artist("Prince", PRINCE)
-    seed.file("Purple Rain", prince)
-    name_id = seed.name("PRINCE", "Purple Rain")
-
-    _run_task(seed)
-
-    [link] = seed.links(name_id)
-    assert (link["artist_id"], link["state"], link["evidence"]["tier"]) == (
-        prince,
-        "active",
-        "normalization",
-    )
-    assert seed.status(name_id) == ("auto_matched", None)
-    [decision] = seed.decisions(name_id)
-    assert (decision["decision"], decision["target_key"], decision["target_name"]) == (
-        "link",
-        f"mbid:{PRINCE}",
-        "Prince",
-    )
-    assert (decision["run_id"], decision["evidence"]["version"]) == (None, 1)
-    task.assert_called_once_with(str(seed.playlist_id))
-
-
-def test_the_task_links_with_the_setting_at_linker(seed: _Seed, task: MagicMock) -> None:
+def test_the_task_links(seed: _Seed, task: MagicMock) -> None:
     """S4, C30, C36: the anchor links PRINCE through his file of a played title; the link is
     automatic, tier evidence, evidence v1, and the name is auto_matched."""
     prince = seed.artist("Prince", PRINCE)
     seed.file("Purple Rain", prince)
     name_id = seed.name("PRINCE", "Purple Rain")
-    seed.setting("linker")
 
     _run_task(seed)
 
@@ -305,7 +267,6 @@ def test_user_wins(seed: _Seed, migrated_db: str) -> None:
     other = seed.artist("Prince Buster", "0a000000-0000-4000-8000-0000000000b2")
     seed.file("Purple Rain", prince)
     name_id = seed.name("PRINCE", "Purple Rain")
-    seed.setting("linker")
 
     with (
         psycopg.connect(migrated_db, row_factory=dict_row) as conn,
@@ -315,22 +276,17 @@ def test_user_wins(seed: _Seed, migrated_db: str) -> None:
             playlist_id=seed.playlist_id,
             repos=ArtistMatchingRepos(
                 broadcast_artist_repo=PgBroadcastArtistRepository(conn),
-                track_identity_repo=PgBroadcastTrackIdentityRepository(conn),
                 artist_repo=PgArtistRepository(conn),
-                match_repo=PgMatchRepository(conn),
-                rules_repo=PgMappingRuleRepository(conn),
                 link_repo=PgLogNameLinkRepository(conn),
                 placeholders=PgLogNamePlaceholderRepository(conn),
                 linker=LinkerInputs(
                     evidence=_CuratorDecidesMidRun(conn, curator, name_id, other),
                     cache=PgMusicBrainzCacheRepository(conn),
                     decisions=PgLinkerDecisionRepository(conn),
-                    settings=PgUserSettingRepository(conn),
                     aliases=PgArtistNameRepository(conn),
                     thresholds=_current(),
                 ),
             ),
-            mb_client=FakeMbClient(),
         )
         conn.commit()
 
@@ -350,7 +306,6 @@ def test_a_name_that_is_not_pending_is_never_written(seed: _Seed, task: MagicMoc
     madonna = seed.artist("Madonna", "0a000000-0000-4000-8000-0000000000b3")
     seed.file("Vogue", madonna)
     pending = seed.name("MADONNA", "Vogue")
-    seed.setting("linker")
 
     _run_task(seed)
 
@@ -364,7 +319,6 @@ def test_a_name_waits_for_its_search_on_postgres(seed: _Seed, task: MagicMock) -
     """E1: nothing local and no cached search: WAITING_FOR_MUSICBRAINZ, and its line stays
     pending (no cascade)."""
     name_id = seed.name("BLUE OYSTER CULT", "Burnin' for You")
-    seed.setting("linker")
 
     _run_task(seed)
 

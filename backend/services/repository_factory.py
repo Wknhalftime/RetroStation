@@ -32,7 +32,6 @@ from backend.db.repositories.library_suggestions import PgLibrarySuggestionRepos
 from backend.db.repositories.link_check import PgLinkCheckRepository
 from backend.db.repositories.log_name_links import PgLogNameLinkRepository
 from backend.db.repositories.log_name_placeholders import PgLogNamePlaceholderRepository
-from backend.db.repositories.mapping_rules import PgMappingRuleRepository
 from backend.db.repositories.matches import PgMatchRepository
 from backend.db.repositories.mb_cache_listing import PgMusicBrainzCacheListing
 from backend.db.repositories.merge_list import PgMergeListRepository
@@ -134,7 +133,6 @@ class CatalogRepos:
 class SystemRepos:
     """System/infrastructure repositories."""
 
-    mapping_rules: PgMappingRuleRepository
     task_progress: PgTaskProgressRepository
     musicbrainz_cache: PgMusicBrainzCacheRepository
     user_settings: PgUserSettingRepository
@@ -201,7 +199,6 @@ class RepositoryFactory:
             log_name_links=PgLogNameLinkRepository(conn),
         )
         self.system = SystemRepos(
-            mapping_rules=PgMappingRuleRepository(conn),
             task_progress=PgTaskProgressRepository(conn),
             musicbrainz_cache=PgMusicBrainzCacheRepository(conn),
             user_settings=PgUserSettingRepository(conn),
@@ -253,7 +250,6 @@ class RepositoryFactory:
         self.library_quarantine = self.library.quarantine
         self.format_overrides = self.library.format_overrides
         self.missing_files = self.library.missing_files
-        self.mapping_rules = self.system.mapping_rules
         self.task_progress = self.system.task_progress
         self.musicbrainz_cache = self.system.musicbrainz_cache
         self.user_settings = self.system.user_settings

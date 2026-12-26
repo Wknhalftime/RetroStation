@@ -23,7 +23,6 @@ _REPOS = (
     "PgBroadcastArtistRepository",
     "PgMatchRepository",
     "PgLibraryFileRepository",
-    "PgMappingRuleRepository",
     "PgArtistRepository",
 )
 

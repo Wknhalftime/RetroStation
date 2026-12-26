@@ -1,12 +1,15 @@
 """The gate's artist dry run refuses placeholders as the artist matching task does (artist model
 phase 1c, SPEC S5, S6, E3; phase 0b's rule that a dry run decides what the task would).
 
-``scripts/dry_run_matching.py --stage artist`` records, for every log name, the decision the
-artist stage's engines and refusals make. For a name on the not-an-artist list, and for a name
-whose answer is a special-purpose artist, it records the refusal the task then writes
-(``needs_review`` / ``NO_CANDIDATES``), so the gate's compare shows what the task will do. The
-seeds go through the scan, the ingestion task and the Not an artist route; the task runs after
-the dry run, on the same database.
+``scripts/dry_run_matching.py --stage artist`` records, for every undecided log name, the
+decision the artist stage makes: from phase 4.3 the linker's (S8, D1). For a name on the
+not-an-artist list it records the refusal the task then writes (``needs_review`` /
+``NO_CANDIDATES``), so the gate's compare shows what the task will do. The linker never proposes
+a special-purpose artist (test_linker_writes_evidence.py's
+``test_a_placeholder_artist_is_never_linked``), and it fuzzy-matches no catalog name, so
+VARIOUS ARTIST, whose only near act is Various Artists, waits for its search in both. The seeds
+go through the scan, the ingestion task and the Not an artist route; the task runs after the dry
+run, on the same database.
 """
 
 from __future__ import annotations
@@ -63,9 +66,10 @@ def test_the_dry_run_refuses_as_the_task_does(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    """SPOT BREAK, listed, has a local act of its very name; VARIOUS ARTIST scores 96.55
-    against Various Artists. The dry run records both as refused, the task writes that and no
-    link, and METALLICA is matched by both as before."""
+    """SPOT BREAK, listed, has a local act of its very name: the dry run records it as
+    refused, and the task writes that and no link. VARIOUS ARTIST, near only Various Artists,
+    waits for its search in both (before phase 4.3 the old engines' fuzzy 96.55 against Various
+    Artists was refused). METALLICA is matched by both as before."""
     root = tmp_path / "library"
     tagged(root / "spot.mp3", "Spot Break", "Jingle")
     tagged(root / "one.mp3", "Metallica", "One")
@@ -99,10 +103,10 @@ def test_the_dry_run_refuses_as_the_task_does(
     stage = read_json(out)["sections"]["artist-stage"]
     run_artist_matching(monkeypatch, playlist, None)
 
-    for name in (spot, various):
+    for name, reason in ((spot, "NO_CANDIDATES"), (various, "WAITING_FOR_MUSICBRAINZ")):
         entry = stage[str(name)]
-        assert (entry["status"], entry["reason"]) == ("needs_review", "NO_CANDIDATES")
-        assert _stored(conn, name) == ("needs_review", "NO_CANDIDATES", 0)
+        assert (entry["status"], entry["reason"]) == ("needs_review", reason)
+        assert _stored(conn, name) == ("needs_review", reason, 0)
     assert (stage[str(metallica)]["status"], stage[str(metallica)]["reason"]) == (
         "auto_matched",
         None,

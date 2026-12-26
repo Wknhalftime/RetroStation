@@ -23,7 +23,7 @@ from dataclasses import dataclass
 from pathlib import Path, PureWindowsPath
 from uuid import UUID
 
-from backend.domain.enums import FileStatus, MatchStatus, ReasonCode
+from backend.domain.enums import FileStatus
 from backend.domain.library import (
     AUDIO_HASHABLE_FORMATS,
     LibraryFile,
@@ -50,6 +50,7 @@ from backend.repositories.performances import PerformanceRepository
 from backend.repositories.song_masters import SongMasterRepository
 from backend.repositories.works import WorkRepository
 from backend.services.master_selection_service import reselect_master_from_files
+from backend.services.matching_reasons import format_name_rejected_file_removed
 from backend.services.performance_service import (
     leave,
     move_out,
@@ -363,13 +364,16 @@ def _release_matches(
     matches: MatchRepository,
     identities: BroadcastTrackIdentityRepository,
 ) -> int:
-    """Delete the file's matches; each identity left with none goes back to review."""
+    """Delete the file's matches; each identity left with none goes back to review.
+
+    A song held for review because its name is rejected stays held, without its file
+    (phase 4.3 R-1; Lance 2026-12-24: "Keep the hold"): ``release_to_review`` keeps its
+    NAME_REJECTED reason, so the re-check's sticky hold still applies to it.
+    """
     identity_ids = SongMatchService(matches).release_file(file_id)
     for identity_id in set(identity_ids):
         if matches.get_by_identity(identity_id) is None:
-            identities.update_match_status(
-                identity_id, MatchStatus.NEEDS_REVIEW, None, ReasonCode.LIBRARY_FILE_REMOVED
-            )
+            identities.release_to_review(identity_id, format_name_rejected_file_removed())
     return len(identity_ids)
 
 

@@ -32,9 +32,6 @@ from uuid import UUID
 
 from backend.domain.enums import LinkKind, LinkSignal
 
-# The user setting that picks what the linker does in the artist stage (phase 4.2 S5, R-a).
-ARTIST_LINKER_SETTING = "artist_linker"
-
 
 @dataclass(frozen=True)
 class Performer:

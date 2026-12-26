@@ -19,7 +19,6 @@ from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
 from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
 from tests.fakes.log_name_links import FakeLogNameLinkRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.matches import FakeMatchRepository
 from tests.fakes.mb_client import FakeMbClient
 from tests.matching_seed import seed_link
@@ -87,7 +86,6 @@ def test_tier2_mbid_graph_exact_match() -> None:
     track_identity_repo = FakeBroadcastTrackIdentityRepository()
     match_repo = FakeMatchRepository()
     library_file_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
     links, catalog = FakeLogNameLinkRepository(), FakeArtistRepository()
 
     artist_name = "Metallica"
@@ -137,7 +135,6 @@ def test_tier2_mbid_graph_exact_match() -> None:
             broadcast_artist_repo=broadcast_artist_repo,
             match_repo=match_repo,
             library_file_repo=library_file_repo,
-            rules_repo=rules_repo,
             catalog_repo=catalog,
             link_repo=links,
         ),
@@ -172,7 +169,6 @@ def test_no_library_files_is_auto_rejected() -> None:
     track_identity_repo = FakeBroadcastTrackIdentityRepository()
     match_repo = FakeMatchRepository()
     library_file_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
     links, catalog = FakeLogNameLinkRepository(), FakeArtistRepository()
 
     artist_name = "Ozzy Osbourne"
@@ -200,7 +196,6 @@ def test_no_library_files_is_auto_rejected() -> None:
             broadcast_artist_repo=broadcast_artist_repo,
             match_repo=match_repo,
             library_file_repo=library_file_repo,
-            rules_repo=rules_repo,
             catalog_repo=catalog,
             link_repo=links,
         ),

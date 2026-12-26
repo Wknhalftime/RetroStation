@@ -45,7 +45,6 @@ from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
 from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
 from tests.fakes.log_name_links import FakeLogNameLinkRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.matches import FakeMatchRepository
 from tests.fakes.mb_client import FakeMbClient
 
@@ -147,7 +146,6 @@ class _World:
                 broadcast_artist_repo=self.names,
                 match_repo=self.matches,
                 library_file_repo=self.files,
-                rules_repo=FakeMappingRuleRepository(),
                 catalog_repo=self.catalog,
                 link_repo=self.links,
             ),

@@ -48,6 +48,28 @@ function previewText(counts: CascadeCounts): string {
   return `${songs(lines)} (${plays(played)}) go off air; ${stayCount(counts)} stay`;
 }
 
+/** " Rejecting also takes K songs out of review; a later re-check may bring them back." for
+ * Reject, when the name has songs in review.
+ *
+ * A Reject sets every line it changes to auto_rejected, and it changes every needs_review
+ * line (plan_cascade keeps only manual lines and same-name matches, artist_cascade.py), but
+ * the preview counts only lines on air. They include the songs held for review because the
+ * name was rejected (phase 4.3 R-1). auto_rejected is not a decision on a song: a later
+ * re-check rewinds it, and song matching may put it back in review (a held song is held
+ * again, under the now manual_rejected name). So the confirmation says they leave review,
+ * not that they are rejected (Lance 2026-12-24: "Keep it, fix the copy"). The count is the
+ * queue's copy of the name's songs. */
+function inReviewText(action: CascadeAction, artist: QueueArtist): string {
+  if (action !== "reject") return "";
+  const inReview = artist.identities.filter((i) => i.match_status === "needs_review").length;
+  if (inReview === 0) return "";
+  const them = inReview === 1 ? "it" : "them";
+  return (
+    ` Rejecting also takes ${songs(inReview)} out of review; ` +
+    `a later re-check may bring ${them} back.`
+  );
+}
+
 /** The action's own counts, which may differ from the preview's (E2). */
 function doneText(verb: string, name: string, counts: CascadeCounts | null): string {
   if (counts === null) return `${verb} ${name}.`;
@@ -149,9 +171,12 @@ export function ArtistPanel({
   // child level — so we hide the artist-level Accept/Reject controls but keep
   // the search flows so a wrong auto-match can still be re-linked.
   //
-  // isResolved deliberately excludes auto_rejected / manual_rejected: a rejected
-  // parent rarely surfaces through the broadened queue CTE with pending or
-  // needs_review children. If that ever changes, extend isResolved.
+  // isResolved deliberately excludes auto_rejected / manual_rejected, so a rejected name keeps
+  // its name-level controls (Accept a suggestion, Reject, the searches). A rejected name now
+  // often has songs in review: song matching holds one it would auto-match for review (phase
+  // 4.3 R-1), and the hold outlasts a re-check that rewinds the name. TitlePanel shows those
+  // held songs' cards beside these controls under any name that is not matched; it does not
+  // need isResolved for that.
   const isResolved =
     artist.match_status === "auto_matched" || artist.match_status === "manual_matched";
   // Unmatch is offered for any finalized state (matched OR rejected): it puts the artist
@@ -339,7 +364,7 @@ export function ArtistPanel({
               ? "Counting the songs that would go off air…"
               : preview.isError
                 ? `Could not count the songs that would go off air: ${preview.error.message}`
-                : `${previewText(preview.data)}. Songs matched by hand or to the artist's own files stay on air.`}
+                : `${previewText(preview.data)}. Songs matched by hand or to the artist's own files stay on air.${inReviewText(confirming, artist)}`}
           </p>
           {actionError && <p className="mt-1 text-sm text-red-600">{actionError.message}</p>}
           <div className="mt-3 flex gap-2">

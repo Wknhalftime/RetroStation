@@ -63,11 +63,6 @@ class _FakeLibraryFileRepo:
         self.conn = conn
 
 
-class _FakeMappingRuleRepo:
-    def __init__(self, conn: object) -> None:
-        self.conn = conn
-
-
 class _FakeArtistCatalogRepo:
     def __init__(self, conn: object) -> None:
         self.conn = conn
@@ -119,10 +114,6 @@ def test_identity_matching_task_wires_repos_and_threshold(
         _FakeLibraryFileRepo,
     )
     monkeypatch.setattr(
-        "backend.tasks.identity_matching_tasks.PgMappingRuleRepository",
-        _FakeMappingRuleRepo,
-    )
-    monkeypatch.setattr(
         "backend.tasks.identity_matching_tasks.PgArtistRepository", _FakeArtistCatalogRepo
     )
     monkeypatch.setattr("backend.tasks.identity_matching_tasks.MusicBrainzApiClient", _FakeMbClient)
@@ -166,5 +157,4 @@ def test_identity_matching_task_wires_repos_and_threshold(
     assert isinstance(repos.broadcast_artist_repo, _FakeBroadcastArtistRepo)
     assert isinstance(repos.match_repo, _FakeMatchRepo)
     assert isinstance(repos.library_file_repo, _FakeLibraryFileRepo)
-    assert isinstance(repos.rules_repo, _FakeMappingRuleRepo)
     assert isinstance(repos.catalog_repo, _FakeArtistCatalogRepo)

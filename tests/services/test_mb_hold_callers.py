@@ -9,9 +9,9 @@ says what a hold means to it:
 - **Song matching** (``RecordingSearch``): the song is deferred as in an outage
   (``MusicBrainzUnavailableError``, the time in its message), and the run is cut off at once:
   no later search in the run calls MusicBrainz.
-- **The artist stage** (``DeferOnMusicBrainzOutage``): the name is deferred (``needs_review`` /
-  DEFERRED_RETRY) and the run is cut off at once. Its pre-pass (``coalesce_artist_searches``)
-  stops asking at the hold, keeping what it had.
+- **The artist stage**: from phase 4.3 it holds no MusicBrainz client (the linker reads the
+  cache only, SPEC S8), so no hold reaches it. The old stage's outage gate and pre-pass, and
+  their two cases here, are retired (AUD-R111, AUD-R112).
 - **The panel's search** (``search_artists_by_name``): the hold goes up as it is, for the route
   to answer 503 with the time (``tests/routers/test_mb_route_hold.py``).
 - **Enrichment**: the task fails, its FAILED row naming the time; no recording is looked up
@@ -23,20 +23,13 @@ from __future__ import annotations
 from datetime import UTC, datetime
 from typing import Any, cast
 from unittest.mock import MagicMock, patch
-from uuid import uuid4
 
 import pytest
 
-from backend.domain.broadcast import BroadcastArtist
-from backend.domain.enums import MatchStatus, ReasonCode, TaskStatus
+from backend.domain.enums import TaskStatus
 from backend.domain.matching import MusicBrainzUnavailableError
 from backend.domain.system import MusicBrainzHoldError
-from backend.services.artist_matching_service import (
-    DeferOnMusicBrainzOutage,
-    coalesce_artist_searches,
-)
 from backend.services.musicbrainz_search_service import search_artists_by_name
-from backend.services.normalization import normalize_artist
 from backend.services.recording_search import RecordingSearch
 from tests.tasks.test_mb_enrichment_progress import _fake_connect, _make_entity
 
@@ -63,23 +56,6 @@ class HeldClient:
         raise MusicBrainzHoldError(UNTIL)
 
 
-class HeldStrategy:
-    """The artist stage's MusicBrainz strategy, stopped by the hold."""
-
-    def __init__(self) -> None:
-        self.asked: list[str] = []
-
-    def apply(self, broadcast_artist: BroadcastArtist) -> Any:
-        self.asked.append(broadcast_artist.original_name)
-        raise MusicBrainzHoldError(UNTIL)
-
-
-def name(original: str) -> BroadcastArtist:
-    return BroadcastArtist(
-        id=uuid4(), original_name=original, normalized_name=normalize_artist(original)
-    )
-
-
 # --- song matching ------------------------------------------------------------------------------
 
 
@@ -103,35 +79,6 @@ def test_song_matching_is_cut_off_at_once() -> None:
     with pytest.raises(MusicBrainzUnavailableError):
         search.search(MBID, "Song 2")
     assert client.asked == ["Song 1"]
-
-
-# --- the artist stage ---------------------------------------------------------------------------
-
-
-def test_the_artist_stage_defers_the_name_and_is_cut_off_at_once() -> None:
-    inner = HeldStrategy()
-    gate = DeferOnMusicBrainzOutage(cast(Any, inner))
-
-    first = gate.apply(name("QUIXOTIC VELVET HARMONY ORCH01"))
-    second = gate.apply(name("QUIXOTIC VELVET HARMONY ORCH02"))
-
-    for result in (first, second):
-        assert result is not None
-        assert (result.status, result.reason_code) == (
-            MatchStatus.NEEDS_REVIEW,
-            ReasonCode.DEFERRED_RETRY,
-        )
-    assert inner.asked == ["QUIXOTIC VELVET HARMONY ORCH01"]
-
-
-def test_the_artist_stages_pre_pass_stops_asking_at_the_hold() -> None:
-    client = HeldClient()
-    pending = [name("ALPHA"), name("BRAVO"), name("CHARLIE")]
-
-    found, keys = coalesce_artist_searches(pending, cast(Any, client))
-
-    assert (found, keys) == ({}, 3)
-    assert client.asked == ["ALPHA"]
 
 
 # --- the panel's search -------------------------------------------------------------------------

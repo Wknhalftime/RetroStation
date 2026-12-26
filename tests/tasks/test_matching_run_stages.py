@@ -114,22 +114,19 @@ class _Rig:
             database_url="postgresql://unused/unused",
             mb_cache_ttl_days=1,
             strong_match_threshold=1,
-            mb_score_gap=1,
-            mb_auto_link_score=1,
-            min_presentation_score=1,
             broadcast_name_max_len=1,
         )
+        # The artist stage opens no MusicBrainz client from phase 4.3 (the linker reads the cache).
+        monkeypatch.setattr(f"{IDENTITY_MODULE}.MusicBrainzApiClient", _MbClient)
         for module in (ARTIST_MODULE, IDENTITY_MODULE):
             monkeypatch.setattr(f"{module}.get_settings", lambda: settings)
             monkeypatch.setattr(f"{module}.connect_sync", lambda *a, **k: _StageConn())
-            monkeypatch.setattr(f"{module}.MusicBrainzApiClient", _MbClient)
             for name in (
                 "PgMusicBrainzCacheRepository",
                 "PgBroadcastArtistRepository",
                 "PgBroadcastTrackIdentityRepository",
                 "PgArtistRepository",
                 "PgMatchRepository",
-                "PgMappingRuleRepository",
                 "PgLibraryFileRepository",
                 "PgSongMasterRepository",
                 "PgRecordingRepository",

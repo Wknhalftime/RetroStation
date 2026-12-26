@@ -1,17 +1,19 @@
-"""Unit tests for artist_matching_task's wiring (AUD-040).
+"""Unit tests for artist_matching_task's wiring (AUD-040; artist model phase 4.3 PR 1, S8).
 
-Exercises only the wiring the task performs: which concrete repository lands
-in which `ArtistMatchingRepos` field, and that each `settings.*` threshold
-lands in the matching `ArtistMatchThresholds` field. All five threshold
-values are set to distinct integers so a swap (e.g. mb_score_gap and
-mb_auto_link_score) would fail the assertions. Repositories, the DB
-connection and the MB client are lightweight doubles via monkeypatch — no
-real Postgres connection is opened, and the fire-and-forget
-`identity_matching_task` enqueue at the end is replaced with a no-op so this
-test never touches the Huey SQLite queue.
+Exercises only the wiring the task performs: which concrete repository lands in which
+``ArtistMatchingRepos`` field and which ``LinkerInputs`` port, and that the linker's thresholds
+are the task's (``build_thresholds``, with the log's name width from the settings). From phase
+4.3 the stage is the linker alone: the task opens no MusicBrainz client and builds no
+old-stage thresholds (AUD-R113). Repositories and the DB connection are lightweight doubles via
+monkeypatch: no real Postgres connection is opened, and the fire-and-forget
+``identity_matching_task`` enqueue at the end is replaced with a no-op so this test never
+touches the Huey SQLite queue.
 
-`match_artists_for_playlist` itself (the domain logic) is covered separately
-in tests/services/test_artist_matching_service.py.
+The task also clears what an older run deferred (phase 4.3, D8): a name it left
+DEFERRED_RETRY, and that name's lines, are reset to pending before the stage runs.
+
+``match_artists_for_playlist`` itself is covered in tests/services/test_linker_always_on.py and
+test_linker_writes_evidence.py.
 """
 
 from __future__ import annotations
@@ -22,9 +24,15 @@ from uuid import uuid4
 
 import pytest
 
-from backend.services.artist_matching_service import ArtistMatchingRepos, ArtistMatchThresholds
+from backend.domain.enums import MatchStatus, ReasonCode
+from backend.services.artist_matching_service import ArtistMatchingRepos
+from backend.services.linker_service import LinkerInputs
 from backend.services.matching_progress import NO_PROGRESS, MatchingProgress
 from backend.tasks.artist_matching_tasks import artist_matching_task
+
+TASKS = "backend.tasks.artist_matching_tasks"
+DEFERRED = uuid4()  # a name an older run left deferred
+RESETS: list[tuple[str, list[object]]] = []
 
 
 class _FakeConn:
@@ -38,96 +46,95 @@ class _FakeConn:
         pass
 
 
-class _FakeMbCacheRepo:
+class _Repo:
+    """A repository double that remembers its connection."""
+
     def __init__(self, conn: object) -> None:
         self.conn = conn
 
 
-class _FakeBroadcastArtistRepo:
-    def __init__(self, conn: object) -> None:
-        self.conn = conn
-
+class _FakeBroadcastArtistRepo(_Repo):
     def get_all_for_playlist(self, playlist_id: object) -> list[object]:
-        return []
+        return [
+            SimpleNamespace(
+                id=DEFERRED,
+                match_status=MatchStatus.NEEDS_REVIEW,
+                reason_code=ReasonCode.DEFERRED_RETRY,
+                normalized_name="an older run's name",
+            )
+        ]
 
     def reset_deferred_by_ids(self, artist_ids: list[object]) -> int:
-        return 0
+        RESETS.append(("names", list(artist_ids)))
+        return len(artist_ids)
 
 
-class _FakeTrackIdentityRepo:
-    def __init__(self, conn: object) -> None:
-        self.conn = conn
-
+class _FakeTrackIdentityRepo(_Repo):
     def reset_deferred_by_artist_ids(self, artist_ids: list[object]) -> int:
-        return 0
+        RESETS.append(("lines", list(artist_ids)))
+        return len(artist_ids)
 
 
-class _FakeArtistRepo:
-    def __init__(self, conn: object) -> None:
-        self.conn = conn
+class _FakePlaceholders(_Repo):
+    def listed(self, normalized_names: object) -> set[str]:
+        return set()
 
 
-class _FakeMatchRepo:
-    def __init__(self, conn: object) -> None:
-        self.conn = conn
+class _FakeArtistRepo(_Repo):
+    pass
 
 
-class _FakeMappingRuleRepo:
-    def __init__(self, conn: object) -> None:
-        self.conn = conn
+class _FakeLinkRepo(_Repo):
+    pass
 
 
-class _FakeMbClient:
-    def __init__(self, cache_repo: object, *, ttl_days: int) -> None:
-        self.cache_repo = cache_repo
-        self.ttl_days = ttl_days
-
-    def __enter__(self) -> _FakeMbClient:
-        return self
-
-    def __exit__(self, *exc_info: object) -> bool:
-        return False
+class _FakeEvidence(_Repo):
+    pass
 
 
-def test_artist_matching_task_wires_repos_and_thresholds(
+class _FakeCache(_Repo):
+    pass
+
+
+class _FakeDecisions(_Repo):
+    pass
+
+
+class _FakeAliases(_Repo):
+    pass
+
+
+DOUBLES = {
+    "PgBroadcastArtistRepository": _FakeBroadcastArtistRepo,
+    "PgBroadcastTrackIdentityRepository": _FakeTrackIdentityRepo,
+    "PgLogNamePlaceholderRepository": _FakePlaceholders,
+    "PgArtistRepository": _FakeArtistRepo,
+    "PgLogNameLinkRepository": _FakeLinkRepo,
+    "PgLinkEvidenceRepository": _FakeEvidence,
+    "PgMusicBrainzCacheRepository": _FakeCache,
+    "PgLinkerDecisionRepository": _FakeDecisions,
+    "PgArtistNameRepository": _FakeAliases,
+}
+
+
+def test_artist_matching_task_wires_repos_and_the_linker(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    """Each Pg*Repository must land in the matching `ArtistMatchingRepos`
-    field, and each `settings.*` threshold must land in the matching
-    `ArtistMatchThresholds` field — distinct values catch any swap."""
+    """Each Pg*Repository lands in its ``ArtistMatchingRepos`` field or ``LinkerInputs``
+    port, and the linker's name width is the setting's (33, distinct from the default).
+    Before the stage runs, the name an older run deferred and its lines are reset (D8)."""
+    RESETS.clear()
     fake_settings = SimpleNamespace(
         database_url="postgresql://unused/unused",
-        mb_cache_ttl_days=3650,
         strong_match_threshold=71,
-        mb_score_gap=12,
-        mb_auto_link_score=93,
-        min_presentation_score=55,
         broadcast_name_max_len=33,
     )
-    monkeypatch.setattr("backend.tasks.artist_matching_tasks.get_settings", lambda: fake_settings)
-    monkeypatch.setattr(
-        "backend.tasks.artist_matching_tasks.connect_sync",
-        lambda *args, **kwargs: _FakeConn(),
-    )
-    monkeypatch.setattr(
-        "backend.tasks.artist_matching_tasks.PgMusicBrainzCacheRepository", _FakeMbCacheRepo
-    )
-    monkeypatch.setattr(
-        "backend.tasks.artist_matching_tasks.PgBroadcastArtistRepository",
-        _FakeBroadcastArtistRepo,
-    )
-    monkeypatch.setattr(
-        "backend.tasks.artist_matching_tasks.PgBroadcastTrackIdentityRepository",
-        _FakeTrackIdentityRepo,
-    )
-    monkeypatch.setattr("backend.tasks.artist_matching_tasks.PgArtistRepository", _FakeArtistRepo)
-    monkeypatch.setattr("backend.tasks.artist_matching_tasks.PgMatchRepository", _FakeMatchRepo)
-    monkeypatch.setattr(
-        "backend.tasks.artist_matching_tasks.PgMappingRuleRepository", _FakeMappingRuleRepo
-    )
-    monkeypatch.setattr("backend.tasks.artist_matching_tasks.MusicBrainzApiClient", _FakeMbClient)
-    # Fire-and-forget enqueue at the end of the task — replace with a no-op so
-    # this test never touches the Huey SQLite queue.
+    monkeypatch.setattr(f"{TASKS}.get_settings", lambda: fake_settings)
+    monkeypatch.setattr(f"{TASKS}.connect_sync", lambda *args, **kwargs: _FakeConn())
+    for name, double in DOUBLES.items():
+        monkeypatch.setattr(f"{TASKS}.{name}", double)
+    # Fire-and-forget enqueue at the end of the task: a no-op, so this test never touches the
+    # Huey SQLite queue.
     monkeypatch.setattr(
         "backend.tasks.identity_matching_tasks.identity_matching_task",
         lambda playlist_id: None,
@@ -139,20 +146,14 @@ def test_artist_matching_task_wires_repos_and_thresholds(
         *,
         playlist_id: object,
         repos: ArtistMatchingRepos,
-        mb_client: object,
-        thresholds: ArtistMatchThresholds,
         progress: MatchingProgress,
     ) -> None:
         captured["playlist_id"] = playlist_id
         captured["repos"] = repos
-        captured["mb_client"] = mb_client
-        captured["thresholds"] = thresholds
         captured["progress"] = progress
+        captured["resets_before"] = list(RESETS)  # what was reset when the stage started
 
-    monkeypatch.setattr(
-        "backend.tasks.artist_matching_tasks.match_artists_for_playlist",
-        _fake_match_artists_for_playlist,
-    )
+    monkeypatch.setattr(f"{TASKS}.match_artists_for_playlist", _fake_match_artists_for_playlist)
 
     playlist_id = uuid4()
     artist_matching_task.call_local(str(playlist_id))
@@ -160,21 +161,22 @@ def test_artist_matching_task_wires_repos_and_thresholds(
     assert captured["playlist_id"] == playlist_id
     # No run id (an upload's matching): the service gets the no-op observer.
     assert captured["progress"] is NO_PROGRESS
-    assert isinstance(captured["mb_client"], _FakeMbClient)
-    assert captured["mb_client"].ttl_days == 3650
 
     repos = captured["repos"]
     assert isinstance(repos, ArtistMatchingRepos)
     assert isinstance(repos.broadcast_artist_repo, _FakeBroadcastArtistRepo)
-    assert isinstance(repos.track_identity_repo, _FakeTrackIdentityRepo)
     assert isinstance(repos.artist_repo, _FakeArtistRepo)
-    assert isinstance(repos.match_repo, _FakeMatchRepo)
-    assert isinstance(repos.rules_repo, _FakeMappingRuleRepo)
+    assert isinstance(repos.link_repo, _FakeLinkRepo)
+    assert isinstance(repos.placeholders, _FakePlaceholders)
 
-    thresholds = captured["thresholds"]
-    assert isinstance(thresholds, ArtistMatchThresholds)
-    assert thresholds.strong_match_threshold == 71
-    assert thresholds.mb_score_gap == 12
-    assert thresholds.mb_auto_link_score == 93
-    assert thresholds.min_presentation_score == 55
-    assert thresholds.broadcast_name_max_len == 33
+    linker = repos.linker
+    assert isinstance(linker, LinkerInputs)
+    assert isinstance(linker.evidence, _FakeEvidence)
+    assert isinstance(linker.cache, _FakeCache)
+    assert isinstance(linker.decisions, _FakeDecisions)
+    assert isinstance(linker.aliases, _FakeAliases)
+    assert linker.thresholds.name_max_len == 33
+    assert linker.run_id is None
+    # Both resets ran, names before lines, and both before the stage started (D8).
+    assert RESETS == [("names", [DEFERRED]), ("lines", [DEFERRED])]
+    assert captured["resets_before"] == RESETS
