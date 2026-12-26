@@ -1,6 +1,10 @@
-"""``linker_decisions`` on PostgreSQL (artist model phase 4.2 PR 2, SPEC S5; migration 0059).
+"""``linker_decisions`` on PostgreSQL (artist model phase 4.2 PR 2, SPEC S5; migrations 0059,
+0062).
 
-The adapter writes in the caller's transaction and commits nothing.
+The adapter writes in the caller's transaction and commits nothing. A decision is recorded once
+per run (phase 4.3 costs PR, COST-2; AUD-R120): 0062's unique index refuses a second copy of
+one under the same run_id, and ``record`` skips it, so the first copy stays. A decision with no
+run_id is recorded every time.
 """
 
 from __future__ import annotations
@@ -31,7 +35,8 @@ class PgLinkerDecisionRepository(LinkerDecisionRepository):
             cur.executemany(
                 """INSERT INTO linker_decisions
                        (broadcast_artist_id, run_id, decision, target_key, target_name, evidence)
-                   VALUES (%s, %s, %s, %s, %s, %s)""",
+                   VALUES (%s, %s, %s, %s, %s, %s)
+                   ON CONFLICT DO NOTHING""",
                 [
                     (
                         row.broadcast_artist_id,

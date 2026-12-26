@@ -14,7 +14,8 @@ from backend.domain.linking import LinkerDecisionRow
 class LinkerDecisionRepository(ABC):
     @abstractmethod
     def record(self, rows: Sequence[LinkerDecisionRow]) -> None:
-        """Add *rows*, in the caller's transaction."""
+        """Add *rows*, in the caller's transaction. On PostgreSQL a row its run already holds
+        (the same name, kind and target under one run_id) is skipped (migration 0062, COST-2)."""
         ...
 
     @abstractmethod
