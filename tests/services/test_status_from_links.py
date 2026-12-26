@@ -13,12 +13,18 @@ rule, ``status_from_links`` (``backend/domain/log_name_status.py``), applied in 
 6. the matcher's only answer was a rejected pair: ``needs_review`` / ``LINK_REJECTED`` (1b);
 7. a matched name left with no link: ``needs_review`` / ``LINK_REMOVED``;
 8. anything else (pending, ``needs_review`` with another reason, ``DEFERRED_RETRY``) stays as its
-   last writer set it; the matcher is the writer of its own answer (``DEFERRED_RETRY``).
+   last writer set it; the matcher is the writer of its own answer. These cases give that answer
+   as ``DEFERRED_RETRY``, which since phase 4.3 only rows an older run wrote carry (AUD-R116).
 
 Matcher writes keep the AUD-R018 guard, Unmatch keeps its decided-only write (a second Unmatch
 is refused, 1b's E3), and the re-check's rewind to pending stays a writer. Status writes leave
 ``_persist_artist_result`` and ``artist_resolution_service``: both reach the name's status only
 through the link service. A listed placeholder (PR 2) is not here yet.
+
+The old matcher's three runs here retired with it in phase 4.3 (SPEC S8, S9). The linker's
+runs prove the same rules: a manual name is left alone (test_linker_writes_evidence.py), and a
+rewound name's suggestion stays in review (test_linker_always_on.py); no name is deferred any
+more (test_deferred_retry_retired_pg.py).
 
 The PostgreSQL half, over every row, is ``tests/integration/test_status_from_links_pg.py``.
 """
@@ -33,7 +39,7 @@ from uuid import UUID, uuid4
 
 import pytest
 
-from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
+from backend.domain.broadcast import BroadcastArtist
 from backend.domain.catalog import Artist
 from backend.domain.enums import (
     CatalogSource,
@@ -45,14 +51,13 @@ from backend.domain.enums import (
 from backend.domain.log_name_status import NameState, status_from_links
 from backend.domain.matching import LogNameLink, LogNameNotUnmatchableError
 from backend.services import artist_matching_service, artist_resolution_service
-from backend.services.artist_matching_service import ArtistMatchingRepos, match_artists_for_playlist
 from backend.services.artist_resolution_service import (
     ArtistResolutionRepos,
     match_by_hand,
     reject_by_hand,
     unmatch,
 )
-from backend.services.normalization import compute_normalized_signature, normalize_artist
+from backend.services.normalization import normalize_artist
 from tests.fakes.artist_cascade import FakeArtistCascadeRepository
 from tests.fakes.artist_resolution import FakeArtistResolutionRepository
 from tests.fakes.artists import FakeArtistRepository
@@ -61,9 +66,7 @@ from tests.fakes.broadcast_play_events import FakeBroadcastPlayEventRepository
 from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
 from tests.fakes.log_name_links import FakeLogNameLinkRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.matches import FakeMatchRepository
-from tests.fakes.mb_client import FakeMbClient
 from tests.matching_seed import seed_link
 
 NAME = uuid4()
@@ -183,8 +186,8 @@ def test_3_4_an_active_link_matches_the_name(
 def test_5_suggestions_put_the_name_in_review(
     current: NameState, proposed: NameState | None
 ) -> None:
-    """A deferred or held-back answer of the matcher does not hide the name's suggestions, and
-    starts no cascade (the matcher cascades only DEFERRED_RETRY it wrote)."""
+    """A writer's own answer (a deferred one, as the retired stage wrote, or a held-back one)
+    does not hide the name's suggestions."""
     links = [
         _link(SUGGESTED, AUTOMATIC, 62),
         _link(SUGGESTED, LEGACY, 85),
@@ -256,21 +259,6 @@ class _World:
         self.names.register_playlist_artist(self.playlist_id, stored.id)
         return stored.id
 
-    def song(self, name_id: UUID) -> UUID:
-        name = self.names.get_by_id(name_id)
-        assert name is not None
-        song = self.songs.upsert(
-            BroadcastTrackIdentity(
-                id=uuid4(),
-                broadcast_artist_id=name_id,
-                original_title="Song",
-                normalized_title="song",
-                normalized_signature=compute_normalized_signature(name.normalized_name, "song"),
-            )
-        )
-        self.songs.register_playlist_identity(self.playlist_id, song.id)
-        return song.id
-
     def artist(self, name: str) -> Artist:
         return self.catalog.upsert(
             Artist(
@@ -307,30 +295,11 @@ class _World:
         assert name is not None
         return name.match_status, name.reason_code, name.reason_detail
 
-    def song_status(self, song_id: UUID) -> MatchStatus:
-        song = self.songs.get_by_id(song_id)
-        assert song is not None
-        return song.match_status
-
     def link_states(self, name_id: UUID) -> dict[str, tuple[str, str]]:
         return {
             link.artist_id: (link.state.value, link.origin.value)
             for link in self.links.list_by_name(name_id)
         }
-
-    def run_matcher(self) -> None:
-        match_artists_for_playlist(
-            playlist_id=self.playlist_id,
-            repos=ArtistMatchingRepos(
-                broadcast_artist_repo=self.names,
-                track_identity_repo=self.songs,
-                artist_repo=self.catalog,
-                match_repo=self.matches,
-                rules_repo=FakeMappingRuleRepository(),
-                link_repo=self.links,
-            ),
-            mb_client=FakeMbClient(),
-        )
 
 
 @pytest.fixture
@@ -398,50 +367,6 @@ def test_unmatch_writes_user_unmatched_once(world: _World, status: MatchStatus) 
     assert {state for state, _ in world.link_states(name_id).values()} == {"rejected"}
     with pytest.raises(LogNameNotUnmatchableError):
         unmatch(name_id, world.repos)  # 1b's E3: the decided-only write refuses a second
-
-
-def test_the_matcher_keeps_a_rewound_names_suggestion_in_review(world: _World) -> None:
-    """A suggested name the re-check rewound to pending, which the matcher now defers (its
-    suggested artist, B.O.C., scores 21 against the name, so the matcher finds nothing):
-    LINK_SUGGESTED, not DEFERRED_RETRY, and no cascade: the song stays pending."""
-    gone = world.artist("B.O.C.")
-    name_id = world.name("BLUE OYSTER CULT")
-    song_id = world.song(name_id)
-    world.link(name_id, gone, SUGGESTED, strength=58)
-
-    world.run_matcher()
-
-    status, reason, detail = world.state(name_id)
-    assert (status, reason) == (MatchStatus.NEEDS_REVIEW, ReasonCode.LINK_SUGGESTED)
-    assert detail == "1 suggested artist, best 58%"
-    assert world.song_status(song_id) == MatchStatus.PENDING
-
-
-def test_the_matcher_cannot_unseat_a_manual_link(world: _World) -> None:
-    """Rule 3 through the matcher: a name holding an active manual link is manual_matched,
-    whatever the matcher adds (here an exact automatic link to another artist)."""
-    manual = world.artist("Mellencamp")
-    exact = world.artist("John Mellencamp")
-    name_id = world.name("JOHN MELLENCAMP")
-    world.link(name_id, manual, ACTIVE, MANUAL, strength=100)
-
-    world.run_matcher()
-
-    assert world.state(name_id)[:2] == (MatchStatus.MANUAL_MATCHED, None)
-    assert world.link_states(name_id) == {
-        manual.id: ("active", "manual"),
-        exact.id: ("active", "automatic"),
-    }
-
-
-def test_the_matcher_writes_deferred_retry_itself(world: _World) -> None:
-    name_id = world.name("ZZZYX QWERTY")
-    song_id = world.song(name_id)
-
-    world.run_matcher()
-
-    assert world.state(name_id)[:2] == (MatchStatus.NEEDS_REVIEW, ReasonCode.DEFERRED_RETRY)
-    assert world.song_status(song_id) == MatchStatus.NEEDS_REVIEW  # deferred, as before
 
 
 # --- where the status is written ------------------------------------------------------------------

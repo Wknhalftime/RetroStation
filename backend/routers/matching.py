@@ -78,6 +78,9 @@ _QUEUE_STATUSES: list[str] = [MatchStatus.NEEDS_REVIEW.value, MatchStatus.PENDIN
 
 _USER_UNMATCHED: str = ReasonCode.USER_UNMATCHED.value
 _LIBRARY_FILE_REMOVED: str = ReasonCode.LIBRARY_FILE_REMOVED.value
+# Held for review because its name is rejected (phase 4.3 R-1): likely with or without a score,
+# as a held song whose file was deleted has none (Lance 2026-12-24: "Keep the hold").
+_NAME_REJECTED: str = ReasonCode.NAME_REJECTED.value
 
 
 def _sql_in_list(statuses: tuple[MatchStatus, ...]) -> str:
@@ -190,14 +193,16 @@ artist_bucket AS (
            END AS bucket,
            -- Likely = worth a curator's time by default: a review item with a
            -- guess at the presentation floor, one released by deleting its missing
-           -- library file (no score, spec C2), an artist the curator unmatched, or a
-           -- name with a suggested link to confirm (phase 1c S8: a change may widen the
-           -- curator's review, never hide it).
+           -- library file (no score, spec C2), one held for review because its name is
+           -- rejected (phase 4.3 R-1; with no score once its file is deleted), an artist
+           -- the curator unmatched, or a name with a suggested link to confirm (phase 1c
+           -- S8: a change may widen the curator's review, never hide it).
            -- A song the curator rejected is manual_rejected and out of the main list
            -- (its artist stays reachable behind the no-likely-match toggle, R7)
            -- until a re-check (AUD-R029, spec 2026-10-13 R4).
            COALESCE(bool_or(ib.confidence_score >= {SONG_MIN_PRESENTATION_SCORE}
-                            OR ib.reason_code = '{_LIBRARY_FILE_REMOVED}'), FALSE)
+                            OR ib.reason_code IN ('{_LIBRARY_FILE_REMOVED}',
+                                                  '{_NAME_REJECTED}')), FALSE)
                OR COALESCE(bool_or(a.reason_code = '{_USER_UNMATCHED}'), FALSE)
                OR COALESCE(bool_or(a.has_suggestion), FALSE)
                AS likely
@@ -1140,7 +1145,7 @@ async def search_mb_artists(
     Wiring rationale: MusicBrainzApiClient is fully synchronous (httpx.Client
     + sync psycopg).  The endpoint injects it via a sync generator dependency
     (get_mb_client) that opens a dedicated sync psycopg connection — identical
-    to the Huey task pattern (artist_matching_tasks.py).  The search call is
+    to the Huey task pattern (identity_matching_tasks.py).  The search call is
     dispatched to a thread pool via asyncio.to_thread so it does not block the
     event loop.  The dependency itself opens/closes the connection around the
     request lifetime.

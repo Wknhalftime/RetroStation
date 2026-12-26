@@ -4,7 +4,7 @@ D6, D8; reading R-c).
     python scripts/link_check_sample.py draw --dsn <copy> --dry-run <file> [--seed N]
     python scripts/link_check_sample.py labels --dsn <copy> --labels <file>
 
-``draw`` reads a linker dry run (``dry_run_matching.py --stage artist --linker``) and writes the
+``draw`` reads a linker dry run (``dry_run_matching.py --stage artist``) and writes the
 sample into ``link_check_sample``: names drawn in a seeded random order until their automatic
 links reach 200 (D8), every link of a drawn name joining; then every other name linking an
 artist 2a's sweep made (D3's recompute), with all its links, as ``sweep_made``. A sample is
@@ -102,7 +102,7 @@ def _draw(conn: psycopg.Connection[Any], dry_run: Path, seed: int) -> int:
     if any("decisions" not in entry for entry in entries.values()):
         raise SystemExit(
             f"{dry_run.name} is not a linker run: draw from"
-            " `dry_run_matching.py --stage artist --linker` (R-c)"
+            " `dry_run_matching.py --stage artist` (R-c)"
         )
     links = draw(entries, repo.sweep_made(), SAMPLE_SIZE, seed)
     repo.add_sample(links)
@@ -153,7 +153,7 @@ def _labels(conn: psycopg.Connection[Any], labels_file: Path) -> int:
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     commands = parser.add_subparsers(dest="command", required=True)
-    draw_cmd = commands.add_parser("draw", help="draw the sample from a --linker dry run")
+    draw_cmd = commands.add_parser("draw", help="draw the sample from a linker dry run")
     draw_cmd.add_argument("--dsn", required=True)
     draw_cmd.add_argument("--dry-run", type=Path, required=True)
     draw_cmd.add_argument("--seed", type=int, default=0)

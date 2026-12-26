@@ -24,7 +24,9 @@ class ArtistResolutionRepository(ABC):
     def reopen_songs_in_review(self, broadcast_artist_id: UUID) -> None:
         """Put the name's pending and undecided songs (needs_review, auto_rejected,
         manual_rejected: SONG_UNDECIDED_STATUSES, #222) back to pending, tier and reason
-        cleared, so the next run re-matches them against the name's new link."""
+        cleared, so the next run re-matches them against the name's new link. A song held for
+        review because the name was rejected (NAME_REJECTED, phase 4.3 R-1) goes back too: the
+        name is now matched, so Tier 1 decides it."""
         ...
 
     @abstractmethod

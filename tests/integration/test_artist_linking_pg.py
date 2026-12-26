@@ -366,7 +366,6 @@ def test_the_catalog_reads_the_lookup_fields(migrated_db: str) -> None:
     assert artist is not None
     assert artist.mb_lookup_outcome == ArtistLinkOutcome.LINKED
     assert artist.mb_lookup_at is not None
-    assert artist.linked_by_lookup is True
     assert artist.origin == CatalogSource.MUSICBRAINZ
 
 

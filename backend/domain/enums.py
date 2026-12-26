@@ -196,13 +196,6 @@ class LinkSignal(StrEnum):
     RARE_TITLE = "rare_title"  # a title one act holds locally (C8)
 
 
-class LinkerMode(StrEnum):
-    """What the linker does in the artist stage (phase 4.2 S4, S5; D5, D16)."""
-
-    DRY_RUN = "dry_run"  # decide and record only; today's stage writes (the default)
-    LINKER = "linker"  # decide and write, in place of today's stage, while the gate passes
-
-
 class LinkCheckSource(StrEnum):
     """Why a link is in Link check's sample (phase 4.2 S7; D3, D8)."""
 
@@ -305,7 +298,8 @@ class ReasonCode(StrEnum):
     # the after-scan purge); the identity is back in review.
     LIBRARY_FILE_REMOVED = "LIBRARY_FILE_REMOVED"
     # Song matching's Step B could not reach MusicBrainz (AUD-R028, D16): the song is
-    # deferred, and every re-check rewinds it. DEFERRED_RETRY stays the artist cascade's.
+    # deferred, and every re-check rewinds it. DEFERRED_RETRY is only on rows an older run's
+    # artist cascade wrote (retired in phase 4.3, AUD-R116); the artist task's reset clears them.
     MB_UNAVAILABLE = "MB_UNAVAILABLE"
     # Trial mode (AUD-R100): today's title scorer and V11.1 differ in status or file. The song
     # is in review, or hidden (auto_rejected) when V11.1 alone hides it (AUD-R101); a song
@@ -323,6 +317,12 @@ class ReasonCode(StrEnum):
     # nothing is written but the status, no cascade; 4.1's next tier fills it, and a re-check
     # runs the name again.
     WAITING_FOR_MUSICBRAINZ = "WAITING_FOR_MUSICBRAINZ"
+    # Song matching would auto-match the song by name and title, but its log name is
+    # auto_rejected or manual_rejected: it is held for review instead (phase 4.3 R-1, Lance
+    # 2026-12-24: "Hold for review", "Do the recommended"; AUD-R120). Written on a needs_review
+    # song, which a re-check leaves in review while its name is not matched (sticky); a rewind
+    # to pending (a manual match, or a re-check once the name is matched) clears it.
+    NAME_REJECTED = "NAME_REJECTED"
 
 
 class CascadeAction(StrEnum):

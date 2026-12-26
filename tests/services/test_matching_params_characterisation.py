@@ -1,27 +1,23 @@
-"""Characterisation snapshots for AUD-015 / AUD-040 (gate 1).
+"""Characterisation snapshot for AUD-015 / AUD-040 (gate 1).
 
-Locks the persisted state, returned work_ids, catalog upserts and MB
-client call sequence for both ``match_identities_for_playlist`` and
-``match_artists_for_playlist``. Written before their loose-parameter
-signatures were grouped into frozen repos/threshold dataclasses (PR #96,
-the PLR0913 findings AUD-015 / AUD-040).
+Locks the persisted state, returned work_ids and MB client call sequence
+for ``match_identities_for_playlist``. Written before its loose-parameter
+signature was grouped into frozen repos/threshold dataclasses (PR #96, the
+PLR0913 findings AUD-015 / AUD-040).
 
-In that refactor commit only the two ``match_*_for_playlist(...)`` call
-sites below changed (positional/keyword repo args -> repos objects).
 Every captured value must stay byte-identical: all fixture ids are fixed
 (``_uid``), never ``uuid4()``, so re-running this file never perturbs the
 snapshot on its own.
 
+Phase 4.3 PR 1 retired two scenarios this file held: the old artist stage's
+(``match_artists_for_playlist`` over the retired engines, S8; the stage is
+the linker, characterised by its harness), and song matching's Tier 0
+mapping rule (S6). Every other line of the snapshot stays as it was.
+
 Scenario coverage (per the audit plan):
-  match_artists_for_playlist  - mapping rule, normalization exact against an
-    MBID-bearing canonical, normalization exact against a local-only
-    canonical (target_id = local id), truncated-name MB auto-match,
-    truncated-name MB ambiguous-gap, truncated-name MB low-confidence,
-    non-truncated deferred-retry, and the AUTO_REJECTED / DEFERRED_RETRY
-    identity cascades.
-  match_identities_for_playlist - Tier 0 mapping rule, Tier 1 Step A (local
-    MBID lookup) auto-match / ambiguous-gap / low-confidence, Tier 1 Step B
-    (MB recording search), Tier 1 Step C (name fallback for a local-only
+  match_identities_for_playlist - Tier 1 Step A (local MBID lookup)
+    auto-match / ambiguous-gap / low-confidence, Tier 1 Step B (MB
+    recording search), Tier 1 Step C (name fallback for a local-only
     canonical target), Tier 2 fuzzy fallback for an unresolved artist,
     MISSING_MATCH_RECORD, NO_LOCAL_FILES, and an orphaned identity.
 """
@@ -34,13 +30,8 @@ from syrupy.assertion import SnapshotAssertion
 
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
 from backend.domain.catalog import Artist
-from backend.domain.enums import CatalogSource, LogNameLinkState, MatchStatus, TargetType
+from backend.domain.enums import CatalogSource, MatchStatus
 from backend.domain.library import AudioMetadata, LibraryFile
-from backend.domain.matching import MappingRule
-from backend.services.artist_matching_service import (
-    ArtistMatchingRepos,
-    match_artists_for_playlist,
-)
 from backend.services.identity_matching_service import (
     IdentityMatchingRepos,
     match_identities_for_playlist,
@@ -56,7 +47,6 @@ from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
 from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
 from tests.fakes.log_name_links import FakeLogNameLinkRepository
-from tests.fakes.mapping_rules import FakeMappingRuleRepository
 from tests.fakes.matches import FakeMatchRepository
 from tests.fakes.mb_client import FakeMbClient
 from tests.matching_seed import seed_link
@@ -65,14 +55,6 @@ from tests.matching_seed import seed_link
 def _uid(n: int) -> UUID:
     """Deterministic UUID so fixture ids (and thus the snapshot) never drift."""
     return UUID(int=n)
-
-
-def _truncated_name(seed: str, length: int = 29) -> str:
-    """A name >= broadcast_name_max_len - tolerance chars long, alnum-terminated."""
-    text = (seed * 10)[:length]
-    if not text[-1].isalnum():
-        text = text[:-1] + "x"
-    return text
 
 
 def _lib_file(
@@ -123,179 +105,6 @@ def _identity(
 
 
 # ---------------------------------------------------------------------------
-# match_artists_for_playlist
-# ---------------------------------------------------------------------------
-
-
-def test_match_artists_for_playlist_full_scenario_snapshot(snapshot: SnapshotAssertion) -> None:
-    playlist_id = _uid(1000)
-
-    broadcast_artist_repo = FakeBroadcastArtistRepository()
-    identity_repo = FakeBroadcastTrackIdentityRepository()
-    match_repo = FakeMatchRepository()
-    links = FakeLogNameLinkRepository()
-    rules_repo = FakeMappingRuleRepository()
-
-    truncated_auto_name = _truncated_name("Zephyr Junction Broadcast ")
-    truncated_ambiguous_name = _truncated_name("Wandering Prairie Skyline ")
-    truncated_lowconf_name = _truncated_name("Copper Harbor Station Feed ")
-
-    mb_client = FakeMbClient(
-        responses={
-            truncated_auto_name: [
-                {"id": "mb-truncated-auto", "score": 97, "name": truncated_auto_name},
-            ],
-            truncated_ambiguous_name: [
-                {"id": "mb-ambig-a", "score": 85, "name": truncated_ambiguous_name},
-                {"id": "mb-ambig-b", "score": 78, "name": truncated_ambiguous_name},
-            ],
-            truncated_lowconf_name: [
-                {"id": "mb-lowconf", "score": 62, "name": truncated_lowconf_name},
-            ],
-        }
-    )
-
-    artist_repo = FakeArtistRepository()
-    metallica_mbid = "mbid-metallica-canonical"
-    artist_repo.upsert(
-        Artist(
-            id=metallica_mbid,
-            name="Metallica",
-            sort_name="Metallica",
-            mbid=metallica_mbid,
-            origin=CatalogSource.MUSICBRAINZ,
-            normalized_name=normalize_artist("Metallica"),
-            needs_enhancement=False,
-        )
-    )
-    local_combo_id = "local-combo-catalog-id"
-    artist_repo.upsert(
-        Artist(
-            id=local_combo_id,
-            name="Local Combo",
-            sort_name="Local Combo",
-            mbid=None,
-            origin=CatalogSource.LOCAL,
-            normalized_name=normalize_artist("Local Combo"),
-            needs_enhancement=False,
-        )
-    )
-
-    def _register(
-        idx: int, name: str, status: MatchStatus = MatchStatus.PENDING
-    ) -> BroadcastArtist:
-        artist = BroadcastArtist(
-            id=_uid(idx),
-            original_name=name,
-            normalized_name=normalize_artist(name),
-            match_status=status,
-        )
-        broadcast_artist_repo.upsert(artist)
-        broadcast_artist_repo.register_playlist_artist(playlist_id, artist.id)
-        return artist
-
-    rule_artist = _register(1, "Rule Band")
-    norm_mbid_artist = _register(2, "Metallica")
-    norm_local_artist = _register(3, "Local Combo")
-    truncated_auto_artist = _register(4, truncated_auto_name)
-    truncated_ambiguous_artist = _register(5, truncated_ambiguous_name)
-    truncated_lowconf_artist = _register(6, truncated_lowconf_name)
-    deferred_artist = _register(7, "New Combo")
-    rejected_artist = _register(8, "Rejected Combo", status=MatchStatus.AUTO_REJECTED)
-
-    rules_repo.create(
-        MappingRule(
-            id=_uid(101),
-            source_pattern=rule_artist.normalized_name,
-            target_type=TargetType.ARTIST,
-            target_id="mbid-ruleband",
-            priority=10,
-        )
-    )
-
-    deferred_identity = _identity(
-        _uid(201), deferred_artist.id, "Some Track", deferred_artist.normalized_name
-    )
-    identity_repo.upsert(deferred_identity)
-    identity_repo.register_playlist_identity(playlist_id, deferred_identity.id)
-
-    rejected_identity = _identity(
-        _uid(202), rejected_artist.id, "Other Track", rejected_artist.normalized_name
-    )
-    identity_repo.upsert(rejected_identity)
-    identity_repo.register_playlist_identity(playlist_id, rejected_identity.id)
-
-    match_artists_for_playlist(
-        playlist_id=playlist_id,
-        repos=ArtistMatchingRepos(
-            broadcast_artist_repo=broadcast_artist_repo,
-            track_identity_repo=identity_repo,
-            artist_repo=artist_repo,
-            match_repo=match_repo,
-            rules_repo=rules_repo,
-            link_repo=links,
-        ),
-        mb_client=mb_client,
-    )
-
-    def _artist_state(artist_id: UUID) -> dict[str, object]:
-        stored = broadcast_artist_repo.get_by_id(artist_id)
-        assert stored is not None
-        # From phase 1a the matcher writes a link, not a matches row. The snapshot keeps the
-        # row's fields: the target is the linked artist's MBID, else its id (as the target was),
-        # and the score and tier are the link's v0 evidence. A match is an active link; from
-        # phase 1c a suggestion (S4) is a link too, and no match.
-        link = next(
-            (
-                held
-                for held in links.list_by_name(artist_id)
-                if held.state == LogNameLinkState.ACTIVE
-            ),
-            None,
-        )
-        return {
-            "match_status": stored.match_status.value,
-            "reason_code": stored.reason_code.value if stored.reason_code else None,
-            "reason_detail": stored.reason_detail,
-            "match": (
-                {
-                    "target_id": link.mbid or link.artist_id,
-                    "target_type": TargetType.ARTIST.value,
-                    "confidence_score": link.evidence["score"],
-                    "match_tier": link.evidence["tier"],
-                }
-                if link is not None
-                else None
-            ),
-        }
-
-    def _identity_state(identity_id: UUID) -> dict[str, object]:
-        stored = identity_repo.get_by_id(identity_id)
-        assert stored is not None
-        return {
-            "match_status": stored.match_status.value,
-            "reason_code": stored.reason_code.value if stored.reason_code else None,
-        }
-
-    result = {
-        "rule_artist": _artist_state(rule_artist.id),
-        "norm_exact_mbid_artist": _artist_state(norm_mbid_artist.id),
-        "norm_exact_local_artist": _artist_state(norm_local_artist.id),
-        "truncated_auto_artist": _artist_state(truncated_auto_artist.id),
-        "truncated_ambiguous_artist": _artist_state(truncated_ambiguous_artist.id),
-        "truncated_lowconf_artist": _artist_state(truncated_lowconf_artist.id),
-        "deferred_artist": _artist_state(deferred_artist.id),
-        "rejected_artist_unchanged": _artist_state(rejected_artist.id),
-        "deferred_identity": _identity_state(deferred_identity.id),
-        "rejected_identity": _identity_state(rejected_identity.id),
-        "musicbrainz_upserts": artist_repo.musicbrainz_upserts,
-        "mb_client_calls": sorted(mb_client.calls),
-    }
-
-    assert result == snapshot
-
-
-# ---------------------------------------------------------------------------
 # match_identities_for_playlist
 # ---------------------------------------------------------------------------
 
@@ -309,7 +118,6 @@ def test_match_identities_for_playlist_full_scenario_snapshot(
     identity_repo = FakeBroadcastTrackIdentityRepository()
     match_repo = FakeMatchRepository()
     lib_repo = FakeLibraryFileRepository()
-    rules_repo = FakeMappingRuleRepository()
     catalog_repo = FakeArtistRepository()
     links = FakeLogNameLinkRepository()
 
@@ -327,29 +135,6 @@ def test_match_identities_for_playlist_full_scenario_snapshot(
 
     def _resolve(artist: BroadcastArtist, target_id: str) -> None:
         seed_link(links, catalog_repo, artist.id, target_id)
-
-    # -- Tier 0: mapping rule -------------------------------------------------
-    rule_artist = _register_artist(1, "Rule Artist Band", status=MatchStatus.PENDING)
-    rule_lib_file = _lib_file(
-        _uid(11),
-        "/music/rule/track.flac",
-        track_title="Rule Track",
-        artist_name=rule_artist.original_name,
-        normalized_artist_name=rule_artist.normalized_name,
-    )
-    lib_repo.upsert(rule_lib_file)
-    rule_identity = _identity(_uid(21), rule_artist.id, "Rule Track", rule_artist.normalized_name)
-    identity_repo.upsert(rule_identity)
-    identity_repo.register_playlist_identity(playlist_id, rule_identity.id)
-    rules_repo.create(
-        MappingRule(
-            id=_uid(31),
-            source_pattern=rule_identity.normalized_signature,
-            target_type=TargetType.LIBRARY_FILE,
-            target_id=str(rule_lib_file.id),
-            priority=10,
-        )
-    )
 
     # -- Tier 1 Step A: auto-match --------------------------------------------
     step_a_auto_artist = _register_artist(2, "Step A Auto Band")
@@ -517,7 +302,6 @@ def test_match_identities_for_playlist_full_scenario_snapshot(
             broadcast_artist_repo=broadcast_artist_repo,
             match_repo=match_repo,
             library_file_repo=lib_repo,
-            rules_repo=rules_repo,
             catalog_repo=catalog_repo,
             link_repo=links,
         ),
@@ -552,7 +336,6 @@ def test_match_identities_for_playlist_full_scenario_snapshot(
 
     result = {
         "work_ids": sorted(work_ids),
-        "rule_identity": _identity_state(rule_identity.id),
         "step_a_auto_identity": _identity_state(step_a_auto_identity.id),
         "step_a_ambiguous_identity": _identity_state(step_a_ambiguous_identity.id),
         "step_a_lowconf_identity": _identity_state(step_a_lowconf_identity.id),

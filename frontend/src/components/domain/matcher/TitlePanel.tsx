@@ -30,9 +30,25 @@ type ResolvedBuckets = { auto_matched: number; manual_matched: number };
 // A needs_review item whose best guess is below the 56% song floor is a row from
 // before the floor (the matcher now auto-rejects such songs, D6), or the song has
 // no score at all (orphan, missing match record, deferred). Songs released by deleting
-// a missing library file have no score either but must return to review (spec C2).
-// Mirrors `likely` in the backend queue's _QUEUE_BUCKET_CTE.
-const KEPT_WITHOUT_SCORE = new Set(["LIBRARY_FILE_REMOVED"]);
+// a missing library file have no score either but must return to review (spec C2), as must
+// a song held for review because its name is rejected once its file is deleted (phase 4.3
+// R-1; Lance 2026-12-24: "Keep the hold"). Mirrors `likely` in the backend queue's
+// _QUEUE_BUCKET_CTE.
+const KEPT_WITHOUT_SCORE = new Set(["LIBRARY_FILE_REMOVED", "NAME_REJECTED"]);
+
+// Held for review because its name is rejected (phase 4.3 R-1): shown under a name that is
+// not matched. Mirrors the backend's sticky hold (_NOT_HELD).
+function isHeldForNameReview(identity: QueueIdentity): boolean {
+  return identity.match_status === "needs_review" && identity.reason_code === "NAME_REJECTED";
+}
+
+// Shown under a name that is not matched too: a song the curator matched by hand, so an
+// Approve of a held song can be undone with Unmatch while the name is listed (Lance
+// 2026-12-24: "Show approved ones too"). Unmatch parks the song manual_rejected without that
+// file, as it does under any name.
+function isShownBeforeTheName(identity: QueueIdentity): boolean {
+  return isHeldForNameReview(identity) || identity.match_status === "manual_matched";
+}
 
 // Out of review: the matcher found nothing worth showing (auto_rejected), the curator
 // rejected the match and the song waits for the next run (manual_rejected, spec
@@ -216,18 +232,29 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
   const unmatchIdentity = useUnmatchIdentity();
   const [resolvedCollapsed, setResolvedCollapsed] = useLocalStorageCollapsed();
 
-  // Mirrors the isResolved flag in ArtistPanel — must include auto_matched
-  // so the queue's broadened CTE (which now surfaces auto_matched parents
-  // with review-needing children) doesn't strand the curator on the
-  // "Resolve the artist first" placeholder. Excludes auto_rejected /
-  // manual_rejected: resolve_artist cascades a rejection to the children, but
-  // the song re-check rewinds undecided children (needs_review, auto_rejected
-  // and manual_rejected) to pending whatever their artist's status, so a
-  // rejected parent can show pending/needs_review children after a re-check.
-  // They stay behind "Resolve the artist first" until the artist is resolved.
-  const artistResolved =
+  // Which of the name's songs are shown:
+  // - All of them once the name is auto_matched / manual_matched, as ArtistPanel's
+  //   isResolved: the queue's broadened CTE surfaces matched parents with review-needing
+  //   children, which must not strand the curator on the "Resolve the artist first"
+  //   placeholder.
+  // - Under any other name, only its held songs and the songs matched by hand (phase 4.3 R-1,
+  //   Lance 2026-12-24: "Hold for review", then "Do the recommended", then "Show approved ones
+  //   too"). Song matching holds a song it would auto-match for review while the name is
+  //   rejected (needs_review / NAME_REJECTED), and the song stays held after a re-check
+  //   rewinds the name, until the curator decides it here or a re-check finds the name
+  //   matched. Its card is the usual review card. An Approve lands it in Resolved, where
+  //   Unmatch takes the match away while the name is listed (a rejected name is listed only
+  //   while one of its songs is pending or in review); a Reject takes it out of the panel. The
+  //   name's other songs are not shown until the artist is resolved: the placeholder's line
+  //   says so under the songs shown (or alone, with none). With no held song left, there is
+  //   no Needs Review section: its empty text would say nothing is left to review while the
+  //   artist is not resolved.
+  const nameMatched =
     artist !== null &&
     (artist.match_status === "auto_matched" || artist.match_status === "manual_matched");
+  const shownIdentities = (artist?.identities ?? []).filter(isShownBeforeTheName);
+  const songsShown = nameMatched || shownIdentities.length > 0;
+  const othersWaiting = !nameMatched && (artist?.identities ?? []).length > shownIdentities.length;
 
   if (!artist) {
     return (
@@ -237,7 +264,7 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
     );
   }
 
-  if (!artistResolved) {
+  if (!songsShown) {
     return (
       <div className="rounded-lg border border-gray-200 bg-white p-5">
         <p className="text-sm text-gray-500">Resolve the artist first before managing titles.</p>
@@ -245,7 +272,7 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
     );
   }
 
-  const identities: QueueIdentity[] = artist.identities ?? [];
+  const identities: QueueIdentity[] = nameMatched ? (artist.identities ?? []) : shownIdentities;
   const isPending = resolveIdentity.isPending || unmatchIdentity.isPending;
   const {
     review: reviewIdentities,
@@ -255,6 +282,7 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
   const sortedReview = sortReviewIdentities(reviewIdentities);
   const sortedUnlikely = sortReviewIdentities(unlikelyIdentities);
   const resolvedSummary = summariseResolved(resolvedIdentities);
+  const reviewShown = nameMatched || sortedReview.length > 0 || sortedUnlikely.length > 0;
 
   function handleApprove(identity: QueueIdentity) {
     if (!identity.proposed_match) return;
@@ -295,15 +323,17 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
   return (
     <div className="flex max-h-[70vh] min-h-0 flex-col rounded-lg border border-gray-200 bg-white">
       <div className="flex-1 overflow-y-auto px-5 py-4">
-        <ReviewSection
-          items={sortedReview}
-          isPending={isPending}
-          onApprove={handleApprove}
-          onReject={handleReject}
-          onFileSearch={onFileSearch}
-          hasResolved={resolvedIdentities.length > 0}
-          hasUnlikely={sortedUnlikely.length > 0}
-        />
+        {reviewShown && (
+          <ReviewSection
+            items={sortedReview}
+            isPending={isPending}
+            onApprove={handleApprove}
+            onReject={handleReject}
+            onFileSearch={onFileSearch}
+            hasResolved={resolvedIdentities.length > 0}
+            hasUnlikely={sortedUnlikely.length > 0}
+          />
+        )}
 
         {sortedUnlikely.length > 0 && (
           <UnlikelySection
@@ -328,6 +358,12 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
             onReject={handleReject}
             onUnmatch={handleUnmatch}
           />
+        )}
+
+        {othersWaiting && (
+          <p className="mt-4 text-sm text-gray-500">
+            Resolve the artist first before managing its other titles.
+          </p>
         )}
       </div>
     </div>

@@ -11,8 +11,6 @@ from __future__ import annotations
 from collections.abc import Callable
 
 from backend.config import get_settings
-from backend.domain.enums import LinkerMode
-from backend.domain.linking import ARTIST_LINKER_SETTING
 from backend.domain.system import (
     MUSICBRAINZ_SEARCH_SOURCE_SETTING,
     MUSICBRAINZ_SOURCE_SETTING,
@@ -22,7 +20,6 @@ from backend.domain.system import (
     UserSetting,
 )
 from backend.repositories.user_settings import UserSettingRepository
-from backend.services import link_gate
 from backend.services.mb_mirror import missing_mirror_keys
 from backend.services.streaming.errors import InvalidStreamSettingError
 from backend.services.streaming.max_sessions import MAX_SESSIONS_KEY, parse_max_sessions
@@ -39,25 +36,6 @@ returns normally on a good one."""
 
 def _check_max_sessions(value: str) -> None:
     parse_max_sessions(value)
-
-
-def _check_artist_linker(value: str) -> None:
-    """Phase 4.2 S5, E4, D16: ``dry_run`` always; ``linker`` only while the gate passes at the
-    thresholds the app runs at; nothing else."""
-    if value == LinkerMode.DRY_RUN.value:
-        return
-    if value != LinkerMode.LINKER.value:
-        raise InvalidSettingError(
-            f"{ARTIST_LINKER_SETTING} must be 'dry_run' or 'linker', got {value!r}"
-        )
-    # Imported here: the factory builds the thresholds, and it imports most of the services.
-    from backend.services.repository_factory import build_thresholds
-
-    if not link_gate.harness_passed(build_thresholds(get_settings()).linking):
-        raise InvalidSettingError(
-            f"{ARTIST_LINKER_SETTING} can be 'linker' only once the newest harness report"
-            " passes, at today's thresholds, with no named case failing"
-        )
 
 
 def _check_musicbrainz_source(value: str) -> None:
@@ -93,7 +71,6 @@ def _check_musicbrainz_search_source(value: str) -> None:
 
 _VALIDATORS: dict[str, _Validator] = {
     MAX_SESSIONS_KEY: _check_max_sessions,
-    ARTIST_LINKER_SETTING: _check_artist_linker,
     MUSICBRAINZ_SOURCE_SETTING: _check_musicbrainz_source,
     MUSICBRAINZ_SEARCH_SOURCE_SETTING: _check_musicbrainz_search_source,
 }

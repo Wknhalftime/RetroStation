@@ -9,8 +9,10 @@ the same order in SQL. In order:
 3. an active manual link: ``manual_matched``;
 4. any other active link: ``auto_matched``;
 5. a suggestion: ``needs_review`` / ``LINK_SUGGESTED``;
-6. 7. 8. otherwise the writer's own answer stands (the matcher's ``LINK_REJECTED`` or
-   ``DEFERRED_RETRY``); with none, a matched name left with no link is ``needs_review`` /
+6. 7. 8. otherwise the writer's own answer stands (the linker's ``LINK_REJECTED``,
+   ``NO_CANDIDATES`` or ``WAITING_FOR_MUSICBRAINZ``, or a ``DEFERRED_RETRY`` the retired artist
+   stage wrote, AUD-R116); with none, a matched name left
+   with no link is ``needs_review`` /
    ``LINK_REMOVED``, and any other name keeps the status its last writer set.
 """
 

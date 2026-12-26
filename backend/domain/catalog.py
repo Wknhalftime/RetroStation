@@ -173,11 +173,6 @@ class Artist:
     mb_lookup_at: datetime | None = None
     mb_lookup_outcome: ArtistLinkOutcome | None = None
 
-    @property
-    def linked_by_lookup(self) -> bool:
-        """True when the local-artist linker gave this artist its MBID (AUD-R026)."""
-        return self.mb_lookup_outcome == ArtistLinkOutcome.LINKED
-
 
 @dataclass(frozen=True)
 class ArtistLinkCandidate:
