@@ -1354,7 +1354,11 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   C68 (untagged files with a joiner), C18 (a manual name's one artist, under the title song
   matching searches, so the row is song matching's), confirmations (0058), work links (PR 3,
   below), the tail (payoff's common titles, then titles no file holds), then the uncapped alias
-  step (D3, `artist_names` rows written with their cache rows). A query with a live entry, or
+  step (D3, `artist_names` rows written with their cache rows). The payoff and the tail search
+  the undecided names; while the link gate fails, the task's `_searched_statuses` adds pending
+  ones, read at each batch (phase 4.3 costs PR, COST-1, AUD-R120): the artist stage then writes
+  no name, so a name a re-check leaves pending would get no search the linker reads. While the
+  gate holds, pending names wait for the artist stage (AUD-R091). A query with a live entry, or
   tried and not answered earlier in the run, is skipped, and one key is called once. `run_batch`
   makes at most 100 calls, none after 110 s, commits each as it lands, and ends the run at 5
   transient failures in a row across its batches (the last row then says "stopped (MusicBrainz
@@ -1467,8 +1471,12 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   - **The gate fails:** the linker decides every pending name but a listed one (C7), reading
     only, and records each decision in `linker_decisions` (migration 0059) with its evidence
     v1. It writes nothing else, so the names stay pending and song matching decides their
-    lines by name and title (Tier 2; phase 4.3, ask 1, option A). An error in the linker fails
-    the stage, as any stage error does (D15).
+    lines by name and title (Tier 2; phase 4.3, ask 1, option A). Every playlist of a run that
+    plays a pending name reads it again, but each decision is recorded once per run: 0062's
+    unique index refuses a second copy under one `run_id` and the Pg `record` skips it, so the
+    first stays; one with no run is recorded every time (costs PR, COST-2, AUD-R120). The
+    index's waits are safe because one worker runs per queue (AUD-R017). An error in the
+    linker fails the stage, as any stage error does (D15).
   - **The gate holds:** `plan_name` (shared with the gate's dry run)
     gathers, decides and plans through `LogNameLinkService.plan_answer`; the stage writes
     through `write_plan`'s guarded status write (AUD-R018, D2), so a name the curator decided
