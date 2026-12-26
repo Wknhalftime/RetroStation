@@ -6,7 +6,9 @@ words: retired in phase 4.3, do not recreate, with the reason and the check, whi
 scan and the 4.3 test of rows (``tests/test_retired_names_phase_4_3.py``). AUD-R120 holds PR 1's
 behaviour: the artist stage is the linker, always, and it writes only while the harness gate
 holds (D1); otherwise it records its decisions, writes nothing else, and the names stay pending,
-so song matching decides their lines by name (ask 1, option A).
+so song matching decides their lines by name (ask 1, option A). Its text also records R-1
+(2026-12-24): a rejected name's song that would auto-match is held for review, and the hold is
+sticky.
 
 Five older rulings keep their words and are replaced in part (as AUD-R096 did to AUD-R095):
 AUD-R072's clause on a mapping rule's answer (by AUD-R109), AUD-R090's (3) and AUD-R105's
@@ -136,6 +138,59 @@ def test_r120_settles_the_linker_always_on() -> None:
     ):
         assert words in ruling["ruling"], words
     for words in ("D1", "D8", "option A", "2026-12-22"):
+        assert words in ruling["rationale"], words
+
+
+def test_r120_records_r_1_before_its_check() -> None:
+    """Phase 4.3 R-1 (Lance, 2026-12-24: "Hold for review", then "Do the recommended") is
+    recorded by amending AUD-R120's text, not by a new number: the hold, its two statuses, that
+    it is sticky and how it ends, all before the check, which stays as it was."""
+    ruling = _ruling("AUD-R120")
+    text = ruling["ruling"]
+    r_1 = text[: text.index("Check: ")]
+
+    assert text.endswith(R120_CHECK)
+    for words in (
+        '"Hold for review"',
+        '"Do the recommended"',
+        "2026-12-24",
+        "auto_rejected",
+        "manual_rejected",
+        "NAME_REJECTED",
+        "sticky",
+        "A manual match releases it at once",
+        "PR 2 adds it, D13",
+        "The name itself is not held",
+        "rollback_0061 clears the NAME_REJECTED reason",
+    ):
+        assert words in r_1, words
+    for words in ('"Hold for review"', '"Do the recommended"', "2026-12-24"):
+        assert words in ruling["rationale"], words
+
+
+def test_r120_records_lances_follow_up_r_1_rulings_before_its_check() -> None:
+    """Lance's rulings of 2026-12-24 on the R-1 follow-ups, through the coordinator, his option
+    labels quoted: the Reject confirmation's copy (1), TitlePanel's songs matched by hand (2),
+    with the limit of the Unmatch it offers, and the two actions that could end the hold (3a,
+    3b), 3a extending AUD-R029's likely rule. All before the check."""
+    ruling = _ruling("AUD-R120")
+    text = ruling["ruling"]
+    r_1 = text[: text.index("Check: ")]
+
+    assert text.endswith(R120_CHECK)
+    for words in (
+        '"Keep it, fix the copy (Recommended)"',
+        '"Show approved ones too (Recommended)"',
+        "approving the last of them takes the name, and that Unmatch, out of the queue",
+        '"Keep the hold (Recommended)"',
+        '"Yes, Unmatch ends it (Recommended)"',
+        "missing file keeps it held",
+        "counting it as likely as AUD-R029 counts LIBRARY_FILE_REMOVED",
+        "Unmatch on the name ends the hold",
+    ):
+        assert words in r_1, words
+    assert "AUD-R029" in ruling["refs"]
+    for words in ("3a", "3b", "2026-12-24"):
         assert words in ruling["rationale"], words
 
 

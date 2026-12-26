@@ -9,6 +9,9 @@ The rule tier is gone from both matching stages, and migration 0061 drops its ta
   the index), and forgets 0061;
 - 0061 runs again after the rollback, dropping a rule written meanwhile, and it deletes a
   stored ``artist_linker`` setting (D1: nothing reads it);
+- the rollback clears a song's NAME_REJECTED reason (phase 4.3 R-1), which code before 4.3
+  can't read, and gives a held song whose missing file was deleted LIBRARY_FILE_REMOVED, as that
+  code writes on the delete;
 - song matching's chains, today's and the trial's (AUD-R100), start at Tier 1: no rule tier.
 
 The rollback and the second 0061 run share one transaction, rolled back, so the test database
@@ -155,6 +158,78 @@ def test_0061_runs_again_after_the_rollback(conn: Conn) -> None:
     assert not _exists(conn, "mapping_rules")
     assert not _exists(conn, "idx_mapping_rules_priority")
     assert _artist_linker_rows(conn) == 0
+
+
+@pytest.mark.integration
+def test_the_rollback_clears_the_name_rejected_reason(conn: Conn) -> None:
+    """Code before 4.3 can't read the NAME_REJECTED reason (phase 4.3 R-1, AUD-R120), so the
+    rollback sets it back to no reason; the song's status, its detail and every other reason
+    stay. That covers a held song with its match (needs_review) and one Reject Artist rejected
+    while it was held (auto_rejected, which keeps the reason; here with no match). A held song
+    whose missing file was deleted (Lance 2026-12-24: "Keep the hold") is needs_review with no
+    match: it gets LIBRARY_FILE_REMOVED and no detail, what that code writes on the delete, so
+    its queue still lists it."""
+    name = conn.execute(
+        """INSERT INTO broadcast_artists (original_name, normalized_name, match_status)
+           VALUES ('GONE BAND', 'gone band', 'auto_rejected') RETURNING id"""
+    ).fetchone()
+    assert name is not None
+    held_detail = "Score 100% — artist name rejected, held for your review"
+    low_detail = "Score 60% — below confidence threshold"
+    songs: dict[str, Any] = {}
+    for title, status, reason, detail in (
+        ("Held", "needs_review", "NAME_REJECTED", held_detail),
+        (
+            "Held Without Its File",
+            "needs_review",
+            "NAME_REJECTED",
+            "File removed — artist name rejected, held for your review",
+        ),
+        ("Rejected While Held", "auto_rejected", "NAME_REJECTED", held_detail),
+        ("Low Confidence", "needs_review", "LOW_CONFIDENCE", low_detail),
+    ):
+        song = conn.execute(
+            """INSERT INTO track_identities (broadcast_artist_id, original_title,
+                   normalized_title, normalized_signature, match_status, reason_code,
+                   reason_detail)
+               VALUES (%s, %s, %s, %s, %s, %s, %s) RETURNING id""",
+            (
+                name["id"],
+                title,
+                title.lower(),
+                f"gone band:{title.lower()}",
+                status,
+                reason,
+                detail,
+            ),
+        ).fetchone()
+        assert song is not None
+        songs[title] = song["id"]
+    held_file = conn.execute(
+        """INSERT INTO library_files (file_path, file_status)
+           VALUES ('/music/gone-band/held.flac', 'present') RETURNING id"""
+    ).fetchone()
+    assert held_file is not None
+    conn.execute(
+        "INSERT INTO matches (identity_id, library_file_id) VALUES (%s, %s)",
+        (songs["Held"], held_file["id"]),
+    )
+
+    conn.execute(ROLLBACK.read_text(encoding="utf-8"))
+
+    rows = conn.execute(
+        """SELECT original_title, match_status, reason_code, reason_detail
+           FROM track_identities WHERE broadcast_artist_id = %s""",
+        (name["id"],),
+    ).fetchall()
+    assert {
+        r["original_title"]: (r["match_status"], r["reason_code"], r["reason_detail"]) for r in rows
+    } == {
+        "Held": ("needs_review", None, held_detail),
+        "Held Without Its File": ("needs_review", "LIBRARY_FILE_REMOVED", None),
+        "Rejected While Held": ("auto_rejected", None, held_detail),
+        "Low Confidence": ("needs_review", "LOW_CONFIDENCE", low_detail),
+    }
 
 
 @pytest.mark.parametrize("chain", ["today", "trial"])

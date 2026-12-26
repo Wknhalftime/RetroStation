@@ -28,7 +28,9 @@ the task's thresholds (``build_thresholds``):
 - a name an earlier run left AUTO_REJECTED: the old stage's cascade bulk-rejected its pending
   lines (AUD-R116, retired by SPEC D7). Now the artist stage leaves the name
   and its lines as they are, and the identity stage's Tier 2 decides the lines by name and
-  title, so a line can now auto-match (lock request section 3, row 6).
+  title (lock request section 3, row 6). While the name is auto_rejected, a line the run would
+  auto-match is held for review with its file (needs_review / NAME_REJECTED; R-1, Lance
+  2026-12-24: "Hold for review").
 """
 
 from __future__ import annotations
@@ -295,6 +297,18 @@ class _Seed:
         assert row is not None
         return None if row["match_tier"] is None else str(row["match_tier"])
 
+    def suggested(self, name_id: UUID, title: str) -> list[tuple[str, float]]:
+        """The file (its title) and score stored for the name's line of this title (its match
+        row, which the review queue reads)."""
+        rows = self.conn.execute(
+            """SELECT lf.track_title, m.confidence_score FROM matches m
+               JOIN track_identities ti ON ti.id = m.identity_id
+               JOIN library_files lf ON lf.id = m.library_file_id
+               WHERE ti.broadcast_artist_id = %s AND ti.original_title = %s""",
+            (name_id, title),
+        ).fetchall()
+        return [(r["track_title"], float(r["confidence_score"])) for r in rows]
+
     def count(self, table: str) -> int:
         row = self.conn.execute(f"SELECT count(*) AS n FROM {table}").fetchone()  # noqa: S608
         assert row is not None
@@ -519,9 +533,10 @@ def test_a_rejected_names_pending_lines_go_to_song_matching(
     of the artist stage. Now the artist stage leaves the name, which isn't pending, and its
     lines as they are, whether the gate holds or fails: no decision, no link, no cascade. The
     identity stage's Tier 2 then decides each line by name and title: First Light, which the
-    name's tagged file holds, auto-matches (the cascade would have rejected it); Quartz Mountain
-    Waltz shares no word with any title of the name's files, so it is rejected. The name keeps
-    its status throughout."""
+    name's tagged file holds, would auto-match (the cascade would have rejected it), so it is
+    held for review with that file and its score (R-1, "Hold for review"): not matched, not
+    rejected. Quartz Mountain Waltz shares no word with any title of the name's files, so it is
+    rejected, as any line under the floor. The name keeps its status throughout."""
     pin_link_gate(monkeypatch, gate, task_thresholds(), passed=passed)
     seed.tagged_file("Gone Band", "First Light")
     name_id = seed.name("GONE BAND", "First Light", "Quartz Mountain Waltz")
@@ -540,7 +555,8 @@ def test_a_rejected_names_pending_lines_go_to_song_matching(
     tasks.identity.call_local(str(seed.playlist_id))
 
     lines = seed.lines(name_id)
-    assert lines["First Light"] == ("auto_matched", None)
+    assert lines["First Light"] == ("needs_review", "NAME_REJECTED")
     assert seed.tier(name_id, "First Light") == "local_file_fuzzy"
+    assert seed.suggested(name_id, "First Light") == [("First Light", 100.0)]
     assert lines["Quartz Mountain Waltz"][0] == "auto_rejected"
     assert seed.status(name_id) == ("auto_rejected", "NO_CANDIDATES")
