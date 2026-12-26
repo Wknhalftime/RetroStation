@@ -36,10 +36,11 @@ from backend.db.repositories.system_logs import PgSystemLogRepository
 from backend.db.repositories.task_progress import PgTaskProgressRepository
 from backend.db.sync_conn import commit_or_unavailable, connect_sync
 from backend.domain.cache_fill import FillRun
-from backend.domain.enums import LogCategory, TaskType
+from backend.domain.enums import LogCategory, MatchStatus, TaskType
+from backend.domain.matching import ARTIST_UNDECIDED_STATUSES
 from backend.domain.system import MusicBrainzSource
 from backend.repositories.user_settings import UserSettingRepository
-from backend.services import mb_clock
+from backend.services import link_gate, mb_clock
 from backend.services.cache_fill_constants import FILL_BATCH_PRIORITY, FILL_LIMITS
 from backend.services.cache_fill_service import (
     BatchOutcome,
@@ -57,7 +58,7 @@ from backend.services.mb_local_search import (
     local_search_endpoint,
     search_source,
 )
-from backend.services.repository_factory import RepositoryFactory
+from backend.services.repository_factory import RepositoryFactory, build_thresholds
 from backend.tasks._enqueue_chain import enqueue_or_log
 from backend.tasks._task_run import TaskLifecycleMessages, TaskRunConfig, TaskRunHandle, task_run
 from backend.tasks.huey_app import huey
@@ -207,6 +208,18 @@ def _clients(
     return LocalSearchClient(client, MusicBrainzApiClient(cache, ttl_days=ttl_days, endpoint=local))
 
 
+def _searched_statuses() -> tuple[MatchStatus, ...]:
+    """The log names the fill's payoff and tail search (COST-1, AUD-R120): the undecided ones.
+
+    While the link gate fails (the artist task's thresholds, asked at each batch) the artist
+    stage writes no name, so a name a re-check leaves pending would get no search the linker
+    reads: pending names are searched too. While the gate holds, they wait for the artist stage
+    (AUD-R091)."""
+    if link_gate.harness_passed(build_thresholds(get_settings()).linking):
+        return ARTIST_UNDECIDED_STATUSES
+    return (*ARTIST_UNDECIDED_STATUSES, MatchStatus.PENDING)
+
+
 def _batch(database_url: str, ttl_days: int, state: FillRun, shown: _Shown) -> BatchOutcome:
     """Plan the run's calls and make this batch's, on one transactional connection."""
     limits = FILL_LIMITS
@@ -219,7 +232,7 @@ def _batch(database_url: str, ttl_days: int, state: FillRun, shown: _Shown) -> B
             write_work_links=work_link_writer(repos.musicbrainz_cache, ttl_days),
             name_max_len=get_settings().broadcast_name_max_len,
         )
-        plan = plan_run(sources, state, limits)
+        plan = plan_run(sources, state, limits, statuses=_searched_statuses())
         local = _search_endpoint(repos.user_settings)
         with _clients(PgMusicBrainzCacheRepository(conn), ttl_days, local) as client:
             # D10: one request a call (the driver's --alternate-retry puts in 3 for every other

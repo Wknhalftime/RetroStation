@@ -60,7 +60,7 @@ from backend.domain.cache_fill import (
     UntaggedFile,
     cap_count,
 )
-from backend.domain.enums import ArtistNameSource, FillEnd, FillTier
+from backend.domain.enums import ArtistNameSource, FillEnd, FillTier, MatchStatus
 from backend.domain.matching import ARTIST_UNDECIDED_STATUSES
 from backend.domain.system import MusicBrainzCache, MusicBrainzHoldError
 from backend.repositories.artist_catalog import ArtistCatalogRepository
@@ -300,9 +300,18 @@ class FillSources:
     name_max_len: int  # the log's name field: a name that fills it may be cut off
 
 
-def plan_run(sources: FillSources, run: FillRun, limits: FillLimits) -> list[FillCall]:
-    """Every call the run still has room for, in tier order (a query: it calls nothing)."""
-    by_tier = _search_calls(sources)
+def plan_run(
+    sources: FillSources,
+    run: FillRun,
+    limits: FillLimits,
+    *,
+    statuses: tuple[MatchStatus, ...] = ARTIST_UNDECIDED_STATUSES,
+) -> list[FillCall]:
+    """Every call the run still has room for, in tier order (a query: it calls nothing).
+
+    The payoff and tail search the log names in *statuses*: the undecided ones by default. The
+    fill task adds pending ones while the link gate fails (COST-1, AUD-R120)."""
+    by_tier = _search_calls(sources, statuses)
     mbids = sources.work.catalog_mbids()
     wanted = [key for calls in by_tier.values() for call in calls for key in call.keys]
     done = sources.cache.live_keys([*wanted, *map(aliases_key, mbids)]) | run.missed
@@ -313,8 +322,10 @@ def plan_run(sources: FillSources, run: FillRun, limits: FillLimits) -> list[Fil
     return _within_caps(by_tier, done, run, limits)
 
 
-def _search_calls(sources: FillSources) -> dict[FillTier, list[FillCall]]:
-    pairs = sources.work.searched_pairs(ARTIST_UNDECIDED_STATUSES)
+def _search_calls(
+    sources: FillSources, statuses: tuple[MatchStatus, ...]
+) -> dict[FillTier, list[FillCall]]:
+    pairs = sources.work.searched_pairs(statuses)
     payoff = [p for p in pairs if p.in_library and not p.common]
     tail = [p for p in pairs if p.in_library and p.common] + [p for p in pairs if not p.in_library]
     max_len = sources.name_max_len
