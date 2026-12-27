@@ -142,9 +142,8 @@ def test_rewind_on_link(conn: Conn, case: RewindCase) -> None:
         world.song(label, spec)
     before = {label: world.state(label) for label in case.songs}
 
-    rewound = world.rewind().rewind_on_link(world.name_ids[LINKED])
+    world.rewind().rewind_on_link(world.name_ids[LINKED])
 
-    assert rewound == case.rewound
     assert {label: world.state(label) for label in case.songs} == {**before, **case.after}
 
 
@@ -177,7 +176,7 @@ def test_a_rewound_song_keeps_its_match_row_and_its_rejected_files(conn: Conn) -
         (song_id, suggested),
     )
 
-    assert world.rewind().rewind_on_link(world.name_ids[LINKED]) == 1
+    world.rewind().rewind_on_link(world.name_ids[LINKED])
 
     assert world._row("low")["rejected_file_ids"] == [rejected]
     rows = conn.execute(
@@ -198,7 +197,7 @@ def test_a_rejected_song_rewound_keeps_its_rejection_on_record(conn: Conn) -> No
         rejected=(rejected,),
     )
 
-    assert world.rewind().rewind_on_link(world.name_ids[LINKED]) == 1
+    world.rewind().rewind_on_link(world.name_ids[LINKED])
 
     assert world.state("once_rejected") == ("pending", None)
     assert world._row("once_rejected")["rejected_file_ids"] == [rejected]

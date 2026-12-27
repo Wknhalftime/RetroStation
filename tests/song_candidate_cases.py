@@ -13,9 +13,17 @@ name only.
   ``artist_mbid`` or ``album_artist_mbid`` is a member's MBID) or by credit (a performance of
   its work credits a member, by artist id, or by MBID on a credit with no artist id).
 
+``linked_groups(name)`` is the port's second read: one entry per ACTIVE link, in Tier 1's link
+order (manual first, then the strongest, then the oldest; the cases' links are all automatic,
+strongest first), each with the link's artist, its merge root and the current MBIDs of every
+member of the group (the root's first, then the members' by artist id; a member with no MBID
+adds none). Step B searches those MBIDs, its reach check asks about them, and a tie's shown
+file is the first link's whose group reaches a tied file.
+
 Each case is data: catalog artists (by label, with an MBID or none), the name's links, merges,
-files and credits, and what ``candidates_for`` returns as {file label: frozenset of the link
-groups' root labels}. The log name is NAME; a file "under the name" carries its spelling.
+files and credits, what ``candidates_for`` returns as {file label: frozenset of the link
+groups' root labels}, and what ``linked_groups`` returns as GroupSpecs (labels). The log name
+is NAME; a file "under the name" carries its spelling.
 """
 
 from __future__ import annotations
@@ -63,6 +71,15 @@ class CreditSpec:
 
 
 @dataclass(frozen=True)
+class GroupSpec:
+    """One entry of ``linked_groups``: the link's artist, its root, the group's MBIDs."""
+
+    artist: str
+    root: str
+    mbids: tuple[str, ...]
+
+
+@dataclass(frozen=True)
 class CandidateCase:
     files: dict[str, FileSpec]
     expected: dict[str, frozenset[str]]
@@ -70,6 +87,7 @@ class CandidateCase:
     links: tuple[LinkSpec, ...] = ()
     merges: tuple[MergeSpec, ...] = ()
     credits: tuple[CreditSpec, ...] = ()
+    groups: tuple[GroupSpec, ...] = ()
 
 
 NONE: frozenset[str] = frozenset()
@@ -90,18 +108,21 @@ CANDIDATE_CASES: dict[str, CandidateCase] = {
         links=(LinkSpec("cure"),),
         files={"other_spelling": FileSpec(artist_name="cure, the", artist_mbid="mb-cure")},
         expected={"other_spelling": frozenset({"cure"})},
+        groups=(GroupSpec("cure", "cure", ("mb-cure",)),),
     ),
     "a_link_reaches_a_file_by_its_album_artist_mbid": CandidateCase(
         artists=CURE,
         links=(LinkSpec("cure"),),
         files={"compilation": FileSpec(artist_name="various", album_artist_mbid="mb-cure")},
         expected={"compilation": frozenset({"cure"})},
+        groups=(GroupSpec("cure", "cure", ("mb-cure",)),),
     ),
     "a_same_name_file_the_link_reaches_is_listed_once_with_its_group": CandidateCase(
         artists=CURE,
         links=(LinkSpec("cure"),),
         files={"both": FileSpec(artist_mbid="mb-cure"), "name_only": FileSpec()},
         expected={"both": frozenset({"cure"}), "name_only": NONE},
+        groups=(GroupSpec("cure", "cure", ("mb-cure",)),),
     ),
     "a_suggested_or_rejected_link_reaches_nothing": CandidateCase(
         artists={"maybe": ArtistSpec("mb-maybe"), "no": ArtistSpec("mb-no")},
@@ -117,6 +138,7 @@ CANDIDATE_CASES: dict[str, CandidateCase] = {
         links=(LinkSpec("cure"),),
         files={"stranger": FileSpec(artist_name="cure, the")},
         expected={},
+        groups=(GroupSpec("cure", "cure", ("mb-cure",)),),
     ),
     "a_link_reaches_a_file_whose_work_credits_its_artist": CandidateCase(
         artists=CURE,
@@ -124,6 +146,7 @@ CANDIDATE_CASES: dict[str, CandidateCase] = {
         files={"credited": FileSpec(artist_name="robert smith", work="w-lovesong")},
         credits=(CreditSpec(work="w-lovesong", artist="cure"),),
         expected={"credited": frozenset({"cure"})},
+        groups=(GroupSpec("cure", "cure", ("mb-cure",)),),
     ),
     "a_credit_by_mbid_alone_reaches_too": CandidateCase(
         artists=CURE,
@@ -131,6 +154,7 @@ CANDIDATE_CASES: dict[str, CandidateCase] = {
         files={"credited": FileSpec(artist_name="robert smith", work="w-lovesong")},
         credits=(CreditSpec(work="w-lovesong", mbid="mb-cure"),),
         expected={"credited": frozenset({"cure"})},
+        groups=(GroupSpec("cure", "cure", ("mb-cure",)),),
     ),
     "a_name_only_artist_reaches_by_credit_not_by_tag": CandidateCase(
         artists={"local": ArtistSpec(mbid=None)},
@@ -141,6 +165,7 @@ CANDIDATE_CASES: dict[str, CandidateCase] = {
         },
         credits=(CreditSpec(work="w-1", artist="local"),),
         expected={"credited": frozenset({"local"})},
+        groups=(GroupSpec("local", "local", ()),),
     ),
     "a_merged_artist_reaches_through_every_member_and_names_the_root": CandidateCase(
         artists={"root": ArtistSpec("mb-root"), "member": ArtistSpec("mb-member")},
@@ -151,6 +176,7 @@ CANDIDATE_CASES: dict[str, CandidateCase] = {
             "by_member": FileSpec(artist_name="b", artist_mbid="mb-member"),
         },
         expected={"by_root": frozenset({"root"}), "by_member": frozenset({"root"})},
+        groups=(GroupSpec("member", "root", ("mb-root", "mb-member")),),
     ),
     "two_links_two_groups": CandidateCase(
         artists={"jt": ArtistSpec("mb-jt"), "onj": ArtistSpec("mb-onj")},
@@ -169,6 +195,7 @@ CANDIDATE_CASES: dict[str, CandidateCase] = {
             "hers": frozenset({"onj"}),
             "duet": frozenset({"jt", "onj"}),
         },
+        groups=(GroupSpec("jt", "jt", ("mb-jt",)), GroupSpec("onj", "onj", ("mb-onj",))),
     ),
     "two_links_into_one_merge_group_are_one_group": CandidateCase(
         artists={"root": ArtistSpec("mb-root"), "member": ArtistSpec("mb-member")},
@@ -176,5 +203,9 @@ CANDIDATE_CASES: dict[str, CandidateCase] = {
         merges=(MergeSpec(artist="member", primary="root"),),
         files={"tagged": FileSpec(artist_name="a", artist_mbid="mb-member")},
         expected={"tagged": frozenset({"root"})},
+        groups=(
+            GroupSpec("root", "root", ("mb-root", "mb-member")),
+            GroupSpec("member", "root", ("mb-root", "mb-member")),
+        ),
     ),
 }

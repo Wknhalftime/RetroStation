@@ -15,9 +15,9 @@ from dataclasses import dataclass
 from uuid import UUID
 
 from backend.domain.catalog import ArtistGroup
-from backend.domain.enums import LogNameLinkState
+from backend.domain.enums import LogNameLinkOrigin, LogNameLinkState
 from backend.domain.library import LibraryFile
-from backend.domain.matching import SongCandidate
+from backend.domain.matching import LinkedGroup, LogNameLink, SongCandidate
 from backend.repositories.artist_catalog import ArtistCatalogRepository
 from backend.repositories.broadcast_artists import BroadcastArtistRepository
 from backend.repositories.log_name_links import LogNameLinkRepository
@@ -56,6 +56,11 @@ class FakePerformanceCredits:
             )
             for row in self.rows
         )
+
+
+def _tier1_order(link: LogNameLink) -> tuple[bool, int, object]:
+    """Tier 1's link order (SPEC 1a S7): manual first, then the strongest, then the oldest."""
+    return (link.origin != LogNameLinkOrigin.MANUAL, -link.strength, link.created_at)
 
 
 class FakeSongCandidateRepository(SongCandidateRepository):
@@ -98,6 +103,30 @@ class FakeSongCandidateRepository(SongCandidateRepository):
             SongCandidate(file=files[file_id], link_groups=frozenset(groups[file_id]))
             for file_id in sorted(files, key=str)
         ]
+
+    def linked_groups(self, broadcast_artist_id: UUID) -> list[LinkedGroup]:
+        active = [
+            link
+            for link in self._links.list_by_name(broadcast_artist_id)
+            if link.state == LogNameLinkState.ACTIVE
+        ]
+        return [self._linked_group(link) for link in sorted(active, key=_tier1_order)]
+
+    def _linked_group(self, link: LogNameLink) -> LinkedGroup:
+        group = self._group(link.artist_id)
+        members = [group.primary_id] + sorted(group.member_ids - {group.primary_id})
+        mbids: list[str] = []
+        for member in members:
+            mbid = self._mbid_of(member)
+            if mbid and mbid.strip() and mbid not in mbids:
+                mbids.append(mbid)
+        return LinkedGroup(artist_id=link.artist_id, root_id=group.primary_id, mbids=tuple(mbids))
+
+    def _mbid_of(self, artist_id: str) -> str | None:
+        if self._merges is not None and artist_id in self._merges.artists:
+            return self._merges.artists[artist_id].mbid
+        artist = self._catalog.get_by_id(artist_id)
+        return None if artist is None else artist.mbid
 
     def _group(self, artist_id: str) -> ArtistGroup:
         group = None if self._merges is None else self._merges.artist_group(artist_id)

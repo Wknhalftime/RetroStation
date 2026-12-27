@@ -24,7 +24,7 @@ from tests.fakes.broadcast_artists import FakeBroadcastArtistRepository
 from tests.fakes.library_files import FakeLibraryFileRepository
 from tests.fakes.log_name_links import FakeLogNameLinkRepository
 from tests.fakes.song_candidates import FakePerformanceCredits, FakeSongCandidateRepository
-from tests.song_candidate_cases import CANDIDATE_CASES, NAME, CandidateCase
+from tests.song_candidate_cases import CANDIDATE_CASES, NAME, CandidateCase, GroupSpec
 
 T0 = datetime(2026, 12, 1, tzinfo=UTC)
 
@@ -96,6 +96,16 @@ def test_candidates_for(case: CandidateCase) -> None:
 
     assert {labels[c.file.id]: c.link_groups for c in found} == case.expected
     assert len(found) == len({c.file.id for c in found})
+
+
+@pytest.mark.parametrize("case", list(CANDIDATE_CASES.values()), ids=list(CANDIDATE_CASES))
+def test_linked_groups(case: CandidateCase) -> None:
+    repository, name_id, _ = _repository(case)
+
+    groups = repository.linked_groups(name_id)
+
+    # The fake's artist ids are the labels.
+    assert [GroupSpec(g.artist_id, g.root_id, g.mbids) for g in groups] == list(case.groups)
 
 
 def test_an_unknown_name_has_no_candidates() -> None:

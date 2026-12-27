@@ -3,9 +3,10 @@ that play them (artist model phase 4.3 PR 2a, SPEC D13; AUD-R121; the coordinato
 ask 5, 2026-12-27, overruling the builder's per-playlist pick).
 
 ``artist_matching_task`` runs here for real on the test database. Its hand-offs to identity
-matching are recorded, not queued: the stage's own (``(playlist,)`` on an upload,
-``(playlist, run_id)`` in a run) and then one ``(playlist,)`` per other playlist that plays a
-pending song of a name the stage linked. Every log name here is linked by the anchor (a credit
+matching are recorded, not queued: one ``(playlist,)`` per other playlist that plays a
+pending song of a name the stage linked, and then the stage's own (``(playlist,)`` on an upload,
+``(playlist, run_id)`` in a run), so inside a run the extras run ahead of the stage's own
+identity stage, within the run's span. Every log name here is linked by the anchor (a credit
 names the artist on a file of a rare played title), as in test_linker_always_on_pg.py.
 
 - On an upload (no run), every other playlist that plays a reopened song is queued, once,
@@ -222,8 +223,8 @@ def test_an_upload_queues_the_other_playlists_that_play_a_reopened_song(
     seed: _Seed, handoff: MagicMock
 ) -> None:
     """PRINCE's Kiss, rejected earlier and played only on B, is reopened by the link on A's
-    upload, so song matching is queued for B too (no run id). A's own hand-off comes first and
-    is not repeated."""
+    upload, so song matching is queued for B too (no run id), ahead of A's own hand-off,
+    which is not repeated."""
     name_id = _prince(seed)
     seed.line(name_id, "Kiss", "B", status="auto_rejected", reason="NO_CANDIDATES")
 
@@ -232,8 +233,8 @@ def test_an_upload_queues_the_other_playlists_that_play_a_reopened_song(
     assert seed.name_status(name_id) == "auto_matched"
     assert seed.status("Kiss") == ("pending", None)
     assert handoff.call_args_list == [
-        call(str(seed.playlist("A"))),
         call(str(seed.playlist("B"))),
+        call(str(seed.playlist("A"))),
     ]
 
 
@@ -254,8 +255,8 @@ def test_a_playlist_playing_two_reopened_names_is_queued_once(
     assert seed.name_status(ccr) == "auto_matched"
     assert (seed.status("Kiss"), seed.status("Fortunate Son")) == (("pending", None),) * 2
     assert handoff.call_args_list == [
-        call(str(seed.playlist("A"))),
         call(str(seed.playlist("B"))),
+        call(str(seed.playlist("A"))),
     ]
 
 
@@ -303,8 +304,8 @@ def test_a_run_queues_the_other_playlists_of_a_name_its_own_reset_made_pending(
     assert seed.name_status(name_id) == "auto_matched"
     assert seed.status("Kiss") == ("pending", None)
     assert handoff.call_args_list == [
-        call(str(seed.playlist("A")), run_id),
         call(str(seed.playlist("B"))),
+        call(str(seed.playlist("A")), run_id),
     ]
     assert seed.run_row(run_id) == (TaskStatus.RUNNING.value, 1, 0)
 
@@ -317,13 +318,13 @@ def test_a_refused_extra_enqueue_is_logged_and_the_next_recheck_finds_the_songs(
     an empty wave fans out to B."""
     name_id = _prince(seed)
     seed.line(name_id, "Kiss", "B", status="auto_rejected", reason="NO_CANDIDATES")
-    handoff.side_effect = [None, sqlite3.OperationalError("database is locked")]
+    handoff.side_effect = [sqlite3.OperationalError("database is locked"), None]
 
     _artist_stage(seed)
 
     assert handoff.call_args_list == [
-        call(str(seed.playlist("A"))),
         call(str(seed.playlist("B"))),
+        call(str(seed.playlist("A"))),
     ]
     assert seed.status("Kiss") == ("pending", None)
     logged = seed.conn.execute(

@@ -7,10 +7,12 @@ S1, D13; AUD-R121; the precedent is test_matching_repos_wiring.py's ``link_repo`
   them keep working. None means: candidates composed from the other ports (no credit reach, no
   merges), and no rewind.
 - So that None never reaches production, every place in ``backend/`` and ``scripts/`` that
-  builds one passes the port explicitly, and not as None: the identity task and both dry runs
-  (``dry_run_matching.py``, ``dry_run_title_scoring.py``) pass ``song_candidates``; the artist
-  task and the dry run's artist stage pass ``song_rewind``, so the dry run's song stage sees the
-  songs a link reopens, as a run's does.
+  builds an ``IdentityMatchingRepos`` passes ``song_candidates`` explicitly, and not as None:
+  the identity task and both dry runs (``dry_run_matching.py``, ``dry_run_title_scoring.py``).
+- ``song_rewind`` writes, so exactly one build passes it, the artist task's
+  (``song_rewind=track_identity_repo``, the stage's own song repository). The dry run's
+  ``ArtistMatchingRepos`` is read-only and never runs the stage (its linker stage calls
+  ``plan_name``), so it passes none.
 """
 
 from __future__ import annotations
@@ -32,9 +34,8 @@ MUST_BUILD = {
     ("backend/tasks/identity_matching_tasks.py", "IdentityMatchingRepos"),
     ("scripts/dry_run_matching.py", "IdentityMatchingRepos"),
     ("scripts/dry_run_title_scoring.py", "IdentityMatchingRepos"),
-    ("backend/tasks/artist_matching_tasks.py", "ArtistMatchingRepos"),
-    ("scripts/dry_run_matching.py", "ArtistMatchingRepos"),
 }
+REWIND_BUILDS = {"backend/tasks/artist_matching_tasks.py"}
 
 
 def _builds(source: str) -> Iterator[tuple[str, int, ast.Call]]:
@@ -76,11 +77,26 @@ def test_each_port_is_an_optional_field_defaulting_to_none(repos: type, port: st
     assert fields[port].default is None, repos.__name__
 
 
-def test_the_matching_code_always_passes_the_ports() -> None:
-    builds = _every_build()
+def test_the_matching_code_always_passes_the_candidate_port() -> None:
+    builds = {k: v for k, v in _every_build().items() if k[1] == "IdentityMatchingRepos"}
 
     assert {(path, name) for path, name, _ in builds} >= MUST_BUILD
     assert sorted(key for key, passes in builds.items() if not passes) == []
+
+
+def test_only_the_artist_task_passes_the_rewind_port() -> None:
+    builds = {k: v for k, v in _every_build().items() if k[1] == "ArtistMatchingRepos"}
+
+    assert {path for path, _, _ in builds} >= REWIND_BUILDS | {"scripts/dry_run_matching.py"}
+    assert {path for (path, _, _), passes in builds.items() if passes} == REWIND_BUILDS
+
+
+def test_the_artist_task_passes_its_own_song_repository() -> None:
+    source = (ROOT / "backend/tasks/artist_matching_tasks.py").read_text(encoding="utf-8")
+    [(_, _, call)] = [b for b in _builds(source) if b[0] == "ArtistMatchingRepos"]
+    port = next(k.value for k in call.keywords if k.arg == "song_rewind")
+
+    assert isinstance(port, ast.Name) and port.id == "track_identity_repo"
 
 
 def test_the_scan_reads_a_build() -> None:

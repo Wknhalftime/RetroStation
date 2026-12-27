@@ -87,9 +87,8 @@ def test_rewind_on_link(case: RewindCase) -> None:
         world.song(label, spec)
     before = {label: world.state(label) for label in case.songs}
 
-    rewound = world.rewind().rewind_on_link(world.name_ids[LINKED])
+    world.rewind().rewind_on_link(world.name_ids[LINKED])
 
-    assert rewound == case.rewound
     assert {label: world.state(label) for label in case.songs} == {**before, **case.after}
 
 
@@ -132,7 +131,7 @@ def test_a_rejected_song_rewound_keeps_its_rejection_on_record() -> None:
         rejected=(rejected,),
     )
 
-    assert world.rewind().rewind_on_link(world.name_ids[LINKED]) == 1
+    world.rewind().rewind_on_link(world.name_ids[LINKED])
 
     song = world.songs.get_by_id(world.song_ids["once_rejected"])
     assert song is not None

@@ -6,7 +6,7 @@ name's songs that song matching left undecided go back to pending, in every play
 next identity stage decides them through the link. ``rewind_on_link(name)``:
 
 - rewinds the name's ``needs_review`` and ``auto_rejected`` songs to ``pending``, tier, reason
-  and detail cleared, and returns how many it rewound;
+  and detail cleared (a write command: it returns nothing);
 - never touches a ``manual_rejected`` song (D15(a), Lance 2026-12-27: "Ask me first": a new
   link doesn't re-open a song Lance rejected), nor a decided or pending one;
 - releases a song held for review because its name was rejected (needs_review / NAME_REJECTED,
@@ -52,7 +52,6 @@ class RewindCase:
     songs: dict[str, SongSpec]
     # Each song's (status, reason) after rewind_on_link(LINKED); a song left out is unchanged.
     after: dict[str, tuple[str, str | None]]
-    rewound: int
     names: dict[str, NameSpec] = field(
         default_factory=lambda: {LINKED: NameSpec(), OTHER: NameSpec(status="pending")}
     )
@@ -68,17 +67,14 @@ REWIND_CASES: dict[str, RewindCase] = {
             "none": SongSpec(status="auto_rejected", reason="NO_CANDIDATES"),
         },
         after={"low": PENDING, "gap": PENDING, "none": PENDING},
-        rewound=3,
     ),
     "a_song_lance_rejected_stays_rejected": RewindCase(
         songs={"by_hand": SongSpec(status="manual_rejected", reason="USER_UNMATCHED")},
         after={},
-        rewound=0,
     ),
     "a_legacy_rejection_with_no_reason_stays_rejected": RewindCase(
         songs={"legacy": SongSpec(status="manual_rejected", reason=None)},
         after={},
-        rewound=0,
     ),
     "decided_and_pending_songs_stay": RewindCase(
         songs={
@@ -87,18 +83,15 @@ REWIND_CASES: dict[str, RewindCase] = {
             "waiting": SongSpec(status="pending"),
         },
         after={},
-        rewound=0,
     ),
     "a_held_song_is_released": RewindCase(
         songs={"held": SongSpec(status="needs_review", reason="NAME_REJECTED")},
         after={"held": PENDING},
-        rewound=1,
     ),
     "a_held_song_is_released_under_a_manual_match_too": RewindCase(
         names={LINKED: NameSpec(status="manual_matched"), OTHER: NameSpec(status="pending")},
         songs={"held": SongSpec(status="needs_review", reason="NAME_REJECTED")},
         after={"held": PENDING},
-        rewound=1,
     ),
     "the_rewind_is_name_wide": RewindCase(
         songs={
@@ -108,7 +101,6 @@ REWIND_CASES: dict[str, RewindCase] = {
             "unplayed": SongSpec(status="auto_rejected", reason="NO_CANDIDATES", playlists=()),
         },
         after={"here": PENDING, "there": PENDING, "both": PENDING, "unplayed": PENDING},
-        rewound=4,
     ),
     "another_names_songs_are_untouched": RewindCase(
         songs={
@@ -117,7 +109,6 @@ REWIND_CASES: dict[str, RewindCase] = {
             "theirs_held": SongSpec(name=OTHER, status="needs_review", reason="NAME_REJECTED"),
         },
         after={"mine": PENDING},
-        rewound=1,
     ),
     "a_listed_names_lines_are_never_rewound": RewindCase(
         names={LINKED: NameSpec(listed=True), OTHER: NameSpec(status="pending")},
@@ -126,7 +117,6 @@ REWIND_CASES: dict[str, RewindCase] = {
             "none": SongSpec(status="auto_rejected", reason="NO_CANDIDATES"),
         },
         after={},
-        rewound=0,
     ),
 }
 

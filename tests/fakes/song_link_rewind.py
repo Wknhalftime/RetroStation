@@ -38,16 +38,13 @@ class FakeSongLinkRewind(SongLinkRewindRepository):
         self._placeholders = placeholders
         self.rewound_names: list[UUID] = []
 
-    def rewind_on_link(self, broadcast_artist_id: UUID) -> int:
+    def rewind_on_link(self, broadcast_artist_id: UUID) -> None:
         self.rewound_names.append(broadcast_artist_id)
         if self._listed(broadcast_artist_id):
-            return 0
-        rewound = 0
+            return
         for song in self._songs.get_for_artist(broadcast_artist_id):
             if song.match_status in _REOPENED:
                 self._songs.update_match_status(song.id, MatchStatus.PENDING, None)
-                rewound += 1
-        return rewound
 
     def playlists_with_pending_songs(self, broadcast_artist_ids: Collection[UUID]) -> set[UUID]:
         wanted = {name_id for name_id in broadcast_artist_ids if not self._listed(name_id)}
