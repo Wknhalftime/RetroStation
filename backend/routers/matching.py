@@ -21,6 +21,7 @@ from backend.dependencies import (
 from backend.domain.artist_cascade import CascadeCounts
 from backend.domain.enums import CascadeAction, MatchStatus, ReasonCode
 from backend.domain.matching import (
+    NAME_HOLD_STATUSES,
     ListedLogNameError,
     LogNameNotFoundError,
     LogNameNotUnmatchableError,
@@ -95,6 +96,9 @@ _MATCHED_ARTIST_STATUSES_SQL: str = _sql_in_list(
 _REJECTED_SONG_STATUSES_SQL: str = _sql_in_list(
     (MatchStatus.AUTO_REJECTED, MatchStatus.MANUAL_REJECTED)
 )
+# A rejected name: the statuses under which its songs are held for review (phase 4.3 R-1).
+_REJECTED_NAME_STATUSES_SQL: str = _sql_in_list(NAME_HOLD_STATUSES)
+_MANUAL_MATCHED: str = MatchStatus.MANUAL_MATCHED.value
 # A name whose suggestions make it likely (phase 1c S8): one still in review.
 _REVIEW_ARTIST_STATUSES_SQL: str = _sql_in_list((MatchStatus.PENDING, MatchStatus.NEEDS_REVIEW))
 
@@ -102,7 +106,7 @@ _REVIEW_ARTIST_STATUSES_SQL: str = _sql_in_list((MatchStatus.PENDING, MatchStatu
 _LISTED_SQL = """EXISTS (SELECT 1 FROM log_name_placeholders ph
                  WHERE ph.normalized_name = ba.normalized_name)"""
 
-# The names the review queue shows. Surface artists in three cases:
+# The names the review queue shows. Surface artists in four cases:
 #   1) The artist itself is review-relevant (PENDING / NEEDS_REVIEW), or
 #   2) The artist is resolved (e.g. AUTO_MATCHED) but at least one child
 #      track_identity is review-relevant. Without (2), a curator has no
@@ -111,11 +115,20 @@ _LISTED_SQL = """EXISTS (SELECT 1 FROM log_name_placeholders ph
 #   3) The artist is matched and has a song the matcher or the curator
 #      rejected -- nothing to review, so never likely: it stays reachable
 #      behind 'Show N artists with no likely match' (spec 2026-10-13 R7,
-#      AUD-R029).
+#      AUD-R029), or
+#   4) The artist is rejected and has a song the curator matched by hand
+#      (manual_matched only; the undo gap, AUD-R120, Lance 2026-12-26: "Yes,
+#      in the fold"). Approving the last song held under a rejected name
+#      (phase 4.3 R-1) would otherwise take the name, and the Unmatch its
+#      TitlePanel offers for that song, out of the queue. Never likely, as in
+#      (3): a name listed only for this is not in review and has no song in
+#      review, so nothing below makes it likely and it waits behind the same
+#      toggle. A song the matcher
+#      matched lists no rejected name: its panel would have nothing to undo.
 # Never a name on the not-an-artist list, which the list hides (phase 1c S6).
 # The identity_best CTE below independently filters identities to
-# _QUEUE_STATUSES, so a resolved parent pulled in only by (2) or (3) still
-# produces the correct triage bucket (its resolved siblings do not
+# _QUEUE_STATUSES, so a resolved parent pulled in only by (2), (3) or (4)
+# still produces the correct triage bucket (its resolved siblings do not
 # inflate the headline). Binds: _QUEUE_STATUSES twice.
 _REVIEW_NAMES_SQL = f"""(ba.match_status = ANY(%s)
         OR EXISTS (
@@ -128,6 +141,12 @@ _REVIEW_NAMES_SQL = f"""(ba.match_status = ANY(%s)
                 SELECT 1 FROM track_identities ti
                 WHERE ti.broadcast_artist_id = ba.id
                   AND ti.match_status IN ({_REJECTED_SONG_STATUSES_SQL})
+            ))
+        OR (ba.match_status IN ({_REJECTED_NAME_STATUSES_SQL})
+            AND EXISTS (
+                SELECT 1 FROM track_identities ti
+                WHERE ti.broadcast_artist_id = ba.id
+                  AND ti.match_status = '{_MANUAL_MATCHED}'
             )))
       AND NOT {_LISTED_SQL}"""
 
