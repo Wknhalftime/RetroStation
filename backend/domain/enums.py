@@ -321,8 +321,13 @@ class ReasonCode(StrEnum):
     # auto_rejected or manual_rejected: it is held for review instead (phase 4.3 R-1, Lance
     # 2026-12-24: "Hold for review", "Do the recommended"; AUD-R120). Written on a needs_review
     # song, which a re-check leaves in review while its name is not matched (sticky); a rewind
-    # to pending (a manual match, or a re-check once the name is matched) clears it.
+    # to pending (a manual match, the artist stage's rewind when it links the name (phase 4.3
+    # PR 2a, D13; AUD-R121), or a re-check once the name is matched) clears it.
     NAME_REJECTED = "NAME_REJECTED"
+    # A line with a rejected file on record would auto-match a file reached only through a
+    # link: it goes to review with that file suggested instead (phase 4.3 PR 2a, D15(b);
+    # Lance 2026-12-27: "Ask me first").
+    REJECTED_FILE_ON_RECORD = "REJECTED_FILE_ON_RECORD"
 
 
 class CascadeAction(StrEnum):

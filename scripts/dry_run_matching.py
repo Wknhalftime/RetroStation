@@ -58,6 +58,7 @@ from backend.db.repositories.log_name_placeholders import (  # noqa: E402
 )
 from backend.db.repositories.matches import PgMatchRepository  # noqa: E402
 from backend.db.repositories.musicbrainz_cache import PgMusicBrainzCacheRepository  # noqa: E402
+from backend.db.repositories.song_candidates import PgSongCandidateRepository  # noqa: E402
 from backend.domain.enums import MatchStatus  # noqa: E402
 from backend.domain.linking import LinkerDecisionRow  # noqa: E402
 from backend.domain.matching import MusicBrainzUnavailableError  # noqa: E402
@@ -338,6 +339,8 @@ def _identity_repos(conn: Conn) -> IdentityMatchingRepos:
         recording_search_reach=library_files,
         link_repo=PgLogNameLinkRepository(conn),
         placeholders=PgLogNamePlaceholderRepository(conn),
+        # The one song-candidate rule (phase 4.3 PR 2a, SPEC S1), as the task wires it.
+        song_candidates=PgSongCandidateRepository(conn),
     )
 
 

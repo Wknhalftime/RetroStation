@@ -151,11 +151,25 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   `services/artist_resolution_service.py`, so status, cascade and link commit together. The
   port's delete is the service's only through Not an artist's `unlink_keeping_rejected`
   (below), which writes the rejected pairs back.
-- Readers: Tier 1 of song matching (the first active link, manual first, then strength, then
-  the oldest; the MBID is the linked artist's current one; a name with only suggestions has
-  none), the re-check wave's linked names (`normalized_names_linked_since`), the works merge,
-  which keeps a local artist a link in any state points at (AUD-R035, which changes AUD-R004),
-  and the Resolution Center queue's candidates (the suggested links, phase 1c S8).
+- Readers: Tier 1 of song matching (every active link since phase 4.3 PR 2a, below; manual
+  first, then strength, then the oldest; the MBID is the linked artist's current one; a name
+  with only suggestions has none), the re-check wave's linked names
+  (`normalized_names_linked_since`), the works merge, which keeps a local artist a link in any
+  state points at (AUD-R035, which changes AUD-R004), and the Resolution Center queue's
+  candidates (the suggested links, phase 1c S8).
+- **One song-candidate rule** (phase 4.3 PR 2a; S1, S2, S7; AUD-R121). A matched name's songs
+  (Tier 1) are matched against one candidate set, read through `SongCandidateRepository`
+  (`IdentityMatchingRepos.song_candidates`; `PgSongCandidateRepository`): the same-name files,
+  as before, and every file an active link of the name reaches, by tag or credit, through
+  merges. A link-only file that is not present is no candidate; a same-name file a link reaches
+  keeps any status, as before. A file reached only through a link displaces a same-name file of
+  another work only with a strictly higher score, and a tie, or two linked acts sharing the best
+  score in any step, goes to review (`AMBIGUOUS_GAP`); a line with a rejected file on record
+  never auto-matches such a file (`REJECTED_FILE_ON_RECORD`, D15). Step B searches every linked
+  MBID. Every other name stays same-name (Tier 2). With no port, the engine composes the rule
+  from the link and file ports. The queue's proposal mask restates the port's link part in its
+  own SQL (`_LINK_REACHES_FILE_SQL` in `routers/matching.py`), held to it by the shared cases of
+  `tests/song_candidate_cases.py`; Step B's reach check keeps its own port (AUD-R031).
 - The artist rows of `matches` were copied once (0044), the rollback net of 1a and 1b, and
   migration 0046 dropped them in phase 1c with their column, its CHECK, UNIQUE, foreign key and
   index, 0044's stub list and C34's two `broadcast_artists` columns (M35, S10, S11): every match
@@ -255,16 +269,17 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   its two scorers as before; every other result stands. Whole-name Reject still keeps the
   name's same-name auto-matched lines on air (phase 1b): the hold only stops new
   auto-matches. The hold is sticky: a held song stays in review until the curator decides it,
-  or until a re-check finds its name matched and rewinds it for Tier 1 (below).
+  or until a re-check finds its name matched, or the artist stage links the name, and
+  rewinds it for Tier 1 (below).
   - A re-check rewinds undecided songs (`SONG_UNDECIDED_STATUSES`), but not a held song while
     its name is not `auto_matched` or `manual_matched` (`NAME_MATCHED_STATUSES`,
-    `rewind_undecided`). A linker link does not release a held song by itself: PR 1 has no
-    rewind on a linker link (PR 2 adds it, D13), the run that writes the link has already
-    rewound, and a link the artist stage writes does not put the name in a changed wave. So
-    the song stays in review under the matched name, where `TitlePanel` shows it with all the
-    name's songs, until a re-check whose wave includes the name rewinds it and Tier 1
-    decides it: the next Re-run Matching; a changed re-check after a file of the name was
-    indexed or went missing, or after the local-artist linker gave its catalog artist an
+    `rewind_undecided`). Since phase 4.3 PR 2a a linker link releases it too: the artist
+    stage's rewind on a link (D13, AUD-R121, "The linker is the artist stage" below) puts it
+    back to `pending` in every playlist, and Tier 1 decides it. A song held under a name
+    linked before then stays in review under the matched name, where `TitlePanel` shows it
+    with all the name's songs, until a re-check whose wave includes the name rewinds it and
+    Tier 1 decides it: the next Re-run Matching; a changed re-check after a file of the name
+    was indexed or went missing, or after the local-artist linker gave its catalog artist an
     MBID; or the cache fill's re-check of the name.
   - The name itself is not held. A re-check still rewinds an `auto_rejected` name to
     `pending` (`ARTIST_UNDECIDED_STATUSES`), the linker decides it, and its other songs are
@@ -329,7 +344,10 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   the manual resolve by the artist's catalog id. A name in review with a suggestion is likely,
   so the default view shows it (a change may widen the curator's review, never hide it); a
   matched name's leftover suggestions do not make it likely. The song file search is not
-  restricted to a suggestion.
+  restricted to a suggestion. The queue shows a song's proposed file when it is same-name or
+  an active link of the name reaches it (phase 4.3 PR 2a, AUD-R121); any other stays masked.
+  The queue's proposal mask follows current links, read at each request, so a demoted or
+  unmerged link masks a standing link-reached proposal until 4.4 (D9).
 - The checks are `tests/services/test_status_from_links.py`,
   `tests/integration/test_status_from_links_pg.py` (every row agrees),
   `tests/services/test_interim_artist_rules.py`, `tests/integration/test_link_demotion_pg.py`,
@@ -1186,12 +1204,16 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   A second (phase 4.1, AUD-R091): a cache-fill batch carries its run's state, one JSON string
   (`FillRun`), and hands the next batch to itself, the graph's one cycle (EV04) and a bounded one:
   each batch makes at least one call, and every call it makes is cached or set aside for the run.
+  Since phase 4.3 PR 2a the `artist_matching_task` → `identity_matching_task` edge also carries
+  the extra playlists a link reopens: `identity_matching_task(other_playlist_id)`, with
+  no run id, for each other playlist that plays a pending song of a name the artist stage
+  matched (D13, AUD-R121).
 - **The work list lives in status columns**, not in the message. These columns are the contract
   between tasks (AUD-R015):
 
 | column / predicate | written by | read by |
 |---|---|---|
-| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` or `manual_rejected` is written `needs_review` / NAME_REJECTED, phase 4.3 R-1, and a re-check leaves it in review while its name is not matched; a rewind to `pending` clears the reason, while Reject Artist leaves it on an `auto_rejected` song, a hand approve on a `manual_matched` one, and deleting a held song's missing file on the held song, `release_to_review`), review UI, re-check rewind, migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
+| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` or `manual_rejected` is written `needs_review` / NAME_REJECTED, phase 4.3 R-1, and a re-check leaves it in review while its name is not matched; a rewind to `pending` clears the reason, while Reject Artist leaves it on an `auto_rejected` song, a hand approve on a `manual_matched` one, and deleting a held song's missing file on the held song, `release_to_review`), review UI, re-check rewind, the artist stage's rewind on a link (songs, D13, AUD-R121), migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
 | `track_identities.rejected_file_ids` | Reject / Unmatch (API), library_files.merge_into | song matching skips those files and their current works |
 | `library_files.indexed_at` / `missing_since` after the newest COMPLETED `matching_recheck` run's `started_at` (`progress_tracking`) | scan / watcher upsert and relocate (`indexed_at` moves only for a new, back-from-missing or size/mtime-changed file, AUD-R023 D11), `mark_missing` | targeted re-check (`rematch_undecided_task`) |
 | `library_files.audio_hash IS NULL` | scan / watcher upsert | hash backfill, cue analysis |
@@ -1483,26 +1505,38 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   - **The gate holds:** `plan_name` (shared with the gate's dry run)
     gathers, decides and plans through `LogNameLinkService.plan_answer`; the stage writes
     through `write_plan`'s guarded status write (AUD-R018, D2), so a name the curator decided
-    meanwhile keeps the decision. No linker write rewinds songs: #222's rewind of a name's
-    undecided songs runs only from a manual match (`match_by_hand`), and phase 4.3 PR 2 adds
-    it for a linker link (D13, AUD-R120). A link is an active link and a suggestion or review a
-    suggested one (D12), each `MatchTier.EVIDENCE` with evidence v1 (C30: the thresholds, the
-    target, the coverage, each title with where it was found, its acts, whether it counted,
-    and a cached search's hits, runner-up and lead; `tier` and `score` stay at the top level
-    for the queue). Status comes from the links (C36). A review among a name's decisions holds
-    the whole name for review (4.2 D39): its links are written as suggestions too, so it
-    reaches the queue with its candidates (up to the suggestion cap, AUD-R038); their evidence
-    says `held_for_review` and carries the suggestion score, while `linker_decisions` keeps
-    what `decide()` said. A name whose search isn't cached gets `WAITING_FOR_MUSICBRAINZ` and
-    nothing else, no detail and no cascade (E1, D14); a re-check's rewind runs it again. A name
-    that links while a search it needs isn't cached is decided, and evidence v1 and every
-    decision row save `waiting`, so it can be found later (D20, D40). A placeholder and then a
-    rejected pair are taken out of the links
-    and the suggestions alike, in the old stage's order, and the status is worked out from
-    what is left (`NO_CANDIDATES` or `LINK_REJECTED` when nothing is); 2a's D7 and manual pairs
-    hold as they did in the old stage. C8's active links are read once a run, so the linker
-    decides as its dry run did (R-k). An artist made from a MusicBrainz credit takes its cached aliases
-    (R-i).
+    meanwhile keeps the decision. A link reopens the name's songs (D13, below), as #222's
+    rewind does for a manual match (`match_by_hand`). A link is an active link and a
+    suggestion or review a suggested one (D12), each `MatchTier.EVIDENCE` with evidence v1
+    (C30: the thresholds, the target, the coverage, each title with where it was found, its
+    acts, whether it counted, and a cached search's hits, runner-up and lead; `tier` and
+    `score` stay at the top level for the queue). Status comes from the links (C36). A review
+    among a name's decisions holds the whole name for review (4.2 D39): its links are written
+    as suggestions too, so it reaches the queue with its candidates (up to the suggestion cap,
+    AUD-R038); their evidence says `held_for_review` and carries the suggestion score, while
+    `linker_decisions` keeps what `decide()` said. A name whose search isn't cached gets
+    `WAITING_FOR_MUSICBRAINZ` and nothing else, no detail and no cascade (E1, D14); a
+    re-check's rewind runs it again. A name that links while a search it needs isn't cached is
+    decided, and evidence v1 and every decision row save `waiting`, so it can be found later
+    (D20, D40). A placeholder and then a rejected pair are taken out of the links and the
+    suggestions alike, in the old stage's order, and the status is worked out from what is left
+    (`NO_CANDIDATES` or `LINK_REJECTED` when nothing is); 2a's D7 and manual pairs hold as they
+    did in the old stage. C8's active links are read once a run, so the linker decides as its
+    dry run did (R-k). An artist made from a MusicBrainz credit takes its cached aliases (R-i).
+  - **A link reopens the name's songs** (phase 4.3 PR 2a; D13, D15; AUD-R121). When the stage
+    writes a name whose written state is `auto_matched` or `manual_matched`, it calls
+    `ArtistMatchingRepos.song_rewind.rewind_on_link` (`SongLinkRewindRepository`, Pg
+    `PgBroadcastTrackIdentityRepository`) in the same transaction: every `needs_review` or
+    `auto_rejected` song of the name goes back to `pending` in every playlist, its matches and
+    rejected files kept, held songs included. A `manual_rejected` song is left alone (D15). A
+    gate-failing run, a suggestion, a wait, no candidate, a listed name or a refused write
+    rewinds nothing. After the commit, and before its own hand-off, `artist_matching_task`
+    queues `identity_matching_task(other_playlist_id)`, with no run id, once for each other
+    playlist that plays a pending song of a name it matched (`playlists_with_pending_songs`);
+    inside a matching run, only for the names its own D8 reset reopened (the others were
+    pending when the run computed its fan-out). A refused enqueue is logged, and the songs wait
+    for the next re-check. Only `artist_matching_task` passes `song_rewind`; with none, the
+    stage rewinds nothing.
   - **Link check** (`GET /api/v1/link-check`, `POST .../done`, Settings → Link check; D3, D6,
     D17, C23): `scripts/link_check_sample.py draw` samples a `dry_run_matching.py --stage
     artist` run into `link_check_sample` (random names until 200 automatic links, plus
@@ -1569,7 +1603,9 @@ baseline with `uv run poe events-baseline` and says why.
    lookups that read the local MusicBrainz copy first, and the cache fill's name searches that
    read the local search service first). AUD-R109 to AUD-R120 are the artist model's too (phase
    4.3's retirements of the old artist stage and the mapping-rule table, and the always-on
-   linker), so the next ruling on master is AUD-R121.
+   linker). AUD-R121 and AUD-R122 are the artist model's too (phase 4.3's song matching
+   through links, and the performance a match stores), so the next ruling on master is
+   AUD-R123.
 
 ## Retired (C70, AUD-R045)
 

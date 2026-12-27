@@ -59,6 +59,7 @@ from backend.db.repositories.broadcast_track_identities import (  # noqa: E402
 from backend.db.repositories.library_files import PgLibraryFileRepository  # noqa: E402
 from backend.db.repositories.log_name_links import PgLogNameLinkRepository  # noqa: E402
 from backend.db.repositories.matches import PgMatchRepository  # noqa: E402
+from backend.db.repositories.song_candidates import PgSongCandidateRepository  # noqa: E402
 from backend.db.sync_conn import connect_sync  # noqa: E402
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity  # noqa: E402
 from backend.domain.enums import MatchStatus, ReasonCode  # noqa: E402
@@ -454,6 +455,9 @@ def main(argv: list[str] | None = None) -> int:
             recording_search_reach=skip_step_b,
             # Tier 1 reads the log name's link (artist model phase 1a, S7).
             link_repo=PgLogNameLinkRepository(conn),
+            # Tier 1's candidates by the one song-candidate rule, as the task wires it (phase
+            # 4.3 PR 2a, SPEC S1): ties and a rejected file on record are decided alike.
+            song_candidates=PgSongCandidateRepository(conn),
         )
         results, timings = resolve_all(songs, artists, repos, v11)
         chosen: dict[UUID, set[UUID]] = {}

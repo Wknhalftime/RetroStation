@@ -546,15 +546,21 @@ class LogNameLinkService:
             if link.state == LogNameLinkState.REJECTED
         }
 
-    def tier1_link(self, broadcast_artist_id: UUID) -> LogNameLink | None:
-        """The link song matching's Tier 1 uses: the first active one, manual first, then the
-        strongest, then the oldest (SPEC 1a S7); None when the name has no active link."""
+    def tier1_links(self, broadcast_artist_id: UUID) -> list[LogNameLink]:
+        """Every ACTIVE link of the name in Tier 1's order: manual first, then the strongest,
+        then the oldest (SPEC 1a S7; phase 4.3 PR 2a, SPEC S1). Empty: no active link."""
         active = [
             link
             for link in self._links.list_by_name(broadcast_artist_id)
             if link.state == LogNameLinkState.ACTIVE
         ]
-        return min(active, key=_tier1_order, default=None)
+        return sorted(active, key=_tier1_order)
+
+    def tier1_link(self, broadcast_artist_id: UUID) -> LogNameLink | None:
+        """The first of ``tier1_links``, the link whose faults Tier 1 reports; None when the
+        name has no active link."""
+        links = self.tier1_links(broadcast_artist_id)
+        return links[0] if links else None
 
     def is_linked(self, artist_id: str) -> bool:
         """Whether a link in any state points at the artist (SPEC 1a S11, AUD-R035)."""

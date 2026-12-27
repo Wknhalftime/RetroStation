@@ -16,6 +16,7 @@ from backend.db.repositories.log_name_placeholders import PgLogNamePlaceholderRe
 from backend.db.repositories.matches import PgMatchRepository
 from backend.db.repositories.musicbrainz_cache import PgMusicBrainzCacheRepository
 from backend.db.repositories.recordings import PgRecordingRepository
+from backend.db.repositories.song_candidates import PgSongCandidateRepository
 from backend.db.repositories.song_masters import PgSongMasterRepository
 from backend.db.sync_conn import connect_sync
 from backend.domain.enums import LogCategory, TaskType
@@ -71,6 +72,8 @@ def identity_matching_task(playlist_id: str, run_id: str | None = None) -> None:
                     recording_search_reach=library_files,
                     link_repo=PgLogNameLinkRepository(conn),
                     placeholders=PgLogNamePlaceholderRepository(conn),
+                    # The one song-candidate rule (phase 4.3 PR 2a, SPEC S1).
+                    song_candidates=PgSongCandidateRepository(conn),
                 )
                 work_ids = match_identities_for_playlist(
                     playlist_id=UUID(playlist_id),

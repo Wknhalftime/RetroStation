@@ -15,6 +15,7 @@ from backend.domain.broadcast import BroadcastStorageError, BroadcastTrackIdenti
 from backend.domain.enums import MatchStatus, MatchTier, ReasonCode
 from backend.domain.matching import NAME_MATCHED_STATUSES, SONG_UNDECIDED_STATUSES
 from backend.repositories.broadcast_track_identities import BroadcastTrackIdentityRepository
+from backend.repositories.song_link_rewind import SongLinkRewindRepository
 from backend.services.matching_reasons import format_deferred_retry
 
 # The line (``ti``) is not under a name on the not-an-artist list (phase 1c, C7): no run
@@ -41,10 +42,15 @@ _NOT_HELD = f"""NOT (ti.match_status = '{MatchStatus.NEEDS_REVIEW.value}'
 # then decides by _NOT_HELD. In an UPDATE's SET it reads the row as the write finds it.
 _HELD = f"""(ti.match_status = '{MatchStatus.NEEDS_REVIEW.value}'
              AND ti.reason_code IS NOT DISTINCT FROM '{ReasonCode.NAME_REJECTED.value}')"""
+# What a link reopens (phase 4.3 PR 2a, D13, D15(a)): song matching's own undecided results,
+# never Lance's (manual_rejected), unlike SONG_UNDECIDED_STATUSES, a re-check's rewind.
+_REOPENED_BY_LINK: tuple[MatchStatus, ...] = (MatchStatus.NEEDS_REVIEW, MatchStatus.AUTO_REJECTED)
 
 
 @translate_lost_connection(BroadcastStorageError)
-class PgBroadcastTrackIdentityRepository(BroadcastTrackIdentityRepository):
+class PgBroadcastTrackIdentityRepository(
+    BroadcastTrackIdentityRepository, SongLinkRewindRepository
+):
     def __init__(self, conn: psycopg.Connection[Any]) -> None:
         self._conn = conn
 
@@ -355,5 +361,42 @@ class PgBroadcastTrackIdentityRepository(BroadcastTrackIdentityRepository):
                  JOIN track_identities ti ON ti.id = pe.identity_id
                 WHERE ti.match_status = %s AND {_NOT_LISTED}""",
             (MatchStatus.PENDING.value,),
+        ).fetchall()
+        return {row["playlist_id"] for row in rows}
+
+    def rewind_on_link(self, broadcast_artist_id: UUID) -> None:
+        # D13 (phase 4.3 PR 2a): the name is matched now, so its songs song matching left
+        # undecided go back to pending in every playlist, held ones too (no _NOT_HELD: the
+        # coordinator's ruling on ask 5, 2026-12-27). Never manual_rejected (D15(a), Lance
+        # 2026-12-27: "Ask me first"), nor a line of a listed name (C7, as rewind_undecided).
+        # Status only: the match rows and rejected_file_ids stay (AUD-R022, D15(b)).
+        self._conn.execute(
+            f"""UPDATE track_identities ti
+               SET match_status = %s, match_tier = NULL,
+                   reason_code = NULL, reason_detail = NULL
+               WHERE ti.broadcast_artist_id = %s
+                 AND ti.match_status = ANY(%s)
+                 AND {_NOT_LISTED}""",
+            (
+                MatchStatus.PENDING.value,
+                broadcast_artist_id,
+                [status.value for status in _REOPENED_BY_LINK],
+            ),
+        )
+
+    def playlists_with_pending_songs(self, broadcast_artist_ids: Collection[UUID]) -> set[UUID]:
+        # D13 (phase 4.3 PR 2a): the playlists the artist task queues song matching for after
+        # a link. A pending line of a name on the not-an-artist list is no work (phase 1c, C7).
+        wanted = list(broadcast_artist_ids)
+        if not wanted:
+            return set()
+        rows = self._conn.execute(
+            f"""SELECT DISTINCT pe.playlist_id
+                 FROM play_events pe
+                 JOIN track_identities ti ON ti.id = pe.identity_id
+                WHERE ti.match_status = %s
+                  AND ti.broadcast_artist_id = ANY(%s::uuid[])
+                  AND {_NOT_LISTED}""",
+            (MatchStatus.PENDING.value, wanted),
         ).fetchall()
         return {row["playlist_id"] for row in rows}
