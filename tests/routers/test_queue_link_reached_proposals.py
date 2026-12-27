@@ -97,6 +97,12 @@ def _shown(client: TestClient) -> dict[str, Any]:
     }
 
 
+def _proposed_file(shown: dict[str, Any], song: object) -> str | None:
+    """The file a queued song's proposal shows, or None when the proposal is masked."""
+    proposal = shown[str(song)]
+    return None if proposal is None else str(proposal["library_file_id"])
+
+
 # A case with no present file seeds no song here (its missing files are the next test's).
 SEEDED = {
     key: case
@@ -120,7 +126,7 @@ def test_a_proposal_shows_when_its_file_is_a_candidate(
     expected = set(case.expected) & present
     assert {label for label, song in songs.items() if shown[str(song)] is not None} == expected
     for label in expected:
-        assert shown[str(songs[label])]["library_file_id"] == str(by_label[label])
+        assert _proposed_file(shown, songs[label]) == str(by_label[label])
 
 
 def test_another_names_link_masks_a_proposal_to_this_name(
@@ -147,7 +153,7 @@ def test_another_names_link_masks_a_proposal_to_this_name(
         "their_credit": None,
     }
     for label, song in to_their_name.items():
-        assert shown[str(song)]["library_file_id"] == str(by_label[label])
+        assert _proposed_file(shown, song) == str(by_label[label])
 
 
 def test_a_missing_link_reached_file_keeps_its_proposal(client: TestClient, db_conn: Conn) -> None:
@@ -165,7 +171,7 @@ def test_a_missing_link_reached_file_keeps_its_proposal(client: TestClient, db_c
     assert set(songs) == set(case.expected)
     for label, song in songs.items():
         assert shown[str(song)] is not None, label
-        assert shown[str(song)]["library_file_id"] == str(by_label[label])
+        assert _proposed_file(shown, song) == str(by_label[label])
 
 
 @pytest.mark.slow
@@ -195,7 +201,7 @@ def test_a_same_name_file_beyond_the_lookup_cap_keeps_its_proposal(
     song = _song(db_conn, world, last)
     db_conn.commit()
 
-    assert _shown(client)[str(song)]["library_file_id"] == str(last)
+    assert _proposed_file(_shown(client), song) == str(last)
 
 
 def _cure_world(conn: Conn) -> tuple[CaseWorld, UUID]:
@@ -233,4 +239,4 @@ def test_a_rewound_song_of_a_pending_name_keeps_its_link_reached_proposal(
     song = _song(db_conn, world, reached, status="pending")
     db_conn.commit()
 
-    assert _shown(client)[str(song)]["library_file_id"] == str(reached)
+    assert _proposed_file(_shown(client), song) == str(reached)
