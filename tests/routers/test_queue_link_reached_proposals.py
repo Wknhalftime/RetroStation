@@ -8,10 +8,10 @@ link of its name reaches (S1), so the queue shows a proposal whose file is same-
 today, or in the line's candidate set by the link part. A file outside both stays masked (fail
 closed).
 
-The mask reads links at request time: a link demoted after the proposal was made masks it again
-(D9, accepted until 4.4). It follows the name's active links whatever the song's or the name's
-status: a song rewound to pending under a name the gate left pending keeps its link-reached
-proposal visible (showing more only widens Lance's review window).
+The mask reads links at request time: a link demoted, or a merge undone, after the proposal was
+made masks it again (D9, accepted until 4.4). It follows the name's active links whatever the
+song's or the name's status: a song rewound to pending under a name the gate left pending keeps
+its link-reached proposal visible (showing more only widens Lance's review window).
 
 Every case of ``tests/song_candidate_cases.py`` is seeded, one song per present file, each with
 a match row naming that file: a file the case lists as a candidate shows, any other is masked.
@@ -225,6 +225,32 @@ def test_a_demoted_link_masks_a_standing_proposal(client: TestClient, db_conn: C
     db_conn.commit()
 
     assert _shown(client)[str(song)] is None
+
+
+def test_an_unmerge_masks_a_proposal_the_link_reached_through_the_merge(
+    client: TestClient, db_conn: Conn
+) -> None:
+    """D9 through merges (contract.md:364-366, :370-371): the mask reads the merge group at
+    request time. The name's link is to "member", merged into "root": "by_root" (tagged
+    mb-root) is reached only through the merge, "by_member" (tagged mb-member) by the link's
+    own artist. Once the merge row is removed, the next request masks by_root's standing
+    proposal and still shows by_member's."""
+    world = build_case_world(
+        db_conn, CANDIDATE_CASES["a_merged_artist_reaches_through_every_member_and_names_the_root"]
+    )
+    by_label = {label: file_id for file_id, label in world.labels.items()}
+    songs = {label: _song(db_conn, world, by_label[label]) for label in ("by_root", "by_member")}
+    db_conn.commit()
+    shown = _shown(client)
+    for label, song in songs.items():
+        assert _proposed_file(shown, song) == str(by_label[label]), label
+
+    db_conn.execute("DELETE FROM artist_merges WHERE artist_id = %s", (world.artist_ids["member"],))
+    db_conn.commit()
+
+    shown = _shown(client)
+    assert shown[str(songs["by_root"])] is None
+    assert _proposed_file(shown, songs["by_member"]) == str(by_label["by_member"])
 
 
 def test_a_rewound_song_of_a_pending_name_keeps_its_link_reached_proposal(

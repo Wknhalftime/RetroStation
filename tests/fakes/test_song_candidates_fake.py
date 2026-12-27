@@ -1,11 +1,13 @@
 """FakeSongCandidateRepository answers like the Pg adapter (artist model phase 4.3 PR 2a, SPEC
 S1, E2; AUD-R121): the cases in ``tests/song_candidate_cases.py``, run here on the fakes and in
-``tests/integration/test_song_candidates_pg.py`` on PostgreSQL."""
+``tests/integration/test_song_candidates_pg.py`` on PostgreSQL.
+
+Guard: every run here passes on the stub base, because the fake predates the Pg adapter
+(``tests/fakes/song_candidates.py`` is the spike's); only the Pg runs fail there."""
 
 from __future__ import annotations
 
 from dataclasses import dataclass
-from datetime import UTC, datetime
 from uuid import UUID, uuid4
 
 import pytest
@@ -31,12 +33,11 @@ from tests.song_candidate_cases import (
     NAME,
     OTHER_NAME,
     OTHER_NAME_EXPECTED,
+    T0,
     CandidateCase,
     GroupSpec,
     LinkSpec,
 )
-
-T0 = datetime(2026, 12, 1, tzinfo=UTC)
 
 
 @dataclass(frozen=True)
@@ -53,10 +54,10 @@ def _link(name_id: UUID, n: int, link: LinkSpec, case: CandidateCase) -> LogName
         artist_id=link.artist,
         mbid=case.artists[link.artist].mbid,
         state=LogNameLinkState(link.state),
-        origin=LogNameLinkOrigin.AUTOMATIC,
-        strength=100 - n,
+        origin=LogNameLinkOrigin(link.origin),
+        strength=link.strength_at(n),
         evidence={"version": 0},
-        created_at=T0,
+        created_at=T0 if link.created_at is None else link.created_at,
     )
 
 
@@ -87,7 +88,7 @@ def _repository(case: CandidateCase) -> _World:
         merges.add_merge(ArtistMerge(artist_id=merge.artist, primary_id=merge.primary))
     for credit in case.credits:
         mbid = credit.mbid
-        if credit.artist is not None:
+        if mbid is None and credit.artist is not None:
             mbid = case.artists[credit.artist].mbid
         credits.credit(credit.work, artist_id=credit.artist, mbid=mbid)
     labels: dict[UUID, str] = {}

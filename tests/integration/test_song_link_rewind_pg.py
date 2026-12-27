@@ -222,13 +222,20 @@ def test_a_rejected_song_rewound_keeps_its_rejection_on_record(conn: Conn) -> No
 
 @pytest.mark.parametrize("case", list(PLAYLIST_CASES.values()), ids=list(PLAYLIST_CASES))
 def test_playlists_with_pending_songs(conn: Conn, case: PlaylistsCase) -> None:
+    """contract.md:40-41, :57-59 (D13, AUD-R121): the query answers every playlist that plays a
+    pending song of the names asked, and it is a read (the rulings' CQRS constraint): no song
+    row changes, read back on the query's own transaction. Guard: the two cases expecting no
+    playlist (no_names_no_playlists, a_listed_names_pending_line_is_no_work) hold on the stub
+    base, as does the read-only check in every case."""
     world = _World(conn, case.names)
     for label, spec in case.songs.items():
         world.song(label, spec)
     for label in case.expected:
         world.playlist(label)
     asked = [world.name_ids[label] for label in case.asked]
+    before = {label: world._row(label) for label in case.songs}
 
     found = world.rewind().playlists_with_pending_songs(asked)
 
     assert found == {world.playlist_ids[label] for label in case.expected}
+    assert {label: world._row(label) for label in case.songs} == before

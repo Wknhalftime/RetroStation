@@ -24,14 +24,21 @@ test_linker_always_on_pg.py.
   stage's own hand-off leaves it.
 - A refused extra enqueue is logged on the stage's task id (``identity_matching_task_enqueue_
   failed``) and refuses nothing: the reopened songs stay pending, and the next re-check finds
-  their playlist (``playlists_with_pending_work`` runs even on an empty wave).
+  their playlist (``playlists_with_pending_work`` runs even on an empty wave). That holds in a
+  run too (the run's row is untouched), and for each of several other playlists.
+- On an upload the start set includes the names the stage's own D8 reset made pending; a name
+  the stage leaves manual_matched (a manual link it already holds, section (j)) counts like an
+  auto_matched one; a name the stage leaves unmatched queues nothing.
+- Both reads run on the stage's connection before its commit: a failing read fails the stage,
+  rolled back, with no hand-off at all.
 """
 
 from __future__ import annotations
 
 import json
 import sqlite3
-from collections.abc import Iterator
+from collections.abc import Collection, Iterator
+from contextlib import contextmanager
 from pathlib import Path
 from unittest.mock import MagicMock, call
 from uuid import UUID, uuid4
@@ -43,8 +50,11 @@ from psycopg.rows import DictRow, dict_row
 from backend.config import get_settings
 from backend.db.repositories.broadcast_artists import PgBroadcastArtistRepository
 from backend.db.repositories.broadcast_track_identities import PgBroadcastTrackIdentityRepository
-from backend.domain.enums import TaskStatus, TaskType
+from backend.domain.broadcast import BroadcastArtist, BroadcastStorageError
+from backend.domain.enums import LogCategory, TaskStatus, TaskType
 from backend.services import mb_client
+from backend.services.artist_matching_service import ArtistMatchingRepos
+from backend.services.matching_progress import NO_PROGRESS, MatchingProgress
 from backend.services.matching_recheck_service import playlists_with_pending_work
 from backend.services.normalization import normalize_artist
 from tests.linker_rig import credit_file, pin_link_gate, refuse_network, task_thresholds
@@ -125,16 +135,46 @@ class _Seed:
         credit_file(self.conn, anchor_title, artist_id)
         return artist_id
 
-    def link(self, name_id: UUID, artist_id: str) -> None:
-        """An active automatic link the name already holds (an earlier run's)."""
+    def link(self, name_id: UUID, artist_id: str, *, origin: str = "automatic") -> None:
+        """An active link the name already holds: an earlier run's (``automatic``), or one
+        made by hand (``manual``, its evidence as the Resolution Center stores it)."""
+        evidence: dict[str, object] = (
+            {"version": 0, "tier": "manual", "score": 1.0}
+            if origin == "manual"
+            else {"version": 0, "tier": "evidence"}
+        )
         self.conn.execute(
             """INSERT INTO log_name_links
                    (id, broadcast_artist_id, artist_id, state, origin, strength, evidence,
                     created_at, updated_at)
-               VALUES (%s, %s, %s, 'active', 'automatic', 100, %s,
+               VALUES (%s, %s, %s, 'active', %s, 100, %s,
                        '2026-11-01T08:00:00Z', '2026-11-01T08:00:00Z')""",
-            (uuid4(), name_id, artist_id, json.dumps({"version": 0, "tier": "evidence"})),
+            (uuid4(), name_id, artist_id, origin, json.dumps(evidence)),
         )
+
+    def links_of(self, name_id: UUID) -> int:
+        """How many log_name_links rows the name holds, any state."""
+        row = self.conn.execute(
+            "SELECT count(*) AS n FROM log_name_links WHERE broadcast_artist_id = %s", (name_id,)
+        ).fetchone()
+        assert row is not None
+        return int(row["n"])
+
+    def enqueue_failures(self) -> list[tuple[str, str | None]]:
+        """Each ``identity_matching_task_enqueue_failed`` system log: its level and trace id."""
+        rows = self.conn.execute(
+            """SELECT level, trace_id FROM system_logs
+                WHERE message = 'identity_matching_task_enqueue_failed'"""
+        ).fetchall()
+        return [(str(row["level"]), row["trace_id"]) for row in rows]
+
+    def matching_rows(self) -> list[str]:
+        """The status of each matching progress_tracking row."""
+        rows = self.conn.execute(
+            "SELECT status FROM progress_tracking WHERE task_type = %s",
+            (TaskType.MATCHING.value,),
+        ).fetchall()
+        return [str(row["status"]) for row in rows]
 
     def name(self, spelling: str, status: str = "pending", reason: str | None = None) -> UUID:
         row = self.conn.execute(
@@ -397,3 +437,213 @@ def test_a_refused_extra_enqueue_is_logged_and_the_next_recheck_finds_the_songs(
     ).fetchall()
     assert [row["level"] for row in logged] == ["ERROR"]
     assert seed.playlist("B") in seed.fan_out()
+
+
+def test_a_refused_extra_enqueue_in_a_run_leaves_the_run_row_untouched(
+    seed: _Seed, handoff: MagicMock
+) -> None:
+    """contract.md:131-137 (D13, AUD-R121): an extra enqueue goes through enqueue_or_log with
+    no on_failure, so a refused one refuses nothing. In a run, PRINCE (an older run's
+    DEFERRED_RETRY, reset by A's stage) is linked and his Kiss on B reopened; B's extra
+    enqueue is refused and logged, A's own hand-off with the run id still runs, and the run's
+    row is as a handed-on stage leaves it: nothing finished, nothing failed."""
+    name_id = _prince(seed, status="needs_review", reason="DEFERRED_RETRY")
+    seed.line(name_id, "Kiss", "B", status="auto_rejected", reason="NO_CANDIDATES")
+    run_id = seed.open_run(stages=1)
+    handoff.side_effect = [sqlite3.OperationalError("database is locked"), None]
+
+    _artist_stage(seed, run_id)
+
+    assert handoff.call_args_list == [
+        call(str(seed.playlist("B"))),
+        call(str(seed.playlist("A")), run_id),
+    ]
+    assert seed.run_row(run_id) == (TaskStatus.RUNNING.value, 1, 0)
+    assert [level for level, _trace in seed.enqueue_failures()] == ["ERROR"]
+    assert seed.status("Kiss") == ("pending", None)
+
+
+def test_a_refused_extra_enqueue_doesnt_stop_the_next_playlists(
+    seed: _Seed, handoff: MagicMock
+) -> None:
+    """contract.md:86-90, :132-135 (D13, AUD-R121): each other playlist that plays a reopened
+    song is queued on its own, once. PRINCE's Kiss is on B and his 1999 on C; the first extra
+    enqueue is refused, and the other playlist is still queued, each call for its own playlist
+    (the order of B and C follows their ids), then A's own hand-off."""
+    prince = _prince(seed)
+    seed.line(prince, "Kiss", "B", status="auto_rejected", reason="NO_CANDIDATES")
+    seed.line(prince, "1999", "C", status="needs_review", reason="LOW_CONFIDENCE")
+    handoff.side_effect = [sqlite3.OperationalError("database is locked"), None, None]
+
+    _artist_stage(seed)
+
+    calls = handoff.call_args_list
+    assert len(calls) == 3
+    assert {c.args for c in calls[:2]} == {
+        (str(seed.playlist("B")),),
+        (str(seed.playlist("C")),),
+    }
+    assert calls[2] == call(str(seed.playlist("A")))
+    assert [level for level, _trace in seed.enqueue_failures()] == ["ERROR"]
+    assert (seed.status("Kiss"), seed.status("1999")) == (("pending", None),) * 2
+
+
+def test_an_upload_counts_a_name_its_own_reset_made_pending(
+    seed: _Seed, handoff: MagicMock
+) -> None:
+    """contract.md:92-94, :118-119 (D13, D8, AUD-R121): on an upload the start set is every
+    name pending when the stage began, after the D8 reset. PRINCE was an older run's
+    DEFERRED_RETRY; A's stage resets him, the linker links him, his Kiss on B is reopened, and
+    B is queued ahead of A's own hand-off."""
+    name_id = _prince(seed, status="needs_review", reason="DEFERRED_RETRY")
+    seed.line(name_id, "Kiss", "B", status="auto_rejected", reason="NO_CANDIDATES")
+
+    _artist_stage(seed)
+
+    assert seed.name_status(name_id) == "auto_matched"
+    assert seed.status("Kiss") == ("pending", None)
+    assert handoff.call_args_list == [
+        call(str(seed.playlist("B"))),
+        call(str(seed.playlist("A"))),
+    ]
+
+
+def test_a_name_left_manual_matched_queues_its_other_playlists(
+    seed: _Seed, handoff: MagicMock
+) -> None:
+    """contract.md:26-28, :92-94, :124-126 and section (j) (D13, AUD-R121): "matched" is
+    NAME_MATCHED_STATUSES, manual_matched included. PRINCE is pending but already holds an
+    active manual link to Prince: the linker writes no link (C18), the name is written
+    manual_matched, and that reopens his held Kiss on B, so B is queued."""
+    artist_id = seed.act("Prince", PRINCE, "Purple Rain")
+    name_id = seed.name("PRINCE")
+    seed.line(name_id, "Purple Rain", "A")
+    seed.link(name_id, artist_id, origin="manual")
+    seed.line(name_id, "Kiss", "B", status="needs_review", reason="NAME_REJECTED")
+
+    _artist_stage(seed)
+
+    assert seed.name_status(name_id) == "manual_matched"
+    assert seed.status("Kiss") == ("pending", None)
+    assert handoff.call_args_list == [
+        call(str(seed.playlist("B"))),
+        call(str(seed.playlist("A"))),
+    ]
+
+
+def test_a_name_the_stage_leaves_unmatched_queues_nothing(seed: _Seed, handoff: MagicMock) -> None:
+    """contract.md:89-94, :124-126 (D13, AUD-R121): only the start set's names that are matched
+    once the stage has written are asked for their playlists. ZZZYX QWERTY, pending beside
+    PRINCE, has no cached search and waits (needs_review); its pending Elsewhere on C queues
+    nothing. PRINCE, linked, queues B."""
+    prince = _prince(seed)
+    seed.line(prince, "Kiss", "B", status="auto_rejected", reason="NO_CANDIDATES")
+    nothing = seed.name("ZZZYX QWERTY")
+    seed.line(nothing, "Nothing Here", "A")
+    seed.line(nothing, "Elsewhere", "C")
+
+    _artist_stage(seed)
+
+    assert seed.name_status(nothing) == "needs_review"
+    assert handoff.call_args_list == [
+        call(str(seed.playlist("B"))),
+        call(str(seed.playlist("A"))),
+    ]
+
+
+_PRE_COMMIT_READS = ("get_by_ids", "playlists_with_pending_songs")
+
+
+def _fail_reads_after_matching(monkeypatch: pytest.MonkeyPatch, read: str) -> None:
+    """Make *read* raise BroadcastStorageError once the stage's ``match_artists_for_playlist``
+    has returned (contract.md:124-130). Before that, ``get_by_ids`` answers as usual, so a build
+    that also reads it earlier still reaches the read-back, and only the read-back fails."""
+    import backend.tasks.artist_matching_tasks as artist_matching_tasks
+
+    real_match = artist_matching_tasks.match_artists_for_playlist
+    real_get_by_ids = PgBroadcastArtistRepository.get_by_ids
+    stage_matched: list[UUID] = []
+
+    def match_then_note(
+        playlist_id: UUID, repos: ArtistMatchingRepos, progress: MatchingProgress = NO_PROGRESS
+    ) -> None:
+        real_match(playlist_id=playlist_id, repos=repos, progress=progress)
+        stage_matched.append(playlist_id)
+
+    def get_by_ids(self: PgBroadcastArtistRepository, ids: list[UUID]) -> list[BroadcastArtist]:
+        if stage_matched:
+            raise BroadcastStorageError("boom")
+        return real_get_by_ids(self, ids)
+
+    def playlists_with_pending_songs(
+        _self: PgBroadcastTrackIdentityRepository, _broadcast_artist_ids: Collection[UUID]
+    ) -> set[UUID]:
+        raise BroadcastStorageError("boom")
+
+    monkeypatch.setattr(artist_matching_tasks, "match_artists_for_playlist", match_then_note)
+    if read == "get_by_ids":
+        monkeypatch.setattr(PgBroadcastArtistRepository, "get_by_ids", get_by_ids)
+    else:
+        monkeypatch.setattr(
+            PgBroadcastTrackIdentityRepository,
+            "playlists_with_pending_songs",
+            playlists_with_pending_songs,
+        )
+
+
+@pytest.mark.parametrize("read", _PRE_COMMIT_READS)
+def test_a_failing_playlists_read_fails_the_stage_and_rolls_it_back(
+    seed: _Seed, handoff: MagicMock, monkeypatch: pytest.MonkeyPatch, read: str
+) -> None:
+    """contract.md:26-30, :124-130 (D13, AUD-R121): the rewind and both reads (the
+    ``get_by_ids`` read-back of the start set, then playlists_with_pending_songs) run on the
+    stage's connection after ``match_artists_for_playlist`` and before its single commit, and
+    a failing read fails the stage like any stage error. Each read in turn raises once the
+    stage has matched: the stage fails (a FAILED matching row), its transaction is rolled back
+    (PRINCE pending, no link, Kiss as it was), and no hand-off at all is made."""
+    name_id = _prince(seed)
+    seed.line(name_id, "Kiss", "B", status="auto_rejected", reason="NO_CANDIDATES")
+    _fail_reads_after_matching(monkeypatch, read)
+
+    with pytest.raises(BroadcastStorageError):
+        _artist_stage(seed)
+
+    assert seed.name_status(name_id) == "pending"
+    assert seed.links_of(name_id) == 0
+    assert seed.status("Kiss") == ("auto_rejected", "NO_CANDIDATES")
+    assert handoff.call_args_list == []
+    assert seed.matching_rows() == [TaskStatus.FAILED.value]
+
+
+def test_a_refused_extra_enqueue_is_logged_on_the_stages_task_id(
+    seed: _Seed, handoff: MagicMock, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """contract.md:134-135 (D13, AUD-R121): a refused extra enqueue is logged on the stage's
+    task id, the one its task_failure_telemetry envelope yields (recorded as
+    test_task_handoffs_r014.py does). B's extra enqueue is refused; A's own hand-off runs."""
+    import backend.tasks.artist_matching_tasks as artist_matching_tasks
+
+    real_envelope = artist_matching_tasks.task_failure_telemetry
+    task_ids: list[str] = []
+
+    @contextmanager
+    def recording_envelope(
+        task_type: TaskType, log_category: LogCategory, **kwargs: str | None
+    ) -> Iterator[str]:
+        with real_envelope(task_type, log_category, **kwargs) as task_id:
+            task_ids.append(task_id)
+            yield task_id
+
+    monkeypatch.setattr(artist_matching_tasks, "task_failure_telemetry", recording_envelope)
+    name_id = _prince(seed)
+    seed.line(name_id, "Kiss", "B", status="auto_rejected", reason="NO_CANDIDATES")
+    handoff.side_effect = [sqlite3.OperationalError("database is locked"), None]
+
+    _artist_stage(seed)
+
+    assert handoff.call_args_list == [
+        call(str(seed.playlist("B"))),
+        call(str(seed.playlist("A"))),
+    ]
+    assert len(task_ids) == 1
+    assert seed.enqueue_failures() == [("ERROR", task_ids[0])]

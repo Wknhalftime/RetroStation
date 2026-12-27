@@ -191,7 +191,9 @@ def test_a_link_only_file_strictly_higher_displaces_a_same_name_file(world: Cand
 def test_tie_goes_to_review(world: CandidateWorld) -> None:
     """D4, C20: a same-name file and a link-only file of another work both score 100. Today the
     same-name file auto-matches; now the song goes to Lance, the link's file shown (it has the
-    later id, so a pick by id order shows the wrong file)."""
+    later id, so a pick by id order shows the wrong file). The shown file is tagged with the
+    link's MBID, so Step A found it: the tie's tier is Step A's (contract.md:333-334), not the
+    same-name file's Step C tier."""
     _, song, _ = _prince(world)
     world.file("Prince", file_id=EARLY_ID)
     reached = world.file("Prince & The Revolution", mbid=PRINCE_MBID, file_id=LATE_ID)
@@ -200,12 +202,14 @@ def test_tie_goes_to_review(world: CandidateWorld) -> None:
 
     assert world.outcome(song) == TIE
     assert world.shown(song) == reached
+    assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_EXACT
 
 
 def test_two_acts_one_title(world: CandidateWorld) -> None:
     """E1: a duet name linked to both acts; each act's file of the title, of different works,
     scores 100. Neither is the name's spelling. Review, the first link's file shown (it has the
-    later id, so a pick by id order shows the wrong file)."""
+    later id, so a pick by id order shows the wrong file), at Step A's tier (contract.md:333-334;
+    a weak check: both files are Step A's, so the tier holds whichever is shown)."""
     name_id = world.name("JOHN & OLIVIA")
     song = world.song(name_id)
     john = world.artist("john", "mbid-john")
@@ -219,6 +223,7 @@ def test_two_acts_one_title(world: CandidateWorld) -> None:
 
     assert world.outcome(song) == TIE
     assert world.shown(song) == his
+    assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_EXACT
 
 
 def test_copies_of_one_work_are_one_song(world: CandidateWorld) -> None:
@@ -337,7 +342,8 @@ def test_a_line_with_a_rejected_file_never_auto_matches_a_link_only_file(
     world: CandidateWorld,
 ) -> None:
     """Lance rejected a file for this line once; the link now reaches a file that would
-    auto-match. It goes to review instead, that file suggested, its score and tier kept."""
+    auto-match. It goes to review instead, that file suggested, its score and tier kept
+    (contract.md:335-340, D15(b)): Step A's tier and the file's 100."""
     name_id = world.name("PRINCE")
     prince = world.artist("prince", PRINCE_MBID)
     world.link(name_id, prince)
@@ -350,6 +356,7 @@ def test_a_line_with_a_rejected_file_never_auto_matches_a_link_only_file(
     assert world.outcome(song) == (MatchStatus.NEEDS_REVIEW, ReasonCode.REJECTED_FILE_ON_RECORD)
     assert world.shown(song) == reached
     assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_EXACT
+    assert world.score(song) == pytest.approx(100.0)
 
 
 def test_a_line_with_a_rejected_file_still_auto_matches_a_same_name_file(

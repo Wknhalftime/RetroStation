@@ -172,6 +172,13 @@ class CandidateWorld(ABC):
     @abstractmethod
     def tier(self, song_id: UUID) -> MatchTier | None: ...
 
+    @abstractmethod
+    def score(self, song_id: UUID) -> float | None:
+        """The score the song's match row keeps (its ``confidence_score``); None: no row.
+
+        contract.md:333-334 (a tie's score is the shared score) and :338 (rule 5 keeps the
+        link-only file's score)."""
+
 
 def new_work() -> str:
     return f"work-{uuid4().hex[:8]}"
@@ -339,3 +346,7 @@ class FakeCandidateWorld(CandidateWorld):
         song = self.songs.get_by_id(song_id)
         assert song is not None
         return song.match_tier
+
+    def score(self, song_id: UUID) -> float | None:
+        match = self.matches.get_by_identity(song_id)
+        return None if match is None else match.confidence_score

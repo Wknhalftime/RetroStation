@@ -112,6 +112,36 @@ def test_architecture_says_the_queues_mask_follows_current_links() -> None:
     assert any("queue" in p and "current links" in p for p in paragraphs)
 
 
+@pytest.mark.parametrize(
+    "stale",
+    ["No linker write rewinds songs", "PR 1 has no rewind on a linker link"],
+)
+def test_architecture_drops_pr1s_no_rewind_on_link_text(stale: str) -> None:
+    """D13 (CLAUDE.md: "If the code and the note disagree, fix one of them in the same PR"):
+    once a link reopens the name's songs, ARCHITECTURE.md no longer says a linker link
+    rewinds nothing. Whitespace is normalized, so a re-wrapped copy of PR 1's sentence still
+    trips it. Case is kept, so the doc may still quote R120's superseded "In PR 1 no linker
+    write rewinds songs" as history (contract.md:387). The doc's wording is written after
+    the lock: this pins only that PR 1's two sentences are gone (contract.md:378-380 and
+    :393-394 pin only the D9 line and rule 3 among the docs; this is CLAUDE.md's code-and-note
+    rule)."""
+    text = (ROOT / "ARCHITECTURE.md").read_text(encoding="utf-8")
+    flat = " ".join(text.split())
+
+    assert stale not in flat
+
+
+def test_architecture_describes_the_rewind_on_link() -> None:
+    """D13: one paragraph of ARCHITECTURE.md names the port the artist stage calls
+    (``song_rewind``) and its method (``rewind_on_link``), so the note describes the rewind a
+    link now makes (contract.md:73-74 names the field). Only those two identifiers are pinned
+    (the wording is post-lock)."""
+    text = (ROOT / "ARCHITECTURE.md").read_text(encoding="utf-8")
+    paragraphs = [" ".join(block.split()) for block in re.split(r"\n\s*\n", text)]
+
+    assert any("rewind_on_link" in p and "song_rewind" in p for p in paragraphs)
+
+
 @pytest.mark.parametrize("replaced", ["AUD-R028", "AUD-R029", "AUD-R120"])
 def test_r121_replaces_three_rulings_in_part(replaced: str) -> None:
     assert any(item.startswith(f"{replaced} (in part)") for item in _r121()["supersedes"])

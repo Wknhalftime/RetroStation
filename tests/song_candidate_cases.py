@@ -15,11 +15,11 @@ name only.
   its work credits a member, by artist id, or by MBID on a credit with no artist id).
 
 ``linked_groups(name)`` is the port's second read: one entry per ACTIVE link, in Tier 1's link
-order (manual first, then the strongest, then the oldest; the cases' links are all automatic,
-strongest first), each with the link's artist, its merge root and the current MBIDs of every
-member of the group (the root's first, then the members' by artist id; a member with no MBID
-adds none). Step B searches those MBIDs, its reach check asks about them, and a tie's shown
-file is the first link's whose group reaches a tied file.
+order (manual first, then the strongest, then the oldest; unless a case says otherwise its links
+are automatic, strongest first), each with the link's artist, its merge root and the current
+MBIDs of every member of the group (the root's first, then the members' by artist id; a member
+with no MBID adds none). Step B searches those MBIDs, its reach check asks about them, and a
+tie's shown file is the first link's whose group reaches a tied file (contract.md:178-182).
 
 Each case is data: catalog artists (by label, with an MBID or none), the name's links, merges,
 files and credits, what ``candidates_for`` returns as {file label: frozenset of the link
@@ -32,9 +32,13 @@ name's, never NAME's.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from datetime import UTC, datetime, timedelta
 
 NAME = "the cure"
 OTHER_NAME = "the cure tribute"
+# When a link given no ``created_at`` is made on the fakes; PostgreSQL stamps it at seed time.
+T0 = datetime(2026, 12, 1, tzinfo=UTC)
+HOUR = timedelta(hours=1)
 
 
 @dataclass(frozen=True)
@@ -44,8 +48,18 @@ class ArtistSpec:
 
 @dataclass(frozen=True)
 class LinkSpec:
+    """A link of the name. By default automatic, with strength ``100 - n`` for the case's n-th
+    link (strongest first); ``origin`` is a ``LogNameLinkOrigin`` value."""
+
     artist: str
     state: str = "active"
+    origin: str = "automatic"
+    strength: int | None = None
+    created_at: datetime | None = None
+
+    def strength_at(self, n: int) -> int:
+        """The link's strength as the case's n-th link."""
+        return 100 - n if self.strength is None else self.strength
 
 
 @dataclass(frozen=True)
@@ -65,8 +79,8 @@ class FileSpec:
 
 @dataclass(frozen=True)
 class CreditSpec:
-    """A performance of *work* crediting *artist* (by its id and MBID), or only *mbid* (a
-    credit with no artist id)."""
+    """A performance of *work* crediting *artist* (by its id, with its MBID unless *mbid* is
+    given), or only *mbid* (a credit with no artist id)."""
 
     work: str
     artist: str | None = None
@@ -246,6 +260,81 @@ CANDIDATE_CASES: dict[str, CandidateCase] = {
         credits=(CreditSpec(work="w-ask", artist="smiths"),),
         expected={"ours": frozenset({"cure"})},
         groups=(GroupSpec("cure", "cure", ("mb-cure",)),),
+    ),
+    # Link order (contract.md:178-182, :305-306): from origin, strength and created_at, never
+    # from the order the links were added or their artists' ids. In each case the link that
+    # must come first is added second and its artist's id sorts last.
+    "a_manual_link_comes_first_though_weaker_and_newer": CandidateCase(
+        artists={"jt": ArtistSpec("mb-jt"), "onj": ArtistSpec("mb-onj")},
+        links=(
+            LinkSpec("jt", strength=100, created_at=T0 - HOUR),
+            LinkSpec("onj", origin="manual", strength=40, created_at=T0),
+        ),
+        files={},
+        expected={},
+        groups=(GroupSpec("onj", "onj", ("mb-onj",)), GroupSpec("jt", "jt", ("mb-jt",))),
+    ),
+    "the_stronger_automatic_link_comes_first_though_newer": CandidateCase(
+        artists={"jt": ArtistSpec("mb-jt"), "onj": ArtistSpec("mb-onj")},
+        links=(
+            LinkSpec("jt", strength=60, created_at=T0 - HOUR),
+            LinkSpec("onj", strength=90, created_at=T0),
+        ),
+        files={},
+        expected={},
+        groups=(GroupSpec("onj", "onj", ("mb-onj",)), GroupSpec("jt", "jt", ("mb-jt",))),
+    ),
+    "of_two_equal_automatic_links_the_older_comes_first": CandidateCase(
+        artists={"jt": ArtistSpec("mb-jt"), "onj": ArtistSpec("mb-onj")},
+        links=(
+            LinkSpec("jt", strength=80, created_at=T0),
+            LinkSpec("onj", strength=80, created_at=T0 - HOUR),
+        ),
+        files={},
+        expected={},
+        groups=(GroupSpec("onj", "onj", ("mb-onj",)), GroupSpec("jt", "jt", ("mb-jt",))),
+    ),
+    # A credit naming a merge member by artist id reaches the file, with the root's group
+    # (contract.md:188-194), though the link is to the root and the file is under no name.
+    # The credit carries an MBID outside the group ("mb-elsewhere"), so only the member's
+    # artist id can reach it: a build that matches credit artist ids only against the link's
+    # own artist fails here, even if it also matches a credit's MBID whatever its artist id.
+    "a_credit_naming_a_merge_member_reaches_with_the_root": CandidateCase(
+        artists={"root": ArtistSpec("mb-root"), "member": ArtistSpec("mb-member")},
+        links=(LinkSpec("root"),),
+        merges=(MergeSpec(artist="member", primary="root"),),
+        files={"credited": FileSpec(artist_name="x", work="w-1")},
+        credits=(CreditSpec(work="w-1", artist="member", mbid="mb-elsewhere"),),
+        expected={"credited": frozenset({"root"})},
+        groups=(GroupSpec("root", "root", ("mb-root", "mb-member")),),
+    ),
+    # MBID reach applies only on a credit with no artist id (contract.md:193-194): a credit
+    # naming another artist by id reaches nothing, though it carries the linked MBID.
+    # Guard on the stub base: the Pg stub's [] and the base mask (no link part) already give
+    # "not reached"; it catches a build whose credit MBID match ignores artist_id. On the stub
+    # only the Pg test_linked_groups run fails for this case, for the missing cure group.
+    "a_credit_naming_another_artist_does_not_reach_by_its_mbid": CandidateCase(
+        artists={"cure": ArtistSpec("mb-cure"), "other": ArtistSpec("mb-other")},
+        links=(LinkSpec("cure"),),
+        files={"credited": FileSpec(artist_name="x", work="w-1")},
+        credits=(CreditSpec(work="w-1", artist="other", mbid="mb-cure"),),
+        expected={},
+        groups=(GroupSpec("cure", "cure", ("mb-cure",)),),
+    ),
+    # The group's MBIDs: the root's, then the members' by artist id (contract.md:176), not by
+    # MBID and not in the order the members were added or merged ("m-b" is added first; its
+    # MBID sorts first).
+    "a_groups_member_mbids_come_by_artist_id": CandidateCase(
+        artists={
+            "root": ArtistSpec("mb-root"),
+            "m-b": ArtistSpec("mb-a"),
+            "m-a": ArtistSpec("mb-z"),
+        },
+        links=(LinkSpec("root"),),
+        merges=(MergeSpec(artist="m-b", primary="root"), MergeSpec(artist="m-a", primary="root")),
+        files={},
+        expected={},
+        groups=(GroupSpec("root", "root", ("mb-root", "mb-z", "mb-a")),),
     ),
 }
 

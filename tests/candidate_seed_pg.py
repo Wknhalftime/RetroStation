@@ -246,3 +246,9 @@ class PgCandidateWorld(CandidateWorld):
         ).fetchone()
         assert row is not None
         return None if row["match_tier"] is None else MatchTier(row["match_tier"])
+
+    def score(self, song_id: UUID) -> float | None:
+        row = self.conn.execute(
+            "SELECT confidence_score FROM matches WHERE identity_id = %s", (song_id,)
+        ).fetchone()
+        return None if row is None else float(row["confidence_score"])

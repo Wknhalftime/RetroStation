@@ -170,6 +170,18 @@ def test_each_port_is_an_optional_field_defaulting_to_none(repos: type, port: st
     assert fields[port].default is None, repos.__name__
 
 
+def test_each_port_is_where_the_contract_puts_it() -> None:
+    """Guard (holds on the stub base): ``ArtistMatchingRepos`` ends ``placeholders``,
+    ``song_rewind`` (contract.md:73-74 adds it after ``placeholders``), and ``song_candidates``
+    is the last field of ``IdentityMatchingRepos`` (contract.md:217). Positional builds of
+    either dataclass keep their meaning only if the new port is appended there."""
+    artist = [f.name for f in dataclasses.fields(ArtistMatchingRepos)]
+    identity = [f.name for f in dataclasses.fields(IdentityMatchingRepos)]
+
+    assert artist[-2:] == ["placeholders", "song_rewind"], artist
+    assert identity[-1] == "song_candidates", identity
+
+
 def test_the_matching_code_always_passes_the_candidate_port() -> None:
     builds = _every_build("IdentityMatchingRepos")
 

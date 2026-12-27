@@ -18,15 +18,19 @@ On the fakes; the MusicBrainz double here answers by MBID whatever the title.
 
 from __future__ import annotations
 
+from datetime import timedelta
 from typing import Any
 from uuid import UUID
 
 import httpx
+import pytest
 
 from backend.domain.enums import LogNameLinkOrigin, MatchStatus, MatchTier, ReasonCode
-from tests.candidate_seed import AUTO, LOW, FakeCandidateWorld
+from backend.services.matching_constants import SONG_NAME_LOOKUP_LIMIT
+from tests.candidate_seed import AUTO, LATE_ID, LOW, T0, FakeCandidateWorld
 from tests.fakes.mb_client import FakeMbClient
 
+HOUR = timedelta(hours=1)
 JT = "0a000000-0000-4000-8000-0000000000d1"
 ONJ = "0a000000-0000-4000-8000-0000000000d2"
 THIRD = "0a000000-0000-4000-8000-0000000000d3"
@@ -76,6 +80,28 @@ def test_every_linked_mbid_is_searched_in_link_order() -> None:
     assert mb.searched == [JT, ONJ]
     assert (world.outcome(song), world.shown(song)) == (AUTO, found)
     assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_SEARCH
+
+
+def test_a_weaker_newer_manual_link_is_searched_before_a_stronger_older_automatic_one() -> None:
+    """contract.md:178-182 (SPEC S1, S7): Step B searches the linked MBIDs in Tier 1's link
+    order, manual first, then the strongest, then the oldest. The automatic ONJ link is added
+    first, at full strength (100) and an hour older; the manual JT link comes second, weaker
+    (40) and newer. Manual still comes first: [JT, ONJ]. The order comes from the candidate
+    port's ``linked_groups`` (the fake's, here), so this catches a Step B that re-sorts that
+    order or reads the links itself by strength, age or insertion ([ONJ, JT]); the port's own
+    order is pinned in tests/song_candidate_cases.py. The name has no file, so Steps A and C
+    settle nothing and Step B runs (no reach port). Today only Tier 1's own link (JT) is
+    searched ([JT]), so it fails before PR 2a."""
+    world = FakeCandidateWorld()
+    mb = world.mb = _Mb()
+    name_id = world.name("JOHN & OLIVIA")
+    world.song(name_id)
+    world.link(name_id, world.artist("olivia", ONJ), strength=100, at=T0 - HOUR)
+    world.link(name_id, world.artist("john", JT), origin=LogNameLinkOrigin.MANUAL, strength=40)
+
+    world.run()
+
+    assert mb.searched == [JT, ONJ]
 
 
 def test_a_merged_groups_members_are_searched_root_first() -> None:
@@ -194,3 +220,42 @@ def test_the_reach_check_skips_the_search_when_no_file_could_be_added() -> None:
     world.run()
 
     assert mb.searched == []
+
+
+def test_the_hits_of_every_linked_mbid_are_scored_together() -> None:
+    """Step B pools every linked MBID's recording hits and scores them as one list
+    (contract.md:266-270, SPEC S7): the first act's search finds a same-name "Poisons" (92.3),
+    the second's a same-name "Poison Ivy" (75), and together "Poisons" leads by 17.3, so it
+    auto-matches at the search tier. Scored apart, each hit stands alone (no competitor under
+    95), so the search result is low confidence and keeps that over Step C's equal score. Today
+    only the first act is searched, so it fails before PR 2a."""
+    world = FakeCandidateWorld()
+    world.mb = _Mb(hits={JT: ["rec-1"], ONJ: ["rec-2"]})
+    _, song = _duet(world, JT, ONJ)
+    found = world.file("John & Olivia", "Poisons", recording="rec-1")
+    world.file("John & Olivia", "Poison Ivy", recording="rec-2")
+
+    world.run()
+
+    assert (world.outcome(song), world.shown(song)) == (AUTO, found)
+    assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_SEARCH
+
+
+@pytest.mark.slow
+def test_a_same_name_hit_past_the_name_lookup_cap_is_still_a_candidate() -> None:
+    """Guard (holds today): Step B's filter is the uncapped same-name test, never the capped
+    same-name part of the candidate read (contract.md:271-273). The name has
+    ``SONG_NAME_LOOKUP_LIMIT`` other same-name files, and the search's hit sorts past them by
+    id, so a capped filter would drop it and leave the "Venom" files (18.2, hidden); the hit
+    (100) auto-matches at the search tier."""
+    world = FakeCandidateWorld()
+    world.mb = _Mb(hits={JT: ["rec-1"]})
+    _, song = _duet(world, JT)
+    for _ in range(SONG_NAME_LOOKUP_LIMIT):
+        world.file("John & Olivia", "Venom")
+    target = world.file("John & Olivia", recording="rec-1", file_id=LATE_ID)
+
+    world.run()
+
+    assert (world.outcome(song), world.shown(song)) == (AUTO, target)
+    assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_SEARCH

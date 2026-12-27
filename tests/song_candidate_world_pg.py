@@ -66,14 +66,16 @@ class CaseWorld:
         self.mbids[label] = spec.mbid
 
     def link(self, n: int, link: LinkSpec, *, name_id: UUID | None = None) -> None:
-        """*link* held by NAME, or by *name_id* when given."""
+        """*link*, the case's n-th, held by NAME, or by *name_id* when given. With no
+        ``created_at`` it is stamped at seed time."""
         seed_pg_link(
             self.conn,
             self.name_id if name_id is None else name_id,
             self.artist_ids[link.artist],
-            origin=LogNameLinkOrigin.AUTOMATIC,
+            origin=LogNameLinkOrigin(link.origin),
             state=LogNameLinkState(link.state),
-            strength=100 - n,
+            strength=link.strength_at(n),
+            created_at=link.created_at,
         )
 
     def merge(self, merge: MergeSpec) -> None:
@@ -88,6 +90,10 @@ class CaseWorld:
             self.works.add(work_id)
 
     def credit(self, work_id: str, artist: str | None, mbid: str | None) -> None:
+        """A performance of *work_id* crediting *artist* by id, with its MBID unless *mbid* is
+        given, or only *mbid* (no artist id)."""
+        if mbid is None and artist is not None:
+            mbid = self.mbids[artist]
         self.work(work_id)
         row = self.conn.execute(
             """INSERT INTO performances (work_id, version_type, length_ms)
@@ -100,7 +106,7 @@ class CaseWorld:
             """INSERT INTO performance_credits
                    (performance_id, position, artist_id, mbid, credited_name, role)
                VALUES (%s, 0, %s, %s, 'credited', 'main')""",
-            (row["id"], artist_id, mbid if artist is None else self.mbids[artist]),
+            (row["id"], artist_id, mbid),
         )
 
     def file(self, label: str, spec: FileSpec) -> UUID:

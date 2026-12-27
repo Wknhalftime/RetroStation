@@ -115,14 +115,19 @@ def test_a_rewound_song_loses_its_tier_and_detail() -> None:
 
 @pytest.mark.parametrize("case", list(PLAYLIST_CASES.values()), ids=list(PLAYLIST_CASES))
 def test_playlists_with_pending_songs(case: PlaylistsCase) -> None:
+    """contract.md:40-41, :57-59 (D13, AUD-R121): the query answers every playlist that plays a
+    pending song of the names asked, and it is a read (the rulings' CQRS constraint): no song
+    changes. Guard: the fake is test code, so every case holds on the stub base too."""
     world = _World(case.names)
     for label, spec in case.songs.items():
         world.song(label, spec)
     asked = [world.name_ids[label] for label in case.asked]
+    before = {label: world.state(label) for label in case.songs}
 
     found = world.rewind().playlists_with_pending_songs(asked)
 
     assert found == {world.playlist_ids[label] for label in case.expected}
+    assert {label: world.state(label) for label in case.songs} == before
 
 
 def test_a_rejected_song_rewound_keeps_its_rejection_on_record() -> None:
