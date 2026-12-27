@@ -144,7 +144,7 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   so it can pass the total within a run (capped; resets next run).
 - The checks are the liner PG integration tests (`tests/integration/*liner*`).
 
-## DJ voice tracks (EXPERIMENTAL, branch `experiment/dj`)
+## DJ voice tracks (EXPERIMENTAL, off by default)
 
 - Off unless `DJ_VOICE_TRACKS=true`; then `StreamPorts.voice_tracks` reads
   `stream_work_dir/dj/<station_id>/<event_id>.wav` + `.json` (`services/streaming/voice_tracks.py`).
@@ -179,7 +179,8 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   both wired in `main.py`; songs and liners go on. An edit reaches songs not yet prepared, because
   each prep run loads the files fresh; saved breaks stay as they were.
 - The front end's API address is `VITE_API_BASE` when set (default `http://127.0.0.1:8010`), so a
-  copy of the app run from this branch (CORS allows 5174) talks to the branch app on 8020.
+  second copy of the app (CORS allows 5174) can talk to a second API, such as the one
+  `experiments/dj/run_branch.ps1` starts on 8020.
 
 ## Liners on air: a third kind of stream item, timeless
 
