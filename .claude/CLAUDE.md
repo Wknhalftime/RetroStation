@@ -3,6 +3,8 @@
 - Build: npm run build (from frontend/)
 - Test Single: uv run pytest tests/path/to/test.py::test_name
 - Test All: uv run pytest
+- Test Frontend: npm test (from frontend/); one file: npm test -- src/path/to/file.test.tsx
+  (in a new worktree, run `npm ci` in frontend/ first)
 - Typecheck Backend: uv run mypy backend --strict
 - Typecheck Frontend: npm run typecheck (from frontend/)
 - Lint: uv run ruff check .
@@ -17,7 +19,7 @@
 # Code Standards
 - Maximum Line Lenght 100 charatures
 - Dataclasses for all domain models (no Pydantic models in the domain layer)
-- Domain models split by subdomain: broadcast.py, catalog.py, library.py, matching.py, curation.py, system.py (no monolithic models.py)
+- Domain models split by subdomain, one file each in backend/domain/ (no monolithic models.py)
 - frozen=True on immutable domain models (PlayEvent, MusicBrainzCache)
 - ABCs (abc.ABC + @abstractmethod) for all repository interfaces
 - In-memory fakes in tests/fakes/ implement the same ABCs (no mocking the repo layer in unit tests)
@@ -46,7 +48,8 @@
 # Workflow
 - Create Feature Branch from master (the default branch is named `master`, not `main`)
 - Before saying done or committing: run the typecheck for the side you changed,
-  `uv run ruff check .`, and the targeted tests. Show the command and its output.
+  `uv run ruff check .`, and the targeted tests (`npm test` for a frontend change).
+  Show the command and its output.
 - NEVER commit directly to master
 - PR titles follow conventional commits format
 
