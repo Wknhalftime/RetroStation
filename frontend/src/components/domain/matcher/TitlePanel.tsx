@@ -43,9 +43,10 @@ function isHeldForNameReview(identity: QueueIdentity): boolean {
 }
 
 // Shown under a name that is not matched too: a song the curator matched by hand, so an
-// Approve of a held song can be undone with Unmatch while the name is listed (Lance
-// 2026-12-24: "Show approved ones too"). Unmatch parks the song manual_rejected without that
-// file, as it does under any name.
+// Approve of a held song can be undone with Unmatch (Lance 2026-12-24: "Show approved ones
+// too"). A rejected name with such a song stays listed, never likely, behind "Show N artists
+// with no likely match" (the undo gap; Lance 2026-12-26: "Yes, in the fold"). Unmatch parks
+// the song manual_rejected without that file, as it does under any name.
 function isShownBeforeTheName(identity: QueueIdentity): boolean {
   return isHeldForNameReview(identity) || identity.match_status === "manual_matched";
 }
@@ -243,8 +244,9 @@ export function TitlePanel({ artist, onFileSearch }: TitlePanelProps) {
   //   rejected (needs_review / NAME_REJECTED), and the song stays held after a re-check
   //   rewinds the name, until the curator decides it here or a re-check finds the name
   //   matched. Its card is the usual review card. An Approve lands it in Resolved, where
-  //   Unmatch takes the match away while the name is listed (a rejected name is listed only
-  //   while one of its songs is pending or in review); a Reject takes it out of the panel. The
+  //   Unmatch takes the match away (a rejected name stays listed, never likely, while one of
+  //   its songs is matched by hand: the undo gap, Lance 2026-12-26: "Yes, in the fold"); a
+  //   Reject takes it out of the panel. The
   //   name's other songs are not shown until the artist is resolved: the placeholder's line
   //   says so under the songs shown (or alone, with none). With no held song left, there is
   //   no Needs Review section: its empty text would say nothing is left to review while the

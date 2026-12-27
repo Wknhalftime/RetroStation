@@ -169,10 +169,11 @@ def test_r120_records_r_1_before_its_check() -> None:
 
 
 def test_r120_records_lances_follow_up_r_1_rulings_before_its_check() -> None:
-    """Lance's rulings of 2026-12-24 on the R-1 follow-ups, through the coordinator, his option
+    """Lance's rulings of 2026-12-24 on the R-1 follow-ups, through the coordinator, the option
     labels quoted: the Reject confirmation's copy (1), TitlePanel's songs matched by hand (2),
-    with the limit of the Unmatch it offers, and the two actions that could end the hold (3a,
-    3b), 3a extending AUD-R029's likely rule. All before the check."""
+    with the Unmatch it offers, which Lance's ruling of 2026-12-26 keeps reachable once the last
+    held song is approved (the undo gap, "Yes, in the fold"), and the two actions that could
+    end the hold (3a, 3b), 3a extending AUD-R029's likely rule. All before the check."""
     ruling = _ruling("AUD-R120")
     text = ruling["ruling"]
     r_1 = text[: text.index("Check: ")]
@@ -181,7 +182,10 @@ def test_r120_records_lances_follow_up_r_1_rulings_before_its_check() -> None:
     for words in (
         '"Keep it, fix the copy (Recommended)"',
         '"Show approved ones too (Recommended)"',
-        "approving the last of them takes the name, and that Unmatch, out of the queue",
+        'approving the last of them leaves the name, and that Unmatch, behind "Show N artists'
+        ' with no likely match"',
+        '"Yes, in the fold"',
+        "tests/routers/test_queue_approved_held_songs.py",
         '"Keep the hold (Recommended)"',
         '"Yes, Unmatch ends it (Recommended)"',
         "missing file keeps it held",
@@ -190,7 +194,7 @@ def test_r120_records_lances_follow_up_r_1_rulings_before_its_check() -> None:
     ):
         assert words in r_1, words
     assert "AUD-R029" in ruling["refs"]
-    for words in ("3a", "3b", "2026-12-24"):
+    for words in ("3a", "3b", "2026-12-24", "2026-12-26"):
         assert words in ruling["rationale"], words
 
 

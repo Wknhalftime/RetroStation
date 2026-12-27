@@ -288,9 +288,12 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   placeholder when there are none; Lance 2026-12-24: "Show approved ones too"), so a held
   song's own card (Approve, Reject, Find File) sits beside the name's controls, and an
   Approve lands the song in Resolved, where Unmatch parks it as `manual_rejected` without
-  that file, as it does under any name. A rejected name is in the queue only while one of its
-  songs is pending or in review, so approving the last of them takes the name, and that
-  Unmatch, out of the queue. With no held song left, the panel has no Needs Review section.
+  that file, as it does under any name. A rejected name is in the queue while one of its songs
+  is pending or in review, and also, never likely, while one is matched by hand (the fourth
+  case of `_REVIEW_NAMES_SQL`), so approving the last of them leaves the name, and that
+  Unmatch, behind "Show N artists with no likely match" (the undo gap; Lance 2026-12-26: "Yes,
+  in the fold"; AUD-R120). A song the matcher matched lists no rejected name. With no held
+  song left, the panel has no Needs Review section.
   The name's other songs are not shown until it is resolved (the placeholder's line says so
   under the songs shown), and a held song rejected on its card leaves the panel (resolving
   the name shows it again). Reject Artist's confirmation says how many songs it takes out of
