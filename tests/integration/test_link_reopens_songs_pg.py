@@ -6,11 +6,15 @@ ask 5, 2026-12-27, overruling the builder's per-playlist pick).
 matching are recorded, not queued: one ``(playlist,)`` per other playlist that plays a
 pending song of a name the stage linked, and then the stage's own (``(playlist,)`` on an upload,
 ``(playlist, run_id)`` in a run), so inside a run the extras run ahead of the stage's own
-identity stage, within the run's span. Every log name here is linked by the anchor (a credit
-names the artist on a file of a rare played title), as in test_linker_always_on_pg.py.
+identity stage, within the run's span. Every log name the stage links here is linked by the
+anchor (a credit names the artist on a file of a rare played title), as in
+test_linker_always_on_pg.py.
 
 - On an upload (no run), every other playlist that plays a reopened song is queued, once,
-  however many names it plays; the playlist's own stage is not queued twice.
+  however many names it plays; the playlist's own stage is not queued twice. Only names that
+  were pending when the stage began count: a name matched before it queues nothing.
+- The extras are queued after the stage's commit: when one is made, a session apart from the
+  stage's already reads the reopened song as pending.
 - In a re-check run, a name that was pending when the stage began was pending at the fan-out,
   so every playlist playing it is already in the run (``playlists_with_pending_work``): the
   stage queues none of them (the work can't grow as names times playlists). A name the stage's
@@ -109,8 +113,9 @@ class _Seed:
             self.playlists[label] = UUID(str(row["id"]))
         return self.playlists[label]
 
-    def act(self, name: str, mbid: str, anchor_title: str) -> None:
-        """A catalog artist and a file of *anchor_title* crediting it: the anchor's evidence."""
+    def act(self, name: str, mbid: str, anchor_title: str) -> str:
+        """A catalog artist and a file of *anchor_title* crediting it: the anchor's evidence.
+        The artist's id."""
         artist_id = f"artist-{uuid4()}"
         self.conn.execute(
             """INSERT INTO artists (id, name, sort_name, normalized_name, mbid)
@@ -118,6 +123,18 @@ class _Seed:
             (artist_id, name, name, normalize_artist(name), mbid),
         )
         credit_file(self.conn, anchor_title, artist_id)
+        return artist_id
+
+    def link(self, name_id: UUID, artist_id: str) -> None:
+        """An active automatic link the name already holds (an earlier run's)."""
+        self.conn.execute(
+            """INSERT INTO log_name_links
+                   (id, broadcast_artist_id, artist_id, state, origin, strength, evidence,
+                    created_at, updated_at)
+               VALUES (%s, %s, %s, 'active', 'automatic', 100, %s,
+                       '2026-11-01T08:00:00Z', '2026-11-01T08:00:00Z')""",
+            (uuid4(), name_id, artist_id, json.dumps({"version": 0, "tier": "evidence"})),
+        )
 
     def name(self, spelling: str, status: str = "pending", reason: str | None = None) -> UUID:
         row = self.conn.execute(
@@ -238,6 +255,28 @@ def test_an_upload_queues_the_other_playlists_that_play_a_reopened_song(
     ]
 
 
+def test_the_extra_enqueue_comes_after_the_stages_commit(seed: _Seed, handoff: MagicMock) -> None:
+    """The coordinator's ruling on ask 5 (2026-12-27): song matching for the other
+    playlists is queued after the stage's
+    commit. When B's hand-off is made, the test's own session (autocommit, apart from the
+    stage's connection) already reads PRINCE's reopened Kiss as pending, so B's identity stage
+    will find it."""
+    name_id = _prince(seed)
+    seed.line(name_id, "Kiss", "B", status="auto_rejected", reason="NO_CANDIDATES")
+    for_b = (str(seed.playlist("B")),)
+    seen_at_enqueue: list[tuple[str, str | None]] = []
+
+    def read_kiss(*args: object) -> None:
+        if args == for_b:
+            seen_at_enqueue.append(seed.status("Kiss"))
+
+    handoff.side_effect = read_kiss
+
+    _artist_stage(seed)
+
+    assert seen_at_enqueue == [("pending", None)]
+
+
 def test_a_playlist_playing_two_reopened_names_is_queued_once(
     seed: _Seed, handoff: MagicMock
 ) -> None:
@@ -260,14 +299,40 @@ def test_a_playlist_playing_two_reopened_names_is_queued_once(
     ]
 
 
+def test_an_upload_doesnt_queue_for_a_name_matched_before_the_stage(
+    seed: _Seed, handoff: MagicMock
+) -> None:
+    """Only names pending when the stage began count. CREEDENCE CLEARWATER REVIVAL was linked
+    by an earlier run; its new Proud Mary on A and its pending Fortunate Son on C are not the
+    stage's doing, so C isn't queued. PRINCE, linked now, queues B for his reopened Kiss."""
+    prince = _prince(seed)
+    seed.line(prince, "Kiss", "B", status="auto_rejected", reason="NO_CANDIDATES")
+    ccr_artist = seed.act("Creedence Clearwater Revival", CCR, "Proud Mary")
+    ccr = seed.name("CREEDENCE CLEARWATER REVIVAL", status="auto_matched")
+    seed.link(ccr, ccr_artist)
+    seed.line(ccr, "Proud Mary", "A")
+    seed.line(ccr, "Fortunate Son", "C")
+
+    _artist_stage(seed)
+
+    assert seed.name_status(prince) == "auto_matched"
+    assert seed.status("Fortunate Son") == ("pending", None)
+    assert handoff.call_args_list == [
+        call(str(seed.playlist("B"))),
+        call(str(seed.playlist("A"))),
+    ]
+
+
 def test_a_song_lance_rejected_queues_nothing(seed: _Seed, handoff: MagicMock) -> None:
     """D15(a): the link leaves PRINCE's manual_rejected Kiss as it is, so B, which plays only
-    that song, has no pending work and isn't queued."""
+    that song, has no pending work and isn't queued. Guard (holds today): the gate links
+    PRINCE, today's stage rewinds nothing and makes only its own hand-off."""
     name_id = _prince(seed)
     seed.line(name_id, "Kiss", "B", status="manual_rejected", reason="USER_UNMATCHED")
 
     _artist_stage(seed)
 
+    assert seed.name_status(name_id) == "auto_matched"
     assert seed.status("Kiss") == ("manual_rejected", "USER_UNMATCHED")
     assert handoff.call_args_list == [call(str(seed.playlist("A")))]
 

@@ -66,12 +66,27 @@ AUTO: Outcome = (MatchStatus.AUTO_MATCHED, None)
 TIE: Outcome = (MatchStatus.NEEDS_REVIEW, ReasonCode.AMBIGUOUS_GAP)
 LOW: Outcome = (MatchStatus.NEEDS_REVIEW, ReasonCode.LOW_CONFIDENCE)
 HIDDEN: Outcome = (MatchStatus.AUTO_REJECTED, ReasonCode.LOW_CONFIDENCE)
+# Nothing at all for the song: Tier 2's code (a pending or rejected name, matched by name) ...
 NO_CANDIDATES: Outcome = (MatchStatus.AUTO_REJECTED, ReasonCode.NO_CANDIDATES)
+# ... and Tier 1's (a matched name with an active link), as today and as locked tests pin.
+NO_LOCAL: Outcome = (MatchStatus.AUTO_REJECTED, ReasonCode.NO_LOCAL_FILES)
+
+# Fixed file ids for ties whose shown file a test asserts. Today's ranking breaks equal scores
+# by file id, ascending: give the expected shown file LATE_ID and the other tied file EARLY_ID,
+# so a pick by id order always shows the wrong file.
+EARLY_ID = UUID("00000000-0000-4000-8000-000000000001")
+LATE_ID = UUID("ffffffff-ffff-4fff-bfff-ffffffffffff")
 
 
 def has_field(name: str) -> bool:
-    """Whether IdentityMatchingRepos has *name* yet. Before PR 2a it doesn't: a world then runs
-    today's code, so a case fails on its own assertion rather than on the build
+    """Whether IdentityMatchingRepos has *name* yet.
+
+    At the base (9753b8a8) this never runs: the world modules fail on import, since they
+    import the new fakes and ports (``tests/fakes/song_candidates.py``,
+    ``tests/fakes/song_link_rewind.py``, ``PgSongCandidateRepository``), which import names that
+    don't exist yet. It matters only once those modules import but IdentityMatchingRepos lacks
+    the ``song_candidates`` field (the stub spike, or mid-build): the world then leaves the field
+    out instead of failing with a TypeError, so a case fails on its own assertion
     (test_song_ports_wiring.py pins the field itself)."""
     return name in {f.name for f in dataclasses.fields(IdentityMatchingRepos)}
 
@@ -125,10 +140,11 @@ class CandidateWorld(ABC):
         album_mbid: str | None = None,
         work: str | None = None,
         recording: str | None = None,
+        file_id: UUID | None = None,
     ) -> UUID:
         """A present file of *title* under *artist_name*, tagged with *mbid* (and *album_mbid*
         as its album artist), of *work* or a work of its own, of *recording* (its recording
-        MBID) if given."""
+        MBID) if given, with id *file_id* if given (unique within a test), else a random one."""
 
     @abstractmethod
     def set_status(
@@ -258,9 +274,10 @@ class FakeCandidateWorld(CandidateWorld):
         album_mbid: str | None = None,
         work: str | None = None,
         recording: str | None = None,
+        file_id: UUID | None = None,
     ) -> UUID:
         file = LibraryFile(
-            id=uuid4(),
+            id=file_id or uuid4(),
             file_path=f"/music/{uuid4().hex}.flac",
             format="flac",
             enrichment_status=EnrichmentStatus.ENRICHED,

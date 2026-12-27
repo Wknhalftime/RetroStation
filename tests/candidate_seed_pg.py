@@ -163,12 +163,14 @@ class PgCandidateWorld(CandidateWorld):
         album_mbid: str | None = None,
         work: str | None = None,
         recording: str | None = None,
+        file_id: UUID | None = None,
     ) -> UUID:
         work_id = work or new_work()
         self._work(work_id)
         file = self.files.upsert(
             LibraryFile(
-                id=uuid4(),
+                # A fixed id is safe across parametrized runs: each test gets a clean database.
+                id=file_id or uuid4(),
                 file_path=f"D:/music/{uuid4().hex}.flac",
                 format="flac",
                 enrichment_status=EnrichmentStatus.ENRICHED,

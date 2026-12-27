@@ -19,7 +19,7 @@ import pytest
 from psycopg.rows import dict_row
 
 from backend.domain.enums import MatchStatus, ReasonCode
-from tests.candidate_seed import AUTO, NO_CANDIDATES, CandidateWorld, FakeCandidateWorld
+from tests.candidate_seed import AUTO, NO_LOCAL, CandidateWorld, FakeCandidateWorld
 
 PRINCE_MBID = "0a000000-0000-4000-8000-0000000000b1"
 
@@ -44,8 +44,9 @@ def _prince(world: CandidateWorld) -> UUID:
 
 
 def test_a_link_only_copy_of_the_rejected_work_is_ruled_out(world: CandidateWorld) -> None:
-    """Lance rejected the same-name file of work W; the link reaches another copy of W, under
-    another spelling. It is no candidate: nothing is left."""
+    """Guard (holds today): today the name filter drops the link-only copy. Lance rejected the
+    same-name file of work W; the link reaches another copy of W, under another spelling. It is
+    no candidate: nothing is left, Tier 1's empty result (NO_LOCAL_FILES: the name is matched)."""
     name_id = _prince(world)
     rejected = world.file("Prince", work="work-w")
     world.file("Prince & The Revolution", mbid=PRINCE_MBID, work="work-w")
@@ -53,13 +54,15 @@ def test_a_link_only_copy_of_the_rejected_work_is_ruled_out(world: CandidateWorl
 
     world.run()
 
-    assert world.outcome(song) == NO_CANDIDATES
+    assert world.outcome(song) == NO_LOCAL
     assert world.shown(song) is None
 
 
 def test_a_same_name_copy_of_a_rejected_link_only_file_is_ruled_out(world: CandidateWorld) -> None:
-    """Lance rejected the link-only file of work W (it was suggested through the link); the
-    same-name copy of W is ruled out with it, and the same-name file of another work matches."""
+    """Guard (holds today): today's work exclusion already rules out W's same-name copy, and
+    "Poisons" (92.3) leads "Poison Ivy" (75) by 17.3. Lance rejected the link-only file of work
+    W (it was suggested through the link); the same-name copy of W is ruled out with it, and the
+    same-name file of another work matches."""
     name_id = _prince(world)
     rejected = world.file("Prince & The Revolution", mbid=PRINCE_MBID, work="work-w")
     world.file("Prince", work="work-w")

@@ -9,7 +9,8 @@ every playlist, and song matching is queued for the playlists that play them. It
 Lance's rulings of 2026-12-27 by their labels ("Ask me first (Recommended)", "Two PRs
 (Recommended)", "Yes, open it (Recommended)") and says which picks were the coordinator's
 (asks 2, 3, 4 and 6, section (j), and ask 5's overruling), so that they read as the
-coordinator's, which Lance may overrule, and not as Lance's.
+coordinator's, which Lance may overrule, and not as Lance's. It refers to Lance as they. It
+states D9 (the queue's mask follows current links), and ARCHITECTURE.md says so too.
 
 It replaces three rulings in part, which keep their words: AUD-R028 (Step B's one artist MBID),
 AUD-R029 (what rewinds a song: a link now does too) and AUD-R120 (its "no linker write rewinds
@@ -23,6 +24,7 @@ checks only that each ruled point is there.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -30,6 +32,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
 LEDGER = ROOT / "audit" / "rulings.jsonl"
+PRONOUN = re.compile(r"\b(?:he|him|his)\b", re.IGNORECASE)
 
 
 def _ledger() -> dict[str, dict[str, Any]]:
@@ -67,6 +70,7 @@ def test_r121_is_active_and_follows_r120() -> None:
         "song_rewind",
         "identity_matching_task",
         "no run id",
+        "current links",
     ],
 )
 def test_r121_states_each_ruled_point(phrase: str) -> None:
@@ -85,8 +89,27 @@ def test_r121_says_which_picks_were_the_coordinators() -> None:
     rationale = _r121()["rationale"]
 
     assert "coordinator" in rationale
-    for ask in ("ask 2", "ask 3", "ask 4", "ask 6", "ask 5"):
+    for ask in ("ask 2", "ask 3", "ask 4", "ask 6", "section (j)", "ask 5"):
         assert ask in rationale, ask
+
+
+@pytest.mark.parametrize("field", ["ruling", "rationale"])
+def test_r121_refers_to_lance_as_they(field: str) -> None:
+    """Whole words only, any case (a sentence may start with "He"), so a word that merely
+    contains "he" or "his" does not trip it."""
+    found = PRONOUN.findall(_r121()[field])
+
+    assert found == [], found
+
+
+def test_architecture_says_the_queues_mask_follows_current_links() -> None:
+    """D9: ARCHITECTURE.md gains a line that the queue's mask follows current links. The
+    line is written after the lock, so this checks only that one paragraph names the queue
+    and says "current links"."""
+    text = (ROOT / "ARCHITECTURE.md").read_text(encoding="utf-8")
+    paragraphs = [" ".join(block.split()).lower() for block in re.split(r"\n\s*\n", text)]
+
+    assert any("queue" in p and "current links" in p for p in paragraphs)
 
 
 @pytest.mark.parametrize("replaced", ["AUD-R028", "AUD-R029", "AUD-R120"])

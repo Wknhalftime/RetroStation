@@ -5,12 +5,14 @@ PostgreSQL and in ``tests/fakes/test_song_link_rewind_fake.py`` on the fakes.
 On PostgreSQL the rewind also keeps what the fake holds no place for: a rewound song's match
 row (the suggestion the next run may replace) and its rejected files (``rejected_file_ids``,
 AUD-R022), so a file Lance rejected for the song stays ruled out, and D15(b) still sees that
-the song has a rejection on record.
+the song has a rejection on record. A case song marked ``suggested`` (the held cases) gets a
+match row here; the fake holds none, so only this run tells a held line with a standing
+suggestion from one without (and no case seeds the latter: an open ask for Lance).
 """
 
 from __future__ import annotations
 
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from typing import Any
 from uuid import UUID, uuid4
 
@@ -100,6 +102,14 @@ class _World:
         assert row is not None
         song_id = UUID(str(row["id"]))
         self.song_ids[label] = song_id
+        if spec.suggested:
+            self.conn.execute(
+                # A presentable score (85.7, above the 56 floor): the line is likely by its
+                # score, not only by its reason.
+                """INSERT INTO matches (identity_id, library_file_id, confidence_score)
+                   VALUES (%s, %s, 85.7)""",
+                (song_id, self.file()),
+            )
         for playlist in spec.playlists:
             self.conn.execute(
                 """INSERT INTO play_events (identity_id, playlist_id, played_at)
@@ -141,8 +151,11 @@ def test_rewind_on_link(conn: Conn, case: RewindCase) -> None:
     for label, spec in case.songs.items():
         world.song(label, spec)
     before = {label: world.state(label) for label in case.songs}
+    # Typed as returning object so the check below may look at what a None command gives back.
+    rewind_on_link: Callable[[UUID], object] = world.rewind().rewind_on_link
 
-    world.rewind().rewind_on_link(world.name_ids[LINKED])
+    # A write command returns nothing (the rulings' CQRS constraint).
+    assert rewind_on_link(world.name_ids[LINKED]) is None
 
     assert {label: world.state(label) for label in case.songs} == {**before, **case.after}
 

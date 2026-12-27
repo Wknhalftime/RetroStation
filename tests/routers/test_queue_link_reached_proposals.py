@@ -15,7 +15,11 @@ proposal visible (showing more only widens Lance's review window).
 
 Every case of ``tests/song_candidate_cases.py`` is seeded, one song per present file, each with
 a match row naming that file: a file the case lists as a candidate shows, any other is masked.
-A missing file is left out (the mask has never read presence).
+A missing file is left out there: the candidate read's same-name part is present-only, while
+the mask has never read presence (a missing same-name file's proposal shows today). The
+mask's own cases pin the rest: a second name's active link is not the line's (masked), a
+missing file the line's link reaches shows (no status filter), and a same-name file past the
+candidate read's cap shows (no cap).
 """
 
 from __future__ import annotations
@@ -28,8 +32,17 @@ import pytest
 from fastapi.testclient import TestClient
 from psycopg.rows import DictRow
 
+from backend.services import matching_constants
 from backend.services.normalization import compute_normalized_signature
-from tests.song_candidate_cases import CANDIDATE_CASES, NAME, ArtistSpec, CandidateCase, FileSpec
+from tests.song_candidate_cases import (
+    ANOTHER_NAMES_LINK,
+    CANDIDATE_CASES,
+    NAME,
+    OTHER_NAME,
+    ArtistSpec,
+    CandidateCase,
+    FileSpec,
+)
 from tests.song_candidate_cases import LinkSpec as Link
 from tests.song_candidate_world_pg import CaseWorld, build_case_world
 
@@ -40,16 +53,25 @@ pytestmark = pytest.mark.integration
 SCORE = 90.0  # in the "quick review" bucket: never blocked
 
 
-def _song(conn: Conn, world: CaseWorld, file_id: UUID, status: str = "needs_review") -> UUID:
+def _song(
+    conn: Conn,
+    world: CaseWorld,
+    file_id: UUID,
+    status: str = "needs_review",
+    *,
+    other_name: bool = False,
+) -> UUID:
+    """A song of NAME (or of OTHER_NAME) whose match row proposes *file_id*."""
+    name_id = world.other_name() if other_name else world.name_id
     row = conn.execute(
         """INSERT INTO track_identities
                (broadcast_artist_id, original_title, normalized_title, normalized_signature,
                 match_status)
            VALUES (%s, %s, 'lovesong', %s, %s) RETURNING id""",
         (
-            world.name_id,
+            name_id,
             f"Lovesong {file_id}",
-            compute_normalized_signature(NAME, f"lovesong {file_id}"),
+            compute_normalized_signature(OTHER_NAME if other_name else NAME, f"lovesong {file_id}"),
             status,
         ),
     ).fetchone()
@@ -75,7 +97,15 @@ def _shown(client: TestClient) -> dict[str, Any]:
     }
 
 
-@pytest.mark.parametrize("case", list(CANDIDATE_CASES.values()), ids=list(CANDIDATE_CASES))
+# A case with no present file seeds no song here (its missing files are the next test's).
+SEEDED = {
+    key: case
+    for key, case in CANDIDATE_CASES.items()
+    if any(not spec.missing for spec in case.files.values())
+}
+
+
+@pytest.mark.parametrize("case", list(SEEDED.values()), ids=list(SEEDED))
 def test_a_proposal_shows_when_its_file_is_a_candidate(
     client: TestClient, db_conn: Conn, case: CandidateCase
 ) -> None:
@@ -87,11 +117,85 @@ def test_a_proposal_shows_when_its_file_is_a_candidate(
 
     shown = _shown(client)
 
-    assert {label for label, song in songs.items() if shown[str(song)] is not None} == set(
-        case.expected
-    )
-    for label in case.expected:
+    expected = set(case.expected) & present
+    assert {label for label, song in songs.items() if shown[str(song)] is not None} == expected
+    for label in expected:
         assert shown[str(songs[label])]["library_file_id"] == str(by_label[label])
+
+
+def test_another_names_link_masks_a_proposal_to_this_name(
+    client: TestClient, db_conn: Conn
+) -> None:
+    """The mask follows the links of the line's own name. OTHER_NAME's active link reaches
+    "theirs" (by tag) and "their_credit" (by credit): proposed to a song of NAME they stay
+    masked, proposed to a song of OTHER_NAME they show."""
+    world = build_case_world(db_conn, CANDIDATE_CASES[ANOTHER_NAMES_LINK])
+    by_label = {label: file_id for file_id, label in world.labels.items()}
+    to_this_name = {
+        label: _song(db_conn, world, by_label[label]) for label in ("theirs", "their_credit")
+    }
+    to_their_name = {
+        label: _song(db_conn, world, by_label[label], other_name=True)
+        for label in ("theirs", "their_credit")
+    }
+    db_conn.commit()
+
+    shown = _shown(client)
+
+    assert {label: shown[str(song)] for label, song in to_this_name.items()} == {
+        "theirs": None,
+        "their_credit": None,
+    }
+    for label, song in to_their_name.items():
+        assert shown[str(song)]["library_file_id"] == str(by_label[label])
+
+
+def test_a_missing_link_reached_file_keeps_its_proposal(client: TestClient, db_conn: Conn) -> None:
+    """No status filter: a MISSING file the name's active link reaches, by tag or by credit,
+    shows as a proposal (the mask reads the link part whatever the file's status)."""
+    case = CANDIDATE_CASES["a_link_reaches_missing_files_too"]
+    world = build_case_world(db_conn, case)
+    by_label = {label: file_id for file_id, label in world.labels.items()}
+    assert all(spec.missing for spec in case.files.values())
+    songs = {label: _song(db_conn, world, file_id) for label, file_id in by_label.items()}
+    db_conn.commit()
+
+    shown = _shown(client)
+
+    assert set(songs) == set(case.expected)
+    for label, song in songs.items():
+        assert shown[str(song)] is not None, label
+        assert shown[str(song)]["library_file_id"] == str(by_label[label])
+
+
+@pytest.mark.slow
+def test_a_same_name_file_beyond_the_lookup_cap_keeps_its_proposal(
+    client: TestClient, db_conn: Conn
+) -> None:
+    """Guard (holds today). No cap: the mask is not the candidate read's capped same-name part.
+    With one more same-name file than ``SONG_NAME_LOOKUP_LIMIT``, a proposal of the last file
+    by id (outside the first ``SONG_NAME_LOOKUP_LIMIT`` by id) still shows."""
+    world = CaseWorld(db_conn)
+    db_conn.execute(
+        """INSERT INTO library_files
+               (file_path, file_status, format, artist_name, normalized_artist_name,
+                track_title, normalized_title, duration_ms)
+           SELECT 'D:/bulk/' || n || '.flac', 'present', 'flac', %s, %s,
+                  'lovesong', 'lovesong', 200000
+             FROM generate_series(1, %s) AS n""",
+        (NAME, NAME, matching_constants.SONG_NAME_LOOKUP_LIMIT + 1),
+    )
+    row = db_conn.execute(
+        """SELECT id FROM library_files WHERE normalized_artist_name = %s
+           ORDER BY id DESC LIMIT 1""",
+        (NAME,),
+    ).fetchone()
+    assert row is not None
+    last = UUID(str(row["id"]))
+    song = _song(db_conn, world, last)
+    db_conn.commit()
+
+    assert _shown(client)[str(song)]["library_file_id"] == str(last)
 
 
 def _cure_world(conn: Conn) -> tuple[CaseWorld, UUID]:

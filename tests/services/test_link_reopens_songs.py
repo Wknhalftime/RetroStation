@@ -3,7 +3,9 @@ SPEC D13, D15; AUD-R121).
 
 While the harness gate holds, the stage calls ``song_rewind.rewind_on_link(name)`` for each name
 whose written state is matched (auto_matched or manual_matched), after the name's guarded write
-succeeds: section (j)'s wider trigger, accepted by the coordinator 2026-12-27. What the rewind
+succeeds: section (j)'s wider trigger, accepted by the coordinator 2026-12-27. So a pending
+name that already holds an active manual link, which the linker turns manual_matched with no
+link written, rewinds too, as a name the linker links does. What the rewind
 does to the songs is ``tests/song_link_rewind_cases.py``'s; here it runs on the fakes, so each
 case shows both which names the stage rewound and what their songs became.
 
@@ -25,7 +27,14 @@ from uuid import UUID, uuid4
 import pytest
 
 from backend.domain.broadcast import BroadcastTrackIdentity
-from backend.domain.enums import MatchStatus, MatchTier, ReasonCode
+from backend.domain.enums import (
+    LogNameLinkOrigin,
+    LogNameLinkState,
+    MatchStatus,
+    MatchTier,
+    ReasonCode,
+)
+from backend.domain.matching import LogNameLink
 from backend.services.artist_matching_service import (
     ArtistMatchingRepos,
     match_artists_for_playlist,
@@ -161,6 +170,41 @@ def test_a_link_reopens_the_names_undecided_songs(
         "on_air": (MatchStatus.AUTO_MATCHED, None),
         "waiting": REOPENED,
     }
+
+
+def test_a_manual_link_the_name_already_holds_reopens_its_songs(
+    world: _World, gate: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Section (j)'s wider trigger: PRINCE is pending but already holds an active manual link
+    to Prince. The linker leaves the link as it is and writes no link (C18); the name's status
+    comes from its links, manual_matched, and that written state reopens his held song and the
+    one song matching rejected."""
+    pin_link_gate(monkeypatch, gate, T)
+    prince, key = world.act("Prince", PRINCE)
+    world.evidence.add_file("purple rain", key)
+    name_id = world.pending("PRINCE", "Purple Rain")
+    world.evidence.link_manual(name_id)
+    manual = world.links.upsert_link(
+        LogNameLink(
+            broadcast_artist_id=name_id,
+            artist_id=prince.id,
+            mbid=PRINCE,
+            state=LogNameLinkState.ACTIVE,
+            origin=LogNameLinkOrigin.MANUAL,
+            strength=100,
+            evidence={"version": 0, "tier": "manual", "score": 1.0},
+        )
+    )
+    songs = _Songs(world)
+    songs.line(name_id, "held", MatchStatus.NEEDS_REVIEW, ReasonCode.NAME_REJECTED)
+    songs.line(name_id, "none", MatchStatus.AUTO_REJECTED, ReasonCode.NO_CANDIDATES)
+
+    _run(world, songs)
+
+    assert world.state(name_id) == (MatchStatus.MANUAL_MATCHED, None)
+    assert world.links_of(name_id) == {prince.id: manual}
+    assert songs.rewind.rewound_names == [name_id]
+    assert songs.states() == {"held": REOPENED, "none": REOPENED}
 
 
 def test_a_failing_gate_reopens_nothing(

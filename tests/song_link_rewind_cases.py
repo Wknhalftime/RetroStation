@@ -11,7 +11,10 @@ next identity stage decides them through the link. ``rewind_on_link(name)``:
   link doesn't re-open a song Lance rejected), nor a decided or pending one;
 - releases a song held for review because its name was rejected (needs_review / NAME_REJECTED,
   phase 4.3 R-1): the name is matched now, so Tier 1 decides it (the coordinator's ruling on
-  ask 5, 2026-12-27: "Held songs (NAME_REJECTED) are released by the same rewind, everywhere");
+  ask 5, 2026-12-27: "Held songs (NAME_REJECTED) are released by the same rewind, everywhere").
+  Every held case carries a standing suggestion (``suggested=True``: on PostgreSQL the song has
+  a match row with a presentable score), so the cases pin only the release of a held line that
+  is in the queue by its score, not only by its reason;
 - never rewinds a line of a name on the not-an-artist list (phase 1c, C7), as
   ``rewind_undecided`` doesn't;
 - touches no other name's songs.
@@ -19,6 +22,13 @@ next identity stage decides them through the link. ``rewind_on_link(name)``:
 ``playlists_with_pending_songs(names)`` answers which playlists the artist task queues song
 matching for after a link (the coordinator's ruling on ask 5): every playlist that plays a
 pending song of one of those names, a listed name's line excepted. No names: none.
+
+Not covered, on purpose: a review line visible in the queue only through its reason (a held
+NAME_REJECTED line, or a LIBRARY_FILE_REMOVED one, with NO match row, e.g. its file deleted).
+Whether D13 rewinds it is an open ask for Lance (the contract's section 1: "No test freezes
+either answer"), so no case may seed one until Lance rules. The fake holds no match rows, so
+on the fakes ``suggested`` changes nothing: the fake cannot tell the two kinds of line apart,
+and only the Pg run seeds the suggestion.
 
 Each case is data: the names (by label), their songs (by label, with the playlists, also by
 label, that play them) and what the rewind of LINKED leaves. The linked name is matched when
@@ -45,6 +55,9 @@ class SongSpec:
     status: str = "pending"
     reason: str | None = None
     playlists: tuple[str, ...] = ("A",)
+    # A standing suggestion: the Pg world gives the song a match row scoring 85.7 (the fake
+    # holds none).
+    suggested: bool = False
 
 
 @dataclass(frozen=True)
@@ -85,12 +98,12 @@ REWIND_CASES: dict[str, RewindCase] = {
         after={},
     ),
     "a_held_song_is_released": RewindCase(
-        songs={"held": SongSpec(status="needs_review", reason="NAME_REJECTED")},
+        songs={"held": SongSpec(status="needs_review", reason="NAME_REJECTED", suggested=True)},
         after={"held": PENDING},
     ),
     "a_held_song_is_released_under_a_manual_match_too": RewindCase(
         names={LINKED: NameSpec(status="manual_matched"), OTHER: NameSpec(status="pending")},
-        songs={"held": SongSpec(status="needs_review", reason="NAME_REJECTED")},
+        songs={"held": SongSpec(status="needs_review", reason="NAME_REJECTED", suggested=True)},
         after={"held": PENDING},
     ),
     "the_rewind_is_name_wide": RewindCase(
@@ -106,7 +119,9 @@ REWIND_CASES: dict[str, RewindCase] = {
         songs={
             "mine": SongSpec(status="auto_rejected", reason="NO_CANDIDATES"),
             "theirs": SongSpec(name=OTHER, status="auto_rejected", reason="NO_CANDIDATES"),
-            "theirs_held": SongSpec(name=OTHER, status="needs_review", reason="NAME_REJECTED"),
+            "theirs_held": SongSpec(
+                name=OTHER, status="needs_review", reason="NAME_REJECTED", suggested=True
+            ),
         },
         after={"mine": PENDING},
     ),

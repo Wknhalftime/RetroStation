@@ -8,8 +8,9 @@ name only.
 
 - The same-name part (C16, as today): the PRESENT files whose ``normalized_artist_name`` is the
   name's, at most ``SONG_NAME_LOOKUP_LIMIT``, whatever their tags.
-- The link part (C31), uncapped: for each ACTIVE link (a suggested or rejected link reaches
-  nothing), its artist's merge group (root and every member). A file is reached by tag (its
+- The link part (C31), uncapped, any file status (as Step A today): for each ACTIVE link of the
+  name (a suggested or rejected link reaches nothing; another name's links are not this
+  name's), its artist's merge group (root and every member). A file is reached by tag (its
   ``artist_mbid`` or ``album_artist_mbid`` is a member's MBID) or by credit (a performance of
   its work credits a member, by artist id, or by MBID on a credit with no artist id).
 
@@ -23,7 +24,9 @@ file is the first link's whose group reaches a tied file.
 Each case is data: catalog artists (by label, with an MBID or none), the name's links, merges,
 files and credits, what ``candidates_for`` returns as {file label: frozenset of the link
 groups' root labels}, and what ``linked_groups`` returns as GroupSpecs (labels). The log name
-is NAME; a file "under the name" carries its spelling.
+is NAME; a file "under the name" carries its spelling. A case's ``other_links`` are held by a
+second log name, OTHER_NAME (seeded only when the case has some): what they reach is that
+name's, never NAME's.
 """
 
 from __future__ import annotations
@@ -88,10 +91,12 @@ class CandidateCase:
     merges: tuple[MergeSpec, ...] = ()
     credits: tuple[CreditSpec, ...] = ()
     groups: tuple[GroupSpec, ...] = ()
+    other_links: tuple[LinkSpec, ...] = ()
 
 
 NONE: frozenset[str] = frozenset()
 CURE = {"cure": ArtistSpec(mbid="mb-cure")}
+ANOTHER_NAMES_LINK = "another_names_link_reaches_nothing_for_this_name"
 
 CANDIDATE_CASES: dict[str, CandidateCase] = {
     "no_link_same_name_files_only": CandidateCase(
@@ -208,4 +213,45 @@ CANDIDATE_CASES: dict[str, CandidateCase] = {
             GroupSpec("member", "root", ("mb-root", "mb-member")),
         ),
     ),
+    # The link part takes any file status: a missing file the link reaches, by tag or by
+    # credit, is a candidate with the link's group. A missing same-name file the link also
+    # reaches is left out of the same-name part (present only) but reached by the link part.
+    "a_link_reaches_missing_files_too": CandidateCase(
+        artists=CURE,
+        links=(LinkSpec("cure"),),
+        files={
+            "gone_tagged": FileSpec(artist_name="cure, the", artist_mbid="mb-cure", missing=True),
+            "gone_credited": FileSpec(artist_name="robert smith", work="w-lovesong", missing=True),
+            "gone_same_name_tagged": FileSpec(artist_mbid="mb-cure", missing=True),
+        },
+        credits=(CreditSpec(work="w-lovesong", artist="cure"),),
+        expected={
+            "gone_tagged": frozenset({"cure"}),
+            "gone_credited": frozenset({"cure"}),
+            "gone_same_name_tagged": frozenset({"cure"}),
+        },
+        groups=(GroupSpec("cure", "cure", ("mb-cure",)),),
+    ),
+    # A second log name holds its own ACTIVE link to another artist: the files that link
+    # reaches, by tag or by credit, are not NAME's candidates, and it adds no group to NAME's.
+    ANOTHER_NAMES_LINK: CandidateCase(
+        artists={"cure": ArtistSpec("mb-cure"), "smiths": ArtistSpec("mb-smiths")},
+        links=(LinkSpec("cure"),),
+        other_links=(LinkSpec("smiths"),),
+        files={
+            "ours": FileSpec(artist_name="cure, the", artist_mbid="mb-cure"),
+            "theirs": FileSpec(artist_name="the smiths", artist_mbid="mb-smiths"),
+            "their_credit": FileSpec(artist_name="morrissey", work="w-ask"),
+        },
+        credits=(CreditSpec(work="w-ask", artist="smiths"),),
+        expected={"ours": frozenset({"cure"})},
+        groups=(GroupSpec("cure", "cure", ("mb-cure",)),),
+    ),
+}
+
+# What OTHER_NAME's own read returns in ANOTHER_NAMES_LINK: its link's files, with its group
+# (OTHER_NAME has no same-name file there). It shows the second name's link is seeded.
+OTHER_NAME_EXPECTED: dict[str, frozenset[str]] = {
+    "theirs": frozenset({"smiths"}),
+    "their_credit": frozenset({"smiths"}),
 }

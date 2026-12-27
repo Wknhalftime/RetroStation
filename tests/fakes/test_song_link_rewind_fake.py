@@ -1,9 +1,11 @@
 """FakeSongLinkRewind answers like the Pg adapter (artist model phase 4.3 PR 2a, SPEC D13, D15;
 AUD-R121): the cases in ``tests/song_link_rewind_cases.py``, run here on the fakes and in
-``tests/integration/test_song_link_rewind_pg.py`` on PostgreSQL."""
+``tests/integration/test_song_link_rewind_pg.py`` on PostgreSQL. The fake holds no match rows,
+so a case song's ``suggested`` changes nothing here."""
 
 from __future__ import annotations
 
+from collections.abc import Callable
 from uuid import UUID, uuid4
 
 import pytest
@@ -86,8 +88,11 @@ def test_rewind_on_link(case: RewindCase) -> None:
     for label, spec in case.songs.items():
         world.song(label, spec)
     before = {label: world.state(label) for label in case.songs}
+    # Typed as returning object so the check below may look at what a None command gives back.
+    rewind_on_link: Callable[[UUID], object] = world.rewind().rewind_on_link
 
-    world.rewind().rewind_on_link(world.name_ids[LINKED])
+    # A write command returns nothing (the rulings' CQRS constraint).
+    assert rewind_on_link(world.name_ids[LINKED]) is None
 
     assert {label: world.state(label) for label in case.songs} == {**before, **case.after}
 

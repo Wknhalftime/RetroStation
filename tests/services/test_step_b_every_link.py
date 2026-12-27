@@ -111,8 +111,9 @@ def test_each_mbid_is_searched_once_per_song() -> None:
 
 
 def test_a_hit_outside_the_candidate_set_is_never_a_candidate() -> None:
-    """A recording MBID alone admits no file: the hit's file is under another name and no
-    link reaches it, so the song is decided by its own (weak) same-name file."""
+    """Guard (holds today): a recording MBID alone admits no file: the hit's file is under
+    another name and no link reaches it, so the song is decided by its own (weak) same-name
+    file."""
     world = FakeCandidateWorld()
     world.mb = _Mb(hits={JT: ["rec-1"]})
     _, song = _duet(world, JT, ONJ)
@@ -122,6 +123,26 @@ def test_a_hit_outside_the_candidate_set_is_never_a_candidate() -> None:
     world.run()
 
     assert (world.outcome(song), world.shown(song)) == (LOW, mine)
+
+
+def test_step_b_still_runs_when_the_link_only_best_is_under_80() -> None:
+    """Only a link-only Step A best at 80 or more is decided locally (S1). Here Step A's best is
+    a link-only "Poison Ivy" (75), tagged with the first act's MBID, so Step B still runs, and
+    its hit, a same-name "Poison" (100), is the match, at the search tier. Had Step B been
+    skipped, Step C would have matched that file by name, at ``local_file_fuzzy``, with no
+    search. Today the link-only file is dropped by name and only the first act is searched, so
+    it is the search list (S7) that fails before PR 2a."""
+    world = FakeCandidateWorld()
+    mb = world.mb = _Mb(hits={JT: ["rec-1"]})
+    _, song = _duet(world, JT, ONJ)
+    world.file("Somebody Else", "Poison Ivy", mbid=JT)
+    found = world.file("John & Olivia", recording="rec-1")
+
+    world.run()
+
+    assert mb.searched == [JT, ONJ]
+    assert (world.outcome(song), world.shown(song)) == (AUTO, found)
+    assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_SEARCH
 
 
 def test_a_failure_defers_the_whole_song_and_stops_the_searches() -> None:

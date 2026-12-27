@@ -16,9 +16,12 @@ Between the two kinds of file (C20, D4, S2):
 - copies of one work are one song: no tie; a work with a same-name copy is that copy, decided
   on its own score (the cautious reading; the other is an ask in the lock request);
 - the floor comes first: a tie under 56 is hidden (auto_rejected / LOW_CONFIDENCE), as today;
-- the lead (ask 3, the coordinator's ruling): an 80-94 auto-match needs a competitor 10 points
-  lower on the winner's own side; a file on the other side never gives it, and for a link-only
-  winner a close file of another work on either side takes it away;
+- the lead: an 80-94 auto-match needs a competitor 10 points lower on the winner's own side.
+  Ask 3 (the coordinator's ruling) covers same-name winners only: their competitor and lead are
+  counted among same-name files, so a link-only file never gives a same-name winner its lead.
+  For a link-only winner the rules are the builder's cautious reading of D4, not a ruling (the
+  lock request lists them as builder picks Lance may overrule): a same-name file never gives
+  it the lead, and a same-name file of another work within 10 points takes the lead away;
 - a link-only Step A best at 80 or more is decided locally, with no MusicBrainz call;
 - D15(b) (Lance, 2026-12-27: "Ask me first (Recommended)"): a line with a rejected file on
   record never auto-matches a link-only file; it goes to review (REJECTED_FILE_ON_RECORD) with
@@ -29,6 +32,9 @@ Each case runs through ``match_identities_for_playlist``, the stage's public ent
 and on PostgreSQL (the ``world`` fixture; SPEC S1). SPEC ids: ``test_tie_goes_to_review`` (S2),
 ``test_unlinked_name`` (E5), ``test_two_acts_one_title`` (E1). The last tests run the rule
 composed from the other ports (no candidate port: the locked rigs' path), on the fakes.
+
+A test whose docstring says "Guard (holds today)" passes on today's logic once the new names
+exist: it pins behaviour the rule must keep, not behaviour it adds.
 """
 
 from __future__ import annotations
@@ -50,15 +56,19 @@ from backend.domain.enums import (
 )
 from tests.candidate_seed import (
     AUTO,
+    EARLY_ID,
     HIDDEN,
+    LATE_ID,
     LOW,
     NO_CANDIDATES,
+    NO_LOCAL,
     TIE,
     CandidateWorld,
     FakeCandidateWorld,
 )
 
 PRINCE_MBID = "0a000000-0000-4000-8000-0000000000b1"
+VENOM_RECORDING = "0a000000-0000-4000-8000-0000000000c1"
 
 
 @pytest.fixture(params=["fake", pytest.param("pg", marks=pytest.mark.integration)])
@@ -134,6 +144,9 @@ def test_a_merged_members_files_are_reached(world: CandidateWorld) -> None:
 
 
 def test_a_suggested_or_rejected_link_reaches_nothing(world: CandidateWorld) -> None:
+    """Guard (holds today): only the active link reaches. The suggested and rejected links'
+    files are no candidates, so the matched name's song has nothing: Tier 1's empty result
+    (NO_LOCAL_FILES)."""
     name_id, song, _ = _prince(world)
     for label, state in (
         ("maybe", LogNameLinkState.SUGGESTED),
@@ -145,7 +158,7 @@ def test_a_suggested_or_rejected_link_reaches_nothing(world: CandidateWorld) -> 
 
     world.run()
 
-    assert world.outcome(song) == NO_CANDIDATES
+    assert world.outcome(song) == NO_LOCAL
 
 
 # --- C16: same-name files stay; C20: link-only displaces only when strictly higher --------------
@@ -154,6 +167,7 @@ def test_a_suggested_or_rejected_link_reaches_nothing(world: CandidateWorld) -> 
 def test_a_same_name_file_still_matches_beside_a_weaker_link_only_file(
     world: CandidateWorld,
 ) -> None:
+    """Guard (holds today): C16, the same-name file at 100 beats a link-only 75."""
     _, song, _ = _prince(world)
     mine = world.file("Prince")
     world.file("Prince & The Revolution", "Poison Ivy", mbid=PRINCE_MBID)
@@ -176,10 +190,11 @@ def test_a_link_only_file_strictly_higher_displaces_a_same_name_file(world: Cand
 
 def test_tie_goes_to_review(world: CandidateWorld) -> None:
     """D4, C20: a same-name file and a link-only file of another work both score 100. Today the
-    same-name file auto-matches; now the song goes to Lance, the link's file shown."""
+    same-name file auto-matches; now the song goes to Lance, the link's file shown (it has the
+    later id, so a pick by id order shows the wrong file)."""
     _, song, _ = _prince(world)
-    world.file("Prince")
-    reached = world.file("Prince & The Revolution", mbid=PRINCE_MBID)
+    world.file("Prince", file_id=EARLY_ID)
+    reached = world.file("Prince & The Revolution", mbid=PRINCE_MBID, file_id=LATE_ID)
 
     world.run()
 
@@ -189,15 +204,16 @@ def test_tie_goes_to_review(world: CandidateWorld) -> None:
 
 def test_two_acts_one_title(world: CandidateWorld) -> None:
     """E1: a duet name linked to both acts; each act's file of the title, of different works,
-    scores 100. Neither is the name's spelling. Review, the first link's file shown."""
+    scores 100. Neither is the name's spelling. Review, the first link's file shown (it has the
+    later id, so a pick by id order shows the wrong file)."""
     name_id = world.name("JOHN & OLIVIA")
     song = world.song(name_id)
     john = world.artist("john", "mbid-john")
     olivia = world.artist("olivia", "mbid-olivia")
     world.link(name_id, john, origin=LogNameLinkOrigin.MANUAL)
     world.link(name_id, olivia, strength=90)
-    his = world.file("John", mbid=john.mbid)
-    world.file("Olivia", mbid=olivia.mbid)
+    his = world.file("John", mbid=john.mbid, file_id=LATE_ID)
+    world.file("Olivia", mbid=olivia.mbid, file_id=EARLY_ID)
 
     world.run()
 
@@ -206,12 +222,14 @@ def test_two_acts_one_title(world: CandidateWorld) -> None:
 
 
 def test_copies_of_one_work_are_one_song(world: CandidateWorld) -> None:
-    """S2: the same-name file and the link-only file are copies of one work: no tie, and the
-    same-name copy is the one matched, with Step C's tier, though Step A found the link-only
-    copy (rule 4 holds across steps)."""
+    """Guard (holds today): today the name filter drops the link-only copy from Step A, so Step C
+    alone matches the same-name copy, at its tier. S2: the two files are copies of one work: no
+    tie. Once Step A reaches the link-only copy, the result must stay the same-name copy with
+    Step C's tier (rule 4 across steps); the same-name copy has the later id, so a pick by id
+    order shows the wrong file."""
     _, song, _ = _prince(world)
-    mine = world.file("Prince", work="work-poison")
-    world.file("Prince & The Revolution", mbid=PRINCE_MBID, work="work-poison")
+    mine = world.file("Prince", work="work-poison", file_id=LATE_ID)
+    world.file("Prince & The Revolution", mbid=PRINCE_MBID, work="work-poison", file_id=EARLY_ID)
 
     world.run()
 
@@ -220,7 +238,8 @@ def test_copies_of_one_work_are_one_song(world: CandidateWorld) -> None:
 
 
 def test_a_tie_under_the_floor_stays_hidden(world: CandidateWorld) -> None:
-    """The floor first: both files score 18.2 ("Venom"); the song is hidden, as today."""
+    """Guard (holds today): the floor first: both files score 18.2 ("Venom"); the song is
+    hidden, as today."""
     _, song, _ = _prince(world)
     world.file("Prince", "Venom")
     world.file("Prince & The Revolution", "Venom", mbid=PRINCE_MBID)
@@ -230,12 +249,13 @@ def test_a_tie_under_the_floor_stays_hidden(world: CandidateWorld) -> None:
     assert world.outcome(song) == HIDDEN
 
 
-# --- the lead (ask 3) ----------------------------------------------------------------------------
+# --- the lead (same-name winners: ask 3; link-only winners: the builder's reading of D4) -------
 
 
 def test_a_same_name_file_gives_no_lead_to_a_link_only_winner(world: CandidateWorld) -> None:
     """The link-only file scores 92.3 ("Poisons"), the same-name one 75 ("Poison Ivy"). Pooled,
-    17.3 points is a lead; but the competitor is on the other side, so no auto-match."""
+    17.3 points is a lead; but the competitor is on the other side, so no auto-match. This pins
+    the builder's cautious reading of D4 for link-only winners, not a ruling."""
     _, song, _ = _prince(world)
     world.file("Prince", "Poison Ivy")
     reached = world.file("Prince & The Revolution", "Poisons", mbid=PRINCE_MBID)
@@ -247,8 +267,8 @@ def test_a_same_name_file_gives_no_lead_to_a_link_only_winner(world: CandidateWo
 
 
 def test_a_link_only_file_gives_no_lead_to_a_same_name_winner(world: CandidateWorld) -> None:
-    """The mirror: the same-name file scores 92.3, a link-only one 75. As today (Step C sees
-    only same-name files), no competitor on its side: review."""
+    """Guard (holds today): the mirror: the same-name file scores 92.3, a link-only one 75. As
+    today (Step C sees only same-name files), no competitor on its side: review (ask 3)."""
     _, song, _ = _prince(world)
     mine = world.file("Prince", "Poisons")
     world.file("Prince & The Revolution", "Poison Ivy", mbid=PRINCE_MBID)
@@ -273,8 +293,9 @@ def test_a_link_only_competitor_gives_a_link_only_winner_its_lead(world: Candida
 
 
 def test_a_pending_name_with_a_link_is_matched_by_name(world: CandidateWorld) -> None:
-    """Ask 4: link reach is for matched names only. A pending name's song goes to Tier 2, which
-    sees only files under the name: the link-only file is no candidate."""
+    """Guard (holds today): ask 4: link reach is for matched names only. A pending name's song
+    goes to Tier 2, which sees only files under the name: the link-only file is no candidate,
+    and Tier 2's empty result is NO_CANDIDATES."""
     _, song, _ = _prince(world, MatchStatus.PENDING)
     world.file("Prince & The Revolution", mbid=PRINCE_MBID)
 
@@ -284,8 +305,8 @@ def test_a_pending_name_with_a_link_is_matched_by_name(world: CandidateWorld) ->
 
 
 def test_a_rejected_names_song_is_matched_by_name_and_held(world: CandidateWorld) -> None:
-    """E5, R-1: a rejected name is Tier 2, same-name only; its song that would auto-match is
-    held for review, as today. The link-only file is never its candidate."""
+    """Guard (holds today): E5, R-1: a rejected name is Tier 2, same-name only; its song that
+    would auto-match is held for review, as today. The link-only file is never its candidate."""
     _, song, _ = _prince(world, MatchStatus.AUTO_REJECTED)
     mine = world.file("Prince")
     world.file("Prince & The Revolution", mbid=PRINCE_MBID)
@@ -297,7 +318,8 @@ def test_a_rejected_names_song_is_matched_by_name_and_held(world: CandidateWorld
 
 
 def test_a_matched_name_with_no_active_link_is_a_data_fault(world: CandidateWorld) -> None:
-    """As today (R6): a matched name whose links are all suggested is MISSING_MATCH_RECORD."""
+    """Guard (holds today): as today (R6), a matched name whose links are all suggested is
+    MISSING_MATCH_RECORD."""
     name_id = world.name("PRINCE")
     song = world.song(name_id)
     world.link(name_id, world.artist("maybe", "mbid-maybe"), state=LogNameLinkState.SUGGESTED)
@@ -333,16 +355,37 @@ def test_a_line_with_a_rejected_file_never_auto_matches_a_link_only_file(
 def test_a_line_with_a_rejected_file_still_auto_matches_a_same_name_file(
     world: CandidateWorld,
 ) -> None:
-    """D15(b) is about link-only files: a same-name winner works as today."""
+    """Guard (holds today): D15(b) is about link-only winners: a same-name winner works as
+    today, even with a weaker link-only file (75, "Poison Ivy", of another work) among the
+    candidates."""
     name_id = world.name("PRINCE")
     world.link(name_id, world.artist("prince", PRINCE_MBID))
     rejected = world.file("Prince", "Poison Ivy")
     song = world.song(name_id, rejected=(rejected,))
     mine = world.file("Prince")
+    world.file("Prince & The Revolution", "Poison Ivy", mbid=PRINCE_MBID)
 
     world.run()
 
     assert (world.outcome(song), world.shown(song)) == (AUTO, mine)
+
+
+def test_a_line_with_a_rejected_file_auto_matches_a_same_name_file_a_link_reaches(
+    world: CandidateWorld,
+) -> None:
+    """Guard (holds today): the winner is under the name AND tagged with the link's MBID
+    (today's Step A file). It is same-name, so D15(b) does not apply: link-only means "not
+    under the name", not "reached by a link"."""
+    name_id = world.name("PRINCE")
+    world.link(name_id, world.artist("prince", PRINCE_MBID))
+    rejected = world.file("Prince", "Poison Ivy")
+    song = world.song(name_id, rejected=(rejected,))
+    mine = world.file("Prince", mbid=PRINCE_MBID)
+
+    world.run()
+
+    assert (world.outcome(song), world.shown(song)) == (AUTO, mine)
+    assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_EXACT
 
 
 def test_a_rejected_line_a_recheck_left_undecided_is_still_protected_after_the_rewind(
@@ -355,6 +398,7 @@ def test_a_rejected_line_a_recheck_left_undecided_is_still_protected_after_the_r
     world.link(name_id, world.artist("prince", PRINCE_MBID))
     rejected = world.file("Prince", "Poison Ivy")
     song = world.song(name_id, rejected=(rejected,))
+    # The line as a re-check left it while the name was still unmatched: Tier 2's empty result.
     world.set_status(
         song, MatchStatus.AUTO_REJECTED, MatchTier.LOCAL_FILE_FUZZY, ReasonCode.NO_CANDIDATES
     )
@@ -379,7 +423,8 @@ def test_a_close_same_name_file_of_another_work_blocks_a_link_only_lead(
 ) -> None:
     """The link-only file scores 92.3 ("Poisons") and leads its own side's 75 ("Poison Ivy")
     by 17.3; a same-name file of another work scores 85.7 ("Poisoned"), 6.6 behind. Rule 2
-    holds (strictly higher), but the lead must hold against both sides: review."""
+    holds (strictly higher), but the lead must hold against both sides: review. This pins the
+    builder's cautious reading of D4 for link-only winners, not a ruling."""
     _, song, _ = _prince(world)
     world.file("Prince", "Poisoned")
     reached = world.file("Prince & The Revolution", "Poisons", mbid=PRINCE_MBID)
@@ -392,8 +437,9 @@ def test_a_close_same_name_file_of_another_work_blocks_a_link_only_lead(
 
 
 def test_a_works_same_name_copy_stands_for_it_on_its_own_score(world: CandidateWorld) -> None:
-    """One work: its same-name copy scores 85.7, its link-only copy 100. The same-name copy
-    stands for the work and is decided on its own score, as today (a lone 85.7: review); the
+    """Guard (holds today): today Step C sees only the same-name copy. One work: its same-name
+    copy scores 85.7, its link-only copy 100. The same-name copy stands for the work and is
+    decided on its own score, as today (a lone 85.7: review); the
     link-only copy's 100 never auto-matches through it (credit reach brings every file of a
     credited work, perhaps another act's)."""
     _, song, _ = _prince(world)
@@ -406,8 +452,8 @@ def test_a_works_same_name_copy_stands_for_it_on_its_own_score(world: CandidateW
 
 
 def test_a_lone_same_name_copy_is_decided_on_its_own_score(world: CandidateWorld) -> None:
-    """The reverse: the same-name copy scores 100, the link-only copy of its work 85.7. The
-    same-name copy matches, as today."""
+    """Guard (holds today): the reverse: the same-name copy scores 100, the link-only copy of
+    its work 85.7. The same-name copy matches, as today."""
     _, song, _ = _prince(world)
     mine = world.file("Prince", work="work-poison")
     world.file("Prince & The Revolution", "Poisoned", mbid=PRINCE_MBID, work="work-poison")
@@ -415,6 +461,21 @@ def test_a_lone_same_name_copy_is_decided_on_its_own_score(world: CandidateWorld
     world.run()
 
     assert (world.outcome(song), world.shown(song)) == (AUTO, mine)
+
+
+def test_a_same_name_file_a_link_reaches_is_no_link_only_file(world: CandidateWorld) -> None:
+    """Guard (holds today): two same-name files of different works score 100; one is also
+    tagged with the link's MBID (today's Step A file). Both are same-name, so there is no tie
+    (rule 6, as today): Step A's file auto-matches, at its tier. It has the later id, so a pick
+    by id order shows the wrong file."""
+    _, song, _ = _prince(world)
+    tagged = world.file("Prince", mbid=PRINCE_MBID, file_id=LATE_ID)
+    world.file("Prince", file_id=EARLY_ID)
+
+    world.run()
+
+    assert (world.outcome(song), world.shown(song)) == (AUTO, tagged)
+    assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_EXACT
 
 
 # --- a strong link-only result is decided locally -----------------------------------------------
@@ -437,8 +498,13 @@ def test_a_strong_link_only_result_makes_no_musicbrainz_call(
 ) -> None:
     """A link-only Step A best at 80 or more is decided by Steps A and C, locally: an
     auto-match, a tie, or review alike make no recording search, so MusicBrainz being down
-    can never defer them (MB_UNAVAILABLE)."""
+    can never defer them (MB_UNAVAILABLE).
+
+    Every case also has a same-name "Venom" (18.2, far below every other file) with a recording
+    MBID, so Step B's reach check (AUD-R031) is True on PostgreSQL too: today, and in a build
+    that runs Step B here, the stage searches on both backends."""
     _, song, _ = _prince(world)
+    world.file("Prince", "Venom", recording=VENOM_RECORDING)
     if same_name_title is not None:
         world.file("Prince", same_name_title)
     world.file("Prince & The Revolution", link_title, mbid=PRINCE_MBID)
@@ -453,9 +519,9 @@ def test_a_strong_link_only_result_makes_no_musicbrainz_call(
 
 
 def test_unlinked_name(world: CandidateWorld) -> None:
-    """E5: a name with no active link (pending, as most are) gets only same-name files, as
-    today: its file matches, and a file tagged with an MBID under another spelling is never
-    its candidate."""
+    """Guard (holds today): E5: a name with no active link (pending, as most are) gets only
+    same-name files, as today: its file matches, and a file tagged with an MBID under another
+    spelling is never its candidate."""
     name_id = world.name("PRINCE", MatchStatus.PENDING)
     song = world.song(name_id)
     mine = world.file("Prince")
@@ -479,10 +545,12 @@ def test_the_composed_rule_reaches_by_the_links_artist_mbid() -> None:
 
 
 def test_the_composed_rule_sends_a_tie_to_review() -> None:
+    """The link's file is shown; it has the later id, so a pick by id order shows the wrong
+    file."""
     composed = FakeCandidateWorld(wire_candidates=False)
     _, song, _ = _prince(composed)
-    composed.file("Prince")
-    reached = composed.file("Prince & The Revolution", mbid=PRINCE_MBID)
+    composed.file("Prince", file_id=EARLY_ID)
+    reached = composed.file("Prince & The Revolution", mbid=PRINCE_MBID, file_id=LATE_ID)
 
     composed.run()
 

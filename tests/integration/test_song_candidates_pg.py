@@ -3,15 +3,17 @@ SPEC S1, E2; C16, C31, M33; AUD-R040, AUD-R121): the cases in ``tests/song_candi
 run here on PostgreSQL and in ``tests/fakes/test_song_candidates_fake.py`` on the fakes.
 
 ``test_merged_artist`` is E2's: a link to an artist merged into another reaches every member's
-files and names the root. Two more cases are PostgreSQL's alone: the same-name part keeps its
-cap (``SONG_NAME_LOOKUP_LIMIT``, ordered by id, as ``get_by_normalized_artist_name``) while the
-link part has none, and a credit reaches through its performance's work.
+files and names the root. A second log name's link is its own (``ANOTHER_NAMES_LINK``, with
+``test_the_second_name_reads_its_own_link``), and a name not on record reads nothing. Two more
+cases are PostgreSQL's alone: the same-name part keeps its cap (``SONG_NAME_LOOKUP_LIMIT``,
+ordered by id, as ``get_by_normalized_artist_name``) while the link part has none, and a credit
+reaches through its performance's work.
 """
 
 from __future__ import annotations
 
 from collections.abc import Iterator
-from uuid import UUID
+from uuid import UUID, uuid4
 
 import psycopg
 import pytest
@@ -20,8 +22,10 @@ from psycopg.rows import DictRow, dict_row
 from backend.db.repositories.song_candidates import PgSongCandidateRepository
 from backend.services import matching_constants
 from tests.song_candidate_cases import (
+    ANOTHER_NAMES_LINK,
     CANDIDATE_CASES,
     NAME,
+    OTHER_NAME_EXPECTED,
     ArtistSpec,
     CandidateCase,
     GroupSpec,
@@ -73,6 +77,34 @@ def test_merged_artist(conn: Conn) -> None:
 
     assert {world.labels[c.file.id] for c in found} == {"by_root", "by_member"}
     assert {c.link_groups for c in found} == {frozenset({world.artist_ids["root"]})}
+
+
+def test_the_second_name_reads_its_own_link(conn: Conn) -> None:
+    """The other side of ANOTHER_NAMES_LINK: OTHER_NAME's read reaches its link's files, so
+    their absence from NAME's read is the name filter's doing, not a missing seed."""
+    world = build_case_world(conn, CANDIDATE_CASES[ANOTHER_NAMES_LINK])
+    assert world.other_name_id is not None
+    repository = PgSongCandidateRepository(conn)
+
+    found = repository.candidates_for(world.other_name_id)
+
+    assert {world.labels[c.file.id]: world.roots(c.link_groups) for c in found} == (
+        OTHER_NAME_EXPECTED
+    )
+    assert [g.artist_id for g in repository.linked_groups(world.other_name_id)] == [
+        world.artist_ids["smiths"]
+    ]
+
+
+@pytest.mark.parametrize("case", list(CANDIDATE_CASES.values()), ids=list(CANDIDATE_CASES))
+def test_an_unknown_name_has_no_candidates(conn: Conn, case: CandidateCase) -> None:
+    """Guard (holds under a stub that reads nothing): a name that is not on record reads
+    nothing, whatever links and files exist."""
+    build_case_world(conn, case)
+    repository = PgSongCandidateRepository(conn)
+
+    assert repository.candidates_for(uuid4()) == []
+    assert repository.linked_groups(uuid4()) == []
 
 
 @pytest.mark.slow

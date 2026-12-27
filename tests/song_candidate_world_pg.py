@@ -1,6 +1,8 @@
 """``tests/song_candidate_cases.py``'s cases seeded on PostgreSQL (artist model phase 4.3 PR 2a,
 SPEC S1; AUD-R121): the log name (``NAME``, auto_matched), the catalog artists, the name's links,
-merges, credits and files. Used by the candidate read's tests and the queue's mask test.
+merges, credits and files, and, for a case with ``other_links``, a second log name
+(``OTHER_NAME``, auto_matched) holding them. Used by the candidate read's tests and the queue's
+mask test.
 """
 
 from __future__ import annotations
@@ -16,6 +18,7 @@ from backend.domain.library import AudioMetadata, LibraryFile
 from tests.matching_seed import seed_pg_link
 from tests.song_candidate_cases import (
     NAME,
+    OTHER_NAME,
     ArtistSpec,
     CandidateCase,
     FileSpec,
@@ -33,14 +36,24 @@ class CaseWorld:
         self.artist_ids: dict[str, str] = {}
         self.mbids: dict[str, str | None] = {}
         self.labels: dict[UUID, str] = {}
-        row = conn.execute(
+        self.name_id = self._name(NAME)
+        self.other_name_id: UUID | None = None
+        self.works: set[str] = set()
+
+    def _name(self, normalized: str) -> UUID:
+        row = self.conn.execute(
             """INSERT INTO broadcast_artists (original_name, normalized_name, match_status)
                VALUES (%s, %s, 'auto_matched') RETURNING id""",
-            (NAME.upper(), NAME),
+            (normalized.upper(), normalized),
         ).fetchone()
         assert row is not None
-        self.name_id = UUID(str(row["id"]))
-        self.works: set[str] = set()
+        return UUID(str(row["id"]))
+
+    def other_name(self) -> UUID:
+        """The second log name (OTHER_NAME, auto_matched), seeded on first use."""
+        if self.other_name_id is None:
+            self.other_name_id = self._name(OTHER_NAME)
+        return self.other_name_id
 
     def artist(self, label: str, spec: ArtistSpec) -> None:
         artist_id = f"artist-{label}-{uuid4().hex[:6]}"
@@ -52,10 +65,11 @@ class CaseWorld:
         self.artist_ids[label] = artist_id
         self.mbids[label] = spec.mbid
 
-    def link(self, n: int, link: LinkSpec) -> None:
+    def link(self, n: int, link: LinkSpec, *, name_id: UUID | None = None) -> None:
+        """*link* held by NAME, or by *name_id* when given."""
         seed_pg_link(
             self.conn,
-            self.name_id,
+            self.name_id if name_id is None else name_id,
             self.artist_ids[link.artist],
             origin=LogNameLinkOrigin.AUTOMATIC,
             state=LogNameLinkState(link.state),
@@ -126,6 +140,8 @@ def build_case_world(conn: Conn, case: CandidateCase) -> CaseWorld:
         world.artist(label, spec)
     for n, link in enumerate(case.links):
         world.link(n, link)
+    for n, link in enumerate(case.other_links):
+        world.link(n, link, name_id=world.other_name())
     for merge in case.merges:
         world.merge(merge)
     for credit in case.credits:
