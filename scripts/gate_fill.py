@@ -158,7 +158,8 @@ from backend.domain.cache_fill import (  # noqa: E402
     MusicBrainzRefusingError,
     cap_count,
 )
-from backend.domain.enums import FillTier, TaskStatus, TaskType  # noqa: E402
+from backend.domain.enums import FillTier, MatchStatus, TaskStatus, TaskType  # noqa: E402
+from backend.domain.matching import ARTIST_UNDECIDED_STATUSES  # noqa: E402
 from backend.domain.system import (  # noqa: E402
     MUSICBRAINZ_SEARCH_SOURCE_SETTING,
     LocalSearchUnavailableError,
@@ -1566,9 +1567,14 @@ def _in_process(
     real_plan, real_batch = fill_service.plan_run, fill_service.run_batch
 
     def checked_plan(
-        sources: fill_service.FillSources, run: FillRun, plan_limits: FillLimits
+        sources: fill_service.FillSources,
+        run: FillRun,
+        plan_limits: FillLimits,
+        *,
+        statuses: tuple[MatchStatus, ...] = ARTIST_UNDECIDED_STATUSES,
     ) -> list[fill_service.FillCall]:
-        plan = real_plan(sources, run, plan_limits)
+        # The task passes the names it searches (COST-1: pending ones too while the gate fails).
+        plan = real_plan(sources, run, plan_limits, statuses=statuses)
         refuse_zeroed_plan(plan, zeroed)
         return plan
 
