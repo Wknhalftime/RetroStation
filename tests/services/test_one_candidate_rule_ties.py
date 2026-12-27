@@ -495,6 +495,23 @@ def test_a_missing_link_only_file_never_displaces_a_present_same_name_file(
     assert (world.outcome(song), world.shown(song)) == (AUTO, mine)
 
 
+def test_a_missing_link_only_file_is_no_candidate_on_the_composed_path() -> None:
+    """The coordinator's L1 (lock review, 2026-12-27: "the filter goes in the engine, on both the
+    port path and the composed path"). N1a's seed with no candidate port: the rule is composed
+    from the other ports, whose MBID read (``get_by_artist_mbid``) takes any file status, so
+    the missing link-only file reaches Tier 1 and only the engine can drop it. On the fakes.
+    Guard (holds today)."""
+    world = FakeCandidateWorld(wire_candidates=False)
+    _, song, _ = _prince(world)
+    mine = world.file("Prince", "Poisons")
+    world.file("Prince", "Poison Ivy")
+    world.file("Prince & The Revolution", mbid=PRINCE_MBID, missing=True)
+
+    world.run()
+
+    assert (world.outcome(song), world.shown(song)) == (AUTO, mine)
+
+
 def test_a_missing_link_only_file_alone_leaves_no_local_file(world: CandidateWorld) -> None:
     """The coordinator's L1 (lock review, 2026-12-27, N1b): a missing link-only file at 100 and
     nothing else. It is no candidate, so the matched name has no local file (NO_LOCAL_FILES)
