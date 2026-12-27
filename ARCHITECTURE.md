@@ -345,4 +345,6 @@ baseline with `uv run poe events-baseline` and says why.
    lookups that read the local MusicBrainz copy first, and the cache fill's name searches that
    read the local search service first). AUD-R109 to AUD-R120 are the artist model's too (phase
    4.3's retirements of the old artist stage and the mapping-rule table, and the always-on
-   linker), so the next ruling on master is AUD-R121.
+   linker). AUD-R121 and AUD-R122 are the artist model's too (phase 4.3's song matching
+   through links, and the performance a match stores), so the next ruling on master is
+   AUD-R123.
