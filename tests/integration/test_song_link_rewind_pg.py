@@ -40,6 +40,10 @@ pytestmark = pytest.mark.integration
 def conn(migrated_db: str) -> Iterator[Conn]:
     with psycopg.connect(migrated_db, row_factory=dict_row) as connection:
         yield connection
+        # The per-test reset does not empty log_name_placeholders (it holds the migrations'
+        # seeded names), so a listed name seeded here would leak into the worker's next test.
+        connection.rollback()
+        connection.execute("DELETE FROM log_name_placeholders WHERE added_by = 'curator'")
 
 
 class _World:

@@ -118,15 +118,18 @@ class PgCandidateWorld(CandidateWorld):
         strength: int = 100,
         at: datetime = T0,
     ) -> None:
-        seed_pg_link(
-            self.conn,
-            name_id,
-            artist.id,
-            origin=origin,
-            state=state,
-            strength=strength,
-            created_at=at,
-        )
+        # The link adapter writes under a SAVEPOINT, which needs a transaction block; the world's
+        # connection is autocommit, so each adapter call opens its own.
+        with self.conn.transaction():
+            seed_pg_link(
+                self.conn,
+                name_id,
+                artist.id,
+                origin=origin,
+                state=state,
+                strength=strength,
+                created_at=at,
+            )
 
     def merge(self, artist: Artist, into: Artist) -> None:
         self.conn.execute(
@@ -198,7 +201,8 @@ class PgCandidateWorld(CandidateWorld):
         )
 
     def rewind(self, name_id: UUID) -> None:
-        PgBroadcastTrackIdentityRepository(self.conn).rewind_on_link(name_id)  # type: ignore[attr-defined]
+        with self.conn.transaction():
+            PgBroadcastTrackIdentityRepository(self.conn).rewind_on_link(name_id)
 
     def run(self) -> None:
         extra: dict[str, object] = (
@@ -217,7 +221,10 @@ class PgCandidateWorld(CandidateWorld):
             placeholders=PgLogNamePlaceholderRepository(self.conn),
             **extra,  # type: ignore[arg-type]
         )
-        match_identities_for_playlist(playlist_id=self.playlist_id, repos=repos, mb_client=self.mb)
+        with self.conn.transaction():
+            match_identities_for_playlist(
+                playlist_id=self.playlist_id, repos=repos, mb_client=self.mb
+            )
 
     def outcome(self, song_id: UUID) -> Outcome:
         row = self.conn.execute(
