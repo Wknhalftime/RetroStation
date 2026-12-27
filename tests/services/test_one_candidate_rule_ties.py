@@ -29,8 +29,10 @@ from backend.domain.enums import LogNameLinkOrigin, MatchStatus, MatchTier
 from tests.candidate_seed import (
     AUTO,
     EARLY_ID,
+    HIDDEN,
     LATE_ID,
     LOW,
+    NO_LOCAL,
     T0,
     TIE,
     CandidateWorld,
@@ -129,6 +131,29 @@ def test_two_acts_tie_across_steps_a_and_c(world: CandidateWorld) -> None:
     assert world.mb.calls == []
 
 
+def test_two_acts_same_name_files_tie_across_steps_a_and_c(world: CandidateWorld) -> None:
+    """E1, S2; the coordinator's L3 (lock review, 2026-12-27, T4: contract.md's "Step A result
+    is kept" clause holds only for files whose groups are not disjoint). JOHN & OLIVIA: John
+    (an MBID, manual link, first) reaches a same-name file of one work by tag (Step A); Olivia
+    (no MBID, second) reaches a same-name file of another work by credit (Step C). Both score
+    100. Two linked acts share the best score across steps, so the song goes to review, also
+    when every tied file is same-name, showing the first link's file at its own step's tier.
+    John's file has the later id, so a pick by id shows the wrong file."""
+    name_id, song = _duet(world)
+    olivia = world.artist("olivia", None)
+    world.link(name_id, world.artist("john", JOHN_MBID), origin=LogNameLinkOrigin.MANUAL)
+    world.link(name_id, olivia)
+    his = world.file("John & Olivia", mbid=JOHN_MBID, work="work-j", file_id=LATE_ID)
+    world.file("John & Olivia", work="work-o", file_id=EARLY_ID)
+    world.credit("work-o", olivia)
+
+    world.run()
+
+    assert world.outcome(song) == TIE
+    assert world.shown(song) == his
+    assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_EXACT
+
+
 # --- rule 1: a tie below 95 -------------------------------------------------------------------
 
 
@@ -153,23 +178,46 @@ def test_a_tie_below_95_goes_to_review_showing_the_links_file(world: CandidateWo
 # --- rule 1: a tie's shown file ----------------------------------------------------------------
 
 
-def test_a_tie_shows_the_mbid_tagged_file_when_one_link_reaches_both(
+def test_a_tie_shows_the_mbid_tagged_same_name_file_when_one_link_reaches_them(
     world: CandidateWorld,
 ) -> None:
-    """D4, S2; contract.md:305-306 (the shown file: the first link whose group reaches a tied
-    file, THEN the MBID-tagged file, then the file id). Prince's one link reaches both tied
-    files at 100: a same-name file tagged with Prince's MBID, and a link-only file of another
-    work reached by credit, untagged. A tie (rule 1); the tagged file is shown although it has
-    the later id, at Step A's tier."""
+    """D4, S2; contract.md:305-306 as the coordinator amended it on ask 1 (lock review,
+    2026-12-27): the shown file is the first link's group's, within it a same-name file before
+    a link-only one, THEN the MBID-tagged file, then the file id. Prince's one link reaches three
+    files at 100, each of its own work: a same-name file tagged with Prince's MBID, a same-name
+    file reached by credit, untagged, and a link-only file reached by credit. A tie (rule 1).
+    Both same-name files come before the link-only one; of those the tagged file is shown
+    although it has the later id, at Step A's tier."""
     _, song, prince = _prince(world)
     tagged = world.file("Prince", mbid=PRINCE_MBID, file_id=LATE_ID)
-    world.file("The Purple One", work="work-x", file_id=EARLY_ID)
+    world.file("Prince", work="work-x", file_id=EARLY_ID)
     world.credit("work-x", prince)
+    world.file("The Purple One", work="work-y")
+    world.credit("work-y", prince)
 
     world.run()
 
     assert world.outcome(song) == TIE
     assert world.shown(song) == tagged
+    assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_EXACT
+
+
+def test_a_tie_shows_the_same_name_file_before_a_link_only_one_both_tagged(
+    world: CandidateWorld,
+) -> None:
+    """D4, S2; the coordinator's ruling on ask 1 (lock review, 2026-12-27, T1: within the first
+    link's group, a same-name file before a link-only one, then the MBID-tagged file, then the
+    id). Prince's one link reaches a same-name file and a link-only file of another work, both
+    tagged with Prince's MBID, both at 100: a tie. The tag can't tell them apart and the
+    link-only file has the earlier id, so only the same-name key shows the same-name file."""
+    _, song, _ = _prince(world)
+    mine = world.file("Prince", mbid=PRINCE_MBID, file_id=LATE_ID)
+    world.file("Prince & The Revolution", mbid=PRINCE_MBID, file_id=EARLY_ID)
+
+    world.run()
+
+    assert world.outcome(song) == TIE
+    assert world.shown(song) == mine
     assert world.tier(song) == MatchTier.MUSICBRAINZ_ID_EXACT
 
 
@@ -323,6 +371,49 @@ def test_two_acts_files_of_one_work_are_no_tie(world: CandidateWorld) -> None:
     assert (world.outcome(song), world.shown(song)) == (AUTO, early)
 
 
+def test_a_dropped_link_only_copy_close_behind_blocks_a_link_only_winners_lead(
+    world: CandidateWorld,
+) -> None:
+    """The coordinator's L2 (lock review, 2026-12-27, T2; ask 9): rule 4 drops a link-only copy
+    of a work that has a same-name copy, but the dropped copy still counts against a link-only
+    winner. The link-only winner scores 92.3 and leads the link-only 75 behind it by 17.3; a
+    link-only copy at 85.7 is dropped, since its work has a same-name copy (18.2, "Venom").
+    The dropped copy is 6.6 behind the winner, so the winner has no 10-point lead: review
+    (AMBIGUOUS_GAP), the winner shown, never the dropped copy."""
+    _, song, _ = _prince(world)
+    reached = world.file("Prince & The Revolution", "Poisons", mbid=PRINCE_MBID)
+    world.file("The Revolution", "Poison Ivy", mbid=PRINCE_MBID)
+    world.file("The Revolution", "Poisoned", mbid=PRINCE_MBID, work="work-d")
+    world.file("Prince", "Venom", work="work-d")
+
+    world.run()
+
+    assert world.outcome(song) == TIE
+    assert world.shown(song) == reached
+
+
+def test_a_dropped_copy_of_another_act_ties_a_link_only_winner_at_100(
+    world: CandidateWorld,
+) -> None:
+    """The coordinator's L2 (lock review, 2026-12-27, T3), with E1. JOHN & OLIVIA, linked to
+    both acts, John's link first. Each act's link-only file is of its own work, at 100; John's
+    work also has a same-name copy at 18.2 ("Venom"), so rule 4 drops John's file. It can't win
+    and isn't shown, but it still counts against the link-only winner: two linked acts share
+    100, a tie in review, showing Olivia's file (the only kept one) although John's link comes
+    first."""
+    name_id, song = _duet(world)
+    world.link(name_id, world.artist("john", JOHN_MBID), origin=LogNameLinkOrigin.MANUAL)
+    world.link(name_id, world.artist("olivia", OLIVIA_MBID))
+    world.file("John", mbid=JOHN_MBID, work="work-j", file_id=EARLY_ID)
+    hers = world.file("Olivia", mbid=OLIVIA_MBID, work="work-o", file_id=LATE_ID)
+    world.file("John & Olivia", "Venom", work="work-j")
+
+    world.run()
+
+    assert world.outcome(song) == TIE
+    assert world.shown(song) == hers
+
+
 def test_same_name_copies_of_one_work_still_give_a_same_name_winner_its_lead(
     world: CandidateWorld,
 ) -> None:
@@ -381,3 +472,54 @@ def test_a_line_with_a_rejected_file_keeps_a_rule_3_review(world: CandidateWorld
 
     assert world.outcome(song) == TIE
     assert world.shown(song) == reached
+
+
+# --- a link-only file missing from disk (the coordinator's L1) ----------------------------------
+
+
+def test_a_missing_link_only_file_never_displaces_a_present_same_name_file(
+    world: CandidateWorld,
+) -> None:
+    """The coordinator's L1 (lock review, 2026-12-27, N1a; C16): a link-only file that is
+    MISSING from disk is no candidate at all. A missing link-only file tagged with Prince's MBID
+    scores 100; present same-name files score 92.3 and 75. The 92.3 file leads by 17.3 and
+    auto-matches, as today; counted, the missing file would take the song to a file that isn't
+    there. Guard (holds today): today a link-only file is never a candidate."""
+    _, song, _ = _prince(world)
+    mine = world.file("Prince", "Poisons")
+    world.file("Prince", "Poison Ivy")
+    world.file("Prince & The Revolution", mbid=PRINCE_MBID, missing=True)
+
+    world.run()
+
+    assert (world.outcome(song), world.shown(song)) == (AUTO, mine)
+
+
+def test_a_missing_link_only_file_alone_leaves_no_local_file(world: CandidateWorld) -> None:
+    """The coordinator's L1 (lock review, 2026-12-27, N1b): a missing link-only file at 100 and
+    nothing else. It is no candidate, so the matched name has no local file (NO_LOCAL_FILES)
+    and no match row. Guard (holds today)."""
+    _, song, _ = _prince(world)
+    world.file("Prince & The Revolution", mbid=PRINCE_MBID, missing=True)
+
+    world.run()
+
+    assert world.outcome(song) == NO_LOCAL
+    assert world.shown(song) is None
+
+
+def test_a_missing_link_only_file_does_not_decide_the_song_locally(world: CandidateWorld) -> None:
+    """The coordinator's L1 (lock review, 2026-12-27): a missing link-only file doesn't count for
+    the local decision either (contract.md:281-288: a link-only Step A best at 80 or more makes
+    no MusicBrainz search). A missing link-only file tagged with Prince's MBID scores 100; the
+    only present file is a same-name "Venom" (18.2) with a recording MBID and no artist tag,
+    so Step B's reach check (AUD-R031) is True on PostgreSQL too. Step B runs: one recording
+    search. Guard (holds today): today Step B runs here."""
+    _, song, _ = _prince(world)
+    world.file("Prince", "Venom", recording=VENOM_RECORDING)
+    world.file("Prince & The Revolution", mbid=PRINCE_MBID, missing=True)
+
+    world.run()
+
+    assert world.mb.calls == [f"search_recording:{PRINCE_MBID}:Poison"]
+    assert world.outcome(song) == HIDDEN

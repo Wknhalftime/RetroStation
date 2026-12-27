@@ -96,10 +96,11 @@ def test_a_link_only_step_a_file_at_80_is_decided_locally_beside_a_higher_same_n
     Step C's 92.3 over Venom equals Step A's, and today's ``_better_of`` keeps Step A, so the
     song goes to review showing the tagged file at musicbrainz_id_exact. No MusicBrainz call.
 
-    This pins the builder's reading of "a link-only Step A best": ANY link-only Step A file at
-    80 or more, the higher same-name branch ("one scoring strictly higher wins as today ... In
-    every branch Step B does not run") included. The lock request lists it as an ask; under
-    the other reading (Step A's best, only when that best is link-only) this song searches."""
+    This pins reading 1 of "a link-only Step A best" (the coordinator ruled it on ask 2 of the
+    lock request, 2026-12-27): ANY link-only Step A file at 80 or more, the higher same-name
+    branch ("one scoring strictly higher wins as today ... In every branch Step B does not
+    run") included. Under the other reading (Step A's best, only when that best is link-only)
+    this song searches."""
     _, song, _ = _prince(world)
     _searchable_venom(world)
     mine = world.file("Prince", "Poisons", mbid=PRINCE_MBID)

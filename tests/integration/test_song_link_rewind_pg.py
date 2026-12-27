@@ -7,7 +7,8 @@ row (the suggestion the next run may replace) and its rejected files (``rejected
 AUD-R022), so a file Lance rejected for the song stays ruled out, and D15(b) still sees that
 the song has a rejection on record. A case song marked ``suggested`` (the held cases) gets a
 match row here; the fake holds none, so only this run tells a held line with a standing
-suggestion from one without (and no case seeds the latter: an open ask for Lance).
+suggestion from one without (``reason_only_review_lines_are_rewound`` seeds the latter: the
+coordinator's ruling on ask 6 of the lock request, 2026-12-27, T6).
 """
 
 from __future__ import annotations

@@ -167,6 +167,7 @@ class PgCandidateWorld(CandidateWorld):
         work: str | None = None,
         recording: str | None = None,
         file_id: UUID | None = None,
+        missing: bool = False,
     ) -> UUID:
         work_id = work or new_work()
         self._work(work_id)
@@ -189,6 +190,13 @@ class PgCandidateWorld(CandidateWorld):
                 ),
             )
         )
+        if missing:
+            # The upsert writes every file present; the scan marks one missing like this.
+            self.conn.execute(
+                """UPDATE library_files SET file_status = 'missing', missing_since = now()
+                    WHERE id = %s""",
+                (file.id,),
+            )
         return file.id
 
     def set_status(

@@ -14,14 +14,16 @@ Between the two kinds of file (C20, D4, S2):
   (needs_review / AMBIGUOUS_GAP), on the 95 path too, and across Steps A and C;
 - two linked acts whose files tie (E1: a duet name linked to both) go to review;
 - copies of one work are one song: no tie; a work with a same-name copy is that copy, decided
-  on its own score (the cautious reading; the other is an ask in the lock request);
+  on its own score (the cautious reading, which the coordinator's lock review of 2026-12-27
+  ruled on ask 9); a link-only copy dropped for that still counts against a link-only winner
+  (the coordinator's L2, in test_one_candidate_rule_ties.py);
 - the floor comes first: a tie under 56 is hidden (auto_rejected / LOW_CONFIDENCE), as today;
 - the lead: an 80-94 auto-match needs a competitor 10 points lower on the winner's own side.
   Ask 3 (the coordinator's ruling) covers same-name winners only: their competitor and lead are
   counted among same-name files, so a link-only file never gives a same-name winner its lead.
-  For a link-only winner the rules are the builder's cautious reading of D4, not a ruling (the
-  lock request lists them as builder picks Lance may overrule): a same-name file never gives
-  it the lead, and a same-name file of another work within 10 points takes the lead away;
+  For a link-only winner the rules are the builder's cautious reading of D4, which the
+  coordinator's lock review ruled as picked (ask 10; Lance may overrule): a same-name file never
+  gives it the lead, and a same-name file of another work within 10 points takes the lead away;
 - a link-only Step A best at 80 or more is decided locally, with no MusicBrainz call;
 - D15(b) (Lance, 2026-12-27: "Ask me first (Recommended)"): a line with a rejected file on
   record never auto-matches a link-only file; it goes to review (REJECTED_FILE_ON_RECORD) with

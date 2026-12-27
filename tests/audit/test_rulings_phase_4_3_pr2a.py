@@ -93,6 +93,18 @@ def test_r121_says_which_picks_were_the_coordinators() -> None:
         assert ask in rationale, ask
 
 
+@pytest.mark.parametrize("pick", ["L1", "L2", "L3"])
+def test_r121_names_the_lock_reviews_picks_as_the_coordinators(pick: str) -> None:
+    """The coordinator's lock review of 2026-12-27 (phase-4-3-pr2a-lock-rulings.md, T7) made
+    three picks Lance may overrule, labelled apart from the plan check's ask numbers: L1 (a
+    link-only file that is missing from disk is no candidate), L2 (a dropped link-only copy
+    still counts against a link-only winner) and L3 (two linked acts tie across steps, also
+    when every tied file is same-name). The rationale names each."""
+    rationale = _r121()["rationale"]
+
+    assert pick in rationale, pick
+
+
 @pytest.mark.parametrize("field", ["ruling", "rationale"])
 def test_r121_refers_to_lance_as_they(field: str) -> None:
     """Whole words only, any case (a sentence may start with "He"), so a word that merely

@@ -28,6 +28,7 @@ from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
 from backend.domain.catalog import Artist, ArtistMerge, MergeArtist
 from backend.domain.enums import (
     EnrichmentStatus,
+    FileStatus,
     LogNameLinkOrigin,
     LogNameLinkState,
     MatchStatus,
@@ -141,10 +142,12 @@ class CandidateWorld(ABC):
         work: str | None = None,
         recording: str | None = None,
         file_id: UUID | None = None,
+        missing: bool = False,
     ) -> UUID:
-        """A present file of *title* under *artist_name*, tagged with *mbid* (and *album_mbid*
-        as its album artist), of *work* or a work of its own, of *recording* (its recording
-        MBID) if given, with id *file_id* if given (unique within a test), else a random one."""
+        """A file of *title* under *artist_name*, tagged with *mbid* (and *album_mbid* as its
+        album artist), of *work* or a work of its own, of *recording* (its recording MBID) if
+        given, with id *file_id* if given (unique within a test), else a random one; present,
+        or MISSING from disk with *missing* (the coordinator's N1, 2026-12-27)."""
 
     @abstractmethod
     def set_status(
@@ -282,12 +285,14 @@ class FakeCandidateWorld(CandidateWorld):
         work: str | None = None,
         recording: str | None = None,
         file_id: UUID | None = None,
+        missing: bool = False,
     ) -> UUID:
         file = LibraryFile(
             id=file_id or uuid4(),
             file_path=f"/music/{uuid4().hex}.flac",
             format="flac",
             enrichment_status=EnrichmentStatus.ENRICHED,
+            file_status=FileStatus.MISSING if missing else FileStatus.PRESENT,
             work_id=work or new_work(),
             audio=AudioMetadata(
                 recording_mbid=recording,

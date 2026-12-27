@@ -23,12 +23,12 @@ next identity stage decides them through the link. ``rewind_on_link(name)``:
 matching for after a link (the coordinator's ruling on ask 5): every playlist that plays a
 pending song of one of those names, a listed name's line excepted. No names: none.
 
-Not covered, on purpose: a review line visible in the queue only through its reason (a held
-NAME_REJECTED line, or a LIBRARY_FILE_REMOVED one, with NO match row, e.g. its file deleted).
-Whether D13 rewinds it is an open ask for Lance (the contract's section 1: "No test freezes
-either answer"), so no case may seed one until Lance rules. The fake holds no match rows, so
-on the fakes ``suggested`` changes nothing: the fake cannot tell the two kinds of line apart,
-and only the Pg run seeds the suggestion.
+A review line in the queue only through its reason (a held NAME_REJECTED line, or a
+LIBRARY_FILE_REMOVED one, with NO match row, e.g. its file deleted) is rewound like any other
+(the coordinator's ruling on ask 6 of the lock request, 2026-12-27, T6: ``rewind_undecided``
+already does this on a re-check today, so it is ruled, not open). The fake holds no match
+rows, so on the fakes ``suggested`` changes nothing: the fake cannot tell the two kinds of
+line apart, and only the Pg run seeds the suggestion.
 
 Each case is data: the names (by label), their songs (by label, with the playlists, also by
 label, that play them) and what the rewind of LINKED leaves. The linked name is matched when
@@ -105,6 +105,13 @@ REWIND_CASES: dict[str, RewindCase] = {
         names={LINKED: NameSpec(status="manual_matched"), OTHER: NameSpec(status="pending")},
         songs={"held": SongSpec(status="needs_review", reason="NAME_REJECTED", suggested=True)},
         after={"held": PENDING},
+    ),
+    "reason_only_review_lines_are_rewound": RewindCase(
+        songs={
+            "held": SongSpec(status="needs_review", reason="NAME_REJECTED"),
+            "file_gone": SongSpec(status="needs_review", reason="LIBRARY_FILE_REMOVED"),
+        },
+        after={"held": PENDING, "file_gone": PENDING},
     ),
     "the_rewind_is_name_wide": RewindCase(
         songs={
