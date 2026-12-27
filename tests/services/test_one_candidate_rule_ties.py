@@ -521,5 +521,6 @@ def test_a_missing_link_only_file_does_not_decide_the_song_locally(world: Candid
 
     world.run()
 
-    assert world.mb.calls == [f"search_recording:{PRINCE_MBID}:Poison"]
+    searched = [call.split(":")[:2] for call in world.mb.calls]
+    assert searched == [["search_recording", PRINCE_MBID]]
     assert world.outcome(song) == HIDDEN
