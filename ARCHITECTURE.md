@@ -169,7 +169,8 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   MBID. Every other name stays same-name (Tier 2). With no port, the engine composes the rule
   from the link and file ports. The queue's proposal mask restates the port's link part in its
   own SQL (`_LINK_REACHES_FILE_SQL` in `routers/matching.py`), held to it by the shared cases of
-  `tests/song_candidate_cases.py`; Step B's reach check keeps its own port (AUD-R031).
+  `tests/song_candidate_cases.py`; Step B's reach check keeps its own port (AUD-R031, as
+  AUD-R040 holds it).
 - The artist rows of `matches` were copied once (0044), the rollback net of 1a and 1b, and
   migration 0046 dropped them in phase 1c with their column, its CHECK, UNIQUE, foreign key and
   index, 0044's stub list and C34's two `broadcast_artists` columns (M35, S10, S11): every match
