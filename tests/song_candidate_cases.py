@@ -1,0 +1,180 @@
+"""The cases of SongCandidateRepository, shared by the fake and Pg tests (artist model phase 4.3
+PR 2a, SPEC S1, E2; C16, C31, M33; AUD-R040, AUD-R121).
+
+``candidates_for(name)`` is the one song-candidate rule's read (C31): every file a line of the
+log name may match, each once, with ``link_groups``, the merge root (M33) of every active link
+of the name that reaches the file. An empty ``link_groups`` means the file is a candidate by
+name only.
+
+- The same-name part (C16, as today): the PRESENT files whose ``normalized_artist_name`` is the
+  name's, at most ``SONG_NAME_LOOKUP_LIMIT``, whatever their tags.
+- The link part (C31), uncapped: for each ACTIVE link (a suggested or rejected link reaches
+  nothing), its artist's merge group (root and every member). A file is reached by tag (its
+  ``artist_mbid`` or ``album_artist_mbid`` is a member's MBID) or by credit (a performance of
+  its work credits a member, by artist id, or by MBID on a credit with no artist id).
+
+Each case is data: catalog artists (by label, with an MBID or none), the name's links, merges,
+files and credits, and what ``candidates_for`` returns as {file label: frozenset of the link
+groups' root labels}. The log name is NAME; a file "under the name" carries its spelling.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+NAME = "the cure"
+OTHER_NAME = "the cure tribute"
+
+
+@dataclass(frozen=True)
+class ArtistSpec:
+    mbid: str | None
+
+
+@dataclass(frozen=True)
+class LinkSpec:
+    artist: str
+    state: str = "active"
+
+
+@dataclass(frozen=True)
+class MergeSpec:
+    artist: str
+    primary: str
+
+
+@dataclass(frozen=True)
+class FileSpec:
+    artist_name: str = NAME
+    artist_mbid: str | None = None
+    album_artist_mbid: str | None = None
+    work: str | None = None
+    missing: bool = False
+
+
+@dataclass(frozen=True)
+class CreditSpec:
+    """A performance of *work* crediting *artist* (by its id and MBID), or only *mbid* (a
+    credit with no artist id)."""
+
+    work: str
+    artist: str | None = None
+    mbid: str | None = None
+
+
+@dataclass(frozen=True)
+class CandidateCase:
+    files: dict[str, FileSpec]
+    expected: dict[str, frozenset[str]]
+    artists: dict[str, ArtistSpec] = field(default_factory=dict)
+    links: tuple[LinkSpec, ...] = ()
+    merges: tuple[MergeSpec, ...] = ()
+    credits: tuple[CreditSpec, ...] = ()
+
+
+NONE: frozenset[str] = frozenset()
+CURE = {"cure": ArtistSpec(mbid="mb-cure")}
+
+CANDIDATE_CASES: dict[str, CandidateCase] = {
+    "no_link_same_name_files_only": CandidateCase(
+        files={
+            "mine": FileSpec(),
+            "tagged": FileSpec(artist_mbid="mb-anyone"),
+            "theirs": FileSpec(artist_name=OTHER_NAME),
+            "gone": FileSpec(missing=True),
+        },
+        expected={"mine": NONE, "tagged": NONE},
+    ),
+    "a_link_reaches_a_file_tagged_with_its_mbid_under_another_name": CandidateCase(
+        artists=CURE,
+        links=(LinkSpec("cure"),),
+        files={"other_spelling": FileSpec(artist_name="cure, the", artist_mbid="mb-cure")},
+        expected={"other_spelling": frozenset({"cure"})},
+    ),
+    "a_link_reaches_a_file_by_its_album_artist_mbid": CandidateCase(
+        artists=CURE,
+        links=(LinkSpec("cure"),),
+        files={"compilation": FileSpec(artist_name="various", album_artist_mbid="mb-cure")},
+        expected={"compilation": frozenset({"cure"})},
+    ),
+    "a_same_name_file_the_link_reaches_is_listed_once_with_its_group": CandidateCase(
+        artists=CURE,
+        links=(LinkSpec("cure"),),
+        files={"both": FileSpec(artist_mbid="mb-cure"), "name_only": FileSpec()},
+        expected={"both": frozenset({"cure"}), "name_only": NONE},
+    ),
+    "a_suggested_or_rejected_link_reaches_nothing": CandidateCase(
+        artists={"maybe": ArtistSpec("mb-maybe"), "no": ArtistSpec("mb-no")},
+        links=(LinkSpec("maybe", state="suggested"), LinkSpec("no", state="rejected")),
+        files={
+            "a": FileSpec(artist_name="x", artist_mbid="mb-maybe"),
+            "b": FileSpec(artist_name="y", artist_mbid="mb-no"),
+        },
+        expected={},
+    ),
+    "an_untagged_file_under_another_name_is_not_reached": CandidateCase(
+        artists=CURE,
+        links=(LinkSpec("cure"),),
+        files={"stranger": FileSpec(artist_name="cure, the")},
+        expected={},
+    ),
+    "a_link_reaches_a_file_whose_work_credits_its_artist": CandidateCase(
+        artists=CURE,
+        links=(LinkSpec("cure"),),
+        files={"credited": FileSpec(artist_name="robert smith", work="w-lovesong")},
+        credits=(CreditSpec(work="w-lovesong", artist="cure"),),
+        expected={"credited": frozenset({"cure"})},
+    ),
+    "a_credit_by_mbid_alone_reaches_too": CandidateCase(
+        artists=CURE,
+        links=(LinkSpec("cure"),),
+        files={"credited": FileSpec(artist_name="robert smith", work="w-lovesong")},
+        credits=(CreditSpec(work="w-lovesong", mbid="mb-cure"),),
+        expected={"credited": frozenset({"cure"})},
+    ),
+    "a_name_only_artist_reaches_by_credit_not_by_tag": CandidateCase(
+        artists={"local": ArtistSpec(mbid=None)},
+        links=(LinkSpec("local"),),
+        files={
+            "credited": FileSpec(artist_name="someone", work="w-1"),
+            "untagged": FileSpec(artist_name="someone else"),
+        },
+        credits=(CreditSpec(work="w-1", artist="local"),),
+        expected={"credited": frozenset({"local"})},
+    ),
+    "a_merged_artist_reaches_through_every_member_and_names_the_root": CandidateCase(
+        artists={"root": ArtistSpec("mb-root"), "member": ArtistSpec("mb-member")},
+        links=(LinkSpec("member"),),
+        merges=(MergeSpec(artist="member", primary="root"),),
+        files={
+            "by_root": FileSpec(artist_name="a", artist_mbid="mb-root"),
+            "by_member": FileSpec(artist_name="b", artist_mbid="mb-member"),
+        },
+        expected={"by_root": frozenset({"root"}), "by_member": frozenset({"root"})},
+    ),
+    "two_links_two_groups": CandidateCase(
+        artists={"jt": ArtistSpec("mb-jt"), "onj": ArtistSpec("mb-onj")},
+        links=(LinkSpec("jt"), LinkSpec("onj")),
+        files={
+            "his": FileSpec(artist_name="john travolta", artist_mbid="mb-jt"),
+            "hers": FileSpec(artist_name="olivia newton-john", artist_mbid="mb-onj"),
+            "duet": FileSpec(
+                artist_name="john travolta & olivia newton-john",
+                artist_mbid="mb-jt",
+                album_artist_mbid="mb-onj",
+            ),
+        },
+        expected={
+            "his": frozenset({"jt"}),
+            "hers": frozenset({"onj"}),
+            "duet": frozenset({"jt", "onj"}),
+        },
+    ),
+    "two_links_into_one_merge_group_are_one_group": CandidateCase(
+        artists={"root": ArtistSpec("mb-root"), "member": ArtistSpec("mb-member")},
+        links=(LinkSpec("root"), LinkSpec("member")),
+        merges=(MergeSpec(artist="member", primary="root"),),
+        files={"tagged": FileSpec(artist_name="a", artist_mbid="mb-member")},
+        expected={"tagged": frozenset({"root"})},
+    ),
+}

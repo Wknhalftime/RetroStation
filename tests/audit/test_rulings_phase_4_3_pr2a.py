@@ -1,0 +1,107 @@
+"""The ruling phase 4.3 PR 2a adds, what it replaces in part, and the marker it drops (artist
+model phase 4.3 PR 2a; SPEC S1, S2, S7, E1, E2, E5, D9, D13, D15, D16, D17).
+
+AUD-R121 (reserved on master by PR #309, 2026-12-27, D17) holds 2a's song matching through
+links: one song-candidate rule for a matched name (same-name files stay candidates; a file
+reached only through a link displaces one only with a strictly higher score, and a tie goes to
+review), Step B over every linked MBID, and D13: a link reopens the name's undecided songs in
+every playlist, and song matching is queued for the playlists that play them. It records
+Lance's rulings of 2026-12-27 by their labels ("Ask me first (Recommended)", "Two PRs
+(Recommended)", "Yes, open it (Recommended)") and says which picks were the coordinator's
+(asks 2, 3, 4 and 6, section (j), and ask 5's overruling), so that they read as the
+coordinator's, which Lance may overrule, and not as Lance's.
+
+It replaces three rulings in part, which keep their words: AUD-R028 (Step B's one artist MBID),
+AUD-R029 (what rewinds a song: a link now does too) and AUD-R120 (its "no linker write rewinds
+songs", correction 1). AUD-R040's two 4.3 check files now exist, so its "check pending" drops
+4.3 and keeps 4.4.
+
+The phrases pinned are short on purpose: the ruling's words are the build's, and this test
+checks only that each ruled point is there.
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[2]
+LEDGER = ROOT / "audit" / "rulings.jsonl"
+
+
+def _ledger() -> dict[str, dict[str, Any]]:
+    lines = LEDGER.read_text(encoding="utf-8").splitlines()
+    return {entry["id"]: entry for entry in map(json.loads, lines)}
+
+
+def _r121() -> dict[str, Any]:
+    entry = _ledger().get("AUD-R121")
+    assert entry is not None, "AUD-R121 is not in the ledger"
+    return entry
+
+
+def test_r121_is_active_and_follows_r120() -> None:
+    ids = list(_ledger())
+    entry = _r121()
+
+    assert ids[ids.index("AUD-R120") + 1] == "AUD-R121"
+    assert entry["status"] == "ACTIVE"
+    assert entry["date"] >= "2026-12-27"
+    assert {"AUD-R028", "AUD-R029", "AUD-R040", "AUD-R120"} <= set(entry["refs"])
+
+
+@pytest.mark.parametrize(
+    "phrase",
+    [
+        "D13",
+        "every playlist",
+        "manual_rejected",
+        "strictly higher",
+        "AMBIGUOUS_GAP",
+        "REJECTED_FILE_ON_RECORD",
+        "every linked MBID",
+        "song_candidates",
+        "song_rewind",
+        "identity_matching_task",
+        "no run id",
+    ],
+)
+def test_r121_states_each_ruled_point(phrase: str) -> None:
+    assert phrase in _r121()["ruling"]
+
+
+@pytest.mark.parametrize(
+    "label",
+    ["Ask me first (Recommended)", "Two PRs (Recommended)", "Yes, open it (Recommended)"],
+)
+def test_r121_records_lances_rulings_by_their_labels(label: str) -> None:
+    assert label in _r121()["rationale"]
+
+
+def test_r121_says_which_picks_were_the_coordinators() -> None:
+    rationale = _r121()["rationale"]
+
+    assert "coordinator" in rationale
+    for ask in ("ask 2", "ask 3", "ask 4", "ask 6", "ask 5"):
+        assert ask in rationale, ask
+
+
+@pytest.mark.parametrize("replaced", ["AUD-R028", "AUD-R029", "AUD-R120"])
+def test_r121_replaces_three_rulings_in_part(replaced: str) -> None:
+    assert any(item.startswith(f"{replaced} (in part)") for item in _r121()["supersedes"])
+
+
+def test_r040_is_no_longer_pending_for_4_3() -> None:
+    """Both of AUD-R040's 4.3 check files exist now (test_one_candidate_rule.py and
+    test_rejection_covers_work.py), so its marker keeps only 4.4."""
+    ruling = _ledger()["AUD-R040"]["ruling"]
+
+    assert ruling.endswith("; check pending: 4.4.")
+    for path in (
+        "tests/services/test_one_candidate_rule.py",
+        "tests/services/test_rejection_covers_work.py",
+    ):
+        assert (ROOT / path).is_file(), path
