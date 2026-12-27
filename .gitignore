@@ -2,7 +2,10 @@
 .augment/
 .superpowers/
 docs/superpowers/
-.claude/
+# Claude Code: only the instructions are tracked; the guard, its lock list and settings are local
+.claude/*
+!.claude/CLAUDE.md
+!.claude/rules/
 .vscode/
 .venv/
 __pycache__/
