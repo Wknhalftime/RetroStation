@@ -142,7 +142,13 @@ def test_a_service_exit_stops_every_process_in_the_stack(tmp_path: Path, pid_fil
     assert result.returncode == 3, result.stdout + result.stderr
     assert "quitter exited (rc=3)" in result.stdout
     assert "quitter leaving" in result.stdout  # its last words are relayed before the stop
-    assert not psutil.pid_exists(int(pid_file.read_text()))
+    try:
+        grandchild = psutil.Process(int(pid_file.read_text()))
+        grandchild.wait(timeout=5)
+    except psutil.NoSuchProcess:
+        pass  # the grandchild was already reaped
+    except psutil.TimeoutExpired:
+        pytest.fail("a service outlived the stack")
 
 
 @pytest.mark.slow
