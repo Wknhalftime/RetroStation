@@ -1,8 +1,8 @@
 """The full scan's grouping pass on real PostgreSQL: what one file's failure leaves (#313).
 
-Not covered, and reported separately: a *database* error part way through a chunk rolls the
-whole chunk back, so files grouped earlier in it lose their works until the next scan. The
-cases here are the ones where nothing earlier is uncommitted, or nothing is rolled back.
+A database error part way through a chunk is tested with its fix, in
+test_full_scan_grouping_failures.py. The cases here are the ones where nothing earlier is
+uncommitted, or nothing is rolled back.
 """
 
 from __future__ import annotations

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from contextlib import AbstractContextManager, nullcontext
 from dataclasses import dataclass, field
 from typing import Self
 
@@ -17,8 +18,8 @@ from tests.fakes.works import FakeWorkRepository
 
 class Connection:
     """The parts of a psycopg connection the tasks use; the watcher's advisory lock answers
-    ``lock_row``. It holds no data, so commit and rollback do nothing: what they mean is
-    tested on PostgreSQL."""
+    ``lock_row``. It holds no data, so commit, rollback and transaction do nothing: what they
+    mean is tested on PostgreSQL."""
 
     def __init__(self) -> None:
         self.closed = False
@@ -33,6 +34,9 @@ class Connection:
     def commit(self) -> None: ...
 
     def rollback(self) -> None: ...
+
+    def transaction(self) -> AbstractContextManager[None]:
+        return nullcontext()
 
     def close(self) -> None:
         self.closed = True
