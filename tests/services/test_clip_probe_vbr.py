@@ -15,13 +15,14 @@ from __future__ import annotations
 
 import shutil
 import subprocess
-import time
 from pathlib import Path
+from unittest.mock import Mock
 
 import mutagen
 import pytest
 
 from backend.domain.streaming import ClipFormat, ClipLengthError, ProbedClip
+from backend.services import mpeg_frames
 from backend.services.audio_tags import probe_clip
 from backend.services.mpeg_frames import headerless_duration
 from backend.services.streaming.sign_off import ClipUpload, SignOffPorts, save_sign_off
@@ -179,7 +180,7 @@ NEAR_MISS = FRAME_HEADER * 2000
 
 
 def test_a_crafted_stream_of_near_miss_frames_is_scanned_in_bounded_time(
-    tmp_path: Path,
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     # A real frame pair after each 8 000 bytes of near misses keeps every resync succeeding,
     # so without an overall budget the scan tests every near miss in the file (2.3 MiB).
@@ -188,23 +189,26 @@ def test_a_crafted_stream_of_near_miss_frames_is_scanned_in_bounded_time(
     assert len(data) > 2 * 2**20
     path = tmp_path / "crafted.partial"
     path.write_bytes(data)
+    frame_pair_at = Mock(wraps=mpeg_frames._frame_pair_at)
+    monkeypatch.setattr(mpeg_frames, "_frame_pair_at", frame_pair_at)
 
-    started = time.perf_counter()
     probed = probe_clip(path)
-    elapsed = time.perf_counter() - started
 
-    assert elapsed < 0.5, f"the probe took {elapsed:.2f} s"
+    # Count work, not wall time: coverage instrumentation and other workers distort the clock.
+    assert frame_pair_at.call_count == mpeg_frames._SYNC_BUDGET
     assert probed == ProbedClip(ClipFormat.MP3, mutagen_span_ms(path))
 
 
-def test_leading_near_misses_spend_the_budget_before_the_first_frame() -> None:
-    # 1 MiB of near misses before a real stream: the first-frame search gives up in bounded
-    # time rather than testing every near miss in its window.
+def test_leading_near_misses_spend_the_budget_before_the_first_frame(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    # 1 MiB of near misses before a real stream: the first-frame search gives up after the
+    # same bounded number of candidates rather than testing every near miss in its window.
     data = FRAME_HEADER * (2**20 // 4) + FRAME * 8
+    frame_pair_at = Mock(wraps=mpeg_frames._frame_pair_at)
+    monkeypatch.setattr(mpeg_frames, "_frame_pair_at", frame_pair_at)
 
-    started = time.perf_counter()
     measured = headerless_duration(data)
-    elapsed = time.perf_counter() - started
 
-    assert elapsed < 0.5, f"the scan took {elapsed:.2f} s"
+    assert frame_pair_at.call_count == mpeg_frames._SYNC_BUDGET
     assert measured is None
