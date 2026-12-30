@@ -131,7 +131,8 @@ extend_exclude = ["scripts/bench_stream.py"]
 [tool.coverage.run]
 source = ["backend"]
 # Windows-only (ctypes kernel32); CI runs on Linux, where nothing can import it.
-omit = ["backend/playout/windows_job.py"]
+# The leading wildcard keeps the omission independent of each subprocess's cwd.
+omit = ["*/backend/playout/windows_job.py"]
 parallel = true
 branch = true
 
