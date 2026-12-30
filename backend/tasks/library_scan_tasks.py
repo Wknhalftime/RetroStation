@@ -4,6 +4,7 @@ import contextlib
 import traceback
 import uuid
 from datetime import UTC, datetime
+from itertools import batched
 from pathlib import Path
 from typing import Any
 
@@ -217,6 +218,71 @@ def _row_to_group(
     return row
 
 
+def _group_row(row: LibraryFile, repos: RepositoryFactory) -> bool:
+    """Give *row* its work and recording. False when its tags name no song."""
+    result = assign_work(
+        row,
+        artist_repo=repos.artists,
+        work_repo=repos.works,
+        library_file_repo=repos.library_files,
+        recording_repo=repos.recordings,
+        song_master_repo=repos.song_masters,
+    )
+    if result is None:
+        return False
+    place_ungrouped_file(row.id, result.work_id, repos.library_files, repos.matches)
+    if result.recording_id:
+        repos.library_files.update_recording_link(
+            row.id, result.recording_id, EnrichmentStatus.PENDING
+        )
+    return True
+
+
+def _group_written_files(
+    written_files: list[LibraryFile],
+    indexed_before: set[str],
+    library_conn: psycopg.Connection[Any],
+    repos: RepositoryFactory,
+    chunk_size: int,
+) -> int:
+    """Group the written rows that have no work, committing per chunk. Returns how many.
+
+    Each file is a savepoint in its chunk's transaction, so a file that fails
+    undoes only its own writes and the files grouped before it stay. The chunk
+    needs its own transaction block: on an idle connection the file's block
+    would be the transaction, and every file would pay for a commit.
+    """
+    grouped = 0
+    for chunk in batched(written_files, chunk_size, strict=False):
+        with library_conn.transaction():
+            for lf in chunk:
+                row = _row_to_group(lf, indexed_before, repos.library_files)
+                if row is None:
+                    continue
+                try:
+                    with library_conn.transaction():
+                        placed = _group_row(row, repos)
+                # Narrow to failure modes we expect per-file: DB errors for any
+                # repo write, ValueError from malformed metadata, OSError if a
+                # downstream tagger touches the file. Logic bugs (KeyError,
+                # AttributeError, TypeError) propagate to the task boundary so
+                # they surface instead of silently logging and continuing.
+                except (psycopg.Error, ValueError, OSError) as exc:
+                    logger.warning(
+                        "grouping_failed",
+                        file_id=str(row.id),
+                        error=str(exc),
+                        error_type=type(exc).__name__,
+                        exc_info=True,
+                    )
+                    if library_conn.closed:
+                        raise  # The connection is gone: no later file can do better.
+                    continue
+                if placed:
+                    grouped += 1
+    return grouped
+
+
 def _run_scan(
     *,
     root_path: str,
@@ -366,53 +432,8 @@ def _run_scan(
     library_conn.commit()
 
     # --- Grouping pass: assign work_id to written rows that have none ---
-    grouped = 0
-    grouping_pending = 0
     indexed_before = set(known_paths) | relocated_paths
-    for lf in written_files:
-        row = _row_to_group(lf, indexed_before, repos.library_files)
-        if row is None:
-            continue
-        try:
-            result = assign_work(
-                row,
-                artist_repo=repos.artists,
-                work_repo=repos.works,
-                library_file_repo=repos.library_files,
-                recording_repo=repos.recordings,
-                song_master_repo=repos.song_masters,
-            )
-            if result:
-                place_ungrouped_file(row.id, result.work_id, repos.library_files, repos.matches)
-                if result.recording_id:
-                    repos.library_files.update_recording_link(
-                        row.id,
-                        result.recording_id,
-                        EnrichmentStatus.PENDING,
-                    )
-                grouped += 1
-                grouping_pending += 1
-                if grouping_pending >= chunk_size:
-                    library_conn.commit()
-                    grouping_pending = 0
-        # Narrow to failure modes we expect per-file: DB errors for any
-        # repo write, ValueError from malformed metadata, OSError if a
-        # downstream tagger touches the file. Logic bugs (KeyError,
-        # AttributeError, TypeError) propagate to the task boundary so
-        # they surface instead of silently logging and continuing.
-        except (psycopg.Error, ValueError, OSError) as exc:
-            logger.warning(
-                "grouping_failed",
-                file_id=str(row.id),
-                error=str(exc),
-                error_type=type(exc).__name__,
-                exc_info=True,
-            )
-            if isinstance(exc, psycopg.Error):
-                library_conn.rollback()
-                grouping_pending = 0
-    if grouping_pending > 0:
-        library_conn.commit()
+    grouped = _group_written_files(written_files, indexed_before, library_conn, repos, chunk_size)
     if grouped > 0:
         logger.info("scan_grouping_complete", grouped=grouped, total=len(written_files))
 
