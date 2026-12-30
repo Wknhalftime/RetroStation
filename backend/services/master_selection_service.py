@@ -15,17 +15,24 @@ from backend.repositories.song_masters import SongMasterRepository
 
 logger = structlog.get_logger()
 
-# Scoring constants per spec Section 5.4
-RELEASE_STATUS_SCORE: dict[str, int] = {"promotion": 100, "official": 0}
+# Scoring constants per spec Section 5.4. Every ReleaseStatus, ReleaseType and scanned format
+# has an entry, so a known value never takes the unknown-value score by accident.
+RELEASE_STATUS_SCORE: dict[str, int] = {
+    "promotion": 100,
+    "official": 0,
+    "bootleg": 0,
+    "pseudo-release": 0,
+}
 RELEASE_TYPE_SCORE: dict[str, int] = {
     "album": 80,
     "ep": 70,
     "single": 60,
     "compilation": 40,
     "live": 30,
+    "broadcast": 20,
     "other": 20,
 }
-FORMAT_BONUS: dict[str, int] = {"flac": 10, "aac": 6, "ogg": 6, "mp3": 3}
+FORMAT_BONUS: dict[str, int] = {"flac": 10, "wav": 10, "aac": 6, "ogg": 6, "mp3": 3}
 
 
 def score_file_row(row: dict[str, Any]) -> tuple[int, int, int]:
