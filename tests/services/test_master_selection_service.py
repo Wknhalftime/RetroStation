@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+from backend.domain.enums import ReleaseStatus, ReleaseType
+from backend.services.audio_tags import _EXT_TO_FORMAT
 from backend.services.master_selection_service import (
     FORMAT_BONUS,
     RELEASE_STATUS_SCORE,
@@ -121,3 +123,28 @@ class TestScoreFileRow:
         assert RELEASE_STATUS_SCORE["official"] == 0
         assert RELEASE_TYPE_SCORE["album"] == 80
         assert FORMAT_BONUS["flac"] == 10
+
+    def test_wav_beats_mp3_on_the_same_release(self) -> None:
+        # WAV is lossless: without its own entry it took the unknown-format score, below MP3's.
+        rows = [
+            self._row(release_status="official", release_type="album", fmt="mp3", bitrate=320),
+            self._row(release_status="official", release_type="album", fmt="wav", bitrate=1411),
+        ]
+        best = max(rows, key=score_file_row)
+        assert best["format"] == "wav"
+
+    def test_wav_scores_the_same_as_flac(self) -> None:
+        assert score_file_row(self._row(fmt="wav")) == score_file_row(self._row(fmt="flac"))
+
+
+class TestScoreTablesAreComplete:
+    """A known value missing from its table would silently take the unknown-value score."""
+
+    def test_every_format_the_scanner_stores_has_a_score(self) -> None:
+        assert set(_EXT_TO_FORMAT.values()) - FORMAT_BONUS.keys() == set()
+
+    def test_every_release_type_has_a_score(self) -> None:
+        assert {t.value for t in ReleaseType} - RELEASE_TYPE_SCORE.keys() == set()
+
+    def test_every_release_status_has_a_score(self) -> None:
+        assert {s.value for s in ReleaseStatus} - RELEASE_STATUS_SCORE.keys() == set()
