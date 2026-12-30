@@ -46,19 +46,14 @@ _ACTIVE_LINKS_CTE = """active_links AS (
 # credit (a performance of the file's work credits a member by artist id, or by MBID on a credit
 # with no artist id). Any file status, no cap. One branch per index-backed join, so each read
 # uses its own index. MBIDs are the members' current ones (``artists.mbid``), blanks left out.
-_LINK_PART_SQL = f"""WITH RECURSIVE {MERGE_ROOTS_CTE},
-{_ACTIVE_LINKS_CTE},
-roots AS (SELECT DISTINCT root_id FROM active_links),
-members AS (
-    SELECT root_id, root_id AS member_id FROM roots
-    UNION
-    SELECT roots.root_id, r.artist_id FROM roots JOIN merge_roots r ON r.primary_id = roots.root_id
+# The groups' members come in as arrays, resolved first by ``_LINKED_GROUPS_SQL``: with the
+# recursive merge CTE inline, the planner guessed tens of thousands of member rows (even with no
+# merges) and read the file, performance and credit tables whole instead of by their indexes.
+_LINK_PART_SQL = """WITH members AS (
+    SELECT * FROM unnest(%(member_roots)s::text[], %(member_ids)s::text[]) AS m(root_id, member_id)
 ),
 member_mbids AS (
-    SELECT m.root_id, a.mbid
-      FROM members m
-      JOIN artists a ON a.id = m.member_id
-     WHERE TRIM(a.mbid) <> ''
+    SELECT * FROM unnest(%(mbid_roots)s::text[], %(mbids)s::text[]) AS m(root_id, mbid)
 )
 SELECT f.id AS file_id, mm.root_id
   FROM member_mbids mm JOIN library_files f ON f.artist_mbid = mm.mbid
@@ -139,8 +134,7 @@ class PgSongCandidateRepository(SongCandidateRepository):
         ]
 
     def linked_groups(self, broadcast_artist_id: UUID) -> list[LinkedGroup]:
-        params = {**_link_params(broadcast_artist_id), "manual": LogNameLinkOrigin.MANUAL.value}
-        rows = self._conn.execute(_LINKED_GROUPS_SQL, params).fetchall()
+        rows = self._linked_rows(broadcast_artist_id)
         # Rows come in link order; dicts keep insertion order, so each link keeps its place.
         links: dict[UUID, tuple[str, str]] = {}
         members: dict[UUID, dict[str, str | None]] = defaultdict(dict)
@@ -165,9 +159,32 @@ class PgSongCandidateRepository(SongCandidateRepository):
         ).fetchone()
         return None if row is None else str(row["normalized_name"] or "")
 
+    def _linked_rows(self, broadcast_artist_id: UUID) -> list[Any]:
+        """``_LINKED_GROUPS_SQL``'s rows for the name: one per (ACTIVE link, group member)."""
+        params = {**_link_params(broadcast_artist_id), "manual": LogNameLinkOrigin.MANUAL.value}
+        return self._conn.execute(_LINKED_GROUPS_SQL, params).fetchall()
+
     def _link_part(self, broadcast_artist_id: UUID) -> dict[UUID, set[str]]:
         """Each file the name's ACTIVE links reach, with the root of every link that does."""
-        rows = self._conn.execute(_LINK_PART_SQL, _link_params(broadcast_artist_id)).fetchall()
+        linked = self._linked_rows(broadcast_artist_id)
+        if not linked:
+            return {}
+        members = sorted({(str(row["root_id"]), str(row["member_id"])) for row in linked})
+        # Blank MBIDs are left out, as SQL's TRIM(mbid) <> '' does (spaces only).
+        mbids = sorted(
+            {
+                (str(row["root_id"]), str(row["mbid"]))
+                for row in linked
+                if row["mbid"] is not None and row["mbid"].strip(" ")
+            }
+        )
+        params = {
+            "member_roots": [root for root, _ in members],
+            "member_ids": [member for _, member in members],
+            "mbid_roots": [root for root, _ in mbids],
+            "mbids": [mbid for _, mbid in mbids],
+        }
+        rows = self._conn.execute(_LINK_PART_SQL, params).fetchall()
         groups: dict[UUID, set[str]] = defaultdict(set)
         for row in rows:
             groups[row["file_id"]].add(str(row["root_id"]))
