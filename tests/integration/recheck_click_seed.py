@@ -94,16 +94,16 @@ def drain(*, leaving_out: Collection[str] = ()) -> list[str]:
 
 
 @contextmanager
-def queue_refusing(name: str) -> Iterator[list[str]]:
-    """The queue's storage refuses the task *name*, and takes every other; yields the name of
-    each task sent to it, refused or not, in order."""
+def queue_refusing(name: str, error: Exception | None = None) -> Iterator[list[str]]:
+    """The queue refuses the task *name* with *error* (by default its storage's own), and takes
+    every other; yields the name of each task sent to it, refused or not, in order."""
     sent: list[str] = []
     enqueue = huey.enqueue
 
     def refusing(task: Any) -> Any:
         sent.append(task.name)
         if task.name == name:
-            raise sqlite3.OperationalError("database is locked")
+            raise error or sqlite3.OperationalError("database is locked")
         return enqueue(task)
 
     with pytest.MonkeyPatch.context() as patch:

@@ -6,7 +6,9 @@ Unmerge changes what the names linked into either group can match, and changes n
 matcher's guarded write can't see it. After its commit the route reads the matched names with an
 active link into either group that have a pending, needs_review or auto_rejected song, and queues
 one ``recheck_linked_songs_task`` for them; none, and it queues nothing. The read comes after the
-commit, so a run that starts in between is not missed. Nothing after the commit can fail the click.
+commit, so a run that starts in between is not missed. A failing read or a refused queue can't fail
+the click; a connection lost after the commit still answers 503 from the request's teardown, which
+is accepted.
 
 The clicks go through the real routes and the tasks run for real on the test database, one at a
 time, from a queue in memory. ``..._without_the_job_...`` passes before the job exists: it shows
@@ -31,6 +33,7 @@ from structlog.testing import capture_logs
 from backend.config import get_settings
 from backend.domain.catalog import Artist
 from backend.domain.enums import LogNameLinkState, MatchStatus
+from backend.domain.system import StorageUnavailableError
 from backend.services.repository_factory import RepositoryFactory
 from backend.tasks import identity_matching_tasks
 from backend.tasks.huey_app import huey
@@ -257,12 +260,17 @@ def test_an_open_song_of_a_matched_name_queues_one_job(
 def test_the_one_job_names_every_matched_name_linked_into_either_group(
     world: ClickWorld, action: str
 ) -> None:
-    """Either side of the click, any member of its groups, matched automatically or by hand. Not
+    """Either side of the click, any member of its groups, matched automatically or by hand: the
+    root the singer is merged into, and an act merged into the band itself, included. Not
     a name that isn't matched, one whose link is only suggested or was rejected, one with no
     open song, or one linked elsewhere."""
     fellow = world.artist("the fellow", str(uuid4()))
     stranger = world.artist("the stranger", str(uuid4()))
+    root = world.artist("the root", str(uuid4()))
+    member = world.artist("the member", str(uuid4()))
     world.merge(fellow, into=world.singer)
+    world.merge(world.singer, into=root)
+    world.merge(member, into=world.band)
     _set_up(world, action)
 
     def name(
@@ -282,6 +290,8 @@ def test_the_one_job_names_every_matched_name_linked_into_either_group(
         name("THE BAND", world.band),
         name("THE SINGER", world.singer, status=MatchStatus.MANUAL_MATCHED),
         name("THE FELLOW", fellow),
+        name("THE ROOT", root),
+        name("THE MEMBER", member),
         name("BOTH", world.band, world.singer),
     }
     name("PENDING NAME", world.band, status=MatchStatus.PENDING)
@@ -349,11 +359,36 @@ def test_a_repeat_a_404_and_a_409_queue_nothing(world: ClickWorld) -> None:
     assert queued() == []
 
 
-# --- Row 6, E5: nothing after the commit fails the click ------------------------------------------
+# --- Row 6, E5: a failing read or a refused queue can't fail the click; a failed commit does ------
 
 
 def _warnings(logs: list[dict[str, object]]) -> list[dict[str, object]]:
     return [entry for entry in logs if entry["log_level"] == "warning"]
+
+
+@CLICKS
+def test_a_failed_commit_answers_503_and_queues_nothing(
+    world: ClickWorld, action: str, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """The click is not stored, and the curator is told so."""
+    _set_up(world, action)
+    name = world.name("ALICE")
+    world.link(name, world.band)
+    world.line(name, "Poison", MatchStatus.NEEDS_REVIEW)
+    before = world.primary_of(world.band)
+
+    def lost(_repos: RepositoryFactory) -> None:
+        raise StorageUnavailableError("the commit could not reach the database")
+
+    monkeypatch.setattr(RepositoryFactory, "commit_or_unavailable", lost)
+    if action == "merge":
+        response = world.post_merge(world.band.id, world.singer.id)
+    else:
+        response = world.delete_merge(world.band.id)
+
+    assert response.status_code == 503, response.text
+    assert queued() == []
+    assert world.primary_of(world.band) == before
 
 
 @CLICKS

@@ -166,15 +166,24 @@ def _credit_by_mbid_alone(world: WaveWorld) -> Artist:
     return act
 
 
-def _file_gone_missing(world: WaveWorld) -> Artist:
+def _goes_missing(world: WaveWorld, file_id: UUID) -> None:
     """Indexed long ago; it left the disk since the last re-check."""
-    act = world.act("the act")
-    file_id = world.file("someone", mbid=act.mbid)
     world.conn.execute(
         """UPDATE library_files SET indexed_at = now() - interval '1 day',
                   file_status = 'missing', missing_since = now() WHERE id = %s""",
         (file_id,),
     )
+
+
+def _file_gone_missing(world: WaveWorld) -> Artist:
+    act = world.act("the act")
+    _goes_missing(world, world.file("someone", mbid=act.mbid))
+    return act
+
+
+def _credited_file_gone_missing(world: WaveWorld) -> Artist:
+    act = world.act("the act")
+    _goes_missing(world, world.credited_file(act))
     return act
 
 
@@ -203,10 +212,11 @@ def _a_fellow_member_of_a_chain_changed(world: WaveWorld) -> Artist:
     return act
 
 
-def _identify(world: WaveWorld, act: Artist) -> None:
+def _identify(world: WaveWorld, act: Artist, *, ago: str = "0 days") -> None:
     world.conn.execute(
-        """UPDATE artists SET mb_lookup_at = now(), mb_lookup_outcome = 'linked' WHERE id = %s""",
-        (act.id,),
+        """UPDATE artists SET mb_lookup_at = now() - %s::interval, mb_lookup_outcome = 'linked'
+            WHERE id = %s""",
+        (ago, act.id),
     )
 
 
@@ -224,6 +234,7 @@ WAYS: dict[str, Callable[[WaveWorld], Artist]] = {
     "credit_of_an_act_without_an_mbid": _credit_of_an_act_without_an_mbid,
     "credit_by_mbid_alone": _credit_by_mbid_alone,
     "file_gone_missing": _file_gone_missing,
+    "credited_file_gone_missing": _credited_file_gone_missing,
     "the_groups_root_changed": _the_groups_root_changed,
     "a_member_changed": _a_member_changed,
     "a_fellow_member_of_a_chain_changed": _a_fellow_member_of_a_chain_changed,
@@ -234,11 +245,15 @@ WAYS: dict[str, Callable[[WaveWorld], Artist]] = {
 @pytest.mark.parametrize("way", WAYS)
 def test_a_change_reaches_the_names_linked_to_its_artists(world: WaveWorld, way: str) -> None:
     """The linked name's song is re-checked. The songs of a name linked to an act nothing
-    changed for, and of a name whose link to this act is only suggested, are not."""
+    changed for since the last re-check (it was identified, and a file of it went missing,
+    before that), and of a name whose link to this act is only suggested, are not."""
     act = WAYS[way](world)
     reached = world.line(world.linked_name("REACHED", act))
     other = world.act("the other")
-    _unchanged(world.conn, world.file("someone", mbid=other.mbid))
+    gone = world.file("someone", mbid=other.mbid)
+    _goes_missing(world, gone)
+    _unchanged(world.conn, gone, world.file("someone", mbid=other.mbid))
+    _identify(world, other, ago="1 day")
     elsewhere = world.line(world.linked_name("ELSEWHERE", other))
     suggested = world.line(world.linked_name("SUGGESTED", act, LogNameLinkState.SUGGESTED))
 
@@ -279,12 +294,23 @@ def test_a_name_no_change_leads_to_is_not_reached_guard(world: WaveWorld) -> Non
 def test_a_reached_names_undecided_and_hand_rejected_songs_are_rechecked(
     world: WaveWorld,
 ) -> None:
-    """As every re-check does (AUD-R029); a matched song is never re-checked (AUD-R022 D2). Then
-    the playlist is handed to the matching stages."""
-    name = world.linked_name("REACHED", _artist_tag(world))
+    """As every re-check does (AUD-R029); a matched song is never re-checked (AUD-R022 D2). So is
+    a name's only song, hand-rejected, which keeps its rejected files; and the song of a linked
+    name that is itself still in review. Then the playlist is handed to the matching stages."""
+    act = _artist_tag(world)
+    name = world.linked_name("REACHED", act)
     songs = {
         status: world.line(name, f"Song {status.value}", status.value) for status in MatchStatus
     }
+    only_song = world.line(world.linked_name("ONLY REJECTED", act), status="manual_rejected")
+    refused_file = world.file("someone else")
+    world.conn.execute(
+        "UPDATE track_identities SET rejected_file_ids = %s WHERE id = %s",
+        ([refused_file], only_song),
+    )
+    in_review = world.name("NAME IN REVIEW", MatchStatus.NEEDS_REVIEW)
+    world.link(in_review, act)
+    its_song = world.line(in_review)
 
     world.recheck()
 
@@ -292,6 +318,13 @@ def test_a_reached_names_undecided_and_hand_rejected_songs_are_rechecked(
     assert {status: _status(world.conn, song) for status, song in songs.items()} == {
         status: status if status in matched else MatchStatus.PENDING for status in MatchStatus
     }
+    assert _status(world.conn, only_song) == MatchStatus.PENDING
+    row = world.conn.execute(
+        "SELECT rejected_file_ids FROM track_identities WHERE id = %s", (only_song,)
+    ).fetchone()
+    assert row is not None
+    assert row["rejected_file_ids"] == [refused_file]
+    assert _status(world.conn, its_song) == MatchStatus.PENDING
     assert [(task.name, task.args[0]) for task in huey.pending()] == [
         ("artist_matching_task", str(world.playlist_id))
     ]

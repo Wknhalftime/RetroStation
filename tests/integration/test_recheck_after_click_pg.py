@@ -21,6 +21,7 @@ stays as the control, and ``test_a_reject_...`` and ``test_the_queue_has_one_wor
 from __future__ import annotations
 
 import asyncio
+import sqlite3
 import sys
 from collections.abc import Callable, Iterator
 from contextlib import nullcontext
@@ -35,6 +36,7 @@ from psycopg.rows import dict_row
 from structlog.testing import capture_logs
 
 from backend.config import get_settings
+from backend.db.repositories.broadcast_track_identities import PgBroadcastTrackIdentityRepository
 from backend.domain.enums import LogNameLinkOrigin, MatchStatus
 from backend.tasks import identity_matching_tasks
 from backend.tasks.huey_app import huey
@@ -169,22 +171,34 @@ def test_without_the_job_the_old_links_results_stay(world: ClickWorld) -> None:
 def test_a_hand_link_queues_the_job_after_its_commit_and_ahead_of_matching(
     world: ClickWorld,
 ) -> None:
+    """One job for the name, however many playlists play its songs."""
     name = world.name("ALICE", MatchStatus.PENDING)
-    world.song(name)
+    another = world.another_playlist(world.song(name))
 
     with seen_at_enqueue(JOB, lambda: world.name_status(name)) as committed:
         world.click_link(name, world.singer)
 
-    assert queued() == [(JOB, ([str(name)],)), (MATCHING, (str(world.playlist_id),))]
+    first, *rest = queued()
+    assert first == (JOB, ([str(name)],))
+    assert len(rest) == 2
+    assert set(rest) == {(MATCHING, (str(p),)) for p in (world.playlist_id, another)}
     assert committed == [MatchStatus.MANUAL_MATCHED]
 
 
-def test_a_refused_job_warns_and_the_playlists_are_still_queued(world: ClickWorld) -> None:
-    """Row 6, E5: the link succeeds, and song matching is queued as it is today."""
+@pytest.mark.parametrize(
+    "error",
+    [sqlite3.OperationalError("database is locked"), RuntimeError("no queue")],
+    ids=["storage", "any-other"],
+)
+def test_a_refused_job_warns_and_the_playlists_are_still_queued(
+    world: ClickWorld, error: Exception
+) -> None:
+    """Row 6, E5: the link succeeds, and song matching is queued as it is today, whatever the
+    queue raised."""
     name = world.name("ALICE", MatchStatus.PENDING)
     world.song(name)
 
-    with capture_logs() as logs, queue_refusing(JOB) as sent:
+    with capture_logs() as logs, queue_refusing(JOB, error) as sent:
         world.click_link(name, world.singer)
 
     assert sent == [JOB, MATCHING]
@@ -224,8 +238,11 @@ def test_a_reject_of_the_name_queues_nothing(world: ClickWorld) -> None:
 @pytest.mark.parametrize("name_status", [MatchStatus.AUTO_MATCHED, MatchStatus.MANUAL_MATCHED])
 def test_the_job_reopens_undecided_songs_only(world: ClickWorld, name_status: MatchStatus) -> None:
     """auto_matched, manual_matched and manual_rejected songs keep every field and their match
-    row; so do a listed name's songs, whatever their status."""
+    row; so do a listed name's songs, whatever their status, and those of a name that is not
+    matched. Each name is judged by itself: one that is left out stops no other."""
     job = the_job()
+    refused = world.name("REFUSED ACT", MatchStatus.MANUAL_REJECTED)
+    refused_song = world.line(refused, "Poison", MatchStatus.NEEDS_REVIEW)
     name = world.name("ALICE", name_status)
     world.link(name, world.band)
     listed = world.name("NOT AN ACT", MatchStatus.AUTO_MATCHED)
@@ -243,13 +260,13 @@ def test_the_job_reopens_undecided_songs_only(world: ClickWorld, name_status: Ma
             MatchStatus.MANUAL_MATCHED,
             MatchStatus.MANUAL_REJECTED,
         )
-    ] + listed_songs
+    ] + [*listed_songs, refused_song]
     for song in (*kept, songs[MatchStatus.NEEDS_REVIEW]):
         world.show(song, file_id)
     before = world.snapshot(*kept)
 
     with world.listed("NOT AN ACT"):
-        job.call_local([str(name), str(listed)])
+        job.call_local([str(refused), str(name), str(listed)])
 
     assert world.snapshot(*kept) == before
     for status in (MatchStatus.PENDING, MatchStatus.NEEDS_REVIEW, MatchStatus.AUTO_REJECTED):
@@ -258,8 +275,12 @@ def test_the_job_reopens_undecided_songs_only(world: ClickWorld, name_status: Ma
 
 def test_the_job_queues_matching_for_each_playlist_with_a_pending_song(world: ClickWorld) -> None:
     """Queued by "has a pending song", not by songs reopened: a playlist whose song of the name
-    was pending already is queued too. A playlist that plays only matched songs is not. The
-    songs are committed as pending before the first is queued."""
+    was pending already is queued too. A playlist that plays only matched songs is not, nor one
+    whose pending song is another name's. Each is queued once, however many of the names it
+    plays. The songs are committed as pending before the first is queued.
+
+    Nor does the job end as a completed ``matching_recheck``: that row's start is the watermark
+    of the next targeted re-check, which would then skip the files changed before it."""
     job = the_job()
     name = world.name("ALICE")
     pending = world.line(name, "Poison", MatchStatus.PENDING)
@@ -269,42 +290,65 @@ def test_the_job_queues_matching_for_each_playlist_with_a_pending_song(world: Cl
     world.unplay(matched)
     another = world.another_playlist(pending)
     world.another_playlist(matched)
+    fellow = world.name("BETTY")
+    world.line(fellow, "Poison", MatchStatus.PENDING)
+    not_asked = world.line(world.name("CAROL"), "Poison", MatchStatus.PENDING)
+    world.unplay(not_asked)
+    world.another_playlist(not_asked)
 
     with seen_at_enqueue(MATCHING, lambda: world.status(reopened)) as committed:
-        job.call_local([str(name)])
+        job.call_local([str(name), str(fellow)])
 
     assert set(queued()) == {(MATCHING, (str(world.playlist_id),)), (MATCHING, (str(another),))}
     assert len(queued()) == 2
     assert committed == [MatchStatus.PENDING, MatchStatus.PENDING]
+    completed = world.conn.execute(
+        "SELECT task_type FROM progress_tracking WHERE status = 'completed'"
+    ).fetchall()
+    assert "matching_recheck" not in {row["task_type"] for row in completed}
 
 
 def test_a_playlist_the_queue_refuses_is_logged_and_the_job_ends(world: ClickWorld) -> None:
-    """The hand-off goes through ``enqueue_or_log`` (AUD-R014): the refusal is a system log, and
-    the reopened songs stay pending for the next re-check."""
+    """The hand-off goes through ``enqueue_or_log`` (AUD-R014): each refusal is a system log and
+    stops no other playlist, and the reopened songs stay pending for the next re-check."""
     job = the_job()
     name = world.name("ALICE")
     song = world.line(name, "Poison", MatchStatus.NEEDS_REVIEW)
+    world.another_playlist(song)
 
     with queue_refusing(MATCHING) as sent:
         job.call_local([str(name)])
 
-    assert sent == [MATCHING]
+    assert sent == [MATCHING, MATCHING]
     assert world.status(song) == MatchStatus.PENDING
-    assert _system_logs(world) == [f"{MATCHING}_enqueue_failed"]
+    assert _system_logs(world).count(f"{MATCHING}_enqueue_failed") == 2
 
 
-def test_a_job_that_fails_leaves_a_failed_row_and_changes_nothing(world: ClickWorld) -> None:
-    """D13's envelope (``task_failure_telemetry``): the error is on record and still raised."""
+def test_a_job_that_fails_leaves_a_failed_row_and_changes_nothing(
+    world: ClickWorld, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """D13's envelope (``task_failure_telemetry``): the error is on record and still raised. It
+    comes at the second name, once the first name's songs are rewound, and the job commits all
+    its names or none."""
     job = the_job()
-    name = world.name("ALICE")
-    song = world.line(name, "Poison", MatchStatus.NEEDS_REVIEW)
+    names = [world.name("ALICE"), world.name("BETTY")]
+    songs = [world.line(name, "Poison", MatchStatus.NEEDS_REVIEW) for name in names]
+    rewind = PgBroadcastTrackIdentityRepository.rewind_on_link
+    rewound: list[UUID] = []
 
-    with pytest.raises(ValueError, match="UUID"):
-        job.call_local([str(name), "not-a-uuid"])
+    def failing_at_the_second(repo: PgBroadcastTrackIdentityRepository, name_id: UUID) -> None:
+        if rewound:
+            raise RuntimeError("the second name")
+        rewind(repo, name_id)
+        rewound.append(name_id)
+
+    monkeypatch.setattr(PgBroadcastTrackIdentityRepository, "rewind_on_link", failing_at_the_second)
+    with pytest.raises(RuntimeError, match="the second name"):
+        job.call_local([str(name) for name in names])
 
     rows = world.conn.execute("SELECT status FROM progress_tracking").fetchall()
     assert [row["status"] for row in rows] == ["failed"]
-    assert world.status(song) == MatchStatus.NEEDS_REVIEW
+    assert [world.status(song) for song in songs] == [MatchStatus.NEEDS_REVIEW] * 2
     assert queued() == []
 
 
@@ -365,4 +409,5 @@ def test_the_queue_has_one_worker() -> None:
     ]
 
     assert len(consumers) == 1
-    assert consumers[0].split()[-2:] == ["-w", "1"]
+    words = consumers[0].split()
+    assert words[words.index("-w") + 1] == "1"
