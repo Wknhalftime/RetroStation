@@ -1,7 +1,9 @@
 from __future__ import annotations
 
+from collections.abc import Collection
 from typing import Annotated, Any
 
+import structlog
 from fastapi import APIRouter, Depends, HTTPException, Query, status
 from psycopg import AsyncConnection
 from pydantic import BaseModel
@@ -25,7 +27,10 @@ from backend.domain.synthetic_work_id import encode as encode_synthetic_work_id
 from backend.domain.system import StorageUnavailableError
 from backend.repositories.artist_works import ArtistWorksReader
 from backend.services.artist_merge_service import merge_artist, unmerge_artist
+from backend.services.repository_factory import RepositoryFactory
 from backend.services.version_entry_service import new_counts
+
+logger = structlog.get_logger()
 
 router = APIRouter()
 
@@ -331,26 +336,56 @@ async def get_artist_detail(
 # ---------------------------------------------------------------------------
 
 
+def _recheck_songs_reached(artist_ids: Collection[str], repos: RepositoryFactory) -> None:
+    """Queue one re-check of the songs a stored Merge or Unmerge may change; with none, nothing
+    (phase 4.4 PR 1, E5; AUD-R123).
+
+    Call it after the commit: a matching run that reads the groups between an earlier read and
+    the commit would be missed. Whatever fails here is a warning, because the click is stored
+    and must not be reported as failed; Re-run Matching then finds the songs. A connection lost
+    here is still a 503, from the request's own teardown (``get_sync_repos``).
+    """
+    if not artist_ids:
+        return
+    try:
+        # Here, not at the top: the task module and the Huey app import each other.
+        from backend.tasks.matching_recheck_tasks import recheck_linked_songs_task
+
+        names = repos.artist_wave.matched_names_with_open_songs(artist_ids)
+        if names:
+            recheck_linked_songs_task(sorted(str(name) for name in names))
+    except Exception as exc:  # noqa: BLE001 -- any failure is a warning; see the docstring
+        logger.warning("merge_recheck_not_queued", artist_ids=sorted(artist_ids), error=repr(exc))
+
+
 @router.post("/artists/{artist_id}/merge", status_code=status.HTTP_204_NO_CONTENT)
 def merge_artist_into(_token: Token, artist_id: str, body: MergeIn, repos: SyncRepos) -> None:
-    """Merge the artist into ``primary_id``; a repeat changes nothing."""
+    """Merge the artist into ``primary_id``, then re-check the songs it may change; a repeat
+    does neither."""
     merge = ArtistMerge(artist_id=artist_id, primary_id=body.primary_id, reason=body.reason)
     try:
-        merge_artist(merge, repos.artist_merges)
+        changed = merge_artist(merge, repos.artist_merges)
+        if changed:
+            repos.commit_or_unavailable()
     except MergeArtistNotFoundError as missing:
         raise HTTPException(status.HTTP_404_NOT_FOUND, str(missing)) from missing
     except MergeRefusedError as refused:
         raise HTTPException(status.HTTP_409_CONFLICT, str(refused)) from refused
     except StorageUnavailableError as lost:
         raise HTTPException(status.HTTP_503_SERVICE_UNAVAILABLE, "unavailable") from lost
+    _recheck_songs_reached(changed, repos)
 
 
 @router.delete("/artists/{artist_id}/merge", status_code=status.HTTP_204_NO_CONTENT)
 def unmerge_artist_from(_token: Token, artist_id: str, repos: SyncRepos) -> None:
-    """Unmerge the artist: delete its one edge; an artist with none is left as it is."""
+    """Unmerge the artist: delete its one edge, then re-check the songs that may change; an
+    artist with none is left as it is."""
     try:
-        unmerge_artist(artist_id, repos.artist_merges)
+        changed = unmerge_artist(artist_id, repos.artist_merges)
+        if changed:
+            repos.commit_or_unavailable()
     except MergeArtistNotFoundError as missing:
         raise HTTPException(status.HTTP_404_NOT_FOUND, str(missing)) from missing
     except StorageUnavailableError as lost:
         raise HTTPException(status.HTTP_503_SERVICE_UNAVAILABLE, "unavailable") from lost
+    _recheck_songs_reached(changed, repos)

@@ -155,7 +155,9 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
 - Readers: Tier 1 of song matching (every active link since phase 4.3 PR 2a, below; manual
   first, then strength, then the oldest; the MBID is the linked artist's current one; a name
   with only suggestions has none), the re-check wave's linked names
-  (`normalized_names_linked_since`), the works merge, which keeps a local artist a link in any
+  (`normalized_names_linked_since`), `ArtistWaveRepository` (active links: the names a change
+  reaches through artists, for the wave, and those a Merge or Unmerge may change, AUD-R123), the
+  works merge, which keeps a local artist a link in any
   state points at (AUD-R035, which changes AUD-R004), and the Resolution Center queue's
   candidates (the suggested links, phase 1c S8).
 - **One song-candidate rule** (phase 4.3 PR 2a; S1, S2, S7; AUD-R121). A matched name's songs
@@ -282,7 +284,9 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
     with all the name's songs, until a re-check whose wave includes the name rewinds it and
     Tier 1 decides it: the next Re-run Matching; a changed re-check after a file of the name
     was indexed or went missing, or after the local-artist linker gave its catalog artist an
-    MBID; or the cache fill's re-check of the name.
+    MBID, or whose changes reach the name through an artist (AUD-R123); the re-check a Merge or
+    Unmerge of an artist it is linked to queues (AUD-R123); or the cache fill's re-check of the
+    name.
   - The name itself is not held. A re-check still rewinds an `auto_rejected` name to
     `pending` (`ARTIST_UNDECIDED_STATUSES`), the linker decides it, and its other songs are
     then decided as for any name. A `manual_rejected` name is never rewound, so a new song of
@@ -349,7 +353,8 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   restricted to a suggestion. The queue shows a song's proposed file when it is same-name or
   an active link of the name reaches it (phase 4.3 PR 2a, AUD-R121); any other stays masked.
   The queue's proposal mask follows current links, read at each request, so a demoted or
-  unmerged link masks a standing link-reached proposal until 4.4 (D9).
+  unmerged link masks a standing link-reached proposal at once (D9), and for a matched name the
+  re-check the click queues then replaces it (AUD-R123).
 - The checks are `tests/services/test_status_from_links.py`,
   `tests/integration/test_status_from_links_pg.py` (every row agrees),
   `tests/services/test_interim_artist_rules.py`, `tests/integration/test_link_demotion_pg.py`,
@@ -533,9 +538,10 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   its MBID and title, because it opens them all. The primary's own files show that way while it
   owns no work, as for any artist with no works. The list counts the group's works and files, and
   `?mbid=` finds the root for a member's MBID. Credits, log-name links, works and
-  MusicBrainz lookups keep the real artist: a merged artist stays in the matcher's pool, and song
-  matching reads the group only from 4.3, so neither action queues a re-check. A link to a merged
-  artist shows under the primary once a page lists links (phase 5). The work merge never deletes an
+  MusicBrainz lookups keep the real artist: a merged artist stays in the matcher's pool. Song
+  matching reads the group (AUD-R121), so a Merge or an Unmerge that changed an edge commits, and
+  then queues a re-check of the songs it may change (AUD-R123, "Background work"). A link to a
+  merged artist shows under the primary once a page lists links (phase 5). The work merge never deletes an
   artist on either side of an edge, and 0049's foreign keys don't cascade. Nothing refuses a merge
   into an unnamed stub, which the page never offers; the group then leaves the list until
   enrichment names the stub.
@@ -1240,19 +1246,22 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   the extra playlists a link reopens: `identity_matching_task(other_playlist_id)`, with
   no run id, for each other playlist that plays a pending song of a name the artist stage
   matched (D13, AUD-R121).
+  Since phase 4.4 PR 1 three clicks (a hand link, Merge, Unmerge) queue
+  `recheck_linked_songs_task(name_ids)`, which hands off to `identity_matching_task(playlist_id)`,
+  with no run id, for each playlist that plays a pending song of those names (AUD-R123).
 - **The work list lives in status columns**, not in the message. These columns are the contract
   between tasks (AUD-R015):
 
 | column / predicate | written by | read by |
 |---|---|---|
-| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED, NO_PERFORMANCE_BY_PERFORMER) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` or `manual_rejected` is written `needs_review` / NAME_REJECTED, phase 4.3 R-1, and a re-check leaves it in review while its name is not matched; a rewind to `pending` clears the reason, while Reject Artist leaves it on an `auto_rejected` song, a hand approve on a `manual_matched` one, and deleting a held song's missing file on the held song, `release_to_review`), review UI, re-check rewind, the artist stage's rewind on a link (songs, D13, AUD-R121), song matching's performance check (a linked name's automatic match whose act has no performance that plays by itself is `needs_review` / NO_PERFORMANCE_BY_PERFORMER, phase 4.3 PR 2b, AUD-R122), migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
+| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED, NO_PERFORMANCE_BY_PERFORMER) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` or `manual_rejected` is written `needs_review` / NAME_REJECTED, phase 4.3 R-1, and a re-check leaves it in review while its name is not matched; a rewind to `pending` clears the reason, while Reject Artist leaves it on an `auto_rejected` song, a hand approve on a `manual_matched` one, and deleting a held song's missing file on the held song, `release_to_review`), review UI, re-check rewind, the artist stage's rewind on a link (songs, D13, AUD-R121), `recheck_linked_songs_task` (the same rewind, for a matched name's songs after a hand link, a Merge or an Unmerge, AUD-R123), song matching's performance check (a linked name's automatic match whose act has no performance that plays by itself is `needs_review` / NO_PERFORMANCE_BY_PERFORMER, phase 4.3 PR 2b, AUD-R122), migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
 | `track_identities.rejected_file_ids` | Reject / Unmatch (API), library_files.merge_into | song matching skips those files and their current works |
-| `library_files.indexed_at` / `missing_since` after the newest COMPLETED `matching_recheck` run's `started_at` (`progress_tracking`) | scan / watcher upsert and relocate (`indexed_at` moves only for a new, back-from-missing or size/mtime-changed file, AUD-R023 D11), `mark_missing` | targeted re-check (`rematch_undecided_task`) |
+| `library_files.indexed_at` / `missing_since` after the newest COMPLETED `matching_recheck` run's `started_at` (`progress_tracking`) | scan / watcher upsert and relocate (`indexed_at` moves only for a new, back-from-missing or size/mtime-changed file, AUD-R023 D11), `mark_missing` | targeted re-check (`rematch_undecided_task`): the files' own artist names, and the names those files reach through artists (`ArtistWaveRepository`, AUD-R123) |
 | `library_files.audio_hash IS NULL` | scan / watcher upsert | hash backfill, cue analysis |
 | `library_files.enrichment_status` | scan / watcher, enrichment, retry button | library enrichment (pass 4 takes the `pending` files with no MBID tags whose own performance credit has one (3b PR 5b, R4), `list_untagged_with_linked_artist`; a file it cannot decide stays `pending`) |
 | `artists` / `works` / `recordings.needs_enhancement` | MusicBrainz upsert; stub artists (migration 0044, the artist matcher and Resolve, phase 1a); for `works`, also enrichment's MBID claim on a local work (AUD-R103) | MB enrichment |
 | `artists` with `origin = 'local'`, no `mbid`, and `mb_lookup_at` NULL or older than a present file's `indexed_at` | grouping (`upsert_local_artist`), the linker's stamp (`mb_lookup_at` / `mb_lookup_outcome`, migration 0037, AUD-R026, in part superseded by AUD-R036) | local-artist linking (`link_local_artists_task`) |
-| `artists.mb_lookup_outcome = 'linked'` with `mb_lookup_at` after the newest COMPLETED `matching_recheck` run's `started_at` | the linker | targeted re-check: the second source of its wave's names, the artist's own and its active log-name links' (AUD-R026, in part superseded by AUD-R036) |
+| `artists.mb_lookup_outcome = 'linked'` with `mb_lookup_at` after the newest COMPLETED `matching_recheck` run's `started_at` | the linker | targeted re-check: the second source of its wave's names, the artist's own and its active log-name links' (AUD-R026, in part superseded by AUD-R036), and through the wave those linked to any artist of its merge group (AUD-R123) |
 | `library_files.artist_mbid` of a name holding two or more real MBIDs, one with no artist or no `shared_name` row; `library_files.credit` of a present file holding two or more real MBIDs, one with no artist (phase 2a S14) | scan / watcher upsert; the artist credits backfill | the artist identity sweep, last in a scan, in the scan's own task (no hand-off), and once from the backfill |
 | `library_files.artist_mbids IS NULL`, or a `credit` holding a null name, on a row with `raw_metadata`, until `library.artist_credits_backfilled` is set (phase 2a S3) | scan / watcher upsert (only for a new or size/mtime-changed file, or unfilled columns); the artist credits backfill | the artist credits backfill |
 | no `stream_cues` row for the file's hash (`stream_cue_work.NEEDS_ANALYSIS`), or for a station liner's hash (LR4) | cue upserts | cue analysis (liners first) |
@@ -1281,6 +1290,11 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
     `rematch_undecided_task("all")` → `artist_matching_task` per playlist with pending work →
     `identity_matching_task`. Every re-check with playlists to queue is one matching run: its
     stages carry the run id and report to one `matching` progress row (AUD-R030)
+  - a hand link (`POST /matching/artists/{id}/resolve`, when a playlist plays the name), or a Merge
+    or Unmerge (`POST` / `DELETE /library/artists/{id}/merge`, when a matched name it reaches has an
+    open song) → `recheck_linked_songs_task(name_ids)` → `identity_matching_task` per playlist with
+    a pending song of those names (AUD-R123). The hand link also queues its own
+    `identity_matching_task` per playlist, behind the job, as before
   - streaming no-cue report → `stream_cue_request_task`
   - `backfill_artist_credits_task` (phase 2a S3): nothing queues it. The cutover and the gate run it
     once, by name, and it hands off to nothing
@@ -1362,11 +1376,32 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   (`tests/services/test_stale_rejection_read.py`; TLA+ model `docs/tla/MatchingStatus.tla`).
   It also requires the song's artist to still have the status the run read at stage start:
   a song whose artist the curator linked or rejected before the run wrote it stays pending
-  for the job the link enqueued (`tests/integration/test_stale_artist_link_pg.py`). A relink
-  to another target keeps the status and is not caught. On the artist model the guard reads
-  only the name's status, so any link change that leaves that status as it was isn't caught:
-  a manual relink to another artist, or a second link added to a matched name. The song keeps
-  the result scored against the old links until its next re-check.
+  for the job the link enqueued (`tests/integration/test_stale_artist_link_pg.py`). The guard
+  reads only the name's status, so it does not catch a change that leaves that status as it was: a
+  relink, a second link on a matched name, or a Merge or Unmerge of an artist it is linked to. The
+  re-check after a click, next, covers those.
+- **A click re-checks the songs it may change** (phase 4.4 PR 1; SPEC S0, S1b, E5; AUD-R123). A
+  hand link of a name some playlist plays, and a Merge or Unmerge that changed an edge, commit and
+  then queue `recheck_linked_songs_task(name_ids)`. For a Merge or Unmerge the names are the matched
+  ones with an active link into either group and a `pending`, `needs_review` or `auto_rejected`
+  song, read after the commit, so a run that starts in between is not missed; with none, nothing is
+  queued. The job reads the names again and leaves out any no longer matched, so a Reject or Unmatch
+  committed before that read stands (one that lands between the read and the rewind, milliseconds
+  later, has its undecided songs matched again, as Re-run Matching would do); puts the others' `needs_review` and `auto_rejected` songs back to `pending`
+  (`rewind_on_link`: never a matched or hand-rejected song, nor a listed name's); commits; and
+  queues `identity_matching_task` for each playlist with a pending song of them. It rests on at most
+  one task running at a time against the database (AUD-R017), not on the queue's order: a run that
+  read the old links has ended before the job starts. Nothing enforces that across two stacks on one
+  database. Accepted: a job that is killed, or refused by the queue (a warning; the click still
+  succeeds), leaves its songs until Re-run Matching, and an automatic match made on the old links
+  stays. TLA+ model: `docs/tla/ClickRecheck.tla`.
+- **The targeted re-check also goes through artists** (phase 4.4 PR 1; S1, C28; AUD-R123). To the
+  artist names of the changed files and the names just linked, `recheck_names` adds what
+  `ArtistWaveRepository.names_reaching_changes_since` finds: changed files → their artists, by tag
+  or credit → merge groups → names with an active link; and the names whose song in review shows a
+  changed file, or another file of its work, so a file that lost its credit still reaches its old
+  act. The port's docstring lists the changes it can't see. These names are rewound as in every
+  re-check, hand-rejected songs included.
 - **MusicBrainz is paced per machine, not per process** (AUD-R102). Every live call goes through
   `MusicBrainzApiClient._fetch`, which waits its turn on `services/mb_clock.py`'s file lock (1.1 s
   cadence, `%TEMP%/retrostation-musicbrainz.clock`). The clock spaces the stamps, not the
@@ -1636,8 +1671,9 @@ baseline with `uv run poe events-baseline` and says why.
    read the local search service first). AUD-R109 to AUD-R120 are the artist model's too (phase
    4.3's retirements of the old artist stage and the mapping-rule table, and the always-on
    linker). AUD-R121 and AUD-R122 are the artist model's too (phase 4.3's song matching
-   through links, and the performance a match stores), so the next ruling on master is
-   AUD-R123.
+   through links, and the performance a match stores). AUD-R123 to AUD-R126 are the artist
+   model's too (phase 4.4's re-checks and additions, and the main copy a song merge keeps),
+   so the next ruling on master is AUD-R127.
 
 ## Retired (C70, AUD-R045)
 

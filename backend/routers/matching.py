@@ -60,7 +60,7 @@ from backend.services.mb_client import MusicBrainzClientProtocol
 from backend.services.musicbrainz_search_service import search_artists_by_name
 from backend.services.repository_factory import recalc_repos
 from backend.tasks.identity_matching_tasks import identity_matching_task
-from backend.tasks.matching_recheck_tasks import queue_recheck_all
+from backend.tasks.matching_recheck_tasks import queue_recheck_all, recheck_linked_songs_task
 
 logger = structlog.get_logger()
 
@@ -114,8 +114,9 @@ _ACTIVE_LINK: str = LogNameLinkState.ACTIVE.value
 # the link artist's merge group (M33: its root and every member). Reached by tag (the file's
 # artist or album-artist MBID is a member's) or by credit (a performance of the file's work
 # credits a member, by artist id, or by MBID on a credit with no artist id). Read at request
-# time (a demoted or unmerged link masks a standing proposal, D9, until 4.4), whatever the
-# song's, the name's or the file's status, uncapped. A blank MBID reaches nothing. Reads
+# time, so a demoted or unmerged link masks a standing proposal at once (D9); for a matched
+# name the re-check the click queues then replaces it (AUD-R123). Whatever the song's, the
+# name's or the file's status, uncapped. A blank MBID reaches nothing. Reads
 # ``merge_roots`` (MERGE_ROOTS_CTE). No binds. The same rule as the candidate read's link part
 # (PgSongCandidateRepository.candidates_for).
 _LINK_REACHES_FILE_SQL = f"""EXISTS (
@@ -909,6 +910,15 @@ def resolve_artist(
     # now-PENDING songs. The broad except is justified at this top-level handler boundary
     # because no specific exception type is reliably knowable across Huey backends (SQLite
     # today, possibly Redis later).
+    if playlist_ids:
+        # A run that read the name's links before this commit may still store results scored on
+        # them, when the link leaves the name's status as it was (a second link on a matched
+        # name). This job reopens those once the run has ended (phase 4.4 PR 1, AUD-R123). In
+        # its own try, so a refusal skips no playlist below.
+        try:
+            recheck_linked_songs_task([str(artist_id)])
+        except Exception as exc:  # noqa: BLE001 — top-level boundary; see comment above
+            logger.warning("link_recheck_not_queued", artist_id=str(artist_id), error=repr(exc))
     for playlist_id in playlist_ids:
         try:
             identity_matching_task(str(playlist_id))

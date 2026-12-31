@@ -243,7 +243,9 @@ class SuggestionState(StrEnum):
 class RecheckScope(StrEnum):
     """What one matching re-check covers (AUD-R022 D1; spec 2026-10-05 §4.2)."""
 
-    CHANGED = "changed"  # artists of files indexed or gone missing since the last re-check
+    # Artists of files indexed or gone missing since the last re-check, and the names those files
+    # reach through artists (AUD-R123).
+    CHANGED = "changed"
     ALL = "all"  # every undecided artist and song (the Re-run Matching button)
 
 
@@ -322,7 +324,8 @@ class ReasonCode(StrEnum):
     # 2026-12-24: "Hold for review", "Do the recommended"; AUD-R120). Written on a needs_review
     # song, which a re-check leaves in review while its name is not matched (sticky); a rewind
     # to pending (a manual match, the artist stage's rewind when it links the name (phase 4.3
-    # PR 2a, D13; AUD-R121), or a re-check once the name is matched) clears it.
+    # PR 2a, D13; AUD-R121), or a re-check once the name is matched, one that reaches it through
+    # an artist and the one a Merge or Unmerge queues included (AUD-R123)) clears it.
     NAME_REJECTED = "NAME_REJECTED"
     # A line with a rejected file on record would auto-match a file reached only through a
     # link: it goes to review with that file suggested instead (phase 4.3 PR 2a, D15(b);

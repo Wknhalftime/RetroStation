@@ -14,8 +14,8 @@ states D9 (the queue's mask follows current links), and ARCHITECTURE.md says so 
 
 It replaces three rulings in part, which keep their words: AUD-R028 (Step B's one artist MBID),
 AUD-R029 (what rewinds a song: a link now does too) and AUD-R120 (its "no linker write rewinds
-songs", correction 1). AUD-R040's two 4.3 check files now exist, so its "check pending" drops
-4.3 and keeps 4.4.
+songs", correction 1). AUD-R040's two 4.3 check files now exist, and since phase 4.4 PR 1 its
+4.4 one too, so its "check pending" is gone.
 
 The phrases pinned are short on purpose: the ruling's words are the build's, and this test
 checks only that each ruled point is there.
@@ -159,14 +159,17 @@ def test_r121_replaces_three_rulings_in_part(replaced: str) -> None:
     assert any(item.startswith(f"{replaced} (in part)") for item in _r121()["supersedes"])
 
 
-def test_r040_is_no_longer_pending_for_4_3() -> None:
-    """Both of AUD-R040's 4.3 check files exist now (test_one_candidate_rule.py and
-    test_rejection_covers_work.py), so its marker keeps only 4.4."""
+def test_r040_is_no_longer_pending() -> None:
+    """AUD-R040's two 4.3 check files exist (test_one_candidate_rule.py and
+    test_rejection_covers_work.py), and phase 4.4 PR 1 added its last one
+    (test_wave_through_artists.py), so its marker is gone."""
     ruling = _ledger()["AUD-R040"]["ruling"]
 
-    assert ruling.endswith("; check pending: 4.4.")
+    assert ruling.endswith("tests/services/test_wave_through_artists.py (4.4).")
+    assert "check pending" not in ruling
     for path in (
         "tests/services/test_one_candidate_rule.py",
         "tests/services/test_rejection_covers_work.py",
+        "tests/services/test_wave_through_artists.py",
     ):
         assert (ROOT / path).is_file(), path

@@ -7,6 +7,7 @@ updates the spec in the same PR (the same rule as `ARCHITECTURE.md`).
 | Spec | Models | Rulings |
 |---|---|---|
 | [MatchingStatus.tla](MatchingStatus.tla) | song `match_status`: curator (API) vs. Huey worker(s) | AUD-R015, R017, R018/R021, R029; #264 |
+| [ClickRecheck.tla](ClickRecheck.tla) | the re-check a hand link, a Merge or an Unmerge queues, against a matching run that read the old links | AUD-R017, R022, R123 |
 | [MBPacing.tla](MBPacing.tla) | MusicBrainz request pacing: `mb_clock.wait_turn` + `mb_client._fetch`, API and worker | AUD-R102, R104 |
 
 ## MatchingStatus models
@@ -58,6 +59,42 @@ fakes-based test (`tests/services/test_stale_artist_link_read.py`, branch
 `test/stale-artist-link-read`, 2026-11-23) shows it does: with two near titles that tie on the
 name path, the song the run read before the link ends in review, where the link's Step A would
 auto-match it, and the link's job skips it.
+
+## ClickRecheck models
+
+A matching run reads what a log name reaches once and commits at the end, so it can store results
+scored on the old links after a click has changed them. `NoStaleSong` says the job the click queues
+(`recheck_linked_songs_task`) heals that: once the queue has drained, no song is pending, and no
+undecided song has a result scored on the old links. Every config has one name with two songs, and
+checks `TypeOK` and `NoStaleSong`.
+
+| Config | Click | Workers | Job queued | Killed | TLC result (2026-12-31) |
+|---|---|---|---|---|---|
+| `MC_click_merge.cfg` | Merge or Unmerge | 1 | yes | a run may be | holds (106 distinct states) |
+| `MC_click_link.cfg` | hand link | 1 | yes | a run may be | holds (139) |
+| `MC_click_merge_nojob.cfg` | Merge or Unmerge | 1 | no | none | negative control: `NoStaleSong` fails |
+| `MC_click_link_nojob.cfg` | hand link | 1 | no | none | negative control: `NoStaleSong` fails |
+| `MC_click_merge_w2.cfg` | Merge or Unmerge | 2 | yes | none | negative control: `NoStaleSong` fails |
+| `MC_click_link_w2.cfg` | hand link | 2 | yes | none | negative control: `NoStaleSong` fails |
+| `MC_click_merge_job_dies.cfg` | Merge or Unmerge | 1 | yes | the job may be | `NoStaleSong` fails: the accepted gap |
+| `MC_click_link_job_dies.cfg` | hand link | 1 | yes | the job may be | `NoStaleSong` fails: the accepted gap |
+
+What the runs show:
+
+- **Without the job, a click can leave stale results.** The run reads the old links, the click
+  commits, and the run commits what it scored on them. A hand link's own rewind and its own run
+  don't help: the rewind came before the run committed, and the second run finds nothing pending.
+- **The job needs one task at a time (AUD-R017).** With two workers the job runs while the first
+  run's results are still uncommitted, so it finds no undecided song to put back.
+- **A killed job leaves its songs stale** until Re-run Matching (accepted, AUD-R123). A killed run
+  does not.
+
+Vacuity: on scratch copies of the two passing configs, `NoOldAutoMatch` ("no automatic match was
+made on the old links") fails, so they do reach a result scored on the old links. Such a match
+stays, which AUD-R123 accepts.
+
+Not modelled: Reject and Unmatch, songs on more than one playlist, and a job the queue refuses
+(`_nojob` shows the same outcome).
 
 ## MBPacing models
 
@@ -120,8 +157,8 @@ Needs Java 11+ and `tla2tools.jar` from the TLA+ releases page
 java -cp tla2tools.jar tla2sany.SANY MatchingStatus.tla
 ```
 
-Each config names its spec's constants, so pair `MC_pacing_*.cfg` with `MBPacing.tla` and the
-others with `MatchingStatus.tla`.
+Each config names its spec's constants, so pair `MC_pacing_*.cfg` with `MBPacing.tla`,
+`MC_click_*.cfg` with `ClickRecheck.tla`, and the others with `MatchingStatus.tla`.
 
 ```bash
 java -XX:+UseParallelGC -cp tla2tools.jar tlc2.TLC -workers auto -config MC_w1_nolink.cfg MatchingStatus.tla
