@@ -14,7 +14,7 @@ performances, its master and the log name's links.
 - A tie, or a title naming a version (C57), stores nothing; the default decides between the
   normal path and review (D18 ask 8). A version line stays for 3a's Version lines list, which
   its existing writer (``propose_all``) fills (D6), here checked by running it.
-- No work, or a work with no performances: review; no master: nothing stored (D18 ask 9).
+- No work, or a work with no performances: review; no master: one is picked first (D19).
 - A name with no active link (E5), and any line before ``library.performances_built``: as
   before.
 """
@@ -263,17 +263,19 @@ def test_a_work_with_no_performances_goes_to_review(world: World) -> None:
     assert world.outcome(song) == REVIEW
 
 
-def test_a_work_with_no_master_stores_nothing(world: World) -> None:
-    """Ask 9: no master, so no default performance: nothing is stored (M28), and the line is
-    matched."""
+def test_a_work_with_no_master_answers_from_the_master_picked_first(world: World) -> None:
+    """D19 ("Keep the main copy"): a work with no master gets one from its own files before S3
+    asks. Carol's FLAC beats the duet's MP3, so the default is Carol's: the duet's credit is
+    stored, never Carol's cover (M21)."""
     world.take(world.carol)
-    world.take(world.alice, world.bob)
+    duet_file, duet = world.take(world.alice, world.bob)
+    world.conn.execute("UPDATE library_files SET format = 'mp3' WHERE id = %s", (duet_file,))
     song = world.song(world.linked_name(world.alice, world.bob))
 
     world.run_as_task()
 
     assert world.outcome(song) == AUTO
-    assert world.stored(song) == {None}
+    assert world.stored(song) == {duet}
 
 
 def test_unlinked_name_is_not_asked(world: World) -> None:

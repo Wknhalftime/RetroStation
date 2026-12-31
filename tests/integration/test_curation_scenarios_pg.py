@@ -445,15 +445,16 @@ def test_manual_resolve_artist_then_song(conn: Conn, client: TestClient, tmp_pat
     """S1, manual Resolve of a log name's artist, then of its song (the matching routes).
 
     Resolving the artist only sends the song back to matching, so it still plays nothing.
-    Resolving the song plays its work, and the resolve re-picks that work's automatic master:
-    the album copy scores higher than the single both lines matched, so both move to it.
+    Resolving the song plays its work, and the resolve keeps that work's present master (D19,
+    "Keep the main copy"): the album copy scores higher than the single both lines matched, but
+    a better file never takes over through matching, so both still play the single.
     """
     root = tmp_path / "library"
     tagged(root / "linger-single.mp3", "The Cranberries", "Linger", release_type="single")
     full_scan(conn, root)
     tagged(root / "linger-album.mp3", "The Cranberries", "Linger")
     full_scan(conn, root)
-    single, album = file_named(conn, "linger-single.mp3"), file_named(conn, "linger-album.mp3")
+    single = file_named(conn, "linger-single.mp3")
     kaaa, kbbb = seed.station(conn, "AC"), seed.station(conn, "CHR")
     matched_at_kaaa = play_at(
         conn, kaaa, matched_line(conn, single, artist="THE CRANBERRIES", title="LINGER")
@@ -480,7 +481,7 @@ def test_manual_resolve_artist_then_song(conn: Conn, client: TestClient, tmp_pat
     )
 
     assert song.status_code == 200
-    assert (plays(conn, matched_at_kaaa), plays(conn, waiting_at_kbbb)) == (album, album)
+    assert (plays(conn, matched_at_kaaa), plays(conn, waiting_at_kbbb)) == (single, single)
 
 
 def _two_copy_work(conn: Conn, root: Path) -> tuple[str, UUID, UUID]:

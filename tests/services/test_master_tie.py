@@ -5,7 +5,8 @@ the main copy now keeps the place, whatever order the files are read in; when no
 files is, the lower file id wins, as it does for a performance's preferred copy (3a S5). The same
 rule holds in the three places that pick: a merge (``merge_works``), the matching run
 (``recalculate_song_masters``) and the move of a file between works
-(``reselect_master_from_files``).
+(``reselect_master_from_files``). The matching run never replaces a present main copy at all,
+even with better files (D19, Lance 2026-12-30: "Keep the main copy").
 """
 
 from __future__ import annotations
@@ -142,7 +143,7 @@ def test_a_tie_keeps_the_current_main_copy_in_any_order(pick: Pick, current: UUI
         assert song.master() == current, order
 
 
-@PICKS
+@pytest.mark.parametrize("pick", [merged, moved])
 def test_a_tie_the_main_copy_is_not_in_goes_to_the_lower_file_id(pick: Pick) -> None:
     """The main copy is an mp3; two equally good flacs beat it."""
     for order in ORDERS:
@@ -158,6 +159,20 @@ def test_a_tie_the_main_copy_is_not_in_goes_to_the_lower_file_id(pick: Pick) -> 
         pick(song)
 
         assert song.master() == LOW, order
+
+
+def test_matching_keeps_a_present_main_copy_better_files_beat() -> None:
+    """D19 ("Keep the main copy"): matching never replaces a present main copy, so the mp3
+    stays though two equally good flacs beat it."""
+    for order in ORDERS:
+        song = Song()
+        for file_id in order:
+            song.add(file_id, TARGET, fmt="mp3" if file_id == HIGH else "flac")
+        song.set_master(HIGH)
+
+        matched(song)
+
+        assert song.master() == HIGH, order
 
 
 @PICKS
