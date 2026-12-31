@@ -18,6 +18,7 @@ the gap is real, and stays as the control.
 from __future__ import annotations
 
 import asyncio
+import sqlite3
 import sys
 from collections.abc import Iterator
 from contextlib import nullcontext
@@ -392,14 +393,22 @@ def test_a_failed_commit_answers_503_and_queues_nothing(
 
 
 @CLICKS
-def test_a_refused_queue_warns_and_the_click_still_succeeds(world: ClickWorld, action: str) -> None:
-    """The songs keep their old result until a later re-check (E5, accepted)."""
+@pytest.mark.parametrize(
+    "error",
+    [sqlite3.OperationalError("database is locked"), RuntimeError("no queue")],
+    ids=["storage", "any-other"],
+)
+def test_a_refused_queue_warns_and_the_click_still_succeeds(
+    world: ClickWorld, action: str, error: Exception
+) -> None:
+    """Whatever the queue raised. The songs keep their old result until a later re-check (E5,
+    accepted)."""
     _set_up(world, action)
     name = world.name("ALICE")
     world.link(name, world.band)
     song = world.line(name, "Poison", MatchStatus.NEEDS_REVIEW)
 
-    with capture_logs() as logs, queue_refusing(JOB) as sent:
+    with capture_logs() as logs, queue_refusing(JOB, error) as sent:
         _click(world, action)
 
     assert sent == [JOB]
