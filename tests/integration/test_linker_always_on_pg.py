@@ -13,9 +13,11 @@ the task's thresholds (``build_thresholds``):
 - a stored ``artist_linker`` row, of any value, changes nothing: the setting is retired (S8),
   though ``PUT /settings/{key}`` can still store the row;
 - the task opens no MusicBrainz client: the linker reads only the cache;
-- a linker link leaves the name's lines as they were, decided or not: in PR 1 no linker write
-  rewinds songs (correction 1, AUD-R120; #222's rewind runs only from a manual match). PR 2
-  adds that rewind for a linker link (D13) and turns this case around;
+- a linker link reopens the name's undecided lines (phase 4.3 PR 2a, D13; AUD-R121): a line
+  the matcher rejected or put in review goes back to pending, while a line Lance rejected
+  (manual_rejected) and a pending one are as they were (D15, Lance 2026-12-27: "Ask me first").
+  In PR 1 no linker write rewound songs (correction 1, AUD-R120); this case pinned that and
+  is turned around;
 - an unnamed stub (phase 1a S15: its name is its MBID) is no candidate for a log name spelled
   like its MBID, through the real evidence port;
 - a name that waits for its search, and one whose search found nothing, leave their lines
@@ -431,13 +433,15 @@ def test_the_artist_task_opens_no_musicbrainz_client(
     assert seed.status(waiting) == ("needs_review", "WAITING_FOR_MUSICBRAINZ")
 
 
-def test_a_link_leaves_the_names_lines_as_they_were(
+def test_a_link_reopens_the_names_undecided_lines(
     seed: _Seed, tasks: _Tasks, gate: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """Correction 1, AUD-R120: in PR 1 no linker write rewinds songs. PRINCE's lines, decided
-    by an earlier run (rejected by the matcher or by hand, or in review) or still pending, are
-    as they were after the linker links him. #222's rewind runs only from a manual match; PR 2
-    adds it for a linker link (D13), and turns this case around."""
+    """D13, AUD-R121: once the linker links PRINCE, his lines an earlier run rejected
+    (auto_rejected) or put in review (needs_review) are pending again, their tier and reason
+    cleared, so song matching decides them through the link. The line Lance rejected stays
+    manual_rejected (D15: a new link doesn't re-open it), and the pending line stays pending.
+    The playlist's own hand-off is the stage's one: no other playlist plays PRINCE.
+    (In PR 1 this case pinned the opposite, correction 1 to AUD-R120.)"""
     pin_link_gate(monkeypatch, gate, task_thresholds())
     prince = seed.artist("Prince", PRINCE)
     credit_file(seed.conn, "Purple Rain", prince)
@@ -451,9 +455,16 @@ def test_a_link_leaves_the_names_lines_as_they_were(
 
     assert seed.links(name_id) == [(prince, "active")]
     assert seed.status(name_id) == ("auto_matched", None)
-    assert seed.lines(name_id) == before
     assert before["Kiss"] == ("auto_rejected", "NO_CANDIDATES")
-    assert before["Purple Rain"] == ("pending", None)
+    assert before["1999"] == ("needs_review", "LOW_CONFIDENCE")
+    assert seed.lines(name_id) == {
+        "Purple Rain": ("pending", None),
+        "Kiss": ("pending", None),
+        "1999": ("pending", None),
+        "When Doves Cry": before["When Doves Cry"],
+    }
+    assert before["When Doves Cry"][0] == "manual_rejected"
+    tasks.handoff.assert_called_once_with(str(seed.playlist_id))
 
 
 def test_an_unnamed_stub_is_no_candidate_for_a_name_spelled_like_its_mbid(

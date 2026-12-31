@@ -7,17 +7,20 @@ linker writes only while the harness gate holds: ``link_gate.harness_passed`` at
 thresholds (``repos.linker.thresholds``), asked once at every run.
 
 - The stage's shape: ``ArtistMatchingRepos`` holds the log names, the catalog, the linker's
-  ports (required: there is no other stage to fall back to), the link store and the
-  not-an-artist list, and nothing else: no mapping rules, no matches, no songs and no
-  MusicBrainz client. ``LinkerInputs`` holds no settings.
+  ports (required: there is no other stage to fall back to), the link store, the
+  not-an-artist list and, from phase 4.3 PR 2a (D13), the songs' link rewind
+  (``song_rewind``, None by default), and nothing else: no mapping rules, no matches, no song
+  store and no MusicBrainz client. ``LinkerInputs`` holds no settings.
 - While the gate holds, the linker writes (what it writes is test_linker_writes_evidence.py's).
 - While the gate fails, the linker decides every pending name it may read, records its
   decisions and writes nothing else: every name stays pending, a listed name too, and progress
   still ticks once per name. A report made at other thresholds is no pass.
 - DEFERRED_RETRY is no longer an artist reason (D8): a name with nothing found waits for its
   search or has no candidate.
-- The artist stage touches no song either way. Here that is the stage's shape: it holds no
-  song store, so it can't reach one. The lines themselves are read on PostgreSQL, through the
+- The artist stage touches no song when the gate fails, and while it holds it touches songs
+  only through ``song_rewind`` (D13: a link reopens the name's songs;
+  test_link_reopens_songs.py's). The worlds here pass none. The lines themselves are read on
+  PostgreSQL, through the
   real task, in test_linker_always_on_pg.py and test_deferred_retry_retired_pg.py.
 - AUD-R018, re-seated from the retired stage's cases (test_guarded_worker_writes.py's G2 and
   test_rejected_links_stay_rejected.py's): a name the curator decides while the linker reads it
@@ -122,7 +125,8 @@ def _racing(world: _World) -> _ArtistsDecidedAfterRead:
 
 
 def test_the_stage_takes_the_linker_and_nothing_else() -> None:
-    """S8, AUD-R111, AUD-R117: the old stage's ports are gone, and the linker's are required."""
+    """S8, AUD-R111, AUD-R117: the old stage's ports are gone, and the linker's are required.
+    Phase 4.3 PR 2a (D13) adds the songs' link rewind, optional (None: nothing is rewound)."""
     fields = {f.name: f for f in dataclasses.fields(ArtistMatchingRepos)}
 
     assert set(fields) == {
@@ -131,7 +135,9 @@ def test_the_stage_takes_the_linker_and_nothing_else() -> None:
         "linker",
         "link_repo",
         "placeholders",
+        "song_rewind",
     }
+    assert fields["song_rewind"].default is None
     assert fields["linker"].default is dataclasses.MISSING
     assert fields["linker"].default_factory is dataclasses.MISSING
     assert {f.name for f in dataclasses.fields(LinkerInputs)} == {

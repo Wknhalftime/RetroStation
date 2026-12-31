@@ -2,8 +2,12 @@
 
 All strategies and the router's triage computation import from here. Never
 redeclare any of these values elsewhere; never copy-paste their literals into
-inline checks.
+inline checks. One is defined lower down and only re-exported here:
+SONG_NAME_LOOKUP_LIMIT lives in backend.domain.matching, so the repositories (a lower
+layer than the services) can read it too.
 """
+
+from backend.domain.matching import SONG_NAME_LOOKUP_LIMIT as SONG_NAME_LOOKUP_LIMIT
 
 MB_AUTO_LINK_SCORE: int = 95
 MB_SCORE_GAP: int = 10
@@ -19,8 +23,6 @@ SONG_MIN_PRESENTATION_SCORE: int = 56
 # V11.1's strong-match score in trial mode (AUD-R100), in place of strong_match_threshold: with
 # an MB_SCORE_GAP lead over a real competitor, V11.1 auto-matches a song from here.
 V11_STRONG_MATCH_SCORE: int = 85
-# Song name lookups (Tier 1 Step C, Tier 2): a bound, not a sample (D13). Dev DB max 177 files.
-SONG_NAME_LOOKUP_LIMIT: int = 1000
 # Song matching's MusicBrainz cut-off (AUD-R028, D16): after this many consecutive transient
 # recording-search failures, one run stops calling MusicBrainz and defers the songs that need it.
 SONG_MB_FAILURE_CUTOFF: int = 5

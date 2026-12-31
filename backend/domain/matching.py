@@ -99,6 +99,10 @@ NAME_MATCHED_STATUSES: tuple[MatchStatus, ...] = (
     MatchStatus.AUTO_MATCHED,
     MatchStatus.MANUAL_MATCHED,
 )
+# Song name lookups (Tier 1 Step C, Tier 2, the candidate port's same-name part): a bound, not
+# a sample (D13). Dev DB max 177 files. Defined here, below the services and the repositories
+# that read it; backend.services.matching_constants re-exports it with the other thresholds.
+SONG_NAME_LOOKUP_LIMIT: int = 1000
 
 
 @dataclass(frozen=True)
@@ -195,3 +199,28 @@ class CandidateExclusions:
 
 
 NO_EXCLUSIONS = CandidateExclusions()
+
+
+@dataclass(frozen=True)
+class SongCandidate:
+    """One library file a log name's songs may match (phase 4.3 PR 2a, SPEC S1; C16, C31).
+
+    ``link_groups`` holds the merge-root artist id (M33) of every ACTIVE link of the name that
+    reaches the file; empty means the file is a candidate by name only.
+    """
+
+    file: LibraryFile
+    link_groups: frozenset[str]
+
+
+@dataclass(frozen=True)
+class LinkedGroup:
+    """One ACTIVE link of a log name, as its merge group (phase 4.3 PR 2a, SPEC S1; M33).
+
+    ``root_id`` is the link's artist's merge root (the artist itself when unmerged); ``mbids``
+    are the group's current MBIDs: the root's, then the members' by id, each once.
+    """
+
+    artist_id: str
+    root_id: str
+    mbids: tuple[str, ...]

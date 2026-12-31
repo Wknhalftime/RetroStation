@@ -20,9 +20,11 @@ nothing reads it.
 ``tests/integration/test_deferred_retry_retired_pg.py`` now exists, so AUD-R038's "check
 pending: 4.3" drops.
 
-Master reserved AUD-R109 to AUD-R120 for the artist model (master PR #302), so this branch's
-ARCHITECTURE.md rule 3 reads as master's does, line for line, and the last ledger line is
-AUD-R120 (these two checks moved here from AUD-R108's audit test).
+Master reserved AUD-R109 to AUD-R120 for the artist model (master PR #302), then AUD-R121 and
+AUD-R122 (master PR #309, 2026-12-27: phase 4.3 PR 2's two rulings, SPEC D17), so this
+branch's ARCHITECTURE.md rule 3 reads as master's does, line for line, and AUD-R120 is
+followed only by AUD-R121 and then AUD-R122, as far as they exist (these two checks moved
+here from AUD-R108's audit test; relocked in phase 4.3 PR 2a, which adds AUD-R121).
 """
 
 from __future__ import annotations
@@ -49,7 +51,9 @@ RULE_3 = [
     "   read the local search service first). AUD-R109 to AUD-R120 are the artist model's too "
     "(phase",
     "   4.3's retirements of the old artist stage and the mapping-rule table, and the always-on",
-    "   linker), so the next ruling on master is AUD-R121.",
+    "   linker). AUD-R121 and AUD-R122 are the artist model's too (phase 4.3's song matching",
+    "   through links, and the performance a match stores), so the next ruling on master is",
+    "   AUD-R123.",
 ]
 
 RETIREMENTS = [f"AUD-R{n}" for n in range(109, 120)]
@@ -240,10 +244,13 @@ def test_r038_is_no_longer_pending() -> None:
     assert "check pending" not in ruling
 
 
-def test_the_last_line_of_the_ledger_is_r120() -> None:
-    lines = LEDGER.read_text(encoding="utf-8").splitlines()
+def test_r120_is_followed_only_by_r121_and_r122() -> None:
+    """D17: after AUD-R120 come only the two rulings master reserved for PR 2 (#309), in
+    order: AUD-R121 (2a), then AUD-R122 (2b)."""
+    ids = [json.loads(line)["id"] for line in LEDGER.read_text(encoding="utf-8").splitlines()]
+    after = ids[ids.index("AUD-R120") + 1 :]
 
-    assert json.loads(lines[-1])["id"] == "AUD-R120"
+    assert after == ["AUD-R121", "AUD-R122"][: len(after)]
 
 
 def test_rule_3_reads_as_masters() -> None:

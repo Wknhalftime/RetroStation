@@ -9,7 +9,8 @@ from uuid import UUID, uuid4
 import structlog
 
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
-from backend.domain.enums import MatchStatus, MatchTier, ReasonCode
+from backend.domain.catalog import Artist
+from backend.domain.enums import FileStatus, MatchStatus, MatchTier, ReasonCode
 from backend.domain.library import LibraryFile
 from backend.domain.matching import (
     NAME_HOLD_STATUSES,
@@ -27,6 +28,8 @@ from backend.repositories.log_name_links import LogNameLinkRepository
 from backend.repositories.log_name_placeholders import LogNamePlaceholderRepository
 from backend.repositories.matches import MatchRepository
 from backend.repositories.recording_search_reach import RecordingSearchReachRepository
+from backend.repositories.song_candidates import SongCandidateRepository
+from backend.services import song_candidate_rule
 from backend.services.log_name_link_service import LogNameLinkService
 from backend.services.matching_constants import (
     MB_AUTO_LINK_SCORE,
@@ -45,6 +48,8 @@ from backend.services.matching_reasons import (
 )
 from backend.services.mb_client import MusicBrainzClientProtocol
 from backend.services.recording_search import RecordingSearch
+from backend.services.song_candidate_rule import Scored, Sides
+from backend.services.song_link_reach import LinkReach, composed_reach, reach_from_port
 from backend.services.song_match_service import SongMatchService
 from backend.services.title_scoring import (
     TitleScore,
@@ -301,6 +306,23 @@ def _score_candidates(
         # `assert` is stripped under `python -O`; use a real guard so an
         # upstream bug surfaces as a ValueError, not a later IndexError.
         raise ValueError("_score_candidates requires at least one candidate")
+    scored = _ranked(original_title, candidates, strong_match_threshold, title_score)
+    strong = _strong_score(strong_match_threshold, title_score)
+    return _result_of(scored, tier, strong)
+
+
+def _strong_score(strong_match_threshold: int, title_score: TitleScore | None) -> int:
+    """The strong-match score of the scorer: today's threshold, or V11.1's (AUD-R100)."""
+    return strong_match_threshold if title_score is None else V11_STRONG_MATCH_SCORE
+
+
+def _ranked(
+    original_title: str,
+    candidates: list[LibraryFile],
+    strong_match_threshold: int,
+    title_score: TitleScore | None = None,
+) -> list[tuple[float, LibraryFile]]:
+    """Each candidate with its best score, ranked as _score_candidates ranks them."""
     full_bcs = [normalize_title_for_scoring(t) for t in broadcast_title_variants(original_title)]
     core_bcs = [
         normalize_title_for_scoring(t) for t in broadcast_title_core_variants(original_title)
@@ -320,8 +342,13 @@ def _score_candidates(
         ((*ranking(f), f) for f in candidates),
         key=lambda x: (-x[0], -x[1], str(x[2].id)),
     )
-    strong = strong_match_threshold if title_score is None else V11_STRONG_MATCH_SCORE
-    scored: list[tuple[float, LibraryFile]] = [(best, f) for best, _exact, f in ranked]
+    return [(best, f) for best, _exact, f in ranked]
+
+
+def _result_of(
+    scored: list[tuple[float, LibraryFile]], tier: MatchTier, strong: int
+) -> IdentityMatchResult:
+    """The policy of _score_candidates over its ranked candidates (non-empty)."""
     top_score, best = scored[0]
     has_competitor = len(scored) > 1
     gap: float = (top_score - scored[1][0]) if has_competitor else 100.0
@@ -387,24 +414,103 @@ def _missing_link(detail: str) -> IdentityMatchResult:
     )
 
 
+# A matched name with no eligible candidate at all: auto_rejected (AUD-R022 D6).
+_NO_LOCAL_FILES = IdentityMatchResult(
+    status=MatchStatus.AUTO_REJECTED,
+    tier=MatchTier.MUSICBRAINZ_ID_SEARCH,
+    confidence_score=0.0,
+    library_file_id=None,
+    reason_code=ReasonCode.NO_LOCAL_FILES,
+    reason_detail="Artist MBID confirmed but no matching local recording found",
+)
+
+
+@dataclass(frozen=True)
+class _Line:
+    """One song Tier 1 decides: the line, its matched name, what the name's active links reach,
+    and the line's rejections."""
+
+    identity: BroadcastTrackIdentity
+    artist: BroadcastArtist
+    reach: LinkReach
+    exclusions: CandidateExclusions
+
+    def same_name(self, file: LibraryFile) -> bool:
+        """Whether the file is under the name's spelling (C16), never a capped-lookup test."""
+        return file.audio.normalized_artist_name == self.artist.normalized_name
+
+
+def _active_links(links: LogNameLinkService | None, broadcast_artist_id: UUID) -> list[LogNameLink]:
+    """The name's ACTIVE links in Tier 1's order (manual first, then the strongest, then the
+    oldest; SPEC 1a S7), from one read of the links per stage (the caller memoizes it).
+
+    The first is the link whose faults Tier 1 reports; the composed rule (no candidate port)
+    makes each of them its own group, as the candidate port's ``linked_groups`` does.
+    """
+    if links is None:
+        return []
+    return links.tier1_links(broadcast_artist_id)
+
+
+def _strictly_better(
+    challenger: IdentityMatchResult | None, held: IdentityMatchResult | None
+) -> IdentityMatchResult | None:
+    """Step B displaces Step A only with a strictly higher score (a tie keeps Step A)."""
+    if challenger is not None and (
+        held is None or challenger.confidence_score > held.confidence_score
+    ):
+        return challenger
+    return held
+
+
+def _settled(result: IdentityMatchResult | None, rivals: list[Scored]) -> bool:
+    """A same-name auto-match no rival reaches in score: decided, as today. The rivals are
+    the link-only files and the same-name files reached only through a no-MBID link."""
+    return (
+        result is not None
+        and result.status == MatchStatus.AUTO_MATCHED
+        and all(s.score < result.confidence_score for s in rivals)
+    )
+
+
+def _present(file: LibraryFile) -> bool:
+    return file.file_status == FileStatus.PRESENT
+
+
+def _first_per_file(scored: list[Scored]) -> list[Scored]:
+    """Each file once, as the earliest step scored it (A, then B, then C)."""
+    seen: set[UUID] = set()
+    kept: list[Scored] = []
+    for entry in scored:
+        if entry.file.id not in seen:
+            seen.add(entry.file.id)
+            kept.append(entry)
+    return kept
+
+
 class ResolvedArtistMbidStrategy:
-    """Tier 1 — fused MBID fast path.
+    """Tier 1 — the matched name's candidates by the one song-candidate rule (phase 4.3 PR 2a,
+    SPEC S1, S7; AUD-R121).
 
-    The artist comes from the log name's link, read from the link service (phase 1a S7): its
-    first active link, manual first, then the strongest, then the oldest. The MBID is the
-    linked catalog artist's current ``mbid``, read through the link's foreign key, never the
-    MBID copied onto the link; a local-only artist has none.
+    The name's active links (phase 1a S7: manual first, then the strongest, then the oldest)
+    reach files through their artists' merge groups, by tag or by credit (the candidate port;
+    without it, each link's current artist-MBID tag only). The first link's faults are data
+    faults, as before (MISSING_MATCH_RECORD).
 
-    Step A: local library lookup by real_mbid (no API call).
-    Step B: MB recording search (1 API call) — fires only when real_mbid is
-            not None. Naturally skipped for true local-only artists. Also skipped when
-            the artist has no file Step B could add (RecordingSearchReachRepository,
-            asked once per artist per run): the search could not change the result.
-    Step C: name-based fuzzy match over every file of the artist, tagged or
-            not — fires whenever A/B do not auto-match (or real_mbid is None);
-            the higher score wins and a tie keeps A/B (AUD-R022 D13). Uses
-            `artist.normalized_name` with `_eligible` to enforce rejection
-            exclusions and prevent cross-artist matches.
+    Step A: the link-reached files through a group with an MBID (no API call).
+    Step B: MB recording searches, one per linked MBID in link order (root first), through the
+            run's one RecordingSearch, when the reach check (AUD-R031) is True for any of them;
+            the hits' same-name files are pooled and scored together. The first transient
+            failure defers the whole song (AUD-R028, D16). Skipped when a link-only Step A
+            best is at the strong threshold or more by today's scorer, in both trial chains:
+            that song is decided locally.
+    Step C: name-based fuzzy match over every same-name file, tagged or not (AUD-R022 D13),
+            plus the files reached only through a link with no MBID; the higher score wins and
+            a tie keeps A/B among same-name files, unless two linked acts share the best score
+            (L3, E1 across steps), which goes to review.
+
+    The same-name side is decided as today; ``song_candidate_rule.decide`` settles it against
+    the link-only files (ties, the lead, copies of one work, a rejected file on record).
 
     Gate: artist.match_status in {AUTO_MATCHED, MANUAL_MATCHED}. Once inside
     the gate, apply() ALWAYS returns a non-None result. Returning None for a
@@ -423,8 +529,12 @@ class ResolvedArtistMbidStrategy:
         exclusions_by_identity: ExclusionsByIdentity | None = None,
         recording_search: RecordingSearch | None = None,
         recording_search_reach: RecordingSearchReachRepository | None = None,
+        song_candidates: SongCandidateRepository | None = None,
     ) -> None:
         self._library_file_repo = library_file_repo
+        # The one song-candidate rule's reads (phase 4.3 PR 2a, SPEC S1). None: composed from
+        # the ports here (each active link's artist-MBID tag; no credits, no merges).
+        self._song_candidates = song_candidates
         # None: no links, so every resolved name is a data fault (MISSING_MATCH_RECORD).
         self._links = None if link_repo is None else LogNameLinkService(link_repo, catalog_repo)
         # Step B's search. build_identity_engine passes one per run, so the
@@ -461,172 +571,223 @@ class ResolvedArtistMbidStrategy:
         }:
             return None
 
-        link = self._memo.read(artist, "link", lambda: self._tier1_link(artist.id))
-        if link is None:
+        fault = self._link_fault(artist)
+        if fault is not None:
+            return fault
+        line = _Line(
+            identity=identity,
+            artist=artist,
+            reach=self._memo.read(artist, "reach", lambda: self._link_reach(artist)),
+            exclusions=_exclusions_for(self._exclusions_by_identity, identity),
+        )
+        result = self._decide(line)
+        # No candidate at all: auto_rejected (AUD-R022 D6). MISSING_MATCH_RECORD stays
+        # NEEDS_REVIEW: it is a data fault the curator should see.
+        return _NO_LOCAL_FILES if result is None else result
+
+    def _links_of(self, artist: BroadcastArtist) -> list[LogNameLink]:
+        return self._memo.read(artist, "links", lambda: _active_links(self._links, artist.id))
+
+    def _catalog_artist(self, artist: BroadcastArtist, artist_id: str) -> Artist | None:
+        return self._memo.read(
+            artist, f"catalog:{artist_id}", lambda: self._catalog_repo.get_by_id(artist_id)
+        )
+
+    def _link_fault(self, artist: BroadcastArtist) -> IdentityMatchResult | None:
+        """The data faults of the name's first link (MISSING_MATCH_RECORD); None: none."""
+        links = self._links_of(artist)
+        if not links:
             # No active link. The detail keeps its pre-1a wording, which the locked snapshot pins.
             return _missing_link(
                 "Artist is resolved but no match record found — data inconsistency"
             )
-        exclusions = _exclusions_for(self._exclusions_by_identity, identity)
-        linked_id = link.artist_id
-        catalog_artist = self._memo.read(
-            artist, f"catalog:{linked_id}", lambda: self._catalog_repo.get_by_id(linked_id)
-        )
+        catalog_artist = self._catalog_artist(artist, links[0].artist_id)
         if catalog_artist is None:
             return _missing_link("Artist link points at no catalog artist")
-        real_mbid = catalog_artist.mbid
-        if real_mbid is not None and not real_mbid.strip():
+        if catalog_artist.mbid is not None and not catalog_artist.mbid.strip():
             # A blank MBID would poison both the local lookup and the MusicBrainz query.
             return _missing_link("Artist match row has no valid target_id")
+        return None
 
-        # Steps A and B, keyed on the artist MBID. Skipped for a true local-only artist
-        # (real_mbid is None).
-        mbid_result = (
-            self._artist_mbid_steps(real_mbid, identity, artist, exclusions) if real_mbid else None
-        )
-        if mbid_result is not None and mbid_result.status == MatchStatus.AUTO_MATCHED:
-            return mbid_result
-
-        # Step C — name-based, over every present file of the artist, tagged or not
-        # (AUD-R022 D13). It runs whenever A/B do not auto-match, so an untagged file is
-        # never skipped because the artist has MBID-tagged ones. Uses normalized_name
-        # (not original_name): the repo requires exact equality on
-        # library_files.normalized_artist_name, both produced by
-        # backend.services.normalization.normalize_artist. The previous
-        # original_name+substring path silently allowed cross-artist matches
-        # (e.g. files tagged "feat. <artist>") and has been retired. Local only: no
-        # MusicBrainz call.
-        name_candidates = _name_lookup_candidates(
-            self._library_file_repo, self._memo, artist, exclusions
-        )
-        name_result = (
-            _score_candidates(
-                identity.original_title,
-                name_candidates,
-                tier=MatchTier.LOCAL_FILE_FUZZY,
-                strong_match_threshold=self._strong_match_threshold,
-                title_score=self._title_score,
-            )
-            if name_candidates
-            else None
-        )
-        best = _better_of(mbid_result, name_result)
-        if best is not None:
-            return best
-
-        # No candidate at all: auto_rejected (AUD-R022 D6). MISSING_MATCH_RECORD above stays
-        # NEEDS_REVIEW: it is a data fault the curator should see.
-        return IdentityMatchResult(
-            status=MatchStatus.AUTO_REJECTED,
-            tier=MatchTier.MUSICBRAINZ_ID_SEARCH,
-            confidence_score=0.0,
-            library_file_id=None,
-            reason_code=ReasonCode.NO_LOCAL_FILES,
-            reason_detail=("Artist MBID confirmed but no matching local recording found"),
+    def _link_reach(self, artist: BroadcastArtist) -> LinkReach:
+        """What the name's active links reach: the candidate port's one read, or composed."""
+        if self._song_candidates is not None:
+            return reach_from_port(self._song_candidates, artist)
+        return composed_reach(
+            self._links_of(artist),
+            lambda artist_id: self._current_mbid(artist, artist_id),
+            lambda mbid: self._files_by_mbid(artist, mbid),
         )
 
-    def _tier1_link(self, broadcast_artist_id: UUID) -> LogNameLink | None:
-        return None if self._links is None else self._links.tier1_link(broadcast_artist_id)
+    def _current_mbid(self, artist: BroadcastArtist, artist_id: str) -> str | None:
+        """The linked catalog artist's current MBID (never the link's copy); None: none."""
+        catalog_artist = self._catalog_artist(artist, artist_id)
+        mbid = None if catalog_artist is None else catalog_artist.mbid
+        return mbid if mbid is not None and mbid.strip() else None
 
-    def _artist_mbid_steps(
-        self,
-        real_mbid: str,
-        identity: BroadcastTrackIdentity,
-        artist: BroadcastArtist,
-        exclusions: CandidateExclusions,
-    ) -> IdentityMatchResult | None:
-        """Step A (local files by artist MBID), escalating to Step B (MB recording search).
-
-        Returns None when neither finds an eligible candidate.
-        """
-        # Step A — local library lookup by artist MBID.
-        mbid_files = self._memo.read(
+    def _files_by_mbid(self, artist: BroadcastArtist, mbid: str) -> list[LibraryFile]:
+        return self._memo.read(
             artist,
-            f"files_by_mbid:{real_mbid}",
-            lambda: self._library_file_repo.get_by_artist_mbid(real_mbid),
+            f"files_by_mbid:{mbid}",
+            lambda: self._library_file_repo.get_by_artist_mbid(mbid),
         )
-        candidate_files = _eligible(mbid_files, artist.normalized_name, exclusions)
-        if not candidate_files:
-            # Step B — MB recording search when no local files found by MBID.
-            return self._mb_recording_search(real_mbid, identity, artist)
-        local_result = _score_candidates(
-            identity.original_title,
-            candidate_files,
-            tier=MatchTier.MUSICBRAINZ_ID_EXACT,
-            strong_match_threshold=self._strong_match_threshold,
-            title_score=self._title_score,
-        )
-        if local_result.status == MatchStatus.AUTO_MATCHED:
-            return local_result
-        # Step B escalation: only displace Step A when MB recording
-        # search produces a strictly better score. On equal score,
-        # keep Step A — its MUSICBRAINZ_ID_EXACT tier is the more
-        # trustworthy label, and its candidate is anchored on the
-        # resolved artist MBID rather than a downstream MB recording
-        # hit (which can pull in cross-artist files when a local tag
-        # carries someone else's recording_mbid — _eligible
-        # in _mb_recording_search now enforces that as a hard guard
-        # rather than a comment). Deliberate product choice; do not
-        # "fix" without discussion.
-        mb_result = self._mb_recording_search(real_mbid, identity, artist)
-        if mb_result is not None and mb_result.confidence_score > local_result.confidence_score:
-            return mb_result
-        return local_result
 
-    def _mb_recording_search(
-        self,
-        mbid: str,
-        identity: BroadcastTrackIdentity,
-        artist: BroadcastArtist,
+    def _decide(self, line: _Line) -> IdentityMatchResult | None:
+        """Steps A, B and C, in that order, then the rule between the two sides (rules 1-5).
+
+        The same-name side runs as today: an auto-match that no link-only file, and no
+        same-name file reached only through a link with no MBID, reaches in score returns at
+        once, so it reads nothing by name and searches nothing more. A link-only file that is
+        not present is no candidate at all (the coordinator's L1, 2026-12-27): only a
+        same-name file keeps today's "any status" reach."""
+        reached = [
+            c.file
+            for c in line.reach.reached.values()
+            if line.exclusions.allows(c.file) and (line.same_name(c.file) or _present(c.file))
+        ]
+        step_a = [f for f in reached if line.same_name(f) and line.reach.via_an_mbid(f.id)]
+        a_result, a_scored = self._step(line, step_a, MatchTier.MUSICBRAINZ_ID_EXACT)
+        link_only = self._link_only(line, [f for f in reached if not line.same_name(f)])
+        # L3: a same-name file reached only by a no-MBID link (Step C) can tie a Step A one.
+        rivals = [
+            *link_only,
+            *self._scored(
+                line,
+                [f for f in reached if line.same_name(f) and not line.reach.via_an_mbid(f.id)],
+                MatchTier.LOCAL_FILE_FUZZY,
+            ),
+        ]
+        if _settled(a_result, rivals):
+            return a_result
+        b_scored: list[Scored] = []
+        mbid_result = a_result
+        if not self._decided_locally(line, link_only):
+            b_result, b_scored = self._step_b(line)
+            mbid_result = _strictly_better(b_result, a_result)
+            if _settled(mbid_result, rivals):
+                return mbid_result
+        same_names = self._same_name_files(line)
+        c_result, c_scored = self._step(line, same_names, MatchTier.LOCAL_FILE_FUZZY)
+        same_scored = _first_per_file([*a_scored, *b_scored, *c_scored])
+        kept = song_candidate_rule.one_copy_per_work(link_only, same_scored)
+        same = _better_of(mbid_result, c_result)
+        sides = Sides(
+            # L3 (E1 across steps): two linked acts that share the same-name side's best score.
+            same=None
+            if same is None
+            else song_candidate_rule.with_two_acts(same, same_scored, line.reach.groups),
+            same_scored=same_scored,
+            link=self._link_side(line, kept, link_only),
+            link_scored=kept,
+            groups=line.reach.groups,
+            strong=self._strong(),
+            rejected=bool(line.identity.rejected_file_ids),
+        )
+        return song_candidate_rule.decide(sides)
+
+    def _strong(self) -> int:
+        return _strong_score(self._strong_match_threshold, self._title_score)
+
+    def _scored(self, line: _Line, files: list[LibraryFile], tier: MatchTier) -> list[Scored]:
+        """The files ranked as _score_candidates ranks them, each with its score and groups."""
+        ranked = _ranked(
+            line.identity.original_title, files, self._strong_match_threshold, self._title_score
+        )
+        return [
+            Scored(score, f, tier, line.reach.groups_of(f.id), line.same_name(f))
+            for score, f in ranked
+        ]
+
+    def _step(
+        self, line: _Line, files: list[LibraryFile], tier: MatchTier
+    ) -> tuple[IdentityMatchResult | None, list[Scored]]:
+        """One step's result over its same-name files, as today, a tie when two linked acts
+        share its best score (E1); None when the step has no candidate."""
+        scored = self._scored(line, files, tier)
+        if not scored:
+            return None, []
+        result = _result_of([(s.score, s.file) for s in scored], tier, self._strong())
+        return song_candidate_rule.with_two_acts(result, scored, line.reach.groups), scored
+
+    def _link_only(self, line: _Line, files: list[LibraryFile]) -> list[Scored]:
+        """The link-only files scored, each at its step's tier (A through an MBID, else C)."""
+        scored = self._scored(line, files, MatchTier.MUSICBRAINZ_ID_EXACT)
+        return [replace(s, tier=line.reach.link_tier(s.file.id)) for s in scored]
+
+    def _link_side(
+        self, line: _Line, kept: list[Scored], link_only: list[Scored]
     ) -> IdentityMatchResult | None:
-        """Return the best-scored local file across ALL matching MB recordings.
+        """The link-only files' own result, their lead counted among themselves (ask 3), and
+        against the copies rule 4 dropped (the coordinator's L2)."""
+        if not kept:
+            return None
+        result = _result_of([(s.score, s.file) for s in kept], kept[0].tier, self._strong())
+        result = song_candidate_rule.with_two_acts(result, kept, line.reach.groups)
+        return song_candidate_rule.with_dropped_copies(result, kept, link_only, line.reach.groups)
 
-        Collects candidates from every MB recording that resolves to a local
-        file, then scores them together — so a later recording that scores
-        better than an earlier one is still chosen. Returns None only when
-        no MB recording maps to any local file (or all candidates are filtered
-        out by the locked-artist guard).
+    def _decided_locally(self, line: _Line, link_only: list[Scored]) -> bool:
+        """A link-only Step A best at the strong threshold or more is decided by Steps A and C
+        with no MusicBrainz call, so it is never deferred (S1), whatever Step A's same-name
+        result: Steps A and C and the rule decide it (a strictly higher same-name file still
+        wins). Today's scorer and threshold decide it in both trial chains, so a song is never
+        deferred because one chain searched."""
+        step_a = [s.file for s in link_only if s.tier == MatchTier.MUSICBRAINZ_ID_EXACT]
+        if not step_a:
+            return False
+        today = _ranked(line.identity.original_title, step_a, self._strong_match_threshold)
+        return today[0][0] >= self._strong_match_threshold
+
+    def _same_name_files(self, line: _Line) -> list[LibraryFile]:
+        """Step C's same-name part: the port's, or every file by name (SONG_NAME_LOOKUP_LIMIT).
+
+        From the port, as today's Step C: the present files, plus the files reached only
+        through a link with no MBID, which have no other step (L1 keeps them at any status). A
+        file that is not present but is reached through an MBID is a Step A candidate only, as
+        today (rule 6)."""
+        if line.reach.same_name is not None:
+            names = [
+                f for f in line.reach.same_name if _present(f) or not line.reach.via_an_mbid(f.id)
+            ]
+            return _eligible(names, line.artist.normalized_name, line.exclusions)
+        return _name_lookup_candidates(
+            self._library_file_repo, self._memo, line.artist, line.exclusions
+        )
+
+    def _step_b(self, line: _Line) -> tuple[IdentityMatchResult | None, list[Scored]]:
+        """Step B over every linked MBID, when the reach check says any could add a file.
 
         Raises MusicBrainzUnavailableError when MusicBrainz cannot answer (a transient
-        failure, or the run's cut-off): apply() then raises too, so Step A's result and Step C
-        are dropped and the song is deferred whole (AUD-R028, D16). A song whose artist has
-        no file the search could add makes no call, so an outage never defers it (AUD-R031).
+        failure, or the run's cut-off): apply() then raises too, so the song is deferred whole
+        and no later MBID is searched (AUD-R028, D16). A song whose name has no file the
+        search could add makes no call, so an outage never defers it (AUD-R031).
         """
-        if not self._search_could_add_a_file(mbid, artist):
-            return None
-        titles = broadcast_title_variants(identity.original_title)
-        recordings = self._recording_search.search(mbid, titles[0])
-        # Collect ALL local files across recordings before scoring.
-        # Deduplicate by library-file id since the same file can legitimately
-        # appear under multiple recording MBIDs (e.g., merged recordings).
+        mbids = line.reach.mbids()
+        if not any(self._search_could_add_a_file(mbid, line.artist) for mbid in mbids):
+            return None, []
+        hits = self._recording_hits(line.identity, mbids)
+        # A local file can be tagged with someone else's recording_mbid (cover versions,
+        # mistags, MB recording merges): only the name's own files are kept, never one a
+        # recording MBID alone admits. Every link-reached file is Step A's or Step C's already.
+        eligible = _eligible(hits, line.artist.normalized_name, line.exclusions)
+        return self._step(line, eligible, MatchTier.MUSICBRAINZ_ID_SEARCH)
+
+    def _recording_hits(
+        self, identity: BroadcastTrackIdentity, mbids: list[str]
+    ) -> list[LibraryFile]:
+        """Every local file of every recording each MBID's search finds, each file once."""
+        title = broadcast_title_variants(identity.original_title)[0]
         seen: set[UUID] = set()
-        all_candidates: list[LibraryFile] = []
-        for rec in recordings:
-            rec_id = rec.get("id")
-            if rec_id is None:
-                continue
-            for lib_file in self._library_file_repo.get_by_recording_mbid(rec_id):
-                if lib_file.id in seen:
+        files: list[LibraryFile] = []
+        for mbid in mbids:
+            for recording in self._recording_search.search(mbid, title):
+                rec_id = recording.get("id")
+                if rec_id is None:
                     continue
-                seen.add(lib_file.id)
-                all_candidates.append(lib_file)
-        # A local file can be tagged with someone else's recording_mbid (cover
-        # versions, mistags, MB recording merges). Drop anything whose
-        # normalized_artist_name does not match the locked broadcast artist.
-        filtered = _eligible(
-            all_candidates,
-            artist.normalized_name,
-            _exclusions_for(self._exclusions_by_identity, identity),
-        )
-        if not filtered:
-            return None
-        return _score_candidates(
-            identity.original_title,
-            filtered,
-            tier=MatchTier.MUSICBRAINZ_ID_SEARCH,
-            strong_match_threshold=self._strong_match_threshold,
-            title_score=self._title_score,
-        )
+                for lib_file in self._library_file_repo.get_by_recording_mbid(rec_id):
+                    if lib_file.id not in seen:
+                        seen.add(lib_file.id)
+                        files.append(lib_file)
+        return files
 
     def _search_could_add_a_file(self, mbid: str, artist: BroadcastArtist) -> bool:
         """Whether the artist has a file Step B could add to Step A's, asked once per run.
@@ -813,6 +974,10 @@ class IdentityMatchingRepos:
     # The not-an-artist list (phase 1c, C7): no line of a listed name is decided
     # (lines_to_match). None: nothing is listed; the task and the dry run pass it.
     placeholders: LogNamePlaceholderRepository | None = None
+    # The one song-candidate rule's reads (phase 4.3 PR 2a, SPEC S1): Tier 1's candidates. None:
+    # the rule is composed from the ports above (no credits, no merges); the task and both dry
+    # runs pass PgSongCandidateRepository (tests/services/test_song_ports_wiring.py).
+    song_candidates: SongCandidateRepository | None = None
 
 
 @dataclass(frozen=True)
@@ -852,6 +1017,7 @@ def build_identity_engine(inputs: IdentityEngineInputs) -> SongEngines:
         exclusions_by_identity=exclusions_by_identity,
         recording_search=inputs.recording_search,
         recording_search_reach=repos.recording_search_reach,
+        song_candidates=repos.song_candidates,
     )
     fuzzy_fallback = BroadcastToLocalStrategy(
         repos.library_file_repo,

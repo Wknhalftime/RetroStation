@@ -11,6 +11,7 @@ from psycopg import AsyncConnection
 from pydantic import BaseModel, Field
 
 from backend.config import get_settings
+from backend.db.repositories.artist_merges import MERGE_ROOTS_CTE
 from backend.dependencies import (
     get_artist_resolution_repos,
     get_current_token,
@@ -19,7 +20,7 @@ from backend.dependencies import (
     get_song_decision_repos,
 )
 from backend.domain.artist_cascade import CascadeCounts
-from backend.domain.enums import CascadeAction, MatchStatus, ReasonCode
+from backend.domain.enums import CascadeAction, LogNameLinkState, MatchStatus, ReasonCode
 from backend.domain.matching import (
     NAME_HOLD_STATUSES,
     ListedLogNameError,
@@ -105,6 +106,44 @@ _REVIEW_ARTIST_STATUSES_SQL: str = _sql_in_list((MatchStatus.PENDING, MatchStatu
 # A name on the not-an-artist list (phase 1c S6, C7), by its exact cleaned name.
 _LISTED_SQL = """EXISTS (SELECT 1 FROM log_name_placeholders ph
                  WHERE ph.normalized_name = ba.normalized_name)"""
+
+_ACTIVE_LINK: str = LogNameLinkState.ACTIVE.value
+
+# The queue's proposal mask, link part (phase 4.3 PR 2a, R7, SPEC S1, C31; AUD-R121): the
+# match row's file ``lf`` is reached by an ACTIVE link of the song's own name ``ba``, through
+# the link artist's merge group (M33: its root and every member). Reached by tag (the file's
+# artist or album-artist MBID is a member's) or by credit (a performance of the file's work
+# credits a member, by artist id, or by MBID on a credit with no artist id). Read at request
+# time (a demoted or unmerged link masks a standing proposal, D9, until 4.4), whatever the
+# song's, the name's or the file's status, uncapped. A blank MBID reaches nothing. Reads
+# ``merge_roots`` (MERGE_ROOTS_CTE). No binds. The same rule as the candidate read's link part
+# (PgSongCandidateRepository.candidates_for).
+_LINK_REACHES_FILE_SQL = f"""EXISTS (
+            SELECT 1
+              FROM log_name_links lnl
+              CROSS JOIN LATERAL (
+                  SELECT COALESCE((SELECT mr.primary_id FROM merge_roots mr
+                                    WHERE mr.artist_id = lnl.artist_id),
+                                  lnl.artist_id) AS id
+              ) grp_root
+              CROSS JOIN LATERAL (
+                  SELECT grp_root.id AS artist_id
+                  UNION ALL
+                  SELECT mr.artist_id FROM merge_roots mr WHERE mr.primary_id = grp_root.id
+              ) grp_member
+              JOIN artists grp ON grp.id = grp_member.artist_id
+             WHERE lnl.broadcast_artist_id = ba.id
+               AND lnl.state = '{_ACTIVE_LINK}'
+               AND ((TRIM(grp.mbid) <> ''
+                     AND (grp.mbid = lf.artist_mbid OR grp.mbid = lf.album_artist_mbid))
+                    OR EXISTS (
+                        SELECT 1
+                          FROM performances perf
+                          JOIN performance_credits pc ON pc.performance_id = perf.id
+                         WHERE perf.work_id = lf.work_id
+                           AND (pc.artist_id = grp.id
+                                OR (pc.artist_id IS NULL
+                                    AND TRIM(grp.mbid) <> '' AND pc.mbid = grp.mbid)))))"""
 
 # The names the review queue shows. Surface artists in four cases:
 #   1) The artist itself is review-relevant (PENDING / NEEDS_REVIEW), or
@@ -389,7 +428,10 @@ class QueueIdentity(BaseModel):
             "a candidate yet; (2) no library_file is currently linked to the "
             "persisted match row (orphan FK); (3) Resolution Center safety net "
             "— the persisted match would point at a different artist than the "
-            "locked one and is being suppressed; (4) the best guess scores "
+            "locked one and is being suppressed: its file is neither under the "
+            "song's artist name nor reached by an active link of that name (by "
+            "tag or credit, through merges; read at request time, phase 4.3 "
+            "R7); (4) the best guess scores "
             "below SONG_MIN_PRESENTATION_SCORE (triage_bucket 'blocked'), where it "
             "is the artist's nearest title, not a proposal — confidence_score "
             "still carries the score. (3) and (4) are additive, not breaking; "
@@ -549,9 +591,12 @@ async def get_matching_queue(
     is the placeholder view instead (S9): every listed name, whatever its status, likely or
     not, so the curator can take one off the list.
 
-    Locked-artist invariant: a persisted match row whose library_file's
-    normalized_artist_name disagrees with the locked broadcast_artist's
-    normalized_name is suppressed by the LEFT JOIN predicate. The identity
+    Locked-artist invariant (the proposal mask, R7): a persisted match row's
+    library_file shows only when it is the song's: its normalized_artist_name is
+    the broadcast_artist's normalized_name, or an ACTIVE link of that name reaches
+    it (by tag or credit, through the link artist's merge group; phase 4.3 PR 2a),
+    read at request time, whatever the song's, name's or file's status. Any other
+    file is suppressed by the LEFT JOIN predicate (fail closed). The identity
     still appears in the queue; only proposed_match is masked to null. See
     QueueIdentity.proposed_match for the full enumeration of null reasons.
     """
@@ -642,17 +687,21 @@ async def get_matching_queue(
     unlikely_total = artist_rows[0]["_unlikely_total"]
     artist_ids = [row["id"] for row in artist_rows]
 
-    # Locked-artist invariant for the Resolution Center: a persisted match
-    # whose library_files.normalized_artist_name disagrees with the locked
-    # broadcast_artists.normalized_name is suppressed by failing the LEFT JOIN
-    # predicate. The identity stays visible (LEFT JOIN ⇒ row survives), but
-    # ProposedMatch is built only when library_files_joined_id is non-null,
-    # so the curator sees no proposal rather than a wrong-artist proposal.
+    # The proposal mask for the Resolution Center (R7): a persisted match's
+    # file joins only when it is the song's — same-name (its
+    # library_files.normalized_artist_name is the broadcast_artists.normalized_name)
+    # or reached by an ACTIVE link of the song's own name (_LINK_REACHES_FILE_SQL,
+    # phase 4.3 PR 2a). Any other file fails the LEFT JOIN predicate. The identity
+    # stays visible (LEFT JOIN ⇒ row survives), but ProposedMatch is built only
+    # when library_files_joined_id is non-null, so the curator sees no proposal
+    # rather than a wrong-artist proposal (fail closed). The predicate is an
+    # EXISTS, never a join, so it cannot change which match row DISTINCT ON keeps.
     # SQL NULL note: `=` on a NULL on either side yields NULL, not TRUE — so
-    # NULL normalized_artist_name on either side is also fail-closed (same
-    # policy as _filter_to_artist in identity_matching_service).
+    # NULL normalized_artist_name on either side is also fail-closed by name
+    # (same policy as _filter_to_artist in identity_matching_service).
     identities_cur = await conn.execute(
-        """
+        f"""
+        WITH RECURSIVE {MERGE_ROOTS_CTE}
         SELECT DISTINCT ON (ti.id)
                ti.id, ti.broadcast_artist_id, ti.original_title,
                ti.normalized_title, ti.match_status, ti.match_tier,
@@ -669,7 +718,8 @@ async def get_matching_queue(
         JOIN broadcast_artists ba   ON ba.id = ti.broadcast_artist_id
         LEFT JOIN matches       m   ON m.identity_id   = ti.id
         LEFT JOIN library_files lf  ON lf.id           = m.library_file_id
-                                   AND lf.normalized_artist_name = ba.normalized_name
+                                   AND (lf.normalized_artist_name = ba.normalized_name
+                                        OR {_LINK_REACHES_FILE_SQL})
         WHERE ti.broadcast_artist_id = ANY(%s)
         ORDER BY ti.id,
                  m.confidence_score DESC NULLS LAST,

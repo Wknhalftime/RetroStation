@@ -16,7 +16,11 @@ from backend.db.repositories.log_name_placeholders import PgLogNamePlaceholderRe
 from backend.db.repositories.musicbrainz_cache import PgMusicBrainzCacheRepository
 from backend.db.repositories.system_logs import PgSystemLogRepository
 from backend.db.sync_conn import connect_sync
+from backend.domain.broadcast import BroadcastArtist
 from backend.domain.enums import LogCategory, MatchStatus, ReasonCode, TaskType
+from backend.domain.matching import NAME_MATCHED_STATUSES
+from backend.repositories.broadcast_artists import BroadcastArtistRepository
+from backend.repositories.song_link_rewind import SongLinkRewindRepository
 from backend.services.artist_matching_service import (
     ArtistMatchingRepos,
     listed_names,
@@ -30,6 +34,48 @@ from backend.tasks._error_boundary import task_failure_telemetry
 from backend.tasks.huey_app import huey
 
 logger = structlog.get_logger()
+
+
+def _start_set(
+    playlist_artists: list[BroadcastArtist],
+    listed: set[str],
+    deferred_artist_ids: list[UUID],
+    run_id: str | None,
+) -> set[UUID]:
+    """The names whose link may queue song matching for other playlists (D13; the
+    coordinator's ruling on ask 5). On an upload: every name of this playlist pending when the
+    stage begins (after the D8 reset), a listed name excepted. In a run: only the names this
+    stage's own D8 reset made pending; any other pending name was pending when the run fanned
+    out, so every playlist playing it is in the run already."""
+    if run_id is not None:
+        return set(deferred_artist_ids)
+    pending = {
+        name.id
+        for name in playlist_artists
+        if name.match_status == MatchStatus.PENDING and name.normalized_name not in listed
+    }
+    return pending | set(deferred_artist_ids)
+
+
+def _other_playlists(
+    names: BroadcastArtistRepository,
+    songs: SongLinkRewindRepository,
+    start_set: set[UUID],
+    playlist_id: UUID,
+) -> set[UUID]:
+    """The playlists other than *playlist_id* that play a pending song of a name of
+    *start_set* the stage matched (D13). Reads only: no read at all for an empty start set, and
+    no playlist read (playlists_with_pending_songs) when no name of it is matched."""
+    if not start_set:
+        return set()
+    matched = [
+        name.id
+        for name in names.get_by_ids(sorted(start_set))
+        if name.match_status in NAME_MATCHED_STATUSES
+    ]
+    if not matched:
+        return set()
+    return songs.playlists_with_pending_songs(matched) - {playlist_id}
 
 
 @huey.task()  # type: ignore[untyped-decorator]
@@ -48,6 +94,11 @@ def artist_matching_task(playlist_id: str, run_id: str | None = None) -> None:
 
     ``run_id`` names the matching run this stage reports to (spec 2026-10-17); it is passed
     on to identity matching. A plain ``str``, None for an upload's matching (no run).
+
+    A name the stage matches reopens its undecided songs in every playlist (phase 4.3 PR 2a,
+    D13, through ``song_rewind``). So after the commit, and before its own hand-off, the task
+    queues identity matching, with no run id, once for each other playlist that plays a pending
+    song of a matched name of its start set (``_start_set``).
     """
     settings = get_settings()
 
@@ -103,11 +154,20 @@ def artist_matching_task(playlist_id: str, run_id: str | None = None) -> None:
                     link_repo=PgLogNameLinkRepository(conn),
                     placeholders=placeholders,
                     linker=linker,
+                    song_rewind=track_identity_repo,
                 )
                 match_artists_for_playlist(
                     playlist_id=pid,
                     repos=repos,
                     progress=stage.progress,
+                )
+                # D13: read on the stage's connection before its commit, so a failing read
+                # fails the stage like any stage error.
+                others = _other_playlists(
+                    broadcast_artist_repo,
+                    track_identity_repo,
+                    _start_set(playlist_artists, listed, deferred_artist_ids, run_id),
+                    pid,
                 )
                 conn.commit()
 
@@ -128,12 +188,41 @@ def artist_matching_task(playlist_id: str, run_id: str | None = None) -> None:
         identity_args = (playlist_id,) if run_id is None else (playlist_id, run_id)
 
         with connect_sync(settings.database_url, autocommit=True) as log_conn:
+            sys_log_repo = PgSystemLogRepository(log_conn)
+            # D13 (the coordinator's ruling on ask 5): song matching for each other playlist
+            # that plays a song the stage's links reopened, once each, after the commit and
+            # ahead of the stage's own hand-off. No run id, so it reports to no run; a refused
+            # one is logged and refuses nothing (the next re-check finds the pending songs).
+            # The lambdas are passed straight to enqueue_or_log (the event graph reads the
+            # guarded enqueue there), which calls them before the loop moves on, so they see
+            # this `other`. A refused one also says which playlist waits (its SystemLog is the
+            # same as the stage's own hand-off's).
+            if others:
+                logger.info(
+                    "link_reopened_playlists_queued",
+                    playlist_id=playlist_id,
+                    task_id=task_id,
+                    others=[str(other) for other in sorted(others, key=str)],
+                )
+            for other in sorted(others, key=str):
+                enqueue_or_log(
+                    lambda: identity_matching_task(str(other)),  # noqa: B023
+                    task_name="identity_matching_task",
+                    caller_task_id=task_id,
+                    log_category=LogCategory.MATCHING,
+                    sys_log_repo=sys_log_repo,
+                    on_failure=lambda: logger.warning(
+                        "link_reopened_playlist_not_queued",
+                        playlist_id=str(other),  # noqa: B023
+                        task_id=task_id,
+                    ),
+                )
             enqueue_or_log(
                 lambda: identity_matching_task(*identity_args),
                 task_name="identity_matching_task",
                 caller_task_id=task_id,
                 log_category=LogCategory.MATCHING,
-                sys_log_repo=PgSystemLogRepository(log_conn),
+                sys_log_repo=sys_log_repo,
                 on_failure=stage.refuse,
             )
             # At once, inside the block: an error closing the log connection must not end

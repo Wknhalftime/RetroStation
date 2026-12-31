@@ -93,6 +93,12 @@ def format_name_rejected_file_removed() -> str:
     return "File removed — artist name rejected, held for your review"
 
 
+def format_rejected_file_on_record(score: float) -> str:
+    # A line with a rejected file on record never auto-matches a file reached only through a
+    # link (phase 4.3 PR 2a, D15(b); Lance 2026-12-27: "Ask me first"): the curator decides it.
+    return f"Score {_round_half_up(score)}% — a file was rejected for this song, check this one"
+
+
 def format_link_rejected(artist_name: str) -> str:
     # The matcher's match is held back (phase 1b S4, C19): the curator rejected this link, so
     # the name waits in review for them instead of being matched again.
