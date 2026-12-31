@@ -61,6 +61,11 @@ async def test_a_harbor_that_never_answers_200_is_not_ready() -> None:
     assert time.monotonic() - began < 3.0
 
 
+async def test_an_already_expired_harbor_deadline_is_not_ready() -> None:
+    with pytest.raises(EngineStartError, match=r"not ready after 0\.0 s"):
+        await open_upstream(free_port(), timeout_s=0.0, alive=lambda: True)
+
+
 async def test_a_dead_engine_fails_at_once() -> None:
     began = time.monotonic()
     with pytest.raises(EngineStartError, match="exited"):
