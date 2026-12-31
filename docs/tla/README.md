@@ -121,8 +121,8 @@ Needs Java 11+ and `tla2tools.jar` from the TLA+ releases page
 java -cp tla2tools.jar tla2sany.SANY MatchingStatus.tla
 ```
 
-Each config names its spec's constants, so pair `MC_pacing_*.cfg` with `MBPacing.tla` and the
-others with `MatchingStatus.tla`.
+Each config names its spec's constants, so pair `MC_pacing_*.cfg` with `MBPacing.tla`,
+`MC_click_*.cfg` with `ClickRecheck.tla`, and the others with `MatchingStatus.tla`.
 
 ```bash
 java -XX:+UseParallelGC -cp tla2tools.jar tlc2.TLC -workers auto -config MC_w1_nolink.cfg MatchingStatus.tla
