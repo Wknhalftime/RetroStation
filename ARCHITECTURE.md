@@ -90,8 +90,9 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
     `WorkCurationRepository.matched_plays` on the merge's connection before anything moves. A
     tie goes to the target, then to the source listed first;
   - with no valid pick, the recalculation re-picks the master from the merged work's present
-    files, stored automatic, as before (D8). Plays keep no automatic master, because every
-    matching run re-picks it (`tasks/identity_matching_tasks.py`). Both, and the pick after a
+    files, stored automatic, as before (D8). Plays decide only between hand-picked masters
+    (D9); the automatic master the recalculation stores stays through later matching while
+    its file is present (SPEC D19, below). Both, and the pick after a
     file moves between works, settle equal scores by `master_selection_service.tie_rank`: the
     current master stays, else the lower file id wins.
 
@@ -708,9 +709,9 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   `SongDecisionRepository` (`repositories/song_decisions.py`; Reject and Unmatch take its
   `FOR UPDATE` lock first, Resolve its row's update), its matches through the service, so status
   and matches commit together. `record_song_rejection` and `persist_manual_match` keep their
-  names (AUD-R029 stands). Resolve commits, then recalculates the work's master on its own
-  connection (`recalculate_for_work_sync`, best effort, as before). A lost connection answers
-  503.
+  names (AUD-R029 stands). Resolve commits, then stores matching's main-copy pick for the work
+  (SPEC D19) on its own connection (`recalculate_for_work_sync`, best effort). A lost
+  connection answers 503.
 - The checks are `tests/test_song_match_single_writer.py` (a scan of `backend/` and `scripts/`:
   only the adapter and the five statements hold SQL that writes `matches`, and only the service
   calls the port's writes) and `tests/routers/test_identity_routes_are_sync.py`.
@@ -825,6 +826,36 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   preferred copy first. A row stale when read or applied (its line re-resolved, its
   performance gone, on another work or now the default) is left out of the lists and the count
   and never applied. The page is reached from Library Status (D7).
+- **New automatic matches (phase 4.3 PR 2b; SPEC S3, E3, D6, D18; AUD-R122).** Song matching
+  asks `choose_performance` when it auto-matches a line of a name with an active link
+  (`MatchPerformanceStep`, after the trial and the R-1 hold; the rules are
+  `domain/match_performance.py`), reading the work's performances with Credit picks' own SQL
+  and its default from the main copy matching leaves it (D19, below)
+  (`PgSongPerformanceRepository`, `IdentityMatchingRepos.song_performances`). A
+  `credit` or `shared_artist` answer is stored on the new match at once, its preferred copy
+  given first, through `SongMatchService` (no Apply: Lance, "Play it right away"); `default`
+  stores nothing. `no_performer`, and a tie or a version-titled line whose default shares no
+  artist with the line, go to `needs_review` / `NO_PERFORMANCE_BY_PERFORMER` with the file
+  kept (M21: never another act's cover); with the act's own default they take the normal path,
+  and a matched version line waits for the proposals task's Version lines. A file with no work,
+  or a work with no performances, goes to the same review. Unlinked names (E5) and every line
+  before the build's marker are not asked; the first line a run skips for the marker is logged
+  once, at INFO, as `match_performances_waiting`.
+- **Matching keeps a song's main copy (SPEC D19; AUD-R122).** Lance, 2026-12-30:
+  "Keep the main copy". Song matching never touches a manual master, and never replaces a
+  master whose file is present and still one of the work's, even with better files; Set
+  master still changes it by hand. With no master, or an automatic one whose file is missing
+  or outside the work, it picks the best-scoring present file among the work's own files
+  (`library_files.work_id`) by the master rules. One pure function,
+  `master_selection_service.matching_pick`, decides it: `MatchPerformanceStep` reads the
+  work's default through it (`main_copy_file_id`) before S3 answers (once per work in a run,
+  for a file whose own work it is), so the matching dry
+  run gives the run's answer without storing it; `recalculate_song_masters` stores it after
+  the run's commit for the works the run auto-matched, and after a match by hand. A line sent
+  to review stores no master, and a run that fails between its commit and that write leaves
+  the work without a stored pick until a later match on it. Scans, moves, merges, the
+  missing-file reconciliation and Set master keep their own rules
+  (`reselect_master_from_files`, work curation).
 - **Rollbacks.** `rollback_0052_credit_picks.sql` puts back 0050's view and drops the table;
   `rollback_0051_performances.sql` undoes 0052 first (idempotently), since the view and the
   proposals depend on what 0051 adds.
@@ -1214,7 +1245,7 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
 
 | column / predicate | written by | read by |
 |---|---|---|
-| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` or `manual_rejected` is written `needs_review` / NAME_REJECTED, phase 4.3 R-1, and a re-check leaves it in review while its name is not matched; a rewind to `pending` clears the reason, while Reject Artist leaves it on an `auto_rejected` song, a hand approve on a `manual_matched` one, and deleting a held song's missing file on the held song, `release_to_review`), review UI, re-check rewind, the artist stage's rewind on a link (songs, D13, AUD-R121), migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
+| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED, NO_PERFORMANCE_BY_PERFORMER) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` or `manual_rejected` is written `needs_review` / NAME_REJECTED, phase 4.3 R-1, and a re-check leaves it in review while its name is not matched; a rewind to `pending` clears the reason, while Reject Artist leaves it on an `auto_rejected` song, a hand approve on a `manual_matched` one, and deleting a held song's missing file on the held song, `release_to_review`), review UI, re-check rewind, the artist stage's rewind on a link (songs, D13, AUD-R121), song matching's performance check (a linked name's automatic match whose act has no performance that plays by itself is `needs_review` / NO_PERFORMANCE_BY_PERFORMER, phase 4.3 PR 2b, AUD-R122), migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
 | `track_identities.rejected_file_ids` | Reject / Unmatch (API), library_files.merge_into | song matching skips those files and their current works |
 | `library_files.indexed_at` / `missing_since` after the newest COMPLETED `matching_recheck` run's `started_at` (`progress_tracking`) | scan / watcher upsert and relocate (`indexed_at` moves only for a new, back-from-missing or size/mtime-changed file, AUD-R023 D11), `mark_missing` | targeted re-check (`rematch_undecided_task`) |
 | `library_files.audio_hash IS NULL` | scan / watcher upsert | hash backfill, cue analysis |

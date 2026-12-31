@@ -328,6 +328,11 @@ class ReasonCode(StrEnum):
     # link: it goes to review with that file suggested instead (phase 4.3 PR 2a, D15(b);
     # Lance 2026-12-27: "Ask me first").
     REJECTED_FILE_ON_RECORD = "REJECTED_FILE_ON_RECORD"
+    # A linked name's line would auto-match a file whose work holds no performance by the line's
+    # act, or its credit cannot settle one by itself (a tie, or a title naming a version), and
+    # the work's default is another act's: it goes to review instead (phase 4.3 PR 2b, SPEC S3,
+    # E3, D6, D18; AUD-R122). M21: never another act's cover.
+    NO_PERFORMANCE_BY_PERFORMER = "NO_PERFORMANCE_BY_PERFORMER"
 
 
 class CascadeAction(StrEnum):

@@ -15,14 +15,17 @@ from backend.db.repositories.log_name_links import PgLogNameLinkRepository
 from backend.db.repositories.log_name_placeholders import PgLogNamePlaceholderRepository
 from backend.db.repositories.matches import PgMatchRepository
 from backend.db.repositories.musicbrainz_cache import PgMusicBrainzCacheRepository
+from backend.db.repositories.performances import PgPerformanceRepository
 from backend.db.repositories.recordings import PgRecordingRepository
 from backend.db.repositories.song_candidates import PgSongCandidateRepository
 from backend.db.repositories.song_masters import PgSongMasterRepository
+from backend.db.repositories.song_performances import PgSongPerformanceRepository
 from backend.db.sync_conn import connect_sync
 from backend.domain.enums import LogCategory, TaskType
 from backend.services import master_selection_service
 from backend.services.identity_matching_service import (
     IdentityMatchingRepos,
+    SongPerformances,
     match_identities_for_playlist,
 )
 from backend.services.mb_client import MusicBrainzApiClient
@@ -74,6 +77,10 @@ def identity_matching_task(playlist_id: str, run_id: str | None = None) -> None:
                     placeholders=PgLogNamePlaceholderRepository(conn),
                     # The one song-candidate rule (phase 4.3 PR 2a, SPEC S1).
                     song_candidates=PgSongCandidateRepository(conn),
+                    # A new automatic match's performance (phase 4.3 PR 2b, SPEC S3).
+                    song_performances=SongPerformances(
+                        PgSongPerformanceRepository(conn), PgPerformanceRepository(conn)
+                    ),
                 )
                 work_ids = match_identities_for_playlist(
                     playlist_id=UUID(playlist_id),
@@ -85,7 +92,8 @@ def identity_matching_task(playlist_id: str, run_id: str | None = None) -> None:
                 )
             conn.commit()
 
-            # Recalculate song masters for any newly matched work IDs
+            # Store matching's main-copy pick for the newly matched works, by the rule S3 reads
+            # when it is asked; a present master of the work is kept (SPEC D19).
             if work_ids:
                 master_selection_service.recalculate_song_masters(
                     work_ids=work_ids,

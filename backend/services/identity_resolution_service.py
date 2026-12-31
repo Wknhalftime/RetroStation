@@ -213,8 +213,9 @@ def recalculate_for_work_sync(
         # route's own transaction, and a DB hiccup here (dropped connection,
         # constraint violation, etc.) is exactly the transient/operational
         # failure this recalc is meant to tolerate. Master selection is
-        # idempotent and will be retried whenever matching is re-run for
-        # this work, so it is safe (and intentional) to absorb it here
+        # idempotent and is redone the next time a match on this work stores
+        # its pick (a run handles only the works it newly matches), so it is
+        # safe (and intentional) to absorb it here
         # rather than re-raise into the route. Anything that is
         # NOT a database error is a genuine defect (bad scoring logic, a bad
         # work_id, ...) and is deliberately left to propagate to the

@@ -1008,8 +1008,8 @@ def resolve_identity(
 
     if work_id is not None:
         try:
-            # recalculate_for_work_sync's own try only swallows psycopg.Error (a transient
-            # DB problem — safe to retry via the next matching run). This outer try is the
+            # recalculate_for_work_sync's own try only swallows a DB error (transient; the
+            # pick waits for a later match on this work). This outer try is the
             # backstop for everything else that can come out of that call: a non-DB bug in
             # the recalc itself. Both layers are intentional — do not collapse into one.
             # The match is already committed at this point; recalc is best-effort
