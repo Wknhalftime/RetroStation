@@ -11,7 +11,7 @@ import structlog
 from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
 from backend.domain.catalog import Artist
 from backend.domain.enums import FileStatus, MatchStatus, MatchTier, ReasonCode
-from backend.domain.library import LibraryFile
+from backend.domain.library import PERFORMANCES_BUILT_SETTING, LibraryFile
 from backend.domain.match_performance import MatchPerformanceOutcome, performance_for_match
 from backend.domain.matching import (
     NAME_HOLD_STATUSES,
@@ -33,7 +33,7 @@ from backend.repositories.performances import PerformanceRepository
 from backend.repositories.recording_search_reach import RecordingSearchReachRepository
 from backend.repositories.song_candidates import SongCandidateRepository
 from backend.repositories.song_performances import SongPerformanceRepository
-from backend.services import song_candidate_rule
+from backend.services import master_selection_service, song_candidate_rule
 from backend.services.log_name_link_service import LogNameLinkService
 from backend.services.matching_constants import (
     MB_AUTO_LINK_SCORE,
@@ -928,8 +928,17 @@ class MatchPerformanceStep:
     run to store, and a line whose act has no performance that plays by itself goes to review
     as NO_PERFORMANCE_BY_PERFORMER, its file, tier and score kept. Every other result, a name
     with no active link (E5), and every result before ``library.performances_built`` is set
-    (D18 ask 9), comes back unchanged. The line's artists are its active links' artists, as
-    Credit picks reads them; the built flag and each name's links are read once per run.
+    (D18 ask 9), comes back unchanged; the first line a run skips for the flag is logged once,
+    at INFO, as ``match_performances_waiting`` (ask 9(c)). The line's artists are its active
+    links' artists, as Credit picks reads them; the built flag and each name's links are read
+    once per run.
+
+    The work's default is its main copy's performance as matching will leave it (SPEC D19,
+    "Keep the main copy"): ``master_selection_service.main_copy_file_id`` over the work's own
+    files, the rule (``matching_pick``) the run's write after its commit uses, so the pick is
+    decided before S3 answers and the matching dry run gives the same answer without storing
+    it. Each work's default is worked out once per run. A file whose work comes only through
+    its recording keeps the work's stored default: the run stores no pick for that work.
     """
 
     def __init__(self, ports: SongPerformances, links: LogNameLinkService) -> None:
@@ -937,6 +946,7 @@ class MatchPerformanceStep:
         self._links = links
         self._built: bool | None = None
         self._artists: dict[UUID, frozenset[str]] = {}
+        self._defaults: dict[str, UUID | None] = {}
 
     def settle(
         self, result: IdentityMatchResult, identity: BroadcastTrackIdentity, artist: BroadcastArtist
@@ -947,6 +957,11 @@ class MatchPerformanceStep:
         if not line_artists or not self._performances_built():
             return result
         work = self._reads.work_of_file(result.library_file_id)
+        if work is not None and work.work_id == result.work_id:
+            # The work the run stores its main-copy pick for (the file's own); a work reached
+            # only through the file's recording keeps its stored default, as nothing stores a
+            # pick for it.
+            work = replace(work, default_performance_id=self._main_copy_default(work.work_id))
         credited = {a for p in (work.performances if work else ()) for a in p.artists}
         primary_of = self._reads.primaries(line_artists | credited)
         answer = performance_for_match(
@@ -966,7 +981,19 @@ class MatchPerformanceStep:
     def _performances_built(self) -> bool:
         if self._built is None:
             self._built = self._reads.performances_built()
+            if not self._built:
+                logger.info("match_performances_waiting", waiting_for=PERFORMANCES_BUILT_SETTING)
         return self._built
+
+    def _main_copy_default(self, work_id: str) -> UUID | None:
+        if work_id not in self._defaults:
+            file_id = master_selection_service.main_copy_file_id(
+                self._reads.master_of(work_id), self._reads.work_files(work_id)
+            )
+            self._defaults[work_id] = (
+                self._reads.performance_of_file(file_id) if file_id is not None else None
+            )
+        return self._defaults[work_id]
 
     def _line_artists(self, artist: BroadcastArtist) -> frozenset[str]:
         if artist.id not in self._artists:

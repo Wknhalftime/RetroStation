@@ -14,7 +14,8 @@ line of a linked log name auto-matches a file, and stores its answer as it is:
   the default shares an artist with the line, the line takes the normal path; otherwise it goes
   to the same review (D18 ask 8: "Send to my review").
 - The matched file has no work, or its work has no performances: the same review (D18 ask 9).
-  A work with no master has no default performance, so nothing is stored (M28).
+  A work with no default (in song matching, no master and no present file to pick, SPEC D19)
+  stores nothing (M28).
 
 A line whose name has no active link is not asked (E5), nor is any line before
 ``library.performances_built`` is set (D18 ask 9): the caller passes no work then.

@@ -10,6 +10,8 @@ from collections.abc import Iterable
 from uuid import UUID
 
 from backend.domain.credit_picks import WorkCredits
+from backend.domain.curation import SongMaster
+from backend.domain.library import LibraryFile
 
 
 class SongPerformanceRepository(ABC):
@@ -22,8 +24,24 @@ class SongPerformanceRepository(ABC):
     @abstractmethod
     def work_of_file(self, file_id: UUID) -> WorkCredits | None:
         """The file's work (its own, else its recording's) with the work's performances and
-        default (its master's performance, None without a master); None: the file has no
-        work."""
+        its stored master's performance as the default (None without a master); None: the file
+        has no work. Song matching replaces that default with its main-copy pick's (D19)."""
+        ...
+
+    @abstractmethod
+    def master_of(self, work_id: str) -> SongMaster | None:
+        """The work's song master as stored; None without one."""
+        ...
+
+    @abstractmethod
+    def work_files(self, work_id: str) -> list[LibraryFile]:
+        """The work's own files (``library_files.work_id``), any status: what song matching
+        picks a main copy from (SPEC D19)."""
+        ...
+
+    @abstractmethod
+    def performance_of_file(self, file_id: UUID) -> UUID | None:
+        """The performance the file is a copy of; None when it is in none."""
         ...
 
     @abstractmethod

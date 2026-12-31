@@ -92,7 +92,8 @@ def identity_matching_task(playlist_id: str, run_id: str | None = None) -> None:
                 )
             conn.commit()
 
-            # Recalculate song masters for any newly matched work IDs
+            # Store matching's main-copy pick for the newly matched works, by the rule S3 reads
+            # when it is asked; a present master of the work is kept (SPEC D19).
             if work_ids:
                 master_selection_service.recalculate_song_masters(
                     work_ids=work_ids,

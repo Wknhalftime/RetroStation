@@ -83,33 +83,58 @@ def _present(files: list[LibraryFile]) -> list[LibraryFile]:
     return [f for f in files if f.file_status == FileStatus.PRESENT]
 
 
+def matching_pick(existing: SongMaster | None, work_files: list[LibraryFile]) -> LibraryFile | None:
+    """The file song matching makes a work's main copy; None when the work keeps the master it
+    has, or has no present file to pick (SPEC D19; Lance, 2026-12-30: "Keep the main copy").
+
+    *work_files* are the work's own files (``library_files.work_id``), any status. Matching
+    never touches a manual master, and never replaces a master whose file is present and still
+    one of the work's. With no master, or an automatic one whose file is missing or outside the
+    work, it picks the best-scoring present file of the work (:func:`tie_rank` settles a tie).
+    The one rule for the run's pick before S3 answers, the matching dry run's and the write
+    after the run: so all three agree.
+    """
+    present = _present(work_files)
+    if existing is not None and existing.selection_method == SelectionMethod.MANUAL:
+        return None
+    if _holds(existing, present) or not present:
+        return None
+    return _best(present, existing)
+
+
+def main_copy_file_id(existing: SongMaster | None, work_files: list[LibraryFile]) -> UUID | None:
+    """The work's main copy once matching has decided: its pick, else the master it keeps."""
+    picked = matching_pick(existing, work_files)
+    if picked is not None:
+        return picked.id
+    return existing.preferred_file_id if existing is not None else None
+
+
 def recalculate_song_masters(
     work_ids: list[str],
     song_master_repo: SongMasterRepository,
     recording_repo: RecordingRepository | None = None,
     library_file_repo: LibraryFileRepository | None = None,
 ) -> None:
-    """Recalculate song masters for the given work IDs.
+    """Store song matching's main-copy pick for each of the given works (SPEC D19).
 
-    For each work_id:
-    1. Skip if a manual selection already exists.
-    2. Gather all recordings for the work.
-    3. Gather all library files for each recording.
-    4. Score each file and pick the best (tiebreak: bitrate, then duration_ms, then
-       :func:`tie_rank`).
-    5. Upsert the SongMaster.
+    Called after a matching run's commit with the works it matched, and after a match by hand.
+    Each work's pick is :func:`matching_pick` over its own files (``library_files.work_id``),
+    the same rule S3 reads when it is asked: a manual master, or a present master of the work,
+    is kept; otherwise the best present file of the work is stored as the automatic master;
+    with none, nothing is written.
 
-    When recording_repo or library_file_repo is None, falls back to no-op
-    (graceful degradation for callers that don't yet have those repos wired).
+    ``recording_repo`` is no longer read (files come from the work itself); it stays for the
+    callers that pass it. With no ``library_file_repo`` nothing is done.
     """
     if not work_ids:
         return
 
-    if recording_repo is None or library_file_repo is None:
+    if library_file_repo is None:
         logger.info(
             "master_selection_recalculate_skipped",
             work_ids=len(work_ids),
-            note="recording_repo or library_file_repo not provided",
+            note="library_file_repo not provided",
         )
         return
 
@@ -122,18 +147,13 @@ def recalculate_song_masters(
             skipped_manual += 1
             continue
 
-        recordings = recording_repo.get_by_work(work_id)
-        all_files: list[LibraryFile] = []
-        for recording in recordings:
-            all_files.extend(_present(library_file_repo.get_by_recording(recording.id)))
-
-        if not all_files:
-            logger.debug("master_selection_no_files", work_id=work_id)
+        best = matching_pick(existing, library_file_repo.get_by_work(work_id))
+        if best is None:
+            event = "master_selection_kept" if existing else "master_selection_no_files"
+            logger.debug(event, work_id=work_id)
             continue
 
-        best = _best(all_files, existing)
         score_val, _, _ = _score_file(best)
-
         master = SongMaster(
             id=existing.id if existing else uuid4(),
             work_id=work_id,
@@ -241,8 +261,8 @@ def reselect_master_from_files(
 ) -> None:
     """Pick a work's song master from the files attached to it directly.
 
-    Unlike :func:`recalculate_song_masters` this reads ``library_files.work_id``
-    rather than going through recordings, which most local works lack. A manual
+    Unlike song matching's pick (:func:`matching_pick`, SPEC D19), this re-picks
+    the best present file even over a present automatic master. A manual
     master is kept while its file is still a present file of the work; one
     whose file went missing or moved away is replaced by the automatic pick.
     With no present file, the master is kept while it points at a file of the
