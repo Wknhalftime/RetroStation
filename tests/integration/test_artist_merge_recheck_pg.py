@@ -105,7 +105,7 @@ class _Click:
     - Merge: on the band's files alone "Poison" is in review with "Poison Ivy" and "Elected" is
       auto_rejected. The singer has the right file of each, so both match.
     - Unmerge: through the merge "Poison" is in review with the singer's "Poison Ivy" and
-      "Elected" with the singer's "Elected Officials". On the band's files alone "Poison" is in
+      "Elected" with the singer's "Elected One". On the band's files alone "Poison" is in
       review with the band's own, weaker "Poison Arrow", and "Elected" shows nothing."""
 
     def __init__(self, world: ClickWorld, action: str) -> None:
@@ -128,7 +128,7 @@ class _Click:
         else:
             world.merge(world.band, into=world.singer)
             ivy = world.file_of(world.singer, "Poison Ivy")
-            officials = world.file_of(world.singer, "Elected Officials")
+            officials = world.file_of(world.singer, "Elected One")
             arrow = world.file_of(world.band, "Poison Arrow")
             self.old = {
                 "Poison": (MatchStatus.NEEDS_REVIEW, ivy),
