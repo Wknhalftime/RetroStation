@@ -23,15 +23,13 @@ from backend.config import get_settings
 from backend.db.repositories.system_logs import PgSystemLogRepository
 from backend.db.repositories.task_progress import PgTaskProgressRepository
 from backend.db.sync_conn import connect_sync
-from backend.domain.enums import EnrichmentStatus, LogCategory, LogLevel, TaskStatus, TaskType
+from backend.domain.enums import LogCategory, LogLevel, TaskStatus, TaskType
 from backend.domain.system import SystemLog, TaskProgress
 from backend.repositories.library_folder_staging import LibraryFolderHashStaging
 from backend.repositories.library_folders import LibraryFolderRepository
 from backend.services.folder_hash_service import diff_tree
-from backend.services.grouping_service import assign_work
 from backend.services.library_scan_service import scan_folder_incrementally
 from backend.services.repository_factory import RepositoryFactory
-from backend.services.work_move_service import place_ungrouped_file
 from backend.tasks._enqueue_chain import enqueue_or_log
 from backend.tasks.huey_app import huey
 
@@ -124,6 +122,9 @@ def library_watcher_poll() -> None:
 @huey.task()  # type: ignore[untyped-decorator]
 def library_scan_files_task(folder_paths: list[str], task_id: str) -> None:
     """Smart scan of specific folders, then chain into enrichment."""
+    # Local imports avoid the Huey task-registration import cycle.
+    from backend.tasks.library_scan_tasks import _group_row, reconcile_missing_after_scan
+
     settings = get_settings()
     scan_task_id = uuid.uuid4().hex
     task_started_at = datetime.now(UTC)
@@ -218,27 +219,7 @@ def library_scan_files_task(folder_paths: list[str], task_id: str) -> None:
                 # bugs propagate to the task boundary instead of being
                 # logged per-file and continuing.
                 try:
-                    grouping = assign_work(
-                        lf,
-                        artist_repo=repos.artists,
-                        work_repo=repos.works,
-                        library_file_repo=repos.library_files,
-                        recording_repo=repos.recordings,
-                        song_master_repo=repos.song_masters,
-                    )
-                    if grouping:
-                        place_ungrouped_file(
-                            lf.id,
-                            grouping.work_id,
-                            repos.library_files,
-                            repos.matches,
-                        )
-                        if grouping.recording_id:
-                            repos.library_files.update_recording_link(
-                                lf.id,
-                                grouping.recording_id,
-                                EnrichmentStatus.PENDING,
-                            )
+                    _group_row(lf, repos)
                     library_conn.commit()
                 except (psycopg.Error, ValueError, OSError):
                     library_conn.rollback()
@@ -279,8 +260,6 @@ def library_scan_files_task(folder_paths: list[str], task_id: str) -> None:
             )
 
         # A move seen as two folder events pairs up whichever folder came first.
-        from backend.tasks.library_scan_tasks import reconcile_missing_after_scan
-
         reconcile_missing_after_scan(library_conn, repos)
 
         # Commit staged hashes on success

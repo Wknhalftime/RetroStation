@@ -21,7 +21,11 @@ from backend.domain.library import LibraryFile
 from backend.services.folder_hash_service import diff_tree
 from backend.services.library_scan_service import FolderScanResult
 from backend.services.repository_factory import RepositoryFactory
-from backend.tasks import library_enrichment_tasks, library_watcher_tasks
+from backend.tasks import (
+    library_enrichment_tasks,
+    library_scan_tasks,
+    library_watcher_tasks,
+)
 from backend.tasks.library_watcher_tasks import detect_changed_folders, library_scan_files_task
 from tests.fixtures.audio_builders import tag_flac, write_flac
 
@@ -117,7 +121,7 @@ def test_a_files_failed_grouping_takes_back_only_its_own_writes(
         _flac(album / "2.flac", "ABBA", "Fernando", 500),
         _flac(album / "3.flac", "Queen", "Bicycle Race", 700),
     ]
-    group = library_watcher_tasks.assign_work
+    group = library_scan_tasks.assign_work
     grouped: list[str] = []
 
     def fail_the_second(file: LibraryFile, **repos: Any) -> object:
@@ -128,7 +132,7 @@ def test_a_files_failed_grouping_takes_back_only_its_own_writes(
             raise error
         return result
 
-    monkeypatch.setattr(library_watcher_tasks, "assign_work", fail_the_second)
+    monkeypatch.setattr(library_scan_tasks, "assign_work", fail_the_second)
 
     library_scan_files_task.call_local([str(album)], SCAN)
 
