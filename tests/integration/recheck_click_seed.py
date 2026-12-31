@@ -29,6 +29,7 @@ from psycopg.rows import DictRow
 from backend.db.repositories.broadcast_track_identities import PgBroadcastTrackIdentityRepository
 from backend.domain.catalog import Artist
 from backend.domain.enums import MatchStatus
+from backend.services.normalization import normalize_artist
 from backend.tasks import matching_recheck_tasks
 from backend.tasks.huey_app import huey
 from tests.candidate_seed_pg import PgCandidateWorld
@@ -222,12 +223,22 @@ class ClickWorld(PgCandidateWorld):
             (uuid4(), song_id, file_id, confidence),
         )
 
-    def list_not_an_artist(self, spelling: str) -> None:
+    @contextmanager
+    def listed(self, spelling: str) -> Iterator[None]:
+        """The log name is on the not-an-artist list, and off it afterwards: the migrations fill
+        that table, so no test empties it."""
+        listed = {"name": normalize_artist(spelling)}
         self.conn.execute(
             """INSERT INTO log_name_placeholders (normalized_name, added_by)
-               SELECT normalized_name, 'curator' FROM broadcast_artists WHERE original_name = %s""",
-            (spelling,),
+               VALUES (%(name)s, 'curator')""",
+            listed,
         )
+        try:
+            yield
+        finally:
+            self.conn.execute(
+                "DELETE FROM log_name_placeholders WHERE normalized_name = %(name)s", listed
+            )
 
     def another_playlist(self, *songs: UUID) -> UUID:
         """A second playlist that plays *songs*."""

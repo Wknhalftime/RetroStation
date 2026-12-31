@@ -230,7 +230,6 @@ def test_the_job_reopens_undecided_songs_only(world: ClickWorld, name_status: Ma
     world.link(name, world.band)
     listed = world.name("NOT AN ACT", MatchStatus.AUTO_MATCHED)
     world.link(listed, world.band)
-    world.list_not_an_artist("NOT AN ACT")
     songs = {status: world.line(name, f"Song {status.value}", status) for status in MatchStatus}
     listed_songs = [
         world.line(listed, f"Song {status.value}", status)
@@ -249,7 +248,8 @@ def test_the_job_reopens_undecided_songs_only(world: ClickWorld, name_status: Ma
         world.show(song, file_id)
     before = world.snapshot(*kept)
 
-    job.call_local([str(name), str(listed)])
+    with world.listed("NOT AN ACT"):
+        job.call_local([str(name), str(listed)])
 
     assert world.snapshot(*kept) == before
     for status in (MatchStatus.PENDING, MatchStatus.NEEDS_REVIEW, MatchStatus.AUTO_REJECTED):
