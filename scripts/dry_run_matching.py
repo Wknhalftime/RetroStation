@@ -58,7 +58,9 @@ from backend.db.repositories.log_name_placeholders import (  # noqa: E402
 )
 from backend.db.repositories.matches import PgMatchRepository  # noqa: E402
 from backend.db.repositories.musicbrainz_cache import PgMusicBrainzCacheRepository  # noqa: E402
+from backend.db.repositories.performances import PgPerformanceRepository  # noqa: E402
 from backend.db.repositories.song_candidates import PgSongCandidateRepository  # noqa: E402
+from backend.db.repositories.song_performances import PgSongPerformanceRepository  # noqa: E402
 from backend.domain.enums import MatchStatus  # noqa: E402
 from backend.domain.linking import LinkerDecisionRow  # noqa: E402
 from backend.domain.matching import MusicBrainzUnavailableError  # noqa: E402
@@ -75,6 +77,7 @@ from backend.services.identity_matching_service import (  # noqa: E402
     IdentityEngineInputs,
     IdentityMatchingRepos,
     IdentityMatchResult,
+    SongPerformances,
     build_identity_engine,
     group_by_artist,
     lines_to_match,
@@ -341,18 +344,27 @@ def _identity_repos(conn: Conn) -> IdentityMatchingRepos:
         placeholders=PgLogNamePlaceholderRepository(conn),
         # The one song-candidate rule (phase 4.3 PR 2a, SPEC S1), as the task wires it.
         song_candidates=PgSongCandidateRepository(conn),
+        # A new automatic match's performance (phase 4.3 PR 2b, SPEC S3).
+        song_performances=SongPerformances(
+            PgSongPerformanceRepository(conn), PgPerformanceRepository(conn)
+        ),
     )
 
 
 def _line_entry(result: IdentityMatchResult) -> dict[str, Any]:
     writes_file = result.library_file_id is not None and result.status != MatchStatus.AUTO_REJECTED
-    return {
+    entry: dict[str, Any] = {
         "status": result.status.value,
         "tier": result.tier.value,
         "file": str(result.library_file_id) if writes_file else None,
         "score": result.confidence_score,
         "reason": None if result.reason_code is None else result.reason_code.value,
     }
+    # S3 (phase 4.3 PR 2b, D18 ask 7): an automatic match that stores its credit's performance
+    # says which, so the gate lists every one; every other line's entry is as before.
+    if result.performance_id is not None:
+        entry["performance"] = str(result.performance_id)
+    return entry
 
 
 def identity_stage(conn: Conn, client: MusicBrainzApiClient, hook: Hook) -> dict[str, Any]:

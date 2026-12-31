@@ -12,6 +12,7 @@ from backend.domain.broadcast import BroadcastArtist, BroadcastTrackIdentity
 from backend.domain.catalog import Artist
 from backend.domain.enums import FileStatus, MatchStatus, MatchTier, ReasonCode
 from backend.domain.library import LibraryFile
+from backend.domain.match_performance import MatchPerformanceOutcome, performance_for_match
 from backend.domain.matching import (
     NAME_HOLD_STATUSES,
     NO_EXCLUSIONS,
@@ -20,6 +21,7 @@ from backend.domain.matching import (
     Match,
     MusicBrainzUnavailableError,
 )
+from backend.domain.version_pages import title_version_text
 from backend.repositories.artist_catalog import ArtistCatalogRepository
 from backend.repositories.broadcast_artists import BroadcastArtistRepository
 from backend.repositories.broadcast_track_identities import BroadcastTrackIdentityRepository
@@ -27,8 +29,10 @@ from backend.repositories.library_files import LibraryFileRepository
 from backend.repositories.log_name_links import LogNameLinkRepository
 from backend.repositories.log_name_placeholders import LogNamePlaceholderRepository
 from backend.repositories.matches import MatchRepository
+from backend.repositories.performances import PerformanceRepository
 from backend.repositories.recording_search_reach import RecordingSearchReachRepository
 from backend.repositories.song_candidates import SongCandidateRepository
+from backend.repositories.song_performances import SongPerformanceRepository
 from backend.services import song_candidate_rule
 from backend.services.log_name_link_service import LogNameLinkService
 from backend.services.matching_constants import (
@@ -44,9 +48,11 @@ from backend.services.matching_reasons import (
     format_low_confidence,
     format_mb_unavailable,
     format_name_rejected,
+    format_no_performance_by_performer,
     format_title_scores_disagree,
 )
 from backend.services.mb_client import MusicBrainzClientProtocol
+from backend.services.performance_service import give_preferred_copy
 from backend.services.recording_search import RecordingSearch
 from backend.services.song_candidate_rule import Scored, Sides
 from backend.services.song_link_reach import LinkReach, composed_reach, reach_from_port
@@ -84,6 +90,9 @@ class IdentityMatchResult:
     work_id: str | None = None
     reason_code: ReasonCode | None = None
     reason_detail: str | None = None
+    # The performance an AUTO_MATCHED result's match stores for the line's credit (phase 4.3
+    # PR 2b, SPEC S3, D18 ask 7; AUD-R122). None: the line follows its work's default (M28).
+    performance_id: UUID | None = None
 
 
 # The result for a song whose Step B could not reach MusicBrainz (AUD-R028, D16): deferred
@@ -901,6 +910,72 @@ def hold_name_rejected(
     )
 
 
+@dataclass(frozen=True)
+class SongPerformances:
+    """What a new automatic match's performance is read and stored through (phase 4.3 PR 2b,
+    SPEC S3): the reads, and the performances port that gives a stored performance its
+    preferred copy (3a S5)."""
+
+    reads: SongPerformanceRepository
+    performances: PerformanceRepository
+
+
+class MatchPerformanceStep:
+    """S3 for one run (phase 4.3 PR 2b; SPEC S3, E3, D6, D18; AUD-R122).
+
+    An AUTO_MATCHED result of a name with an active link asks ``performance_for_match`` about
+    its file's work: a ``credit`` or ``shared_artist`` answer is kept on the result for the
+    run to store, and a line whose act has no performance that plays by itself goes to review
+    as NO_PERFORMANCE_BY_PERFORMER, its file, tier and score kept. Every other result, a name
+    with no active link (E5), and every result before ``library.performances_built`` is set
+    (D18 ask 9), comes back unchanged. The line's artists are its active links' artists, as
+    Credit picks reads them; the built flag and each name's links are read once per run.
+    """
+
+    def __init__(self, ports: SongPerformances, links: LogNameLinkService) -> None:
+        self._reads = ports.reads
+        self._links = links
+        self._built: bool | None = None
+        self._artists: dict[UUID, frozenset[str]] = {}
+
+    def settle(
+        self, result: IdentityMatchResult, identity: BroadcastTrackIdentity, artist: BroadcastArtist
+    ) -> IdentityMatchResult:
+        if result.status != MatchStatus.AUTO_MATCHED or result.library_file_id is None:
+            return result
+        line_artists = self._line_artists(artist)
+        if not line_artists or not self._performances_built():
+            return result
+        work = self._reads.work_of_file(result.library_file_id)
+        credited = {a for p in (work.performances if work else ()) for a in p.artists}
+        primary_of = self._reads.primaries(line_artists | credited)
+        answer = performance_for_match(
+            line_artists, title_version_text(identity.original_title), work, primary_of
+        )
+        if answer.outcome == MatchPerformanceOutcome.STORE:
+            return replace(result, performance_id=answer.performance_id)
+        if answer.outcome == MatchPerformanceOutcome.REVIEW:
+            return replace(
+                result,
+                status=MatchStatus.NEEDS_REVIEW,
+                reason_code=ReasonCode.NO_PERFORMANCE_BY_PERFORMER,
+                reason_detail=format_no_performance_by_performer(result.confidence_score),
+            )
+        return result
+
+    def _performances_built(self) -> bool:
+        if self._built is None:
+            self._built = self._reads.performances_built()
+        return self._built
+
+    def _line_artists(self, artist: BroadcastArtist) -> frozenset[str]:
+        if artist.id not in self._artists:
+            self._artists[artist.id] = frozenset(
+                link.artist_id for link in self._links.tier1_links(artist.id)
+            )
+        return self._artists[artist.id]
+
+
 class IdentityMatchingEngine:
     """Iterates strategies in order; returns first non-None result.
 
@@ -974,6 +1049,12 @@ class IdentityMatchingRepos:
     # The not-an-artist list (phase 1c, C7): no line of a listed name is decided
     # (lines_to_match). None: nothing is listed; the task and the dry run pass it.
     placeholders: LogNamePlaceholderRepository | None = None
+    # A new automatic match's performance (phase 4.3 PR 2b, SPEC S3; AUD-R122). None: no
+    # performance is asked or stored, as before; the task and the matching dry run pass
+    # PgSongPerformanceRepository (tests/services/test_song_performance_wiring.py). It comes
+    # before song_candidates, which 2a's locked wiring test keeps last (every build is by
+    # keyword).
+    song_performances: SongPerformances | None = None
     # The one song-candidate rule's reads (phase 4.3 PR 2a, SPEC S1): Tier 1's candidates. None:
     # the rule is composed from the ports above (no credits, no merges); the task and both dry
     # runs pass PgSongCandidateRepository (tests/services/test_song_ports_wiring.py).
@@ -1035,10 +1116,18 @@ def build_identity_engine(inputs: IdentityEngineInputs) -> SongEngines:
         if trial_title_score is not None
         else None
     )
+    performances = (
+        None
+        if repos.song_performances is None or repos.link_repo is None
+        else MatchPerformanceStep(
+            repos.song_performances, LogNameLinkService(repos.link_repo, repos.catalog_repo)
+        )
+    )
     return SongEngines(
         today=IdentityMatchingEngine([mbid_path, fuzzy_fallback]),
         trial=trial,
         recording_search=inputs.recording_search,
+        performances=performances,
     )
 
 
@@ -1094,13 +1183,18 @@ class SongEngines:
     # Step B's search, one per run: the MusicBrainz cut-off counts this run's songs only
     # (AUD-R028, D16). In trial mode both chains share it, and it remembers its answers.
     recording_search: RecordingSearch
+    # S3 (phase 4.3 PR 2b): a new automatic match's performance. None: none is asked.
+    performances: MatchPerformanceStep | None = None
 
     def resolve(
         self, identity: BroadcastTrackIdentity, artist: BroadcastArtist
     ) -> IdentityMatchResult | None:
         """Today's result for the song or, in trial mode, the trial_result of both chains,
         held for review if it would auto-match a song of an auto_rejected or manual_rejected
-        name (R-1, ``hold_name_rejected``).
+        name (R-1, ``hold_name_rejected``). Last, an automatic match of a linked name takes
+        its performance, or goes to review when its act has none (S3,
+        ``MatchPerformanceStep``), so trial mode compares both scorers as before and S3 sees
+        only what both would auto-match.
 
         Raises MusicBrainzUnavailableError when either chain's Step B cannot reach
         MusicBrainz, so the song is deferred whole (AUD-R028), even when today's chain alone
@@ -1110,10 +1204,17 @@ class SongEngines:
         if today is None:
             return None
         if self.trial is None:
-            return hold_name_rejected(today, artist.match_status)
+            return self._settle(hold_name_rejected(today, artist.match_status), identity, artist)
         trial = self.trial.resolve(identity, artist)
         combined = today if trial is None else trial_result(today, trial)
-        return hold_name_rejected(combined, artist.match_status)
+        return self._settle(hold_name_rejected(combined, artist.match_status), identity, artist)
+
+    def _settle(
+        self, result: IdentityMatchResult, identity: BroadcastTrackIdentity, artist: BroadcastArtist
+    ) -> IdentityMatchResult:
+        if self.performances is None:
+            return result
+        return self.performances.settle(result, identity, artist)
 
 
 def build_song_engines(
@@ -1246,8 +1347,7 @@ def match_identities_for_playlist(
         # a row would let _release_matches pull the song back into review when its file is
         # deleted, and would count as a suggestion for a missing file.
         shown = result.library_file_id is not None and result.status != MatchStatus.AUTO_REJECTED
-        song_matches.record_result(
-            identity.id,
+        suggestion = (
             Match(
                 id=uuid4(),
                 identity_id=identity.id,
@@ -1256,8 +1356,19 @@ def match_identities_for_playlist(
                 match_tier=result.tier,
             )
             if shown
-            else None,
+            else None
         )
+        song_matches.record_result(identity.id, suggestion)
+        # S3 (phase 4.3 PR 2b, D18 ask 7): an automatic match stores its credit's performance
+        # at once, its preferred copy given first (3a S5), in the same transaction.
+        if (
+            suggestion is not None
+            and result.performance_id is not None
+            and result.status == MatchStatus.AUTO_MATCHED
+            and repos.song_performances is not None
+        ):
+            give_preferred_copy(result.performance_id, repos.song_performances.performances)
+            song_matches.store_performance(suggestion.id, result.performance_id)
 
         if result.status == MatchStatus.AUTO_MATCHED:
             auto_matched += 1

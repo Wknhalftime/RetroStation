@@ -825,6 +825,19 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   preferred copy first. A row stale when read or applied (its line re-resolved, its
   performance gone, on another work or now the default) is left out of the lists and the count
   and never applied. The page is reached from Library Status (D7).
+- **New automatic matches (phase 4.3 PR 2b; SPEC S3, E3, D6, D18; AUD-R122).** Song matching
+  asks `choose_performance` when it auto-matches a line of a name with an active link
+  (`MatchPerformanceStep`, after the trial and the R-1 hold; the rules are
+  `domain/match_performance.py`), reading the work's performances and default with Credit
+  picks' own SQL (`PgSongPerformanceRepository`, `IdentityMatchingRepos.song_performances`). A
+  `credit` or `shared_artist` answer is stored on the new match at once, its preferred copy
+  given first, through `SongMatchService` (no Apply: Lance, "Play it right away"); `default`
+  stores nothing. `no_performer`, and a tie or a version-titled line whose default shares no
+  artist with the line, go to `needs_review` / `NO_PERFORMANCE_BY_PERFORMER` with the file
+  kept (M21: never another act's cover); with the act's own default they take the normal path,
+  and a matched version line waits for the proposals task's Version lines. A file with no work,
+  or a work with no performances, goes to the same review; a work with no master stores
+  nothing. Unlinked names (E5) and every line before the build's marker are not asked.
 - **Rollbacks.** `rollback_0052_credit_picks.sql` puts back 0050's view and drops the table;
   `rollback_0051_performances.sql` undoes 0052 first (idempotently), since the view and the
   proposals depend on what 0051 adds.
@@ -1214,7 +1227,7 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
 
 | column / predicate | written by | read by |
 |---|---|---|
-| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` or `manual_rejected` is written `needs_review` / NAME_REJECTED, phase 4.3 R-1, and a re-check leaves it in review while its name is not matched; a rewind to `pending` clears the reason, while Reject Artist leaves it on an `auto_rejected` song, a hand approve on a `manual_matched` one, and deleting a held song's missing file on the held song, `release_to_review`), review UI, re-check rewind, the artist stage's rewind on a link (songs, D13, AUD-R121), migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
+| `broadcast_artists` / `track_identities.match_status` (+ `reason_code` DEFERRED_RETRY, MB_UNAVAILABLE, LINK_REJECTED, LINK_SUGGESTED, LINK_REMOVED, NAME_REJECTED, NO_PERFORMANCE_BY_PERFORMER) | ingest, matchers (an artist's status from its links through `LogNameLinkService`, C36: a match held back on a rejected link is `needs_review` / LINK_REJECTED, phase 1b S4; a name the linker suggests links for is LINK_SUGGESTED, phase 1c S4; DEFERRED_RETRY is left only on rows the retired artist matcher wrote, until D8's reset reopens them, AUD-R116; a song the run would auto-match while its name is `auto_rejected` or `manual_rejected` is written `needs_review` / NAME_REJECTED, phase 4.3 R-1, and a re-check leaves it in review while its name is not matched; a rewind to `pending` clears the reason, while Reject Artist leaves it on an `auto_rejected` song, a hand approve on a `manual_matched` one, and deleting a held song's missing file on the held song, `release_to_review`), review UI, re-check rewind, the artist stage's rewind on a link (songs, D13, AUD-R121), song matching's performance check (a linked name's automatic match whose act has no performance that plays by itself is `needs_review` / NO_PERFORMANCE_BY_PERFORMER, phase 4.3 PR 2b, AUD-R122), migrations 0036 (once, AUD-R025) and 0045 (once, AUD-R039) | artist / identity matching; the re-check rewinds every MB_UNAVAILABLE song (AUD-R028, extended by AUD-R042) |
 | `track_identities.rejected_file_ids` | Reject / Unmatch (API), library_files.merge_into | song matching skips those files and their current works |
 | `library_files.indexed_at` / `missing_since` after the newest COMPLETED `matching_recheck` run's `started_at` (`progress_tracking`) | scan / watcher upsert and relocate (`indexed_at` moves only for a new, back-from-missing or size/mtime-changed file, AUD-R023 D11), `mark_missing` | targeted re-check (`rematch_undecided_task`) |
 | `library_files.audio_hash IS NULL` | scan / watcher upsert | hash backfill, cue analysis |

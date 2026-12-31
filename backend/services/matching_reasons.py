@@ -99,6 +99,12 @@ def format_rejected_file_on_record(score: float) -> str:
     return f"Score {_round_half_up(score)}% — a file was rejected for this song, check this one"
 
 
+def format_no_performance_by_performer(score: float) -> str:
+    # The line's act has no performance of the matched work that plays by itself (phase 4.3 PR
+    # 2b, SPEC S3, E3, D6, D18; M21: never another act's cover): the curator decides it.
+    return f"Score {_round_half_up(score)}% — no recording by this artist, check the performer"
+
+
 def format_link_rejected(artist_name: str) -> str:
     # The matcher's match is held back (phase 1b S4, C19): the curator rejected this link, so
     # the name waits in review for them instead of being matched again.

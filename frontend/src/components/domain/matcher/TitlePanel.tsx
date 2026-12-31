@@ -451,6 +451,13 @@ interface ReviewCardProps {
 // The chip says these in words; printing the raw code would only repeat it.
 const CODES_SAID_BY_CHIP = new Set(["USER_UNMATCHED"]);
 
+// Reason codes said in words when the row has no detail of its own.
+const SONG_REASON_LABELS: Record<string, string> = {
+  // Phase 4.3 PR 2b (SPEC S3, D6, D18): the line's act has no recording of the work that plays
+  // by itself (M21: never another act's cover).
+  NO_PERFORMANCE_BY_PERFORMER: "No recording by this artist: check the performer",
+};
+
 function ReviewCard({ identity, isPending, onApprove, onReject, onFileSearch }: ReviewCardProps) {
   const chip = reviewChipFor(identity);
   const Icon = chip.Icon;
@@ -470,6 +477,7 @@ function ReviewCard({ identity, isPending, onApprove, onReject, onFileSearch }: 
   }
   const reasonText =
     identity.reason_detail ||
+    SONG_REASON_LABELS[identity.reason_code ?? ""] ||
     (CODES_SAID_BY_CHIP.has(identity.reason_code ?? "") ? null : identity.reason_code);
   // Reject applies to a song in review; an out-of-review song's old suggestion is not
   // rejectable (the API answers 409).
