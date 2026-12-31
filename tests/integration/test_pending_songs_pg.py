@@ -3,6 +3,11 @@
 Each pending song of the playlist comes back once, however often it was played, and without
 its embedding: matching never reads the vector (AUD-R020), and loading it cost a sort of the
 1024-dim column plus a Python parse per song (profile 2026-10-18).
+
+They come back in one fixed order: by first play in the playlist, then by id. Without an ORDER
+BY, PostgreSQL returned them in whatever order the table held them, which any UPDATE of a song
+changes. The order tests insert the songs in another order than the one they expect, so a read
+in table order fails them.
 """
 
 from __future__ import annotations
@@ -33,13 +38,15 @@ from backend.domain.enums import MatchStatus, MatchTier
 _START = datetime(2001, 3, 15, 12, 0, tzinfo=UTC)
 
 
-def _song(conn: psycopg.Connection[Any], title: str) -> BroadcastTrackIdentity:
+def _song(
+    conn: psycopg.Connection[Any], title: str, song_id: UUID | None = None
+) -> BroadcastTrackIdentity:
     artist = PgBroadcastArtistRepository(conn).upsert(
         BroadcastArtist(id=uuid4(), original_name="ABBA", normalized_name=f"abba-{uuid4().hex}")
     )
     return PgBroadcastTrackIdentityRepository(conn).upsert(
         BroadcastTrackIdentity(
-            id=uuid4(),
+            id=song_id or uuid4(),
             broadcast_artist_id=artist.id,
             original_title=title,
             normalized_title=title.lower(),
@@ -115,3 +122,61 @@ def test_a_pending_song_comes_back_whole_but_without_its_embedding(migrated_db: 
 
         assert pending.embedding is None
         assert pending == BroadcastTrackIdentity(**{**vars(stored), "embedding": None})
+
+
+def test_songs_come_back_in_the_order_they_were_first_played(migrated_db: str) -> None:
+    with psycopg.connect(migrated_db, row_factory=dict_row) as conn:
+        playlist_id = _playlist(conn)
+        third, first, second = (
+            _song(conn, "Waterloo"),
+            _song(conn, "Fernando"),
+            _song(conn, "Chiquitita"),
+        )
+        _play(conn, playlist_id, third.id, 2)
+        _play(conn, playlist_id, second.id, 1)
+        _play(conn, playlist_id, first.id, 3)  # a repeat: its first play is the one that counts
+        _play(conn, playlist_id, first.id, 0)
+
+        pending = PgBroadcastTrackIdentityRepository(conn).get_pending_for_playlist(playlist_id)
+
+        assert [p.id for p in pending] == [first.id, second.id, third.id]
+
+
+def test_a_play_in_another_playlist_does_not_change_the_order(migrated_db: str) -> None:
+    with psycopg.connect(migrated_db, row_factory=dict_row) as conn:
+        playlist_id, other_playlist_id = _playlist(conn), _playlist(conn)
+        second, first = _song(conn, "Waterloo"), _song(conn, "Fernando")
+        _play(conn, other_playlist_id, second.id, 0)
+        _play(conn, playlist_id, first.id, 1)
+        _play(conn, playlist_id, second.id, 2)
+
+        pending = PgBroadcastTrackIdentityRepository(conn).get_pending_for_playlist(playlist_id)
+
+        assert [p.id for p in pending] == [first.id, second.id]
+
+
+def test_songs_first_played_at_the_same_time_come_back_by_id(migrated_db: str) -> None:
+    with psycopg.connect(migrated_db, row_factory=dict_row) as conn:
+        playlist_id = _playlist(conn)
+        low, middle, high = sorted(uuid4() for _ in range(3))
+        for title, song_id in (("Waterloo", high), ("Fernando", low), ("Chiquitita", middle)):
+            _play(conn, playlist_id, _song(conn, title, song_id).id, 0)
+
+        pending = PgBroadcastTrackIdentityRepository(conn).get_pending_for_playlist(playlist_id)
+
+        assert [p.id for p in pending] == [low, middle, high]
+
+
+def test_rewriting_a_song_does_not_change_the_order(migrated_db: str) -> None:
+    """An UPDATE moves the row within the table; a re-check rewinds songs this way."""
+    with psycopg.connect(migrated_db, row_factory=dict_row) as conn:
+        repo = PgBroadcastTrackIdentityRepository(conn)
+        playlist_id = _playlist(conn)
+        songs = [_song(conn, title) for title in ("Waterloo", "Fernando", "Chiquitita")]
+        for minute, song in enumerate(songs):
+            _play(conn, playlist_id, song.id, minute)
+        repo.update_match_status(songs[0].id, MatchStatus.PENDING, None)
+
+        pending = repo.get_pending_for_playlist(playlist_id)
+
+        assert [p.id for p in pending] == [song.id for song in songs]

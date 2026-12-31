@@ -25,6 +25,9 @@ class BroadcastTrackIdentityRepository(ABC):
     def get_pending_for_playlist(self, playlist_id: UUID) -> list[BroadcastTrackIdentity]:
         """Identities linked to this playlist's events with match_status=PENDING, each once.
 
+        In the order they were first played in this playlist, ties by id. (The fake keeps no play
+        times: it returns them in the order they were added.)
+
         Their embedding is not loaded (None): matching never reads it (AUD-R020)."""
         ...
 
