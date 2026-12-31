@@ -12,6 +12,16 @@
 - Dev dependencies (pytest, mypy, ruff) are in [project.optional-dependencies] dev
 - Worktree venvs: run `uv sync --all-extras` (not just `uv sync`) to install dev dependencies
 
+# Cloud Sessions
+Only when `CLAUDE_CODE_REMOTE` is `true` (a Claude cloud VM, Linux); skip this on the PC.
+- Use the `RetroStation` cloud environment: its setup script installs pgvector and ffmpeg and
+  creates the `retrostation_test` database, and it sets `DATABASE_URL`
+- Before running tests, in every session: `service postgresql start` (the VM keeps the database
+  files, not the running server)
+- Before the first Python command: `uv sync --all-extras`; before the first frontend command:
+  `npm ci` in frontend/
+- If one of these fails, report it; do not skip the database tests silently
+
 # Architecture
 - Read ARCHITECTURE.md (repo root) before changing backend code. If the code and the note
   disagree, fix one of them in the same PR. Background jobs are a command pipeline (AUD-R015).
