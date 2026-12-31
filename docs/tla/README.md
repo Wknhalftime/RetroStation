@@ -7,6 +7,7 @@ updates the spec in the same PR (the same rule as `ARCHITECTURE.md`).
 | Spec | Models | Rulings |
 |---|---|---|
 | [MatchingStatus.tla](MatchingStatus.tla) | song `match_status`: curator (API) vs. Huey worker(s) | AUD-R015, R017, R018/R021, R029; #264 |
+| [ClickRecheck.tla](ClickRecheck.tla) | the re-check a hand link, a Merge or an Unmerge queues, against a matching run that read the old links | AUD-R017, R022, R123 |
 | [MBPacing.tla](MBPacing.tla) | MusicBrainz request pacing: `mb_clock.wait_turn` + `mb_client._fetch`, API and worker | AUD-R102, R104 |
 
 ## MatchingStatus models

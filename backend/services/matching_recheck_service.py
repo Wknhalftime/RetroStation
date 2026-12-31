@@ -17,6 +17,7 @@ from uuid import UUID
 
 from backend.domain.enums import RecheckScope
 from backend.repositories.artist_linking import ArtistLinkingRepository
+from backend.repositories.artist_wave import ArtistWaveRepository
 from backend.repositories.broadcast_artists import BroadcastArtistRepository
 from backend.repositories.broadcast_track_identities import BroadcastTrackIdentityRepository
 from backend.repositories.library_files import LibraryFileRepository
@@ -35,6 +36,8 @@ def recheck_names(
     watermark: datetime | None,
     library_files: LibraryFileRepository,
     artist_linking: ArtistLinkingRepository,
+    *,
+    wave: ArtistWaveRepository | None = None,
 ) -> set[str] | None:
     """The normalized artist names in this re-check's wave; None means every undecided item.
 
@@ -42,11 +45,16 @@ def recheck_names(
     wave is the artists of files indexed or gone missing after the watermark, plus the artists
     linked to a MusicBrainz ID after it (AUD-R026, D15), so their undecided songs are re-scored
     against the new MBID, even when a later run linked them.
+
+    With *wave*, it also takes the names those changes reach through artists: by tag or credit,
+    merge group and active link, and by a proposed file (phase 4.4 PR 1, C28, AUD-R123). The
+    re-check task always passes it.
     """
     if scope is RecheckScope.ALL or watermark is None:
         return None
     changed = library_files.normalized_artist_names_changed_since(watermark)
-    return changed | artist_linking.normalized_names_linked_since(watermark)
+    names = changed | artist_linking.normalized_names_linked_since(watermark)
+    return names if wave is None else names | wave.names_reaching_changes_since(watermark)
 
 
 def rewind_wave(

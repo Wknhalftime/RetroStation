@@ -15,6 +15,7 @@ from backend.db.repositories.artist_merges import PgArtistMergeRepository
 from backend.db.repositories.artist_names import PgArtistNameRepository
 from backend.db.repositories.artist_resolution import PgArtistResolutionRepository
 from backend.db.repositories.artist_tag_files import PgArtistTagFilesRepository
+from backend.db.repositories.artist_wave import PgArtistWaveRepository
 from backend.db.repositories.artists import PgArtistRepository
 from backend.db.repositories.broadcast_artists import PgBroadcastArtistRepository
 from backend.db.repositories.broadcast_days import PgBroadcastDayRepository
@@ -236,6 +237,7 @@ class RepositoryFactory:
         self.artist_credit_files = PgArtistCreditFilesRepository(conn)
         self.artist_names = PgArtistNameRepository(conn)
         self.artist_merges = PgArtistMergeRepository(conn)
+        self.artist_wave = PgArtistWaveRepository(conn)
         self.version_entries = PgVersionEntryRepository(conn)
         self.song_decisions = PgSongDecisionRepository(conn)
         self.performances = PgPerformanceRepository(conn)

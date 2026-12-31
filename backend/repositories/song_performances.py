@@ -25,7 +25,8 @@ class SongPerformanceRepository(ABC):
     def work_of_file(self, file_id: UUID) -> WorkCredits | None:
         """The file's work (its own, else its recording's) with the work's performances and
         its stored master's performance as the default (None without a master); None: the file
-        has no work. Song matching replaces that default with its main-copy pick's (D19)."""
+        has no work. Song matching replaces that default with its main-copy pick's (D19), only
+        for the file's own work: one reached only through the recording keeps the stored one."""
         ...
 
     @abstractmethod
