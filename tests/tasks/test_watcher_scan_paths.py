@@ -208,14 +208,14 @@ def test_one_files_expected_failure_leaves_it_for_the_next_visit(
 ) -> None:
     rig.stage(JAZZ)
     files = [rig.add_file(f"{JAZZ}/{t}.flac", title=t) for t in ("Kiss", "Cream", "1999")]
-    group = library_watcher_tasks.assign_work
+    group = library_scan_tasks.assign_work
 
     def group_all_but_cream(file: LibraryFile, **repos: object) -> object:
         if file.audio.track_title == "Cream":
             raise error
         return group(file, **repos)  # type: ignore[arg-type]
 
-    monkeypatch.setattr(library_watcher_tasks, "assign_work", group_all_but_cream)
+    monkeypatch.setattr(library_scan_tasks, "assign_work", group_all_but_cream)
 
     rig.run(JAZZ)
 
@@ -233,7 +233,7 @@ def test_a_logic_bug_while_grouping_fails_the_scan(
     def broken(_file: LibraryFile, **_repos: object) -> object:
         raise KeyError("no such field")
 
-    monkeypatch.setattr(library_watcher_tasks, "assign_work", broken)
+    monkeypatch.setattr(library_scan_tasks, "assign_work", broken)
 
     with pytest.raises(KeyError, match="no such field"):
         rig.run(JAZZ)
