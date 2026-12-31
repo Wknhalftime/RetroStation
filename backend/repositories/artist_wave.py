@@ -26,6 +26,8 @@ class ArtistWaveRepository(ABC):
         Known gaps; Re-run Matching covers each:
 
         - a song tied against a retagged file of another work, while it shows neither;
+        - a song showing another copy of a work the retagged file has since left: only the file's
+          work as it is now is looked up;
         - a missing file purged before the wave runs;
         - a file whose work changed with no new ``indexed_at``: ``update_work_id``,
           ``move_files_of_works`` and the missing-file remap leave it as it was;

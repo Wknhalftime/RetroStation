@@ -155,7 +155,9 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
 - Readers: Tier 1 of song matching (every active link since phase 4.3 PR 2a, below; manual
   first, then strength, then the oldest; the MBID is the linked artist's current one; a name
   with only suggestions has none), the re-check wave's linked names
-  (`normalized_names_linked_since`), the works merge, which keeps a local artist a link in any
+  (`normalized_names_linked_since`), `ArtistWaveRepository` (active links: the names a change
+  reaches through artists, for the wave, and those a Merge or Unmerge may change, AUD-R123), the
+  works merge, which keeps a local artist a link in any
   state points at (AUD-R035, which changes AUD-R004), and the Resolution Center queue's
   candidates (the suggested links, phase 1c S8).
 - **One song-candidate rule** (phase 4.3 PR 2a; S1, S2, S7; AUD-R121). A matched name's songs
@@ -282,7 +284,9 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
     with all the name's songs, until a re-check whose wave includes the name rewinds it and
     Tier 1 decides it: the next Re-run Matching; a changed re-check after a file of the name
     was indexed or went missing, or after the local-artist linker gave its catalog artist an
-    MBID; or the cache fill's re-check of the name.
+    MBID, or whose changes reach the name through an artist (AUD-R123); the re-check a Merge or
+    Unmerge of an artist it is linked to queues (AUD-R123); or the cache fill's re-check of the
+    name.
   - The name itself is not held. A re-check still rewinds an `auto_rejected` name to
     `pending` (`ARTIST_UNDECIDED_STATUSES`), the linker decides it, and its other songs are
     then decided as for any name. A `manual_rejected` name is never rewound, so a new song of
@@ -1382,7 +1386,8 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   ones with an active link into either group and a `pending`, `needs_review` or `auto_rejected`
   song, read after the commit, so a run that starts in between is not missed; with none, nothing is
   queued. The job reads the names again and leaves out any no longer matched, so a Reject or Unmatch
-  made since stands; puts the others' `needs_review` and `auto_rejected` songs back to `pending`
+  committed before that read stands (one that lands between the read and the rewind, milliseconds
+  later, has its undecided songs matched again, as Re-run Matching would do); puts the others' `needs_review` and `auto_rejected` songs back to `pending`
   (`rewind_on_link`: never a matched or hand-rejected song, nor a listed name's); commits; and
   queues `identity_matching_task` for each playlist with a pending song of them. It rests on at most
   one task running at a time against the database (AUD-R017), not on the queue's order: a run that

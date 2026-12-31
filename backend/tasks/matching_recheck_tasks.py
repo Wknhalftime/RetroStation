@@ -238,9 +238,10 @@ def recheck_linked_songs_task(name_ids: list[str]) -> None:
     refuses, leaves its songs as they are until Re-run Matching (accepted, E5).
 
     Only names still auto_matched or manual_matched are rewound, read again here, so a Reject or
-    Unmatch made since the click stands. Matched and hand-rejected songs are never touched
-    (``rewind_on_link``), nor is a listed name's song. ``rematch_names_task`` won't do: it
-    rewinds hand-rejected songs and undecided names too.
+    Unmatch committed before that read stands. One that lands between the read and the rewind has
+    its undecided songs matched again, as Re-run Matching would do (accepted). Matched and
+    hand-rejected songs are never touched (``rewind_on_link``), nor is a listed name's song.
+    ``rematch_names_task`` won't do: it rewinds hand-rejected songs and undecided names too.
     """
     settings = get_settings()
     with (
