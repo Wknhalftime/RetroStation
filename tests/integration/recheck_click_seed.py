@@ -30,7 +30,6 @@ from backend.db.repositories.broadcast_track_identities import PgBroadcastTrackI
 from backend.domain.catalog import Artist
 from backend.domain.enums import MatchStatus
 from backend.services.normalization import normalize_artist
-from backend.tasks import matching_recheck_tasks
 from backend.tasks.huey_app import huey
 from tests.candidate_seed_pg import PgCandidateWorld
 
@@ -51,6 +50,9 @@ UNDECIDED = (MatchStatus.PENDING, MatchStatus.NEEDS_REVIEW, MatchStatus.AUTO_REJ
 
 def the_job() -> Any:
     """The re-check job's Huey task; a plain failure, not an ImportError, while it is missing."""
+    # Here, after the Huey app: importing this module first is a circular import.
+    from backend.tasks import matching_recheck_tasks
+
     task = getattr(matching_recheck_tasks, JOB, None)
     assert task is not None, f"backend.tasks.matching_recheck_tasks has no {JOB}"
     return task

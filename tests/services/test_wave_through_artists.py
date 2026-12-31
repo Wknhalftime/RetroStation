@@ -13,12 +13,14 @@ from __future__ import annotations
 import ast
 import inspect
 from datetime import UTC, datetime
+from pathlib import Path
 from typing import Any
 
 from backend.domain.enums import RecheckScope
 from backend.services.matching_recheck_service import recheck_names
-from backend.tasks import matching_recheck_tasks
 
+# Read as text: importing the task module before the Huey app is a circular import.
+TASK_MODULE = Path(__file__).resolve().parents[2] / "backend/tasks/matching_recheck_tasks.py"
 T0 = datetime(2026, 12, 1, 12, 0, tzinfo=UTC)
 
 
@@ -86,7 +88,7 @@ def test_a_recheck_of_everything_never_reads_the_wave() -> None:
 
 def test_the_task_always_passes_the_wave() -> None:
     """Every call of ``recheck_names`` in the task module names it, and never as None."""
-    tree = ast.parse(inspect.getsource(matching_recheck_tasks))
+    tree = ast.parse(TASK_MODULE.read_text(encoding="utf-8"))
     calls = [
         node
         for node in ast.walk(tree)
