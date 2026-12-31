@@ -25,6 +25,7 @@ type Conn = psycopg.Connection[DictRow]
 _VERSIONS = (VersionType.ORIGINAL, VersionType.REMASTER, VersionType.LIVE)
 
 WORK = "work-poison"
+ELSEWHERE = "work-elsewhere"
 ALICE = "ALICE"
 CAROL = "CAROL"
 DAVE = "DAVE"
@@ -40,6 +41,7 @@ class MasterWorld(PgCandidateWorld):
         self.work = WORK
         self._work(WORK)
         self._recordings = 0
+        self._elsewhere = False
 
     # --- building -------------------------------------------------------------------------------
 
@@ -78,6 +80,13 @@ class MasterWorld(PgCandidateWorld):
                 (recording_id, file_id),
             )
         return file_id
+
+    def elsewhere(self, artist_name: str) -> UUID:
+        """A present "Poison" file of another work, "work-elsewhere"."""
+        if not self._elsewhere:
+            self._work(ELSEWHERE)
+            self._elsewhere = True
+        return self.file(artist_name, work=ELSEWHERE)
 
     def perform(self, *credit: Artist, files: list[UUID]) -> UUID:
         """A performance of the work holding *files*, credited to *credit*."""

@@ -264,6 +264,26 @@ def test_a_missing_master_is_replaced_before_s3_answers(
     assert world.plays(song) == {(own, "performance")}
 
 
+def test_an_automatic_master_outside_the_work_is_replaced_from_the_works_own_files(
+    world: MasterWorld, run_task: Callable[[], None]
+) -> None:
+    """The work's automatic master points at a present file of another work. It is not this
+    work's main copy, so a new one is picked from the work's own files (Alice's FLAC): the line
+    plays its own work. Today the master is left pointing at the other work's file, which the
+    line then plays."""
+    own = world.copy(ALICE, fmt="flac")
+    world.perform(world.alice, files=[own])
+    elsewhere = world.elsewhere(CAROL)
+    world.set_master(elsewhere)
+    song = world.song(world.linked_name(world.alice))
+
+    run_task()
+
+    assert world.outcome(song) == AUTO
+    assert world.master() == (own, "auto")
+    assert world.plays(song) == {(own, "master")}
+
+
 @pytest.mark.parametrize("why", ["unlinked", "not-built"])
 def test_a_new_match_not_asked_by_s3_still_gets_a_master(
     world: MasterWorld, run_task: Callable[[], None], why: str
@@ -373,8 +393,8 @@ def test_the_run_logs_once_that_performances_are_not_built(
     own = world.copy(ALICE, fmt="flac")
     world.perform(world.alice, files=[own])
     world.set_master(own)
-    world.song(world.linked_name(world.alice))
-    world.song(world.linked_name(world.alice, spelling="ALICE AGAIN"))
+    first = world.song(world.linked_name(world.alice))
+    second = world.song(world.linked_name(world.alice, spelling="ALICE AGAIN"))
     world.file("ALICE AGAIN", work=world.work)
     if not built:
         world.conn.execute("DELETE FROM user_settings")
@@ -382,6 +402,9 @@ def test_the_run_logs_once_that_performances_are_not_built(
     with capture_logs() as logs:
         run_task()
 
+    # Both lines reached S3's gate, and the capture sees the task's own events.
+    assert (world.outcome(first), world.outcome(second)) == (AUTO, AUTO)
+    assert any(entry.get("event") == "identity_matching_complete" for entry in logs)
     waiting = [entry for entry in logs if entry.get("event") == WAITING]
     if built:
         assert waiting == []
