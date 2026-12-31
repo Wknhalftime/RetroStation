@@ -228,9 +228,9 @@ def test_the_job_reopens_undecided_songs_only(world: ClickWorld, name_status: Ma
     job = the_job()
     name = world.name("ALICE", name_status)
     world.link(name, world.band)
-    listed = world.name("VARIOUS", MatchStatus.AUTO_MATCHED)
+    listed = world.name("NOT AN ACT", MatchStatus.AUTO_MATCHED)
     world.link(listed, world.band)
-    world.list_not_an_artist("VARIOUS")
+    world.list_not_an_artist("NOT AN ACT")
     songs = {status: world.line(name, f"Song {status.value}", status) for status in MatchStatus}
     listed_songs = [
         world.line(listed, f"Song {status.value}", status)
