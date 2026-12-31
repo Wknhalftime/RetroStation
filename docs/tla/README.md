@@ -60,6 +60,42 @@ fakes-based test (`tests/services/test_stale_artist_link_read.py`, branch
 name path, the song the run read before the link ends in review, where the link's Step A would
 auto-match it, and the link's job skips it.
 
+## ClickRecheck models
+
+A matching run reads what a log name reaches once and commits at the end, so it can store results
+scored on the old links after a click has changed them. `NoStaleSong` says the job the click queues
+(`recheck_linked_songs_task`) heals that: once the queue has drained, no song is pending, and no
+undecided song has a result scored on the old links. Every config has one name with two songs, and
+checks `TypeOK` and `NoStaleSong`.
+
+| Config | Click | Workers | Job queued | Killed | TLC result (2026-12-31) |
+|---|---|---|---|---|---|
+| `MC_click_merge.cfg` | Merge or Unmerge | 1 | yes | a run may be | holds (106 distinct states) |
+| `MC_click_link.cfg` | hand link | 1 | yes | a run may be | holds (139) |
+| `MC_click_merge_nojob.cfg` | Merge or Unmerge | 1 | no | none | negative control: `NoStaleSong` fails |
+| `MC_click_link_nojob.cfg` | hand link | 1 | no | none | negative control: `NoStaleSong` fails |
+| `MC_click_merge_w2.cfg` | Merge or Unmerge | 2 | yes | none | negative control: `NoStaleSong` fails |
+| `MC_click_link_w2.cfg` | hand link | 2 | yes | none | negative control: `NoStaleSong` fails |
+| `MC_click_merge_job_dies.cfg` | Merge or Unmerge | 1 | yes | the job may be | `NoStaleSong` fails: the accepted gap |
+| `MC_click_link_job_dies.cfg` | hand link | 1 | yes | the job may be | `NoStaleSong` fails: the accepted gap |
+
+What the runs show:
+
+- **Without the job, a click can leave stale results.** The run reads the old links, the click
+  commits, and the run commits what it scored on them. A hand link's own rewind and its own run
+  don't help: the rewind came before the run committed, and the second run finds nothing pending.
+- **The job needs one task at a time (AUD-R017).** With two workers the job runs while the first
+  run's results are still uncommitted, so it finds no undecided song to put back.
+- **A killed job leaves its songs stale** until Re-run Matching (accepted, AUD-R123). A killed run
+  does not.
+
+Vacuity: on scratch copies of the two passing configs, `NoOldAutoMatch` ("no automatic match was
+made on the old links") fails, so they do reach a result scored on the old links. Such a match
+stays, which AUD-R123 accepts.
+
+Not modelled: Reject and Unmatch, songs on more than one playlist, and a job the queue refuses
+(`_nojob` shows the same outcome).
+
 ## MBPacing models
 
 MusicBrainz counts a request when it arrives, and limits each IP to "(on average) 1 request per
