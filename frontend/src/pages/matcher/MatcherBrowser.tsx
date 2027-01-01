@@ -523,7 +523,8 @@ export function MatcherBrowser() {
             onPick={setPickedName}
             hidden={hidden}
           />
-          <div className="flex min-w-0 flex-1 flex-col gap-4">
+          {/* The list is long and the page scrolls: the panels stay in view beside it. */}
+          <div className="sticky top-4 flex max-h-[calc(100vh-2rem)] min-w-0 flex-1 flex-col gap-4 self-start overflow-y-auto">
             {panels ?? (
               <div className="flex flex-1 items-center justify-center rounded-lg border border-dashed border-gray-300 p-12 text-center">
                 {detail.isError ? (
