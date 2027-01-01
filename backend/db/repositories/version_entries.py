@@ -78,18 +78,19 @@ plays AS (
 ),
 firsts AS (
     -- Each line's first play, looked up through the line's own plays (play_events by
-    -- identity), then the earliest of the text's lines.
+    -- identity), then the earliest of the text's lines. OFFSET 0 fences those plays: without it
+    -- the planner walks the whole play log by played_at to each line's first play.
     SELECT DISTINCT ON (l.work_id, l.version_text)
            l.work_id, l.version_text,
            (f.played_at AT TIME ZONE 'UTC')::date AS first_seen, f.call_letters AS first_station
       FROM lines l
      CROSS JOIN LATERAL (
-           SELECT pe.played_at, s.call_letters
-             FROM play_events pe
-             JOIN playlists p ON p.id = pe.playlist_id
+           SELECT own.played_at, s.call_letters
+             FROM (SELECT pe.playlist_id, pe.played_at FROM play_events pe
+                    WHERE pe.identity_id = l.identity_id OFFSET 0) own
+             JOIN playlists p ON p.id = own.playlist_id
              JOIN stations s ON s.id = p.station_id
-            WHERE pe.identity_id = l.identity_id
-            ORDER BY pe.played_at, s.call_letters
+            ORDER BY own.played_at, s.call_letters
             LIMIT 1) f
      ORDER BY l.work_id, l.version_text, f.played_at, f.call_letters
 )
