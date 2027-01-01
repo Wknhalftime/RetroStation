@@ -419,17 +419,24 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   adapter `AsyncNamesByArtistReader` (`db/repositories/names_by_artist.py`), wired by
   `get_names_by_artist_reader`. Each list is one statement, its totals beside its page. Plays come
   from `station_identity_plays`, not `play_events`, whose count took 0.83 s a list on a test copy.
-- `_shown` in the adapter is the one place that says what an artist with no name of its own shows:
-  the oldest link's `target_name`, else NULL, which the screen says in words (`ArtistName.tsx`).
+- `_shown` in the adapter says what an artist with no name of its own shows on these routes: the
+  oldest link's `target_name`, else NULL, which the screen says in words (`ArtistName.tsx`). The
+  queue's `candidates` still answer such an artist's MBID as its name, since `/matching/queue`
+  doesn't change, so `ArtistPanel` turns that name into none before it shows it.
 - The detail is the queue's item plus `links`: `read_name` in `routers/matching.py` shares the
   queue's song read and row-to-model code, so the two can't drift, and `/matching/queue` answers
   as before. In these paths and in `id` an artist is a log name; `links[].artist_id` is a library
   artist.
 - On the screen `MatcherBrowser` fetches the detail and passes `links` to `ArtistPanel`; the panels
   fetch nothing new. All of it sits under the `["matching"]` query keys, so any decision that
-  fetches the queue again fetches these too. Adding a performer is the name's resolve route.
+  fetches the queue again fetches these too, and so do Merge and Unmerge on the artist page.
+  Adding a performer is the name's resolve route.
+- "By artist" is long and the page scrolls, so the panels stay in view beside it, and in both views
+  a decision's message and its Undo stay in view above them. A picked name's panel stays open when
+  a page turns, by hand or because a decision emptied the last one; a new search closes it.
 - The checks are `tests/routers/test_artist_groups.py`, `tests/routers/test_name_detail.py`,
-  `MatcherBrowser.byArtist.test.tsx` and `ArtistPanel.performers.test.tsx`.
+  `MatcherBrowser.byArtist.test.tsx`, `MatcherBrowser.panelStays.test.tsx` and
+  `ArtistPanel.performers.test.tsx`.
 
 ## Artist identity: an artist per MBID, a name shared (phase 2a, C26, C41, C43, C69, M33, AUD-R041, AUD-R072, AUD-R073)
 
