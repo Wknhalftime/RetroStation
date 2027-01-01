@@ -117,7 +117,7 @@ class LogNameLinkOrigin(StrEnum):
 
     AUTOMATIC = "automatic"  # the artist matcher
     MANUAL = "manual"  # the curator, in the Resolution Center
-    ONE_TIME_PASS = "one_time_pass"  # the add-only pass of phase 4 (M19, M23)
+    ONE_TIME_PASS = "one_time_pass"  # 4.4's add-only pass, dropped: never written (AUD-R124)
     LEGACY = "legacy"  # copied from an artist row of matches by migration 0044
 
 
@@ -151,7 +151,7 @@ class TaskType(StrEnum):
     ARTIST_CREDITS_BACKFILL = "artist_credits_backfill"  # phase 2a S3: run once
     PERFORMANCES_BUILD = "performances_build"  # phase 3a S2: run once
     WORK_ARTIST_CREDITS = "work_artist_credits"  # phase 3b D1: run once
-    CREDIT_PICK_PROPOSALS = "credit_pick_proposals"  # phase 3a S8: re-runnable (4.4)
+    CREDIT_PICK_PROPOSALS = "credit_pick_proposals"  # phase 3a S8: re-runnable
     MB_CACHE_FILL = "mb_cache_fill"  # phase 4.1 S3: one row per batch of a fill run
     NAMES_RECHECK = "names_recheck"  # phase 4.1 S7: a re-check of the names a fill tier filled
 

@@ -2,7 +2,7 @@
 
 After PR 2's build is done (its marker), propose a stored performance for every matched line
 whose credit picks a non-default one (``credit_pick_service.propose_all``). It has no marker of
-its own, so it can run again (4.4); a re-run keeps Lance's decisions. It changes nothing that
+its own, so it can run again; a re-run keeps Lance's decisions. It changes nothing that
 plays. Nothing queues it: the cutover and the gate run it by name.
 """
 
