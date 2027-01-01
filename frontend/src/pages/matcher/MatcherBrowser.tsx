@@ -414,9 +414,11 @@ export function MatcherBrowser() {
     </label>
   );
 
+  const bannerShown = feedback !== null || undoable !== null;
+
   const panels = shownArtist && (
     <>
-      {reviewing && detail.isError && (
+      {detail.isError && (
         <p className="text-sm text-red-500">Failed to load this name's performers.</p>
       )}
       {/* Keyed by artist: a confirmation open for one artist never carries over
@@ -458,37 +460,43 @@ export function MatcherBrowser() {
         }
       />
 
-      {feedback && (
-        <div
-          role="status"
-          aria-live="polite"
-          className={cn(
-            "mx-4 mb-2 rounded-md border px-3 py-2 text-sm",
-            feedback.kind === "success"
-              ? "border-green-200 bg-green-50 text-green-700"
-              : "border-red-200 bg-red-50 text-red-700",
+      {/* The page scrolls, and a decision can be made far down it: what it did, and its Undo,
+          stay in view above the panels. */}
+      {bannerShown && (
+        <div className="sticky top-2 z-20 mb-2 space-y-2">
+          {feedback && (
+            <div
+              role="status"
+              aria-live="polite"
+              className={cn(
+                "mx-4 rounded-md border px-3 py-2 text-sm",
+                feedback.kind === "success"
+                  ? "border-green-200 bg-green-50 text-green-700"
+                  : "border-red-200 bg-red-50 text-red-700",
+              )}
+            >
+              {feedback.message}
+            </div>
           )}
-        >
-          {feedback.message}
-        </div>
-      )}
 
-      {/* Not an artist's Undo (phase 1c S9): a banner of its own, for as long as the listing
-          is held (UNDO_MS). */}
-      {undoable && (
-        <div
-          role="status"
-          aria-live="polite"
-          className="mx-4 mb-2 flex items-center justify-between gap-3 rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800"
-        >
-          <span>{undoable.original_name} is listed as not an artist.</span>
-          <button
-            type="button"
-            onClick={handleUndo}
-            className="shrink-0 rounded border border-amber-300 px-2 py-0.5 text-xs font-medium hover:bg-amber-100"
-          >
-            Undo
-          </button>
+          {/* Not an artist's Undo (phase 1c S9): a banner of its own, for as long as the listing
+              is held (UNDO_MS). */}
+          {undoable && (
+            <div
+              role="status"
+              aria-live="polite"
+              className="mx-4 flex items-center justify-between gap-3 rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800"
+            >
+              <span>{undoable.original_name} is listed as not an artist.</span>
+              <button
+                type="button"
+                onClick={handleUndo}
+                className="shrink-0 rounded border border-amber-300 px-2 py-0.5 text-xs font-medium hover:bg-amber-100"
+              >
+                Undo
+              </button>
+            </div>
+          )}
         </div>
       )}
 
@@ -516,15 +524,23 @@ export function MatcherBrowser() {
             view={namesView}
             onViewChange={(view) => {
               setNamesView(view);
-              // The picked row may not be in the new list, as in the queue.
-              setPickedName(null);
+              // A new search starts over, as in the queue. A turned page keeps the panel: the
+              // other list may hold the picked row, and a decision that empties the last page
+              // turns it too.
+              if (view.search !== namesView.search) setPickedName(null);
             }}
             picked={pickedName}
             onPick={setPickedName}
             hidden={hidden}
           />
-          {/* The list is long and the page scrolls: the panels stay in view beside it. */}
-          <div className="sticky top-4 flex max-h-[calc(100vh-2rem)] min-w-0 flex-1 flex-col gap-4 self-start overflow-y-auto">
+          {/* The list is long and the page scrolls: the panels stay in view beside it, below a
+              message while one shows. The column scrolls; its panels are never squeezed. */}
+          <div
+            className={cn(
+              "sticky flex min-w-0 flex-1 flex-col gap-4 self-start overflow-y-auto *:shrink-0",
+              bannerShown ? "top-16 max-h-[calc(100vh-5rem)]" : "top-4 max-h-[calc(100vh-2rem)]",
+            )}
+          >
             {panels ?? (
               <div className="flex flex-1 items-center justify-center rounded-lg border border-dashed border-gray-300 p-12 text-center">
                 {detail.isError ? (

@@ -14,7 +14,7 @@ import {
   type QueueArtist,
   type SuggestedLink,
 } from "@/lib/schemas/matcher";
-import { ArtistName } from "./ArtistName";
+import { ArtistName, artistNameText } from "./ArtistName";
 
 const FINALIZED_ARTIST_STATUSES = new Set([
   "auto_matched",
@@ -80,6 +80,11 @@ function doneText(verb: string, name: string, counts: CascadeCounts | null): str
     `${verb} ${name}: ${songs(lines)} (${plays(played)}) went off air; ` +
     `${stayCount(counts)} stayed.`
   );
+}
+
+/** The suggested artist as the screen names it. The queue answers a stub's MBID as its name. */
+function candidateArtist({ name, mbid }: SuggestedLink) {
+  return { name: name === mbid ? null : name, mbid };
 }
 
 interface ArtistPanelProps {
@@ -174,7 +179,7 @@ export function ArtistPanel({
   // parents that have at least one review-relevant child. For those rows the
   // artist-level decision is already settled — the curator's job is at the
   // child level — so we hide the artist-level Accept/Reject controls but keep
-  // the search flows so a wrong auto-match can still be re-linked.
+  // the search flows, which add a performer beside the ones it has.
   //
   // isResolved deliberately excludes auto_rejected / manual_rejected, so a rejected name keeps
   // its name-level controls (Accept a suggestion, Reject, the searches). A rejected name now
@@ -306,7 +311,9 @@ export function ArtistPanel({
                 className="flex items-center justify-between gap-3 rounded-md border border-gray-100 bg-gray-50 px-3 py-2"
               >
                 <div className="min-w-0">
-                  <p className="truncate text-sm font-medium text-gray-800">{candidate.name}</p>
+                  <p className="truncate text-sm font-medium text-gray-800">
+                    <ArtistName artist={candidateArtist(candidate)} />
+                  </p>
                   {candidate.disambiguation && (
                     <p className="truncate text-xs text-gray-400">{candidate.disambiguation}</p>
                   )}
@@ -317,7 +324,7 @@ export function ArtistPanel({
                 <button
                   onClick={() => handleAccept(candidate)}
                   disabled={isPending}
-                  aria-label={`Accept ${candidate.name}`}
+                  aria-label={`Accept ${artistNameText(candidateArtist(candidate))}`}
                   className="shrink-0 rounded bg-green-600 px-2.5 py-1 text-xs font-medium text-white hover:bg-green-700 disabled:opacity-50"
                 >
                   Accept
@@ -426,8 +433,9 @@ export function ArtistPanel({
         </div>
       ) : (
         <>
-          {/* Reject — hidden for resolved parents, whose decision is at the song level; to
-              override a wrong auto-match, use the Search… buttons above. */}
+          {/* Reject — hidden for resolved parents, whose decision is at the song level. To
+              replace a wrong match, Unmatch the name first, then search: on a matched name the
+              buttons above add a performer beside the wrong one. */}
           {!isResolved && (
             <button
               onClick={() => setConfirming("reject")}

@@ -44,13 +44,23 @@ export function NamesByArtist({ view, onViewChange, picked, onPick, hidden }: Na
     .filter((group) => group.names.length > 0);
   const shownNames = (unlinked.data?.names ?? []).filter((name) => !hidden.has(name.id));
 
+  // The picked name's rows on screen. A decision can move it, such as from "Not linked yet" to
+  // its new performer's group: then the first row it has now is the picked one.
+  const pickedRows = [
+    ...shownGroups.flatMap(({ artist_id, names }) =>
+      names.map(({ id }) => ({ groupId: artist_id, id }))
+    ),
+    ...shownNames.map(({ id }) => ({ groupId: null, id })),
+  ].filter(({ id }) => id === picked?.id);
+  const pickedRow = pickedRows.find(({ groupId }) => groupId === picked?.groupId) ?? pickedRows[0];
+
   function row(groupId: string | null, name: ListedName, others: ArtistRef[] = []) {
     return (
       <NameRow
         key={name.id}
         name={name}
         others={others}
-        isPicked={picked?.groupId === groupId && picked.id === name.id}
+        isPicked={pickedRow?.groupId === groupId && pickedRow.id === name.id}
         onPick={() => onPick({ groupId, id: name.id })}
       />
     );
