@@ -680,13 +680,16 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   works that have one, and no line files: a count shows no suggestion.
 - No summary table of its own: plays and stations come from `station_identity_plays` (below),
   so they count only plays in a station's playlists, and each line's first play is looked up
-  through that line's own plays. Every query has an every-work and a scoped variant; the scoped
-  one reads only identities with a match on the works' files. On the 2026-11-09 gate copy (7.55M
-  plays) the page's query took 156 ms and the page 240 ms, down from 1.26 s and 1.29 s reading
-  `play_events` (Lance: "Rewrite + rerun"). If it outgrows a second, the SPEC's fallback is an
-  ingest-kept summary (a migration).
-- The checks are `tests/routers/test_work_versions.py` (AUD-R046) and
-  `tests/routers/test_unmapped_versions.py` (AUD-R034), and for the artist pages' counts
+  through that line's own plays, fenced with `OFFSET 0`: unfenced, the planner may walk the whole
+  play log by `played_at` for each line (on a 2026-12-30 copy the page's query passed 120 s).
+  Every query has an every-work and a scoped variant; the scoped one reads only identities with a
+  match on the works' files. On the 2026-11-09 gate copy (7.55M plays) the page's query took
+  156 ms and the page 240 ms, down from 1.26 s and 1.29 s reading `play_events` (Lance:
+  "Rewrite + rerun"); fenced, on the 2026-12-30 copy (7.73M plays), the query takes about half a
+  second. If it outgrows a second, the SPEC's fallback is an ingest-kept summary (a migration).
+- The checks are `tests/routers/test_work_versions.py` (AUD-R046),
+  `tests/routers/test_unmapped_versions.py` (AUD-R034) and
+  `tests/integration/test_version_entries_first_play_pg.py`, and for the artist pages' counts
   `tests/routers/test_artist_new_version_counts.py` and
   `tests/services/test_version_new_counts_reads.py`.
 
