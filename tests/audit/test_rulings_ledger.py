@@ -182,7 +182,6 @@ CHECK_FILES: dict[str, list[tuple[str, str]]] = {
         ("tests/domain/test_artist_cascade.py", "1b"),
         ("tests/services/test_rejected_links_stay_rejected.py", "1b"),
         ("tests/routers/test_not_an_artist.py", "1c"),
-        ("tests/tasks/test_complete_manual_names.py", "4.4"),
     ],
     "AUD-R038": [
         ("tests/routers/test_missing_matches_by_line_status.py", "1b"),
@@ -193,7 +192,6 @@ CHECK_FILES: dict[str, list[tuple[str, str]]] = {
     "AUD-R039": [
         ("tests/integration/test_link_demotion_pg.py", "1c"),
         ("tests/tasks/test_credit_repoint_proposals.py", "3a"),
-        ("tests/tasks/test_add_only_pass.py", "4.4"),
     ],
     "AUD-R040": [
         ("tests/test_song_match_single_writer.py", "3a"),

@@ -1270,7 +1270,7 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
 | the matching run's `progress_tracking` row (`matching`, `stages_left` / `stages_failed`, AUD-R030) | the re-check opens it; each matching stage refreshes it and finishes its stage; the last stage closes it | the matching stages, `/ws` |
 | `progress_tracking` | every task envelope | `/ws` poll (one shared `ProgressFeed`, 0.5 s, only while a client listens), hash-backfill liveness; the daily prune drops finished rows after 14 days, except each type's newest completed row (the re-check watermark); the cache fill's guard (a RUNNING `mb_cache_fill` row) |
 | no live `mb_cache` row for a fill query's key (`recording-name-title:`, C18's `recording-search:`, `artist-aliases:`, PR 3's `recording-work:`; C42) | the MusicBrainz client, as each call lands; `recording-work:` rows by the fill's work-link tier, with its call | the cache fill's tiers (`plan_run`), phase 4.1; `recording-work:` rows also the merge list's planner (`_LINKED`) |
-| `mb_cache_fill_confirmations` (0058) | a later step's queue (4.4's add-only pass) | the cache fill's confirmations tier; its rows stay (4.4 owns their life cycle) |
+| `mb_cache_fill_confirmations` (0058) | nothing: 4.4's add-only pass, which was to queue pairs here, was dropped (AUD-R124) | the cache fill's confirmations tier, which finds no rows; table and tier stay in place, unused |
 
 - **Flows:**
   - upload → `ingestion_task` → `artist_matching_task` → `identity_matching_task`, with

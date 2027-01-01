@@ -12,7 +12,7 @@ fixture now runs only at the thresholds it was gathered at, and a threshold chan
 re-export. So AUD-R096 supersedes AUD-R095 in part, for that sentence only.
 
 ``tests/services/test_linker_gate.py`` now exists, so AUD-R043's "check pending: 4.2" drops;
-AUD-R037's stays for 4.4.
+AUD-R037's stayed for 4.4, and went when 4.4 dropped its completion pass (AUD-R124).
 """
 
 from __future__ import annotations
@@ -80,5 +80,5 @@ def test_r043_is_no_longer_pending() -> None:
     )
 
 
-def test_r037_still_waits_for_4_4() -> None:
-    assert _ruling("AUD-R037")["ruling"].endswith("; check pending: 4.4.")
+def test_r037_no_longer_waits_for_4_4() -> None:
+    assert "check pending" not in _ruling("AUD-R037")["ruling"]
