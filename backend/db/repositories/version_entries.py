@@ -79,7 +79,7 @@ plays AS (
 firsts AS (
     -- Each line's first play, looked up through the line's own plays (play_events by
     -- identity), then the earliest of the text's lines. OFFSET 0 fences those plays: without it
-    -- the planner walks the whole play log by played_at to each line's first play.
+    -- the planner may walk the whole play log by played_at to each line's first play.
     SELECT DISTINCT ON (l.work_id, l.version_text)
            l.work_id, l.version_text,
            (f.played_at AT TIME ZONE 'UTC')::date AS first_seen, f.call_letters AS first_station

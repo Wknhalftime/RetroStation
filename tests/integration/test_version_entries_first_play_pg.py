@@ -8,11 +8,13 @@ every work (the Unmapped versions page) and the scoped one (the work page, the c
 The plan test is the guard for the speed: walking the play log by ``played_at`` until one of the
 line's plays turned up took about a second a line (7.7 million plays), so the Unmapped versions
 page never answered. With sorts disabled the planner takes that index wherever the query lets
-it, whatever the table sizes.
+it, whatever the table sizes. Each scan of ``play_events`` must also have a condition on the
+line's identity; a Filter counts, because a tiny table may be scanned that way.
 """
 
 from __future__ import annotations
 
+import re
 from collections.abc import Iterator
 from datetime import UTC, date, datetime
 from typing import cast
@@ -23,6 +25,8 @@ from psycopg.rows import dict_row
 
 from backend.db.repositories.version_entries import PgVersionEntryRepository
 from tests.integration.test_playable_schedule_fence import (
+    CONDITIONS,
+    PLAYS,
     StatementRecorder,
     outline,
     plan_of,
@@ -36,6 +40,9 @@ pytestmark = pytest.mark.integration
 EARLY = datetime(1994, 4, 8, 9, tzinfo=UTC)
 LATER = datetime(1994, 4, 9, 9, tzinfo=UTC)
 RECENT = datetime(2026, 12, 1, 9, tzinfo=UTC)
+
+BY_TIME = "idx_play_events_played_at"
+BY_LINE = re.compile(r"\bidentity_id = ")
 
 type First = tuple[date | None, str | None]
 
@@ -73,10 +80,11 @@ def test_a_line_that_first_played_late_shows_its_own_first_play(conn: Conn) -> N
 
 
 def test_the_first_call_letters_win_a_tie_on_played_at(conn: Conn) -> None:
-    """Either way round, so neither the insert order nor the log can be what decides."""
+    """Either way round, so neither the insert order nor the log can be what decides; the
+    station that loses is created first, so reading the stations in order can't either."""
     work = seed.work(conn)
     copy = seed.file(conn, work)
-    kisw, wxrt = seed.station(conn, "KISW"), seed.station(conn, "WXRT")
+    wxrt, kisw = seed.station(conn, "WXRT"), seed.station(conn, "KISW")
     one, other = (seed.line(conn, f"Enter Sandman ({v})", copy) for v in ("Live", "Demo"))
     for line, stations in ((one, (kisw, wxrt)), (other, (wxrt, kisw))):
         for station in stations:
@@ -89,20 +97,24 @@ def test_the_first_call_letters_win_a_tie_on_played_at(conn: Conn) -> None:
 
 
 def test_a_text_on_several_lines_takes_the_earliest_of_them(conn: Conn) -> None:
-    """The earliest play of any line, and the first call letters when two lines tie."""
+    """The earliest play of any line, and the first call letters when two lines tie, whichever
+    of the two was written first."""
     work = seed.work(conn)
     copy = seed.file(conn, work)
-    kisw, wxrt = seed.station(conn, "KISW"), seed.station(conn, "WXRT")
-    for title, kisw_at, wxrt_at in (
-        ("Enter Sandman (Live)", LATER, EARLY),
-        ("Enter Sandman (Demo)", EARLY, EARLY),
+    wxrt, kisw = seed.station(conn, "WXRT"), seed.station(conn, "KISW")
+    for version, *lines in (
+        ("Live", (wxrt, EARLY), (kisw, LATER)),
+        ("Demo", (wxrt, EARLY), (kisw, EARLY)),
+        ("Acoustic", (kisw, EARLY), (wxrt, EARLY)),
     ):
-        seed.plays(conn, seed.line(conn, title, copy), wxrt, wxrt_at)
-        seed.plays(conn, seed.line(conn, title, copy), kisw, kisw_at)
+        for station, played_at in lines:
+            line = seed.line(conn, f"Enter Sandman ({version})", copy)
+            seed.plays(conn, line, station, played_at)
 
     assert first_plays(conn, work) == {
         "live": (EARLY.date(), "WXRT"),
         "demo": (EARLY.date(), "KISW"),
+        "acoustic": (EARLY.date(), "KISW"),
     }
 
 
@@ -143,10 +155,18 @@ def test_the_read_never_walks_the_play_log_by_time(conn: Conn, scoped: bool) -> 
     seed.plays(conn, line, seed.station(conn, "KISW"), EARLY)
     recorder = StatementRecorder(conn)
     PgVersionEntryRepository(cast(Conn, recorder)).entry_rows([work] if scoped else None)
-    [(query, params)] = recorder.statements
+    assert recorder.statements
     conn.execute("SELECT set_config('enable_sort', 'off', true)")
+    conn.execute("SELECT set_config('enable_incremental_sort', 'on', true)")
+    found = conn.execute("SELECT to_regclass(%s) IS NOT NULL AS found", (BY_TIME,)).fetchone()
+    assert found is not None and found["found"], f"{BY_TIME} is gone: this test guards nothing"
 
-    plan = plan_of(conn, query, params)
+    plans = [plan_of(conn, query, params) for query, params in recorder.statements]
 
-    indexes = {str(n["Index Name"]) for n in walk(plan) if "Index Name" in n}
-    assert "idx_play_events_played_at" not in indexes, outline(plan)
+    assert any(n.get("Relation Name") == PLAYS for plan in plans for n in walk(plan))
+    for plan in plans:
+        for node in walk(plan):
+            assert node.get("Index Name") != BY_TIME, outline(plan)
+            if node.get("Relation Name") == PLAYS:
+                conditions = [str(node.get(key, "")) for key in CONDITIONS]
+                assert any(BY_LINE.search(c) for c in conditions), outline(plan)
