@@ -6,13 +6,18 @@ line here has plays on an AOR station, whose format the work overrides, and on a
 where the master plays: the answer tells which play the read took. Two plays at the same time are
 on two logs (``UNIQUE (identity_id, playlist_id, played_at)``); the larger play id is the latest.
 
-The plan test is the guard for the speed: walking the play log backwards by ``played_at`` until
-one of the line's plays turns up took 20 s for ten rarely played lines (7.7 million plays). With
-sorts disabled the planner takes that index wherever the query lets it, whatever the table sizes.
+The plan test is the guard for the speed, whatever the table sizes, and it needs both its rules:
+
+- No scan uses the ``played_at`` index. Walking the play log backwards by time until one of the
+  line's plays turns up took 20 s for ten rarely played lines (7.7 million plays). With full
+  sorts disabled and incremental sorts on, the planner takes that index wherever the query lets it.
+- Every scan of ``play_events`` is keyed on a line or a play. Reading every play instead (to fence,
+  to rank, or to resolve through an unfenced view) is as slow, and never touches that index.
 """
 
 from __future__ import annotations
 
+import re
 from collections.abc import Iterator
 from datetime import UTC, datetime
 from typing import cast
@@ -26,6 +31,8 @@ from backend.db.repositories.credit_picks import PgCreditPickRepository
 from tests.integration import credit_picks_seed as seed
 from tests.integration.credit_picks_seed import Conn
 from tests.integration.test_playable_schedule_fence import (
+    CONDITIONS,
+    PLAYS,
     StatementRecorder,
     outline,
     plan_of,
@@ -39,6 +46,9 @@ LATER = datetime(1994, 4, 9, 9, tzinfo=UTC)
 RECENT = datetime(2026, 12, 1, 9, tzinfo=UTC)
 LOW_ID = UUID(int=1)
 HIGH_ID = UUID(int=2**128 - 1)
+
+BY_TIME = "idx_play_events_played_at"
+KEYED = re.compile(r"\b(identity_id|id) = ")
 
 
 class World:
@@ -95,14 +105,15 @@ def plays_now(conn: Conn, *identity_ids: UUID) -> dict[UUID, tuple[UUID | None, 
 def test_a_line_that_last_played_long_ago_shows_its_own_latest_play(
     conn: Conn, world: World
 ) -> None:
-    """Another line's newer plays don't stand in for it, and its older play doesn't win."""
+    """Another line's newer plays don't stand in for it, and its older play doesn't win, though
+    each line's older play has the larger id."""
     ended_on_chr, ended_on_aor, current = world.line(), world.line(), world.line()
-    world.play(ended_on_chr, world.aor, LONG_AGO)
-    world.play(ended_on_chr, world.chr, LATER)
-    world.play(ended_on_aor, world.chr, LONG_AGO)
-    world.play(ended_on_aor, world.aor, LATER)
-    world.play(current, world.chr, LONG_AGO)
-    world.play(current, world.aor, RECENT)
+    world.play(ended_on_chr, world.aor, LONG_AGO, play_id=UUID(int=11))
+    world.play(ended_on_chr, world.chr, LATER, play_id=UUID(int=1))
+    world.play(ended_on_aor, world.chr, LONG_AGO, play_id=UUID(int=12))
+    world.play(ended_on_aor, world.aor, LATER, play_id=UUID(int=2))
+    world.play(current, world.chr, LONG_AGO, play_id=UUID(int=13))
+    world.play(current, world.aor, RECENT, play_id=UUID(int=3))
 
     assert plays_now(conn, ended_on_chr, ended_on_aor, current) == {
         ended_on_chr: (world.master, "master"),
@@ -141,15 +152,22 @@ def test_the_larger_play_id_wins_a_tie_on_played_at(conn: Conn, world: World) ->
     }
 
 
-def test_the_read_never_walks_the_play_log_by_time(conn: Conn, world: World) -> None:
+def test_the_read_looks_up_only_the_lines_own_plays(conn: Conn, world: World) -> None:
     line = world.line()
     world.play(line, world.chr, LONG_AGO)
     recorder = StatementRecorder(conn)
     PgCreditPickRepository(cast(Conn, recorder)).lines_shown([line])
-    [(query, params)] = recorder.statements
     conn.execute("SELECT set_config('enable_sort', 'off', true)")
+    conn.execute("SELECT set_config('enable_incremental_sort', 'on', true)")
+    named = conn.execute("SELECT to_regclass(%s) IS NOT NULL AS found", (BY_TIME,)).fetchone()
+    assert named is not None and named["found"], f"{BY_TIME} is gone: name its successor here"
 
-    plan = plan_of(conn, query, params)
+    plans = [plan_of(conn, query, params) for query, params in recorder.statements]
 
-    indexes = {str(n["Index Name"]) for n in walk(plan) if "Index Name" in n}
-    assert "idx_play_events_played_at" not in indexes, outline(plan)
+    scans = [(n, plan) for plan in plans for n in walk(plan) if n.get("Relation Name") == PLAYS]
+    assert scans, "the read no longer reads play_events"
+    for plan in plans:
+        assert BY_TIME not in {n.get("Index Name") for n in walk(plan)}, outline(plan)
+    for scan, plan in scans:
+        keys = " ".join(str(scan.get(condition, "")) for condition in CONDITIONS)
+        assert KEYED.search(keys), "a scan reads every play:\n" + outline(plan)

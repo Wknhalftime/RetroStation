@@ -605,10 +605,11 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   for the line's version text plays first, else its **format override** for the station's
   format, else its **song master**; `source` is `version`, `override`, `master` or NULL, and
   is only logged. The version step is a second join of `format_overrides` by key: no
-  subquery and no title parsing (AUD-R033). Six readers fence the view with
+  subquery and no title parsing (AUD-R033). Seven readers fence the view with
   `LATERAL … OFFSET 0`: the M3U repository, `playable_schedule.py`, `stream_cue_work.py`, the
-  gate's `scripts/airplay_snapshot.py`, the guarded merge (`db/repositories/work_merges.py`)
-  and the work page's lines (`db/repositories/work_page.py`).
+  gate's `scripts/airplay_snapshot.py`, the guarded merge (`db/repositories/work_merges.py`),
+  the work page's lines (`db/repositories/work_page.py`) and Credit picks' lines
+  (`db/repositories/credit_picks.py`).
 - The full order since 3b PR 3 (0053): the stored performance (3a, "Credit picks" below), the
   version entry, the format override, the line's **merge pin**, the master. The pin is read
   from the same best-match lateral (`matches.pinned_file_id`); a pin on the master's own file
@@ -833,7 +834,8 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   performance gone, on another work or now the default) is left out of the lists and the count
   and never applied. The page is reached from Library Status (D7). What a line plays now is the
   view at its latest play, picked from the line's own plays (fenced with `OFFSET 0`) before the
-  view resolves it: unfenced, the planner walks the whole play log back by `played_at`.
+  view resolves it: unfenced, the planner walks the play log back by `played_at` as far
+  as the line's last play.
 - **New automatic matches (phase 4.3 PR 2b; SPEC S3, E3, D6, D18; AUD-R122).** Song matching
   asks `choose_performance` when it auto-matches a line of a name with an active link
   (`MatchPerformanceStep`, after the trial and the R-1 hold; the rules are

@@ -86,7 +86,7 @@ SELECT ti.id AS identity_id, best.id AS match_id, COALESCE(f.work_id, r.work_id)
 """
 
 # The line's latest play is picked before the view resolves it. OFFSET 0 fences the line's own
-# plays: without it the planner walks the whole play log back by played_at to the line's last play.
+# plays: without it the planner walks the play log back by played_at as far as the line's last play.
 _LINES_SHOWN = f"""
 SELECT ti.id AS identity_id, ti.original_title AS title, ba.original_name AS artist_name,
        (SELECT count(*) FROM play_events pe WHERE pe.identity_id = ti.id) AS plays,
