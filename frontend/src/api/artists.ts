@@ -1,4 +1,11 @@
-import { useInfiniteQuery, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import {
+  useInfiniteQuery,
+  useMutation,
+  useQuery,
+  useQueryClient,
+  type QueryClient,
+} from "@tanstack/react-query";
+import { ARTIST_DECISIONS_KEY } from "@/api/artistDecisions";
 import { apiFetch } from "@/api/client";
 import type { PaginatedArtists, ArtistDetail } from "@/lib/schemas/artists";
 
@@ -66,6 +73,16 @@ export interface MergeVariables {
   reason?: string;
 }
 
+// A merge changes the artist's own pages, the artists the matching lists and panels show, and the
+// shared names still to decide.
+function refreshAfterMerge(queryClient: QueryClient) {
+  return Promise.all([
+    queryClient.invalidateQueries({ queryKey: ["artists"] }),
+    queryClient.invalidateQueries({ queryKey: ["matching"] }),
+    queryClient.invalidateQueries({ queryKey: ARTIST_DECISIONS_KEY }),
+  ]);
+}
+
 export function useMergeArtist() {
   const queryClient = useQueryClient();
   return useMutation<void, Error, MergeVariables>({
@@ -74,7 +91,7 @@ export function useMergeArtist() {
         method: "POST",
         body: JSON.stringify({ primary_id: primaryId, reason: reason || null }),
       }),
-    onSuccess: () => queryClient.invalidateQueries({ queryKey: ["artists"] }),
+    onSuccess: () => refreshAfterMerge(queryClient),
   });
 }
 
@@ -92,7 +109,7 @@ export function useUnmergeArtist() {
     onSuccess: (_data, { leaving }) => {
       // A page cached while merged would redirect again: drop it, so it loads afresh.
       for (const id of leaving) queryClient.removeQueries({ queryKey: ["artists", id] });
-      return queryClient.invalidateQueries({ queryKey: ["artists"] });
+      return refreshAfterMerge(queryClient);
     },
   });
 }

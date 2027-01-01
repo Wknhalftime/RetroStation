@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import { MatchStatusBadge } from "@/components/ui/Badge";
 import {
   type CascadeAction,
@@ -92,6 +93,8 @@ interface ArtistPanelProps {
   onNotAnArtist?: (artist: QueueArtist) => void;
   /** Called, in words, when the placeholder view's "Back to the queue" is done. */
   onBackToQueue?: (message: string) => void;
+  /** How many shared names to decide its artists are on (phase 5 S14). */
+  sharedNames?: number;
 }
 
 export function ArtistPanel({
@@ -102,6 +105,7 @@ export function ArtistPanel({
   listed = false,
   onNotAnArtist,
   onBackToQueue,
+  sharedNames = 0,
 }: ArtistPanelProps) {
   const resolveArtist = useResolveArtist();
   const unmatchArtist = useUnmatchArtist();
@@ -245,6 +249,14 @@ export function ArtistPanel({
         </div>
         <MatchStatusBadge status={artist.match_status} className="shrink-0" />
       </div>
+
+      {sharedNames > 0 && (
+        <p className="mb-3">
+          <Link to="/library/artist-decisions" className="text-sm text-indigo-600 hover:underline">
+            {sharedNames === 1 ? "1 shared name" : `${sharedNames} shared names`} to decide
+          </Link>
+        </p>
+      )}
 
       {/* Prefer the human-formatted detail; then a code said in words; then the stable code.
           Use a truthiness check on each so an empty-string reason_detail

@@ -3,6 +3,7 @@ import { Link, Navigate, useLocation, useParams } from "react-router-dom";
 import { ArrowLeft, Combine, Crown, Music } from "lucide-react";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Spinner } from "@/components/ui/Spinner";
+import { useArtistDecisions } from "@/api/artistDecisions";
 import { useArtistDetail } from "@/api/artists";
 import { useDismissListed } from "@/api/versions";
 import { mergeChanges, useMergeWorks, type MergeChange, type MergeWorksResult } from "@/api/works";
@@ -42,6 +43,7 @@ export function ArtistDetail() {
   const { artist_id } = useParams<{ artist_id: string }>();
   const { data, isLoading, isError } = useArtistDetail(artist_id);
   const mergedFrom = (useLocation().state as MergedFromState | null)?.mergedFrom;
+  const sharedNames = useArtistDecisions();
   const dismissListed = useDismissListed();
   const mergeWorks = useMergeWorks();
 
@@ -76,6 +78,11 @@ export function ArtistDetail() {
       />
     );
   }
+
+  // The name to decide this artist is on, itself or through an artist merged into it (S13).
+  const toDecide = sharedNames.data?.open.find((row) =>
+    row.artists.some((a) => a.id === data.id || a.root_id === data.id)
+  );
 
   const description = [data.sort_name !== data.name ? data.sort_name : null, data.disambiguation]
     .filter(Boolean)
@@ -151,6 +158,17 @@ export function ArtistDetail() {
         description={description || undefined}
         actions={<MergePicker artist={data} />}
       />
+
+      {toDecide && (
+        <p className="mb-4 rounded-md bg-amber-50 p-3 text-sm text-amber-800">
+          {toDecide.artists.length > 1
+            ? `Two or more artists share the name ${toDecide.name}.`
+            : "This artist looks like a duplicate of another."}{" "}
+          <Link to="/library/artist-decisions" className="font-medium underline">
+            Decide it in Shared artist names
+          </Link>
+        </p>
+      )}
 
       {(data.new_version_count ?? 0) > 0 && (
         <div className="mb-4 flex items-center gap-3 rounded-md bg-indigo-50 p-3 text-sm text-indigo-800">

@@ -97,6 +97,64 @@ export const MatchingQueueSchema = z.object({
 export type MatchingQueue = z.infer<typeof MatchingQueueSchema>;
 
 // ---------------------------------------------------------------------------
+// Names by artist (phase 5 PR 1, AUD-R127)
+// ---------------------------------------------------------------------------
+
+// A library artist. `name` is null while it has none of its own; its MBID is not a name.
+export const ArtistRefSchema = z.object({
+  artist_id: z.string(),
+  name: z.string().nullable(),
+  mbid: z.string().nullable(),
+});
+
+export type ArtistRef = z.infer<typeof ArtistRefSchema>;
+
+// An active link of a log name, and the main artist its artist is merged into, if any.
+export const PerformerSchema = ArtistRefSchema.extend({
+  disambiguation: z.string().nullable(),
+  origin: z.string(),
+  merged_into: ArtistRefSchema.nullable(),
+});
+
+export type Performer = z.infer<typeof PerformerSchema>;
+
+// One log name as the queue shapes it, with all its songs, finished ones too.
+export const NameDetailSchema = QueueArtistSchema.extend({ links: z.array(PerformerSchema) });
+
+export type NameDetail = z.infer<typeof NameDetailSchema>;
+
+export const ListedNameSchema = z.object({
+  id: z.string(),
+  original_name: z.string(),
+  match_status: z.string(),
+  plays: z.number(),
+});
+
+export type ListedName = z.infer<typeof ListedNameSchema>;
+
+// `total` counts each log name once, however many of the groups it is in.
+export const ArtistGroupPageSchema = z.object({
+  groups: z.array(
+    ArtistRefSchema.extend({
+      disambiguation: z.string().nullable(),
+      plays: z.number(),
+      names: z.array(ListedNameSchema.extend({ other_artists: z.array(ArtistRefSchema) })),
+    })
+  ),
+  group_total: z.number(),
+  total: z.number(),
+});
+
+export type ArtistGroupPage = z.infer<typeof ArtistGroupPageSchema>;
+
+export const UnlinkedNamePageSchema = z.object({
+  names: z.array(ListedNameSchema),
+  total: z.number(),
+});
+
+export type UnlinkedNamePage = z.infer<typeof UnlinkedNamePageSchema>;
+
+// ---------------------------------------------------------------------------
 // Artist Resolution
 // ---------------------------------------------------------------------------
 
