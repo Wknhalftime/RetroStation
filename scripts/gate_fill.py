@@ -19,8 +19,8 @@ step before the first live run.
   ``mb_clock.HOLD_LIMIT_S`` (110 s) is in force on this machine, ``--live`` is refused after the
   bench check and before any connection, naming the time and the hold's file. A run such a hold
   stops part-way ends ``held``, the time in its last row's detail.
-- **D4's limits:** FILL_LIMITS through ``dataclasses.replace``: C68, C18, confirmations (empty:
-  AUD-R124) and work links at 0, payoff and the tail at the run's ``--payoff`` and ``--tail``,
+- **D4's limits:** FILL_LIMITS through ``dataclasses.replace``: C68, C18, confirmations (nothing
+  queues any) and work links at 0, payoff and the tail at the run's ``--payoff`` and ``--tail``,
   aliases uncapped, the batch rules as they are (100 calls or 110 s a batch, cut-off 5, one
   attempt, a 10 s pause, a 1.1 s pace, 120 minutes a run: D10, D11, 4.1 D21, D23). The app's caps
   are per run, so each run names its own: payoff at most 2,600, the tail at most what is left of

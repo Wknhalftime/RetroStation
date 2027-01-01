@@ -54,8 +54,8 @@ _SEARCH_BATCH_SIZE = 100
 # Marker stored for an MBID the search index does not know, so it is not asked again.
 _NOT_IN_INDEX = "not_in_index"
 # Hits kept per name + title search (phase 4.1, S2): enough for 4.2's runner-up, and for C68's
-# "hits scoring 90 or more agree", which 4.4 dropped (AUD-R124). A fixed number, so it needs no
-# place in the cache key.
+# "hits scoring 90 or more agree", a step 4.4 dropped (AUD-R124). A fixed number, so it needs
+# no place in the cache key.
 _NAME_TITLE_LIMIT = 25
 
 # Lucene special characters that must be escaped inside a query term.
@@ -176,8 +176,9 @@ def _slim_credit_part(part: dict[str, Any]) -> MbCreditPart:
 
 
 def _slim_name_title_hit(hit: dict[str, Any]) -> MbNameTitleHit:
-    """What 4.2 reads from a name + title hit: its score and its whole credit, joining
-    words included (``_slim_recording`` keeps neither); releases, ISRCs and tags are dropped."""
+    """What is kept of a name + title hit: its score and its whole credit, joining words
+    included (``_slim_recording`` keeps neither); releases, ISRCs and tags are dropped. The
+    linker reads only the credit (AUD-R095)."""
     slim: dict[str, Any] = {
         "id": hit.get("id"),
         "score": hit.get("score", 0),
