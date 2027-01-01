@@ -432,8 +432,9 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   fetches the queue again fetches these too, and so do Merge and Unmerge on the artist page.
   Adding a performer is the name's resolve route.
 - "By artist" is long and the page scrolls, so the panels stay in view beside it, and in both views
-  a decision's message and its Undo stay in view above them. A picked name's panel stays open when
-  a page turns, by hand or because a decision emptied the last one; a new search closes it.
+  a decision's message and its Undo stay in view above them. In "By artist" a picked name's panel
+  stays open when a page turns, by hand or because a decision emptied the last one; a new search
+  closes it. ("To review" still closes it in all three cases.)
 - The checks are `tests/routers/test_artist_groups.py`, `tests/routers/test_name_detail.py`,
   `MatcherBrowser.byArtist.test.tsx`, `MatcherBrowser.panelStays.test.tsx` and
   `ArtistPanel.performers.test.tsx`.
