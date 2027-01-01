@@ -10,6 +10,7 @@ from psycopg.rows import DictRow
 
 from backend.db.repositories.artist_cascade import PgArtistCascadeRepository
 from backend.db.repositories.artist_credit_files import PgArtistCreditFilesRepository
+from backend.db.repositories.artist_decisions import PgArtistDecisionRepository
 from backend.db.repositories.artist_linking import PgArtistLinkingRepository
 from backend.db.repositories.artist_merges import PgArtistMergeRepository
 from backend.db.repositories.artist_names import PgArtistNameRepository
@@ -244,6 +245,7 @@ class RepositoryFactory:
         self.credit_picks = PgCreditPickRepository(conn)
         self.work_merges = PgWorkMergeRepository(conn)
         self.merge_list = PgMergeListRepository(conn)
+        self.artist_decisions = PgArtistDecisionRepository(conn)
         self.work_keep_apart = PgWorkKeepApartRepository(conn)
         self.mb_cache_listing = PgMusicBrainzCacheListing(conn)
         self.cache_fill_work = PgCacheFillWorkRepository(conn)
