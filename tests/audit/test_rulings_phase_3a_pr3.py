@@ -2,7 +2,8 @@
 
 PR 3 finishes 3a, so AUD-R032 (S1), AUD-R033 (S7) and AUD-R039 (S8) drop ``3a`` from their
 check pending; their later phases stay. 3b PR 4 then dropped AUD-R032's and AUD-R033's ``3b``,
-the last they had (work merges SPEC D17). AUD-R040's ``3a`` went with PR 1. AUD-R076, the next free
+the last they had (work merges SPEC D17), and 4.4 PR 2 dropped AUD-R039's ``4.4``, its last, with
+the add-only pass (AUD-R124). AUD-R040's ``3a`` went with PR 1. AUD-R076, the next free
 branch ruling, records D4's amendment of C57 beside AUD-R039 (every matched line, not only the
 949) and the rules PR 3 builds: ``choose_performance`` (the SPEC's D8 and D9), the
 view's stored-performance step, the proposals and Credit picks' Apply and pick. Its check is PR
@@ -41,7 +42,7 @@ def _check(ruling_id: str) -> str:
 def test_r032_r033_and_r039_have_left_3a_behind() -> None:
     assert "check pending" not in _check("AUD-R032")
     assert "check pending" not in _check("AUD-R033")
-    assert _check("AUD-R039").endswith("check pending: 4.4.")
+    assert "check pending" not in _check("AUD-R039")
 
 
 def test_r076_amends_c57_beside_r039() -> None:
