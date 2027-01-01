@@ -10,9 +10,11 @@ import {
 import {
   CascadeCountsSchema,
   type CascadeCounts,
+  type Performer,
   type QueueArtist,
   type SuggestedLink,
 } from "@/lib/schemas/matcher";
+import { ArtistName } from "./ArtistName";
 
 const FINALIZED_ARTIST_STATUSES = new Set([
   "auto_matched",
@@ -82,6 +84,8 @@ function doneText(verb: string, name: string, counts: CascadeCounts | null): str
 
 interface ArtistPanelProps {
   artist: QueueArtist;
+  /** The name's performers, its active links (phase 5 S3); not given until they are loaded. */
+  links?: Performer[];
   onSearchMusicBrainz?: () => void;
   onSearchLibrary?: () => void;
   /** Called with what a confirmed Reject or Unmatch did, in words (E2). */
@@ -96,6 +100,7 @@ interface ArtistPanelProps {
 
 export function ArtistPanel({
   artist,
+  links = [],
   onSearchMusicBrainz,
   onSearchLibrary,
   onCascadeDone,
@@ -257,6 +262,37 @@ export function ArtistPanel({
         ) : null;
       })()}
 
+      {links.length > 0 && (
+        <div className="mb-4 space-y-2">
+          <p
+            id="artist-performers"
+            className="text-xs font-medium uppercase tracking-wide text-gray-400"
+          >
+            Performers
+          </p>
+          <ul aria-labelledby="artist-performers" className="space-y-2">
+            {links.map((link) => (
+              <li
+                key={link.artist_id}
+                className="rounded-md border border-gray-100 bg-gray-50 px-3 py-2"
+              >
+                <p className="text-sm font-medium text-gray-800">
+                  <ArtistName artist={link} />
+                </p>
+                {link.disambiguation && (
+                  <p className="text-xs text-gray-400">{link.disambiguation}</p>
+                )}
+                {link.merged_into && (
+                  <p className="text-xs text-gray-500">
+                    Merged into <ArtistName artist={link.merged_into} />
+                  </p>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
       {/* Candidates — hidden for resolved parents: the auto-match has already
           chosen a target, replaying the candidate panel invites accidental
           no-op promotions to manual_matched. */}
@@ -294,7 +330,8 @@ export function ArtistPanel({
         ))}
 
       {/* Manual lookup actions — always visible so curators can override an
-          auto-suggestion or rescue an empty-candidates artist. */}
+          auto-suggestion or rescue an empty-candidates artist. On a name that has a performer
+          they add one more: a hand link keeps the others (phase 5 S4). */}
       {(onSearchLibrary || onSearchMusicBrainz) && (
         <div className="mb-4 flex flex-wrap gap-2">
           {onSearchLibrary && (
@@ -302,7 +339,7 @@ export function ArtistPanel({
               onClick={onSearchLibrary}
               className="rounded bg-gray-700 px-2.5 py-1 text-xs font-medium text-white hover:bg-gray-800"
             >
-              Search Library…
+              {links.length > 0 ? "+ Add performer from library…" : "Search Library…"}
             </button>
           )}
           {onSearchMusicBrainz && (
@@ -310,7 +347,7 @@ export function ArtistPanel({
               onClick={onSearchMusicBrainz}
               className="rounded bg-indigo-600 px-2.5 py-1 text-xs font-medium text-white hover:bg-indigo-700"
             >
-              Search MusicBrainz…
+              {links.length > 0 ? "+ Add performer from MusicBrainz…" : "Search MusicBrainz…"}
             </button>
           )}
         </div>
