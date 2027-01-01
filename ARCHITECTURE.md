@@ -347,5 +347,6 @@ baseline with `uv run poe events-baseline` and says why.
    4.3's retirements of the old artist stage and the mapping-rule table, and the always-on
    linker). AUD-R121 and AUD-R122 are the artist model's too (phase 4.3's song matching
    through links, and the performance a match stores). AUD-R123 to AUD-R126 are the artist
-   model's too (phase 4.4's re-checks and additions, and the main copy a song merge keeps),
-   so the next ruling on master is AUD-R127.
+   model's too (phase 4.4's re-checks and additions, and the main copy a song merge keeps).
+   AUD-R127 to AUD-R138 are the artist model's too (phase 5's Resolution Center and shared artist
+   names), so the next ruling on master is AUD-R139.
