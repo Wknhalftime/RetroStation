@@ -15,7 +15,7 @@ from uuid import UUID, uuid4
 
 import psycopg
 import pytest
-from psycopg.rows import dict_row
+from psycopg.rows import DictRow, dict_row
 
 from backend.db.repositories.artist_decisions import PgArtistDecisionRepository
 from backend.domain.artist_decisions import DecisionArtist, LinkerDuplicate, SharedArtistName
@@ -33,7 +33,7 @@ SINGER_MBID = "0d000000-0000-4000-8000-0000000000a2"
 class Library:
     """One shared name, one with both reasons, and a duplicate; the same on either side."""
 
-    def __init__(self, conn: psycopg.Connection[dict]) -> None:
+    def __init__(self, conn: psycopg.Connection[DictRow]) -> None:
         self.band = seed.seed_artist(conn, "Alice Cooper", BAND_MBID, disambiguation="the band")
         self.singer = seed.seed_artist(conn, "Alice Cooper", SINGER_MBID)
         seed.seed_files(conn, self.band, "Alice Cooper", 2)
@@ -88,20 +88,20 @@ class Library:
 
 
 @pytest.fixture
-def conn(migrated_db: str) -> Iterator[psycopg.Connection[dict]]:
+def conn(migrated_db: str) -> Iterator[psycopg.Connection[DictRow]]:
     with psycopg.connect(migrated_db, row_factory=dict_row) as connection:
         yield connection
         connection.rollback()
 
 
 @pytest.fixture
-def library(conn: psycopg.Connection[dict]) -> Library:
+def library(conn: psycopg.Connection[DictRow]) -> Library:
     return Library(conn)
 
 
 @pytest.fixture(params=["fake", "pg"])
 def repo(
-    request: pytest.FixtureRequest, conn: psycopg.Connection[dict], library: Library
+    request: pytest.FixtureRequest, conn: psycopg.Connection[DictRow], library: Library
 ) -> ArtistDecisionRepository:
     if request.param == "pg":
         return PgArtistDecisionRepository(conn)
@@ -159,7 +159,7 @@ def test_an_unknown_row_changes_nothing(repo: ArtistDecisionRepository, library:
     assert list(repo.names()) == [library.name(kept=False)]
 
 
-def test_the_adapter_commits_nothing(conn: psycopg.Connection[dict], library: Library) -> None:
+def test_the_adapter_commits_nothing(conn: psycopg.Connection[DictRow], library: Library) -> None:
     conn.commit()
     PgArtistDecisionRepository(conn).set_kept(library.row_id, True)
     conn.rollback()

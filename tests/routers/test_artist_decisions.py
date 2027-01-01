@@ -34,6 +34,7 @@ from uuid import uuid4
 import psycopg
 import pytest
 from fastapi.testclient import TestClient
+from psycopg.rows import DictRow
 
 from backend.services.repository_factory import RepositoryFactory
 from backend.tasks.artist_identity_tasks import sweep_artist_identities
@@ -49,7 +50,7 @@ from tests.routers.artist_decisions_seed import (
 
 pytestmark = pytest.mark.integration
 
-type Conn = psycopg.Connection[dict]
+type Conn = psycopg.Connection[DictRow]
 type Row = dict[str, Any]
 
 DECISIONS = "/api/v1/library/artist-decisions"
@@ -449,6 +450,33 @@ def test_a_name_with_both_reasons_is_one_row(client: TestClient, db_conn: Conn) 
     rows, kept = listed(client)
     assert rows == []
     assert ids(only(kept)) == {band, singer, local}
+
+
+def test_undo_reaches_a_reason_kept_before_the_row_it_is_asked_of(
+    client: TestClient, db_conn: Conn
+) -> None:
+    """Kept as ``different_acts``, then shared by a second MBID too: one Undo takes back the
+    name, whichever of its rows the page holds."""
+    local = seed_artist(db_conn, "Alice Cooper")
+    band = seed_artist(db_conn, "Alice Cooper", BAND)
+    seed_files(db_conn, local, "Alice Cooper")
+    seed_files(db_conn, band, "Alice Cooper")
+    seed_different_acts(db_conn, ALICE, BAND)
+    db_conn.commit()
+    keep(client, only(listed(client)[0]))
+
+    singer = seed_artist(db_conn, "Alice Cooper", SINGER)
+    seed_files(db_conn, singer, "Alice Cooper")
+    seed_shared_name(db_conn, ALICE, BAND, SINGER)
+    db_conn.commit()
+    rows, kept = listed(client)
+    assert rows == []
+
+    undo(client, only(kept))
+
+    rows, kept = listed(client)
+    assert ids(only(rows)) == {local, band, singer}
+    assert kept == []
 
 
 @pytest.mark.parametrize("main", ["holder", "duplicate"])

@@ -9,7 +9,7 @@ vi.mock("@/api/client", async (importOriginal) => {
   return { ...actual, apiFetch: vi.fn() };
 });
 
-import { NotFoundError, ServerError, apiFetch } from "@/api/client";
+import { ApiError, ServerError, apiFetch } from "@/api/client";
 import { ArtistDetail } from "./ArtistDetail";
 
 // Artist model phase 5 PR 4, SPEC S13, E11: the page of an artist on a shared name that is still to
@@ -78,7 +78,7 @@ beforeEach(() => {
     if (init?.method !== undefined) return Promise.resolve(undefined);
     if (url === `/api/v1/library/artists/${BAND}`) return Promise.resolve(page);
     if (url === DECISIONS) return list();
-    return Promise.reject(new NotFoundError("Not Found"));
+    return Promise.reject(new ApiError(404, "Not Found"));
   });
 });
 
