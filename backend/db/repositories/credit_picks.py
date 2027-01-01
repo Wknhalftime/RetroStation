@@ -85,6 +85,8 @@ SELECT ti.id AS identity_id, best.id AS match_id, COALESCE(f.work_id, r.work_id)
  WHERE ti.id = ANY(%s)
 """
 
+# The line's latest play is picked before the view resolves it. OFFSET 0 fences the line's own
+# plays: without it the planner walks the whole play log back by played_at to the line's last play.
 _LINES_SHOWN = f"""
 SELECT ti.id AS identity_id, ti.original_title AS title, ba.original_name AS artist_name,
        (SELECT count(*) FROM play_events pe WHERE pe.identity_id = ti.id) AS plays,
@@ -98,14 +100,17 @@ SELECT ti.id AS identity_id, ti.original_title AS title, ba.original_name AS art
   LEFT JOIN works w ON w.id = COALESCE(f.work_id, r.work_id)
   LEFT JOIN LATERAL (
       SELECT pfr.file_id, pfr.source
-        FROM play_events pe
+        FROM (
+            SELECT own.id
+              FROM (SELECT pe.id, pe.played_at FROM play_events pe
+                     WHERE pe.identity_id = ti.id OFFSET 0) own
+             ORDER BY own.played_at DESC, own.id DESC
+             LIMIT 1
+        ) last_play
        CROSS JOIN LATERAL (
            SELECT v.file_id, v.source FROM play_file_resolution v
-            WHERE v.play_event_id = pe.id OFFSET 0
+            WHERE v.play_event_id = last_play.id OFFSET 0
        ) pfr
-       WHERE pe.identity_id = ti.id
-       ORDER BY pe.played_at DESC, pe.id DESC
-       LIMIT 1
   ) latest ON true
  WHERE ti.id = ANY(%s)
 """
