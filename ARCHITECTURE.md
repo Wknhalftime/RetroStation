@@ -831,7 +831,9 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   through `SongMatchService` on the line's best match, giving the performance its best copy as
   preferred copy first. A row stale when read or applied (its line re-resolved, its
   performance gone, on another work or now the default) is left out of the lists and the count
-  and never applied. The page is reached from Library Status (D7).
+  and never applied. The page is reached from Library Status (D7). What a line plays now is the
+  view at its latest play, picked from the line's own plays (fenced with `OFFSET 0`) before the
+  view resolves it: unfenced, the planner walks the whole play log back by `played_at`.
 - **New automatic matches (phase 4.3 PR 2b; SPEC S3, E3, D6, D18; AUD-R122).** Song matching
   asks `choose_performance` when it auto-matches a line of a name with an active link
   (`MatchPerformanceStep`, after the trial and the R-1 hold; the rules are
@@ -868,6 +870,7 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
 - The checks are `tests/domain/test_choose_performance.py`,
   `tests/integration/test_view_stored_performance_pg.py` (AUD-R033),
   `tests/integration/test_stored_performance_pg.py`,
+  `tests/integration/test_credit_picks_latest_play_pg.py`,
   `tests/tasks/test_credit_repoint_proposals.py` (AUD-R039), `tests/routers/test_credit_picks.py`
   and `tests/scripts/test_apply_credit_picks.py`.
 
