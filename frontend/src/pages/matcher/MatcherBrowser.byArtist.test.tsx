@@ -164,10 +164,11 @@ beforeEach(() => {
 });
 
 describe("the Resolution Center's tabs", () => {
-  it("opens on To review, with By artist beside it and no other tab", async () => {
+  it("opens on To review, with By artist beside it", async () => {
     renderPage();
 
-    const tabs = screen.getAllByRole("tab");
+    // The first two only: PR 3 adds "Check links" after them (S8), so a third tab passes here.
+    const tabs = screen.getAllByRole("tab").slice(0, 2);
     expect(tabs.map((tab) => tab.textContent)).toEqual(["To review", "By artist"]);
     expect(tabs.map((tab) => tab.getAttribute("aria-selected"))).toEqual(["true", "false"]);
     expect(await screen.findByText("Queue is empty")).toBeDefined();

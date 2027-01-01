@@ -49,6 +49,21 @@ def _queue(client: TestClient) -> list[dict[str, Any]]:
     return items
 
 
+def _assert_holds(detail: Any, item: Any, where: str = "detail") -> None:
+    """*detail* has everything *item* has, with equal values and lists of the same length and
+    order. It may have more keys, at any depth: later PRs add to the detail only."""
+    if isinstance(item, dict) and isinstance(detail, dict):
+        for key, value in item.items():
+            assert key in detail, f"{where} has no {key}"
+            _assert_holds(detail[key], value, f"{where}.{key}")
+    elif isinstance(item, list) and isinstance(detail, list):
+        assert len(detail) == len(item), where
+        for n, value in enumerate(item):
+            _assert_holds(detail[n], value, f"{where}[{n}]")
+    else:
+        assert detail == item, where
+
+
 def _performers(detail: dict[str, Any]) -> list[str]:
     return [link["name"] for link in detail["links"]]
 
@@ -74,7 +89,9 @@ def test_the_detail_has_all_the_names_songs_finished_ones_too(
     assert {s["id"]: s["match_status"] for s in detail["identities"]} == songs
 
 
-def test_the_detail_is_the_queues_item_plus_links(client: TestClient, db_conn: Conn) -> None:
+def test_the_detail_holds_all_the_queues_item_does_plus_links(
+    client: TestClient, db_conn: Conn
+) -> None:
     """One shape for the panel in both tabs, and a queue that gained no field, not even a null
     one. The name has a suggestion, a song under review with its proposed file, a rejected song
     and a matched one."""
@@ -106,15 +123,15 @@ def test_the_detail_is_the_queues_item_plus_links(client: TestClient, db_conn: C
     detail = _detail(client, name_id)
 
     assert "links" not in item
-    assert detail.pop("links") == []
-    assert detail == item
+    assert detail["links"] == []
+    _assert_holds(detail, item)
     assert len(item["identities"]) == 3
     assert [s["id"] for s in item["identities"] if s["proposed_match"]] == [str(review)]
     assert [c["artist_id"] for c in item["candidates"]] == [suggested]
 
 
 def test_links_are_the_active_ones_oldest_first(client: TestClient, db_conn: Conn) -> None:
-    """A suggested or a rejected link is no performer."""
+    """A suggested or a rejected link is no performer. Each link has at least these six keys."""
     name_id = seed_name(db_conn, "AEROSMITH & YUNGBLUD")
     later = seed_artist(db_conn, "Aerosmith", "mbid-aero")
     first = seed_artist(db_conn, "YUNGBLUD", "mbid-yung", "English singer")
@@ -124,7 +141,8 @@ def test_links_are_the_active_ones_oldest_first(client: TestClient, db_conn: Con
     seed_link(db_conn, name_id, seed_artist(db_conn, "Smith", "mbid-smith"), state="rejected")
     db_conn.commit()
 
-    assert _detail(client, name_id)["links"] == [
+    keys = ("artist_id", "name", "disambiguation", "mbid", "origin", "merged_into")
+    assert [{key: link[key] for key in keys} for link in _detail(client, name_id)["links"]] == [
         {
             "artist_id": first,
             "name": "YUNGBLUD",

@@ -63,10 +63,11 @@ def _in_group(body: dict[str, Any], artist_id: str, name_id: UUID) -> dict[str, 
 
 
 def test_a_group_has_its_artist_its_plays_and_its_names(client: TestClient, db_conn: Conn) -> None:
+    """Its names come most played first, whatever their text or age."""
     artist = seed_artist(db_conn, "Nirvana", "mbid-nirvana-us", "1980s–1990s US grunge band")
-    more = seed_played_name(db_conn, "NIRVANA", 3)
+    less = seed_played_name(db_conn, "NIRVANA", 1, "auto_matched")
+    more = seed_played_name(db_conn, "NIRVANA (LIVE)", 3)
     seed_song(db_conn, more, "Another Song", plays=2)
-    less = seed_played_name(db_conn, "NIRVANA (LIVE)", 1, "auto_matched")
     seed_link(db_conn, more, artist)
     seed_link(db_conn, less, artist)
     db_conn.commit()
@@ -81,22 +82,22 @@ def test_a_group_has_its_artist_its_plays_and_its_names(client: TestClient, db_c
         "disambiguation": "1980s–1990s US grunge band",
         "plays": 6,
     }
-    assert {n["id"]: n for n in group["names"]} == {
-        str(more): {
+    assert group["names"] == [
+        {
             "id": str(more),
-            "original_name": "NIRVANA",
+            "original_name": "NIRVANA (LIVE)",
             "match_status": "manual_matched",
             "plays": 5,
             "other_artists": [],
         },
-        str(less): {
+        {
             "id": str(less),
-            "original_name": "NIRVANA (LIVE)",
+            "original_name": "NIRVANA",
             "match_status": "auto_matched",
             "plays": 1,
             "other_artists": [],
         },
-    }
+    ]
     assert (body["group_total"], body["total"]) == (1, 2)
 
 
