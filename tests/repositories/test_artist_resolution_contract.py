@@ -197,9 +197,10 @@ def test_a_manual_match_reopens_the_songs_in_review_and_drops_their_matches(port
     assert _state(ports, elsewhere) == (MatchStatus.PENDING, None, None, None, True)
 
 
-def test_a_manual_match_reopens_the_rejected_songs_too(ports: Ports) -> None:
-    """Master's #222, merged in: a link re-scores the songs the matcher or the curator
-    rejected, with their matches dropped; a song matched by hand stays."""
+def test_a_manual_match_reopens_the_songs_the_matcher_rejected(ports: Ports) -> None:
+    """Master's #222, merged in: a link re-scores the songs the matcher rejected, with their
+    matches dropped. A song matched by hand stays, and so does one rejected by hand (phase 5
+    PR 2, S6; AUD-R129)."""
     name_id = _name(ports, MatchStatus.AUTO_MATCHED)
     auto_rejected = _song(ports, name_id, MatchStatus.AUTO_REJECTED)
     manual_rejected = _song(ports, name_id, MatchStatus.MANUAL_REJECTED)
@@ -211,7 +212,7 @@ def test_a_manual_match_reopens_the_rejected_songs_too(ports: Ports) -> None:
     ports.resolution.delete_pending_song_matches(name_id)
 
     assert _state(ports, auto_rejected) == (MatchStatus.PENDING, None, None, None, False)
-    assert _state(ports, manual_rejected) == (MatchStatus.PENDING, None, None, None, False)
+    assert _state(ports, manual_rejected) == (MatchStatus.MANUAL_REJECTED, *STALE, True)
     assert _state(ports, by_hand) == (MatchStatus.MANUAL_MATCHED, *STALE, True)
 
 

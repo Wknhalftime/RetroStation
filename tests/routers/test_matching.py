@@ -742,8 +742,9 @@ class TestResolveArtist:
 
     def test_manual_match_does_not_touch_resolved_children(self, client, db_conn, monkeypatch):
         """MANUAL_MATCHED cascade must leave AUTO_MATCHED and MANUAL_MATCHED children
-        alone. AUTO_REJECTED and MANUAL_REJECTED children are rewound, so a song the
-        matcher rejected for lack of a match is scored against the new target."""
+        alone, and MANUAL_REJECTED ones too (phase 5 PR 2, S6; AUD-R129). AUTO_REJECTED
+        children are rewound, so a song the matcher rejected for lack of a match is
+        scored against the new target."""
         artist = _insert_artist(
             db_conn,
             original_name="Saliva",
@@ -801,12 +802,12 @@ class TestResolveArtist:
         )
         assert resp.status_code == 200
 
-        # Matched children keep their status; rejected ones go back to pending.
+        # Children decided by hand or matched keep their status; the other goes to pending.
         for child, expected in [
             (auto_matched_child, "auto_matched"),
             (manual_matched_child, "manual_matched"),
             (auto_rejected_child, "pending"),
-            (manual_rejected_child, "pending"),
+            (manual_rejected_child, "manual_rejected"),
         ]:
             row = db_conn.execute(
                 "SELECT match_status FROM track_identities WHERE id = %s",

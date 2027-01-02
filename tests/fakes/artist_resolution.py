@@ -20,8 +20,8 @@ from tests.fakes.broadcast_track_identities import FakeBroadcastTrackIdentityRep
 from tests.fakes.matches import FakeMatchRepository
 
 # Songs a manual match sends back to the matcher: pending and the re-check's undecided set
-# (master's #222, merged in).
-_LINK_REWIND = {MatchStatus.PENDING, *SONG_UNDECIDED_STATUSES}
+# (master's #222, merged in), less the songs rejected by hand (phase 5 PR 2, S6; AUD-R129).
+_LINK_REWIND = {MatchStatus.PENDING, *SONG_UNDECIDED_STATUSES} - {MatchStatus.MANUAL_REJECTED}
 _UNMATCHABLE = {
     MatchStatus.AUTO_MATCHED,
     MatchStatus.MANUAL_MATCHED,
