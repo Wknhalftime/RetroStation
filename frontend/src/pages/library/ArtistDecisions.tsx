@@ -70,7 +70,7 @@ interface MergePlan {
   question: string;
 }
 
-/** What Merge would do, and the question that says so. Two equal plans do the same. */
+/** What Merge would do, and the question that says so. */
 function planOf(row: DecisionRow, picked: DecisionArtist): MergePlan {
   const roots = isDuplicate(row)
     ? [row.artists[0].root_id]
@@ -101,6 +101,13 @@ function groupText(row: DecisionRow, rootId: string): string {
   const name = main ? described(main) : artistNameText({ name: members[0].root_name });
   return members.length > 0 ? `${name} with ${members.map(described).join(" and ")}` : name;
 }
+
+/** Who is on the row and each one's main artist: what a merge rests on, whatever their files. */
+const membersOf = (row: DecisionRow) =>
+  row.artists
+    .map((a) => `${a.id} ${a.root_id}`)
+    .sort()
+    .join();
 
 /** The same name in a list read later; a duplicate has no id but its artist's. */
 const sameName = (row: DecisionRow) => (other: DecisionRow) =>
@@ -167,8 +174,8 @@ function OpenName({ row, onGone }: { row: DecisionRow; onGone: (name: string) =>
   const alone = row.artists.length === 1;
   const rowId = row.id;
 
-  /** Whether the plan confirmed still holds; the page shows the list read here. */
-  const stillHolds = async (plan: MergePlan, pickedArtistId: string): Promise<boolean> => {
+  /** Whether what was confirmed still holds; the page shows the list read here. */
+  const stillHolds = async (): Promise<boolean> => {
     let now: DecisionRow | undefined;
     try {
       now = (await readList()).open.find(sameName(row));
@@ -182,8 +189,7 @@ function OpenName({ row, onGone }: { row: DecisionRow; onGone: (name: string) =>
       onGone(row.name);
       return false;
     }
-    const pickedNow = mayStay(now).find((a) => a.id === pickedArtistId);
-    if (pickedNow && JSON.stringify(planOf(now, pickedNow)) === JSON.stringify(plan)) return true;
+    if (membersOf(now) === membersOf(row)) return true;
     setProblem("This name changed since the list was loaded. Nothing was merged: check it again.");
     return false;
   };
@@ -208,7 +214,7 @@ function OpenName({ row, onGone }: { row: DecisionRow; onGone: (name: string) =>
     if (!window.confirm(plan.question)) return;
     setMerging(true);
     setProblem(null);
-    if (await stillHolds(plan, pickedArtist.id)) await send(plan);
+    if (await stillHolds()) await send(plan);
     setMerging(false);
   };
 
@@ -355,7 +361,7 @@ export function ArtistDecisions() {
       )}
       {gone !== null && (
         <Problem>
-          {gone} is no longer to decide: it was merged or kept separate elsewhere. Nothing was
+          {gone} has already been decided: it was merged or kept separate elsewhere. Nothing was
           merged here.
         </Problem>
       )}

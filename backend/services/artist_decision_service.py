@@ -13,6 +13,7 @@ from uuid import UUID
 from backend.domain.artist_decisions import (
     DUPLICATE,
     DecisionArtist,
+    DecisionCount,
     DecisionList,
     DecisionRow,
     LinkerDuplicate,
@@ -38,10 +39,11 @@ def list_decisions(repo: ArtistDecisionRepository) -> DecisionList:
     )
 
 
-def count_open(repo: ArtistDecisionRepository) -> int:
-    """How many rows :func:`list_decisions` has to decide."""
+def count_decisions(repo: ArtistDecisionRepository) -> DecisionCount:
+    """How many rows each list of :func:`list_decisions` has."""
     names, duplicates = _listed(repo)
-    return sum(not name.kept for name in names) + len(duplicates)
+    kept = sum(name.kept for name in names)
+    return DecisionCount(total=len(names) - kept + len(duplicates), kept=kept)
 
 
 def set_kept(repo: ArtistDecisionRepository, row_id: UUID, kept: bool) -> None:

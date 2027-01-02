@@ -442,9 +442,10 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
 ## Shared artist names: merge or keep separate (phase 5 PR 4, AUD-R134, AUD-R135)
 
 - `/library/artist-decisions` lists the library names two or more artists share, and the linker's
-  duplicates (AUD-R134, AUD-R135). Library Status links to it with the number to decide, and so do
-  the page of an artist on a name to decide and the panel of a log name linked to one. Each shows
-  only while its read has loaded, and goes when a later read fails.
+  duplicates (AUD-R134, AUD-R135). Library Status links to it with the number to decide, 0 included,
+  while any name is to decide or kept separate. The page of an artist on a name to decide, and the
+  panel of a log name linked to one, link to it too. Each shows only while its read has loaded, and
+  goes when a later read fails.
 - `routers/library/artist_decisions.py` has the list, its count, and `PUT` and `DELETE`
   `.../{id}/keep-separate`. The rules are in `services/artist_decision_service.py`, over the port
   `ArtistDecisionRepository`. Merge is the artist page's route, which the page calls.
@@ -456,15 +457,16 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   artist of its row, and the only one Merge sends.
 - The merge route refuses an artist that is merged already, but accepts a main artist with no name
   yet, and one that was itself merged elsewhere. So the page sends main artists only, never lets
-  an unnamed one stay, and after the confirm reads the list again and sends nothing if what the
-  confirm said no longer holds. `root_name` names a main artist that isn't on the row.
+  an unnamed one stay, and after the confirm reads the list again and sends nothing if the row's
+  artists or their main artists changed. `root_name` names a main artist that isn't on the row.
 - `ARTIST_DECISIONS_KEY` covers the list and the count. Merge, Unmerge, a work merge, the merge
   list's Apply and Keep separate load both again.
 - The checks are `tests/routers/test_artist_decisions.py`,
-  `tests/routers/test_artist_decisions_root_name.py`,
+  `tests/routers/test_artist_decisions_payload.py`,
   `tests/repositories/test_artist_decisions_contract.py`,
   `tests/integration/test_retag_moves_the_credit_pg.py`, `ArtistDecisions.test.tsx`,
-  `ArtistDecisions.confirm.test.tsx`, `LibraryStatus.decisionsLink.test.tsx`,
+  `ArtistDecisions.confirm.test.tsx`, `LibraryStatus.keptNamesLink.test.tsx`,
+  `LibraryStatus.decisionsLink.test.tsx`,
   `ArtistDetail.decisionsBanner.test.tsx`, `ArtistPanel.decisions.test.tsx`,
   `MatcherBrowser.sharedNames.test.tsx` and `artistDecisions.refresh.test.tsx`.
 

@@ -50,7 +50,10 @@ class ArtistDecisionsPage(BaseModel):
 
 
 class ArtistDecisionsCount(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
     total: int
+    kept: int
 
 
 @router.get("/artist-decisions")
@@ -60,8 +63,8 @@ def list_artist_decisions(_token: Token, repo: Repo) -> ArtistDecisionsPage:
 
 @router.get("/artist-decisions/count")
 def count_artist_decisions(_token: Token, repo: Repo) -> ArtistDecisionsCount:
-    """The names still to decide, the number on Library Status."""
-    return ArtistDecisionsCount(total=service.count_open(repo))
+    """The names to decide, the number on Library Status, and those kept separate."""
+    return ArtistDecisionsCount.model_validate(service.count_decisions(repo))
 
 
 @router.put("/artist-decisions/{row_id}/keep-separate", status_code=status.HTTP_204_NO_CONTENT)

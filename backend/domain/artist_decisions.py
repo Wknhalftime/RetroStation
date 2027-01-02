@@ -63,5 +63,13 @@ class DecisionList:
     kept: tuple[DecisionRow, ...]
 
 
+@dataclass(frozen=True)
+class DecisionCount:
+    """How many rows each list of a :class:`DecisionList` has."""
+
+    total: int  # to decide
+    kept: int
+
+
 class UnknownDecisionError(LookupError):
     """No shared name has this id."""

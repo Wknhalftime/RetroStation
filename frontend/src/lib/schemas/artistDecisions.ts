@@ -35,6 +35,10 @@ export const ArtistDecisionsSchema = z.object({
 
 export type ArtistDecisions = z.infer<typeof ArtistDecisionsSchema>;
 
-export const ArtistDecisionsCountSchema = z.object({ total: z.number() });
+// `total` is the names to decide, `kept` those kept separate.
+export const ArtistDecisionsCountSchema = z.object({
+  total: z.number(),
+  kept: z.number().default(0),
+});
 
 export type ArtistDecisionsCount = z.infer<typeof ArtistDecisionsCountSchema>;

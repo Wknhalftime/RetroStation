@@ -21,8 +21,9 @@ import { ArtistDecisions } from "./ArtistDecisions";
 //   would leave the artist list.
 // - The confirm names the artist that stays and each one that moves, by its main artist when it is
 //   merged already, on the row or not.
-// - The list is read again before anything is sent. If what the confirm said no longer holds,
-//   nothing is sent, and the page says so.
+// - After the confirm the list is read again, before anything is sent. If the row's artists, one's
+//   main artist or the row itself changed, nothing is sent, and the page says so. A play or a file
+//   more changes nothing. Merge stays off from the click until all of it is done.
 
 const mockedApiFetch = vi.mocked(apiFetch);
 const LIST = "/api/v1/library/artist-decisions";
@@ -243,7 +244,18 @@ describe("a list that changed since it was loaded", () => {
     expect(merges()).toEqual([]);
   });
 
-  it("says so when the name is no longer to decide", async () => {
+  it("sends nothing when one that moves was merged elsewhere", async () => {
+    renderPage(shared(US, UK, LOCAL));
+    await rowShown();
+    served.open = [shared(US, UK, { ...LOCAL, root_id: "a-uk", root_name: "Nirvana" })];
+
+    await pressMerge(true);
+
+    expect((await screen.findByRole("alert")).textContent).toMatch(/changed.*Nothing was merged/);
+    expect(merges()).toEqual([]);
+  });
+
+  it("says it is already decided when the name has left the list", async () => {
     renderPage(shared(US, UK));
     await rowShown();
     served = { open: [], kept: [shared(US, UK)] };
@@ -251,8 +263,7 @@ describe("a list that changed since it was loaded", () => {
     await pressMerge(true);
 
     const alert = await screen.findByRole("alert");
-    expect(alert.textContent).toContain("Nirvana");
-    expect(alert.textContent).toContain("Nothing was merged");
+    expect(alert.textContent).toMatch(/Nirvana has already been decided.*Nothing was merged/);
     expect(merges()).toEqual([]);
   });
 
@@ -265,16 +276,37 @@ describe("a list that changed since it was loaded", () => {
 
     await waitFor(() => expect(document.body.textContent).toContain("Nothing was merged"));
     expect(merges()).toEqual([]);
+    expect((await mergeButton()).disabled).toBe(false);
   });
 
-  it("merges when only the plays changed", async () => {
+  it("merges when only plays, files and their order changed", async () => {
     renderPage(shared(US, UK));
     await rowShown();
-    served.open = [{ ...shared(US, UK), plays: 8 }];
+    served.open = [{ ...shared({ ...UK, files: 40 }, US), plays: 8 }];
 
     await pressMerge(true);
 
     await waitFor(() => expect(merges()).toEqual([["a-uk", "a-us"]]));
+  });
+
+  it("keeps Merge off while it is read, so a second click sends nothing", async () => {
+    renderPage(shared(US, UK));
+    const button = await mergeButton();
+    const confirm = vi.spyOn(window, "confirm").mockReturnValue(true);
+    let answer = () => {};
+    list = () =>
+      new Promise((resolve) => {
+        answer = () => resolve(structuredClone(served));
+      });
+
+    fireEvent.click(button);
+    fireEvent.click(button);
+
+    expect(button.disabled).toBe(true);
+    expect(merges()).toEqual([]);
+    answer();
+    await waitFor(() => expect(merges()).toEqual([["a-uk", "a-us"]]));
+    expect(confirm).toHaveBeenCalledTimes(1);
   });
 
   it("is loaded again when a merge is refused", async () => {
