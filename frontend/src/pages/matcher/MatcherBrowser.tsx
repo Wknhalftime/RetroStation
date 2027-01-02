@@ -16,6 +16,7 @@ import {
   useResolveIdentity,
   type QueueSort,
 } from "@/api/matcher";
+import { namesToDecide, useArtistDecisions } from "@/api/artistDecisions";
 import { ArtistPanel } from "@/components/domain/matcher/ArtistPanel";
 import {
   FIRST_NAMES_VIEW,
@@ -207,6 +208,17 @@ export function MatcherBrowser() {
     reviewing ? (showPlaceholders ? null : (selectedArtist?.id ?? null)) : (pickedName?.id ?? null),
   );
   const shownArtist: QueueArtist | null = reviewing ? selectedArtist : (detail.data ?? null);
+
+  // The shared names to decide that the name's performers are on (phase 5 S14), each by its own
+  // artist or the one it is merged into. None while the list hasn't loaded, or can't be.
+  const decisions = useArtistDecisions();
+  const performerIds = (detail.data?.links ?? []).flatMap((link) =>
+    link.merged_into ? [link.artist_id, link.merged_into.artist_id] : [link.artist_id],
+  );
+  const sharedNames =
+    decisions.data && !decisions.isError
+      ? namesToDecide(decisions.data.open, performerIds).length
+      : 0;
 
   // Auto-dismiss success banners after 3s; keep errors until the next user
   // action so the curator has time to read what failed. Re-runs whenever
@@ -427,6 +439,7 @@ export function MatcherBrowser() {
         key={shownArtist.id}
         artist={shownArtist}
         links={detail.data?.links}
+        sharedNames={sharedNames}
         onSearchMusicBrainz={() => handleOpenArtistSearch("mb-artist")}
         onSearchLibrary={() => handleOpenArtistSearch("artist")}
         onCascadeDone={(message) => setFeedback({ kind: "success", message })}

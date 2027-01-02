@@ -1,4 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { ARTIST_DECISIONS_KEY } from "@/api/artistDecisions";
 import { apiFetch } from "@/api/client";
 import {
   ApplyMergeListResultSchema,
@@ -18,12 +19,14 @@ export const MERGE_LIST_KEY = ["library", "merge-list"] as const;
 const LIST_KEY = [...MERGE_LIST_KEY, "list"] as const;
 const COUNT_KEY = [...MERGE_LIST_KEY, "count"] as const;
 
-// A merge changes the list and its count, the work and artist pages, and Credit picks.
+// A merge changes the list and its count, the work and artist pages, Credit picks, and the shared
+// artist names.
 const AFFECTED_KEYS = [
   MERGE_LIST_KEY,
   ["works"],
   ["artists"],
   ["library", "credit-picks"],
+  ARTIST_DECISIONS_KEY,
 ] as const;
 
 // D37: 50 groups a page.

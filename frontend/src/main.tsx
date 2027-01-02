@@ -16,6 +16,7 @@ import { UnmappedVersions } from "@/pages/library/UnmappedVersions";
 import { CreditPicks } from "@/pages/library/CreditPicks";
 import { MergeList } from "@/pages/library/MergeList";
 import { ArtistBrowser } from "@/pages/library/ArtistBrowser";
+import { ArtistDecisions } from "@/pages/library/ArtistDecisions";
 import { ArtistDetail } from "@/pages/library/ArtistDetail";
 import { AssociatedWorks } from "@/pages/library/AssociatedWorks";
 import { CueEditor } from "@/pages/library/CueEditor";
@@ -56,6 +57,7 @@ const router = createBrowserRouter([
       { path: "library/versions", element: <UnmappedVersions /> },
       { path: "library/credit-picks", element: <CreditPicks /> },
       { path: "library/merge-list", element: <MergeList /> },
+      { path: "library/artist-decisions", element: <ArtistDecisions /> },
       { path: "library/artists", element: <ArtistBrowser /> },
       { path: "library/artists/:artist_id", element: <ArtistDetail /> },
       {

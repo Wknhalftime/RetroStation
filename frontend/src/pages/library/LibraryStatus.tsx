@@ -6,11 +6,13 @@ import {
   GitMerge,
   Layers,
   ListChecks,
+  Split,
   Users,
   VolumeX,
 } from "lucide-react";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Spinner } from "@/components/ui/Spinner";
+import { useArtistDecisionsCount } from "@/api/artistDecisions";
 import { useCreditPicksCount } from "@/api/creditPicks";
 import { useMergeListCount } from "@/api/mergeList";
 import { useLibraryStatus } from "@/api/library";
@@ -24,6 +26,7 @@ export function LibraryStatus() {
   const unmapped = useUnmappedVersions(0, 1);
   const creditPicks = useCreditPicksCount();
   const mergeList = useMergeListCount();
+  const sharedNames = useArtistDecisionsCount();
 
   if (isLoading) {
     return (
@@ -45,6 +48,10 @@ export function LibraryStatus() {
   const unmappedCount = unmapped.data?.total ?? 0;
   const newCount = unmapped.data?.new_total ?? 0;
   const creditPicksCount = creditPicks.data?.total ?? 0;
+  // The number is the names to decide; the link shows while any is, or is kept separate.
+  const sharedNamesCount = sharedNames.data?.total ?? 0;
+  const sharedNamesShown =
+    !sharedNames.isError && sharedNamesCount + (sharedNames.data?.kept ?? 0) > 0;
   // D28, D58: the number is the planned groups; the link shows while any section has rows,
   // the kept pairs included.
   const mergeListCount = mergeList.data?.total ?? 0;
@@ -198,6 +205,23 @@ export function LibraryStatus() {
               <p className="text-sm text-indigo-700">Credit picks</p>
               <p className="text-2xl font-semibold text-indigo-900">
                 {creditPicksCount.toLocaleString()}
+              </p>
+            </div>
+          </Link>
+        )}
+
+        {sharedNamesShown && (
+          <Link
+            to="/library/artist-decisions"
+            className="flex items-start gap-4 rounded-xl border border-indigo-200 bg-indigo-50 p-5 shadow-sm hover:bg-indigo-100"
+          >
+            <div className="rounded-lg bg-indigo-100 p-2">
+              <Split className="h-5 w-5 text-indigo-600" />
+            </div>
+            <div>
+              <p className="text-sm text-indigo-700">Shared artist names</p>
+              <p className="text-2xl font-semibold text-indigo-900">
+                {sharedNamesCount.toLocaleString()}
               </p>
             </div>
           </Link>

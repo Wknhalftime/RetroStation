@@ -439,6 +439,37 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   `MatcherBrowser.byArtist.test.tsx`, `MatcherBrowser.panelStays.test.tsx` and
   `ArtistPanel.performers.test.tsx`.
 
+## Shared artist names: merge or keep separate (phase 5 PR 4, AUD-R134, AUD-R135)
+
+- `/library/artist-decisions` lists the library names two or more artists share, and the linker's
+  duplicates (AUD-R134, AUD-R135). Library Status links to it with the number to decide, 0 included,
+  while any name is to decide or kept separate. The page of an artist on a name to decide, and the
+  panel of a log name linked to one, link to it too. Each shows only while its read has loaded, and
+  goes when a later read fails.
+- `routers/library/artist_decisions.py` has the list, its count, and `PUT` and `DELETE`
+  `.../{id}/keep-separate`. The rules are in `services/artist_decision_service.py`, over the port
+  `ArtistDecisionRepository`. Merge is the artist page's route, which the page calls.
+- What is to decide is worked out on each read: `library_suggestions` says which names were found
+  shared, the files say who holds each one today, and a name is to decide while those artists are
+  in two or more merge groups. So nothing writes a row when a merge is made or undone. Keep
+  separate is the rows' `state`, `dismissed`, under every reason the name is held for.
+- A duplicate has no row in `library_suggestions`, so no id and no Keep separate. It is the first
+  artist of its row, and the only one Merge sends.
+- The merge route refuses an artist that is merged already, but accepts a main artist with no name
+  yet, and one that was itself merged elsewhere. So the page sends main artists only, never lets
+  an unnamed one stay, and after the confirm reads the list again and sends nothing if the row's
+  artists or their main artists changed. `root_name` names a main artist that isn't on the row.
+- `ARTIST_DECISIONS_KEY` covers the list and the count. Merge, Unmerge, a work merge, the merge
+  list's Apply and Keep separate load both again.
+- The checks are `tests/routers/test_artist_decisions.py`,
+  `tests/routers/test_artist_decisions_payload.py`,
+  `tests/repositories/test_artist_decisions_contract.py`,
+  `tests/integration/test_retag_moves_the_credit_pg.py`, `ArtistDecisions.test.tsx`,
+  `ArtistDecisions.confirm.test.tsx`, `LibraryStatus.keptNamesLink.test.tsx`,
+  `LibraryStatus.decisionsLink.test.tsx`,
+  `ArtistDetail.decisionsBanner.test.tsx`, `ArtistPanel.decisions.test.tsx`,
+  `MatcherBrowser.sharedNames.test.tsx` and `artistDecisions.refresh.test.tsx`.
+
 ## Artist identity: an artist per MBID, a name shared (phase 2a, C26, C41, C43, C69, M33, AUD-R041, AUD-R072, AUD-R073)
 
 Every MBID can be its own artist, so two acts called Alice Cooper stay two. Air play and the
@@ -532,8 +563,8 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
 - **Known gap, accepted (D8):** a credit naming the MBID a tag was merged into makes a second artist
   beside the name-only one, because the tag's MBID isn't the credit's. The linker then looks up the
   tag, gets the credit's MBID and records `duplicate` on every run, and no suggestion row says so.
-  Phase 5's Artist decisions page lists artists the linker recorded as `duplicate`
-  (`artists.mb_lookup_outcome`), and Merge can join them. Air play doesn't change.
+  The Shared artist names page lists artists the linker recorded as `duplicate`
+  (`artists.mb_lookup_outcome`), and Merge can join them (AUD-R135). Air play doesn't change.
 - **`artist_names` (S10, C43, `ArtistNameRepository`):** every name of an artist, with its source:
   `musicbrainz_name`, `musicbrainz_alias` or `tag`. A log spelling has no source, so the table
   refuses it. Each write of `artists.name` adds a row: `upsert_local_artist`,
@@ -545,11 +576,11 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
 - **`library_suggestions` (C21, design 6.10; `LibrarySuggestionRepository`):** one row per name
   and reason where no file is named. A repeat updates candidates and evidence, never `state`, so
   a name the curator kept separate never reopens, and the same write again writes nothing. A
-  name that stops holding several keeps its row. Its page comes in phase 5; nothing merges
-  automatically (M33).
+  name that stops holding several keeps its row. The Shared artist names page reads them
+  (AUD-R134); nothing merges automatically (M33).
 - **Merge and Unmerge (S11, E4, E5, M33; `services/artist_merge_service.py`):** only the curator
-  merges, from the artist page. `artist_merges` (migration 0049) holds one direct edge per merged
-  artist: its primary, `merged_by` (only `curator`), when, and a reason. `POST
+  merges, from the artist page or the Shared artist names page. `artist_merges` (migration 0049)
+  holds one direct edge per merged artist: its primary, `merged_by` (only `curator`), when, and a reason. `POST
   /library/artists/{id}/merge` merges `{id}` into `primary_id`, and `DELETE` on the same path
   deletes its one edge. Both are sync routes on `SyncRepos` (C75) and answer 204, and a repeat
   changes nothing. A merge into the artist itself, one that would make a cycle, one with a
@@ -571,10 +602,10 @@ its artist until 3b PR 5b, when its artists became its performances' credits (S7
   MusicBrainz lookups keep the real artist: a merged artist stays in the matcher's pool. Song
   matching reads the group (AUD-R121), so a Merge or an Unmerge that changed an edge commits, and
   then queues a re-check of the songs it may change (AUD-R123, "Background work"). A link to a
-  merged artist shows under the primary once a page lists links (phase 5). The work merge never deletes an
-  artist on either side of an edge, and 0049's foreign keys don't cascade. Nothing refuses a merge
-  into an unnamed stub, which the page never offers; the group then leaves the list until
-  enrichment names the stub.
+  merged artist shows under the primary in "By artist" (AUD-R127). The work merge never deletes an
+  artist on either side of an edge, and 0049's foreign keys don't cascade. The route doesn't refuse
+  a merge into an unnamed stub, which would take the group off the list until enrichment names it;
+  neither page offers one as the artist that stays.
 - **Rollback (D4):** 0047, 0048 and 0049 have no script. The index can't go back while two
   artists share a name, and the code before 2a fails on every scan without it (`ON CONFLICT
   (normalized_name)` has no unique index), so the older scripts can't run past it. The rollback
