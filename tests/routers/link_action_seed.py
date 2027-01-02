@@ -132,8 +132,7 @@ class LinkWorld(ClickWorld):
         Without *others* its work has no other performance, so a matching run reaches the file
         only through its own credit."""
         song_id = self.line(name_id, title, status)
-        for _ in range(plays - 1):
-            self.play(song_id, self.playlist_id)
+        picks.plays(self.conn, song_id, plays - 1)  # the line has one already
         file_id = self.file(under, title)
         row = self.conn.execute(
             "SELECT work_id FROM library_files WHERE id = %s", (file_id,)

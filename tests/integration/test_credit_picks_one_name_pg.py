@@ -123,6 +123,13 @@ def _ok(response: httpx.Response) -> None:
     assert response.status_code == 200, response.text
 
 
+def _offered(world: LinkWorld) -> set[str]:
+    """The songs the Credit picks page offers a pick for."""
+    page = world.client.get("/api/v1/library/credit-picks")
+    _ok(page)
+    return {row["identity_id"] for row in page.json()["credit"]}
+
+
 @every_click
 def test_the_names_own_answer_is_worked_out_again(world: LinkWorld, click: _Click) -> None:
     """One song has the row an earlier run left, or none; another has a row that is out of date
@@ -187,18 +194,20 @@ def test_the_same_answer_keeps_its_row(world: LinkWorld) -> None:
     assert seed.proposal_of(world.conn, names.song) == before
 
 
-def test_a_song_taken_off_air_loses_its_undecided_row(world: LinkWorld) -> None:
-    """Its match is gone, so there is nothing to play differently."""
+def test_a_song_taken_off_air_is_no_longer_offered(world: LinkWorld) -> None:
+    """Its match is gone, so there is nothing to play differently. The page leaves its row out, as
+    it does after a full run."""
     seed.mark_built(world.conn)
     names = _Names(world, CLICKS["unlink"])
     seed.propose(world.conn, names.song, names.duet.duet)
-    solo_act = names.duet.bon_jovi
-    anothers = seed.propose(world.conn, names.anothers_song, names.duet.duet)
+    seed.propose(world.conn, names.anothers_song, names.duet.duet)
+    both = {str(names.song), str(names.anothers_song)}
+    assert _offered(world) == both
 
-    _ok(world.unlink(names.name, solo_act))
+    _ok(world.unlink(names.name, names.duet.bon_jovi))
 
     assert world.status(names.song) == "needs_review"
-    assert [row["id"] for row in seed.proposals(world.conn)] == [anothers]
+    assert _offered(world) == {str(names.anothers_song)}
 
 
 @every_click

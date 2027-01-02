@@ -400,9 +400,9 @@ def _wait_until_it_waits_for(
         if waiting is not None:
             return
         if not act.is_alive():
-            pytest.fail("the request ended without waiting for the first action")
+            pytest.fail("the request ended without waiting for the other transaction")
         time.sleep(0.01)
-    pytest.fail("the request never waited for the first action")
+    pytest.fail("the request never waited for the other transaction")
 
 
 @both_actions
@@ -438,6 +438,32 @@ def test_concurrent(world: LinkWorld, migrated_db: str, act: Act) -> None:
         world.conn.execute("SELECT 1 FROM artists WHERE mbid = %s", (UNKNOWN,)).fetchone() is None
     )
     assert queued() == []
+
+
+@both_actions
+def test_a_song_matched_by_hand_during_the_click_stays(
+    world: LinkWorld, migrated_db: str, act: Act
+) -> None:
+    """The song is being matched by hand, not yet committed, when its performer goes. The action
+    waits for that decision before it plans, so the song keeps its file."""
+    pair = seed_pair(world)
+    song = pair.goes["edges"]
+    file_id = world.shown(song)
+    answers: list[httpx.Response] = []
+    with psycopg.connect(migrated_db, row_factory=dict_row) as by_hand:
+        by_hand.execute(
+            "UPDATE track_identities SET match_status = 'manual_matched' WHERE id = %s", (song,)
+        )
+        click = threading.Thread(target=lambda: answers.append(act(world, pair.name, pair.edge.id)))
+        click.start()
+        try:
+            _wait_until_it_waits_for(by_hand.info.backend_pid, world.conn, click)
+        finally:
+            by_hand.commit()
+            click.join(timeout=10)
+    assert [answer.status_code for answer in answers] == [200]
+
+    assert (world.status(song), world.shown(song)) == (MatchStatus.MANUAL_MATCHED, file_id)
 
 
 @both_actions
