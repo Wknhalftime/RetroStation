@@ -13,6 +13,7 @@ from psycopg import AsyncConnection
 from backend.config import BindHost, get_settings, is_internal_client
 from backend.db.pool import get_pool
 from backend.db.repositories.artist_works import AsyncArtistWorksReader
+from backend.db.repositories.names_by_artist import AsyncNamesByArtistReader
 from backend.db.repositories.stream_cue_coverage import (
     COVERAGE_READ_BOUNDS,
     BoundedCueCoverageRepository,
@@ -26,6 +27,7 @@ from backend.domain.system import StorageUnavailableError
 from backend.playout.peaks import PeakSettings, read_peaks
 from backend.repositories.artist_decisions import ArtistDecisionRepository
 from backend.repositories.artist_works import ArtistWorksReader
+from backend.repositories.names_by_artist import NamesByArtistReader
 from backend.repositories.stream_cue_coverage import CueCoverageRepository
 from backend.repositories.user_settings import UserSettingRepository
 from backend.services.artist_resolution_service import ArtistResolutionRepos
@@ -349,6 +351,13 @@ def get_artist_works_reader(
 ) -> ArtistWorksReader:
     """The artist pages' works reads, on the read route's async connection (3b PR 5b, R9)."""
     return AsyncArtistWorksReader(conn)
+
+
+def get_names_by_artist_reader(
+    conn: Annotated[AsyncConnection[Any], Depends(get_db_connection)],
+) -> NamesByArtistReader:
+    """The "By artist" view's reads, on the read route's async connection (phase 5 PR 1)."""
+    return AsyncNamesByArtistReader(conn)
 
 
 def get_master_choice_repos(repos: SyncRepos) -> MasterChoiceRepos:

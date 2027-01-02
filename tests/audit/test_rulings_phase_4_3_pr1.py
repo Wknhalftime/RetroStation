@@ -23,10 +23,12 @@ pending: 4.3" drops.
 Master reserved AUD-R109 to AUD-R120 for the artist model (master PR #302), then AUD-R121 and
 AUD-R122 (master PR #309, 2026-12-27: phase 4.3 PR 2's two rulings, SPEC D17), then AUD-R123
 to AUD-R126 (master PR #332, 2026-12-31: phase 4.4's re-checks and additions, and the main
-copy a song merge keeps), so this branch's ARCHITECTURE.md rule 3 reads as master's does,
-line for line, and AUD-R120 is followed only by those six, in order, as far as they exist
-(these two checks moved here from AUD-R108's audit test; relocked in phase 4.3 PR 2a, which
-adds AUD-R121, and in phase 4.4 PR 1, which adds AUD-R123).
+copy a song merge keeps), then AUD-R127 to AUD-R138 (master PR #337, 2027-01-01: phase 5's
+Resolution Center and shared artist names), so this branch's ARCHITECTURE.md rule 3 reads as
+master's does, line for line, and AUD-R120 is followed only by those eighteen, in order, as far
+as they exist (these two checks moved here from AUD-R108's audit test; relocked in phase 4.3
+PR 2a, which adds AUD-R121, in phase 4.4 PR 1, which adds AUD-R123, and in phase 5 PR 1, which
+adds AUD-R127).
 """
 
 from __future__ import annotations
@@ -55,8 +57,10 @@ RULE_3 = [
     "   4.3's retirements of the old artist stage and the mapping-rule table, and the always-on",
     "   linker). AUD-R121 and AUD-R122 are the artist model's too (phase 4.3's song matching",
     "   through links, and the performance a match stores). AUD-R123 to AUD-R126 are the artist",
-    "   model's too (phase 4.4's re-checks and additions, and the main copy a song merge keeps),",
-    "   so the next ruling on master is AUD-R127.",
+    "   model's too (phase 4.4's re-checks and additions, and the main copy a song merge keeps).",
+    "   AUD-R127 to AUD-R138 are the artist model's too (phase 5's Resolution Center and shared "
+    "artist",
+    "   names), so the next ruling on master is AUD-R139.",
 ]
 
 RETIREMENTS = [f"AUD-R{n}" for n in range(109, 120)]
@@ -249,9 +253,10 @@ def test_r038_is_no_longer_pending() -> None:
 
 def test_r120_is_followed_only_by_the_rulings_master_reserved() -> None:
     """After AUD-R120 come only the rulings master reserved for the artist model: AUD-R121 and
-    AUD-R122 (#309, D17), then AUD-R123 to AUD-R126 (#332). Each once, in order; one may still
-    be missing while a later one is there, as phase 4.4's PRs land in their own order."""
-    reserved = [f"AUD-R{n}" for n in range(121, 127)]
+    AUD-R122 (#309, D17), AUD-R123 to AUD-R126 (#332), then AUD-R127 to AUD-R138 (#337). Each
+    once, in order; one may still be missing while a later one is there, as phase 4.4's and
+    phase 5's PRs land in their own order."""
+    reserved = [f"AUD-R{n}" for n in range(121, 139)]
     ids = [json.loads(line)["id"] for line in LEDGER.read_text(encoding="utf-8").splitlines()]
     after = ids[ids.index("AUD-R120") + 1 :]
 

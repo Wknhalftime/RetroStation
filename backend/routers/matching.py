@@ -553,6 +553,133 @@ class PlaceholderListing(BaseModel):
     listed: bool
 
 
+async def _read_identities(
+    conn: AsyncConnection[Any], artist_ids: list[UUID]
+) -> dict[UUID, list[QueueIdentity]]:
+    """Every song of each of the log names *artist_ids*, by title, as the queue shows it."""
+    # The proposal mask for the Resolution Center (R7): a persisted match's
+    # file joins only when it is the song's — same-name (its
+    # library_files.normalized_artist_name is the broadcast_artists.normalized_name)
+    # or reached by an ACTIVE link of the song's own name (_LINK_REACHES_FILE_SQL,
+    # phase 4.3 PR 2a). Any other file fails the LEFT JOIN predicate. The identity
+    # stays visible (LEFT JOIN ⇒ row survives), but ProposedMatch is built only
+    # when library_files_joined_id is non-null, so the curator sees no proposal
+    # rather than a wrong-artist proposal (fail closed). The predicate is an
+    # EXISTS, never a join, so it cannot change which match row DISTINCT ON keeps.
+    # SQL NULL note: `=` on a NULL on either side yields NULL, not TRUE — so
+    # NULL normalized_artist_name on either side is also fail-closed by name
+    # (same policy as _filter_to_artist in identity_matching_service).
+    identities_cur = await conn.execute(
+        f"""
+        WITH RECURSIVE {MERGE_ROOTS_CTE}
+        SELECT DISTINCT ON (ti.id)
+               ti.id, ti.broadcast_artist_id, ti.original_title,
+               ti.normalized_title, ti.match_status, ti.match_tier,
+               ti.reason_code, ti.reason_detail,
+               m.confidence_score,
+               m.library_file_id,
+               m.match_tier AS candidate_match_tier,
+               lf.id        AS library_files_joined_id,
+               lf.file_path,
+               lf.track_title,
+               lf.release_title,
+               lf.recording_mbid
+        FROM track_identities ti
+        JOIN broadcast_artists ba   ON ba.id = ti.broadcast_artist_id
+        LEFT JOIN matches       m   ON m.identity_id   = ti.id
+        LEFT JOIN library_files lf  ON lf.id           = m.library_file_id
+                                   AND (lf.normalized_artist_name = ba.normalized_name
+                                        OR {_LINK_REACHES_FILE_SQL})
+        WHERE ti.broadcast_artist_id = ANY(%s)
+        ORDER BY ti.id,
+                 m.confidence_score DESC NULLS LAST,
+                 m.created_at       DESC NULLS LAST,
+                 m.id               DESC NULLS LAST
+        """,
+        (artist_ids,),
+    )
+    identity_rows = await identities_cur.fetchall()
+
+    identities_by_artist: dict[UUID, list[QueueIdentity]] = {}
+    for irow in identity_rows:
+        aid = irow["broadcast_artist_id"]
+        cs: float | None = irow.get("confidence_score")
+        triage_bucket = _compute_triage_bucket(cs)
+        # Build proposed_match only when the LEFT JOIN to library_files actually
+        # matched a row. Checking library_files_joined_id (rather than
+        # m.library_file_id) correctly leaves proposed_match=None for orphan
+        # FKs — preserves identity visibility in the queue. A blocked guess is
+        # the artist's nearest title, not a proposal.
+        lf_joined_id = irow.get("library_files_joined_id")
+        proposed: ProposedMatch | None = (
+            ProposedMatch(
+                library_file_id=irow["library_file_id"],
+                file_path=irow["file_path"],
+                track_title=irow.get("track_title"),
+                release_title=irow.get("release_title"),
+                recording_mbid=irow.get("recording_mbid"),
+                candidate_match_tier=irow["candidate_match_tier"],
+            )
+            if lf_joined_id is not None and triage_bucket != "blocked"
+            else None
+        )
+        identities_by_artist.setdefault(aid, []).append(
+            QueueIdentity(
+                id=irow["id"],
+                original_title=irow["original_title"],
+                normalized_title=irow["normalized_title"],
+                match_status=irow["match_status"],
+                match_tier=irow.get("match_tier"),
+                confidence_score=cs,
+                triage_bucket=triage_bucket,
+                reason_code=irow.get("reason_code"),
+                reason_detail=irow.get("reason_detail"),
+                proposed_match=proposed,
+            )
+        )
+
+    # DISTINCT ON pins SQL ordering to ti.id; restore display-friendly order here.
+    for child_list in identities_by_artist.values():
+        child_list.sort(key=lambda i: i.original_title)
+    return identities_by_artist
+
+
+def _queue_artist(row: dict[str, Any], identities: list[QueueIdentity]) -> QueueArtist:
+    """A page row and its songs as the queue's item."""
+    candidates = _suggested_links(row.get("candidates"))
+    artist_bucket = _artist_bucket_from_identities(identities)
+    return QueueArtist(
+        id=row["id"],
+        original_name=row["original_name"],
+        normalized_name=row["normalized_name"],
+        match_status=row["match_status"],
+        reason_code=row.get("reason_code"),
+        reason_detail=row.get("reason_detail"),
+        triage_bucket=artist_bucket,
+        candidates=candidates,
+        identities=identities,
+    )
+
+
+async def read_name(conn: AsyncConnection[Any], name_id: UUID) -> QueueArtist | None:
+    """One log name as the queue shapes it, with all its songs, whether or not the queue lists
+    it (phase 5 PR 1, SPEC S3); None for an unknown id. ``routers/names_by_artist.py`` answers a
+    name's detail with it."""
+    cur = await conn.execute(
+        f"""WITH filtered AS (
+                SELECT id, original_name, normalized_name, match_status, reason_code, reason_detail
+                  FROM broadcast_artists WHERE id = %s
+            )
+            SELECT *, {_CANDIDATES_SQL} AS candidates FROM filtered""",
+        (name_id,),
+    )
+    row = await cur.fetchone()
+    if row is None:
+        return None
+    identities = await _read_identities(conn, [name_id])
+    return _queue_artist(row, identities.get(name_id, []))
+
+
 # ---------------------------------------------------------------------------
 # GET /queue
 # ---------------------------------------------------------------------------
@@ -688,109 +815,8 @@ async def get_matching_queue(
     unlikely_total = artist_rows[0]["_unlikely_total"]
     artist_ids = [row["id"] for row in artist_rows]
 
-    # The proposal mask for the Resolution Center (R7): a persisted match's
-    # file joins only when it is the song's — same-name (its
-    # library_files.normalized_artist_name is the broadcast_artists.normalized_name)
-    # or reached by an ACTIVE link of the song's own name (_LINK_REACHES_FILE_SQL,
-    # phase 4.3 PR 2a). Any other file fails the LEFT JOIN predicate. The identity
-    # stays visible (LEFT JOIN ⇒ row survives), but ProposedMatch is built only
-    # when library_files_joined_id is non-null, so the curator sees no proposal
-    # rather than a wrong-artist proposal (fail closed). The predicate is an
-    # EXISTS, never a join, so it cannot change which match row DISTINCT ON keeps.
-    # SQL NULL note: `=` on a NULL on either side yields NULL, not TRUE — so
-    # NULL normalized_artist_name on either side is also fail-closed by name
-    # (same policy as _filter_to_artist in identity_matching_service).
-    identities_cur = await conn.execute(
-        f"""
-        WITH RECURSIVE {MERGE_ROOTS_CTE}
-        SELECT DISTINCT ON (ti.id)
-               ti.id, ti.broadcast_artist_id, ti.original_title,
-               ti.normalized_title, ti.match_status, ti.match_tier,
-               ti.reason_code, ti.reason_detail,
-               m.confidence_score,
-               m.library_file_id,
-               m.match_tier AS candidate_match_tier,
-               lf.id        AS library_files_joined_id,
-               lf.file_path,
-               lf.track_title,
-               lf.release_title,
-               lf.recording_mbid
-        FROM track_identities ti
-        JOIN broadcast_artists ba   ON ba.id = ti.broadcast_artist_id
-        LEFT JOIN matches       m   ON m.identity_id   = ti.id
-        LEFT JOIN library_files lf  ON lf.id           = m.library_file_id
-                                   AND (lf.normalized_artist_name = ba.normalized_name
-                                        OR {_LINK_REACHES_FILE_SQL})
-        WHERE ti.broadcast_artist_id = ANY(%s)
-        ORDER BY ti.id,
-                 m.confidence_score DESC NULLS LAST,
-                 m.created_at       DESC NULLS LAST,
-                 m.id               DESC NULLS LAST
-        """,
-        (artist_ids,),
-    )
-    identity_rows = await identities_cur.fetchall()
-
-    identities_by_artist: dict[UUID, list[QueueIdentity]] = {}
-    for irow in identity_rows:
-        aid = irow["broadcast_artist_id"]
-        cs: float | None = irow.get("confidence_score")
-        triage_bucket = _compute_triage_bucket(cs)
-        # Build proposed_match only when the LEFT JOIN to library_files actually
-        # matched a row. Checking library_files_joined_id (rather than
-        # m.library_file_id) correctly leaves proposed_match=None for orphan
-        # FKs — preserves identity visibility in the queue. A blocked guess is
-        # the artist's nearest title, not a proposal.
-        lf_joined_id = irow.get("library_files_joined_id")
-        proposed: ProposedMatch | None = (
-            ProposedMatch(
-                library_file_id=irow["library_file_id"],
-                file_path=irow["file_path"],
-                track_title=irow.get("track_title"),
-                release_title=irow.get("release_title"),
-                recording_mbid=irow.get("recording_mbid"),
-                candidate_match_tier=irow["candidate_match_tier"],
-            )
-            if lf_joined_id is not None and triage_bucket != "blocked"
-            else None
-        )
-        identities_by_artist.setdefault(aid, []).append(
-            QueueIdentity(
-                id=irow["id"],
-                original_title=irow["original_title"],
-                normalized_title=irow["normalized_title"],
-                match_status=irow["match_status"],
-                match_tier=irow.get("match_tier"),
-                confidence_score=cs,
-                triage_bucket=triage_bucket,
-                reason_code=irow.get("reason_code"),
-                reason_detail=irow.get("reason_detail"),
-                proposed_match=proposed,
-            )
-        )
-
-    # DISTINCT ON pins SQL ordering to ti.id; restore display-friendly order here.
-    for child_list in identities_by_artist.values():
-        child_list.sort(key=lambda i: i.original_title)
-
-    items: list[QueueArtist] = []
-    for row in artist_rows:
-        candidates = _suggested_links(row.get("candidates"))
-        identities = identities_by_artist.get(row["id"], [])
-        artist_bucket = _artist_bucket_from_identities(identities)
-        items.append(
-            QueueArtist(
-                id=row["id"],
-                original_name=row["original_name"],
-                normalized_name=row["normalized_name"],
-                match_status=row["match_status"],
-                reason_code=row.get("reason_code"),
-                reason_detail=row.get("reason_detail"),
-                triage_bucket=artist_bucket,
-                candidates=candidates,
-                identities=identities,
-            )
-        )
+    identities = await _read_identities(conn, artist_ids)
+    items = [_queue_artist(row, identities.get(row["id"], [])) for row in artist_rows]
 
     return MatchingQueue(items=items, total=total, unlikely_total=unlikely_total)
 

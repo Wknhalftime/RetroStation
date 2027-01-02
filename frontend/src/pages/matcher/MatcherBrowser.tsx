@@ -10,15 +10,30 @@ import {
   listNotAnArtist,
   useMatchingQueue,
   useMatchingRunning,
+  useNameDetail,
   useRerunMatching,
   useResolveArtist,
   useResolveIdentity,
   type QueueSort,
 } from "@/api/matcher";
 import { ArtistPanel } from "@/components/domain/matcher/ArtistPanel";
+import {
+  FIRST_NAMES_VIEW,
+  NamesByArtist,
+  type NamesView,
+  type PickedName,
+} from "@/components/domain/matcher/NamesByArtist";
 import { TitlePanel } from "@/components/domain/matcher/TitlePanel";
 import { SearchSlideOver } from "@/components/domain/matcher/SearchSlideOver";
 import type { MbArtistResult, QueueArtist } from "@/lib/schemas/matcher";
+
+// The page's views (phase 5 S1, S2): the review queue, and every log name under its artists.
+const TABS = [
+  { id: "review", label: "To review" },
+  { id: "by-artist", label: "By artist" },
+] as const;
+
+type Tab = (typeof TABS)[number]["id"];
 
 type Feedback = { kind: "success" | "error"; message: string } | null;
 
@@ -78,6 +93,9 @@ function unlikelyToggleLabel(count: number): string {
 }
 
 export function MatcherBrowser() {
+  const [tab, setTab] = useState<Tab>("review");
+  const [namesView, setNamesView] = useState<NamesView>(FIRST_NAMES_VIEW);
+  const [pickedName, setPickedName] = useState<PickedName | null>(null);
   const [page, setPage] = useState(1);
   const [searchInput, setSearchInput] = useState("");
   const debouncedSearch = useDebounce(searchInput, 300);
@@ -181,6 +199,15 @@ export function MatcherBrowser() {
     ? (artists.find((a) => a.id === selectedArtistId) ?? null)
     : null;
 
+  // The name the panels show: in "To review" the queue's own row, whose performers alone come
+  // from the name's detail; in "By artist" the detail, as the queue may not list the name. A
+  // listed placeholder has no performers to fetch.
+  const reviewing = tab === "review";
+  const detail = useNameDetail(
+    reviewing ? (showPlaceholders ? null : (selectedArtist?.id ?? null)) : (pickedName?.id ?? null),
+  );
+  const shownArtist: QueueArtist | null = reviewing ? selectedArtist : (detail.data ?? null);
+
   // Auto-dismiss success banners after 3s; keep errors until the next user
   // action so the curator has time to read what failed. Re-runs whenever
   // `feedback` changes, so each new success starts its own timer.
@@ -226,6 +253,7 @@ export function MatcherBrowser() {
     hide(artist.id, true);
     setUndoable(artist);
     setSelectedArtistId(null);
+    setPickedName(null);
   }
 
   function handleUndo() {
@@ -302,8 +330,8 @@ export function MatcherBrowser() {
   }
 
   function handleOpenArtistSearch(mode: "mb-artist" | "artist") {
-    if (!selectedArtist) return;
-    setArtistSearch({ mode, targetArtistId: selectedArtist.id });
+    if (!shownArtist) return;
+    setArtistSearch({ mode, targetArtistId: shownArtist.id });
   }
 
   function handleCloseArtistSearch() {
@@ -362,6 +390,7 @@ export function MatcherBrowser() {
         // panels don't act on a stale artist.
         setPage(1);
         setSelectedArtistId(null);
+        setPickedName(null);
         setFeedback({ kind: "success", message: RERUN_QUEUED_MESSAGE });
       },
       onError: (err) => {
@@ -385,6 +414,34 @@ export function MatcherBrowser() {
     </label>
   );
 
+  const bannerShown = feedback !== null || undoable !== null;
+
+  const panels = shownArtist && (
+    <>
+      {detail.isError && (
+        <p className="text-sm text-red-500">Failed to load this name's performers.</p>
+      )}
+      {/* Keyed by artist: a confirmation open for one artist never carries over
+          to the next one selected (phase 1b, S6). */}
+      <ArtistPanel
+        key={shownArtist.id}
+        artist={shownArtist}
+        links={detail.data?.links}
+        onSearchMusicBrainz={() => handleOpenArtistSearch("mb-artist")}
+        onSearchLibrary={() => handleOpenArtistSearch("artist")}
+        onCascadeDone={(message) => setFeedback({ kind: "success", message })}
+        listed={reviewing && showPlaceholders}
+        onNotAnArtist={handleNotAnArtist}
+        onBackToQueue={(message) => setFeedback({ kind: "success", message })}
+      />
+      {/* A listed name's songs are never matched (phase 1c S6): the placeholder
+          view offers no song decision. */}
+      {!(reviewing && showPlaceholders) && (
+        <TitlePanel artist={shownArtist} onFileSearch={handleFileSearch} />
+      )}
+    </>
+  );
+
   return (
     <div className="flex h-full flex-col">
       <PageHeader
@@ -403,47 +460,109 @@ export function MatcherBrowser() {
         }
       />
 
-      {feedback && (
-        <div
-          role="status"
-          aria-live="polite"
-          className={cn(
-            "mx-4 mb-2 rounded-md border px-3 py-2 text-sm",
-            feedback.kind === "success"
-              ? "border-green-200 bg-green-50 text-green-700"
-              : "border-red-200 bg-red-50 text-red-700",
+      {/* The page scrolls, and a decision can be made far down it: what it did, and its Undo,
+          stay in view above the panels. */}
+      {bannerShown && (
+        <div className="sticky top-2 z-20 mb-2 space-y-2">
+          {feedback && (
+            <div
+              role="status"
+              aria-live="polite"
+              className={cn(
+                "mx-4 rounded-md border px-3 py-2 text-sm",
+                feedback.kind === "success"
+                  ? "border-green-200 bg-green-50 text-green-700"
+                  : "border-red-200 bg-red-50 text-red-700",
+              )}
+            >
+              {feedback.message}
+            </div>
           )}
-        >
-          {feedback.message}
+
+          {/* Not an artist's Undo (phase 1c S9): a banner of its own, for as long as the listing
+              is held (UNDO_MS). */}
+          {undoable && (
+            <div
+              role="status"
+              aria-live="polite"
+              className="mx-4 flex items-center justify-between gap-3 rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800"
+            >
+              <span>{undoable.original_name} is listed as not an artist.</span>
+              <button
+                type="button"
+                onClick={handleUndo}
+                className="shrink-0 rounded border border-amber-300 px-2 py-0.5 text-xs font-medium hover:bg-amber-100"
+              >
+                Undo
+              </button>
+            </div>
+          )}
         </div>
       )}
 
-      {/* Not an artist's Undo (phase 1c S9): a banner of its own, for as long as the listing
-          is held (UNDO_MS). */}
-      {undoable && (
-        <div
-          role="status"
-          aria-live="polite"
-          className="mx-4 mb-2 flex items-center justify-between gap-3 rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800"
-        >
-          <span>{undoable.original_name} is listed as not an artist.</span>
+      <div role="tablist" aria-label="Views" className="mb-3 flex gap-1">
+        {TABS.map(({ id, label }) => (
           <button
+            key={id}
             type="button"
-            onClick={handleUndo}
-            className="shrink-0 rounded border border-amber-300 px-2 py-0.5 text-xs font-medium hover:bg-amber-100"
+            role="tab"
+            aria-selected={tab === id}
+            onClick={() => setTab(id)}
+            className={cn(
+              "rounded-md px-3 py-1 text-sm",
+              tab === id ? "bg-gray-700 font-semibold text-white" : "text-gray-600 hover:bg-gray-100",
+            )}
           >
-            Undo
+            {label}
           </button>
+        ))}
+      </div>
+
+      {tab === "by-artist" && (
+        <div className="flex min-h-0 flex-1 gap-4">
+          <NamesByArtist
+            view={namesView}
+            onViewChange={(view) => {
+              setNamesView(view);
+              // A new search starts over, as in the queue. A turned page keeps the panel: the
+              // other list may hold the picked row, and a decision that empties the last page
+              // turns it too.
+              if (view.search !== namesView.search) setPickedName(null);
+            }}
+            picked={pickedName}
+            onPick={setPickedName}
+            hidden={hidden}
+          />
+          {/* The list is long and the page scrolls: the panels stay in view beside it, below a
+              message while one shows. The column scrolls; its panels are never squeezed. */}
+          <div
+            className={cn(
+              "sticky flex min-w-0 flex-1 flex-col gap-4 self-start overflow-y-auto *:shrink-0",
+              bannerShown ? "top-16 max-h-[calc(100vh-5rem)]" : "top-4 max-h-[calc(100vh-2rem)]",
+            )}
+          >
+            {panels ?? (
+              <div className="flex flex-1 items-center justify-center rounded-lg border border-dashed border-gray-300 p-12 text-center">
+                {detail.isError ? (
+                  <p className="text-sm text-red-500">Failed to load this name.</p>
+                ) : pickedName ? (
+                  <Spinner className="h-8 w-8 text-gray-400" />
+                ) : (
+                  <p className="text-sm text-gray-400">Select a name from the list to begin.</p>
+                )}
+              </div>
+            )}
+          </div>
         </div>
       )}
 
-      {isLoading && (
+      {reviewing && isLoading && (
         <div className="flex flex-1 items-center justify-center">
           <Spinner className="h-8 w-8 text-gray-400" />
         </div>
       )}
 
-      {isError && !isLoading && (
+      {reviewing && isError && !isLoading && (
         <div className="flex flex-1 items-center justify-center">
           <p className="text-sm text-red-500">Failed to load matching queue.</p>
         </div>
@@ -453,7 +572,8 @@ export function MatcherBrowser() {
           is zero), show the centered empty state. If a search is active we
           fall through to the sidebar so the curator can edit/clear the term
           even when the filtered result is empty. */}
-      {!isLoading &&
+      {reviewing &&
+        !isLoading &&
         !isError &&
         total === 0 &&
         debouncedSearch.length === 0 &&
@@ -468,7 +588,8 @@ export function MatcherBrowser() {
         </div>
       )}
 
-      {!isLoading &&
+      {reviewing &&
+        !isLoading &&
         !isError &&
         (total > 0 ||
           debouncedSearch.length > 0 ||
@@ -584,27 +705,7 @@ export function MatcherBrowser() {
 
           {/* Right — panels */}
           <div className="flex min-w-0 flex-1 flex-col gap-4">
-            {selectedArtist ? (
-              <>
-                {/* Keyed by artist: a confirmation open for one artist never carries over
-                    to the next one selected (phase 1b, S6). */}
-                <ArtistPanel
-                  key={selectedArtist.id}
-                  artist={selectedArtist}
-                  onSearchMusicBrainz={() => handleOpenArtistSearch("mb-artist")}
-                  onSearchLibrary={() => handleOpenArtistSearch("artist")}
-                  onCascadeDone={(message) => setFeedback({ kind: "success", message })}
-                  listed={showPlaceholders}
-                  onNotAnArtist={handleNotAnArtist}
-                  onBackToQueue={(message) => setFeedback({ kind: "success", message })}
-                />
-                {/* A listed name's songs are never matched (phase 1c S6): the placeholder
-                    view offers no song decision. */}
-                {!showPlaceholders && (
-                  <TitlePanel artist={selectedArtist} onFileSearch={handleFileSearch} />
-                )}
-              </>
-            ) : (
+            {panels ?? (
               <div className="flex flex-1 items-center justify-center rounded-lg border border-dashed border-gray-300 p-12 text-center">
                 <p className="text-sm text-gray-400">Select an artist from the list to begin.</p>
               </div>

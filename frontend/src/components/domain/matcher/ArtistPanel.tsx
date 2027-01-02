@@ -11,9 +11,11 @@ import {
 import {
   CascadeCountsSchema,
   type CascadeCounts,
+  type Performer,
   type QueueArtist,
   type SuggestedLink,
 } from "@/lib/schemas/matcher";
+import { ArtistName, artistNameText } from "./ArtistName";
 
 const FINALIZED_ARTIST_STATUSES = new Set([
   "auto_matched",
@@ -81,8 +83,15 @@ function doneText(verb: string, name: string, counts: CascadeCounts | null): str
   );
 }
 
+/** The suggested artist as the screen names it. The queue answers a stub's MBID as its name. */
+function candidateArtist({ name, mbid }: SuggestedLink) {
+  return { name: name === mbid ? null : name, mbid };
+}
+
 interface ArtistPanelProps {
   artist: QueueArtist;
+  /** The name's performers, its active links (phase 5 S3); not given until they are loaded. */
+  links?: Performer[];
   onSearchMusicBrainz?: () => void;
   onSearchLibrary?: () => void;
   /** Called with what a confirmed Reject or Unmatch did, in words (E2). */
@@ -99,6 +108,7 @@ interface ArtistPanelProps {
 
 export function ArtistPanel({
   artist,
+  links = [],
   onSearchMusicBrainz,
   onSearchLibrary,
   onCascadeDone,
@@ -173,7 +183,7 @@ export function ArtistPanel({
   // parents that have at least one review-relevant child. For those rows the
   // artist-level decision is already settled — the curator's job is at the
   // child level — so we hide the artist-level Accept/Reject controls but keep
-  // the search flows so a wrong auto-match can still be re-linked.
+  // the search flows, which add a performer beside the ones it has.
   //
   // isResolved deliberately excludes auto_rejected / manual_rejected, so a rejected name keeps
   // its name-level controls (Accept a suggestion, Reject, the searches). A rejected name now
@@ -269,6 +279,37 @@ export function ArtistPanel({
         ) : null;
       })()}
 
+      {links.length > 0 && (
+        <div className="mb-4 space-y-2">
+          <p
+            id="artist-performers"
+            className="text-xs font-medium uppercase tracking-wide text-gray-400"
+          >
+            Performers
+          </p>
+          <ul aria-labelledby="artist-performers" className="space-y-2">
+            {links.map((link) => (
+              <li
+                key={link.artist_id}
+                className="rounded-md border border-gray-100 bg-gray-50 px-3 py-2"
+              >
+                <p className="text-sm font-medium text-gray-800">
+                  <ArtistName artist={link} />
+                </p>
+                {link.disambiguation && (
+                  <p className="text-xs text-gray-400">{link.disambiguation}</p>
+                )}
+                {link.merged_into && (
+                  <p className="text-xs text-gray-500">
+                    Merged into <ArtistName artist={link.merged_into} />
+                  </p>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
       {/* Candidates — hidden for resolved parents: the auto-match has already
           chosen a target, replaying the candidate panel invites accidental
           no-op promotions to manual_matched. */}
@@ -282,7 +323,9 @@ export function ArtistPanel({
                 className="flex items-center justify-between gap-3 rounded-md border border-gray-100 bg-gray-50 px-3 py-2"
               >
                 <div className="min-w-0">
-                  <p className="truncate text-sm font-medium text-gray-800">{candidate.name}</p>
+                  <p className="truncate text-sm font-medium text-gray-800">
+                    <ArtistName artist={candidateArtist(candidate)} />
+                  </p>
                   {candidate.disambiguation && (
                     <p className="truncate text-xs text-gray-400">{candidate.disambiguation}</p>
                   )}
@@ -293,7 +336,7 @@ export function ArtistPanel({
                 <button
                   onClick={() => handleAccept(candidate)}
                   disabled={isPending}
-                  aria-label={`Accept ${candidate.name}`}
+                  aria-label={`Accept ${artistNameText(candidateArtist(candidate))}`}
                   className="shrink-0 rounded bg-green-600 px-2.5 py-1 text-xs font-medium text-white hover:bg-green-700 disabled:opacity-50"
                 >
                   Accept
@@ -306,7 +349,8 @@ export function ArtistPanel({
         ))}
 
       {/* Manual lookup actions — always visible so curators can override an
-          auto-suggestion or rescue an empty-candidates artist. */}
+          auto-suggestion or rescue an empty-candidates artist. On a name that has a performer
+          they add one more: a hand link keeps the others (phase 5 S4). */}
       {(onSearchLibrary || onSearchMusicBrainz) && (
         <div className="mb-4 flex flex-wrap gap-2">
           {onSearchLibrary && (
@@ -314,7 +358,7 @@ export function ArtistPanel({
               onClick={onSearchLibrary}
               className="rounded bg-gray-700 px-2.5 py-1 text-xs font-medium text-white hover:bg-gray-800"
             >
-              Search Library…
+              {links.length > 0 ? "+ Add performer from library…" : "Search Library…"}
             </button>
           )}
           {onSearchMusicBrainz && (
@@ -322,7 +366,7 @@ export function ArtistPanel({
               onClick={onSearchMusicBrainz}
               className="rounded bg-indigo-600 px-2.5 py-1 text-xs font-medium text-white hover:bg-indigo-700"
             >
-              Search MusicBrainz…
+              {links.length > 0 ? "+ Add performer from MusicBrainz…" : "Search MusicBrainz…"}
             </button>
           )}
         </div>
@@ -401,8 +445,9 @@ export function ArtistPanel({
         </div>
       ) : (
         <>
-          {/* Reject — hidden for resolved parents, whose decision is at the song level; to
-              override a wrong auto-match, use the Search… buttons above. */}
+          {/* Reject — hidden for resolved parents, whose decision is at the song level. To
+              replace a wrong match, Unmatch the name first, then search: on a matched name the
+              buttons above add a performer beside the wrong one. */}
           {!isResolved && (
             <button
               onClick={() => setConfirming("reject")}

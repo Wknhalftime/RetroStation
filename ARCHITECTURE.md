@@ -51,9 +51,9 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
 - `domain.library` never references streaming (D20). **Enforced.**
 
 **Known gaps** (true today, not rules to copy):
-- Routers run SQL directly: 25 `.execute()` lines in 6 router files (phase 0c moved the works
+- Routers run SQL directly: 37 `.execute()` lines in 9 router files (phase 0c moved the works
   router's writes out, phase 1a the artist Resolve and Unmatch, and phase 3a the song Resolve,
-  Reject and Unmatch, below). `routers/matching.py` is 1,154 lines.
+  Reject and Unmatch, below). `routers/matching.py` is 1,277 lines.
 - Wiring happens in three places (`main.py`, `dependencies.py`, `services/repository_factory.py`),
   not one.
 - import-linter carries 7 baseline ignores.
@@ -408,6 +408,36 @@ main  ->  routers | tasks  ->  services  ->  db | playout  ->  repositories  -> 
   `tests/scripts/test_dry_run_placeholders.py`,
   `tests/scripts/test_listed_names_not_song_matched.py`, and the panel's and page's cases in
   `ArtistPanel.test.tsx` and `MatcherBrowser.test.tsx`.
+
+## Names by artist: finding any log name (phase 5 PR 1, AUD-R127)
+
+- The Resolution Center's "By artist" view reads three routes in `routers/names_by_artist.py`:
+  `GET /matching/artist-groups` (names with an active link, under their artists after merges),
+  `GET /matching/unlinked-names` (every other name off the not-an-artist list) and
+  `GET /matching/artists/{id}` (one log name with all its songs and its performers) (AUD-R127).
+- Their reads are the port `NamesByArtistReader` (`repositories/names_by_artist.py`) and its
+  adapter `AsyncNamesByArtistReader` (`db/repositories/names_by_artist.py`), wired by
+  `get_names_by_artist_reader`. Each list is one statement, its totals beside its page. Plays come
+  from `station_identity_plays`, not `play_events`, whose count took 0.83 s a list on a test copy.
+- `_shown` in the adapter says what an artist with no name of its own shows on these routes: the
+  oldest link's `target_name`, else NULL, which the screen says in words (`ArtistName.tsx`). The
+  queue's `candidates` still answer such an artist's MBID as its name, since `/matching/queue`
+  doesn't change, so `ArtistPanel` turns that name into none before it shows it.
+- The detail is the queue's item plus `links`: `read_name` in `routers/matching.py` shares the
+  queue's song read and row-to-model code, so the two can't drift, and `/matching/queue` answers
+  as before. In these paths and in `id` an artist is a log name; `links[].artist_id` is a library
+  artist.
+- On the screen `MatcherBrowser` fetches the detail and passes `links` to `ArtistPanel`; the panels
+  fetch nothing new. All of it sits under the `["matching"]` query keys, so any decision that
+  fetches the queue again fetches these too, and so do Merge and Unmerge on the artist page.
+  Adding a performer is the name's resolve route.
+- "By artist" is long and the page scrolls, so the panels stay in view beside it, and in both views
+  a decision's message and its Undo stay in view above them. In "By artist" a picked name's panel
+  stays open when a page turns, by hand or because a decision emptied the last one; a new search
+  closes it. ("To review" still closes it in all three cases.)
+- The checks are `tests/routers/test_artist_groups.py`, `tests/routers/test_name_detail.py`,
+  `MatcherBrowser.byArtist.test.tsx`, `MatcherBrowser.panelStays.test.tsx` and
+  `ArtistPanel.performers.test.tsx`.
 
 ## Artist identity: an artist per MBID, a name shared (phase 2a, C26, C41, C43, C69, M33, AUD-R041, AUD-R072, AUD-R073)
 
@@ -1680,8 +1710,9 @@ baseline with `uv run poe events-baseline` and says why.
    4.3's retirements of the old artist stage and the mapping-rule table, and the always-on
    linker). AUD-R121 and AUD-R122 are the artist model's too (phase 4.3's song matching
    through links, and the performance a match stores). AUD-R123 to AUD-R126 are the artist
-   model's too (phase 4.4's re-checks and additions, and the main copy a song merge keeps),
-   so the next ruling on master is AUD-R127.
+   model's too (phase 4.4's re-checks and additions, and the main copy a song merge keeps).
+   AUD-R127 to AUD-R138 are the artist model's too (phase 5's Resolution Center and shared artist
+   names), so the next ruling on master is AUD-R139.
 
 ## Retired (C70, AUD-R045)
 
