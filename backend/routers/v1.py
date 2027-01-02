@@ -8,6 +8,7 @@ from backend.routers import (
     link_check,
     matching,
     musicbrainz_source,
+    names_by_artist,
     playlists,
     settings,
     station_liners,
@@ -24,6 +25,7 @@ router.include_router(ingestion.router, prefix="/ingestion", tags=["ingestion"])
 router.include_router(library.router, prefix="/library", tags=["library"])
 router.include_router(playlists.router, prefix="/playlists", tags=["playlists"])
 router.include_router(matching.router, prefix="/matching", tags=["resolution"])
+router.include_router(names_by_artist.router, prefix="/matching", tags=["resolution"])
 router.include_router(settings.router, prefix="/settings", tags=["settings"])
 router.include_router(tasks.router, prefix="/tasks", tags=["tasks"])
 router.include_router(system_logs.router, prefix="/system-logs", tags=["system-logs"])

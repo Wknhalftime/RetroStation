@@ -3,13 +3,19 @@ import { useQuery, useMutation, useQueryClient, keepPreviousData } from "@tansta
 import { apiFetch } from "@/api/client";
 import { useProgressStore } from "@/store/progressStore";
 import {
+  ArtistGroupPageSchema,
   CascadeCountsSchema,
   MatchingQueueSchema,
   MbArtistSearchResponseSchema,
+  NameDetailSchema,
+  UnlinkedNamePageSchema,
 } from "@/lib/schemas/matcher";
 import type {
+  ArtistGroupPage,
   CascadeCounts,
   MatchingQueue,
+  NameDetail,
+  UnlinkedNamePage,
   ArtistResolution,
   IdentityResolution,
   ResolveResult,
@@ -70,6 +76,54 @@ export function useMatchingQueue(
         await apiFetch<unknown>(`/api/v1/matching/queue?${params.toString()}`)
       ),
     placeholderData: keepPreviousData,
+  });
+}
+
+// The "By artist" view (phase 5 PR 1, AUD-R127). Under the ["matching"] keys, so a decision
+// that fetches the queue again fetches these too. Pages count from 1.
+export const GROUPS_PER_PAGE = 25;
+export const NAMES_PER_PAGE = 50;
+
+function namesUrl(list: string, search: string, perPage: number, page: number): string {
+  const params = new URLSearchParams({
+    limit: String(perPage),
+    offset: String((page - 1) * perPage),
+  });
+  if (search) params.set("q", search);
+  return `/api/v1/matching/${list}?${params.toString()}`;
+}
+
+/** The linked names under their artists, most played first. */
+export function useArtistGroups(search: string, page: number) {
+  return useQuery<ArtistGroupPage>({
+    queryKey: ["matching", "artist-groups", { search, page }],
+    queryFn: async () =>
+      ArtistGroupPageSchema.parse(
+        await apiFetch<unknown>(namesUrl("artist-groups", search, GROUPS_PER_PAGE, page))
+      ),
+    placeholderData: keepPreviousData,
+  });
+}
+
+/** The names with no performer that aren't on the not-an-artist list, most played first. */
+export function useUnlinkedNames(search: string, page: number) {
+  return useQuery<UnlinkedNamePage>({
+    queryKey: ["matching", "unlinked-names", { search, page }],
+    queryFn: async () =>
+      UnlinkedNamePageSchema.parse(
+        await apiFetch<unknown>(namesUrl("unlinked-names", search, NAMES_PER_PAGE, page))
+      ),
+    placeholderData: keepPreviousData,
+  });
+}
+
+/** One log name with all its songs and its performers; null fetches nothing. */
+export function useNameDetail(id: string | null) {
+  return useQuery<NameDetail>({
+    queryKey: ["matching", "name", id],
+    queryFn: async () =>
+      NameDetailSchema.parse(await apiFetch<unknown>(`/api/v1/matching/artists/${id}`)),
+    enabled: id !== null,
   });
 }
 
