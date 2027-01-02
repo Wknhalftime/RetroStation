@@ -46,6 +46,7 @@ from tests.integration.recheck_click_seed import (
     queued_jobs,
     seen_at_enqueue,
 )
+from tests.routers.artist_view_seed import seed_link
 from tests.routers.link_action_seed import (
     IN_REVIEW,
     REJECTED,
@@ -616,6 +617,27 @@ def test_a_performer_with_no_name_sent_has_none(
     _ok(link(world, pair, target_name))
 
     assert _shown_names(world, pair, _stub(world).id) == (None, None)
+
+
+@pytest.mark.parametrize(
+    ("state", "origin"),
+    [("active", "manual"), ("active", "automatic"), ("suggested", "automatic")],
+    ids=["by hand", "automatic", "suggested"],
+)
+def test_a_later_click_without_a_name_keeps_the_stored_one(
+    world: LinkWorld, state: str, origin: str
+) -> None:
+    """The link holds the name picked, or the one the matcher found. A hand link to the same artist
+    that sends none, as a click that the matcher is right does, makes it manual and keeps it."""
+    pair = seed_pair(world)
+    stub = world.artist(UNKNOWN, UNKNOWN)
+    held = {"target_name": "Murphy Lee"}
+    seed_link(world.conn, pair.name, stub.id, state=state, origin=origin, evidence=held)
+
+    _ok(world.add(pair.name, stub.id))
+
+    assert world.links(pair.name)[stub.id] == ("active", "manual")
+    assert _shown_names(world, pair, stub.id) == ("Murphy Lee", "Murphy Lee")
 
 
 @both_links
