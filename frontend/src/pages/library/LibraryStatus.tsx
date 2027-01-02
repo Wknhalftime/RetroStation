@@ -48,7 +48,7 @@ export function LibraryStatus() {
   const unmappedCount = unmapped.data?.total ?? 0;
   const newCount = unmapped.data?.new_total ?? 0;
   const creditPicksCount = creditPicks.data?.total ?? 0;
-  const sharedNamesCount = sharedNames.data?.total ?? 0;
+  const sharedNamesCount = sharedNames.isError ? 0 : (sharedNames.data?.total ?? 0);
   // D28, D58: the number is the planned groups; the link shows while any section has rows,
   // the kept pairs included.
   const mergeListCount = mergeList.data?.total ?? 0;

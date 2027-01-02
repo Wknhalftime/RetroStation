@@ -13,8 +13,9 @@ DUPLICATE = "duplicate"  # the reason of a linker duplicate's row, which no sugg
 
 @dataclass(frozen=True)
 class DecisionArtist:
-    """An artist on a row. ``name`` is None while it has only its MBID for one; ``root_id`` is the
-    main artist of its merge group, itself when it is in none."""
+    """An artist on a row. ``name`` is None while it has only its MBID for one. ``root_id`` is the
+    main artist of its merge group, itself when it is in none. ``root_name`` is that artist's name
+    when it is another one, by the same rule as ``name``; it may not be on the row."""
 
     id: str
     name: str | None
@@ -22,6 +23,7 @@ class DecisionArtist:
     mbid: str | None
     files: int
     root_id: str
+    root_name: str | None = None
 
 
 @dataclass(frozen=True)

@@ -3,7 +3,7 @@ import { Link, Navigate, useLocation, useParams } from "react-router-dom";
 import { ArrowLeft, Combine, Crown, Music } from "lucide-react";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Spinner } from "@/components/ui/Spinner";
-import { useArtistDecisions } from "@/api/artistDecisions";
+import { namesToDecide, useArtistDecisions } from "@/api/artistDecisions";
 import { useArtistDetail } from "@/api/artists";
 import { useDismissListed } from "@/api/versions";
 import { mergeChanges, useMergeWorks, type MergeChange, type MergeWorksResult } from "@/api/works";
@@ -80,9 +80,10 @@ export function ArtistDetail() {
   }
 
   // The name to decide this artist is on, itself or through an artist merged into it (S13).
-  const toDecide = sharedNames.data?.open.find((row) =>
-    row.artists.some((a) => a.id === data.id || a.root_id === data.id)
-  );
+  const toDecide =
+    sharedNames.data && !sharedNames.isError
+      ? namesToDecide(sharedNames.data.open, [data.id])[0]
+      : undefined;
 
   const description = [data.sort_name !== data.name ? data.sort_name : null, data.disambiguation]
     .filter(Boolean)

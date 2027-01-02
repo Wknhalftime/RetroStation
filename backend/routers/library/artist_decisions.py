@@ -29,6 +29,7 @@ class DecisionArtistInfo(BaseModel):
     mbid: str | None
     files: int
     root_id: str
+    root_name: str | None
 
 
 class DecisionInfo(BaseModel):

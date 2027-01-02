@@ -59,13 +59,15 @@ held AS (
 )
 SELECT n.id AS row_id, COALESCE(s.artist_name, n.normalized_name) AS row_name, n.reason, n.kept,
        a.id, NULLIF(a.name, a.mbid) AS name, a.disambiguation, a.mbid,
-       count(DISTINCT h.file_id) AS files, COALESCE(r.primary_id, a.id) AS root_id
+       count(DISTINCT h.file_id) AS files, COALESCE(r.primary_id, a.id) AS root_id,
+       NULLIF(root.name, root.mbid) AS root_name
   FROM names n
   LEFT JOIN spelled s ON s.id = n.id
   LEFT JOIN held h ON h.row_id = n.id
   LEFT JOIN artists a ON a.id = h.artist_id
   LEFT JOIN merge_roots r ON r.artist_id = a.id
- GROUP BY n.id, 2, n.reason, n.kept, a.id, r.primary_id
+  LEFT JOIN artists root ON root.id = r.primary_id
+ GROUP BY n.id, 2, n.reason, n.kept, a.id, r.primary_id, root.id
  ORDER BY n.id, files DESC, a.name, a.id
 """
 
@@ -79,10 +81,11 @@ SELECT d.id AS duplicate_id,
           FROM performance_credits c
           JOIN library_files f ON f.performance_id = c.performance_id
          WHERE c.artist_id = a.id AND f.file_status = 'present') AS files,
-       COALESCE(r.primary_id, a.id) AS root_id
+       COALESCE(r.primary_id, a.id) AS root_id, NULLIF(root.name, root.mbid) AS root_name
   FROM artists d
   JOIN artists a ON a.normalized_name = d.normalized_name
   LEFT JOIN merge_roots r ON r.artist_id = a.id
+  LEFT JOIN artists root ON root.id = r.primary_id
  WHERE d.mb_lookup_outcome = 'duplicate' AND d.mbid IS NULL
    AND NOT EXISTS (SELECT 1 FROM merge_roots m WHERE d.id IN (m.artist_id, m.primary_id))
  ORDER BY d.id, files DESC, a.name, a.id
@@ -113,6 +116,7 @@ def _artist(row: DictRow) -> DecisionArtist:
         mbid=row["mbid"],
         files=row["files"],
         root_id=row["root_id"],
+        root_name=row["root_name"],
     )
 
 

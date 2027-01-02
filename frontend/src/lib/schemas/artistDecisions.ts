@@ -2,8 +2,9 @@ import { z } from "zod";
 
 // Shared artist names (artist model phase 5 PR 4, AUD-R134, AUD-R135).
 
-// `name` is null while the artist has none of its own; `root_id` is the main artist of its merge
-// group, itself when it is in none.
+// `name` is null while the artist has none of its own. `root_id` is the main artist of its merge
+// group, itself when it is in none; `root_name` is that artist's name when it is another one, null
+// while it has none. That artist may not be on the row.
 export const DecisionArtistSchema = z.object({
   id: z.string(),
   name: z.string().nullable(),
@@ -11,6 +12,7 @@ export const DecisionArtistSchema = z.object({
   mbid: z.string().nullable(),
   files: z.number(),
   root_id: z.string(),
+  root_name: z.string().nullable().default(null),
 });
 
 export type DecisionArtist = z.infer<typeof DecisionArtistSchema>;

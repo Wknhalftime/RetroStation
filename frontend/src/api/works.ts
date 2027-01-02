@@ -1,4 +1,5 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+import { ARTIST_DECISIONS_KEY } from "@/api/artistDecisions";
 import { ConflictError, apiFetch } from "@/api/client";
 import type { WorkDetail, FormatOverrideInfo } from "@/lib/schemas/works";
 
@@ -120,6 +121,7 @@ export function useMergeWorks() {
       // The target gains files and every source work is gone.
       void queryClient.invalidateQueries({ queryKey: ["works"] });
       void queryClient.invalidateQueries({ queryKey: ["artists"] });
+      void queryClient.invalidateQueries({ queryKey: ARTIST_DECISIONS_KEY });
     },
   });
 }

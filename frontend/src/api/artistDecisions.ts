@@ -5,6 +5,7 @@ import {
   ArtistDecisionsSchema,
   type ArtistDecisions,
   type ArtistDecisionsCount,
+  type DecisionRow,
 } from "@/lib/schemas/artistDecisions";
 
 // Artist model phase 5 PR 4 (S10 to S13): the shared artist names, their count on Library Status,
@@ -17,12 +18,26 @@ export const ARTIST_DECISIONS_KEY = ["library", "artist-decisions"] as const;
 // Neither read is asked again when it fails: other pages show a link or a banner from them, and
 // those stay hidden.
 
+const LIST_QUERY = {
+  queryKey: [...ARTIST_DECISIONS_KEY, "list"],
+  queryFn: async () => ArtistDecisionsSchema.parse(await apiFetch<unknown>(BASE)),
+  retry: false,
+};
+
 export function useArtistDecisions() {
-  return useQuery<ArtistDecisions>({
-    queryKey: [...ARTIST_DECISIONS_KEY, "list"],
-    queryFn: async () => ArtistDecisionsSchema.parse(await apiFetch<unknown>(BASE)),
-    retry: false,
-  });
+  return useQuery<ArtistDecisions>(LIST_QUERY);
+}
+
+/** Reads the list again and answers it, for the page too; rejects when it can't be read. */
+export function useReadArtistDecisions(): () => Promise<ArtistDecisions> {
+  const queryClient = useQueryClient();
+  return () => queryClient.fetchQuery({ ...LIST_QUERY, staleTime: 0 });
+}
+
+/** The names to decide that these artists are on, each itself or through one merged into it. */
+export function namesToDecide(open: DecisionRow[], artistIds: string[]): DecisionRow[] {
+  const ids = new Set(artistIds);
+  return open.filter((row) => row.artists.some((a) => ids.has(a.id) || ids.has(a.root_id)));
 }
 
 export function useArtistDecisionsCount() {
