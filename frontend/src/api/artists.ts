@@ -5,6 +5,7 @@ import {
   useQueryClient,
   type QueryClient,
 } from "@tanstack/react-query";
+import { ARTIST_DECISIONS_KEY } from "@/api/artistDecisions";
 import { apiFetch } from "@/api/client";
 import type { PaginatedArtists, ArtistDetail } from "@/lib/schemas/artists";
 
@@ -72,11 +73,13 @@ export interface MergeVariables {
   reason?: string;
 }
 
-// A merge changes the artist's own pages, and the artists the matching lists and panels show.
+// A merge changes the artist's own pages, the artists the matching lists and panels show, and the
+// shared names still to decide.
 function refreshAfterMerge(queryClient: QueryClient) {
   return Promise.all([
     queryClient.invalidateQueries({ queryKey: ["artists"] }),
     queryClient.invalidateQueries({ queryKey: ["matching"] }),
+    queryClient.invalidateQueries({ queryKey: ARTIST_DECISIONS_KEY }),
   ]);
 }
 

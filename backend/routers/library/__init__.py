@@ -3,6 +3,7 @@ from __future__ import annotations
 from fastapi import APIRouter
 
 from backend.routers.library import (
+    artist_decisions,
     artists,
     credit_picks,
     cues,
@@ -28,3 +29,4 @@ router.include_router(cues.router)
 router.include_router(versions.router)
 router.include_router(credit_picks.router)
 router.include_router(merge_list.router)
+router.include_router(artist_decisions.router)

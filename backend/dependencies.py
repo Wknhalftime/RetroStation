@@ -25,6 +25,7 @@ from backend.domain.liners import LinerStorageError
 from backend.domain.streaming import ClipStorageError, StreamTiming
 from backend.domain.system import StorageUnavailableError
 from backend.playout.peaks import PeakSettings, read_peaks
+from backend.repositories.artist_decisions import ArtistDecisionRepository
 from backend.repositories.artist_works import ArtistWorksReader
 from backend.repositories.names_by_artist import NamesByArtistReader
 from backend.repositories.stream_cue_coverage import CueCoverageRepository
@@ -231,6 +232,11 @@ def get_merge_list_commit(repos: SyncRepos) -> Callable[[], None]:
     """The request's commit, which Apply runs after each group (3b D26); a lost connection is
     ``StorageUnavailableError`` (503 at the route)."""
     return repos.commit_or_unavailable
+
+
+def get_artist_decision_repo(repos: SyncRepos) -> ArtistDecisionRepository:
+    """The shared artist names, on the request's connection (artist model phase 5 PR 4)."""
+    return repos.artist_decisions
 
 
 def get_station_year_repos(repos: SyncRepos) -> StationYearRepos:
